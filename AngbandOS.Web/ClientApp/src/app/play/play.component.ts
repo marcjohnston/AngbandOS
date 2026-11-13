@@ -426,7 +426,7 @@ export class PlayComponent implements OnInit, OnDestroy {
         // Play the game.
         this.play();
       }, (reason: any) => {
-        this.showSnackBar("Game not available. Please try again later.");
+        this.showSnackBar(`Connection to game server failed ${reason}.`);
         // Turn off the game in progress so that the CanDeactivate route guard isn't triggered.
         this.gameInProgress = false;
 

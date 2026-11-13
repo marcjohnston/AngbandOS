@@ -88,10 +88,11 @@ export class LoginComponent implements OnInit, OnDestroy {
             errorMessage = "Login failed.";
             break;
           case 503:
-            errorMessage = "Service unavailable";
+            errorMessage = "The game is currently unavailable. Please try again later.";
             break;
         }
       }
+      this.message = errorMessage ?? "";
       if (errorMessage != undefined)
         this._snackBar.open(errorMessage, "", { duration: 5000 });
     });
