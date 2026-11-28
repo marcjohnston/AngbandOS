@@ -44,5 +44,8 @@ internal abstract class BoolFunction : IChangeTracker, IGetKey, IBoolValue, ISav
     public void RestoreGame(RestoreGameState restoreGameState) { }
     public void InitializationComplete() { }
 
+    /// <summary>
+    /// Returns the names of the change trackers used to detect when the value changed; or null, to indicate that the value is always changed.
+    /// </summary>
     public virtual string[]? DependencyNames => null;
 }
