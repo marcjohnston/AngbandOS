@@ -15,8 +15,8 @@ public class ManaMaxRangedWidget : MaxRangedWidgetGameConfiguration
     public override int Y => 26;
     public override int? Width => 5;
     public override ColorEnum DefaultColor => ColorEnum.BrightRed;
-    public override string IntValueName => nameof(PropertiesEnum.ManaIntProperty);
-    public override string MaxIntValueName => nameof(PropertiesEnum.MaxManaIntProperty);
+    public override string IntValueName => nameof(IntValuesEnum.ManaIntValue);
+    public override string MaxIntValueName => nameof(IntValuesEnum.MaxManaIntValue);
     public override JustificationsEnum JustificationEnumValue => JustificationsEnum.RightJustification;
 
     public override (int, string?, ColorEnum)[] Ranges => new (int, string?, ColorEnum)[]
@@ -25,5 +25,5 @@ public class ManaMaxRangedWidget : MaxRangedWidgetGameConfiguration
         (40, null, ColorEnum.BrightYellow),
         (20, null, ColorEnum.Orange)
     };
-    public override string[]? ChangeTrackerNames => new string[] { nameof(PropertiesEnum.ManaIntProperty) };
+    public override string[]? ChangeTrackerNames => new string[] { nameof(IntValuesEnum.ManaIntValue) };
 }

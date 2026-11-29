@@ -4,13 +4,9 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Properties;
+namespace AngbandOS.Core;
 
-/// <summary>
-/// Represents an integer value property that returns the current experience level of the player.
-/// </summary>
-internal class ExperienceLevelIntProperty : IntProperty
+internal class MaxHealthPointsIntValue : IntValue
 {
-    private ExperienceLevelIntProperty(Game game) : base(game) { }
-
+    private MaxHealthPointsIntValue(Game game) : base(game) { }
 }

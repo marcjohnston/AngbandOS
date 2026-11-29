@@ -107,7 +107,7 @@ internal abstract class Timer : IGetKey, IIntValue, IChangeTracker, ISaveGameSta
     /// </summary>
     protected virtual int MaxTurns => 10000;
 
-    public int IntValue => Value;
+    public int GetIntValue => Value;
 
     /// <summary>
     /// Returns the message to be rendered when the effect transitions from above zero to zero.  This transition is noticed.

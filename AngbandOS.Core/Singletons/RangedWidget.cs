@@ -125,7 +125,7 @@ internal sealed class RangedWidget : Widget, IGetKey, IToJson, ISaveGameState
     public override void Update()
     {
         // Grab a copy of the value so that we do not retrieve it for every range.
-        int intValue = IntValue.IntValue;
+        int intValue = IntValue.GetIntValue;
 
         // Apply the default text and color.
         (string text, ColorEnum color) found = (DefaultText, DefaultColor);

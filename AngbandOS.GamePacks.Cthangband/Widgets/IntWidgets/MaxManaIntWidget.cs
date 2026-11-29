@@ -15,6 +15,6 @@ public class MaxManaIntWidget : IntWidgetGameConfiguration
     public override int Y => 25;
     public override int? Width => 5;
     public override ColorEnum Color => ColorEnum.BrightGreen;
-    public override string IntValueName => nameof(PropertiesEnum.MaxManaIntProperty);
+    public override string IntValueName => nameof(IntValuesEnum.MaxManaIntValue);
     public override JustificationsEnum JustificationEnumValue => JustificationsEnum.RightJustification;
 }

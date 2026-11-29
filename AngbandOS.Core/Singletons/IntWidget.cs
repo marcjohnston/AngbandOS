@@ -94,7 +94,7 @@ internal sealed class IntWidget : Widget, IGetKey, IToJson, ISaveGameState
     /// </summary>
     protected override void Paint()
     {
-        string justifiedText = IntValue.IntValue.ToString();
+        string justifiedText = IntValue.GetIntValue.ToString();
         justifiedText = Justification.Format(justifiedText, Width ?? justifiedText.Length);
         Game.Screen.Print(Color, justifiedText, Y, X);
     }

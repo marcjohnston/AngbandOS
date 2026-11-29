@@ -17,7 +17,7 @@ internal class ExperienceLevelAtMaxBoolFunction : BoolFunction
 
     public override string[]? DependencyNames => new string[]
     {
-        nameof(ExperienceLevelIntProperty)
+        nameof(ExperienceLevelIntValue)
     };
 }
 

@@ -15,7 +15,7 @@ public class ExperienceLevelIntWidget : IntWidgetGameConfiguration
     public override int Y => 5;
     public override int? Width => 6;
     public override ColorEnum Color => ColorEnum.BrightGreen;
-    public override string IntValueName => nameof(PropertiesEnum.ExperienceLevelIntProperty);
+    public override string IntValueName => nameof(IntValuesEnum.ExperienceLevelIntValue);
     public override JustificationsEnum JustificationEnumValue => JustificationsEnum.RightJustification;
-    public override string[]? ChangeTrackerNames => new string[] { nameof(PropertiesEnum.ExperienceLevelIntProperty) };
+    public override string[]? ChangeTrackerNames => new string[] { nameof(IntValuesEnum.ExperienceLevelIntValue) };
 }

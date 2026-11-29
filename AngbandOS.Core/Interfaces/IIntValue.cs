@@ -11,5 +11,5 @@ namespace AngbandOS.Core.Interfaces;
 /// </summary>
 internal interface IIntValue
 {
-    int IntValue { get; }
+    int GetIntValue { get; }
 }

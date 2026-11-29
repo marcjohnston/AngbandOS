@@ -41,5 +41,5 @@ internal abstract class IntFunction : IChangeTracker, IGetKey, IIntValue, ISaveG
 
     public abstract int Value { get; }
 
-    public int IntValue => Value;
+    public int GetIntValue => Value;
 }

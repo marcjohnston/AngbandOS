@@ -4,9 +4,9 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Properties;
+namespace AngbandOS.Core;
 
-internal class SpeedIntProperty : IntProperty
+internal class MapXIntValue : IntValue
 {
-    private SpeedIntProperty(Game game) : base(game) { }
+    private MapXIntValue(Game game) : base(game) { }
 }

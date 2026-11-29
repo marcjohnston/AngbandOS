@@ -4,12 +4,12 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Properties;
+namespace AngbandOS.Core;
 
 /// <summary>
 /// Represents an integer property of the maximum experience points that the player has gained.
 /// </summary>
-internal class HighestExperiencePointsAchievedIntProperty : IntProperty
+internal class HighestExperiencePointsAchievedIntValue : IntValue
 {
-    private HighestExperiencePointsAchievedIntProperty(Game game) : base(game) { }
+    private HighestExperiencePointsAchievedIntValue(Game game) : base(game) { }
 }

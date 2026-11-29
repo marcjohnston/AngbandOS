@@ -13,6 +13,6 @@ internal class CanStudyBoolFunction : BoolFunction
     public override bool BoolValue => Game.SpareSpellSlots.Value != 0;
     public override string[]? DependencyNames => new string[]
     {
-        nameof(SpareSpellSlotsIntProperty)
+        nameof(SpareSpellSlotsIntValue)
     };
 }

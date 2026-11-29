@@ -4,11 +4,11 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Properties;
+namespace AngbandOS.Core;
 
-internal abstract class IntProperty : Property, IIntValue
+internal abstract class IntValue : Property, IIntValue
 {
-    protected IntProperty(Game game) : base(game) { }
+    protected IntValue(Game game) : base(game) { }
     public override void RestoreGame(RestoreGameState restoreGameState)
     {
         base.RestoreGame(restoreGameState);
@@ -17,7 +17,7 @@ internal abstract class IntProperty : Property, IIntValue
 
     public int Value { get; private set; }
 
-    public int IntValue => Value;
+    public int GetIntValue => Value;
 
     public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
     {
