@@ -32,6 +32,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documents", "Documents", "{
 		Documents\Scaffolding.pptx = Documents\Scaffolding.pptx
 		Documents\Serialization and Deserialization with the Game State Bag.pptx = Documents\Serialization and Deserialization with the Game State Bag.pptx
 		Documents\Singletons Design.pptx = Documents\Singletons Design.pptx
+		Documents\Values, Functions and Change Tracking.pptx = Documents\Values, Functions and Change Tracking.pptx
 		Documents\Web Front-End Test Cases.pptx = Documents\Web Front-End Test Cases.pptx
 	EndProjectSection
 EndProject
