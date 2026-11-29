@@ -101,7 +101,7 @@ internal class SellScript : Script, IStoreCommandScript
             }
             Game.SayComment_1();
             Game.PlaySound(SoundEffectEnum.StoreTransaction);
-            Game.Gold.IntValue += price;
+            Game.Gold.AddValue(price);
             Game.StorePrtGold();
             int guess = qPtr.Value() * qPtr.StackCount;
             if (storeCommandEvent.Store.StoreFactory.StoreIdentifiesItems)

@@ -11,15 +11,15 @@ internal class ImpRacialPowerScript : Script, IScript
         if (Game.GetDirectionWithAim(out int direction))
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(FireProjectile));
-            if (Game.ExperienceLevel.IntValue >= 30)
+            if (Game.ExperienceLevel.Value >= 30)
             {
                 Game.MsgPrint("You cast a ball of fire.");
-                projectile.TargetedFire(direction, Game.ExperienceLevel.IntValue, 2, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+                projectile.TargetedFire(direction, Game.ExperienceLevel.Value, 2, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
             }
             else
             {
                 Game.MsgPrint("You cast a bolt of fire.");
-                projectile.TargetedFire(direction, Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+                projectile.TargetedFire(direction, Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
             }
         }
     }

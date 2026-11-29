@@ -17,7 +17,7 @@ internal class HurtLotReward : Reward
         Game.MsgPrint($"The voice of {patron.ShortName} booms out:");
         Game.MsgPrint("'Suffer, pathetic fool!'");
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(DisintegrateProjectile));
-        projectile.TargetedFire(0, Game.ExperienceLevel.IntValue * 4, 4, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
-        Game.TakeHit(Game.ExperienceLevel.IntValue * 4, wrathReason);
+        projectile.TargetedFire(0, Game.ExperienceLevel.Value * 4, 4, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        Game.TakeHit(Game.ExperienceLevel.Value * 4, wrathReason);
     }
 }

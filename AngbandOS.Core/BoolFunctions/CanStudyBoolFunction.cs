@@ -10,7 +10,7 @@ namespace AngbandOS.Core.Functions;
 internal class CanStudyBoolFunction : BoolFunction
 {
     private CanStudyBoolFunction(Game game) : base(game) { } // This object is a singleton.
-    public override bool BoolValue => Game.SpareSpellSlots.IntValue != 0;
+    public override bool BoolValue => Game.SpareSpellSlots.Value != 0;
     public override string[]? DependencyNames => new string[]
     {
         nameof(SpareSpellSlotsIntProperty)

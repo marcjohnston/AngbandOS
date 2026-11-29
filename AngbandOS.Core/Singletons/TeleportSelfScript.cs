@@ -51,8 +51,8 @@ internal sealed class TeleportSelfScript : UniversalScript, IToJson
     public override void ExecuteScript()
     {
         int distance = Game.ComputeIntegerExpression(Distance).Value;
-        int x = Game.MapX.IntValue;
-        int y = Game.MapY.IntValue;
+        int x = Game.MapX.Value;
+        int y = Game.MapY.Value;
         int xx = -1;
         bool look = true;
         if (Game.HasAntiTeleport)
@@ -75,9 +75,9 @@ internal sealed class TeleportSelfScript : UniversalScript, IToJson
             {
                 while (true)
                 {
-                    x = Game.RandomSpread(Game.MapX.IntValue, distance);
-                    y = Game.RandomSpread(Game.MapY.IntValue, distance);
-                    int d = Game.Distance(Game.MapY.IntValue, Game.MapX.IntValue, y, x);
+                    x = Game.RandomSpread(Game.MapX.Value, distance);
+                    y = Game.RandomSpread(Game.MapY.Value, distance);
+                    int d = Game.Distance(Game.MapY.Value, Game.MapX.Value, y, x);
                     if (d >= min && d <= distance)
                     {
                         break;
@@ -102,10 +102,10 @@ internal sealed class TeleportSelfScript : UniversalScript, IToJson
             min /= 2;
         }
         Game.PlaySound(SoundEffectEnum.Teleport);
-        int oy = Game.MapY.IntValue;
-        int ox = Game.MapX.IntValue;
-        Game.MapY.IntValue = y;
-        Game.MapX.IntValue = x;
+        int oy = Game.MapY.Value;
+        int ox = Game.MapX.Value;
+        Game.MapY.SetValue(y);
+        Game.MapX.SetValue(x);
         Game.ConsoleView.RefreshMapLocation(oy, ox);
 
         // We are using xx and yy as offsets from -1, 0, 1 to search for monsters that we will be teleporting right next to.
@@ -137,7 +137,7 @@ internal sealed class TeleportSelfScript : UniversalScript, IToJson
             }
             xx++;
         }
-        Game.ConsoleView.RefreshMapLocation(Game.MapY.IntValue, Game.MapX.IntValue);
+        Game.ConsoleView.RefreshMapLocation(Game.MapY.Value, Game.MapX.Value);
         Game.RecenterScreenAroundPlayer();
         Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateScentFlaggedAction)).Set();
         Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateLightFlaggedAction)).Set();
@@ -148,8 +148,8 @@ internal sealed class TeleportSelfScript : UniversalScript, IToJson
 
     private void TeleportToPlayer(Monster mPtr)
     {
-        int ny = Game.MapY.IntValue;
-        int nx = Game.MapX.IntValue;
+        int ny = Game.MapY.Value;
+        int nx = Game.MapX.Value;
         int dis = 2;
         bool look = true;
         int attempts = 500;
@@ -174,9 +174,9 @@ internal sealed class TeleportSelfScript : UniversalScript, IToJson
             {
                 while (true)
                 {
-                    ny = Game.RandomSpread(Game.MapY.IntValue, dis);
-                    nx = Game.RandomSpread(Game.MapX.IntValue, dis);
-                    int d = Game.Distance(Game.MapY.IntValue, Game.MapX.IntValue, ny, nx);
+                    ny = Game.RandomSpread(Game.MapY.Value, dis);
+                    nx = Game.RandomSpread(Game.MapX.Value, dis);
+                    int d = Game.Distance(Game.MapY.Value, Game.MapX.Value, ny, nx);
                     if (d >= min && d <= dis)
                     {
                         break;

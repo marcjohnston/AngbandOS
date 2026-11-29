@@ -25,7 +25,7 @@ internal class MageChaosBoltScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        Game.FireBoltOrBeam(Game.ExperienceLevel.IntValue, Game.SingletonRepository.Get<Projectile>(nameof(ChaosProjectile)), dir, Game.DiceRoll(10 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+        Game.FireBoltOrBeam(Game.ExperienceLevel.Value, Game.SingletonRepository.Get<Projectile>(nameof(ChaosProjectile)), dir, Game.DiceRoll(10 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
     }
-    public string LearnedDetails => $"dam {10 + ((Game.ExperienceLevel.IntValue - 5) / 4)}d8";
+    public string LearnedDetails => $"dam {10 + ((Game.ExperienceLevel.Value - 5) / 4)}d8";
 }

@@ -32,8 +32,8 @@ internal class BashScript : GameCommandUniversalScript, IGetKey
         // Get the direction to bash
         if (Game.GetDirectionNoAim(out int dir))
         {
-            int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
-            int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
+            int y = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
+            int x = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
             GridTile tile = Game.Grid[y][x];
             // Can only bash closed doors
             if (!tile.FeatureType.IsVisibleDoor)

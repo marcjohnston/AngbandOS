@@ -69,7 +69,7 @@ internal class AimWandScript : UniversalScript
         if (identifiedResult == IdentifiedResultEnum.True && !item.IsFlavorAware)
         {
             item.IsFlavorAware = true;
-            Game.GainExperience((itemLevel + (Game.ExperienceLevel.IntValue >> 1)) / Game.ExperienceLevel.IntValue);
+            Game.GainExperience((itemLevel + (Game.ExperienceLevel.Value >> 1)) / Game.ExperienceLevel.Value);
         }
         // If we're a channeler then we should be using mana instead of charges
         bool channeled = false;

@@ -101,7 +101,7 @@ internal class ZapRodScript : Script, IScript, ICastSpellScript, IGameCommandScr
         if (identifiedAndUsedResult.IsIdentified && !item.IsFlavorAware)
         {
             item.IsFlavorAware = true;
-            Game.GainExperience((itemLevel + (Game.ExperienceLevel.IntValue >> 1)) / Game.ExperienceLevel.IntValue);
+            Game.GainExperience((itemLevel + (Game.ExperienceLevel.Value >> 1)) / Game.ExperienceLevel.Value);
         }
 
         // The player may be able to cancel the zap.

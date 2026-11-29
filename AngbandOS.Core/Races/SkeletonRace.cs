@@ -56,7 +56,7 @@ internal class SkeletonRace : Race
             // Spawn a new food item on the floor to make up for the one that will be destroyed
             Item floorItem = item.TakeFromStack(1);
             Game.MsgPrint("The food falls through your jaws!");
-            Game.DropNear(floorItem, null, Game.MapY.IntValue, Game.MapX.IntValue);
+            Game.DropNear(floorItem, null, Game.MapY.Value, Game.MapX.Value);
         }
     }
 
@@ -65,7 +65,7 @@ internal class SkeletonRace : Race
         if (Game.DieRoll(12) == 1)
         {
             Game.MsgPrint("Some of the fluid falls through your jaws!");
-            item.Smash(null, Game.MapY.IntValue, Game.MapX.IntValue);
+            item.Smash(null, Game.MapY.Value, Game.MapX.Value);
         }
     }
     public override int? ImmuneToBleedingAtLevel => 1;

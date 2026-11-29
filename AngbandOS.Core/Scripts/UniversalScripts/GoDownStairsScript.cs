@@ -17,7 +17,7 @@ internal class GoDownStairsScript : UniversalScript
     public override void ExecuteScript()
     {
         bool isTrapDoor = false;
-        GridTile tile = Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue];
+        GridTile tile = Game.Grid[Game.MapY.Value][Game.MapX.Value];
         if (tile.FeatureType.IsTrapDoor)
         {
             isTrapDoor = true;

@@ -12,7 +12,7 @@ internal class MindFlayerRacialPowerScript : Script, IScript
         {
             Game.MsgPrint("You concentrate and your eyes glow red...");
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PsiProjectile));
-            projectile.TargetedFire(direction, Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+            projectile.TargetedFire(direction, Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
         }
     }
 }

@@ -61,7 +61,7 @@ internal class ReadScrollScript : UniversalScript
         {
             item.IsFlavorAware = true;
             int itemLevel = item.LevelNormallyFound;
-            Game.GainExperience((itemLevel + (Game.ExperienceLevel.IntValue >> 1)) / Game.ExperienceLevel.IntValue);
+            Game.GainExperience((itemLevel + (Game.ExperienceLevel.Value >> 1)) / Game.ExperienceLevel.Value);
         }
         bool channeled = false;
         // Channelers can use mana instead of the scroll being used up

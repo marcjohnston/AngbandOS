@@ -21,7 +21,7 @@ internal class EsoteriaScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        if (Game.DieRoll(50) > Game.ExperienceLevel.IntValue)
+        if (Game.DieRoll(50) > Game.ExperienceLevel.Value)
         {
             Game.RunScript(nameof(IdentifyItemScript));
         }

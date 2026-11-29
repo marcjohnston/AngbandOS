@@ -25,7 +25,7 @@ internal class TelekinesisScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        Game.SummonItem(dir, Game.ExperienceLevel.IntValue * 15, false);
+        Game.SummonItem(dir, Game.ExperienceLevel.Value * 15, false);
     }
-    public string LearnedDetails => $"max wgt {Game.ExperienceLevel.IntValue * 15 / 10}";
+    public string LearnedDetails => $"max wgt {Game.ExperienceLevel.Value * 15 / 10}";
 }

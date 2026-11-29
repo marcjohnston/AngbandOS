@@ -13,9 +13,9 @@ internal class WarningRandomMutationScript : UniversalScript
         foreach (Monster mPtr in Game.MonsterList)
         {
             MonsterRace rPtr = mPtr.Race;
-            if (rPtr.Level >= Game.ExperienceLevel.IntValue)
+            if (rPtr.Level >= Game.ExperienceLevel.Value)
             {
-                dangerAmount += rPtr.Level - Game.ExperienceLevel.IntValue + 1;
+                dangerAmount += rPtr.Level - Game.ExperienceLevel.Value + 1;
             }
         }
         if (dangerAmount > 100)

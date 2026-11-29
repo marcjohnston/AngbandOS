@@ -424,8 +424,8 @@ internal class Game : ISaveGameState
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.Random), _mainSequence);
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetDifficulty), () => Difficulty); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
         GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => charismaAbility.Adjusted); // Provide a function to retrieve the current charisma.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetHealth), () => Health.IntValue); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetExperienceLevel), () => ExperienceLevel.IntValue); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetHealth), () => Health.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetExperienceLevel), () => ExperienceLevel.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
     }
 
     /// <summary>
@@ -838,9 +838,9 @@ internal class Game : ISaveGameState
         {
             CurrentDepth = 0;
             DiedFrom = "Ripe Old Age";
-            ExperiencePoints.IntValue = MaxExperienceGained.IntValue;
-            ExperienceLevel.IntValue = MaxLevelGained;
-            Gold.IntValue += 10000000;
+            ExperiencePoints.SetValue(MaxExperienceGained.Value);
+            ExperienceLevel.SetValue(MaxLevelGained);
+            Gold.AddValue(10000000);
             SetBackground(BackgroundImageEnum.Crown);
             Screen.Clear();
             RenderPressAnyKeyToContinueAndGetRecordedKeystroke(44);
@@ -871,12 +871,12 @@ internal class Game : ISaveGameState
                     buf = $" {buf}";
                 }
 
-                if (IsWinner.BoolValue || ExperienceLevel.IntValue > Constants.PyMaxLevel)
+                if (IsWinner.BoolValue || ExperienceLevel.Value > Constants.PyMaxLevel)
                 {
                     buf += " the Magnificent";
                 }
                 Screen.Print(buf, 39, 1);
-                buf = $"Level {ExperienceLevel.IntValue} {CharacterClass.ClassSubName(PrimaryRealm)}";
+                buf = $"Level {ExperienceLevel.Value} {CharacterClass.ClassSubName(PrimaryRealm)}";
                 Screen.Print(buf, 40, 1);
                 string tmp = $"Killed on Level {CurrentDepth}".PadLeft(45);
                 Screen.Print(tmp, 39, 34);
@@ -1003,7 +1003,7 @@ internal class Game : ISaveGameState
         FullScreenOverlay = false;
         SetBackground(BackgroundImageEnum.Overhead);
         Shutdown = false;
-        if (Health.IntValue < 0)
+        if (Health.Value < 0)
         {
             IsDead = true;
         }
@@ -1036,16 +1036,16 @@ internal class Game : ISaveGameState
             MsgPrint(string.Empty);
             if (IsDead)
             {
-                ConsoleViewPort.PlayerDied(PlayerName.StringValue, DiedFrom, ExperienceLevel.IntValue);
+                ConsoleViewPort.PlayerDied(PlayerName.StringValue, DiedFrom, ExperienceLevel.Value);
 
                 // Store the player info
-                ExPlayer = new ExPlayer(Gender, Race, RaceAtBirth, CharacterClass?.GetType().Name, PrimaryRealm, SecondaryRealm, PlayerName.StringValue, ExperienceLevel.IntValue, Generation);
+                ExPlayer = new ExPlayer(Gender, Race, RaceAtBirth, CharacterClass?.GetType().Name, PrimaryRealm, SecondaryRealm, PlayerName.StringValue, ExperienceLevel.Value, Generation);
                 break;
             }
             DungeonGenerator.GenerateNewLevel();
 
             // Place our pets into the monster list.
-            ReplacePets(MapY.IntValue, MapX.IntValue);
+            ReplacePets(MapY.Value, MapX.Value);
         }
 
         ConsoleViewPort.GameStopped();
@@ -1723,7 +1723,7 @@ internal class Game : ISaveGameState
     /// <summary>
     /// Returns true, if the player successfully avoids theft.  This is based on the player's dexterity and experience level, as well as whether the player has anti-theft protection.
     /// </summary>
-    public bool RollToPreventTheft => (ParalysisTimer.Value == 0 && RandomLessThan(100) < SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexTheftAvoidance + ExperienceLevel.IntValue) || HasAntiTheft;
+    public bool RollToPreventTheft => (ParalysisTimer.Value == 0 && RandomLessThan(100) < SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexTheftAvoidance + ExperienceLevel.Value) || HasAntiTheft;
 
     public MonsterRaceFilter GetRandomBizarreMonsterSelector() // TODO: Make configurable
     {
@@ -1920,7 +1920,7 @@ internal class Game : ISaveGameState
 
     public int HalfLevelsOfSpellcraft()
     {
-        int levels = ExperienceLevel.IntValue;
+        int levels = ExperienceLevel.Value;
         if (CharacterClass.DoesNotGainSpellLevelsUntilFirstSpellLevel && LevelOfFirstSpell != null)
         {
             levels = levels - LevelOfFirstSpell.Value + 1;
@@ -2401,7 +2401,7 @@ internal class Game : ISaveGameState
     public void StorePrtGold()
     {
         Screen.PrintLine("Gold Remaining: ", 39, 53);
-        string outVal = $"{Gold.IntValue, 9}";
+        string outVal = $"{Gold.Value, 9}";
         Screen.PrintLine(outVal, 39, 68);
     }
 
@@ -2682,12 +2682,12 @@ internal class Game : ISaveGameState
         bool wallAheadRight = false;
         bool wallAheadLeft = false;
         // Get the row and column of the first step in the run
-        int row = MapY.IntValue + KeypadDirectionYOffset[direction];
-        int col = MapX.IntValue + KeypadDirectionXOffset[direction];
+        int row = MapY.Value + KeypadDirectionYOffset[direction];
+        int col = MapX.Value + KeypadDirectionXOffset[direction];
         // Get the index of our run direction in the cycle
         int cycleIndex = _cycleEntryPoint[direction];
         // If there's a wall ahead-left of us, remember that
-        if (SeeWall(_directionCycle[cycleIndex + 1], MapY.IntValue, MapX.IntValue))
+        if (SeeWall(_directionCycle[cycleIndex + 1], MapY.Value, MapX.Value))
         {
             _findBreakLeft = true;
             wallAheadLeft = true;
@@ -2699,7 +2699,7 @@ internal class Game : ISaveGameState
             wallDoubleAheadLeft = true;
         }
         // If there's a wall ahead-right of us, remember that
-        if (SeeWall(_directionCycle[cycleIndex - 1], MapY.IntValue, MapX.IntValue))
+        if (SeeWall(_directionCycle[cycleIndex - 1], MapY.Value, MapX.Value))
         {
             _findBreakRight = true;
             wallAheadRight = true;
@@ -2767,8 +2767,8 @@ internal class Game : ISaveGameState
         {
             // Pick up the tile 0-2 rotations from the direction we previously moved
             newDirection = _directionCycle[_cycleEntryPoint[previousDirection] + i];
-            row = MapY.IntValue + KeypadDirectionYOffset[newDirection];
-            col = MapX.IntValue + KeypadDirectionXOffset[newDirection];
+            row = MapY.Value + KeypadDirectionYOffset[newDirection];
+            col = MapX.Value + KeypadDirectionXOffset[newDirection];
             tile = Grid[row][col];
             // If there's a monster there we must stop moving
             if (tile.Monster is not null)
@@ -2857,8 +2857,8 @@ internal class Game : ISaveGameState
             for (i = -searchWidth; i < 0; i++)
             {
                 newDirection = _directionCycle[_cycleEntryPoint[previousDirection] + i];
-                row = MapY.IntValue + KeypadDirectionYOffset[newDirection];
-                col = MapX.IntValue + KeypadDirectionXOffset[newDirection];
+                row = MapY.Value + KeypadDirectionYOffset[newDirection];
+                col = MapX.Value + KeypadDirectionXOffset[newDirection];
                 tile = Grid[row][col];
                 if (!tile.PlayerMemorized || !tile.FeatureType.IsWall)
                 {
@@ -2879,8 +2879,8 @@ internal class Game : ISaveGameState
             for (i = searchWidth; i > 0; i--)
             {
                 newDirection = _directionCycle[_cycleEntryPoint[previousDirection] + i];
-                row = MapY.IntValue + KeypadDirectionYOffset[newDirection];
-                col = MapX.IntValue + KeypadDirectionXOffset[newDirection];
+                row = MapY.Value + KeypadDirectionYOffset[newDirection];
+                col = MapX.Value + KeypadDirectionXOffset[newDirection];
                 tile = Grid[row][col];
                 if (!tile.PlayerMemorized || !tile.FeatureType.IsWall)
                 {
@@ -2915,8 +2915,8 @@ internal class Game : ISaveGameState
             // if we don't see a wall in one of our two options, take that one
             else
             {
-                row = MapY.IntValue + KeypadDirectionYOffset[option];
-                col = MapX.IntValue + KeypadDirectionXOffset[option];
+                row = MapY.Value + KeypadDirectionYOffset[option];
+                col = MapX.Value + KeypadDirectionXOffset[option];
                 if (!SeeWall(option, row, col) || !SeeWall(checkDir, row, col))
                 {
                     if (SeeNothing(option, row, col) && SeeNothing(option2, row, col))
@@ -2937,7 +2937,7 @@ internal class Game : ISaveGameState
             }
         }
         // No options, so just return whether or not we can move forward
-        return SeeWall(CurrentRunDirection, MapY.IntValue, MapX.IntValue);
+        return SeeWall(CurrentRunDirection, MapY.Value, MapX.Value);
     }
 
     /// <summary>
@@ -3303,10 +3303,10 @@ internal class Game : ISaveGameState
         InfraVisionRange = AttributeSet.GetInt(nameof(InfraVisionAttribute)) + (InfravisionTimer.Value > 0 ? 1 : 0);
         SkillSavingThrow = AttributeSet.GetInt(nameof(SavingThrowAttribute)) +
             (HasAntiMagic && SkillSavingThrow < 95 ? 95 : 0) +
-            AttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)) * ExperienceLevel.IntValue +
+            AttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)) * ExperienceLevel.Value +
             SingletonRepository.Get<Ability>(nameof(WisdomAbility)).WisSavingThrowBonus;
         UseDevice = AttributeSet.GetInt(nameof(UseDeviceAttribute)) +
-            (AttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)) * ExperienceLevel.IntValue) / 10 +
+            (AttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)) * ExperienceLevel.Value) / 10 +
             SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)).IntUseDeviceBonus;
         SkillSearching = AttributeSet.GetInt(nameof(SearchAttribute));
         SkillStealth = AttributeSet.GetInt(nameof(StealthAttribute));
@@ -3330,11 +3330,11 @@ internal class Game : ISaveGameState
             (IsSearching ? -10 : 0);
         Speed = 110 + SpeedHidden +
             AttributeSet.GetInt(nameof(SpeedAttribute)) +
-            (Food.IntValue >= Constants.PyFoodMax ? -10 : 0) +
+            (Food.Value >= Constants.PyFoodMax ? -10 : 0) +
             (weightCarried > carryingWeightLimit / 2 ? -(weightCarried - (carryingWeightLimit / 2)) / (carryingWeightLimit / 10) : 0) +
             (HasteTimer.Value > 0 ? 10 : 0) +
             (SlowTimer.Value > 0 ? -10 : 0) +
-            (!ArmorIsHeavy() ? ExperienceLevel.IntValue / 10 : 0);
+            (!ArmorIsHeavy() ? ExperienceLevel.Value / 10 : 0);
 
         int newVisibleOnlySpeed = Speed - SpeedHidden;
         if (newVisibleOnlySpeed != oldVisibleOnlySpeed)
@@ -3543,7 +3543,7 @@ internal class Game : ISaveGameState
                         RangedWeaponBonus[] matchingBonuses = table.Where(_rangedWeaponBonus =>
                             (_rangedWeaponBonus.CharacterClassBindingKey is null || _rangedWeaponBonus.CharacterClassBindingKey == CharacterClass.GetKey) &&
                             (_rangedWeaponBonus.ItemClassBindingKey is null || _rangedWeaponBonus.ItemClassBindingKey == oPtr.ItemClass.GetKey) &&
-                            (_rangedWeaponBonus.ExperienceLevel is null || _rangedWeaponBonus.ExperienceLevel.Value <= ExperienceLevel.IntValue)).ToArray();
+                            (_rangedWeaponBonus.ExperienceLevel is null || _rangedWeaponBonus.ExperienceLevel.Value <= ExperienceLevel.Value)).ToArray();
 
                         foreach (RangedWeaponBonus rangedWeaponBonus in matchingBonuses)
                         {
@@ -3574,7 +3574,7 @@ internal class Game : ISaveGameState
                 }
                 if (oPtr != null && !hasHeavyWeapon)
                 {
-                    int num = CharacterClass.MaximumMeleeAttacksPerRound(ExperienceLevel.IntValue);
+                    int num = CharacterClass.MaximumMeleeAttacksPerRound(ExperienceLevel.Value);
                     int wgt = CharacterClass.MaximumWeight;
                     int mul = CharacterClass.AttackSpeedMultiplier;
                     int div = oPtr.EffectiveAttributeSet.Weight < wgt ? wgt : oPtr.EffectiveAttributeSet.Weight;
@@ -3608,31 +3608,31 @@ internal class Game : ISaveGameState
                 else if (IsUsingMartialArts())
                 {
                     MeleeAttacksPerRound = 0;
-                    if (ExperienceLevel.IntValue > 9)
+                    if (ExperienceLevel.Value > 9)
                     {
                         MeleeAttacksPerRound++;
                     }
-                    if (ExperienceLevel.IntValue > 19)
+                    if (ExperienceLevel.Value > 19)
                     {
                         MeleeAttacksPerRound++;
                     }
-                    if (ExperienceLevel.IntValue > 29)
+                    if (ExperienceLevel.Value > 29)
                     {
                         MeleeAttacksPerRound++;
                     }
-                    if (ExperienceLevel.IntValue > 34)
+                    if (ExperienceLevel.Value > 34)
                     {
                         MeleeAttacksPerRound++;
                     }
-                    if (ExperienceLevel.IntValue > 39)
+                    if (ExperienceLevel.Value > 39)
                     {
                         MeleeAttacksPerRound++;
                     }
-                    if (ExperienceLevel.IntValue > 44)
+                    if (ExperienceLevel.Value > 44)
                     {
                         MeleeAttacksPerRound++;
                     }
-                    if (ExperienceLevel.IntValue > 49)
+                    if (ExperienceLevel.Value > 49)
                     {
                         MeleeAttacksPerRound++;
                     }
@@ -3643,20 +3643,20 @@ internal class Game : ISaveGameState
                     MeleeAttacksPerRound += 1 + extraBlows;
                     if (!ArmorIsHeavy())
                     {
-                        attackBonus += ExperienceLevel.IntValue / 3;
-                        damageBonus += ExperienceLevel.IntValue / 3;
-                        displayedAttackBonus += ExperienceLevel.IntValue / 3;
-                        displayedDamageBonus += ExperienceLevel.IntValue / 3;
+                        attackBonus += ExperienceLevel.Value / 3;
+                        damageBonus += ExperienceLevel.Value / 3;
+                        displayedAttackBonus += ExperienceLevel.Value / 3;
+                        displayedDamageBonus += ExperienceLevel.Value / 3;
                     }
                 }
 
                 if (CharacterClass.AttackAndDamageBonusPerExperienceLevelDivisor is not null)
                 {
                     int divisor = CharacterClass.AttackAndDamageBonusPerExperienceLevelDivisor.Value;
-                    attackBonus += ExperienceLevel.IntValue / divisor;
-                    damageBonus += ExperienceLevel.IntValue / divisor;
-                    displayedAttackBonus += ExperienceLevel.IntValue / divisor;
-                    displayedDamageBonus += ExperienceLevel.IntValue / divisor;
+                    attackBonus += ExperienceLevel.Value / divisor;
+                    damageBonus += ExperienceLevel.Value / divisor;
+                    displayedAttackBonus += ExperienceLevel.Value / divisor;
+                    displayedDamageBonus += ExperienceLevel.Value / divisor;
                 }
 
                 if (CharacterClass.AttackAndDamageBonusForUnpriestlyWeapon is not null && !HasBlessedBlade && oPtr != null && (oPtr.ItemClass == SingletonRepository.Get<ItemClass>(nameof(SwordsItemClass)) || oPtr.ItemClass == SingletonRepository.Get<ItemClass>(nameof(PolearmsItemClass))))
@@ -3684,10 +3684,10 @@ internal class Game : ISaveGameState
         ComputedDisarmTraps += SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexDisarmBonus;
         ComputedDisarmTraps += SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)).IntDisarmBonus;
         Tunnel += SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrDiggingBonus;
-        ComputedDisarmTraps += (CharacterClass.DisarmBonusPerLevel * ExperienceLevel.IntValue) / 10;
-        SkillMelee += (CharacterClass.MeleeAttackBonusPerLevel * ExperienceLevel.IntValue) / 10;
-        SkillRanged += (CharacterClass.RangedAttackBonusPerLevel * ExperienceLevel.IntValue) / 10;
-        SkillThrowing += (CharacterClass.RangedAttackBonusPerLevel * ExperienceLevel.IntValue) / 10;
+        ComputedDisarmTraps += (CharacterClass.DisarmBonusPerLevel * ExperienceLevel.Value) / 10;
+        SkillMelee += (CharacterClass.MeleeAttackBonusPerLevel * ExperienceLevel.Value) / 10;
+        SkillRanged += (CharacterClass.RangedAttackBonusPerLevel * ExperienceLevel.Value) / 10;
+        SkillThrowing += (CharacterClass.RangedAttackBonusPerLevel * ExperienceLevel.Value) / 10;
         if (Tunnel < 1)
         {
             Tunnel = 1;
@@ -4040,7 +4040,7 @@ internal class Game : ISaveGameState
             rPtr.Knowledge.RPkills = 0;
         }
         SingletonRepository.Get<MonsterRace>(SingletonRepository.Count<MonsterRace>() - 1).MaxNum = 0;
-        Food.IntValue = Constants.PyFoodFull - 1;
+        Food.SetValue(Constants.PyFoodFull - 1);
         IsWizard.BoolValue = false;
         IsWinner.BoolValue = false;
 
@@ -4048,7 +4048,7 @@ internal class Game : ISaveGameState
         TownWithHouse = null;
 
         Generation = 1;
-        ExperienceLevel.IntValue = 1;
+        ExperienceLevel.SetValue(1);
 
         if (ExPlayer == null)
         {
@@ -4187,14 +4187,14 @@ internal class Game : ISaveGameState
                 case 8:
                 case 9:
                 case 18:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, null, true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, null, true, false);
                     break;
 
                 case 10:
                 case 11:
                 case 12:
                     MsgPrint("You feel your life draining away...");
-                    LoseExperience(ExperiencePoints.IntValue / 16);
+                    LoseExperience(ExperiencePoints.Value / 16);
                     break;
 
                 case 13:
@@ -4253,7 +4253,7 @@ internal class Game : ISaveGameState
         }
         foreach (ChestTrap trap in chestItem.ContainerTraps)
         {
-            (IsNoticedEnum isNoticed, DestroysContentsEnum destroysContents) = trap.ActivationGridTileScript.Apply(MapX.IntValue, MapY.IntValue);
+            (IsNoticedEnum isNoticed, DestroysContentsEnum destroysContents) = trap.ActivationGridTileScript.Apply(MapX.Value, MapY.Value);
             if (destroysContents == DestroysContentsEnum.True)
             {
                 MsgPrint("Everything inside the chest is destroyed!");
@@ -4424,7 +4424,7 @@ internal class Game : ISaveGameState
     /// <returns></returns>
     public bool SelectItem(out Item? itemIndex, string prompt, bool canChooseFromEquipment, bool canChooseFromInventory, bool canChooseFromFloor, IItemFilter? itemFilter)
     {
-        GridTile tile = Grid[MapY.IntValue][MapX.IntValue];
+        GridTile tile = Grid[MapY.Value][MapX.Value];
         bool allowFloor = false;
         MsgPrint(string.Empty);
         bool done = false;
@@ -4688,9 +4688,9 @@ internal class Game : ISaveGameState
     /// <param name="count">The number of items what were destroyed.</param>
     public void GainExperienceFromSpellBookDestroy(Item item, int count)
     {
-        if (ExperiencePoints.IntValue < Constants.PyMaxExp)
+        if (ExperiencePoints.Value < Constants.PyMaxExp)
         {
-            int testerExp = MaxExperienceGained.IntValue / 20;
+            int testerExp = MaxExperienceGained.Value / 20;
             if (testerExp > 10000)
             {
                 testerExp = 10000;
@@ -4713,7 +4713,7 @@ internal class Game : ISaveGameState
     {
         foreach (Store store in CurTown.Stores)
         {
-            if (MapX.IntValue == store.X && MapY.IntValue == store.Y)
+            if (MapX.Value == store.X && MapY.Value == store.Y)
             {
                 return store;
             }
@@ -5230,9 +5230,9 @@ internal class Game : ISaveGameState
         ShimmerMonsters = true;
         RepairMonsters = true;
         Disturb(true);
-        if (MaxLevelGained < ExperienceLevel.IntValue)
+        if (MaxLevelGained < ExperienceLevel.Value)
         {
-            MaxLevelGained = ExperienceLevel.IntValue;
+            MaxLevelGained = ExperienceLevel.Value;
         }
         if (CurDungeon.RecallLevel < CurrentDepth)
         {
@@ -5256,10 +5256,10 @@ internal class Game : ISaveGameState
         }
         if (CreateUpStair || CreateDownStair)
         {
-            if (CaveValidBold(MapY.IntValue, MapX.IntValue))
+            if (CaveValidBold(MapY.Value, MapX.Value))
             {
-                DeleteObject(MapY.IntValue, MapX.IntValue);
-                CaveSetFeat(MapY.IntValue, MapX.IntValue, CreateDownStair ? DownStaircaseTile : UpStaircaseTile);
+                DeleteObject(MapY.Value, MapX.Value);
+                CaveSetFeat(MapY.Value, MapX.Value, CreateDownStair ? DownStaircaseTile : UpStaircaseTile);
             }
             CreateDownStair = false;
             CreateUpStair = false;
@@ -5350,7 +5350,7 @@ internal class Game : ISaveGameState
             NoticeStuff();
             UpdateStuff();
             RedrawStuff();
-            ConsoleView.MoveCursorTo(MapY.IntValue, MapX.IntValue);
+            ConsoleView.MoveCursorTo(MapY.Value, MapX.Value);
             if (IsDead || NewLevelFlag)
             {
                 break;
@@ -5361,7 +5361,7 @@ internal class Game : ISaveGameState
             NoticeStuff();
             UpdateStuff();
             RedrawStuff();
-            ConsoleView.MoveCursorTo(MapY.IntValue, MapX.IntValue);
+            ConsoleView.MoveCursorTo(MapY.Value, MapX.Value);
             if (IsDead || NewLevelFlag)
             {
                 break;
@@ -5370,7 +5370,7 @@ internal class Game : ISaveGameState
             NoticeStuff();
             UpdateStuff();
             RedrawStuff();
-            ConsoleView.MoveCursorTo(MapY.IntValue, MapX.IntValue);
+            ConsoleView.MoveCursorTo(MapY.Value, MapX.Value);
             if (IsDead || NewLevelFlag)
             {
                 break;
@@ -5517,14 +5517,14 @@ internal class Game : ISaveGameState
         {
             if (Resting == -1)
             {
-                if (Health.IntValue == MaxHealth.IntValue && Mana.IntValue >= MaxMana.IntValue)
+                if (Health.Value == MaxHealth.Value && Mana.Value >= MaxMana.Value)
                 {
                     Disturb(false);
                 }
             }
             else if (Resting == -2)
             {
-                if (Health.IntValue == MaxHealth.IntValue && Mana.IntValue == MaxMana.IntValue && BlindnessTimer.Value == 0 &&
+                if (Health.Value == MaxHealth.Value && Mana.Value == MaxMana.Value && BlindnessTimer.Value == 0 &&
                     ConfusionTimer.Value == 0 && PoisonTimer.Value == 0 && FearTimer.Value == 0 && StunTimer.Value == 0 &&
                     BleedingTimer.Value == 0 && SlowTimer.Value == 0 && ParalysisTimer.Value == 0 && HallucinationsTimer.Value == 0 &&
                     WordOfRecallDelay == 0)
@@ -5547,7 +5547,7 @@ internal class Game : ISaveGameState
             NoticeStuff();
             UpdateStuff();
             RedrawStuff();
-            ConsoleView.MoveCursorTo(MapY.IntValue, MapX.IntValue);
+            ConsoleView.MoveCursorTo(MapY.Value, MapX.Value);
             UpdateScreen();
             const int item = InventorySlotEnum.PackCount;
             Item? oPtr = GetInventoryItem(item);
@@ -5557,7 +5557,7 @@ internal class Game : ISaveGameState
                 MsgPrint("Your pack overflows!");
                 string oName = oPtr.GetFullDescription(true);
                 MsgPrint($"You drop {oName} ({item.IndexToLabel()}).");
-                DropNear(oPtr, null, MapY.IntValue, MapX.IntValue);
+                DropNear(oPtr, null, MapY.Value, MapX.Value);
                 oPtr.ModifyStackCount(-255);
                 InvenItemDescribe(item);
                 InvenItemOptimize(item);
@@ -5593,7 +5593,7 @@ internal class Game : ISaveGameState
             }
             else
             {
-                ConsoleView.MoveCursorTo(MapY.IntValue, MapX.IntValue);
+                ConsoleView.MoveCursorTo(MapY.Value, MapX.Value);
                 GameRestored = false;
                 RequestCommand(true);
                 if (Shutdown)
@@ -5663,18 +5663,18 @@ internal class Game : ISaveGameState
         if (IsBirthday)
         {
             MsgPrint("Happy Birthday!");
-            Acquirement(MapY.IntValue, MapX.IntValue, DieRoll(2) + 1, true);
+            Acquirement(MapY.Value, MapX.Value, DieRoll(2) + 1, true);
             Age++;
         }
         if (IsNewYear)
         {
             MsgPrint("Happy New Year!");
-            Acquirement(MapY.IntValue, MapX.IntValue, DieRoll(2) + 1, true);
+            Acquirement(MapY.Value, MapX.Value, DieRoll(2) + 1, true);
         }
         if (IsHalloween)
         {
             MsgPrint("All Hallows Eve and the ghouls come out to play...");
-            SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(UndeadMonsterRaceFilter)), true, false);
+            SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(UndeadMonsterRaceFilter)), true, false);
         }
         if (CurrentDepth <= 0)
         {
@@ -5767,10 +5767,10 @@ internal class Game : ISaveGameState
             caveNoRegen = true;
         }
 
-        if (!GridPassable(MapY.IntValue, MapX.IntValue))
+        if (!GridPassable(MapY.Value, MapX.Value))
         {
             caveNoRegen = true;
-            if (InvulnerabilityTimer.Value == 0 && EtherealnessTimer.Value == 0 && (Health.IntValue > ExperienceLevel.IntValue / 5 || Race.IsEthereal))
+            if (InvulnerabilityTimer.Value == 0 && EtherealnessTimer.Value == 0 && (Health.Value > ExperienceLevel.Value / 5 || Race.IsEthereal))
             {
                 string damDesc;
                 if (Race.IsEthereal)
@@ -5783,7 +5783,7 @@ internal class Game : ISaveGameState
                     MsgPrint("You are being crushed!");
                     damDesc = "solid rock";
                 }
-                TakeHit(1 + (ExperienceLevel.IntValue / 5), damDesc);
+                TakeHit(1 + (ExperienceLevel.Value / 5), damDesc);
             }
         }
         if (BleedingTimer.Value != 0 && InvulnerabilityTimer.Value == 0)
@@ -5803,7 +5803,7 @@ internal class Game : ISaveGameState
             }
             TakeHit(damage, "a fatal wound");
         }
-        if (Food.IntValue < Constants.PyFoodMax)
+        if (Food.Value < Constants.PyFoodMax)
         {
             if (IsTurnHundred)
             {
@@ -5820,29 +5820,29 @@ internal class Game : ISaveGameState
                 {
                     additionalEnergy = 1;
                 }
-                SetFood(Food.IntValue - additionalEnergy);
+                SetFood(Food.Value - additionalEnergy);
             }
         }
         else
         {
-            SetFood(Food.IntValue - 100);
+            SetFood(Food.Value - 100);
         }
-        if (Food.IntValue < Constants.PyFoodStarve)
+        if (Food.Value < Constants.PyFoodStarve)
         {
-            int i = (Constants.PyFoodStarve - Food.IntValue) / 10;
+            int i = (Constants.PyFoodStarve - Food.Value) / 10;
             if (InvulnerabilityTimer.Value == 0)
             {
                 TakeHit(i, "starvation");
             }
         }
         int regenAmount = Constants.PyRegenNormal;
-        if (Food.IntValue < Constants.PyFoodWeak)
+        if (Food.Value < Constants.PyFoodWeak)
         {
-            if (Food.IntValue < Constants.PyFoodStarve)
+            if (Food.Value < Constants.PyFoodStarve)
             {
                 regenAmount = 0;
             }
-            else if (Food.IntValue < Constants.PyFoodFaint)
+            else if (Food.Value < Constants.PyFoodFaint)
             {
                 regenAmount = Constants.PyRegenFaint;
             }
@@ -5850,7 +5850,7 @@ internal class Game : ISaveGameState
             {
                 regenAmount = Constants.PyRegenWeak;
             }
-            if (Food.IntValue < Constants.PyFoodFaint)
+            if (Food.Value < Constants.PyFoodFaint)
             {
                 if (ParalysisTimer.Value == 0 && RandomLessThan(100) < 10)
                 {
@@ -5872,7 +5872,7 @@ internal class Game : ISaveGameState
         if (TotalFriends != 0)
         {
             int upkeepDivider = CharacterClass.FriendsUpkeepDivider;
-            if (TotalFriends > 1 + (ExperienceLevel.IntValue / upkeepDivider))
+            if (TotalFriends > 1 + (ExperienceLevel.Value / upkeepDivider))
             {
                 upkeepFactor = TotalFriendLevels;
                 if (upkeepFactor > 100)
@@ -5885,7 +5885,7 @@ internal class Game : ISaveGameState
                 }
             }
         }
-        if (Mana.IntValue < MaxMana.IntValue)
+        if (Mana.Value < MaxMana.Value)
         {
             if (upkeepFactor != 0)
             {
@@ -5909,7 +5909,7 @@ internal class Game : ISaveGameState
         {
             regenAmount = 0;
         }
-        if (Health.IntValue < MaxHealth.IntValue && !caveNoRegen)
+        if (Health.Value < MaxHealth.Value && !caveNoRegen)
         {
             RegenerateHealth(regenAmount);
         }
@@ -5927,10 +5927,10 @@ internal class Game : ISaveGameState
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateTorchRadiusFlaggedAction)).Set();
         if (HasExperienceDrain)
         {
-            if (RandomLessThan(100) < 10 && ExperiencePoints.IntValue > 0)
+            if (RandomLessThan(100) < 10 && ExperiencePoints.Value > 0)
             {
-                ExperiencePoints.IntValue--;
-                MaxExperienceGained.IntValue--;
+                ExperiencePoints.AddValue(-1);
+                MaxExperienceGained.AddValue(-1);
                 CheckExperience();
             }
         }
@@ -6111,70 +6111,70 @@ internal class Game : ISaveGameState
             {
                 case 1:
                 case 2:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(AntMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(AntMonsterRaceFilter)), true, false);
                     break;
 
                 case 3:
                 case 4:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(SpiderMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(SpiderMonsterRaceFilter)), true, false);
                     break;
 
                 case 5:
                 case 6:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(HoundMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(HoundMonsterRaceFilter)), true, false);
                     break;
 
                 case 7:
                 case 8:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(HydraMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(HydraMonsterRaceFilter)), true, false);
                     break;
 
                 case 9:
                 case 10:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(CthuloidMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(CthuloidMonsterRaceFilter)), true, false);
                     break;
 
                 case 11:
                 case 12:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(UndeadMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(UndeadMonsterRaceFilter)), true, false);
                     break;
 
                 case 13:
                 case 14:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(DragonMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(DragonMonsterRaceFilter)), true, false);
                     break;
 
                 case 15:
                 case 16:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(DemonMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(DemonMonsterRaceFilter)), true, false);
                     break;
 
                 case 17:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(GreatOldOneMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(GreatOldOneMonsterRaceFilter)), true, false);
                     break;
 
                 case 18:
                 case 19:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(UniqueMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(UniqueMonsterRaceFilter)), true, false);
                     break;
 
                 case 20:
                 case 21:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(HiUndeadMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(HiUndeadMonsterRaceFilter)), true, false);
                     break;
 
                 case 22:
                 case 23:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(HiDragonMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(HiDragonMonsterRaceFilter)), true, false);
                     break;
 
                 case 24:
                 case 25:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, 100, SingletonRepository.Get<MonsterRaceFilter>(nameof(ReaverMonsterRaceFilter)), true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, 100, SingletonRepository.Get<MonsterRaceFilter>(nameof(ReaverMonsterRaceFilter)), true, false);
                     break;
 
                 default:
-                    SummonSpecific(MapY.IntValue, MapX.IntValue, (Difficulty * 3 / 2) + 5, null, true, false);
+                    SummonSpecific(MapY.Value, MapX.Value, (Difficulty * 3 / 2) + 5, null, true, false);
                     break;
             }
         }
@@ -6328,7 +6328,7 @@ internal class Game : ISaveGameState
                 cPtr.InRoom = false;
                 cPtr.PlayerMemorized = false;
                 cPtr.SelfLit = false;
-                if (x == MapX.IntValue && y == MapY.IntValue)
+                if (x == MapX.Value && y == MapY.Value)
                 {
                     flag = true;
                     continue;
@@ -6613,7 +6613,7 @@ internal class Game : ISaveGameState
                     continue;
                 }
                 map[16 + yy - cy][16 + xx - cx] = true;
-                if (yy == MapY.IntValue && xx == MapX.IntValue)
+                if (yy == MapY.Value && xx == MapX.Value)
                 {
                     hurt = true;
                 }
@@ -6623,8 +6623,8 @@ internal class Game : ISaveGameState
         {
             for (i = 0; i < 8; i++)
             {
-                y = MapY.IntValue + KeypadDirectionYOffset[i];
-                x = MapX.IntValue + KeypadDirectionXOffset[i];
+                y = MapY.Value + KeypadDirectionYOffset[i];
+                x = MapX.Value + KeypadDirectionXOffset[i];
                 if (!GridPassableNoCreature(y, x))
                 {
                     continue;
@@ -6689,15 +6689,15 @@ internal class Game : ISaveGameState
                             break;
                         }
                 }
-                int oy = MapY.IntValue;
-                int ox = MapX.IntValue;
-                MapY.IntValue = sy;
-                MapX.IntValue = sx;
+                int oy = MapY.Value;
+                int ox = MapX.Value;
+                MapY.SetValue(sy);
+                MapX.SetValue(sx);
                 ConsoleView.RefreshMapLocation(oy, ox);
-                ConsoleView.RefreshMapLocation(MapY.IntValue, MapX.IntValue);
+                ConsoleView.RefreshMapLocation(MapY.Value, MapX.Value);
                 RecenterScreenAroundPlayer();
             }
-            map[16 + MapY.IntValue - cy][16 + MapX.IntValue - cx] = false;
+            map[16 + MapY.Value - cy][16 + MapX.Value - cx] = false;
             if (damage != 0)
             {
                 TakeHit(damage, "an earthquake");
@@ -6784,7 +6784,7 @@ internal class Game : ISaveGameState
                     continue;
                 }
                 cPtr = Grid[yy][xx];
-                if (yy == MapY.IntValue && xx == MapX.IntValue)
+                if (yy == MapY.Value && xx == MapX.Value)
                 {
                     continue;
                 }
@@ -7044,8 +7044,8 @@ internal class Game : ISaveGameState
             MsgPrint("You are surrounded by a white light.");
         }
         Projectile projectile = SingletonRepository.Get<Projectile>(nameof(LightWeakProjectile));
-        projectile.Fire(null, rad, MapY.IntValue, MapX.IntValue, dam, grid: true, kill: true, jump: false, beam: false, thru: false, hide: false, item: false, stop: false);
-        LightRoom(MapY.IntValue, MapX.IntValue);
+        projectile.Fire(null, rad, MapY.Value, MapX.Value, dam, grid: true, kill: true, jump: false, beam: false, thru: false, hide: false, item: false, stop: false);
+        LightRoom(MapY.Value, MapX.Value);
         return true;
     }
 
@@ -7242,7 +7242,7 @@ internal class Game : ISaveGameState
         int maxReaver = (Difficulty / 50) + DieRoll(6);
         for (int i = 0; i < maxReaver; i++)
         {
-            SummonSpecific(MapY.IntValue, MapX.IntValue, 100, SingletonRepository.Get<MonsterRaceFilter>(nameof(ReaverMonsterRaceFilter)), true, false);
+            SummonSpecific(MapY.Value, MapX.Value, 100, SingletonRepository.Get<MonsterRaceFilter>(nameof(ReaverMonsterRaceFilter)), true, false);
         }
     }
 
@@ -7276,12 +7276,12 @@ internal class Game : ISaveGameState
             }
         }
         PlaySound(SoundEffectEnum.Teleport);
-        int oy = MapY.IntValue;
-        int ox = MapX.IntValue;
-        MapY.IntValue = y;
-        MapX.IntValue = x;
+        int oy = MapY.Value;
+        int ox = MapX.Value;
+        MapY.SetValue(y);
+        MapX.SetValue(x);
         ConsoleView.RefreshMapLocation(oy, ox);
-        ConsoleView.RefreshMapLocation(MapY.IntValue, MapX.IntValue);
+        ConsoleView.RefreshMapLocation(MapY.Value, MapX.Value);
         RecenterScreenAroundPlayer();
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateScentFlaggedAction)).Set();
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateLightFlaggedAction)).Set();
@@ -7293,8 +7293,8 @@ internal class Game : ISaveGameState
     public void TeleportSwap(int dir)
     {
         int tx, ty;
-        tx = MapX.IntValue + KeypadDirectionXOffset[dir];
-        ty = MapY.IntValue + KeypadDirectionYOffset[dir];
+        tx = MapX.Value + KeypadDirectionXOffset[dir];
+        ty = MapY.Value + KeypadDirectionYOffset[dir];
 
         if (dir == 5 && TargetWho != null)
         {
@@ -7322,17 +7322,17 @@ internal class Game : ISaveGameState
             else
             {
                 PlaySound(SoundEffectEnum.Teleport);
-                Grid[MapY.IntValue][MapX.IntValue].Monster = mPtr;
+                Grid[MapY.Value][MapX.Value].Monster = mPtr;
                 cPtr.Monster = null;
-                mPtr.MapY = MapY.IntValue;
-                mPtr.MapX = MapX.IntValue;
-                MapX.IntValue = tx;
-                MapY.IntValue = ty;
+                mPtr.MapY = MapY.Value;
+                mPtr.MapX = MapX.Value;
+                MapX.SetValue(tx);
+                MapY.SetValue(ty);
                 tx = mPtr.MapX;
                 ty = mPtr.MapY;
                 UpdateMonsterVisibility(Grid[ty][tx].Monster, true);
                 ConsoleView.RefreshMapLocation(ty, tx);
-                ConsoleView.RefreshMapLocation(MapY.IntValue, MapX.IntValue);
+                ConsoleView.RefreshMapLocation(MapY.Value, MapX.Value);
                 RecenterScreenAroundPlayer();
                 SingletonRepository.Get<FlaggedAction>(nameof(UpdateScentFlaggedAction)).Set();
                 SingletonRepository.Get<FlaggedAction>(nameof(UpdateLightFlaggedAction)).Set();
@@ -7350,8 +7350,8 @@ internal class Game : ISaveGameState
             MsgPrint("Darkness surrounds you.");
         }
         Projectile projectile = SingletonRepository.Get<Projectile>(nameof(DarknessWeakProjectile));
-        projectile.Fire(null, rad, MapY.IntValue, MapX.IntValue, dam, grid: true, kill: true, jump: false, beam: false, thru: false, hide: false, item: false, stop: false);
-        UnlightRoom(MapY.IntValue, MapX.IntValue);
+        projectile.Fire(null, rad, MapY.Value, MapX.Value, dam, grid: true, kill: true, jump: false, beam: false, thru: false, hide: false, item: false, stop: false);
+        UnlightRoom(MapY.Value, MapX.Value);
         return true;
     }
 
@@ -7381,7 +7381,7 @@ internal class Game : ISaveGameState
     public void WallBreaker()
     {
         int dir;
-        if (DieRoll(80 + ExperienceLevel.IntValue) < 70)
+        if (DieRoll(80 + ExperienceLevel.Value) < 70)
         {
             do
             {
@@ -7391,7 +7391,7 @@ internal class Game : ISaveGameState
         }
         else if (DieRoll(100) > 30)
         {
-            Earthquake(MapY.IntValue, MapX.IntValue, 1);
+            Earthquake(MapY.Value, MapX.Value, 1);
         }
         else
         {
@@ -7697,7 +7697,7 @@ internal class Game : ISaveGameState
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateViewFlaggedAction)).Set();
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateDistancesFlaggedAction)).Set();
         }
-        else if (RandomLessThan(100) < SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexTheftAvoidance + ExperienceLevel.IntValue)
+        else if (RandomLessThan(100) < SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexTheftAvoidance + ExperienceLevel.Value)
         {
             MsgPrint("The door holds firm.");
             more = true;
@@ -7721,9 +7721,9 @@ internal class Game : ISaveGameState
     public bool CheckIfRacialPowerWorks(int minLevel, int cost, Ability useStat, int difficulty)
     {
         // If we don't have enough mana we'll use health instead
-        bool useHealth = Mana.IntValue < cost;
+        bool useHealth = Mana.Value < cost;
         // Can't use it if we're too low level
-        if (ExperienceLevel.IntValue < minLevel)
+        if (ExperienceLevel.Value < minLevel)
         {
             MsgPrint($"You need to attain level {minLevel} to use this power.");
             EnergyUse = 0;
@@ -7737,7 +7737,7 @@ internal class Game : ISaveGameState
             return false;
         }
         // If we're about to kill ourselves, give us chance to back out
-        if (useHealth && Health.IntValue < cost)
+        if (useHealth && Health.Value < cost)
         {
             if (!GetCheck("Really use the power in your weakened state? "))
             {
@@ -7751,9 +7751,9 @@ internal class Game : ISaveGameState
             difficulty += StunTimer.Value;
         }
         // Easier to use powers if you're higher level than you need to be
-        else if (ExperienceLevel.IntValue > minLevel)
+        else if (ExperienceLevel.Value > minLevel)
         {
-            int levAdj = (ExperienceLevel.IntValue - minLevel) / 3;
+            int levAdj = (ExperienceLevel.Value - minLevel) / 3;
             if (levAdj > 10)
             {
                 levAdj = 10;
@@ -7774,7 +7774,7 @@ internal class Game : ISaveGameState
         }
         else
         {
-            Mana.IntValue -= (cost / 2) + DieRoll(cost / 2);
+            Mana.AddValue(-((cost / 2) + DieRoll(cost / 2)));
         }
 
         // Check to see if we were successful
@@ -7824,8 +7824,8 @@ internal class Game : ISaveGameState
         mapCoordinate = null;
         for (int orderedDirection = 0; orderedDirection < 9; orderedDirection++)
         {
-            int yy = MapY.IntValue + OrderedDirectionYOffset[orderedDirection];
-            int xx = MapX.IntValue + OrderedDirectionXOffset[orderedDirection];
+            int yy = MapY.Value + OrderedDirectionYOffset[orderedDirection];
+            int xx = MapX.Value + OrderedDirectionXOffset[orderedDirection];
             // Get the index of first item in the tile that is a chest
             Item? chestItem = ChestCheck(yy, xx);
             if (chestItem == null)
@@ -7862,8 +7862,8 @@ internal class Game : ISaveGameState
         mapCoordinate = null;
         for (int orderedDirection = 0; orderedDirection < 9; orderedDirection++)
         {
-            int yy = MapY.IntValue + OrderedDirectionYOffset[orderedDirection];
-            int xx = MapX.IntValue + OrderedDirectionXOffset[orderedDirection];
+            int yy = MapY.Value + OrderedDirectionYOffset[orderedDirection];
+            int xx = MapX.Value + OrderedDirectionXOffset[orderedDirection];
             // We need to be aware of the door
             if (!Grid[yy][xx].PlayerMemorized)
             {
@@ -7900,8 +7900,8 @@ internal class Game : ISaveGameState
         mapCoordinate = null;
         for (int orderedDirection = 0; orderedDirection < 9; orderedDirection++)
         {
-            int yy = MapY.IntValue + OrderedDirectionYOffset[orderedDirection];
-            int xx = MapX.IntValue + OrderedDirectionXOffset[orderedDirection];
+            int yy = MapY.Value + OrderedDirectionYOffset[orderedDirection];
+            int xx = MapX.Value + OrderedDirectionXOffset[orderedDirection];
             // We need to be aware of the trap
             if (!Grid[yy][xx].PlayerMemorized)
             {
@@ -8149,16 +8149,16 @@ internal class Game : ISaveGameState
         }
 
         // Spend the mana if we can
-        if (manaNeeded <= Mana.IntValue)
+        if (manaNeeded <= Mana.Value)
         {
             MsgPrint("You channel mana to power the effect.");
-            Mana.IntValue -= manaNeeded;
+            Mana.AddValue(-manaNeeded);
             return true;
         }
 
         // Use some mana in the attempt, even if we failed
         MsgPrint("You mana is insufficient to power the effect.");
-        Mana.IntValue -= RandomLessThan(Mana.IntValue / 2);
+        Mana.AddValue(-RandomLessThan(Mana.Value / 2));
         return false;
     }
 
@@ -8196,8 +8196,8 @@ internal class Game : ISaveGameState
     /// <param name="dontPickup"> Whether or not to skip picking up any objects we step on </param>
     public void MovePlayer(int direction, bool dontPickup)
     {
-        int newY = MapY.IntValue + KeypadDirectionYOffset[direction];
-        int newX = MapX.IntValue + KeypadDirectionXOffset[direction];
+        int newY = MapY.Value + KeypadDirectionYOffset[direction];
+        int newX = MapX.Value + KeypadDirectionXOffset[direction];
         MovePlayer(newY, newX, dontPickup);
     }
 
@@ -8232,14 +8232,14 @@ internal class Game : ISaveGameState
                     TrackMonsterHealth(monster);
                 }
                 // If we can't see it then let us push past it and tell us what happened
-                else if (GridPassable(MapY.IntValue, MapX.IntValue) || monster.Race.PassWall)
+                else if (GridPassable(MapY.Value, MapX.Value) || monster.Race.PassWall)
                 {
                     MsgPrint($"You push past {monsterName}.");
-                    monster.MapY = MapY.IntValue;
-                    monster.MapX = MapX.IntValue;
-                    Grid[MapY.IntValue][MapX.IntValue].Monster = tile.Monster;
+                    monster.MapY = MapY.Value;
+                    monster.MapX = MapX.Value;
+                    Grid[MapY.Value][MapX.Value].Monster = tile.Monster;
                     tile.Monster = null;
-                    UpdateMonsterVisibility(Grid[MapY.IntValue][MapX.IntValue].Monster, true);
+                    UpdateMonsterVisibility(Grid[MapY.Value][MapX.Value].Monster, true);
                 }
                 // If we couldn't push past it, tell us it was in the way
                 else
@@ -8304,22 +8304,22 @@ internal class Game : ISaveGameState
                     }
                     if (newY == 0)
                     {
-                        MapY.IntValue = CurHgt - 2;
+                        MapY.SetValue(CurHgt - 2);
                         WildernessY--;
                     }
                     if (newY == CurHgt - 1)
                     {
-                        MapY.IntValue = 1;
+                        MapY.SetValue(1);
                         WildernessY++;
                     }
                     if (newX == 0)
                     {
-                        MapX.IntValue = CurWid - 2;
+                        MapX.SetValue(CurWid - 2);
                         WildernessX--;
                     }
                     if (newX == CurWid - 1)
                     {
-                        MapX.IntValue = 1;
+                        MapX.SetValue(1);
                         WildernessX++;
                     }
                     if (Wilderness[WildernessY][WildernessX].Town != null)
@@ -8388,22 +8388,22 @@ internal class Game : ISaveGameState
                     }
                     if (newY == 0)
                     {
-                        MapY.IntValue = CurHgt - 2;
+                        MapY.SetValue(CurHgt - 2);
                         WildernessY--;
                     }
                     if (newY == CurHgt - 1)
                     {
-                        MapY.IntValue = 1;
+                        MapY.SetValue(1);
                         WildernessY++;
                     }
                     if (newX == 0)
                     {
-                        MapX.IntValue = CurWid - 2;
+                        MapX.SetValue(CurWid - 2);
                         WildernessX--;
                     }
                     if (newX == CurWid - 1)
                     {
-                        MapX.IntValue = 1;
+                        MapX.SetValue(1);
                         WildernessX++;
                     }
                     if (Wilderness[WildernessY][WildernessX].Town != null)
@@ -8440,7 +8440,7 @@ internal class Game : ISaveGameState
             return;
         }
         // Assuming we didn't bump into anything, maybe we can actually move
-        bool oldTrapsDetected = Grid[MapY.IntValue][MapX.IntValue].TrapsDetected;
+        bool oldTrapsDetected = Grid[MapY.Value][MapX.Value].TrapsDetected;
         bool newTrapsDetected = Grid[newY][newX].TrapsDetected;
         // If we're moving into or out of an area where we've detected traps, remember to redraw
         // the notification
@@ -8458,12 +8458,12 @@ internal class Game : ISaveGameState
             return;
         }
         // We've run out of things that could prevent us moving, so do the move
-        int oldY = MapY.IntValue;
-        int oldX = MapX.IntValue;
-        MapY.IntValue = newY;
-        MapX.IntValue = newX;
+        int oldY = MapY.Value;
+        int oldX = MapX.Value;
+        MapY.SetValue(newY);
+        MapX.SetValue(newX);
         // Redraw our old and new locations
-        ConsoleView.RefreshMapLocation(MapY.IntValue, MapX.IntValue);
+        ConsoleView.RefreshMapLocation(MapY.Value, MapX.Value);
         ConsoleView.RefreshMapLocation(oldY, oldX);
         // Recenter the screen if we have to
         RecenterScreenAroundPlayer();
@@ -8495,7 +8495,7 @@ internal class Game : ISaveGameState
         {
             Disturb(false);
             MsgPrint("You found a trap!");
-            PickTrap(MapY.IntValue, MapX.IntValue);
+            PickTrap(MapY.Value, MapX.Value);
             StepOnTrap();
         }
         // If it's a trap we couldn't (or didn't) disarm, then activate it
@@ -8514,7 +8514,7 @@ internal class Game : ISaveGameState
     /// </param>
     public void StepOnGrid(bool pickup)
     {
-        GridTile tile = Grid[MapY.IntValue][MapX.IntValue];
+        GridTile tile = Grid[MapY.Value][MapX.Value];
         foreach (Item item in tile.Items.ToArray()) // We need a ToArray to prevent the collection from being modified error
         {
             string itemName = item.GetFullDescription(true);
@@ -8524,7 +8524,7 @@ internal class Game : ISaveGameState
             if (item.GoldPieces > 0)
             {
                 MsgPrint($"You collect {item.GoldPieces} gold pieces worth of {itemName}.");
-                Gold.IntValue += item.GoldPieces;
+                Gold.AddValue(item.GoldPieces);
                 DeleteObject(item);
             }
             else
@@ -8750,14 +8750,14 @@ internal class Game : ISaveGameState
                         resistStun += 88;
                     }
                     // Have a number of attempts to choose a martial arts attack
-                    for (times = 0; times < (ExperienceLevel.IntValue < 7 ? 1 : ExperienceLevel.IntValue / 7); times++)
+                    for (times = 0; times < (ExperienceLevel.Value < 7 ? 1 : ExperienceLevel.Value / 7); times++)
                     {
                         // Choose an attack randomly, but reject it and re-choose if it's too
                         // high level or we fail a chance roll
                         do
                         {
                             martialArtsAttack = SingletonRepository.ToWeightedRandom<MartialArtsAttack>().ChooseOrDefault();
-                        } while (martialArtsAttack.MinLevel > ExperienceLevel.IntValue || DieRoll(ExperienceLevel.IntValue) < martialArtsAttack.Chance);
+                        } while (martialArtsAttack.MinLevel > ExperienceLevel.Value || DieRoll(ExperienceLevel.Value) < martialArtsAttack.Chance);
                         // We've chosen an attack, use it if it's better than the previous
                         // choice (unless we're stunned or confused in which case we're stuck
                         // with the weakest attack type
@@ -8782,7 +8782,7 @@ internal class Game : ISaveGameState
                     // Extra damage for backstabbing
                     if (backstab)
                     {
-                        totalDamage *= 3 + (ExperienceLevel.IntValue / 40);
+                        totalDamage *= 3 + (ExperienceLevel.Value / 40);
                     }
                     else if (stabFleeing)
                     {
@@ -8890,7 +8890,7 @@ internal class Game : ISaveGameState
                     else
                     {
                         MsgPrint($"{monsterName} appears confused.");
-                        monster.ConfusionLevel += 10 + (RandomLessThan(ExperienceLevel.IntValue) / 5);
+                        monster.ConfusionLevel += 10 + (RandomLessThan(ExperienceLevel.Value) / 5);
                     }
                 }
                 // A chaos blade might teleport the monster away
@@ -8950,7 +8950,7 @@ internal class Game : ISaveGameState
         }
         if (doQuake)
         {
-            Earthquake(MapY.IntValue, MapX.IntValue, 10);
+            Earthquake(MapY.Value, MapX.Value, 10);
         }
     }
 
@@ -8993,7 +8993,7 @@ internal class Game : ISaveGameState
     public int PlayerCriticalRanged(int weight, int plus, int damage)
     {
         // Chance of a critical is based on weight, level, and plusses
-        int i = weight + ((Bonuses.AttackBonus + plus) * 4) + (ExperienceLevel.IntValue * 2);
+        int i = weight + ((Bonuses.AttackBonus + plus) * 4) + (ExperienceLevel.Value * 2);
         if (DieRoll(5000) <= i)
         {
             int k = weight + DieRoll(500);
@@ -9028,7 +9028,7 @@ internal class Game : ISaveGameState
         if (direction != 0)
         {
             // Check if we can actually run in that direction
-            if (SeeWall(direction, MapY.IntValue, MapX.IntValue))
+            if (SeeWall(direction, MapY.Value, MapX.Value))
             {
                 MsgPrint("You cannot run in that direction.");
                 Disturb(false);
@@ -9175,10 +9175,10 @@ internal class Game : ISaveGameState
         int chance = SkillThrowing + (Bonuses.AttackBonus * Constants.BthPlusAdj);
         // Throwing something always uses a full turn, even if you can make multiple missile attacks
         EnergyUse = 100;
-        int y = MapY.IntValue;
-        int x = MapX.IntValue;
-        int targetX = MapX.IntValue + (99 * KeypadDirectionXOffset[dir]); // TODO: Fix the 99*
-        int targetY = MapY.IntValue + (99 * KeypadDirectionYOffset[dir]); // TODO: Fix the 99*
+        int y = MapY.Value;
+        int x = MapX.Value;
+        int targetX = MapX.Value + (99 * KeypadDirectionXOffset[dir]); // TODO: Fix the 99*
+        int targetY = MapY.Value + (99 * KeypadDirectionYOffset[dir]); // TODO: Fix the 99*
 
         if (dir == 5 && TargetWho != null)
         {
@@ -9191,8 +9191,8 @@ internal class Game : ISaveGameState
         }
 
         HandleStuff();
-        int newY = MapY.IntValue;
-        int newX = MapX.IntValue;
+        int newY = MapY.Value;
+        int newX = MapX.Value;
         bool hitBody = false;
         // Send the thrown object in the right direction one square at a time
         for (int curDis = 0; curDis <= throwDistance;)
@@ -9202,7 +9202,7 @@ internal class Game : ISaveGameState
             {
                 break;
             }
-            MoveOneStepTowards(out newY, out newX, y, x, MapY.IntValue, MapX.IntValue, targetY, targetX);
+            MoveOneStepTowards(out newY, out newX, y, x, MapY.Value, MapX.Value, targetY, targetX);
             // If we hit a wall or something stop moving
             if (!GridPassable(newY, newX))
             {
@@ -9358,7 +9358,7 @@ internal class Game : ISaveGameState
         int targetX;
         GridTile tile;
         // Can't summon something if we're already standing on something
-        if (Grid[MapY.IntValue][MapX.IntValue].Items.Count > 0)
+        if (Grid[MapY.Value][MapX.Value].Items.Count > 0)
         {
             MsgPrint("You can't fetch when you're already standing on something.");
             return;
@@ -9382,7 +9382,7 @@ internal class Game : ISaveGameState
             targetX = target.X;
             targetY = target.Y;
             // Check the range
-            if (Distance(MapY.IntValue, MapX.IntValue, targetY, targetX) > Constants.MaxRange)
+            if (Distance(MapY.Value, MapX.Value, targetY, targetX) > Constants.MaxRange)
             {
                 MsgPrint("You can't fetch something that far away!");
                 return;
@@ -9398,15 +9398,15 @@ internal class Game : ISaveGameState
         else
         {
             // We have a direction, so move along it until we find an item
-            targetY = MapY.IntValue;
-            targetX = MapX.IntValue;
+            targetY = MapY.Value;
+            targetX = MapX.Value;
             do
             {
                 targetY += KeypadDirectionYOffset[dir];
                 targetX += KeypadDirectionXOffset[dir];
                 tile = Grid[targetY][targetX];
                 // Stop if we hit max range or we're blocked by something
-                if (Distance(MapY.IntValue, MapX.IntValue, targetY, targetX) > Constants.MaxRange || !GridPassable(targetY, targetX))
+                if (Distance(MapY.Value, MapX.Value, targetY, targetX) > Constants.MaxRange || !GridPassable(targetY, targetX))
                 {
                     return;
                 }
@@ -9420,11 +9420,11 @@ internal class Game : ISaveGameState
             return;
         }
         // Remove the entire item stack from the tile and move it to the player's tile
-        Grid[MapY.IntValue][MapX.IntValue].Items.Add(item);
+        Grid[MapY.Value][MapX.Value].Items.Add(item);
         tile.Items.Remove(item);
-        item.Y = MapY.IntValue;
-        item.X = MapX.IntValue;
-        NoteSpot(MapY.IntValue, MapX.IntValue);
+        item.Y = MapY.Value;
+        item.X = MapX.Value;
+        NoteSpot(MapY.Value, MapX.Value);
         RefreshMap.SetChangedFlag(); // TODO: Needs to convert to dependencies in the MapWidget
     }
 
@@ -9683,7 +9683,7 @@ internal class Game : ISaveGameState
     /// <returns> The damage total modified for a critical hit </returns>
     public int PlayerCriticalMelee(int weight, int plus, int damage)
     {
-        int i = weight + ((Bonuses.AttackBonus + plus) * 5) + (ExperienceLevel.IntValue * 3);
+        int i = weight + ((Bonuses.AttackBonus + plus) * 5) + (ExperienceLevel.Value * 3);
         if (DieRoll(5000) <= i)
         {
             int k = weight + DieRoll(650);
@@ -9746,7 +9746,7 @@ internal class Game : ISaveGameState
     private void StepOnTrap()
     {
         Disturb(false);
-        GridTile tile = Grid[MapY.IntValue][MapX.IntValue];
+        GridTile tile = Grid[MapY.Value][MapX.Value];
         // Check the type of trap
         tile.FeatureType.StepOnScript.ExecuteScript();
     }
@@ -9883,7 +9883,7 @@ internal class Game : ISaveGameState
                 test = true;
             }
             // 3) We've left scent where the monster is so it can smell us
-            else if (Grid[MapY.IntValue][MapX.IntValue].ScentAge == Grid[monsterY][monsterX].ScentAge &&
+            else if (Grid[MapY.Value][MapX.Value].ScentAge == Grid[monsterY][monsterX].ScentAge &&
                      Grid[monsterY][monsterX].ScentStrength < Constants.MonsterFlowDepth &&
                      Grid[monsterY][monsterX].ScentStrength < race.NoticeRange)
             {
@@ -10597,10 +10597,10 @@ internal class Game : ISaveGameState
     {
         int i;
         MaxLevelGained = 1;
-        ExperienceLevel.IntValue = 1;
-        ExperienceMultiplier.IntValue = Race.ExperienceFactor + CharacterClass.ExperienceFactor;
+        ExperienceLevel.SetValue(1);
+        ExperienceMultiplier.SetValue(Race.ExperienceFactor + CharacterClass.ExperienceFactor);
         HitDie = Race.HitDieBonus + CharacterClass.HitDieBonus;
-        MaxHealth.IntValue = HitDie;
+        MaxHealth.SetValue(HitDie);
         PlayerHp[0] = HitDie;
         int lastroll = HitDie;
         for (i = 1; i < Constants.PyMaxLevel; i++)
@@ -10651,7 +10651,7 @@ internal class Game : ISaveGameState
         {
             gold = 100;
         }
-        Gold.IntValue = gold;
+        Gold.SetValue(gold);
     }
 
     public void MenuDisplay(int current, string[] menuItems)
@@ -11464,8 +11464,8 @@ internal class Game : ISaveGameState
 
     public bool TargetSet(int mode)
     {
-        int y = MapY.IntValue;
-        int x = MapX.IntValue;
+        int y = MapY.Value;
+        int x = MapX.Value;
         bool done = false;
         TargetWho = null;
         TargetSetPrepare(mode);
@@ -11565,8 +11565,8 @@ internal class Game : ISaveGameState
     {
         char ch = '\0';
         bool success = false;
-        x = MapX.IntValue;
-        y = MapY.IntValue;
+        x = MapX.Value;
+        y = MapY.Value;
         bool cv = Screen.CursorVisible;
         Screen.CursorVisible = true;
         MsgPrint("Select a point and press space.");
@@ -11673,7 +11673,7 @@ internal class Game : ISaveGameState
         {
             return false;
         }
-        if (!Projectable(MapY.IntValue, MapX.IntValue, mPtr.MapY, mPtr.MapX))
+        if (!Projectable(MapY.Value, MapX.Value, mPtr.MapY, mPtr.MapX))
         {
             return false;
         }
@@ -11686,7 +11686,7 @@ internal class Game : ISaveGameState
 
     private bool TargetSetAccept(int y, int x)
     {
-        if (y == MapY.IntValue && x == MapX.IntValue)
+        if (y == MapY.Value && x == MapX.Value)
         {
             return true;
         }
@@ -11728,7 +11728,7 @@ internal class Game : ISaveGameState
             string s1 = "You see ";
             string s2 = "";
             string s3 = "";
-            if (y == MapY.IntValue && x == MapX.IntValue)
+            if (y == MapY.Value && x == MapX.Value)
             {
                 s1 = "You are ";
                 s2 = "on ";
@@ -11932,7 +11932,7 @@ internal class Game : ISaveGameState
         List<TargetLocation> list = new List<TargetLocation>();
         for (int i = 0; i < TempN; i++)
         {
-            int distance = Distance(TempY[i], TempX[i], MapY.IntValue, MapX.IntValue);
+            int distance = Distance(TempY[i], TempX[i], MapY.Value, MapX.Value);
             list.Add(new TargetLocation(TempY[i], TempX[i], distance));
         }
         list.Sort();
@@ -12001,7 +12001,7 @@ internal class Game : ISaveGameState
         for (int i = 0; i < 10; i++)
         {
             const int d = 1;
-            (int y, int x) = Scatter(MapY.IntValue, MapX.IntValue, d);
+            (int y, int x) = Scatter(MapY.Value, MapX.Value, d);
             if (!GridPassableNoCreature(y, x))
             {
                 continue;
@@ -12024,7 +12024,7 @@ internal class Game : ISaveGameState
         for (int i = 0; i < 10; i++)
         {
             const int d = 1;
-            (int y, int x) = Scatter(MapY.IntValue, MapX.IntValue, d);
+            (int y, int x) = Scatter(MapY.Value, MapX.Value, d);
             if (!GridPassableNoCreature(y, x))
             {
                 continue;
@@ -12292,8 +12292,8 @@ internal class Game : ISaveGameState
 
     public void RecenterScreenAroundPlayer()
     {
-        int y = MapY.IntValue;
-        int x = MapX.IntValue;
+        int y = MapY.Value;
+        int x = MapX.Value;
         int maxProwMin = MaxPanelRows * (Constants.PlayableScreenHeight / 2);
         int maxPcolMin = MaxPanelCols * (Constants.PlayableScreenWidth / 2);
         int prowMin = y - (Constants.PlayableScreenHeight / 2);
@@ -12328,10 +12328,10 @@ internal class Game : ISaveGameState
     public void ChangeRace(Race newRace)
     {
         Race = newRace;
-        ExperienceMultiplier.IntValue = Race.ExperienceFactor + CharacterClass.ExperienceFactor;
+        ExperienceMultiplier.SetValue(Race.ExperienceFactor + CharacterClass.ExperienceFactor);
         RefreshHeightAndWeight();
         CheckExperience();
-        MaxLevelGained = ExperienceLevel.IntValue;
+        MaxLevelGained = ExperienceLevel.Value;
         SingletonRepository.Get<FlaggedAction>(nameof(PrBasicRedrawActionGroupSetFlaggedAction)).Set();
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
         HandleStuff();
@@ -12341,44 +12341,44 @@ internal class Game : ISaveGameState
     {
         bool levelReward = false; 
         bool levelMutation = false;
-        if (ExperiencePoints.IntValue < 0)
+        if (ExperiencePoints.Value < 0)
         {
-            ExperiencePoints.IntValue = 0;
+            ExperiencePoints.SetValue(0);
         }
-        if (MaxExperienceGained.IntValue < 0)
+        if (MaxExperienceGained.Value < 0)
         {
-            MaxExperienceGained.IntValue = 0;
+            MaxExperienceGained.SetValue(0);
         }
-        if (ExperiencePoints.IntValue > Constants.PyMaxExp)
+        if (ExperiencePoints.Value > Constants.PyMaxExp)
         {
-            ExperiencePoints.IntValue = Constants.PyMaxExp;
+            ExperiencePoints.SetValue(Constants.PyMaxExp);
         }
-        if (MaxExperienceGained.IntValue > Constants.PyMaxExp)
+        if (MaxExperienceGained.Value > Constants.PyMaxExp)
         {
-            MaxExperienceGained.IntValue = Constants.PyMaxExp;
+            MaxExperienceGained.SetValue(Constants.PyMaxExp);
         }
-        if (ExperiencePoints.IntValue > MaxExperienceGained.IntValue)
+        if (ExperiencePoints.Value > MaxExperienceGained.Value)
         {
-            MaxExperienceGained.IntValue = ExperiencePoints.IntValue;
+            MaxExperienceGained.SetValue(ExperiencePoints.Value);
         }
         HandleStuff();
-        while (ExperienceLevel.IntValue > 1 && ExperiencePoints.IntValue < RequiredExperiencePerLevel[ExperienceLevel.IntValue - 2] * ExperienceMultiplier.IntValue / 100L)
+        while (ExperienceLevel.Value > 1 && ExperiencePoints.Value < RequiredExperiencePerLevel[ExperienceLevel.Value - 2] * ExperienceMultiplier.Value / 100L)
         {
-            ExperienceLevel.IntValue--;
-            ConsoleView.RefreshMapLocation(MapY.IntValue, MapX.IntValue);
+            ExperienceLevel.AddValue(-1);
+            ConsoleView.RefreshMapLocation(MapY.Value, MapX.Value);
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateHealthFlaggedAction)).Set();
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateManaFlaggedAction)).Set();
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateSpellsFlaggedAction)).Set();
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
             HandleStuff();
         }
-        while (ExperienceLevel.IntValue < Constants.PyMaxLevel && ExperiencePoints.IntValue >= RequiredExperiencePerLevel[ExperienceLevel.IntValue - 1] * ExperienceMultiplier.IntValue / 100L)
+        while (ExperienceLevel.Value < Constants.PyMaxLevel && ExperiencePoints.Value >= RequiredExperiencePerLevel[ExperienceLevel.Value - 1] * ExperienceMultiplier.Value / 100L)
         {
-            ExperienceLevel.IntValue++;
-            ConsoleView.RefreshMapLocation(MapY.IntValue, MapX.IntValue);
-            if (ExperienceLevel.IntValue > MaxLevelGained)
+            ExperienceLevel.AddValue(1);
+            ConsoleView.RefreshMapLocation(MapY.Value, MapX.Value);
+            if (ExperienceLevel.Value > MaxLevelGained)
             {
-                MaxLevelGained = ExperienceLevel.IntValue;
+                MaxLevelGained = ExperienceLevel.Value;
                 if (ReceivesLevelRewards)
                 {
                     levelReward = true;
@@ -12392,7 +12392,7 @@ internal class Game : ISaveGameState
                 }
             }
             PlaySound(SoundEffectEnum.LevelGain);
-            MsgPrint($"Welcome to level {ExperienceLevel.IntValue}.");
+            MsgPrint($"Welcome to level {ExperienceLevel.Value}.");
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateHealthFlaggedAction)).Set();
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateManaFlaggedAction)).Set();
             SingletonRepository.Get<FlaggedAction>(nameof(UpdateSpellsFlaggedAction)).Set();
@@ -12565,10 +12565,10 @@ internal class Game : ISaveGameState
 
     public void GainExperience(int amount)
     {
-        ExperiencePoints.IntValue += amount;
-        if (ExperiencePoints.IntValue < MaxExperienceGained.IntValue)
+        ExperiencePoints.AddValue(amount);
+        if (ExperiencePoints.Value < MaxExperienceGained.Value)
         {
-            MaxExperienceGained.IntValue += amount / 5;
+            MaxExperienceGained.AddValue(amount / 5);
         }
         CheckExperience();
     }
@@ -12599,10 +12599,10 @@ internal class Game : ISaveGameState
             int prev = 0;
             if (MaxLevelGained > 1)
             {
-                prev = RequiredExperiencePerLevel[MaxLevelGained - 2] * ExperienceMultiplier.IntValue / 100;
+                prev = RequiredExperiencePerLevel[MaxLevelGained - 2] * ExperienceMultiplier.Value / 100;
             }
-            int next = RequiredExperiencePerLevel[MaxLevelGained - 1] * ExperienceMultiplier.IntValue / 100;
-            int numerator = MaxExperienceGained.IntValue - prev;
+            int next = RequiredExperiencePerLevel[MaxLevelGained - 1] * ExperienceMultiplier.Value / 100;
+            int numerator = MaxExperienceGained.Value - prev;
             int denominator = next - prev;
             int fraction = 100 * numerator / denominator;
             score += fraction;
@@ -12639,11 +12639,11 @@ internal class Game : ISaveGameState
 
     public void LoseExperience(int amount)
     {
-        if (amount > ExperiencePoints.IntValue)
+        if (amount > ExperiencePoints.Value)
         {
-            amount = ExperiencePoints.IntValue;
+            amount = ExperiencePoints.Value;
         }
-        ExperiencePoints.IntValue -= amount;
+        ExperiencePoints.AddValue(-amount);
         CheckExperience();
     }
 
@@ -12665,52 +12665,52 @@ internal class Game : ISaveGameState
 
     private void RegenerateHealth(int percent)
     {
-        int oldHealth = Health.IntValue;
-        int newHealth = (MaxHealth.IntValue * percent) + Constants.PyRegenHpbase;
-        Health.IntValue += newHealth >> 16;
-        if (Health.IntValue < 0 && oldHealth > 0)
+        int oldHealth = Health.Value;
+        int newHealth = (MaxHealth.Value * percent) + Constants.PyRegenHpbase;
+        Health.AddValue(newHealth >> 16);
+        if (Health.Value < 0 && oldHealth > 0)
         {
-            Health.IntValue = Constants.MaxShort;
+            Health.SetValue(Constants.MaxShort);
         }
         int newFractionalHealth = (newHealth & 0xFFFF) + FractionalHealth;
         if (newFractionalHealth >= 0x10000)
         {
             FractionalHealth = newFractionalHealth - 0x10000;
-            Health.IntValue++;
+            Health.AddValue(1);
         }
         else
         {
             FractionalHealth = newFractionalHealth;
         }
-        if (Health.IntValue >= MaxHealth.IntValue)
+        if (Health.Value >= MaxHealth.Value)
         {
-            Health.IntValue = MaxHealth.IntValue;
+            Health.SetValue(MaxHealth.Value);
             FractionalHealth = 0;
         }
     }
 
     public void RegenerateMana(int percent)
     {
-        int oldMana = Mana.IntValue;
-        int newMana = (MaxMana.IntValue * percent) + Constants.PyRegenMnbase;
-        Mana.IntValue += newMana >> 16;
-        if (Mana.IntValue < 0 && oldMana > 0)
+        int oldMana = Mana.Value;
+        int newMana = (MaxMana.Value * percent) + Constants.PyRegenMnbase;
+        Mana.AddValue(newMana >> 16);
+        if (Mana.Value < 0 && oldMana > 0)
         {
-            Mana.IntValue = Constants.MaxShort;
+            Mana.SetValue(Constants.MaxShort);
         }
         int newFractionalMana = (newMana & 0xFFFF) + FractionalMana;
         if (newFractionalMana >= 0x10000L)
         {
             FractionalMana = newFractionalMana - 0x10000;
-            Mana.IntValue++;
+            Mana.AddValue(1);
         }
         else
         {
             FractionalMana = newFractionalMana;
         }
-        if (Mana.IntValue >= MaxMana.IntValue)
+        if (Mana.Value >= MaxMana.Value)
         {
-            Mana.IntValue = MaxMana.IntValue;
+            Mana.SetValue(MaxMana.Value);
             FractionalMana = 0;
         }
     }
@@ -12738,12 +12738,12 @@ internal class Game : ISaveGameState
     /// <returns></returns>
     public bool RestoreHealth(int num)
     {
-        if (Health.IntValue < MaxHealth.IntValue)
+        if (Health.Value < MaxHealth.Value)
         {
-            Health.IntValue += num;
-            if (Health.IntValue >= MaxHealth.IntValue)
+            Health.AddValue(num);
+            if (Health.Value >= MaxHealth.Value)
             {
-                Health.IntValue = MaxHealth.IntValue;
+                Health.SetValue(MaxHealth.Value);
                 FractionalHealth = 0;
             }
             if (num < 5)
@@ -12772,23 +12772,23 @@ internal class Game : ISaveGameState
         int oldAux, newAux;
         bool notice = false;
         v = v > 20000 ? 20000 : v < 0 ? 0 : v;
-        if (Food.IntValue < Constants.PyFoodFaint)
+        if (Food.Value < Constants.PyFoodFaint)
         {
             oldAux = 0;
         }
-        else if (Food.IntValue < Constants.PyFoodWeak)
+        else if (Food.Value < Constants.PyFoodWeak)
         {
             oldAux = 1;
         }
-        else if (Food.IntValue < Constants.PyFoodAlert)
+        else if (Food.Value < Constants.PyFoodAlert)
         {
             oldAux = 2;
         }
-        else if (Food.IntValue < Constants.PyFoodFull)
+        else if (Food.Value < Constants.PyFoodFull)
         {
             oldAux = 3;
         }
-        else if (Food.IntValue < Constants.PyFoodMax)
+        else if (Food.Value < Constants.PyFoodMax)
         {
             oldAux = 4;
         }
@@ -12872,7 +12872,7 @@ internal class Game : ISaveGameState
             }
             notice = true;
         }
-        Food.IntValue = v;
+        Food.SetValue(v);
         if (!notice)
         {
             return false;
@@ -12906,7 +12906,7 @@ internal class Game : ISaveGameState
 
     public bool SpellOkay(Spell sPtr, bool known)
     {
-        if (sPtr.CharacterClassSpell.Level > ExperienceLevel.IntValue)
+        if (sPtr.CharacterClassSpell.Level > ExperienceLevel.Value)
         {
             return false;
         }
@@ -12924,7 +12924,7 @@ internal class Game : ISaveGameState
     public void TakeHit(int damage, string hitFrom)
     {
         bool penInvuln = false;
-        int warning = MaxHealth.IntValue * Constants.HitpointWarn / 10;
+        int warning = MaxHealth.Value * Constants.HitpointWarn / 10;
         if (IsDead)
         {
             return;
@@ -12949,23 +12949,23 @@ internal class Game : ISaveGameState
                 damage = 1;
             }
         }
-        Health.IntValue -= damage;
+        Health.AddValue(-damage);
         if (penInvuln)
         {
             MsgPrint("The attack penetrates your shield of invulnerability!");
         }
-        if (Health.IntValue < 0)
+        if (Health.Value < 0)
         {
             if (DieRoll(10) <= SingletonRepository.Get<God>(nameof(ZoKalarGod)).AdjustedFavour)
             {
                 MsgPrint("Zo-Kalar's favour saves you from death!");
-                Health.IntValue += damage;
+                Health.AddValue(damage);
             }
             else
             {
                 if (IsWizard.BoolValue && !GetCheck("Die? "))
                 {
-                    Health.IntValue += damage;
+                    Health.AddValue(damage);
                 }
                 else
                 {
@@ -12983,7 +12983,7 @@ internal class Game : ISaveGameState
                 }
             }
         }
-        if (Health.IntValue < warning)
+        if (Health.Value < warning)
         {
             PlaySound(SoundEffectEnum.HealthWarning);
             MsgPrint("*** LOW HITPOINT WARNING! ***");
@@ -13197,7 +13197,7 @@ internal class Game : ISaveGameState
                     MsgPrint($"{y}our {oName} ({i.IndexToLabel()}) {w} destroyed!");
                     if (oPtr.QuaffTuple != null)
                     {
-                        oPtr.Smash(null, MapY.IntValue, MapX.IntValue);
+                        oPtr.Smash(null, MapY.Value, MapX.Value);
                     }
                     oPtr.ModifyStackCount(-amt);
                     InvenItemOptimize(i);
@@ -13230,7 +13230,7 @@ internal class Game : ISaveGameState
         Item qPtr = oPtr.TakeFromStack(amt);
         string oName = qPtr.GetFullDescription(true);
         MsgPrint($"You drop {oName} ({oPtr.Label}).");
-        DropNear(qPtr, null, MapY.IntValue, MapX.IntValue);
+        DropNear(qPtr, null, MapY.Value, MapX.Value);
         oPtr.ItemDescribe();
         oPtr.ItemOptimize();
     }
@@ -13461,8 +13461,8 @@ internal class Game : ISaveGameState
     public int CoordsToDir(int y, int x)
     {
         int[][] d = { new[] { 7, 4, 1 }, new[] { 8, 5, 2 }, new[] { 9, 6, 3 } };
-        int dy = y - MapY.IntValue;
-        int dx = x - MapX.IntValue;
+        int dy = y - MapY.Value;
+        int dx = x - MapX.Value;
         if (Math.Abs(dx) > 1 || Math.Abs(dy) > 1)
         {
             return 0;
@@ -13639,7 +13639,7 @@ internal class Game : ISaveGameState
         NoteSpot(by, bx);
         ConsoleView.RefreshMapLocation(by, bx);
         PlaySound(SoundEffectEnum.Drop);
-        if (chance != null && by == MapY.IntValue && bx == MapX.IntValue)
+        if (chance != null && by == MapY.Value && bx == MapX.Value)
         {
             MsgPrint("You feel something roll beneath your feet.");
         }
@@ -13672,7 +13672,7 @@ internal class Game : ISaveGameState
 
     public bool GridOpenNoItemOrCreature(int y, int x)
     {
-        return Grid[y][x].FeatureType.IsOpenFloor && Grid[y][x].Items.Count == 0 && Grid[y][x].Monster is null && !(y == MapY.IntValue && x == MapX.IntValue);
+        return Grid[y][x].FeatureType.IsOpenFloor && Grid[y][x].Items.Count == 0 && Grid[y][x].Monster is null && !(y == MapY.Value && x == MapX.Value);
     }
 
     public bool GridPassable(int y, int x)
@@ -13682,7 +13682,7 @@ internal class Game : ISaveGameState
 
     public bool GridPassableNoCreature(int y, int x)
     {
-        return GridPassable(y, x) && Grid[y][x].Monster is null && !(y == MapY.IntValue && x == MapX.IntValue);
+        return GridPassable(y, x) && Grid[y][x].Monster is null && !(y == MapY.Value && x == MapX.Value);
     }
 
     // TODO: Convert to zero based
@@ -13914,7 +13914,7 @@ internal class Game : ISaveGameState
 
     public bool NoLight()
     {
-        return !PlayerCanSeeBold(MapY.IntValue, MapX.IntValue);
+        return !PlayerCanSeeBold(MapY.Value, MapX.Value);
     }
 
     public void NoteSpot(int y, int x)
@@ -13955,8 +13955,8 @@ internal class Game : ISaveGameState
             }
             else
             {
-                int yy = y < MapY.IntValue ? y + 1 : y > MapY.IntValue ? y - 1 : y;
-                int xx = x < MapX.IntValue ? x + 1 : x > MapX.IntValue ? x - 1 : x;
+                int yy = y < MapY.Value ? y + 1 : y > MapY.Value ? y - 1 : y;
+                int xx = x < MapX.Value ? x + 1 : x > MapX.Value ? x - 1 : x;
                 if (Grid[yy][xx].SelfLit)
                 {
                     cPtr.PlayerMemorized = true;
@@ -14098,8 +14098,8 @@ internal class Game : ISaveGameState
         {
             return true;
         }
-        int yy = y < MapY.IntValue ? y + 1 : y > MapY.IntValue ? y - 1 : y;
-        int xx = x < MapX.IntValue ? x + 1 : x > MapX.IntValue ? x - 1 : x;
+        int yy = y < MapY.Value ? y + 1 : y > MapY.Value ? y - 1 : y;
+        int xx = x < MapX.Value ? x + 1 : x > MapX.Value ? x - 1 : x;
         return Grid[yy][xx].SelfLit;
     }
 
@@ -14374,8 +14374,8 @@ internal class Game : ISaveGameState
                         }
                         else
                         {
-                            int yy = y < MapY.IntValue ? y + 1 : y > MapY.IntValue ? y - 1 : y;
-                            int xx = x < MapX.IntValue ? x + 1 : x > MapX.IntValue ? x - 1 : x;
+                            int yy = y < MapY.Value ? y + 1 : y > MapY.Value ? y - 1 : y;
+                            int xx = x < MapX.Value ? x + 1 : x > MapX.Value ? x - 1 : x;
                             if (!Grid[yy][xx].SelfLit)
                             {
                                 a = DimColor(a);
@@ -14492,7 +14492,7 @@ internal class Game : ISaveGameState
                 }
             }
         }
-        if (y == MapY.IntValue && x == MapX.IntValue)
+        if (y == MapY.Value && x == MapX.Value)
         {
             MonsterRace rPtr = SingletonRepository.Get<MonsterRace>(0);
             a = rPtr.Color;
@@ -14556,7 +14556,7 @@ internal class Game : ISaveGameState
             {
                 continue;
             }
-            if (Distance(y, x, MapY.IntValue, MapX.IntValue) > distance)
+            if (Distance(y, x, MapY.Value, MapX.Value) > distance)
             {
                 break;
             }
@@ -15379,12 +15379,12 @@ internal class Game : ISaveGameState
         int fx = mPtr.MapX;
         if (full)
         {
-            int dy = MapY.IntValue > fy
-                ? MapY.IntValue - fy
-                : fy - MapY.IntValue;
-            int dx = MapX.IntValue > fx
-                ? MapX.IntValue - fx
-                : fx - MapX.IntValue;
+            int dy = MapY.Value > fy
+                ? MapY.Value - fy
+                : fy - MapY.Value;
+            int dx = MapX.Value > fx
+                ? MapX.Value - fx
+                : fx - MapX.Value;
             int d = dy > dx ? dy + (dx >> 1) : dx + (dy >> 1);
             mPtr.DistanceFromPlayer = d < 255 ? d : 255;
         }

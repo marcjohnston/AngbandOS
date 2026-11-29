@@ -12,7 +12,7 @@ namespace AngbandOS.Core.Functions;
 internal class ExperiencePointsForNextLevelIntFunction : IntFunction
 {
     private ExperiencePointsForNextLevelIntFunction(Game game) : base(game) { } // This object is a singleton.
-    public override int Value => (Game.RequiredExperiencePerLevel[Game.ExperienceLevel.IntValue - 1] * Game.ExperienceMultiplier.IntValue / 100) - Game.ExperiencePoints.IntValue;
+    public override int Value => (Game.RequiredExperiencePerLevel[Game.ExperienceLevel.Value - 1] * Game.ExperienceMultiplier.Value / 100) - Game.ExperiencePoints.Value;
     public override string[]? DependencyNames => new string[]
     {
         nameof(ExperienceLevelIntProperty),

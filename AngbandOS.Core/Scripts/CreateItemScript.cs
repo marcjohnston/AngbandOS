@@ -74,7 +74,7 @@ internal class CreateItemScript : Script, IScript, ICastSpellScript
             qPtr.StackCount = stackCount.Value;
             Game.CommandArgument = 0;
         }
-        Game.DropNear(qPtr, null, Game.MapY.IntValue, Game.MapX.IntValue);
+        Game.DropNear(qPtr, null, Game.MapY.Value, Game.MapX.Value);
         Game.MsgPrint("Allocated.");
         return;
     }

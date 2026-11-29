@@ -28,7 +28,7 @@ internal class StinkingCloudScript : Script, IScript, ICastSpellScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PoisonGasProjectile));
-        projectile.TargetedFire(dir, 10 + (Game.ExperienceLevel.IntValue / 2), 2, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(dir, 10 + (Game.ExperienceLevel.Value / 2), 2, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
     }
-    public string LearnedDetails => $"dam {10 + (Game.ExperienceLevel.IntValue / 2)}";
+    public string LearnedDetails => $"dam {10 + (Game.ExperienceLevel.Value / 2)}";
 }

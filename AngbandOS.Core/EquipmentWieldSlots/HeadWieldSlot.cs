@@ -13,7 +13,7 @@ internal class HeadWieldSlot : EquipmentWieldSlot
     public override int[] InventorySlots => new int[] { InventorySlotEnum.Head };
     public override string MentionUse(int? index) => "On head";
     public override string DescribeItemLocation(Item oPtr) => "wearing on your head";
-    public override int BareArmorClassBonus => (Game.ExperienceLevel.IntValue - 2) / 3;
+    public override int BareArmorClassBonus => (Game.ExperienceLevel.Value - 2) / 3;
     public override bool IsWeightRestricting => true;
     public override bool IsArmor => true;
     public override int SortOrder => 11;

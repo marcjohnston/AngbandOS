@@ -25,7 +25,7 @@ internal abstract class Race : IGetKey, ISaveGameState
         {
             foreach ((int minimumExperienceLevel, ReadOnlyAttributeSet attributeSet) in MinimumExperienceLevelAndEnhancementAttributeSets)
             {
-                if (Game.ExperienceLevel.IntValue >= minimumExperienceLevel)
+                if (Game.ExperienceLevel.Value >= minimumExperienceLevel)
                 {
                     effectiveAttributeSet.MergeAttributeSet(attributeSet);
                 }
@@ -176,7 +176,7 @@ internal abstract class Race : IGetKey, ISaveGameState
     public virtual void Eat(Item item)
     {
         // Everyone else gets the full value
-        Game.SetFood(Game.Food.IntValue + item.NutritionalValue);
+        Game.SetFood(Game.Food.Value + item.NutritionalValue);
     }
 
     /// <summary>

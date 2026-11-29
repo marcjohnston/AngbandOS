@@ -14,7 +14,7 @@ internal class ChaosWpReward : Reward
         Game.MsgPrint($"The voice of {patron.ShortName} booms out:");
         Game.MsgPrint("'Thy deed hath earned thee a worthy blade.'");
         ItemFactory reward;
-        switch (Game.DieRoll(Game.ExperienceLevel.IntValue))
+        switch (Game.DieRoll(Game.ExperienceLevel.Value))
         {
             case 1:
             case 2:
@@ -102,6 +102,6 @@ internal class ChaosWpReward : Reward
         qPtr.EffectiveAttributeSet.ToDamage = 3 + (Game.DieRoll(Game.Difficulty) % 10);
         qPtr.ApplyRandomResistance(Game.SingletonRepository.Get<ItemEnhancementWeightedRandom>(nameof(ResistanceAndBiasItemEnhancementWeightedRandom)));
         qPtr.SetRareItem(Game.SingletonRepository.Get<ItemEnhancement>(nameof(WeaponChaoticItemEnhancement)));
-        Game.DropNear(qPtr, null, Game.MapY.IntValue, Game.MapX.IntValue);
+        Game.DropNear(qPtr, null, Game.MapY.Value, Game.MapX.Value);
     }
 }

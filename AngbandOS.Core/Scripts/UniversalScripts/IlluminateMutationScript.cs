@@ -5,6 +5,6 @@ internal class IlluminateMutationScript : ActiveMutationScript
     public override string Name => "illuminate";
     public override void ExecuteScript()
     {
-        Game.LightArea(base.Game.DiceRoll(2, Game.ExperienceLevel.IntValue / 2), (Game.ExperienceLevel.IntValue / 10) + 1);
+        Game.LightArea(base.Game.DiceRoll(2, Game.ExperienceLevel.Value / 2), (Game.ExperienceLevel.Value / 10) + 1);
     }
 }

@@ -78,8 +78,8 @@ internal class RestInRoomScript : Script, IScript, ICastSpellScript
         Game.RunScript(nameof(FireResistanceQuietResetTimerScript));
         Game.ColdResistanceTimer.SetValue();
         Game.PoisonResistanceTimer.SetValue();
-        Game.Health.IntValue = Game.MaxHealth.IntValue;
-        Game.Mana.IntValue = Game.MaxMana.IntValue;
+        Game.Health.SetValue(Game.MaxHealth.Value);
+        Game.Mana.SetValue(Game.MaxMana.Value);
         Game.BlindnessTimer.SetValue();
         Game.ConfusionTimer.SetValue();
         Game.StunTimer.SetValue();

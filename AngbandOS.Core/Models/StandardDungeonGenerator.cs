@@ -73,8 +73,8 @@ internal class StandardDungeonGenerator : DungeonGenerator
         {
             return false;
         }
-        Game.MapY.IntValue = y;
-        Game.MapX.IntValue = x;
+        Game.MapY.SetValue(y);
+        Game.MapX.SetValue(x);
         return true;
     }
 
@@ -533,7 +533,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
                 {
                     continue;
                 }
-                if (Game.Distance(y, x, Game.MapY.IntValue, Game.MapX.IntValue) > 15)
+                if (Game.Distance(y, x, Game.MapY.Value, Game.MapX.Value) > 15)
                 {
                     break;
                 }
@@ -1743,8 +1743,8 @@ internal class StandardDungeonGenerator : DungeonGenerator
                             break;
 
                         case LevelStartEnum.StartStairs:
-                            Game.MapY.IntValue = downStairsLocation.Y;
-                            Game.MapX.IntValue = downStairsLocation.X;
+                            Game.MapY.SetValue(downStairsLocation.Y);
+                            Game.MapX.SetValue(downStairsLocation.X);
                             break;
 
                         case LevelStartEnum.StartWalk:
@@ -1757,8 +1757,8 @@ internal class StandardDungeonGenerator : DungeonGenerator
                                 {
                                     continue;
                                 }
-                                Game.MapY.IntValue = store.Y;
-                                Game.MapX.IntValue = store.X;
+                                Game.MapY.SetValue(store.Y);
+                                Game.MapX.SetValue(store.X);
                             }
                             break;
 
@@ -2620,14 +2620,14 @@ internal class StandardDungeonGenerator : DungeonGenerator
             }
             else if (Game.CameFrom == LevelStartEnum.StartStairs)
             {
-                Game.MapY.IntValue = stairY;
-                Game.MapX.IntValue = stairX;
+                Game.MapY.SetValue(stairY);
+                Game.MapX.SetValue(stairX);
             }
             else if (Game.CameFrom == LevelStartEnum.StartWalk)
             {
-                if (Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].FeatureType.IsTree || Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].FeatureType.IsWater)
+                if (Game.Grid[Game.MapY.Value][Game.MapX.Value].FeatureType.IsTree || Game.Grid[Game.MapY.Value][Game.MapX.Value].FeatureType.IsWater)
                 {
-                    Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].RevertToBackground();
+                    Game.Grid[Game.MapY.Value][Game.MapX.Value].RevertToBackground();
                 }
             }
             Game.ResolvePaths();

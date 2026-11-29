@@ -22,19 +22,19 @@ internal class DivineInterventionScript : Script, IScript, ICastSpellScript
     public void ExecuteScript()
     {
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(HolyFireProjectile));
-        projectile.Fire(null, 1, Game.MapY.IntValue, Game.MapX.IntValue, 777, kill: true, jump: false, beam: false, thru: false, hide: false, grid: false, item: false, stop: false);
+        projectile.Fire(null, 1, Game.MapY.Value, Game.MapX.Value, 777, kill: true, jump: false, beam: false, thru: false, hide: false, grid: false, item: false, stop: false);
         Game.RunScript(nameof(DispelAllAtLos4xProjectileScript));
         Game.RunScript(nameof(OldSlowAtLos1xProjectileScript));
         Game.RunScript(nameof(StunAtLos4xProjectileScript));
         Game.RunScript(nameof(OldConfuseAtLos4xProjectileScript));
         Game.RunScript(nameof(TurnAllAtLos4xProjectileScript));
         Game.RunIdentifiedScript(nameof(StasisAtLos4xProjectileScript));
-        Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.ExperienceLevel.IntValue, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(CthuloidMonsterRaceFilter)), true, true);
+        Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.ExperienceLevel.Value, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(CthuloidMonsterRaceFilter)), true, true);
         Game.SuperheroismTimer.AddTimer(Game.DieRoll(25) + 25);
         Game.RestoreHealth(300);
         if (Game.HasteTimer.Value == 0)
         {
-            Game.HasteTimer.SetTimer(Game.DieRoll(20 + Game.ExperienceLevel.IntValue) + Game.ExperienceLevel.IntValue);
+            Game.HasteTimer.SetTimer(Game.DieRoll(20 + Game.ExperienceLevel.Value) + Game.ExperienceLevel.Value);
         }
         else
         {
@@ -42,5 +42,5 @@ internal class DivineInterventionScript : Script, IScript, ICastSpellScript
         }
         Game.FearTimer.ResetTimer();
     }
-    public string LearnedDetails => $"h300/d{Game.ExperienceLevel.IntValue * 4}+777";
+    public string LearnedDetails => $"h300/d{Game.ExperienceLevel.Value * 4}+777";
 }

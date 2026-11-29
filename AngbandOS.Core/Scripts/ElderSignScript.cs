@@ -27,12 +27,12 @@ internal class ElderSignScript : Script, IScript, ICastSpellScript, IActivateIte
     /// <returns></returns>
     public void ExecuteScript()
     {
-        if (!Game.GridOpenNoItem(Game.MapY.IntValue, Game.MapX.IntValue))
+        if (!Game.GridOpenNoItem(Game.MapY.Value, Game.MapX.Value))
         {
             Game.MsgPrint("The object resists the spell.");
             return;
         }
-        Game.CaveSetFeat(Game.MapY.IntValue, Game.MapX.IntValue, Game.SingletonRepository.Get<Tile>(nameof(ElderSignSigilTile)));
+        Game.CaveSetFeat(Game.MapY.Value, Game.MapX.Value, Game.SingletonRepository.Get<Tile>(nameof(ElderSignSigilTile)));
     }
     public string LearnedDetails => "";
 }

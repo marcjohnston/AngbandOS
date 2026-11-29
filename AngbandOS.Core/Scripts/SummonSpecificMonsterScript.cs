@@ -34,7 +34,7 @@ internal class SummonSpecificMonsterScript : Script, IScript, ICastSpellScript
 
         for (int i = 0; i < num; i++)
         {
-            Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty, null, true, false);
+            Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty, null, true, false);
         }
     }
 }

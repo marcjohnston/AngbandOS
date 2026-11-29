@@ -18,9 +18,9 @@ internal class GainExperienceScript : Script, IEatOrQuaffScript
     {
         // Experience increases your experience points by 50%, with a minimum of +10 and
         // maximuum of +10,000
-        if (Game.ExperiencePoints.IntValue < Constants.PyMaxExp)
+        if (Game.ExperiencePoints.Value < Constants.PyMaxExp)
         {
-            int ee = (Game.ExperiencePoints.IntValue / 2) + 10;
+            int ee = (Game.ExperiencePoints.Value / 2) + 10;
             if (ee > 100000)
             {
                 ee = 100000;

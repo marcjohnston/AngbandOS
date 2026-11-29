@@ -15,7 +15,7 @@ internal class MutantPowerScript : UniversalScript
         List<Mutation> list = new List<Mutation>();
         foreach (Mutation mutation in Game.MutationsPossessed)
         {
-            if (string.IsNullOrEmpty(mutation.ActivationSummary(Game.ExperienceLevel.IntValue)))
+            if (string.IsNullOrEmpty(mutation.ActivationSummary(Game.ExperienceLevel.Value)))
             {
                 continue;
             }
@@ -46,7 +46,7 @@ internal class MutantPowerScript : UniversalScript
         bool allPets = false;
         Monster monster;
         bool hasRacialPowers = Game.Race.RacialPowerScript is not null;
-        string racialPowersDescription = Game.Race.RacialPowersDescription(Game.ExperienceLevel.IntValue);
+        string racialPowersDescription = Game.Race.RacialPowersDescription(Game.ExperienceLevel.Value);
         for (num = 0; num < 36; num++)
         {
             powers[num] = 0;
@@ -76,7 +76,7 @@ internal class MutantPowerScript : UniversalScript
         for (int j = 0; j < activeMutations.Count; j++)
         {
             powers[num] = j + 100;
-            powerDesc[num] = activeMutations[j].ActivationSummary(Game.ExperienceLevel.IntValue);
+            powerDesc[num] = activeMutations[j].ActivationSummary(Game.ExperienceLevel.Value);
             num++;
         }
         if (pets > 0)

@@ -57,11 +57,11 @@ internal sealed class Talent : IGetKey, ISaveGameState, IToJson
     public int FailureChance()
     {
         int chance = BaseFailure;
-        chance -= 3 * (Game.ExperienceLevel.IntValue - Level);
+        chance -= 3 * (Game.ExperienceLevel.Value - Level);
         chance -= 3 * (Game.CharacterClass.SpellAbility.SpellFailureReduction - 1);
-        if (ManaCost > Game.Mana.IntValue)
+        if (ManaCost > Game.Mana.Value)
         {
-            chance += 5 * (ManaCost - Game.Mana.IntValue);
+            chance += 5 * (ManaCost - Game.Mana.Value);
         }
         int minfail = Game.CharacterClass.SpellAbility.SpellMinFailChance;
         if (chance < minfail)

@@ -49,9 +49,9 @@ internal class VampireRace : Race
     public override void Eat(Item item)
     {
         // Vampires only get 1/10th of the food value
-        Game.SetFood(Game.Food.IntValue + (item.NutritionalValue / 10));
+        Game.SetFood(Game.Food.Value + (item.NutritionalValue / 10));
         Game.MsgPrint("Mere victuals hold scant sustenance for a being such as yourself.");
-        if (Game.Food.IntValue < Constants.PyFoodAlert)
+        if (Game.Food.Value < Constants.PyFoodAlert)
         {
             Game.MsgPrint("Your hunger can only be satisfied with fresh blood!");
         }
@@ -68,7 +68,7 @@ internal class VampireRace : Race
     {
         if (Game.CurrentDepth <= 0 && !Game.HasLightResistance && Game.InvulnerabilityTimer.Value == 0 && Game.IsLight)
         {
-            if (Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].SelfLit)
+            if (Game.Grid[Game.MapY.Value][Game.MapX.Value].SelfLit)
             {
                 Game.MsgPrint("The sun's rays scorch your undead flesh!");
                 Game.TakeHit(1, "sunlight");

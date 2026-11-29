@@ -13,7 +13,7 @@ namespace AngbandOS.Core.Functions;
 internal class ExperienceLevelAtMaxBoolFunction : BoolFunction
 {
     private ExperienceLevelAtMaxBoolFunction(Game game) : base(game) { }
-    public override bool BoolValue => Game.ExperienceLevel.IntValue >= Constants.PyMaxLevel;
+    public override bool BoolValue => Game.ExperienceLevel.Value >= Constants.PyMaxLevel;
 
     public override string[]? DependencyNames => new string[]
     {

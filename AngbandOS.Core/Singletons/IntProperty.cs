@@ -9,41 +9,41 @@ namespace AngbandOS.Core.Properties;
 internal abstract class IntProperty : Property, IIntValue
 {
     protected IntProperty(Game game) : base(game) { }
-
     public override void RestoreGame(RestoreGameState restoreGameState)
     {
         base.RestoreGame(restoreGameState);
-        _value = restoreGameState.GetByKey(nameof(_value)).GetInt();
+        Value = restoreGameState.GetByKey(nameof(Value)).GetInt();
     }
 
-    private int _value;
+    public int Value { get; private set; }
+
+    public int IntValue => Value;
+
     public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(base.SaveGame(saveGameState),
-            (nameof(_value), new IntValueGameStateBag(_value))
+            (nameof(Value), new IntValueGameStateBag(Value))
         );
     }
 
-    public int IntValue
+    public void AddValue(int value)
     {
-        get
-        {
-            return _value;
-        }
-        set
-        {
-            // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
-            // Allow derived classes to perform additional after set functionality.
-            OnBeforeSet();
+        SetValue(Value + value);
+    }
 
-            _value = value;
+    public void SetValue(int value)
+    {
+        // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
+        // Allow derived classes to perform additional after set functionality.
+        OnBeforeSet();
 
-            // Call the set method for the base Property class.
-            SetChangedFlag();
+        Value = value;
 
-            // Allow derived classes to perform additional after set functionality.
-            OnAfterSet();
-        }
+        // Call the set method for the base Property class.
+        SetChangedFlag();
+
+        // Allow derived classes to perform additional after set functionality.
+        OnAfterSet();
     }
 
     protected virtual void OnBeforeSet() { }
@@ -55,6 +55,6 @@ internal abstract class IntProperty : Property, IIntValue
     /// <returns></returns>
     public override string ToString()
     {
-        return _value.ToString();
+        return Value.ToString();
     }
 }

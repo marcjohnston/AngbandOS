@@ -7,7 +7,7 @@ internal class EarthquakeMutationScript : ActiveMutationScript
     {
         if (!Game.IsQuest(Game.CurrentDepth) && Game.CurrentDepth != 0)
         {
-            Game.Earthquake(Game.MapY.IntValue, Game.MapX.IntValue, 10);
+            Game.Earthquake(Game.MapY.Value, Game.MapX.Value, 10);
         }
     }
 }

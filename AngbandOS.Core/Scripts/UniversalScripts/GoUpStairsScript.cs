@@ -17,7 +17,7 @@ internal class GoUpStairsScript : UniversalScript
     public override void ExecuteScript()
     {
         // We need to actually be on an up staircase
-        GridTile tile = Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue];
+        GridTile tile = Game.Grid[Game.MapY.Value][Game.MapX.Value];
         if (!tile.FeatureType.IsUpStaircase)
         {
             Game.MsgPrint("I see no up staircase here.");

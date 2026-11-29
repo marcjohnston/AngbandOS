@@ -27,7 +27,7 @@ internal class EarthquakeR10Script : Script, IScript, ICastSpellScript, IReadScr
     /// <returns></returns>
     public void ExecuteScript()
     {
-        Game.Earthquake(Game.MapY.IntValue, Game.MapX.IntValue, 10);
+        Game.Earthquake(Game.MapY.Value, Game.MapX.Value, 10);
     }
     public string LearnedDetails => "rad 10";
 }

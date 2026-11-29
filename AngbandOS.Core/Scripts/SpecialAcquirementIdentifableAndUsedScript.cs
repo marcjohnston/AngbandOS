@@ -16,7 +16,7 @@ internal class SpecialAcquirementIdentifableAndUsedScript : Script, IReadScrollO
     /// <returns></returns>
     public IdentifiedAndUsedResult ExecuteReadScrollOrUseStaffScript()
     {
-        Game.Acquirement(Game.MapY.IntValue, Game.MapX.IntValue, Game.DieRoll(2) + 1, true);
+        Game.Acquirement(Game.MapY.Value, Game.MapX.Value, Game.DieRoll(2) + 1, true);
         return new IdentifiedAndUsedResult(true, true);
     }
 }

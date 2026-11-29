@@ -14,8 +14,8 @@ internal class WhirlwindScript : Script, IActivateItemScript
     {
         for (int direction = 0; direction <= 9; direction++)
         {
-            int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[direction];
-            int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[direction];
+            int y = Game.MapY.Value + Game.KeypadDirectionYOffset[direction];
+            int x = Game.MapX.Value + Game.KeypadDirectionXOffset[direction];
             GridTile cPtr = Game.Grid[y][x];
             Monster mPtr = cPtr.Monster;
             if (mPtr is not null && (mPtr.IsVisible || Game.GridPassable(y, x)))

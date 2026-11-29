@@ -33,7 +33,7 @@ internal class DisintegrateMonsterEffect : MonsterEffect
         }
         if (rPtr.Unique)
         {
-            if (Game.RandomLessThan(rPtr.Level + 10) > Game.RandomLessThan(Game.ExperienceLevel.IntValue))
+            if (Game.RandomLessThan(rPtr.Level + 10) > Game.RandomLessThan(Game.ExperienceLevel.Value))
             {
                 note = " resists.";
                 dam >>= 3;

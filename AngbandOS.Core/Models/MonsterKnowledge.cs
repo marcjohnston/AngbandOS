@@ -354,9 +354,9 @@ internal class MonsterKnowledge : ISaveGameState
             {
                 _description.Append(" creature");
             }
-            int i = _monsterRace.Mexp * _monsterRace.Level / Game.ExperienceLevel.IntValue;
-            int j = ((_monsterRace.Mexp * _monsterRace.Level % Game.ExperienceLevel.IntValue * 1000 /
-                     Game.ExperienceLevel.IntValue) + 5) / 10;
+            int i = _monsterRace.Mexp * _monsterRace.Level / Game.ExperienceLevel.Value;
+            int j = ((_monsterRace.Mexp * _monsterRace.Level % Game.ExperienceLevel.Value * 1000 /
+                     Game.ExperienceLevel.Value) + 5) / 10;
             if (i > 0)
             {
                 _description.Append(" is worth ").AppendFormat("{0:n0}", i).Append("xp");
@@ -370,8 +370,8 @@ internal class MonsterKnowledge : ISaveGameState
                 _description.Append(" is worth no xp");
             }
             p = "th";
-            i = Game.ExperienceLevel.IntValue % 10;
-            if (Game.ExperienceLevel.IntValue / 10 == 1)
+            i = Game.ExperienceLevel.Value % 10;
+            if (Game.ExperienceLevel.Value / 10 == 1)
             {
             }
             else if (i == 1)
@@ -387,7 +387,7 @@ internal class MonsterKnowledge : ISaveGameState
                 p = "rd";
             }
             q = "";
-            i = Game.ExperienceLevel.IntValue;
+            i = Game.ExperienceLevel.Value;
             if (i == 8 || i == 11 || i == 18)
             {
                 q = "n";

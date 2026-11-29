@@ -66,7 +66,7 @@ internal class UseStaffScript : UniversalScript
         if (identifiedAndUsedResult.IsIdentified && !item.IsFlavorAware)
         {
             item.IsFlavorAware = true;
-            Game.GainExperience((itemLevel + (Game.ExperienceLevel.IntValue >> 1)) / Game.ExperienceLevel.IntValue);
+            Game.GainExperience((itemLevel + (Game.ExperienceLevel.Value >> 1)) / Game.ExperienceLevel.Value);
         }
         // We may not have used up a charge
         if (!identifiedAndUsedResult.IsUsed)

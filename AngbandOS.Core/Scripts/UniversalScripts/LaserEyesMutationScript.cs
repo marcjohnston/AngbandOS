@@ -10,6 +10,6 @@ internal class LaserEyesMutationScript : ActiveMutationScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(LightProjectile));
-        projectile.TargetedFire(dir, 2 * Game.ExperienceLevel.IntValue, 0, beam: true, kill: true, jump: false, stop: false, grid: false, item: false, thru: true, hide: false);
+        projectile.TargetedFire(dir, 2 * Game.ExperienceLevel.Value, 0, beam: true, kill: true, jump: false, stop: false, grid: false, item: false, thru: true, hide: false);
     }
 }

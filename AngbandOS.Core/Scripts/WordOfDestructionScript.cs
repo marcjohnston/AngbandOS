@@ -21,7 +21,7 @@ internal class WordOfDestructionScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        Game.DestroyArea(Game.MapY.IntValue, Game.MapX.IntValue, 15);
+        Game.DestroyArea(Game.MapY.Value, Game.MapX.Value, 15);
     }
     public string LearnedDetails => "";
 }

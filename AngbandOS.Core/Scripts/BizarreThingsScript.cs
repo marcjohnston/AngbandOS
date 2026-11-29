@@ -24,8 +24,8 @@ internal class BizarreThingsScript : Script, IActivateItemScript
                         Game.DecreaseAbilityScore(ability, 50, true);
                     }
                     // Reduce both experience and maximum experience
-                    Game.ExperiencePoints.IntValue -= Game.ExperiencePoints.IntValue / 4;
-                    Game.MaxExperienceGained.IntValue -= Game.ExperiencePoints.IntValue / 4;
+                    Game.ExperiencePoints.AddValue(-Game.ExperiencePoints.Value / 4);
+                    Game.MaxExperienceGained.AddValue(-Game.ExperiencePoints.Value / 4);
                     Game.CheckExperience();
                     break;
                 }
