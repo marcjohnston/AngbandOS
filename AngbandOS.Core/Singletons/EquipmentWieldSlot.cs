@@ -89,7 +89,7 @@ internal abstract class EquipmentWieldSlot : WieldSlot
             foreach (int index in InventorySlots)
             {
                 Item? oPtr = Game.GetInventoryItem(index);
-                if (oPtr != null && oPtr.ProvidesSunlight && !Game.HasLightResistance)
+                if (oPtr != null && oPtr.ProvidesSunlight && !Game.HasLightResistance.GetBoolValue)
                 {
                     string oName = oPtr.GetDescription(false);
                     Game.MsgPrint($"The {oName} scorches your undead flesh!");

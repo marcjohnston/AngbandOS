@@ -26,7 +26,7 @@ internal class CallSunlightScript : Script, IScript, ICastSpellScript
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(LightProjectile));
         projectile.TargetedFire(0, 150, 8, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         Game.RunScript(nameof(LightScript));
-        if (!Game.Race.IsBurnedBySunlight || Game.HasLightResistance)
+        if (!Game.Race.IsBurnedBySunlight || Game.HasLightResistance.GetBoolValue)
         {
             return;
         }

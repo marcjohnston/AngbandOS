@@ -310,12 +310,14 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<ArtifactBias>();
         RegisterIndex<AttackEffect>();
         RegisterIndex<Attribute>();
+        RegisterIndex<BoolValue>();
         RegisterIndex<CharacterClass>();
         RegisterIndex<BirthStage>();
         RegisterIndex<EquipmentWieldSlot>();
         RegisterIndex<FixedArtifact>();
         RegisterIndex<FlaggedAction>();
         RegisterIndex<GridTileScript>();
+        RegisterIndex<IntValue>();
         RegisterIndex<ItemAction>();
         RegisterIndex<ItemEffect>();
         RegisterIndex<ItemMatch>();
@@ -332,15 +334,16 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<MutationAttackType>();
         RegisterIndex<PlayerEffectUniversalScript>();
         RegisterIndex<ProbabilityExpression>();
-        RegisterIndex<Value>();
         RegisterIndex<Race>();
         RegisterIndex<Reward>();
         RegisterIndex<RoomLayout>();
         RegisterIndex<SpellResistantDetection>();
+        RegisterIndex<StringValue>();
         RegisterIndex<Timer>();
         RegisterIndex<UniversalScript>();
         RegisterIndex<WieldSlot>();
         RegisterIndex<Widget>(); // View will be loading different types of widgets, so we need them registered to retrieval.
+        RegisterIndex<Value>();
 
         // Load system singletons.
         LoadAllAssemblyTypes<IGetKey>(restoreGameState);
