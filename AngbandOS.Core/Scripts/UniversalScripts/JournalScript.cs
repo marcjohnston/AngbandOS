@@ -549,7 +549,7 @@ internal class JournalScript : UniversalScript
         }
         for (int i = 1; i < Game.SingletonRepository.Count<MonsterRace>(); i++)
         {
-            if (Game.SingletonRepository.Get<MonsterRace>(i).Knowledge.RSights != 0 || Game.IsWizard.BoolValue)
+            if (Game.SingletonRepository.Get<MonsterRace>(i).Knowledge.RSights != 0 || Game.IsWizard.GetBoolValue)
             {
                 seen[maxSeen] = i;
                 maxSeen++;
@@ -859,7 +859,7 @@ internal class JournalScript : UniversalScript
         {
             MonsterRace monster = Game.SingletonRepository.Get<MonsterRace>(i);
             if (monster.Unique &&
-                (monster.Knowledge.RSights > 0 || Game.IsWizard.BoolValue))
+                (monster.Knowledge.RSights > 0 || Game.IsWizard.GetBoolValue))
             {
                 names[maxCount] = monster.FriendlyName;
                 bool dead = monster.MaxNum == 0;

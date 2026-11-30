@@ -3,6 +3,6 @@ public class WinnerConditional : ConditionalGameConfiguration
 {
     public override (string, bool, int)[] EnabledNames => new (string, bool, int)[]
     {
-        (nameof(PropertiesEnum.IsWinnerBoolProperty), true, 0),
+        (nameof(BoolValuesEnum.IsWinnerBoolValue), true, 0),
     };
 }

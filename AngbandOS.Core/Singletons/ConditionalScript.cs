@@ -100,7 +100,7 @@ internal class ConditionalScript : IGetKey, IScript, IToJson, ISaveGameState
     {
         get
         {
-            return Conditional.BoolValue;
+            return Conditional.GetBoolValue;
         }
     }
 

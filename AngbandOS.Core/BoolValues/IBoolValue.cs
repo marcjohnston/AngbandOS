@@ -4,9 +4,12 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Properties;
+namespace AngbandOS.Core.Interfaces;
 
-internal class IsWizardBoolProperty : BoolProperty
+/// <summary>
+/// Represents an interface for a boolean value that has change tracking associated with it.
+/// </summary>
+internal interface IBoolValue
 {
-    private IsWizardBoolProperty(Game game) : base(game) { }
+    bool GetBoolValue { get; }
 }

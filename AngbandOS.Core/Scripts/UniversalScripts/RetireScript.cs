@@ -17,7 +17,7 @@ internal class RetireScript : UniversalScript
     public override void ExecuteScript()
     {
         // If we're a winner it's a simple question with a more positive connotation
-        if (Game.IsWinner.BoolValue)
+        if (Game.IsWinner.GetBoolValue)
         {
             if (!Game.GetCheck("Do you want to retire? "))
             {
@@ -28,7 +28,7 @@ internal class RetireScript : UniversalScript
         {
             // If we're not a winner, only ask if we're not also a wizard - giving up a wizard
             // character doesn't need a prompt/confirmation
-            if (!Game.IsWizard.BoolValue)
+            if (!Game.IsWizard.GetBoolValue)
             {
                 if (!Game.GetCheck("Do you really want to give up? "))
                 {

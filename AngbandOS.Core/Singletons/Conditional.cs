@@ -80,7 +80,7 @@ internal sealed class Conditional : IChangeTracker, IGetKey, IBoolValue, IToJson
     /// <summary>
     /// Evaluates the <see cref="Enabled"/> property as a Product of Sums expression and returns true or false accordingly.
     /// </summary>
-    public bool BoolValue
+    public bool GetBoolValue
     {
         get
         {
@@ -92,12 +92,12 @@ internal sealed class Conditional : IChangeTracker, IGetKey, IBoolValue, IToJson
                 if (!terms.ContainsKey(productOfSumsTerm))
                 {
                     // It does not, perform the boolean test and store the result.
-                    bool boolValue = condition.BoolValue;
+                    bool boolValue = condition.GetBoolValue;
                     terms.Add(productOfSumsTerm, boolValue == valueConditionMustBe);
                 }
                 else if (terms[productOfSumsTerm] == false) // Short circuit evaluation ... if the term is already true, no need to retest.
                 {
-                    bool boolValue = condition.BoolValue;
+                    bool boolValue = condition.GetBoolValue;
                     terms[productOfSumsTerm] |= boolValue == valueConditionMustBe;
                 }
             }

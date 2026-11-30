@@ -63,7 +63,7 @@ internal sealed class RacialPowerTest : IGetKey, IBoolValue, IToJson, ISaveGameS
     /// </summary>
     public int Difficulty { get; }
 
-    public bool BoolValue
+    public bool GetBoolValue
     {
         get
         {

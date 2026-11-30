@@ -14,7 +14,7 @@ namespace AngbandOS.Core.Functions;
 internal class ExperiencePointsLostBoolFunction : BoolFunction
 {
     private ExperiencePointsLostBoolFunction(Game game) : base(game) { }
-    public override bool BoolValue => Game.ExperiencePoints.Value < Game.MaxExperienceGained.Value;
+    public override bool GetBoolValue => Game.ExperiencePoints.Value < Game.MaxExperienceGained.Value;
     public override string[]? DependencyNames => new string[]
     {
         nameof(ExperiencePointsIntValue),

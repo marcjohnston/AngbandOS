@@ -72,7 +72,7 @@ internal sealed class TimerScript : EatOrQuaffUniversalScript, IGetKey, IToJson
             Game.MsgPrint(PreMessage);
         }
 
-        if (EnabledBoolPosFunction != null && !EnabledBoolPosFunction.BoolValue)
+        if (EnabledBoolPosFunction != null && !EnabledBoolPosFunction.GetBoolValue)
         {
             return IdentifiedResultEnum.False;
         }

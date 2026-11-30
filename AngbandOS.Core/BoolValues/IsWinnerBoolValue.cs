@@ -6,7 +6,7 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Properties;
 
-internal class IsWinnerBoolProperty : BoolProperty
+internal class IsWinnerBoolValue : BoolValue
 {
-    private IsWinnerBoolProperty(Game game) : base(game) { }
+    private IsWinnerBoolValue(Game game) : base(game) { }
 }

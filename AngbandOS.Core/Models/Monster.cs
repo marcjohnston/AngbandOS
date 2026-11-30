@@ -757,7 +757,7 @@ internal class Monster : IItemContainer, ISaveGameState
             getsAngry = true;
         }
         // If we're unique, don't stay friendly
-        if (IsPet && !Game.IsWizard.BoolValue && Race.Unique)
+        if (IsPet && !Game.IsWizard.GetBoolValue && Race.Unique)
         {
             getsAngry = true;
         }

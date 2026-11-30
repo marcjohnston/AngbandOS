@@ -20,7 +20,7 @@ internal abstract class BoolFunction : IChangeTracker, IGetKey, IBoolValue, ISav
     /// <summary>
     /// Returns the boolean result of the function.  This method provides the implementation for the IConditional interface.
     /// </summary>
-    public abstract bool BoolValue { get; }
+    public abstract bool GetBoolValue { get; }
 
     /// <summary>
     /// Returns true, if there are no dependencies or if any the change tracking on any dependency is flagged as changed.

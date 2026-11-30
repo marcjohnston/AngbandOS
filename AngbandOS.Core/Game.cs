@@ -688,8 +688,8 @@ internal class Game : ISaveGameState
         SpareSpellSlots = (SpareSpellSlotsIntValue)SingletonRepository.Get<Property>(nameof(SpareSpellSlotsIntValue));
         ExperienceLevel = (ExperienceLevelIntValue)SingletonRepository.Get<Property>(nameof(ExperienceLevelIntValue));
         ExperienceMultiplier = (ExperienceMultiplierIntValue)SingletonRepository.Get<Property>(nameof(ExperienceMultiplierIntValue));
-        IsWinner = (IsWinnerBoolProperty)SingletonRepository.Get<Property>(nameof(IsWinnerBoolProperty));
-        IsWizard = (IsWizardBoolProperty)SingletonRepository.Get<Property>(nameof(IsWizardBoolProperty));
+        IsWinner = (IsWinnerBoolValue)SingletonRepository.Get<Property>(nameof(IsWinnerBoolValue));
+        IsWizard = (IsWizardBoolValue)SingletonRepository.Get<Property>(nameof(IsWizardBoolValue));
         PlayerName = (PlayerNameStringProperty)SingletonRepository.Get<Property>(nameof(PlayerNameStringProperty));
         CurrentGameDateTime = (CurrentGameDateTimeValue)SingletonRepository.Get<Property>(nameof(CurrentGameDateTimeValue));
         RefreshMap = (RefreshMapProperty)SingletonRepository.Get<Property>(nameof(RefreshMapProperty));
@@ -850,7 +850,7 @@ internal class Game : ISaveGameState
         {
             {
                 DateTime ct = DateTime.Now; // This needs to be local time.
-                if (IsWinner.BoolValue)
+                if (IsWinner.GetBoolValue)
                 {
                     SetBackground(BackgroundImageEnum.Sunset);
                     PlayMusic(MusicTrackEnum.Victory);
@@ -871,7 +871,7 @@ internal class Game : ISaveGameState
                     buf = $" {buf}";
                 }
 
-                if (IsWinner.BoolValue || ExperienceLevel.Value > Constants.PyMaxLevel)
+                if (IsWinner.GetBoolValue || ExperienceLevel.Value > Constants.PyMaxLevel)
                 {
                     buf += " the Magnificent";
                 }
@@ -895,14 +895,14 @@ internal class Game : ISaveGameState
             FullScreenOverlay = true;
             if (IsDead)
             {
-                if (IsWinner.BoolValue)
+                if (IsWinner.GetBoolValue)
                 {
                     Kingly();
                 }
 
                 //HighScore score = new HighScore(this);
                 PrintTomb();
-                if (IsWizard.BoolValue)
+                if (IsWizard.GetBoolValue)
                 {
                     return;
                 }
@@ -2025,8 +2025,8 @@ internal class Game : ISaveGameState
     /// 
     /// </summary>
     /// <remarks>borg: player->total_winner</remarks>
-    public IsWinnerBoolProperty IsWinner { get; }
-    public IsWizardBoolProperty IsWizard { get; }
+    public IsWinnerBoolValue IsWinner { get; }
+    public IsWizardBoolValue IsWizard { get; }
 
     /// <summary>
     /// Represents the distance that is lit around the player.  The light level is used to determine which grids are lit and which grids are dark.  The light level is also used to determine the maximum distance that the player can see.
@@ -4041,8 +4041,8 @@ internal class Game : ISaveGameState
         }
         SingletonRepository.Get<MonsterRace>(SingletonRepository.Count<MonsterRace>() - 1).MaxNum = 0;
         Food.SetValue(Constants.PyFoodFull - 1);
-        IsWizard.BoolValue = false;
-        IsWinner.BoolValue = false;
+        IsWizard.SetValue(false);
+        IsWinner.SetValue(false);
 
         // Reset the home ownership for the player.
         TownWithHouse = null;
@@ -12590,7 +12590,7 @@ internal class Game : ISaveGameState
                 score += 100;
             }
         }
-        if (IsWinner.BoolValue)
+        if (IsWinner.GetBoolValue)
         {
             score += 1000;
         }
@@ -12963,7 +12963,7 @@ internal class Game : ISaveGameState
             }
             else
             {
-                if (IsWizard.BoolValue && !GetCheck("Die? "))
+                if (IsWizard.GetBoolValue && !GetCheck("Die? "))
                 {
                     Health.AddValue(damage);
                 }
@@ -12977,7 +12977,7 @@ internal class Game : ISaveGameState
                     {
                         DiedFrom += "(?)";
                     }
-                    IsWinner.BoolValue = false;
+                    IsWinner.SetValue(false);
                     IsDead = true;
                     return;
                 }
@@ -15462,7 +15462,7 @@ internal class Game : ISaveGameState
             {
                 flag = true;
             }
-            if (IsWizard.BoolValue)
+            if (IsWizard.GetBoolValue)
             {
                 flag = true;
             }

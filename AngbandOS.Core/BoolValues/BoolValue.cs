@@ -9,9 +9,9 @@ namespace AngbandOS.Core.Properties;
 /// <summary>
 /// Represents a boolean game property.  These properties can be referenced by widgets and conditionals.
 /// </summary>
-internal abstract class BoolProperty : Property, IBoolValue
+internal abstract class BoolValue : Property, IBoolValue
 {
-    protected BoolProperty(Game game) : base(game) { }
+    protected BoolValue(Game game) : base(game) { }
     public override void RestoreGame(RestoreGameState restoreGameState) 
     { 
         base.RestoreGame(restoreGameState);
@@ -23,28 +23,21 @@ internal abstract class BoolProperty : Property, IBoolValue
     /// <summary>
     /// Returns the boolean result of the function.  This method provides the implementation for the IConditional interface.
     /// </summary>
-    public bool BoolValue
+    public bool GetBoolValue => _value;
+    public void SetValue(bool value)
     {
-        get
-        {
-            return _value;
-        }
-        set
-        {
-            // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
-            // Allow derived classes to perform additional after set functionality.
-            OnBeforeSet();
+        // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
+        // Allow derived classes to perform additional after set functionality.
+        OnBeforeSet();
 
-            _value = value;
+        _value = value;
 
-            // Call the set method for the base Property class.
-            SetChangedFlag();
+        // Call the set method for the base Property class.
+        SetChangedFlag();
 
-            // Allow derived classes to perform additional after set functionality.
-            OnAfterSet();
-        }
+        // Allow derived classes to perform additional after set functionality.
+        OnAfterSet();
     }
-
 
     protected virtual void OnBeforeSet() { }
     protected virtual void OnAfterSet() { }
