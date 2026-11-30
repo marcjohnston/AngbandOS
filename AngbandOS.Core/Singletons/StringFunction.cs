@@ -15,7 +15,7 @@ internal abstract class StringFunction : IChangeTracker, IGetKey, IStringValue, 
         Game = game;
     }
 
-    public abstract string StringValue { get; }
+    public abstract string GetStringValue { get; }
     /// <summary>
     /// Returns true, if there are no dependencies or if any the change tracking on any dependency is flagged as changed.
     /// </summary>

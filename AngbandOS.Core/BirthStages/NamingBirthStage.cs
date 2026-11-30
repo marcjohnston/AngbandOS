@@ -11,9 +11,9 @@ internal class NamingBirthStage : BirthStage
     private NamingBirthStage(Game game) : base(game) { }
     public override BirthStage? Render()
     {
-        if (string.IsNullOrEmpty(Game.PlayerName.StringValue))
+        if (string.IsNullOrEmpty(Game.PlayerName.GetStringValue))
         {
-            Game.PlayerName.StringValue = Game.Race.CreateRandomName();
+            Game.PlayerName.SetValue(Game.Race.CreateRandomName());
         }
         Game.InputPlayerName();
         return null;

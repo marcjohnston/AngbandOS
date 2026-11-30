@@ -11,6 +11,6 @@ public class PlayerNameStringWidget : StringWidgetGameConfiguration
 {
     public override int X => 0;
     public override int Y => 1;
-    public override string StringValueName => nameof(PropertiesEnum.PlayerNameStringProperty);
-    public override string[]? ChangeTrackerNames => new string[] { nameof(PropertiesEnum.PlayerNameStringProperty) };
+    public override string StringValueName => nameof(StringValuesEnum.PlayerNameStringValue);
+    public override string[]? ChangeTrackerNames => new string[] { nameof(StringValuesEnum.PlayerNameStringValue) };
 }

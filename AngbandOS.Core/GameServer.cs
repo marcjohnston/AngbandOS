@@ -85,7 +85,7 @@ public class GameServer
             }
             else
             {
-                return Game.PlayerName.StringValue;
+                return Game.PlayerName.GetStringValue;
             }
         }
     }
@@ -250,6 +250,6 @@ public class GameServer
         Game.Play(console, replayPersistentStorage);
         byte[] serializedGameData = SaveGame();
 
-        return new GameResults(Game.IsDead, Game.PlayerName.StringValue, Game.ExperienceLevel.Value, Game.Gold.Value, serializedGameData);
+        return new GameResults(Game.IsDead, Game.PlayerName.GetStringValue, Game.ExperienceLevel.Value, Game.Gold.Value, serializedGameData);
     }
 }

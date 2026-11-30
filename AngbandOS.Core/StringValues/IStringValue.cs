@@ -4,12 +4,12 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Interfaces;
+namespace AngbandOS.Core;
 
 /// <summary>
 /// Represents an interface for a string value that has change tracking associated with it.
 /// </summary>
 internal interface IStringValue
 {
-    string StringValue { get; }
+    string GetStringValue { get; }
 }

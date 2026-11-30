@@ -690,7 +690,7 @@ internal class Game : ISaveGameState
         ExperienceMultiplier = (ExperienceMultiplierIntValue)SingletonRepository.Get<ChangeTracker>(nameof(ExperienceMultiplierIntValue));
         IsWinner = (IsWinnerBoolValue)SingletonRepository.Get<ChangeTracker>(nameof(IsWinnerBoolValue));
         IsWizard = (IsWizardBoolValue)SingletonRepository.Get<ChangeTracker>(nameof(IsWizardBoolValue));
-        PlayerName = (PlayerNameStringProperty)SingletonRepository.Get<ChangeTracker>(nameof(PlayerNameStringProperty));
+        PlayerName = (PlayerNameStringValue)SingletonRepository.Get<ChangeTracker>(nameof(PlayerNameStringValue));
         CurrentGameDateTime = (CurrentGameDateTimeValue)SingletonRepository.Get<ChangeTracker>(nameof(CurrentGameDateTimeValue));
         RefreshMap = (RefreshMapProperty)SingletonRepository.Get<ChangeTracker>(nameof(RefreshMapProperty));
         TrackedMonsterChanged = (TrackedMonsterChangedProperty)SingletonRepository.Get<ChangeTracker>(nameof(TrackedMonsterChangedProperty));
@@ -862,7 +862,7 @@ internal class Game : ISaveGameState
                 }
                 Screen.Clear();
 
-                string buf = PlayerName.StringValue.Trim() + Generation.ToRoman();
+                string buf = PlayerName.GetStringValue.Trim() + Generation.ToRoman();
 
                 // If we're for a generation, we want to skip 'I' (you're simply "John", not "John I")
                 // and prefix with a space if not 'I')
@@ -1036,10 +1036,10 @@ internal class Game : ISaveGameState
             MsgPrint(string.Empty);
             if (IsDead)
             {
-                ConsoleViewPort.PlayerDied(PlayerName.StringValue, DiedFrom, ExperienceLevel.Value);
+                ConsoleViewPort.PlayerDied(PlayerName.GetStringValue, DiedFrom, ExperienceLevel.Value);
 
                 // Store the player info
-                ExPlayer = new ExPlayer(Gender, Race, RaceAtBirth, CharacterClass?.GetType().Name, PrimaryRealm, SecondaryRealm, PlayerName.StringValue, ExperienceLevel.Value, Generation);
+                ExPlayer = new ExPlayer(Gender, Race, RaceAtBirth, CharacterClass?.GetType().Name, PrimaryRealm, SecondaryRealm, PlayerName.GetStringValue, ExperienceLevel.Value, Generation);
                 break;
             }
             DungeonGenerator.GenerateNewLevel();
@@ -1997,7 +1997,7 @@ internal class Game : ISaveGameState
     public MaxManaIntValue MaxMana { get; }
     public ExperiencePointsIntValue ExperiencePoints { get; }
 
-    public StringProperty PlayerName { get; }
+    public StringValue PlayerName { get; }
 
     public SpareSpellSlotsIntValue SpareSpellSlots { get; }
 
@@ -12618,13 +12618,13 @@ internal class Game : ISaveGameState
         while (!Shutdown)
         {
             Screen.Goto(2, col);
-            string? newName = RenderPromptAndGetRecordedString(PlayerName.StringValue, 12);
+            string? newName = RenderPromptAndGetRecordedString(PlayerName.GetStringValue, 12);
             if (newName != null)
             {
-                PlayerName.StringValue = newName;
+                PlayerName.SetValue(newName);
 
                 // Check to see if the name has actually changed (excluding any leading or trailing spaces).
-                if (newName.Trim() != PlayerName.StringValue.Trim())
+                if (newName.Trim() != PlayerName.GetStringValue.Trim())
                 {
                     Generation = 1;
                 }
@@ -12632,8 +12632,8 @@ internal class Game : ISaveGameState
 
             break;
         }
-        PlayerName.StringValue = PlayerName.StringValue.PadRight(12);
-        Screen.Print(ColorEnum.Brown, PlayerName.StringValue, 2, col);
+        PlayerName.SetValue(PlayerName.GetStringValue.PadRight(12));
+        Screen.Print(ColorEnum.Brown, PlayerName.GetStringValue, 2, col);
         //Screen.Clear(22);
     }
 

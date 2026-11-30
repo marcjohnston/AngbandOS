@@ -10,7 +10,7 @@ namespace AngbandOS.Core.Functions;
 internal class DepthStringFunction : StringFunction
 {
     private DepthStringFunction(Game game) : base(game) { } // This object is a singleton.
-    public override string StringValue
+    public override string GetStringValue
     {
         get
         {

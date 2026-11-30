@@ -8,8 +8,7 @@ namespace AngbandOS.Core.Interface;
 
 public enum PropertiesEnum
 {
-    GameMessageStringProperty,
-    PlayerNameStringProperty,
+    GameMessageProperty,
     RefreshMapProperty,
     TrackedMonsterChangedProperty,
     TrackedMonsterNullableMonsterProperty,

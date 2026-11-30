@@ -4,11 +4,11 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Properties;
+namespace AngbandOS.Core;
 
-internal abstract class StringProperty : ChangeTracker, IStringValue
+internal abstract class StringValue : ChangeTracker, IStringValue
 {
-    protected StringProperty(Game game) : base(game) { }
+    protected StringValue(Game game) : base(game) { }
 
     public override void RestoreGame(RestoreGameState restoreGameState)
     {
@@ -22,28 +22,22 @@ internal abstract class StringProperty : ChangeTracker, IStringValue
             (nameof(_value), new StringValueGameStateBag(_value))
         );
     }
-    public string StringValue
+    public string GetStringValue => _value;
+
+    public void SetValue(string value)
     {
-        get
-        {
-            return _value;
-        }
-        set
-        {
-            // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
-            // Allow derived classes to perform additional after set functionality.
-            OnBeforeSet();
+        // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
+        // Allow derived classes to perform additional after set functionality.
+        OnBeforeSet();
 
-            _value = value;
+        _value = value;
 
-            // Call the set method for the base Property class.
-            SetChangedFlag();
+        // Call the set method for the base Property class.
+        SetChangedFlag();
 
-            // Allow derived classes to perform additional after set functionality.
-            OnAfterSet();
-        }
+        // Allow derived classes to perform additional after set functionality.
+        OnAfterSet();
     }
-
 
     protected virtual void OnBeforeSet() { }
     protected virtual void OnAfterSet() { }
