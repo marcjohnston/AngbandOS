@@ -5,7 +5,7 @@ internal class EarthquakeMutationScript : ActiveMutationScript
     public override string Name => "earthquake";
     public override void ExecuteScript()
     {
-        if (!Game.IsQuest(Game.CurrentDepth.GetIntValue) && Game.CurrentDepth.GetIntValue != 0)
+        if (!Game.IsQuest(Game.CurrentDepth.Value) && Game.CurrentDepth.Value != 0)
         {
             Game.Earthquake(Game.MapY.Value, Game.MapX.Value, 10);
         }

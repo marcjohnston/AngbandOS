@@ -243,7 +243,7 @@ internal class SelfKnowledgeScript : Script, IScript, ICastSpellScript, IEatOrQu
         {
             info[infoCount++] = "You are resistant to poison.";
         }
-        if (Game.HasLightResistance.GetBoolValue)
+        if (Game.HasLightResistance.Value)
         {
             info[infoCount++] = "You are resistant to bright light.";
         }

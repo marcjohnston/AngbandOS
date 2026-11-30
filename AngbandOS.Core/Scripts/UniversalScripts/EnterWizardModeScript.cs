@@ -16,7 +16,7 @@ internal class EnterWizardModeScript : UniversalScript
     /// <returns></returns>
     public override void ExecuteScript()
     {
-        if (Game.IsWizard.GetBoolValue)
+        if (Game.IsWizard.Value)
         {
             Game.RenderPromptAndGetRecordedKeystroke("Wizard Command: ", out char cmd);
             foreach (WizardCommand wizardCommand in Game.SingletonRepository.Get<WizardCommand>())

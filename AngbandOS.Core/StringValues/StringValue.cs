@@ -13,16 +13,17 @@ internal abstract class StringValue : Value, IStringValue
     public override void RestoreGame(RestoreGameState restoreGameState)
     {
         base.RestoreGame(restoreGameState);
-        _value = restoreGameState.GetByKey(nameof(_value)).GetString();
+        Value = restoreGameState.GetByKey(nameof(Value)).GetString();
     }
-    private string _value;
+    public string Value { get; private set; }
     public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(base.SaveGame(saveGameState),
-            (nameof(_value), new StringValueGameStateBag(_value))
+            (nameof(Value), new StringValueGameStateBag(Value))
         );
     }
-    public string GetStringValue => _value;
+
+    string IStringValue.GetStringValue => Value;
 
     public void SetValue(string value)
     {
@@ -30,7 +31,7 @@ internal abstract class StringValue : Value, IStringValue
         // Allow derived classes to perform additional after set functionality.
         OnBeforeSet();
 
-        _value = value;
+        Value = value;
 
         // Call the set method for the base Property class.
         SetChangedFlag();
@@ -44,6 +45,6 @@ internal abstract class StringValue : Value, IStringValue
 
     public override string ToString()
     {
-        return _value;
+        return Value;
     }
 }

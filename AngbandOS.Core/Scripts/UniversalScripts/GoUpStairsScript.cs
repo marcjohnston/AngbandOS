@@ -27,7 +27,7 @@ internal class GoUpStairsScript : UniversalScript
         // Use no energy, so monsters in the new level don't get to go first
         Game.EnergyUse = 0;
         // If we're outside then we must be entering a tower
-        if (Game.CurrentDepth.GetIntValue == 0)
+        if (Game.CurrentDepth.Value == 0)
         {
             Game.CurDungeon = Game.Wilderness[Game.WildernessY][Game.WildernessX].Dungeon;
             Game.MsgPrint($"You enter {Game.CurDungeon.Name}");
@@ -43,7 +43,7 @@ internal class GoUpStairsScript : UniversalScript
         if (Game.CurDungeon.Tower)
         {
             int stairLength = Game.DieRoll(5);
-            if (stairLength > Game.CurrentDepth.GetIntValue)
+            if (stairLength > Game.CurrentDepth.Value)
             {
                 stairLength = 1;
             }
@@ -51,13 +51,13 @@ internal class GoUpStairsScript : UniversalScript
             for (int i = 0; i < stairLength; i++)
             {
                 Game.CurrentDepth.AddValue(1);
-                if (Game.IsQuest(Game.CurrentDepth.GetIntValue))
+                if (Game.IsQuest(Game.CurrentDepth.Value))
                 {
                     break;
                 }
             }
             // Make sure we don't go deeper than the dungeon depth
-            if (Game.CurrentDepth.GetIntValue > Game.CurDungeon.MaxLevel)
+            if (Game.CurrentDepth.Value > Game.CurDungeon.MaxLevel)
             {
                 Game.CurrentDepth.SetValue(Game.CurDungeon.MaxLevel);
             }
@@ -66,16 +66,16 @@ internal class GoUpStairsScript : UniversalScript
         {
             // We're not in a tower, so going up decreases our level number
             int j = Game.DieRoll(Game.OneInChanceUpStairsReturnsToTownLevel);
-            if (j > Game.CurrentDepth.GetIntValue)
+            if (j > Game.CurrentDepth.Value)
             {
                 j = 1;
             }
             Game.CurrentDepth.SetValue(-j);
-            if (Game.CurrentDepth.GetIntValue < 0)
+            if (Game.CurrentDepth.Value < 0)
             {
                 Game.CurrentDepth.SetValue(0);
             }
-            if (Game.CurrentDepth.GetIntValue == 0)
+            if (Game.CurrentDepth.Value == 0)
             {
                 Game.WildernessX = Game.CurDungeon.X;
                 Game.WildernessY = Game.CurDungeon.Y;

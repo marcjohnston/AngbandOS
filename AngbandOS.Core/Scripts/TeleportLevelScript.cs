@@ -38,7 +38,7 @@ internal class TeleportLevelScript : Script, IScript, ICastSpellScript, IReadScr
         }
         var downDesc = Game.CurDungeon.Tower ? "You rise up through the ceiling." : "You sink through the floor.";
         var upDesc = Game.CurDungeon.Tower ? "You sink through the floor." : "You rise up through the ceiling.";
-        if (Game.CurrentDepth.GetIntValue <= 0)
+        if (Game.CurrentDepth.Value <= 0)
         {
             Game.MsgPrint(downDesc);
             Game.MsgPrint(string.Empty);
@@ -47,7 +47,7 @@ internal class TeleportLevelScript : Script, IScript, ICastSpellScript, IReadScr
             Game.CurrentDepth.AddValue(1);
             Game.NewLevelFlag = true;
         }
-        else if (Game.IsQuest(Game.CurrentDepth.GetIntValue) || Game.CurrentDepth.GetIntValue >= Game.CurDungeon.MaxLevel)
+        else if (Game.IsQuest(Game.CurrentDepth.Value) || Game.CurrentDepth.Value >= Game.CurDungeon.MaxLevel)
         {
             Game.MsgPrint(upDesc);
             Game.MsgPrint(string.Empty);

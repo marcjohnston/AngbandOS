@@ -15,22 +15,23 @@ internal abstract class BoolValue : Value, IBoolValue
     public override void RestoreGame(RestoreGameState restoreGameState) 
     { 
         base.RestoreGame(restoreGameState);
-        _value = restoreGameState.GetByKey(nameof(_value)).GetBool();
+        Value = restoreGameState.GetByKey(nameof(Value)).GetBool();
     }
 
-    private bool _value;
+    public bool Value { get; private set; }
 
     /// <summary>
     /// Returns the boolean result of the function.  This method provides the implementation for the IConditional interface.
     /// </summary>
-    public bool GetBoolValue => _value;
+    bool IBoolValue.GetBoolValue => Value;
+
     public void SetValue(bool value)
     {
         // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
         // Allow derived classes to perform additional after set functionality.
         OnBeforeSet();
 
-        _value = value;
+        Value = value;
 
         // Call the set method for the base Property class.
         SetChangedFlag();
@@ -44,13 +45,13 @@ internal abstract class BoolValue : Value, IBoolValue
 
     public override string ToString()
     {
-        return _value.ToString();
+        return Value.ToString();
     }
 
     public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(base.SaveGame(saveGameState),
-            (nameof(_value), saveGameState.CreateGameStateBag(_value))
+            (nameof(Value), saveGameState.CreateGameStateBag(Value))
         );
     }
 }

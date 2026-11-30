@@ -853,7 +853,7 @@ internal class Game : ISaveGameState
         {
             {
                 DateTime ct = DateTime.Now; // This needs to be local time.
-                if (IsWinner.GetBoolValue)
+                if (IsWinner.Value)
                 {
                     SetBackground(BackgroundImageEnum.Sunset);
                     PlayMusic(MusicTrackEnum.Victory);
@@ -865,7 +865,7 @@ internal class Game : ISaveGameState
                 }
                 Screen.Clear();
 
-                string buf = PlayerName.GetStringValue.Trim() + Generation.ToRoman();
+                string buf = PlayerName.Value.Trim() + Generation.ToRoman();
 
                 // If we're for a generation, we want to skip 'I' (you're simply "John", not "John I")
                 // and prefix with a space if not 'I')
@@ -874,7 +874,7 @@ internal class Game : ISaveGameState
                     buf = $" {buf}";
                 }
 
-                if (IsWinner.GetBoolValue || ExperienceLevel.Value > Constants.PyMaxLevel)
+                if (IsWinner.Value || ExperienceLevel.Value > Constants.PyMaxLevel)
                 {
                     buf += " the Magnificent";
                 }
@@ -898,14 +898,14 @@ internal class Game : ISaveGameState
             FullScreenOverlay = true;
             if (IsDead)
             {
-                if (IsWinner.GetBoolValue)
+                if (IsWinner.Value)
                 {
                     Kingly();
                 }
 
                 //HighScore score = new HighScore(this);
                 PrintTomb();
-                if (IsWizard.GetBoolValue)
+                if (IsWizard.Value)
                 {
                     return;
                 }
@@ -1039,10 +1039,10 @@ internal class Game : ISaveGameState
             MsgPrint(string.Empty);
             if (IsDead)
             {
-                ConsoleViewPort.PlayerDied(PlayerName.GetStringValue, DiedFrom, ExperienceLevel.Value);
+                ConsoleViewPort.PlayerDied(PlayerName.Value, DiedFrom, ExperienceLevel.Value);
 
                 // Store the player info
-                ExPlayer = new ExPlayer(Gender, Race, RaceAtBirth, CharacterClass?.GetType().Name, PrimaryRealm, SecondaryRealm, PlayerName.GetStringValue, ExperienceLevel.Value, Generation);
+                ExPlayer = new ExPlayer(Gender, Race, RaceAtBirth, CharacterClass?.GetType().Name, PrimaryRealm, SecondaryRealm, PlayerName.Value, ExperienceLevel.Value, Generation);
                 break;
             }
             DungeonGenerator.GenerateNewLevel();
@@ -4164,7 +4164,7 @@ internal class Game : ISaveGameState
         oldStore.MoveInventoryToAnotherStore(newStore);
     }
 
-    public int Difficulty => CurrentDepth.GetIntValue + DungeonDifficulty;
+    public int Difficulty => CurrentDepth.Value + DungeonDifficulty;
 
     public void ActivateDreadCurse()
     {
@@ -4821,7 +4821,7 @@ internal class Game : ISaveGameState
         {
             number = 0;
         }
-        if (IsQuest(CurrentDepth.GetIntValue) && rPtr.Guardian)
+        if (IsQuest(CurrentDepth.Value) && rPtr.Guardian)
         {
             qIdx = GetQuestNumber();
             Quests[qIdx].Killed++;
@@ -4886,7 +4886,7 @@ internal class Game : ISaveGameState
         }
         else
         {
-            if (CurrentDepth.GetIntValue < CurDungeon.MaxLevel)
+            if (CurrentDepth.Value < CurDungeon.MaxLevel)
             {
                 while (!CaveValidBold(y, x))
                 {
@@ -5237,11 +5237,11 @@ internal class Game : ISaveGameState
         {
             MaxLevelGained = ExperienceLevel.Value;
         }
-        if (CurDungeon.RecallLevel < CurrentDepth.GetIntValue)
+        if (CurDungeon.RecallLevel < CurrentDepth.Value)
         {
-            CurDungeon.RecallLevel = CurrentDepth.GetIntValue;
+            CurDungeon.RecallLevel = CurrentDepth.Value;
         }
-        if (IsQuest(CurrentDepth.GetIntValue))
+        if (IsQuest(CurrentDepth.Value))
         {
             if (CurDungeon.Tower)
             {
@@ -5252,7 +5252,7 @@ internal class Game : ISaveGameState
                 CreateDownStair = false;
             }
         }
-        if (CurrentDepth.GetIntValue <= 0)
+        if (CurrentDepth.Value <= 0)
         {
             CreateDownStair = false;
             CreateUpStair = false;
@@ -5302,7 +5302,7 @@ internal class Game : ISaveGameState
         {
             return;
         }
-        if (IsQuest(CurrentDepth.GetIntValue))
+        if (IsQuest(CurrentDepth.Value))
         {
             QuestDiscovery();
         }
@@ -5313,7 +5313,7 @@ internal class Game : ISaveGameState
             RunScript(nameof(EnterStoreScript));
             CameFrom = LevelStartEnum.StartRandom;
         }
-        if (CurrentDepth.GetIntValue == 0)
+        if (CurrentDepth.Value == 0)
         {
             if (Difficulty == 0)
             {
@@ -5326,7 +5326,7 @@ internal class Game : ISaveGameState
         }
         else
         {
-            if (IsQuest(CurrentDepth.GetIntValue))
+            if (IsQuest(CurrentDepth.Value))
             {
                 PlayMusic(MusicTrackEnum.QuestLevel);
             }
@@ -5379,7 +5379,7 @@ internal class Game : ISaveGameState
                 break;
             }
             Tick();
-            if (IsFeelTime && CurrentDepth.GetIntValue > 0)
+            if (IsFeelTime && CurrentDepth.Value > 0)
             {
                 RunScript(nameof(SayFeelingScript));
             }
@@ -5679,7 +5679,7 @@ internal class Game : ISaveGameState
             MsgPrint("All Hallows Eve and the ghouls come out to play...");
             SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(UndeadMonsterRaceFilter)), true, false);
         }
-        if (CurrentDepth.GetIntValue <= 0)
+        if (CurrentDepth.Value <= 0)
         {
             if (IsDawn)
             {
@@ -5971,7 +5971,7 @@ internal class Game : ISaveGameState
             if (WordOfRecallDelay == 0)
             {
                 Disturb(false);
-                if (CurrentDepth.GetIntValue != 0)
+                if (CurrentDepth.Value != 0)
                 {
                     MsgPrint(CurDungeon.Tower ? "You feel yourself yanked downwards!" : "You feel yourself yanked upwards!");
                     MsgPrint(string.Empty);
@@ -6005,7 +6005,7 @@ internal class Game : ISaveGameState
                     WildernessX = CurDungeon.X;
                     WildernessY = CurDungeon.Y;
                     CurrentDepth.SetValue(CurDungeon.RecallLevel);
-                    if (CurrentDepth.GetIntValue < 1)
+                    if (CurrentDepth.Value < 1)
                     {
                         CurrentDepth.SetValue(1);
                     }
@@ -6367,7 +6367,7 @@ internal class Game : ISaveGameState
         if (flag)
         {
             MsgPrint("There is a searing blast of light!");
-            if (!HasBlindnessResistance && !HasLightResistance.GetBoolValue)
+            if (!HasBlindnessResistance && !HasLightResistance.Value)
             {
                 BlindnessTimer.AddTimer(10 + DieRoll(10));
             }
@@ -10419,7 +10419,7 @@ internal class Game : ISaveGameState
     {
         get
         {
-            return CurrentGameDateTime.GetDateAndTimeValue - _gameStartDateTime;
+            return CurrentGameDateTime.Value - _gameStartDateTime;
         }
     }
 
@@ -10435,7 +10435,7 @@ internal class Game : ISaveGameState
     {
         get
         {
-            return (CurrentGameDateTime.GetDateAndTimeValue >= _dawn) && (CurrentGameDateTime.GetDateAndTimeValue <= _dusk);
+            return (CurrentGameDateTime.Value >= _dawn) && (CurrentGameDateTime.Value <= _dusk);
         }
     }
 
@@ -10470,11 +10470,11 @@ internal class Game : ISaveGameState
 
     public void Tick()
     {
-        var oldDateTime = CurrentGameDateTime.GetDateAndTimeValue;
+        var oldDateTime = CurrentGameDateTime.Value;
         var oldDay = oldDateTime.DayOfYear;
         _currentTurn++;
-        CurrentGameDateTime.SetValue(CurrentGameDateTime.GetDateAndTimeValue + _tick);
-        var newDay = CurrentGameDateTime.GetDateAndTimeValue.DayOfYear;
+        CurrentGameDateTime.SetValue(CurrentGameDateTime.Value + _tick);
+        var newDay = CurrentGameDateTime.Value.DayOfYear;
         IsBirthday = false;
         IsDawn = false;
         IsDusk = false;
@@ -10503,25 +10503,25 @@ internal class Game : ISaveGameState
                 IsHalloween = true;
             }
         }
-        if (oldDateTime < _dawn && CurrentGameDateTime.GetDateAndTimeValue >= _dawn)
+        if (oldDateTime < _dawn && CurrentGameDateTime.Value >= _dawn)
         {
             IsDawn = true;
         }
-        if (oldDateTime < _dusk && CurrentGameDateTime.GetDateAndTimeValue >= _dusk)
+        if (oldDateTime < _dusk && CurrentGameDateTime.Value >= _dusk)
         {
             IsDusk = true;
         }
-        var year = CurrentGameDateTime.GetDateAndTimeValue.Year;
+        var year = CurrentGameDateTime.Value.Year;
         if (year > 1297)
         {
-            CurrentGameDateTime.SetValue(CurrentGameDateTime.GetDateAndTimeValue.AddYears(1297 - year));
+            CurrentGameDateTime.SetValue(CurrentGameDateTime.Value.AddYears(1297 - year));
         }
 
     }
 
     public void ToNextDawn()
     {
-        var midnight = new DateTime(CurrentGameDateTime.GetDateAndTimeValue.Year, CurrentGameDateTime.GetDateAndTimeValue.Month, CurrentGameDateTime.GetDateAndTimeValue.Day, 0, 0, 0);
+        var midnight = new DateTime(CurrentGameDateTime.Value.Year, CurrentGameDateTime.Value.Month, CurrentGameDateTime.Value.Day, 0, 0, 0);
         midnight += new TimeSpan(1, 0, 0, 0);
         CurrentGameDateTime.SetValue(midnight);
         RecalculateDawnAndDusk();
@@ -10532,7 +10532,7 @@ internal class Game : ISaveGameState
 
     public void ToNextDusk()
     {
-        var midnight = new DateTime(CurrentGameDateTime.GetDateAndTimeValue.Year, CurrentGameDateTime.GetDateAndTimeValue.Month, CurrentGameDateTime.GetDateAndTimeValue.Day, 0, 0, 0);
+        var midnight = new DateTime(CurrentGameDateTime.Value.Year, CurrentGameDateTime.Value.Month, CurrentGameDateTime.Value.Day, 0, 0, 0);
         midnight += new TimeSpan(1, 0, 0, 0);
         CurrentGameDateTime.SetValue(midnight);
         RecalculateDawnAndDusk();
@@ -10543,7 +10543,7 @@ internal class Game : ISaveGameState
 
     private void RecalculateDawnAndDusk()
     {
-        var midnight = new DateTime(CurrentGameDateTime.GetDateAndTimeValue.Year, CurrentGameDateTime.GetDateAndTimeValue.Month, CurrentGameDateTime.GetDateAndTimeValue.Day, 0, 0, 0);
+        var midnight = new DateTime(CurrentGameDateTime.Value.Year, CurrentGameDateTime.Value.Month, CurrentGameDateTime.Value.Day, 0, 0, 0);
         var n = midnight.DayOfYear;
         var delta = 23.45 * Math.Sin((360.0 / 365.0 * (n + 284)) * (Math.PI / 180.0)) * (Math.PI / 180.0);
         const double phi = 50.838 * (Math.PI / 180.0);
@@ -10559,7 +10559,7 @@ internal class Game : ISaveGameState
 
     private void ReverseEngineerTurn()
     {
-        var totalTime = CurrentGameDateTime.GetDateAndTimeValue - _gameStartDateTime;
+        var totalTime = CurrentGameDateTime.Value - _gameStartDateTime;
         var milliseconds = totalTime.TotalMilliseconds;
         _currentTurn = (int)(milliseconds / MillisecondsPerTurn);
     }
@@ -10571,7 +10571,7 @@ internal class Game : ISaveGameState
         bool startAtDusk = Race.RestsTillDuskInsteadOfDawn;
         int startDate = DieRoll(365);
         CurrentGameDateTime.SetValue(new DateTime(1297, 1, 1, 0, 0, 0, 0));
-        CurrentGameDateTime.SetValue(CurrentGameDateTime.GetDateAndTimeValue.AddDays(startDate - 1));
+        CurrentGameDateTime.SetValue(CurrentGameDateTime.Value.AddDays(startDate - 1));
         _birthday = startDate;
         RecalculateDawnAndDusk();
         if (startAtDusk)
@@ -12047,7 +12047,7 @@ internal class Game : ISaveGameState
     {
         for (int i = 0; i < Quests.Count; i++)
         {
-            if (Quests[i].Level == CurrentDepth.GetIntValue && Quests[i].Dungeon == CurDungeon)
+            if (Quests[i].Level == CurrentDepth.Value && Quests[i].Dungeon == CurDungeon)
             {
                 return i;
             }
@@ -12592,7 +12592,7 @@ internal class Game : ISaveGameState
                 score += 100;
             }
         }
-        if (IsWinner.GetBoolValue)
+        if (IsWinner.Value)
         {
             score += 1000;
         }
@@ -12620,13 +12620,13 @@ internal class Game : ISaveGameState
         while (!Shutdown)
         {
             Screen.Goto(2, col);
-            string? newName = RenderPromptAndGetRecordedString(PlayerName.GetStringValue, 12);
+            string? newName = RenderPromptAndGetRecordedString(PlayerName.Value, 12);
             if (newName != null)
             {
                 PlayerName.SetValue(newName);
 
                 // Check to see if the name has actually changed (excluding any leading or trailing spaces).
-                if (newName.Trim() != PlayerName.GetStringValue.Trim())
+                if (newName.Trim() != PlayerName.Value.Trim())
                 {
                     Generation = 1;
                 }
@@ -12634,8 +12634,8 @@ internal class Game : ISaveGameState
 
             break;
         }
-        PlayerName.SetValue(PlayerName.GetStringValue.PadRight(12));
-        Screen.Print(ColorEnum.Brown, PlayerName.GetStringValue, 2, col);
+        PlayerName.SetValue(PlayerName.Value.PadRight(12));
+        Screen.Print(ColorEnum.Brown, PlayerName.Value, 2, col);
         //Screen.Clear(22);
     }
 
@@ -12965,7 +12965,7 @@ internal class Game : ISaveGameState
             }
             else
             {
-                if (IsWizard.GetBoolValue && !GetCheck("Die? "))
+                if (IsWizard.Value && !GetCheck("Die? "))
                 {
                     Health.AddValue(damage);
                 }
@@ -13980,11 +13980,11 @@ internal class Game : ISaveGameState
             return;
         }
         int trapType = DieRoll(16);
-        if (IsQuest(CurrentDepth.GetIntValue))
+        if (IsQuest(CurrentDepth.Value))
         {
             trapType = DieRoll(15);
         }
-        if (CurrentDepth.GetIntValue >= CurDungeon.MaxLevel)
+        if (CurrentDepth.Value >= CurDungeon.MaxLevel)
         {
             trapType = DieRoll(15);
         }
@@ -15464,7 +15464,7 @@ internal class Game : ISaveGameState
             {
                 flag = true;
             }
-            if (IsWizard.GetBoolValue)
+            if (IsWizard.Value)
             {
                 flag = true;
             }

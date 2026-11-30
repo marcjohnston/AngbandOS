@@ -93,7 +93,7 @@ internal class MonsterKnowledge : ISaveGameState
     {
         MonsterKnowledge knowledge = this;
         StringBuilder _description = new StringBuilder();
-        if (Game.IsWizard.GetBoolValue)
+        if (Game.IsWizard.Value)
         {
             knowledge = new MonsterKnowledge(Game, _monsterRace);
             for (int m = 0; m < _monsterRace.Attacks.Length; m++)

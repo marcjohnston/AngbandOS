@@ -549,7 +549,7 @@ internal class JournalScript : UniversalScript
         }
         for (int i = 1; i < Game.SingletonRepository.Count<MonsterRace>(); i++)
         {
-            if (Game.SingletonRepository.Get<MonsterRace>(i).Knowledge.RSights != 0 || Game.IsWizard.GetBoolValue)
+            if (Game.SingletonRepository.Get<MonsterRace>(i).Knowledge.RSights != 0 || Game.IsWizard.Value)
             {
                 seen[maxSeen] = i;
                 maxSeen++;
@@ -834,7 +834,7 @@ internal class JournalScript : UniversalScript
             recallTown = "your house in " + Game.TownWithHouse.Dungeon.Shortname;
         }
         Game.Screen.Print(ColorEnum.Brown,
-            Game.CurrentDepth.GetIntValue == 0
+            Game.CurrentDepth.Value == 0
                 ? $"If you recall now, you will return to level {recallLev} of {recallDungeon}."
                 : $"If you recall now, you will return to {recallTown}.", 6, 0);
         string description =
@@ -859,7 +859,7 @@ internal class JournalScript : UniversalScript
         {
             MonsterRace monster = Game.SingletonRepository.Get<MonsterRace>(i);
             if (monster.Unique &&
-                (monster.Knowledge.RSights > 0 || Game.IsWizard.GetBoolValue))
+                (monster.Knowledge.RSights > 0 || Game.IsWizard.Value))
             {
                 names[maxCount] = monster.FriendlyName;
                 bool dead = monster.MaxNum == 0;

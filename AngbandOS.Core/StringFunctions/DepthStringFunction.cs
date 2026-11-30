@@ -15,7 +15,7 @@ internal class DepthStringFunction : StringFunction
         get
         {
             string depth;
-            if (Game.CurrentDepth.GetIntValue == 0)
+            if (Game.CurrentDepth.Value == 0)
             {
                 if (Game.Wilderness[Game.WildernessY][Game.WildernessX].Dungeon != null)
                 {
@@ -31,7 +31,7 @@ internal class DepthStringFunction : StringFunction
             {
                 depth = $"lvl {Game.CurrentDepth}+{Game.DungeonDifficulty}";
                 Game.CurDungeon.KnownOffset = true;
-                if (Game.CurrentDepth.GetIntValue == Game.CurDungeon.MaxLevel)
+                if (Game.CurrentDepth.Value == Game.CurDungeon.MaxLevel)
                 {
                     Game.CurDungeon.KnownDepth = true;
                 }

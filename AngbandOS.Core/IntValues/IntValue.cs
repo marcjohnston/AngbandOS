@@ -17,7 +17,7 @@ internal abstract class IntValue : Value, IIntValue
 
     public int Value { get; private set; }
 
-    public int GetIntValue => Value;
+    int IIntValue.GetIntValue => Value;
 
     public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
     {

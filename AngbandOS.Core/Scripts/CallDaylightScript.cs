@@ -22,7 +22,7 @@ internal class CallDaylightScript : Script, IScript, ICastSpellScript
     public void ExecuteScript()
     {
         Game.RunScript(nameof(LightAreaScript));
-        if (!Game.Race.IsBurnedBySunlight || Game.HasLightResistance.GetBoolValue)
+        if (!Game.Race.IsBurnedBySunlight || Game.HasLightResistance.Value)
         {
             return;
         }

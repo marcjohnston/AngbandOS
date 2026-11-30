@@ -11,7 +11,7 @@ internal class LightSpellResistantDetection : SpellResistantDetection
     private LightSpellResistantDetection(Game game) : base(game) { }
     public override void Learn(Monster monster)
     {
-        if (Game.HasLightResistance.GetBoolValue)
+        if (Game.HasLightResistance.Value)
         {
             monster.SmResLight = true;
         }

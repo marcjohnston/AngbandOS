@@ -14,7 +14,7 @@ internal class LightPlayerEffect : PlayerEffectUniversalScript
     {
         bool blind = Game.BlindnessTimer.Value != 0;
         string killer = mPtr.IndefiniteVisibleName;
-        if (Game.HasLightResistance.GetBoolValue)
+        if (Game.HasLightResistance.Value)
         {
             dam *= 4;
             dam /= Game.DieRoll(6) + 6;

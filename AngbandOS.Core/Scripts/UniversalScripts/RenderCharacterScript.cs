@@ -445,7 +445,7 @@ internal class RenderCharacterScript : UniversalScript
         {
             Game.Screen.Print(ColorEnum.Blue, "Magic       :", 6, 1);
         }
-        Game.Screen.Print(ColorEnum.Brown, Game.PlayerName.GetStringValue, 2, 15);
+        Game.Screen.Print(ColorEnum.Brown, Game.PlayerName.Value, 2, 15);
         Game.Screen.Print(ColorEnum.Brown, Game.Gender.Title, 3, 15);
         Game.Screen.Print(ColorEnum.Brown, Game.Race.Title, 4, 15);
         Game.Screen.Print(ColorEnum.Brown, Game.CharacterClass.ClassSubName(Game.PrimaryRealm), 5, 15);

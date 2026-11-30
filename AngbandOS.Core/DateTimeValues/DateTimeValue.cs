@@ -11,24 +11,24 @@ internal abstract class DateTimeValue : Value, IDateAndTimeValue
     protected DateTimeValue(Game game) : base(game) { }
     protected DateTimeValue(Game game, RestoreGameState restoreGameState) : base(game, restoreGameState)
     {
-        _value = restoreGameState.GetByKey(nameof(_value)).GetDateTime();
+        Value = restoreGameState.GetByKey(nameof(Value)).GetDateTime();
     }
 
     public override void RestoreGame(RestoreGameState restoreGameState)
     {
         base.RestoreGame(restoreGameState);
-        _value = restoreGameState.GetByKey(nameof(_value)).GetDateTime();
+        Value = restoreGameState.GetByKey(nameof(Value)).GetDateTime();
     }
     
-    private DateTime _value;
+    public DateTime Value { get; private set; }
     public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(base.SaveGame(saveGameState),
-            (nameof(_value), new DateTimeValueGameStateBag(_value))
+            (nameof(Value), new DateTimeValueGameStateBag(Value))
         );
     }
 
-    public DateTime GetDateAndTimeValue => _value;
+    DateTime IDateAndTimeValue.GetDateAndTimeValue => Value;
 
     public void SetValue(DateTime value)
     {
@@ -36,7 +36,7 @@ internal abstract class DateTimeValue : Value, IDateAndTimeValue
         // Allow derived classes to perform additional after set functionality.
         OnBeforeSet();
 
-        _value = value;
+        Value = value;
 
         // Call the set method for the base Property class.
         SetChangedFlag();
@@ -50,6 +50,6 @@ internal abstract class DateTimeValue : Value, IDateAndTimeValue
 
     public override string ToString()
     {
-        return _value.ToString();
+        return Value.ToString();
     }
 }

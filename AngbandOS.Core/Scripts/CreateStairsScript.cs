@@ -27,11 +27,11 @@ internal class CreateStairsScript : Script, IScript, ICastSpellScript
             return;
         }
         Game.DeleteObject(Game.MapY.Value, Game.MapX.Value);
-        if (Game.CurrentDepth.GetIntValue <= 0)
+        if (Game.CurrentDepth.Value <= 0)
         {
             Game.CaveSetFeat(Game.MapY.Value, Game.MapX.Value, Game.DownStaircaseTile);
         }
-        else if (Game.IsQuest(Game.CurrentDepth.GetIntValue) || Game.CurrentDepth.GetIntValue >= Game.CurDungeon.MaxLevel)
+        else if (Game.IsQuest(Game.CurrentDepth.Value) || Game.CurrentDepth.Value >= Game.CurDungeon.MaxLevel)
         {
             Game.CaveSetFeat(Game.MapY.Value, Game.MapX.Value, Game.CurDungeon.Tower ? Game.DownStaircaseTile : Game.UpStaircaseTile);
         }

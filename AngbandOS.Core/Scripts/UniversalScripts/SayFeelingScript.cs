@@ -16,7 +16,7 @@ internal class SayFeelingScript : UniversalScript
     /// <returns></returns>
     public override void ExecuteScript()
     {
-        if (Game.CurrentDepth.GetIntValue > 0)
+        if (Game.CurrentDepth.Value > 0)
         {
             string[] DangerFeelingText =
             {
