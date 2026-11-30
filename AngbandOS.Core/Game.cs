@@ -678,6 +678,7 @@ internal class Game : ISaveGameState
         IsWinner = SingletonRepository.Get<BoolValue>(nameof(IsWinnerBoolValue));
         IsWizard = SingletonRepository.Get<BoolValue>(nameof(IsWizardBoolValue));
         HasLightResistance = SingletonRepository.Get<BoolValue>(nameof(HasLightResistanceBoolValue));
+
         CurrentDepth = SingletonRepository.Get<IntValue>(nameof(CurrentDepthIntValue));
         Gold = SingletonRepository.Get<IntValue>(nameof(GoldIntValue));
         Mana = SingletonRepository.Get<IntValue>(nameof(ManaIntValue));
@@ -700,31 +701,32 @@ internal class Game : ISaveGameState
         TrackedMonsterChanged = (TrackedMonsterChangedProperty)SingletonRepository.Get<Value>(nameof(TrackedMonsterChangedProperty));
         TrackedMonster = (TrackedMonsterNullableMonsterProperty)SingletonRepository.Get<Value>(nameof(TrackedMonsterNullableMonsterProperty));
 
-        AcidResistanceTimer = (AcidResistanceTimer)SingletonRepository.Get<Timer>(nameof(Timers.AcidResistanceTimer));
-        BleedingTimer = (BleedingTimer)SingletonRepository.Get<Timer>(nameof(Timers.BleedingTimer));
-        BlessingTimer = (BlessingTimer)SingletonRepository.Get<Timer>(nameof(Timers.BlessingTimer));
-        BlindnessTimer = (BlindnessTimer)SingletonRepository.Get<Timer>(nameof(Timers.BlindnessTimer));
-        ColdResistanceTimer = (ColdResistanceTimer)SingletonRepository.Get<Timer>(nameof(Timers.ColdResistanceTimer));
-        ConfusionTimer = (ConfusingTimer)SingletonRepository.Get<Timer>(nameof(Timers.ConfusingTimer));
-        EtherealnessTimer = (EtherealnessTimer)SingletonRepository.Get<Timer>(nameof(Timers.EtherealnessTimer));
-        FearTimer = (FearTimer)SingletonRepository.Get<Timer>(nameof(Timers.FearTimer));
-        FireResistanceTimer = (FireResistanceTimer)SingletonRepository.Get<Timer>(nameof(Timers.FireResistanceTimer));
-        HallucinationsTimer = (HallucinatingTimer)SingletonRepository.Get<Timer>(nameof(Timers.HallucinatingTimer));
-        HasteTimer = (HasteTimer)SingletonRepository.Get<Timer>(nameof(Timers.HasteTimer));
-        HeroismTimer = (HeroismTimer)SingletonRepository.Get<Timer>(nameof(Timers.HeroismTimer));
-        InfravisionTimer = (InfravisionTimer)SingletonRepository.Get<Timer>(nameof(Timers.InfravisionTimer));
-        InvulnerabilityTimer = (InvulnerabilityTimer)SingletonRepository.Get<Timer>(nameof(Timers.InvulnerabilityTimer));
-        LightningResistanceTimer = (LightningResistanceTimer)SingletonRepository.Get<Timer>(nameof(Timers.LightningResistanceTimer));
-        ParalysisTimer = (ParalysisTimer)SingletonRepository.Get<Timer>(nameof(Timers.ParalysisTimer));
-        PoisonTimer = (PoisoningTimer)SingletonRepository.Get<Timer>(nameof(Timers.PoisoningTimer));
-        PoisonResistanceTimer = (PoisonResistanceTimer)SingletonRepository.Get<Timer>(nameof(Timers.PoisonResistanceTimer));
-        ProtectionFromEvilTimer = (ProtectionFromEvilTimer)SingletonRepository.Get<Timer>(nameof(Timers.ProtectionFromEvilTimer));
-        SeeInvisibilityTimer = (SeeInvisibilityTimer)SingletonRepository.Get<Timer>(nameof(Timers.SeeInvisibilityTimer));
-        SlowTimer = (SlowTimer)SingletonRepository.Get<Timer>(nameof(Timers.SlowTimer));
-        StoneskinTimer = (StoneskinTimer)SingletonRepository.Get<Timer>(nameof(Timers.StoneskinTimer));
-        StunTimer = (StunningTimer)SingletonRepository.Get<Timer>(nameof(Timers.StunningTimer));
-        SuperheroismTimer = (SuperheroismTimer)SingletonRepository.Get<Timer>(nameof(Timers.SuperheroismTimer));
-        TelepathyTimer = (TelepathyTimer)SingletonRepository.Get<Timer>(nameof(Timers.TelepathyTimer));
+        AcidResistanceTimer = SingletonRepository.Get<Timer>(nameof(Timers.AcidResistanceTimer));
+        BleedingTimer = SingletonRepository.Get<Timer>(nameof(Timers.BleedingTimer));
+        BlessingTimer = SingletonRepository.Get<Timer>(nameof(Timers.BlessingTimer));
+        BlindnessTimer = SingletonRepository.Get<Timer>(nameof(Timers.BlindnessTimer));
+        ColdResistanceTimer = SingletonRepository.Get<Timer>(nameof(Timers.ColdResistanceTimer));
+        ConfusionTimer = SingletonRepository.Get<Timer>(nameof(Timers.ConfusingTimer));
+        EtherealnessTimer = SingletonRepository.Get<Timer>(nameof(Timers.EtherealnessTimer));
+        FearTimer = SingletonRepository.Get<Timer>(nameof(Timers.FearTimer));
+        FireResistanceTimer = SingletonRepository.Get<Timer>(nameof(Timers.FireResistanceTimer));
+        HallucinationsTimer = SingletonRepository.Get<Timer>(nameof(Timers.HallucinatingTimer));
+        HasteTimer = SingletonRepository.Get<Timer>(nameof(Timers.HasteTimer));
+        HeroismTimer = SingletonRepository.Get<Timer>(nameof(Timers.HeroismTimer));
+        InfravisionTimer = SingletonRepository.Get<Timer>(nameof(Timers.InfravisionTimer));
+        InvulnerabilityTimer = SingletonRepository.Get<Timer>(nameof(Timers.InvulnerabilityTimer));
+        LightningResistanceTimer = SingletonRepository.Get<Timer>(nameof(Timers.LightningResistanceTimer));
+        ParalysisTimer = SingletonRepository.Get<Timer>(nameof(Timers.ParalysisTimer));
+        PoisonTimer = SingletonRepository.Get<Timer>(nameof(Timers.PoisoningTimer));
+        PoisonResistanceTimer = SingletonRepository.Get<Timer>(nameof(Timers.PoisonResistanceTimer));
+        ProtectionFromEvilTimer = SingletonRepository.Get<Timer>(nameof(Timers.ProtectionFromEvilTimer));
+        SeeInvisibilityTimer = SingletonRepository.Get<Timer>(nameof(Timers.SeeInvisibilityTimer));
+        SlowTimer = SingletonRepository.Get<Timer>(nameof(Timers.SlowTimer));
+        StoneskinTimer = SingletonRepository.Get<Timer>(nameof(Timers.StoneskinTimer));
+        StunTimer = SingletonRepository.Get<Timer>(nameof(Timers.StunningTimer));
+        SuperheroismTimer = SingletonRepository.Get<Timer>(nameof(Timers.SuperheroismTimer));
+        TelepathyTimer = SingletonRepository.Get<Timer>(nameof(Timers.TelepathyTimer));
+
         PackWieldSlot = (PackWieldSlot)SingletonRepository.Get<WieldSlot>(nameof(Core.PackWieldSlot));
         #endregion
 
