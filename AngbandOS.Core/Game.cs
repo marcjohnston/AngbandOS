@@ -10431,7 +10431,7 @@ internal class Game : ISaveGameState
         }
     }
 
-    public bool IsLight
+    public bool IsDaytime
     {
         get
         {

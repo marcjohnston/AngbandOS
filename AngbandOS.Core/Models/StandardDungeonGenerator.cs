@@ -1792,7 +1792,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
             MakeCornerTowers(Game.WildernessX, Game.WildernessY);
             MakeTownContents();
             Game.ResolvePaths();
-            if (Game.IsLight)
+            if (Game.IsDaytime)
             {
                 for (int y = 0; y < Game.CurHgt; y++)
                 {
@@ -2641,7 +2641,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
                     }
                 }
             }
-            if (Game.IsLight)
+            if (Game.IsDaytime)
             {
                 for (y = 0; y < Game.CurHgt; y++)
                 {
