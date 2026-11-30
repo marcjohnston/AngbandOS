@@ -50,7 +50,7 @@ internal abstract class Value : IChangeTracker, IGetKey, ISaveGameState
     /// <summary>
     /// Returns true, when the value has changed.  Use the <see cref="ClearChangedFlag"/> to reset the flag.
     /// </summary>
-    public virtual bool IsChanged { get; private set; }
+    public bool IsChanged { get; private set; }
 
     public virtual string Key => GetType().Name;
 
