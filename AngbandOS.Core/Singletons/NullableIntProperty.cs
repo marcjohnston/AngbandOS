@@ -6,7 +6,7 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Properties;
 
-internal abstract class NullableIntProperty : Property, INullIntValue
+internal abstract class NullableIntProperty : ChangeTracker, INullIntValue
 {
     private NullableIntProperty(Game game) : base(game) { }
 

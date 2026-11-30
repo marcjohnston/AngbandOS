@@ -332,7 +332,7 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<MutationAttackType>();
         RegisterIndex<PlayerEffectUniversalScript>();
         RegisterIndex<ProbabilityExpression>();
-        RegisterIndex<Property>();
+        RegisterIndex<ChangeTracker>();
         RegisterIndex<Race>();
         RegisterIndex<Reward>();
         RegisterIndex<RoomLayout>();

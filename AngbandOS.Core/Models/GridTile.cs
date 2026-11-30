@@ -30,7 +30,7 @@ internal class GridTile : IItemContainer, ISaveGameState
     public GridTile(Game game)
     {
         Game = game;
-        _trapsDetectedProperty = (TrapsDetectedProperty)Game.SingletonRepository.Get<Property>(nameof(TrapsDetectedProperty));
+        _trapsDetectedProperty = (TrapsDetectedProperty)Game.SingletonRepository.Get<ChangeTracker>(nameof(TrapsDetectedProperty));
         _backgroundFeature = Game.SingletonRepository.Get<Tile>(nameof(NothingTile));
         _featureType = _backgroundFeature;
     }

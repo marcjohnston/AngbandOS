@@ -6,7 +6,7 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Properties;
 
-internal abstract class StringProperty : Property, IStringValue
+internal abstract class StringProperty : ChangeTracker, IStringValue
 {
     protected StringProperty(Game game) : base(game) { }
 

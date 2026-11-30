@@ -9,7 +9,7 @@ namespace AngbandOS.Core.Properties;
 /// <summary>
 /// Represents a boolean game property.  These properties can be referenced by widgets and conditionals.
 /// </summary>
-internal abstract class BoolValue : Property, IBoolValue
+internal abstract class BoolValue : ChangeTracker, IBoolValue
 {
     protected BoolValue(Game game) : base(game) { }
     public override void RestoreGame(RestoreGameState restoreGameState) 

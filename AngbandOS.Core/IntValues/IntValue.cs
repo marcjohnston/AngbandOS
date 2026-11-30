@@ -6,7 +6,7 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core;
 
-internal abstract class IntValue : Property, IIntValue
+internal abstract class IntValue : ChangeTracker, IIntValue
 {
     protected IntValue(Game game) : base(game) { }
     public override void RestoreGame(RestoreGameState restoreGameState)
