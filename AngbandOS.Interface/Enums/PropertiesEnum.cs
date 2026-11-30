@@ -8,15 +8,11 @@ namespace AngbandOS.Core.Interface;
 
 public enum PropertiesEnum
 {
-    BoolProperty,
-    DateTimeProperty,
     GameMessageStringProperty,
     IsWinnerBoolProperty,
     IsWizardBoolProperty,
-    NullableMonsterProperty,
     PlayerNameStringProperty,
     RefreshMapProperty,
-    StringProperty,
     TrackedMonsterChangedProperty,
     TrackedMonsterNullableMonsterProperty,
     TrapsDetectedProperty,
