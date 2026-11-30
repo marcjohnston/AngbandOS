@@ -834,7 +834,7 @@ internal class JournalScript : UniversalScript
             recallTown = "your house in " + Game.TownWithHouse.Dungeon.Shortname;
         }
         Game.Screen.Print(ColorEnum.Brown,
-            Game.CurrentDepth == 0
+            Game.CurrentDepth.GetIntValue == 0
                 ? $"If you recall now, you will return to level {recallLev} of {recallDungeon}."
                 : $"If you recall now, you will return to {recallTown}.", 6, 0);
         string description =

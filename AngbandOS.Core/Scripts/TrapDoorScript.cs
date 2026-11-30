@@ -50,11 +50,11 @@ internal class TrapDoorScript : Script, IScript, ICastSpellScript
             // shallower level because they go up instead of down
             if (Game.CurDungeon.Tower)
             {
-                Game.CurrentDepth--;
+                Game.CurrentDepth.AddValue(-1);
             }
             else
             {
-                Game.CurrentDepth++;
+                Game.CurrentDepth.AddValue(1);
             }
         }
     }

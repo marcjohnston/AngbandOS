@@ -254,7 +254,6 @@ internal class Game : ISaveGameState
             (nameof(AllocRaceTable), saveGameState.CreateDerivedGameStateBag(AllocRaceTable, typeof(AllocationEntry))),
             (nameof(CameFrom), saveGameState.CreateGameStateBag(CameFrom)),
             (nameof(CurDungeon), saveGameState.CreateDerivedGameStateBag(CurDungeon, typeof(Dungeon))),
-            (nameof(CurrentDepth), saveGameState.CreateGameStateBag(CurrentDepth)),
             (nameof(CurTown), saveGameState.CreateDerivedGameStateBag(CurTown, typeof(Town))),
             (nameof(DiedFrom), saveGameState.CreateGameStateBag(DiedFrom)),
             (nameof(DungeonDifficulty), saveGameState.CreateGameStateBag(DungeonDifficulty)),
@@ -547,7 +546,6 @@ internal class Game : ISaveGameState
             AllocRaceTable = restoreGameState.GetByKey(nameof(AllocRaceTable)).GetDerivedReferences<AllocationEntry>(_restoreGameState => new AllocationEntry(this, _restoreGameState)).ToArray();
             CameFrom = restoreGameState.GetByKey(nameof(CameFrom)).GetEnum<LevelStartEnum>();
             CurDungeon = restoreGameState.GetByKey(nameof(CurDungeon)).GetDerivedReference<Dungeon>();
-            CurrentDepth = restoreGameState.GetByKey(nameof(CurrentDepth)).GetInt();
             CurTown = restoreGameState.GetByKey(nameof(CurTown)).GetDerivedReference<Town>();
             DiedFrom = restoreGameState.GetByKey(nameof(DiedFrom)).GetStringOrDefault();
             DungeonDifficulty = restoreGameState.GetByKey(nameof(DungeonDifficulty)).GetInt();
@@ -677,6 +675,7 @@ internal class Game : ISaveGameState
         IllegibleFlavorSyllables = gameConfiguration.IllegibleFlavorSyllables ?? new string[] { };
         ShopkeeperAcceptedComments = gameConfiguration.ShopkeeperAcceptedComments ?? new string[] { };
 
+        CurrentDepth = (CurrentDepthIntValue)SingletonRepository.Get<Value>(nameof(CurrentDepthIntValue));
         GameMessage = (GameMessageProperty)SingletonRepository.Get<Value>(nameof(GameMessageProperty));
         Gold = (GoldIntValue)SingletonRepository.Get<Value>(nameof(GoldIntValue));
         Mana = (ManaIntValue)SingletonRepository.Get<Value>(nameof(ManaIntValue));
@@ -836,7 +835,7 @@ internal class Game : ISaveGameState
     {
         void Kingly()
         {
-            CurrentDepth = 0;
+            CurrentDepth.SetValue(0);
             DiedFrom = "Ripe Old Age";
             ExperiencePoints.SetValue(MaxExperienceGained.Value);
             ExperienceLevel.SetValue(MaxLevelGained);
@@ -1878,7 +1877,7 @@ internal class Game : ISaveGameState
     public bool CreateDownStair;
     public bool CreateUpStair;
     public Dungeon CurDungeon; // TODO: This may be CurTown.Dungeon?
-    public int CurrentDepth;
+    public CurrentDepthIntValue CurrentDepth;
     public Town CurTown;
     public string? DiedFrom = null;
     public int DungeonDifficulty;
@@ -4115,7 +4114,7 @@ internal class Game : ISaveGameState
             dungeon.RandomizeOffset();
         }
         ResetStompability();
-        CurrentDepth = 0;
+        CurrentDepth.SetValue(0);
         if (StartupTown is not null)
         {
             CurTown = StartupTown;
@@ -4161,7 +4160,7 @@ internal class Game : ISaveGameState
         oldStore.MoveInventoryToAnotherStore(newStore);
     }
 
-    public int Difficulty => CurrentDepth + DungeonDifficulty;
+    public int Difficulty => CurrentDepth.GetIntValue + DungeonDifficulty;
 
     public void ActivateDreadCurse()
     {
@@ -4818,7 +4817,7 @@ internal class Game : ISaveGameState
         {
             number = 0;
         }
-        if (IsQuest(CurrentDepth) && rPtr.Guardian)
+        if (IsQuest(CurrentDepth.GetIntValue) && rPtr.Guardian)
         {
             qIdx = GetQuestNumber();
             Quests[qIdx].Killed++;
@@ -4883,7 +4882,7 @@ internal class Game : ISaveGameState
         }
         else
         {
-            if (CurrentDepth < CurDungeon.MaxLevel)
+            if (CurrentDepth.GetIntValue < CurDungeon.MaxLevel)
             {
                 while (!CaveValidBold(y, x))
                 {
@@ -5234,11 +5233,11 @@ internal class Game : ISaveGameState
         {
             MaxLevelGained = ExperienceLevel.Value;
         }
-        if (CurDungeon.RecallLevel < CurrentDepth)
+        if (CurDungeon.RecallLevel < CurrentDepth.GetIntValue)
         {
-            CurDungeon.RecallLevel = CurrentDepth;
+            CurDungeon.RecallLevel = CurrentDepth.GetIntValue;
         }
-        if (IsQuest(CurrentDepth))
+        if (IsQuest(CurrentDepth.GetIntValue))
         {
             if (CurDungeon.Tower)
             {
@@ -5249,7 +5248,7 @@ internal class Game : ISaveGameState
                 CreateDownStair = false;
             }
         }
-        if (CurrentDepth <= 0)
+        if (CurrentDepth.GetIntValue <= 0)
         {
             CreateDownStair = false;
             CreateUpStair = false;
@@ -5299,7 +5298,7 @@ internal class Game : ISaveGameState
         {
             return;
         }
-        if (IsQuest(CurrentDepth))
+        if (IsQuest(CurrentDepth.GetIntValue))
         {
             QuestDiscovery();
         }
@@ -5310,7 +5309,7 @@ internal class Game : ISaveGameState
             RunScript(nameof(EnterStoreScript));
             CameFrom = LevelStartEnum.StartRandom;
         }
-        if (CurrentDepth == 0)
+        if (CurrentDepth.GetIntValue == 0)
         {
             if (Difficulty == 0)
             {
@@ -5323,7 +5322,7 @@ internal class Game : ISaveGameState
         }
         else
         {
-            if (IsQuest(CurrentDepth))
+            if (IsQuest(CurrentDepth.GetIntValue))
             {
                 PlayMusic(MusicTrackEnum.QuestLevel);
             }
@@ -5376,7 +5375,7 @@ internal class Game : ISaveGameState
                 break;
             }
             Tick();
-            if (IsFeelTime && CurrentDepth > 0)
+            if (IsFeelTime && CurrentDepth.GetIntValue > 0)
             {
                 RunScript(nameof(SayFeelingScript));
             }
@@ -5676,7 +5675,7 @@ internal class Game : ISaveGameState
             MsgPrint("All Hallows Eve and the ghouls come out to play...");
             SummonSpecific(MapY.Value, MapX.Value, Difficulty, SingletonRepository.Get<MonsterRaceFilter>(nameof(UndeadMonsterRaceFilter)), true, false);
         }
-        if (CurrentDepth <= 0)
+        if (CurrentDepth.GetIntValue <= 0)
         {
             if (IsDawn)
             {
@@ -5968,14 +5967,14 @@ internal class Game : ISaveGameState
             if (WordOfRecallDelay == 0)
             {
                 Disturb(false);
-                if (CurrentDepth != 0)
+                if (CurrentDepth.GetIntValue != 0)
                 {
                     MsgPrint(CurDungeon.Tower ? "You feel yourself yanked downwards!" : "You feel yourself yanked upwards!");
                     MsgPrint(string.Empty);
                     HandleStuff();
                     UpdateScreen();
                     RecallDungeon = CurDungeon;
-                    CurrentDepth = 0;
+                    CurrentDepth.SetValue(0);
                     if (TownWithHouse != null)
                     {
                         CurTown = TownWithHouse;
@@ -6001,10 +6000,10 @@ internal class Game : ISaveGameState
                     CurDungeon = RecallDungeon;
                     WildernessX = CurDungeon.X;
                     WildernessY = CurDungeon.Y;
-                    CurrentDepth = CurDungeon.RecallLevel;
-                    if (CurrentDepth < 1)
+                    CurrentDepth.SetValue(CurDungeon.RecallLevel);
+                    if (CurrentDepth.GetIntValue < 1)
                     {
-                        CurrentDepth = 1;
+                        CurrentDepth.SetValue(1);
                     }
                     NewLevelFlag = true;
                 }
@@ -12044,8 +12043,7 @@ internal class Game : ISaveGameState
     {
         for (int i = 0; i < Quests.Count; i++)
         {
-            if (Quests[i].Level == CurrentDepth &&
-                Quests[i].Dungeon == CurDungeon)
+            if (Quests[i].Level == CurrentDepth.GetIntValue && Quests[i].Dungeon == CurDungeon)
             {
                 return i;
             }
@@ -13978,11 +13976,11 @@ internal class Game : ISaveGameState
             return;
         }
         int trapType = DieRoll(16);
-        if (IsQuest(CurrentDepth))
+        if (IsQuest(CurrentDepth.GetIntValue))
         {
             trapType = DieRoll(15);
         }
-        if (CurrentDepth >= CurDungeon.MaxLevel)
+        if (CurrentDepth.GetIntValue >= CurDungeon.MaxLevel)
         {
             trapType = DieRoll(15);
         }

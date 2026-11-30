@@ -307,10 +307,10 @@ internal class Type4RoomLayout : RoomLayout
         {
             return;
         }
-        if (Game.CurrentDepth <= 0)
+        if (Game.CurrentDepth.GetIntValue <= 0)
         {
         }
-        if (Game.IsQuest(Game.CurrentDepth) || Game.CurrentDepth == Game.CurDungeon.MaxLevel)
+        if (Game.IsQuest(Game.CurrentDepth.GetIntValue) || Game.CurrentDepth.GetIntValue == Game.CurDungeon.MaxLevel)
         {
             if (Game.CurDungeon.Tower)
             {

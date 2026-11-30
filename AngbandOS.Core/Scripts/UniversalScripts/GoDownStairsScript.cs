@@ -39,7 +39,7 @@ internal class GoDownStairsScript : UniversalScript
         else
         {
             // If we're on the surface, enter the relevant dungeon
-            if (Game.CurrentDepth == 0)
+            if (Game.CurrentDepth.GetIntValue == 0)
             {
                 Game.CurDungeon = Game.Wilderness[Game.WildernessY][Game.WildernessX].Dungeon;
                 Game.MsgPrint($"You enter {Game.CurDungeon.Name}");
@@ -56,17 +56,17 @@ internal class GoDownStairsScript : UniversalScript
         if (Game.CurDungeon.Tower)
         {
             int stairLength = Game.DieRoll(5);
-            if (stairLength > Game.CurrentDepth)
+            if (stairLength > Game.CurrentDepth.GetIntValue)
             {
                 stairLength = 1;
             }
-            Game.CurrentDepth -= stairLength;
-            if (Game.CurrentDepth < 0)
+            Game.CurrentDepth.AddValue(-stairLength);
+            if (Game.CurrentDepth.GetIntValue < 0)
             {
-                Game.CurrentDepth = 0;
+                Game.CurrentDepth.SetValue(0);
             }
             // If we left the dungeon, remember where we are
-            if (Game.CurrentDepth == 0)
+            if (Game.CurrentDepth.GetIntValue == 0)
             {
                 Game.WildernessX = Game.CurDungeon.X;
                 Game.WildernessY = Game.CurDungeon.Y;
@@ -77,29 +77,29 @@ internal class GoDownStairsScript : UniversalScript
         {
             // We're not in a tower, so a down staircase increases our level number
             int stairLength = Game.DieRoll(5);
-            if (stairLength > Game.CurrentDepth)
+            if (stairLength > Game.CurrentDepth.GetIntValue)
             {
                 stairLength = 1;
             }
             // Check if we're about to go past a quest level
             for (int i = 0; i < stairLength; i++)
             {
-                Game.CurrentDepth++;
-                if (Game.IsQuest(Game.CurrentDepth))
+                Game.CurrentDepth.AddValue(1);
+                if (Game.IsQuest(Game.CurrentDepth.GetIntValue))
                 {
                     // Stop on the quest level
                     break;
                 }
             }
             // Don't go past the max dungeon level
-            if (Game.CurrentDepth > Game.CurDungeon.MaxLevel)
+            if (Game.CurrentDepth.GetIntValue > Game.CurDungeon.MaxLevel)
             {
-                Game.CurrentDepth = Game.CurDungeon.MaxLevel;
+                Game.CurrentDepth.SetValue(Game.CurDungeon.MaxLevel);
             }
             // From the surface we always go to the first level
-            if (Game.CurrentDepth == 0)
+            if (Game.CurrentDepth.GetIntValue == 0)
             {
-                Game.CurrentDepth++;
+                Game.CurrentDepth.AddValue(1);
             }
         }
         // We need a new level

@@ -66,7 +66,7 @@ internal class VampireRace : Race
     /// <param name="processWorldEventArgs"></param>
     public override void ProcessWorld(ProcessWorldEventArgs processWorldEventArgs)
     {
-        if (Game.CurrentDepth <= 0 && !Game.HasLightResistance && Game.InvulnerabilityTimer.Value == 0 && Game.IsLight)
+        if (Game.CurrentDepth.GetIntValue <= 0 && !Game.HasLightResistance && Game.InvulnerabilityTimer.Value == 0 && Game.IsLight)
         {
             if (Game.Grid[Game.MapY.Value][Game.MapX.Value].SelfLit)
             {

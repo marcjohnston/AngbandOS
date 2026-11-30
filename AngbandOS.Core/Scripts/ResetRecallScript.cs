@@ -22,7 +22,7 @@ internal class ResetRecallScript : Script, IScript, ICastSpellScript
     public void ExecuteScript()
     {
         string ppp = $"Reset to which level (1-{Game.CurDungeon.RecallLevel}): ";
-        string def = $"{Math.Max(Game.CurrentDepth, 1)}";
+        string def = $"{Math.Max(Game.CurrentDepth.GetIntValue, 1)}";
         if (!Game.RenderPromptAndGetRecordedString(ppp, out string tmpVal, def, 10))
         {
             return;

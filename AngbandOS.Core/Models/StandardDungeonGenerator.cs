@@ -121,7 +121,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
         }
 
         ResetGuardians();
-        if (Game.IsQuest(Game.CurrentDepth))
+        if (Game.IsQuest(Game.CurrentDepth.GetIntValue))
         {
             Game.SingletonRepository.Get<MonsterRace>(GetQuestMonster()).Guardian = true;
         }
@@ -155,7 +155,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
         {
             k = 2;
         }
-        if (Game.IsQuest(Game.CurrentDepth))
+        if (Game.IsQuest(Game.CurrentDepth.GetIntValue))
         {
             int rIdx = GetQuestMonster();
             int qIdx = Game.GetQuestNumber();
@@ -471,11 +471,11 @@ internal class StandardDungeonGenerator : DungeonGenerator
                         continue;
                     }
                     GridTile cPtr = Game.Grid[y][x];
-                    if (Game.CurrentDepth <= 0)
+                    if (Game.CurrentDepth.GetIntValue <= 0)
                     {
                         cPtr.SetFeature(Game.DownStaircaseTile);
                     }
-                    else if (Game.IsQuest(Game.CurrentDepth) || Game.CurrentDepth == Game.CurDungeon.MaxLevel)
+                    else if (Game.IsQuest(Game.CurrentDepth.GetIntValue) || Game.CurrentDepth.GetIntValue == Game.CurDungeon.MaxLevel)
                     {
                         cPtr.SetFeature(Game.CurDungeon.Tower ? Game.DownStaircaseTile : Game.UpStaircaseTile);
                     }
@@ -497,7 +497,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
     {
         for (int i = 0; i < Game.Quests.Count; i++)
         {
-            if (Game.Quests[i].Level == Game.CurrentDepth && Game.Quests[i].Dungeon == Game.CurDungeon)
+            if (Game.Quests[i].Level == Game.CurrentDepth.GetIntValue && Game.Quests[i].Dungeon == Game.CurDungeon)
             {
                 return Game.Quests[i].RIdx;
             }
@@ -922,7 +922,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
         {
             destroyed = true;
         }
-        if (Game.IsQuest(Game.CurrentDepth))
+        if (Game.IsQuest(Game.CurrentDepth.GetIntValue))
         {
             destroyed = false;
         }
@@ -2798,7 +2798,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
                 {
                     GridTile newTile = new GridTile(Game);
                     Game.Grid[y][x] = newTile;
-                    if (Game.CurrentDepth == 0)
+                    if (Game.CurrentDepth.GetIntValue == 0)
                     {
                         newTile.SetBackgroundFeature(Game.GrassTile);
                     }
@@ -2816,7 +2816,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
             Game.MonsterLevel = Game.Difficulty;
             Game.SpecialDanger = false;
             Game.DangerRating = 0;
-            if (Game.CurrentDepth == 0)
+            if (Game.CurrentDepth.GetIntValue == 0)
             {
                 if (Game.Wilderness[Game.WildernessY][Game.WildernessX].Town != null)
                 {
@@ -2905,7 +2905,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
             {
                 Game.DangerFeeling = 1;
             }
-            if (Game.CurrentDepth <= 0)
+            if (Game.CurrentDepth.GetIntValue <= 0)
             {
                 Game.DangerFeeling = 0;
             }

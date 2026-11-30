@@ -9,5 +9,4 @@ namespace AngbandOS.Core;
 internal class GoldIntValue : IntValue
 {
     private GoldIntValue(Game game) : base(game) { }
-
 }
