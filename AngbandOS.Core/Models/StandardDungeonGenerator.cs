@@ -2786,7 +2786,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
 
             // Allocate and reset the grid tiles.
             // Create a single traps detected property that can trigger any associated widgets.  This one property will be sent to all GridTile objects.
-            TrapsDetectedProperty trapsDetectedProperty = (TrapsDetectedProperty)Game.SingletonRepository.Get<ChangeTracker>(nameof(TrapsDetectedProperty)); // TODO: GridTileObjects can retrieve the object themselves upon initialization or at runtime.  No need to store as state data.
+            TrapsDetectedProperty trapsDetectedProperty = (TrapsDetectedProperty)Game.SingletonRepository.Get<Value>(nameof(TrapsDetectedProperty)); // TODO: GridTileObjects can retrieve the object themselves upon initialization or at runtime.  No need to store as state data.
             Tile GrassTile = Game.GrassTile;
             Tile dungeonFloorTile = Game.SingletonRepository.Get<Tile>(nameof(DungeonFloorTile));
             Tile towerFloorTile = Game.SingletonRepository.Get<Tile>(nameof(TowerFloorTile));

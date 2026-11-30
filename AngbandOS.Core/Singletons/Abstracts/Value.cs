@@ -12,14 +12,14 @@ namespace AngbandOS.Core.Properties;
 /// <remarks>
 /// This object has dual restore options.
 /// </remarks>
-internal abstract class ChangeTracker : IChangeTracker, IGetKey, ISaveGameState
+internal abstract class Value : IChangeTracker, IGetKey, ISaveGameState
 {
     protected Game Game { get; }
-    protected ChangeTracker(Game game)
+    protected Value(Game game)
     {
         Game = game;
     }
-    protected ChangeTracker(Game game, RestoreGameState restoreGameState) : this(game)
+    protected Value(Game game, RestoreGameState restoreGameState) : this(game)
     {
         IsChanged = restoreGameState.GetByKey(nameof(IsChanged)).GetBool();
     }

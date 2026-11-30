@@ -6,7 +6,7 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Properties;
 
-internal abstract class DateTimeValue : ChangeTracker, IDateAndTimeValue
+internal abstract class DateTimeValue : Value, IDateAndTimeValue
 {
     protected DateTimeValue(Game game) : base(game) { }
     protected DateTimeValue(Game game, RestoreGameState restoreGameState) : base(game, restoreGameState)
