@@ -15,7 +15,7 @@ internal class ExperienceLevelAtMaxBoolFunction : BoolFunction
     private ExperienceLevelAtMaxBoolFunction(Game game) : base(game) { }
     public override bool GetBoolValue => Game.ExperienceLevel.Value >= Constants.PyMaxLevel;
 
-    public override string[]? DependencyNames => new string[]
+    protected override string[]? DependencyNames => new string[]
     {
         nameof(ExperienceLevelIntValue)
     };

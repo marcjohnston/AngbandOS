@@ -11,7 +11,7 @@ internal class CanStudyBoolFunction : BoolFunction
 {
     private CanStudyBoolFunction(Game game) : base(game) { } // This object is a singleton.
     public override bool GetBoolValue => Game.SpareSpellSlots.Value != 0;
-    public override string[]? DependencyNames => new string[]
+    protected override string[]? DependencyNames => new string[]
     {
         nameof(SpareSpellSlotsIntValue)
     };

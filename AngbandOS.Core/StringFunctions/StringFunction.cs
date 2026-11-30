@@ -7,37 +7,9 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core;
 
-internal abstract class StringFunction : IChangeTracker, IGetKey, IStringValue, ISaveGameState
+internal abstract class StringFunction : Function, IStringValue
 {
-    protected Game Game { get; }
-    protected StringFunction(Game game)
-    {
-        Game = game;
-    }
+    protected StringFunction(Game game) : base(game) { }
 
     public abstract string GetStringValue { get; }
-    /// <summary>
-    /// Returns true, if there are no dependencies or if any the change tracking on any dependency is flagged as changed.
-    /// </summary>
-    public bool IsChanged => Dependencies == null ? true : Dependencies.Any(_dependency => _dependency.IsChanged);
-
-    /// <summary>
-    /// Does nothing, because functions are not sinks for tracking.
-    /// </summary>
-    public void ClearChangedFlag() { }
-
-    protected IChangeTracker[]? Dependencies { get; private set; }
-    public string Key => GetType().Name;
-
-    public string GetKey => Key;
-
-    public void Bind()
-    {
-        Dependencies = Game.SingletonRepository.GetNullable<IChangeTracker>(DependencyNames);
-    }
-    public void RestoreGame(RestoreGameState restoreGameState) { }
-    public void InitializationComplete() { }
-
-    public virtual string[]? DependencyNames => null;
-    public GameStateBag? SaveGame(SaveGameState saveGameState) => null;
 }

@@ -13,7 +13,7 @@ internal class ExperiencePointsForNextLevelIntFunction : IntFunction
 {
     private ExperiencePointsForNextLevelIntFunction(Game game) : base(game) { } // This object is a singleton.
     public override int Value => (Game.RequiredExperiencePerLevel[Game.ExperienceLevel.Value - 1] * Game.ExperienceMultiplier.Value / 100) - Game.ExperiencePoints.Value;
-    public override string[]? DependencyNames => new string[]
+    protected override string[]? DependencyNames => new string[]
     {
         nameof(ExperienceLevelIntValue),
         nameof(ExperienceMultiplierIntValue),

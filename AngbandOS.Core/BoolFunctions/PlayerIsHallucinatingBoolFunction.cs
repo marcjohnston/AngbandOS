@@ -15,5 +15,5 @@ internal class PlayerIsHallucinatingBoolFunction : BoolFunction
 {
     private PlayerIsHallucinatingBoolFunction(Game game) : base(game) { } // This object is a singleton.
     public override bool GetBoolValue => Game.HallucinationsTimer.Value != 0;
-    public override string[]? DependencyNames => new string[] { nameof(HallucinatingTimer) };
+    protected override string[]? DependencyNames => new string[] { nameof(HallucinatingTimer) };
 }
