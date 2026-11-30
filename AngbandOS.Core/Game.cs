@@ -691,7 +691,7 @@ internal class Game : ISaveGameState
         IsWinner = (IsWinnerBoolProperty)SingletonRepository.Get<Property>(nameof(IsWinnerBoolProperty));
         IsWizard = (IsWizardBoolProperty)SingletonRepository.Get<Property>(nameof(IsWizardBoolProperty));
         PlayerName = (PlayerNameStringProperty)SingletonRepository.Get<Property>(nameof(PlayerNameStringProperty));
-        CurrentGameDateTime = (CurrentGameDateTimeProperty)SingletonRepository.Get<Property>(nameof(CurrentGameDateTimeProperty));
+        CurrentGameDateTime = (CurrentGameDateTimeValue)SingletonRepository.Get<Property>(nameof(CurrentGameDateTimeValue));
         RefreshMap = (RefreshMapProperty)SingletonRepository.Get<Property>(nameof(RefreshMapProperty));
         TrackedMonsterChanged = (TrackedMonsterChangedProperty)SingletonRepository.Get<Property>(nameof(TrackedMonsterChangedProperty));
         MapX = (MapXIntValue)SingletonRepository.Get<Property>(nameof(MapXIntValue));
@@ -1814,7 +1814,7 @@ internal class Game : ISaveGameState
     private const int LevelFeelDelay = 2500;
     private const int MillisecondsPerTurn = 800;
     private int _birthday;
-    private CurrentGameDateTimeProperty CurrentGameDateTime { get; }
+    private CurrentGameDateTimeValue CurrentGameDateTime { get; }
     private int _currentTurn;
 
     /// <summary>
@@ -10416,7 +10416,7 @@ internal class Game : ISaveGameState
     {
         get
         {
-            return CurrentGameDateTime.DateAndTimeValue - _gameStartDateTime;
+            return CurrentGameDateTime.GetDateAndTimeValue - _gameStartDateTime;
         }
     }
 
@@ -10432,7 +10432,7 @@ internal class Game : ISaveGameState
     {
         get
         {
-            return (CurrentGameDateTime.DateAndTimeValue >= _dawn) && (CurrentGameDateTime.DateAndTimeValue <= _dusk);
+            return (CurrentGameDateTime.GetDateAndTimeValue >= _dawn) && (CurrentGameDateTime.GetDateAndTimeValue <= _dusk);
         }
     }
 
@@ -10467,11 +10467,11 @@ internal class Game : ISaveGameState
 
     public void Tick()
     {
-        var oldDateTime = CurrentGameDateTime.DateAndTimeValue;
+        var oldDateTime = CurrentGameDateTime.GetDateAndTimeValue;
         var oldDay = oldDateTime.DayOfYear;
         _currentTurn++;
-        CurrentGameDateTime.DateAndTimeValue += _tick;
-        var newDay = CurrentGameDateTime.DateAndTimeValue.DayOfYear;
+        CurrentGameDateTime.SetValue(CurrentGameDateTime.GetDateAndTimeValue + _tick);
+        var newDay = CurrentGameDateTime.GetDateAndTimeValue.DayOfYear;
         IsBirthday = false;
         IsDawn = false;
         IsDusk = false;
@@ -10500,47 +10500,47 @@ internal class Game : ISaveGameState
                 IsHalloween = true;
             }
         }
-        if (oldDateTime < _dawn && CurrentGameDateTime.DateAndTimeValue >= _dawn)
+        if (oldDateTime < _dawn && CurrentGameDateTime.GetDateAndTimeValue >= _dawn)
         {
             IsDawn = true;
         }
-        if (oldDateTime < _dusk && CurrentGameDateTime.DateAndTimeValue >= _dusk)
+        if (oldDateTime < _dusk && CurrentGameDateTime.GetDateAndTimeValue >= _dusk)
         {
             IsDusk = true;
         }
-        var year = CurrentGameDateTime.DateAndTimeValue.Year;
+        var year = CurrentGameDateTime.GetDateAndTimeValue.Year;
         if (year > 1297)
         {
-            CurrentGameDateTime.DateAndTimeValue = CurrentGameDateTime.DateAndTimeValue.AddYears(1297 - year);
+            CurrentGameDateTime.SetValue(CurrentGameDateTime.GetDateAndTimeValue.AddYears(1297 - year));
         }
 
     }
 
     public void ToNextDawn()
     {
-        var midnight = new DateTime(CurrentGameDateTime.DateAndTimeValue.Year, CurrentGameDateTime.DateAndTimeValue.Month, CurrentGameDateTime.DateAndTimeValue.Day, 0, 0, 0);
+        var midnight = new DateTime(CurrentGameDateTime.GetDateAndTimeValue.Year, CurrentGameDateTime.GetDateAndTimeValue.Month, CurrentGameDateTime.GetDateAndTimeValue.Day, 0, 0, 0);
         midnight += new TimeSpan(1, 0, 0, 0);
-        CurrentGameDateTime.DateAndTimeValue = midnight;
+        CurrentGameDateTime.SetValue(midnight);
         RecalculateDawnAndDusk();
-        CurrentGameDateTime.DateAndTimeValue = _dawn;
+        CurrentGameDateTime.SetValue(_dawn);
         ReverseEngineerTurn();
         Tick();
     }
 
     public void ToNextDusk()
     {
-        var midnight = new DateTime(CurrentGameDateTime.DateAndTimeValue.Year, CurrentGameDateTime.DateAndTimeValue.Month, CurrentGameDateTime.DateAndTimeValue.Day, 0, 0, 0);
+        var midnight = new DateTime(CurrentGameDateTime.GetDateAndTimeValue.Year, CurrentGameDateTime.GetDateAndTimeValue.Month, CurrentGameDateTime.GetDateAndTimeValue.Day, 0, 0, 0);
         midnight += new TimeSpan(1, 0, 0, 0);
-        CurrentGameDateTime.DateAndTimeValue = midnight;
+        CurrentGameDateTime.SetValue(midnight);
         RecalculateDawnAndDusk();
-        CurrentGameDateTime.DateAndTimeValue = _dusk;
+        CurrentGameDateTime.SetValue(_dusk);
         ReverseEngineerTurn();
         Tick();
     }
 
     private void RecalculateDawnAndDusk()
     {
-        var midnight = new DateTime(CurrentGameDateTime.DateAndTimeValue.Year, CurrentGameDateTime.DateAndTimeValue.Month, CurrentGameDateTime.DateAndTimeValue.Day, 0, 0, 0);
+        var midnight = new DateTime(CurrentGameDateTime.GetDateAndTimeValue.Year, CurrentGameDateTime.GetDateAndTimeValue.Month, CurrentGameDateTime.GetDateAndTimeValue.Day, 0, 0, 0);
         var n = midnight.DayOfYear;
         var delta = 23.45 * Math.Sin((360.0 / 365.0 * (n + 284)) * (Math.PI / 180.0)) * (Math.PI / 180.0);
         const double phi = 50.838 * (Math.PI / 180.0);
@@ -10556,7 +10556,7 @@ internal class Game : ISaveGameState
 
     private void ReverseEngineerTurn()
     {
-        var totalTime = CurrentGameDateTime.DateAndTimeValue - _gameStartDateTime;
+        var totalTime = CurrentGameDateTime.GetDateAndTimeValue - _gameStartDateTime;
         var milliseconds = totalTime.TotalMilliseconds;
         _currentTurn = (int)(milliseconds / MillisecondsPerTurn);
     }
@@ -10567,8 +10567,8 @@ internal class Game : ISaveGameState
 
         bool startAtDusk = Race.RestsTillDuskInsteadOfDawn;
         int startDate = DieRoll(365);
-        CurrentGameDateTime.DateAndTimeValue = new DateTime(1297, 1, 1, 0, 0, 0, 0);
-        CurrentGameDateTime.DateAndTimeValue = CurrentGameDateTime.DateAndTimeValue.AddDays(startDate - 1);
+        CurrentGameDateTime.SetValue(new DateTime(1297, 1, 1, 0, 0, 0, 0));
+        CurrentGameDateTime.SetValue(CurrentGameDateTime.GetDateAndTimeValue.AddDays(startDate - 1));
         _birthday = startDate;
         RecalculateDawnAndDusk();
         if (startAtDusk)
@@ -10579,7 +10579,7 @@ internal class Game : ISaveGameState
         {
             _gameStartDateTime = _dawn;
         }
-        CurrentGameDateTime.DateAndTimeValue = _gameStartDateTime;
+        CurrentGameDateTime.SetValue(_gameStartDateTime);
         Tick();
 
         RefreshHeightAndWeight();

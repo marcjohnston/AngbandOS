@@ -100,7 +100,7 @@ internal sealed class TimeWidget : Widget, IGetKey, IToJson, ISaveGameState
     /// </summary>
     protected override void Paint()
     {
-        string justifiedText = DateAndTimeValue.DateAndTimeValue.ToString("h:mmtt");
+        string justifiedText = DateAndTimeValue.GetDateAndTimeValue.ToString("h:mmtt");
         justifiedText = Justification.Format(justifiedText, Width ?? justifiedText.Length);
         Game.Screen.Print(Color, justifiedText, Y, X);
     }

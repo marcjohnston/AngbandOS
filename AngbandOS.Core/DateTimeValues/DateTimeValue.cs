@@ -6,10 +6,10 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Properties;
 
-internal abstract class DateTimeProperty : Property, IDateAndTimeValue
+internal abstract class DateTimeValue : Property, IDateAndTimeValue
 {
-    protected DateTimeProperty(Game game) : base(game) { }
-    protected DateTimeProperty(Game game, RestoreGameState restoreGameState) : base(game, restoreGameState)
+    protected DateTimeValue(Game game) : base(game) { }
+    protected DateTimeValue(Game game, RestoreGameState restoreGameState) : base(game, restoreGameState)
     {
         _value = restoreGameState.GetByKey(nameof(_value)).GetDateTime();
     }
@@ -28,26 +28,21 @@ internal abstract class DateTimeProperty : Property, IDateAndTimeValue
         );
     }
 
-    public DateTime DateAndTimeValue
+    public DateTime GetDateAndTimeValue => _value;
+
+    public void SetValue(DateTime value)
     {
-        get
-        {
-            return _value;
-        }
-        set
-        {
-            // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
-            // Allow derived classes to perform additional after set functionality.
-            OnBeforeSet();
+        // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
+        // Allow derived classes to perform additional after set functionality.
+        OnBeforeSet();
 
-            _value = value;
+        _value = value;
 
-            // Call the set method for the base Property class.
-            SetChangedFlag();
+        // Call the set method for the base Property class.
+        SetChangedFlag();
 
-            // Allow derived classes to perform additional after set functionality.
-            OnAfterSet();
-        }
+        // Allow derived classes to perform additional after set functionality.
+        OnAfterSet();
     }
 
     protected virtual void OnBeforeSet() { }

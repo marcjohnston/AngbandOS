@@ -6,7 +6,7 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Properties;
 
-internal class CurrentGameDateTimeProperty : DateTimeProperty
+internal class CurrentGameDateTimeValue : DateTimeValue
 {
-    private CurrentGameDateTimeProperty(Game game) : base(game) { } 
+    private CurrentGameDateTimeValue(Game game) : base(game) { } 
 }

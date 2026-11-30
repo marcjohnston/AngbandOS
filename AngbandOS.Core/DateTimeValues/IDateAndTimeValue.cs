@@ -12,5 +12,5 @@ namespace AngbandOS.Core.Interfaces;
 /// </summary>
 internal interface IDateAndTimeValue
 {
-    DateTime DateAndTimeValue { get; }
+    DateTime GetDateAndTimeValue { get; }
 }

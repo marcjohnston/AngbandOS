@@ -9,7 +9,6 @@ namespace AngbandOS.Core.Interface;
 public enum PropertiesEnum
 {
     BoolProperty,
-    CurrentGameDateTimeProperty,
     DateTimeProperty,
     GameMessageStringProperty,
     IsWinnerBoolProperty,
