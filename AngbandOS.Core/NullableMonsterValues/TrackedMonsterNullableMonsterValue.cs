@@ -4,12 +4,9 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Interfaces;
+namespace AngbandOS.Core.Properties;
 
-/// <summary>
-/// Represents an interface for an object to implement for it to participate in returning a nullable integer value.
-/// </summary>
-internal interface INullIntValue
+internal class TrackedMonsterNullableMonsterValue : NullableMonsterValue
 {
-    int? NullIntValue { get; }
+    private TrackedMonsterNullableMonsterValue(Game game) : base(game) { } // This object is a singleton.
 }

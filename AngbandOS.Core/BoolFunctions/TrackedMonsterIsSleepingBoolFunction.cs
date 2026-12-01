@@ -14,5 +14,5 @@ internal class TrackedMonsterIsSleepingBoolFunction : BoolFunction
 {
     private TrackedMonsterIsSleepingBoolFunction(Game game) : base(game) { } // This object is a singleton.
     public override bool GetBoolValue => Game.TrackedMonster.Value != null && Game.TrackedMonster.Value.SleepLevel != 0;
-    protected override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterProperty), nameof(TrackedMonsterChangedProperty) };
+    protected override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterValue), nameof(TrackedMonsterChangedProperty) };
 }

@@ -495,6 +495,10 @@ internal class Game : ISaveGameState
 
             // Now we can initialize the allocation tables.  This step must be performed after the singletons are loaded and bound.
             InitializeAllocationTables(); // This is not performed on a restore. // TODO: This might be the start of the "NewGame" or "GenerateNewGame" method that is called after the game is constructed.  This should be moved to a new method that every singleton receives after the binding.
+
+            // Reset the targeting.
+            TargetWho = null;
+            TrackMonsterHealth(null);
         }
         else
         {
@@ -694,12 +698,13 @@ internal class Game : ISaveGameState
         MapY = SingletonRepository.Get<IntValue>(nameof(MapYIntValue));
         MaxExperienceGained = SingletonRepository.Get<IntValue>(nameof(HighestExperiencePointsAchievedIntValue));
 
+        TrackedMonster = SingletonRepository.Get<NullableMonsterValue>(nameof(TrackedMonsterNullableMonsterValue));
+
         GameMessage = (GameMessageProperty)SingletonRepository.Get<Value>(nameof(GameMessageProperty));
         PlayerName = (PlayerNameStringValue)SingletonRepository.Get<Value>(nameof(PlayerNameStringValue));
         CurrentGameDateTime = (CurrentGameDateTimeValue)SingletonRepository.Get<Value>(nameof(CurrentGameDateTimeValue));
         RefreshMap = (RefreshMapProperty)SingletonRepository.Get<Value>(nameof(RefreshMapProperty));
         TrackedMonsterChanged = (TrackedMonsterChangedProperty)SingletonRepository.Get<Value>(nameof(TrackedMonsterChangedProperty));
-        TrackedMonster = (TrackedMonsterNullableMonsterProperty)SingletonRepository.Get<Value>(nameof(TrackedMonsterNullableMonsterProperty));
 
         AcidResistanceTimer = SingletonRepository.Get<Timer>(nameof(Timers.AcidResistanceTimer));
         BleedingTimer = SingletonRepository.Get<Timer>(nameof(Timers.BleedingTimer));
@@ -742,7 +747,8 @@ internal class Game : ISaveGameState
 
         SingletonRepository.FireInitializationComplete();
 
-        RenderView(consoleView);
+        // Set the rendering engine to render the console view.
+        RenderView(consoleView); 
     }
     #endregion
 
@@ -1892,14 +1898,19 @@ internal class Game : ISaveGameState
     public int Resting;
     public int Running;
 
+    public int TotalFriendLevels;
+    public int TotalFriends;
+
     /// <summary>
-    /// Returns the target the player has selected; or null, if the player hasn't chosen a target.
+    /// Returns the target the player has selected; or null, if the player hasn't chosen a target.  The player’s current aiming target.
     /// </summary>
     public Target? TargetWho;
 
-    public int TotalFriendLevels;
-    public int TotalFriends;
-    public NullableMonsterProperty TrackedMonster { get; }
+    /// <summary>
+    /// Represents the monster that is currently being tracked; or null, if no monster is being tracked.  Combat and projectile code also call this 
+    /// method, so the tracked monster can change when you attack or interact with a monster—it does not have to be your selected aiming target.
+    /// </summary>
+    public NullableMonsterValue TrackedMonster { get; }
 
     /// <summary>
     /// Returns true, when the GetItem/SelectItem is rendering the equipment list, instead of the inventory list (when the ViewingItemList is true).
@@ -4737,7 +4748,7 @@ internal class Game : ISaveGameState
 
     public void TrackMonsterHealth(Monster? mPtr)
     {
-        TrackedMonster.Value = mPtr;
+        TrackedMonster.SetValue(mPtr);
     }
 
     public void MonsterDeath(Monster mPtr)
@@ -5228,8 +5239,6 @@ internal class Game : ISaveGameState
         CommandRepeat = 0;
         CommandArgument = 0;
         CommandDirection = 0;
-        TargetWho = null;
-        TrackMonsterHealth(null);
         ShimmerMonsters = true;
         RepairMonsters = true;
         Disturb(true);
@@ -11496,7 +11505,7 @@ internal class Game : ISaveGameState
                     }
                 case 't':
                     {
-                        if (Targetable(cPtr.Monster))
+                        if (cPtr.Monster is not null && Targetable(cPtr.Monster))
                         {
                             TrackMonsterHealth(cPtr.Monster);
                             TargetWho = new MonsterTarget(this, cPtr.Monster);

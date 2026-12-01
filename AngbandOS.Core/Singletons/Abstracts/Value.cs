@@ -34,7 +34,7 @@ internal abstract class Value : IChangeTracker, IGetKey, ISaveGameState
     /// <summary>
     /// Sets the change flag to true to indicate that the value has changed.  This should only be performed by derived classes when the internal value changes.
     /// </summary>
-    protected void SetChangedFlag()
+    public void SetChangedFlag()
     {
         IsChanged = true;
     }

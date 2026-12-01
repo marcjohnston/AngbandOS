@@ -335,6 +335,7 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<MonsterSpell>();
         RegisterIndex<Mutation>();
         RegisterIndex<MutationAttackType>();
+        RegisterIndex<NullableMonsterValue>();
         RegisterIndex<PlayerEffectUniversalScript>();
         RegisterIndex<ProbabilityExpression>();
         RegisterIndex<Race>();
@@ -727,7 +728,7 @@ internal sealed class SingletonRepository : ISaveGameState
                         IGetKey singleton = (IGetKey)constructors[0].Invoke(new object[] { Game });
                         IndexSingleton(singleton);
 
-                        // If we are restoring a game, we need to track the singleton we created here is phase 1 of the load with the object id.
+                        // If we are restoring a game, we need to restore and track the singleton.
                         if (restoreGameState is not null)
                         {
                             TrackSingleton(restoreGameState, singleton);

@@ -6,35 +6,28 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Properties;
 
-internal abstract class NullableIntProperty : Value, INullIntValue
+internal abstract class NullableIntProperty : Value, INullableIntValue
 {
     private NullableIntProperty(Game game) : base(game) { }
 
-    private int? _value;
+    public int? Value { get; private set; }
 
-    public int? Value
+    public void SetValue(int? value)
     {
-        get
-        {
-            return _value;
-        }
-        set
-        {
-            // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
-            // Allow derived classes to perform additional after set functionality.
-            OnBeforeSet();
+        // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
+        // Allow derived classes to perform additional after set functionality.
+        OnBeforeSet();
 
-            _value = value;
+        Value = value;
 
-            // Call the set method for the base Property class.
-            SetChangedFlag();
+        // Call the set method for the base Property class.
+        SetChangedFlag();
 
-            // Allow derived classes to perform additional after set functionality.
-            OnAfterSet();
-        }
+        // Allow derived classes to perform additional after set functionality.
+        OnAfterSet();
     }
 
-    public int? NullIntValue => Value;
+    int? INullableIntValue.GetNullableIntValue => Value;
 
     protected virtual void OnBeforeSet() { }
     protected virtual void OnAfterSet() { }
@@ -42,7 +35,7 @@ internal abstract class NullableIntProperty : Value, INullIntValue
     public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(base.SaveGame(saveGameState),
-            (nameof(_value), saveGameState.CreateGameStateBag(_value))
+            (nameof(Value), saveGameState.CreateGameStateBag(Value))
         );
     }
 
@@ -52,6 +45,6 @@ internal abstract class NullableIntProperty : Value, INullIntValue
     /// <returns></returns>
     public override string ToString()
     {
-        return !_value.HasValue ? "" : _value.Value.ToString();
+        return !Value.HasValue ? "" : Value.Value.ToString();
     }
 }

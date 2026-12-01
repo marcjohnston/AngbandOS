@@ -5,7 +5,7 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.Functions;
+namespace AngbandOS.Core;
 
 /// <summary>
 /// Represents a function that returns the race name for the monster that the player is tracking; or null, if the player is not tracking a monster.
@@ -13,6 +13,6 @@ namespace AngbandOS.Core.Functions;
 internal class TrackedMonsterRaceNameTextFunction : TextFunction
 {
     private TrackedMonsterRaceNameTextFunction(Game game) : base(game) { } // This object is a singleton.
-    public override string[]? NullableStringsValue => Game.TrackedMonster.Value == null ? null : Game.TrackedMonster.Value.Race.GetMultilineName;
-    public override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterProperty) };
+    public override string[]? GetTextValue => Game.TrackedMonster.Value == null ? null : Game.TrackedMonster.Value.Race.GetMultilineName;
+    public override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterValue) };
 }

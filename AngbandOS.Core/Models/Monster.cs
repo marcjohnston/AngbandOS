@@ -157,7 +157,7 @@ internal class Monster : IItemContainer, ISaveGameState
         set
         {
             _fearLevel = value;
-            if (Game.TrackedMonster.NullMonsterValue == this)
+            if (Game.TrackedMonster.Value == this)
             {
                 Game.TrackedMonsterChanged.SetChangedFlag();
             }
@@ -177,7 +177,7 @@ internal class Monster : IItemContainer, ISaveGameState
         set
         {
             _health = value;
-            if (Game.TrackedMonster.NullMonsterValue == this)
+            if (Game.TrackedMonster.Value == this)
             {
                 Game.TrackedMonsterChanged.SetChangedFlag();
             }
@@ -197,7 +197,7 @@ internal class Monster : IItemContainer, ISaveGameState
         set
         {
             _isVisible = value;
-            if (Game.TrackedMonster.NullMonsterValue == this)
+            if (Game.TrackedMonster.Value == this)
             {
                 Game.TrackedMonsterChanged.SetChangedFlag();
             }
@@ -217,7 +217,7 @@ internal class Monster : IItemContainer, ISaveGameState
         set
         {
             _maxHealth = value;
-            if (Game.TrackedMonster.NullMonsterValue == this)
+            if (Game.TrackedMonster.Value == this)
             {
                 Game.TrackedMonsterChanged.SetChangedFlag();
             }
@@ -237,7 +237,7 @@ internal class Monster : IItemContainer, ISaveGameState
         set
         {
             _isPet = value;
-            if (Game.TrackedMonster.NullMonsterValue == this)
+            if (Game.TrackedMonster.Value == this)
             {
                 Game.TrackedMonsterChanged.SetChangedFlag();
             }
@@ -257,7 +257,7 @@ internal class Monster : IItemContainer, ISaveGameState
         set
         {
             _sleepLevel = value;
-            if (Game.TrackedMonster.NullMonsterValue == this)
+            if (Game.TrackedMonster.Value == this)
             {
                 Game.TrackedMonsterChanged.SetChangedFlag();
             }

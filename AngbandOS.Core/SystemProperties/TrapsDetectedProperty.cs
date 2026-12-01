@@ -13,7 +13,7 @@ namespace AngbandOS.Core.Properties;
 internal class TrapsDetectedProperty : Value
 {
     private TrapsDetectedProperty(Game game) : base(game) { } // This object is a singleton.
-    public new void SetChangedFlag()
+    public new void SetChangedFlag() // We need to expose the SetChangedFlag publically.
     {
         base.SetChangedFlag();
     }

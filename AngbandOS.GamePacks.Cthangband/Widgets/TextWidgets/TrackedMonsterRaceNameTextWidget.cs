@@ -9,7 +9,8 @@ namespace AngbandOS.GamePacks.Cthangband;
 public class TrackedMonsterRaceNameTextWidget : TextWidgetGameConfiguration
 {
     public override int X => 0;
-    public override int Y => 29;
+    public override int Y => 29; 
+    public override ColorEnum Color => ColorEnum.White;
 
     /// <summary>
     /// Returns a height of 3 because the monster race name will only be given 3 screen lines of height.

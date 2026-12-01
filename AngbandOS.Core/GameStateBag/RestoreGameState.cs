@@ -407,7 +407,7 @@ internal class RestoreGameState
 
         if (GameStateBag is DerivedObjectGameStateBag derivedObjectGameStateBag)
         {
-            // This is a derived object game state bag.  The derived object might already exist because the object was serialized early.
+            // This is a derived object game state bag.  The derived object might already exist because the object was serialized earlier.
             int objectId = derivedObjectGameStateBag.ObjectId;
             if (ObjectIdToReferenceDictionary.TryGetValue(objectId, out object? singleton))
             {
@@ -429,7 +429,7 @@ internal class RestoreGameState
 #if DEBUG
                 if (constructors.Length == 0)
                 {
-                    throw new Exception($"No constructor were supplied to construct a {typeof(T).Name}.  This is only valid when the object is required to have been already constructed.");
+                    throw new Exception($"No constructors were supplied to construct a {typeof(T).Name}.  This is only valid when the object is required to have been already constructed.");
                 }
                 if (constructors.Length <= derivedObjectGameStateBag.DerivedId.Value)
                 {
