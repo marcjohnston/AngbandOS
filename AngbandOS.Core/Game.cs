@@ -895,8 +895,8 @@ internal class Game : ISaveGameState
 
         void CloseGame()
         {
-            HandleStuff();
-            MsgPrint(string.Empty);
+            //HandleStuff();
+            //MsgPrint(string.Empty);
             FullScreenOverlay = true;
             if (IsDead)
             {
@@ -917,7 +917,7 @@ internal class Game : ISaveGameState
             else
             {
                 Disturb(true);
-                MsgPrint(string.Empty);
+                //MsgPrint(string.Empty);
                 HandleStuff();
                 UpdateScreen();
             }
@@ -1003,7 +1003,7 @@ internal class Game : ISaveGameState
         }
         //MessageAppendNextMessage = false;
         ConsoleViewPort.TurnCompleted();
-        MsgPrint(string.Empty);
+        //MsgPrint(string.Empty);
         UpdateScreen();
         FullScreenOverlay = false;
         SetBackground(BackgroundImageEnum.Overhead);
@@ -5278,7 +5278,7 @@ internal class Game : ISaveGameState
         }
         RecenterScreenAroundPlayer();
         PanelBoundsCenter();
-        MsgPrint(string.Empty);
+        //MsgPrint(string.Empty);
         CharacterXtra = true;
 
         // Invalidate the main screen.
@@ -10247,7 +10247,7 @@ internal class Game : ISaveGameState
             CurrentCommand = cmd;
             break;
         }
-        MsgPrint(null);
+        //MsgPrint(null);
     }
 
     public void ShowManual() // TODO: Needs to be deleted

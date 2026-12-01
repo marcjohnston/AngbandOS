@@ -11,16 +11,6 @@ internal class GameMessageValue : ChangeTracker
     private GameMessageValue(Game game) : base(game) { }
     public Queue<string?> MessageQueue = new Queue<string?>();
 
-    /// <summary>
-    /// Returns the current message.
-    /// </summary>
-    public string StringValue { get; set; } = "";
-
-    public override string ToString()
-    {
-        return StringValue;
-    }
-
     public void Add(params string?[] messages)
     {
         // There is no ability to enqueue multiple items.

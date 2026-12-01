@@ -20,13 +20,22 @@ internal sealed class GameMessageWidget : Widget, IGetKey, IToJson, ISaveGameSta
 
     public string Key { get; }
     public string GetKey => Key;
-    public GameStateBag? SaveGame(SaveGameState saveGameState) => null;
-
+    public GameStateBag? SaveGame(SaveGameState saveGameState)
+    {
+        return new DictionaryGameStateBag(
+            (nameof(_currentMessage), saveGameState.CreateGameStateBag(_currentMessage))
+        );
+    }
+    
     public void Bind()
     {
         ChangeTrackers = new IChangeTracker[] { Game.SingletonRepository.Get<IChangeTracker>(nameof(GameMessageValue)) };
     }
-    public void RestoreGame(RestoreGameState restoreGameState) { }
+    public void RestoreGame(RestoreGameState restoreGameState)
+    {
+        _currentMessage = restoreGameState.GetByKey(nameof(_currentMessage)).GetString();
+    }
+
     public void InitializationComplete() { }
 
     /// <summary>
@@ -52,14 +61,19 @@ internal sealed class GameMessageWidget : Widget, IGetKey, IToJson, ISaveGameSta
     public string MorePrompt { get; }
 
     /// <summary>
+    /// Returns the current message.
+    /// </summary>
+    private string _currentMessage = "";
+
+    /// <summary>
     /// Renders the -more- prompt and waits for a key input.  Keys in the input buffer are preserved.
     /// </summary>
     /// <param name="cursorXPosition"></param>
     private void ShowMorePrompt()
     {
-        if (Game.GameMessage.StringValue.Length > 0)
+        if (_currentMessage.Length > 0)
         {
-            Game.Screen.Print(ColorEnum.BrightBlue, MorePrompt, Y, X + Game.GameMessage.StringValue.Length + 1);
+            Game.Screen.Print(ColorEnum.BrightBlue, MorePrompt, Y, X + _currentMessage.Length + 1);
             while (!Game.Shutdown)
             {
                 Game.GetAndRecordKeystroke(true);
@@ -68,7 +82,7 @@ internal sealed class GameMessageWidget : Widget, IGetKey, IToJson, ISaveGameSta
         }
         int width = Width ?? Game.Screen.Width;
         Game.Screen.Erase(Y, X, width);
-        Game.GameMessage.StringValue = "";
+        _currentMessage = "";
     }
 
     private void Render(string message)
@@ -90,7 +104,7 @@ internal sealed class GameMessageWidget : Widget, IGetKey, IToJson, ISaveGameSta
         int maxWidth = width - lengthOfMore - 1 - X;
 
         // Check to see if we need to -more- the current line.  Any form of the current message exceeding the current line will force a -more-.
-        if (Game.GameMessage.StringValue.Length + message.Length + 1 > maxWidth)
+        if (_currentMessage.Length + message.Length + 1 > maxWidth)
         {
             // Close the current line to prepare for the current message.
             ShowMorePrompt();
@@ -116,21 +130,21 @@ internal sealed class GameMessageWidget : Widget, IGetKey, IToJson, ISaveGameSta
             else
             {
                 // Extract the first message.
-                Game.GameMessage.StringValue = message.Substring(0, check);
+                _currentMessage = message.Substring(0, check);
 
                 // Remove the first message.
                 message = message.Substring(check + 1);
 
                 // Render the first message.
-                Game.Screen.Print(ColorEnum.White, Game.GameMessage.StringValue, Y, X);
+                Game.Screen.Print(ColorEnum.White, _currentMessage, Y, X);
 
                 // Render more prompt to clear for next message.
                 ShowMorePrompt();
             }
         }
 
-        Game.GameMessage.StringValue = StringLibrary.DelimitIf(Game.GameMessage.StringValue, " ", message);
-        Game.Screen.Print(ColorEnum.White, Game.GameMessage.StringValue, Y, X);
+        _currentMessage = StringLibrary.DelimitIf(_currentMessage, " ", message);
+        Game.Screen.Print(ColorEnum.White, _currentMessage, Y, X);
     }
 
     /// <summary>
@@ -145,7 +159,7 @@ internal sealed class GameMessageWidget : Widget, IGetKey, IToJson, ISaveGameSta
             {
                 // Erases the message line and prepares the next message to be rendered at column 0.
                 Game.Screen.PrintLine("", Y, X);
-                Game.GameMessage.StringValue = "";
+                _currentMessage = "";
             }
             else if (message == string.Empty)
             {
