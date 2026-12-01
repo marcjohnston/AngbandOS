@@ -17,8 +17,8 @@ internal class TrapsDetectedBoolFunction : BoolFunction
 
     protected override string[]? DependencyNames => new string[]
     {
-        nameof(MapXIntValue),
-        nameof(MapYIntValue),
+        nameof(MapXIntField),
+        nameof(MapYIntField),
         nameof(TrapsDetectedChangeTracker)
     };
 }

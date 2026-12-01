@@ -16,6 +16,6 @@ internal class ExperienceLevelsLostBoolFunction : BoolFunction
     public override bool GetBoolValue => Game.ExperienceLevel.Value < Game.MaxLevelGained;
     protected override string[]? DependencyNames => new string[]
     {
-        nameof(ExperienceLevelIntValue)
+        nameof(ExperienceLevelIntField)
     };
 }

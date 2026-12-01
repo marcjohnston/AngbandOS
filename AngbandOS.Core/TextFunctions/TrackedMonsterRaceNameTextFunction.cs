@@ -14,5 +14,5 @@ internal class TrackedMonsterRaceNameTextFunction : TextFunction
 {
     private TrackedMonsterRaceNameTextFunction(Game game) : base(game) { } // This object is a singleton.
     public override string[]? GetTextValue => Game.TrackedMonster.Value == null ? null : Game.TrackedMonster.Value.Race.GetMultilineName;
-    public override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterValue) };
+    public override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterField) };
 }

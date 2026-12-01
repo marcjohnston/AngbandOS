@@ -15,8 +15,8 @@ internal class ExperiencePointsForNextLevelIntFunction : IntFunction
     public override int Value => (Game.RequiredExperiencePerLevel[Game.ExperienceLevel.Value - 1] * Game.ExperienceMultiplier.Value / 100) - Game.ExperiencePoints.Value;
     protected override string[]? DependencyNames => new string[]
     {
-        nameof(ExperienceLevelIntValue),
-        nameof(ExperienceMultiplierIntValue),
-        nameof(ExperiencePointsIntValue)
+        nameof(ExperienceLevelIntField),
+        nameof(ExperienceMultiplierIntField),
+        nameof(ExperiencePointsIntField)
     };
 }

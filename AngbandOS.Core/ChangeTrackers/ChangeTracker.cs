@@ -7,7 +7,7 @@
 namespace AngbandOS.Core.Properties;
 
 /// <summary>
-/// Represents a base class for any value that participates in change tracking.  Various types of value data types are built using derived classes; <see cref="IntValue"/>.
+/// Represents a base class for any value that participates in change tracking.  Various types of value data types are built using derived classes; <see cref="IntField"/>.
 /// </summary>
 /// <remarks>
 /// This object has dual restore options.

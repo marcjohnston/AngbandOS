@@ -109,7 +109,7 @@ internal class Game : ISaveGameState
     public bool HasLightningImmunity { get; private set; }
     public bool HasLightningResistance { get; private set; }
     public bool HasElectricitySheath { get; private set; }
-    public BoolValue HasLightResistance { get; private set; }
+    public BoolField HasLightResistance { get; private set; }
     public bool HasNetherResistance { get; private set; }
     public bool HasNexusResistance { get; private set; }
     public bool HasPoisonResistance { get; private set; }
@@ -675,30 +675,30 @@ internal class Game : ISaveGameState
         IllegibleFlavorSyllables = gameConfiguration.IllegibleFlavorSyllables ?? new string[] { };
         ShopkeeperAcceptedComments = gameConfiguration.ShopkeeperAcceptedComments ?? new string[] { };
 
-        IsWinner = SingletonRepository.Get<BoolValue>(nameof(IsWinnerBoolValue));
-        IsWizard = SingletonRepository.Get<BoolValue>(nameof(IsWizardBoolValue));
-        HasLightResistance = SingletonRepository.Get<BoolValue>(nameof(HasLightResistanceBoolValue));
+        IsWinner = SingletonRepository.Get<BoolField>(nameof(IsWinnerBoolField));
+        IsWizard = SingletonRepository.Get<BoolField>(nameof(IsWizardBoolField));
+        HasLightResistance = SingletonRepository.Get<BoolField>(nameof(HasLightResistanceBoolField));
 
-        CurrentDepth = SingletonRepository.Get<IntValue>(nameof(CurrentDepthIntValue));
-        Gold = SingletonRepository.Get<IntValue>(nameof(GoldIntValue));
-        Mana = SingletonRepository.Get<IntValue>(nameof(ManaIntValue));
-        MaxMana = SingletonRepository.Get<IntValue>(nameof(MaxManaIntValue));
-        ExperiencePoints = SingletonRepository.Get<IntValue>(nameof(ExperiencePointsIntValue));
-        Food = SingletonRepository.Get<IntValue>(nameof(FoodIntValue));
-        Health = SingletonRepository.Get<IntValue>(nameof(HealthPointsIntValue));
-        MaxHealth = SingletonRepository.Get<IntValue>(nameof(MaxHealthPointsIntValue));
-        SpareSpellSlots = SingletonRepository.Get<IntValue>(nameof(SpareSpellSlotsIntValue));
-        ExperienceLevel = SingletonRepository.Get<IntValue>(nameof(ExperienceLevelIntValue));
-        ExperienceMultiplier = SingletonRepository.Get<IntValue>(nameof(ExperienceMultiplierIntValue));
-        MapX = SingletonRepository.Get<IntValue>(nameof(MapXIntValue));
-        MapY = SingletonRepository.Get<IntValue>(nameof(MapYIntValue));
-        MaxExperienceGained = SingletonRepository.Get<IntValue>(nameof(HighestExperiencePointsAchievedIntValue));
+        CurrentDepth = SingletonRepository.Get<IntField>(nameof(CurrentDepthIntField));
+        Gold = SingletonRepository.Get<IntField>(nameof(GoldIntField));
+        Mana = SingletonRepository.Get<IntField>(nameof(ManaIntField));
+        MaxMana = SingletonRepository.Get<IntField>(nameof(MaxManaIntField));
+        ExperiencePoints = SingletonRepository.Get<IntField>(nameof(ExperiencePointsIntField));
+        Food = SingletonRepository.Get<IntField>(nameof(FoodIntField));
+        Health = SingletonRepository.Get<IntField>(nameof(HealthPointsIntField));
+        MaxHealth = SingletonRepository.Get<IntField>(nameof(MaxHealthPointsIntField));
+        SpareSpellSlots = SingletonRepository.Get<IntField>(nameof(SpareSpellSlotsIntField));
+        ExperienceLevel = SingletonRepository.Get<IntField>(nameof(ExperienceLevelIntField));
+        ExperienceMultiplier = SingletonRepository.Get<IntField>(nameof(ExperienceMultiplierIntField));
+        MapX = SingletonRepository.Get<IntField>(nameof(MapXIntField));
+        MapY = SingletonRepository.Get<IntField>(nameof(MapYIntField));
+        MaxExperienceGained = SingletonRepository.Get<IntField>(nameof(HighestExperiencePointsAchievedIntField));
 
-        TrackedMonster = SingletonRepository.Get<NullableMonsterValue>(nameof(TrackedMonsterNullableMonsterValue));
+        TrackedMonster = SingletonRepository.Get<NullableMonsterField>(nameof(TrackedMonsterNullableMonsterField));
 
         GameMessage = (GameMessageValue)SingletonRepository.Get<ChangeTracker>(nameof(GameMessageValue));
-        PlayerName = (PlayerNameStringValue)SingletonRepository.Get<ChangeTracker>(nameof(PlayerNameStringValue));
-        CurrentGameDateTime = (CurrentGameDateTimeValue)SingletonRepository.Get<ChangeTracker>(nameof(CurrentGameDateTimeValue));
+        PlayerName = (PlayerNameStringField)SingletonRepository.Get<ChangeTracker>(nameof(PlayerNameStringField));
+        CurrentGameDateTime = (CurrentGameDateTimeField)SingletonRepository.Get<ChangeTracker>(nameof(CurrentGameDateTimeField));
         RefreshMap = (RefreshMapChangeTracker)SingletonRepository.Get<ChangeTracker>(nameof(RefreshMapChangeTracker));
         TrackedMonsterChanged = (TrackedMonsterChangeTracker)SingletonRepository.Get<ChangeTracker>(nameof(TrackedMonsterChangeTracker));
 
@@ -1819,7 +1819,7 @@ internal class Game : ISaveGameState
     private const int LevelFeelDelay = 2500;
     private const int MillisecondsPerTurn = 800;
     private int _birthday;
-    private CurrentGameDateTimeValue CurrentGameDateTime { get; }
+    private CurrentGameDateTimeField CurrentGameDateTime { get; }
     private int _currentTurn;
 
     /// <summary>
@@ -1883,7 +1883,7 @@ internal class Game : ISaveGameState
     public bool CreateDownStair;
     public bool CreateUpStair;
     public Dungeon CurDungeon; // TODO: This may be CurTown.Dungeon?
-    public IntValue CurrentDepth;
+    public IntField CurrentDepth;
     public Town CurTown;
     public string? DiedFrom = null;
     public int DungeonDifficulty;
@@ -1906,7 +1906,7 @@ internal class Game : ISaveGameState
     /// Represents the monster that is currently being tracked; or null, if no monster is being tracked.  Combat and projectile code also call this 
     /// method, so the tracked monster can change when you attack or interact with a monster—it does not have to be your selected aiming target.
     /// </summary>
-    public NullableMonsterValue TrackedMonster { get; }
+    public NullableMonsterField TrackedMonster { get; }
 
     /// <summary>
     /// Returns true, when the GetItem/SelectItem is rendering the equipment list, instead of the inventory list (when the ViewingItemList is true).
@@ -1991,7 +1991,7 @@ internal class Game : ISaveGameState
     public readonly int[] PlayerHp = new int[Constants.PyMaxLevel];
     public int Age;
     public int Energy;
-    public IntValue ExperienceMultiplier { get; }
+    public IntField ExperienceMultiplier { get; }
 
     public Bonuses Bonuses = new Bonuses(); // Create a new bonuses with default values until the UpdateBonusesFlaggedAction updates it.
 
@@ -2002,32 +2002,32 @@ internal class Game : ISaveGameState
     public int Generation; // This is how many times the character name has changed.
     public bool GetFirstLevelMutation;
 
-    public IntValue Gold { get; }
-    public IntValue Mana { get; }
-    public IntValue MaxMana { get; }
-    public IntValue ExperiencePoints { get; }
+    public IntField Gold { get; }
+    public IntField Mana { get; }
+    public IntField MaxMana { get; }
+    public IntField ExperiencePoints { get; }
 
-    public StringValue PlayerName { get; }
+    public StringField PlayerName { get; }
 
-    public IntValue SpareSpellSlots { get; }
+    public IntField SpareSpellSlots { get; }
 
     public View ConsoleView { get; private set; }
 
-    public IntValue Health { get; }
+    public IntField Health { get; }
 
-    public IntValue MaxHealth { get; }
+    public IntField MaxHealth { get; }
 
     /// <summary>
     ///
     /// </summary>
     /// <remarks>borg: This was player->exp</remarks>
-    public IntValue Food { get; } // TODO: How is this different from a timer
+    public IntField Food { get; } // TODO: How is this different from a timer
 
     /// <summary>
     /// 
     /// </summary>
     /// <remarks>borg: player->lev</remarks>
-    public IntValue ExperienceLevel { get; }
+    public IntField ExperienceLevel { get; }
 
     public Patron GooPatron;
 
@@ -2035,8 +2035,8 @@ internal class Game : ISaveGameState
     /// 
     /// </summary>
     /// <remarks>borg: player->total_winner</remarks>
-    public BoolValue IsWinner { get; }
-    public BoolValue IsWizard { get; }
+    public BoolField IsWinner { get; }
+    public BoolField IsWizard { get; }
 
     /// <summary>
     /// Represents the distance that is lit around the player.  The light level is used to determine which grids are lit and which grids are dark.  The light level is also used to determine the maximum distance that the player can see.
@@ -2049,19 +2049,19 @@ internal class Game : ISaveGameState
     /// <summary>
     /// The current player X position.
     /// </summary>
-    public IntValue MapX { get; }
+    public IntField MapX { get; }
 
     /// <summary>
     /// The current player Y position.
     /// </summary>
-    public IntValue MapY { get; }
+    public IntField MapY { get; }
 
     /// <summary>
     /// Returns the highest experience points that the player has achieved.  This value may be different from the current experience points due to the player losing experience.  This
     /// property maintains this highest value so that the player can restore those lost experience.
     /// </summary>
     /// <remarks>borg: player->max_exp</remarks>
-    public IntValue MaxExperienceGained { get; }
+    public IntField MaxExperienceGained { get; }
 
     /// <summary>
     ///
