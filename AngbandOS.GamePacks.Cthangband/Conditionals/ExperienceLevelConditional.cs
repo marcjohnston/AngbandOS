@@ -2,8 +2,8 @@
 
 public class ExperienceLevelConditional : ConditionalGameConfiguration
 {
-    public override (string conditionalName, bool valueConditionalMustBe, int productOfSumsTerm)[] EnabledNames => new (string, bool, int)[]
+    public override (string conditionalName, bool valueConditionalMustBe, int termIndex)[] EnabledNames => new (string, bool, int)[]
     {
-        (nameof(BoolFunctionsEnum.ExperienceLevelsLostBoolFunction), true, 0)
+        (nameof(BoolValuesEnum.ExperienceLevelsLostBoolFunction), true, 0)
     };
 }

@@ -76,6 +76,7 @@ internal abstract class Race : IGetKey, ISaveGameState
         ChanceOfSanityBlastImmunityExpression = Game.ParseNumericExpression(ChanceOfSanityBlastImmunityExpressionText);
         ExperienceLevelAndEnhancementTuples = ExperienceLevelAndEnhancementBindingTuples?.Select(((int MinimumExperienceLevel, string ItemEnhancementBindingKey) _item) => (_item.MinimumExperienceLevel, Game.SingletonRepository.Get<ItemEnhancement>(_item.ItemEnhancementBindingKey))).ToArray();
         RandomSelectionAvailableCharacterClasses = Game.SingletonRepository.Get<CharacterClass>(RandomSelectionAvailableCharacterClassesBindingKeys);
+        DisableRegeneration = Game.SingletonRepository.GetNullable<Conditional>(DisableRegenerationConditionalBindingKey);
     }
     public void RestoreGame(RestoreGameState restoreGameState) 
     { 
@@ -161,7 +162,15 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// Allows the race to process world.  Does nothing by default.  Vampire races override this method to take a hit when exposed to sunlight.
     /// </summary>
     /// <param name="processWorldEventArgs"></param>
-    public virtual void ProcessWorld(ProcessWorldEventArgs processWorldEventArgs) { }
+    public virtual void ProcessWorld() { }
+
+    protected virtual string? DisableRegenerationConditionalBindingKey => null;
+
+    /// <summary>
+    /// Returns whether or not the regeneration is disabled for the race for each turn.  Returns null, by default; which represents false (in other
+    /// words, the regeneration is enabled.)
+    /// </summary>
+    public Conditional? DisableRegeneration { get; private set; }
 
     /// <summary>
     /// Returns true, if the race is damaged by darkness.  Returns true, by default.  Only vampires return false.

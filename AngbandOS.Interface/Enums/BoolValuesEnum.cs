@@ -6,15 +6,23 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Interface;
 
-public enum BoolFunctionsEnum
+public enum BoolValuesEnum
 {
     CanStudyBoolFunction,
+    CurrentGridTileIsSelfLitBoolFunction,
     ExperienceLevelAtMaxBoolFunction,
     ExperienceLevelsLostBoolFunction,
     ExperiencePointsLostBoolFunction,
     HasBlindnessResistanceBoolFunction,
-    HasFreeActionBoolFunction,
     HasConfusionResistanceBoolFunction,
+    HasFreeActionBoolFunction,
+    HasLightResistanceBoolField,
+    InvulnerabilityTimer,
+    IsAboveGroundBoolFunction,
+    IsCarryingItemThatProvidesSunlightBoolFunction,
+    IsDaytimeBoolFunction,
+    IsWinnerBoolField,
+    IsWizardBoolField,
     PlayerIsHallucinatingBoolFunction,
     PlayerIsTrackingMonsterBoolFunction,
     TrackedMonsterIsAfraidBoolFunction,

@@ -64,16 +64,44 @@ internal class VampireRace : Race
     /// self-lit.
     /// </summary>
     /// <param name="processWorldEventArgs"></param>
-    public override void ProcessWorld(ProcessWorldEventArgs processWorldEventArgs)
+    public override void ProcessWorld()
     {
-        if (Game.CurrentDepth.Value <= 0 && !Game.HasLightResistance.Value && Game.InvulnerabilityTimer.Value == 0 && Game.IsDaytime)
+        IBoolValue isAboveGround = Game.SingletonRepository.Get<IBoolValue>(nameof(IsAboveGroundBoolFunction));
+        IBoolValue isDaytime = Game.SingletonRepository.Get<IBoolValue>(nameof(IsDaytimeBoolFunction));
+        IBoolValue currentGridTileIsSelfLitBoolFunction = Game.SingletonRepository.Get<IBoolValue>(nameof(CurrentGridTileIsSelfLitBoolFunction));
+
+        IBoolValue hasLightResistanceBoolField = Game.SingletonRepository.Get<IBoolValue>(nameof(HasLightResistanceBoolField));
+        IBoolValue invulnerabilityTimer = Game.SingletonRepository.Get<IBoolValue>(nameof(InvulnerabilityTimer));
+
+        if (!hasLightResistanceBoolField.GetBoolValue && !invulnerabilityTimer.GetBoolValue)
         {
-            if (Game.Grid[Game.MapY.Value][Game.MapX.Value].SelfLit)
+            if (isAboveGround.GetBoolValue && isDaytime.GetBoolValue && currentGridTileIsSelfLitBoolFunction.GetBoolValue)
             {
                 Game.MsgPrint("The sun's rays scorch your undead flesh!");
                 Game.TakeHit(1, "sunlight");
-                processWorldEventArgs.DisableRegeneration = true;
+            }
+
+            // Are we also carrying an item that provides sunlight? If so, we take a hit as well.
+            foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+            {
+                foreach (int index in inventorySlot.InventorySlots)
+                {
+                    Item? oPtr = Game.GetInventoryItem(index);
+                    if (oPtr != null && oPtr.ProvidesSunlight)
+                    {
+                        string oName = oPtr.GetDescription(false);
+                        Game.MsgPrint($"The {oName} scorches your undead flesh!");
+                        oName = oPtr.GetDescription(true);
+                        string ouch = $"wielding {oName}";
+                        if (Game.InvulnerabilityTimer.Value == 0)
+                        {
+                            Game.TakeHit(1, ouch);
+                            return;
+                        }
+                    }
+                }
             }
         }
     }
+    protected override string? DisableRegenerationConditionalBindingKey => nameof(VampireDisableRegnerationConditional);
 }

@@ -3,6 +3,6 @@ public class PlayerTitleConditional : ConditionalGameConfiguration
 {
     public override (string, bool, int)[] EnabledNames => new (string, bool, int)[]
     {
-        (nameof(BoolFieldsEnum.IsWizardBoolField), true, 0),
+        (nameof(BoolValuesEnum.IsWizardBoolField), true, 0),
     };
 }

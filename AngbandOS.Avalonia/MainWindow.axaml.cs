@@ -46,7 +46,7 @@ public partial class MainWindow : Window, IConsoleAndViewPort
 
     // Start game when opened (same logic as before)
     enum PlayModeEnum { NewGame, ExistingGame, ReplayGame }
-    private void RunGame()
+    private Exception? RunGame()
     {
         try
         {
@@ -96,16 +96,23 @@ public partial class MainWindow : Window, IConsoleAndViewPort
         }
         catch (Exception ex)
         {
-            Dispatcher.UIThread.Post(() => GameExceptionThrown(ex.Message));
+            return ex;
         }
+        return null;
     }
 
     private async void MainWindow_Opened(object? sender, EventArgs e)
     {
-        await Task.Run(() =>
+        Exception? exception = await Task.Run(() =>
         {
-            RunGame();
+            return RunGame();
         });
+
+        if (exception is not null)
+        {
+            GameExceptionThrown(exception.Message);
+            return;
+        }
 
         Dispatcher.UIThread.Post(() => this.Close());
     }
@@ -170,11 +177,20 @@ public partial class MainWindow : Window, IConsoleAndViewPort
     public void GameStopped() { }
     public void GameExceptionThrown(string message)
     {
-        Dispatcher.UIThread.Post(async () =>
+        if (Dispatcher.UIThread.CheckAccess())
         {
-            var dlg = new Window { Title = "Game Exception", Width = 400, Height = 200, Content = new TextBlock { Text = message, TextWrapping = TextWrapping.Wrap } };
-            await dlg.ShowDialog(this);
-        });
+            _ = ShowGameExceptionDialog(message);
+        }
+        else
+        {
+            Dispatcher.UIThread.Post(() => _ = ShowGameExceptionDialog(message));
+        }
+    }
+
+    private async Task ShowGameExceptionDialog(string message)
+    {
+        var dlg = new Window { Title = "Game Exception", Width = 400, Height = 200, Content = new TextBlock { Text = message, TextWrapping = TextWrapping.Wrap } };
+        await dlg.ShowDialog(this);
     }
     public void InputReceived() { }
     public void TurnCompleted() { }

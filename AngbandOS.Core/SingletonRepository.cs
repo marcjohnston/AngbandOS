@@ -314,8 +314,10 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<AttackEffect>();
         RegisterIndex<Attribute>();
         RegisterIndex<BoolField>();
+        RegisterIndex<BoolFunction>();
         RegisterIndex<CharacterClass>();
         RegisterIndex<BirthStage>();
+        RegisterIndex<DateTimeField>();
         RegisterIndex<EquipmentWieldSlot>();
         RegisterIndex<FixedArtifact>();
         RegisterIndex<FlaggedAction>();

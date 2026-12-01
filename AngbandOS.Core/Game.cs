@@ -4,6 +4,8 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
+using AngbandOS.Core;
+
 namespace AngbandOS.Core;
 
 internal class Game : ISaveGameState
@@ -240,8 +242,6 @@ internal class Game : ISaveGameState
             (nameof(TreasureFeeling), saveGameState.CreateGameStateBag(TreasureFeeling)),
             (nameof(_birthday), saveGameState.CreateGameStateBag(_birthday)),
             (nameof(_currentTurn), saveGameState.CreateGameStateBag(_currentTurn)),
-            (nameof(_dawn), saveGameState.CreateGameStateBag(_dawn)),
-            (nameof(_dusk), saveGameState.CreateGameStateBag(_dusk)),
             (nameof(_gameStartDateTime), saveGameState.CreateGameStateBag(_gameStartDateTime)),
             (nameof(_levelEntryTurn), saveGameState.CreateGameStateBag(_levelEntryTurn)),
             (nameof(LastInputReceived), saveGameState.CreateGameStateBag(LastInputReceived)),
@@ -532,8 +532,6 @@ internal class Game : ISaveGameState
             TreasureFeeling = restoreGameState.GetByKey(nameof(TreasureFeeling)).GetInt();
             _birthday = restoreGameState.GetByKey(nameof(_birthday)).GetInt();
             _currentTurn = restoreGameState.GetByKey(nameof(_currentTurn)).GetInt();
-            _dawn = restoreGameState.GetByKey(nameof(_dawn)).GetDateTime();
-            _dusk = restoreGameState.GetByKey(nameof(_dusk)).GetDateTime();
             _gameStartDateTime = restoreGameState.GetByKey(nameof(_gameStartDateTime)).GetDateTime();
             _levelEntryTurn = restoreGameState.GetByKey(nameof(_levelEntryTurn)).GetInt();
             LastInputReceived = restoreGameState.GetByKey(nameof(LastInputReceived)).GetNullableDateTime();
@@ -675,6 +673,7 @@ internal class Game : ISaveGameState
         IllegibleFlavorSyllables = gameConfiguration.IllegibleFlavorSyllables ?? new string[] { };
         ShopkeeperAcceptedComments = gameConfiguration.ShopkeeperAcceptedComments ?? new string[] { };
 
+        IsDaytime = SingletonRepository.Get<BoolFunction>(nameof(IsDaytimeBoolFunction));
         IsWinner = SingletonRepository.Get<BoolField>(nameof(IsWinnerBoolField));
         IsWizard = SingletonRepository.Get<BoolField>(nameof(IsWizardBoolField));
         HasLightResistance = SingletonRepository.Get<BoolField>(nameof(HasLightResistanceBoolField));
@@ -696,9 +695,12 @@ internal class Game : ISaveGameState
 
         TrackedMonster = SingletonRepository.Get<NullableMonsterField>(nameof(TrackedMonsterNullableMonsterField));
 
+        CurrentGameDateTime = SingletonRepository.Get<DateTimeField>(nameof(CurrentGameDateTimeField));
+        DawnDateTime = SingletonRepository.Get<DateTimeField>(nameof(DawnDateTimeField));
+        DuskDateTime = SingletonRepository.Get<DateTimeField>(nameof(DuskDateTimeField));
+
         GameMessage = (GameMessagesField)SingletonRepository.Get<ChangeTracker>(nameof(GameMessagesField));
         PlayerName = (PlayerNameStringField)SingletonRepository.Get<ChangeTracker>(nameof(PlayerNameStringField));
-        CurrentGameDateTime = (CurrentGameDateTimeField)SingletonRepository.Get<ChangeTracker>(nameof(CurrentGameDateTimeField));
         RefreshMap = (RefreshMapChangeTracker)SingletonRepository.Get<ChangeTracker>(nameof(RefreshMapChangeTracker));
         TrackedMonsterChanged = (TrackedMonsterChangeTracker)SingletonRepository.Get<ChangeTracker>(nameof(TrackedMonsterChangeTracker));
 
@@ -1819,18 +1821,24 @@ internal class Game : ISaveGameState
     private const int LevelFeelDelay = 2500;
     private const int MillisecondsPerTurn = 800;
     private int _birthday;
-    private CurrentGameDateTimeField CurrentGameDateTime { get; }
     private int _currentTurn;
+
+    /// <summary>
+    /// Returns the current date and time in the game.
+    /// </summary>
+    public DateTimeField CurrentGameDateTime { get; }
 
     /// <summary>
     /// Returns the date and time for the next dawn.  This is computed on a regular basis.
     /// </summary>
-    private DateTime _dawn;
+    public DateTimeField DawnDateTime { get; }
 
     /// <summary>
     /// Returns the date and time for the next dusk.  This is computed on a regular basic.
     /// </summary>
-    private DateTime _dusk;
+    public DateTimeField DuskDateTime { get; }
+
+    public BoolFunction IsDaytime { get; }
 
     private DateTime _gameStartDateTime;
     private int _levelEntryTurn;
@@ -5763,18 +5771,13 @@ internal class Game : ISaveGameState
         // Allow all wield slots access to the process world.
         foreach (WieldSlot inventorySlot in SingletonRepository.Get<EquipmentWieldSlot>().Concat(new WieldSlot[] { PackWieldSlot }))
         {
-            ProcessWorldEventArgs inventorySlotProcessWorldEventArgs = new ProcessWorldEventArgs();
-            inventorySlot.ProcessWorld(inventorySlotProcessWorldEventArgs);
-            if (inventorySlotProcessWorldEventArgs.DisableRegeneration)
-            {
-                caveNoRegen = true;
-            }
+            inventorySlot.ProcessWorld();
         }
 
         // Allow the race access to the process world.
-        ProcessWorldEventArgs processWorldEventArgs = new ProcessWorldEventArgs();
-        Race.ProcessWorld(processWorldEventArgs);
-        if (processWorldEventArgs.DisableRegeneration)
+        Race.ProcessWorld();
+        bool disableRegeneration = Race.DisableRegeneration is not null && Race.DisableRegeneration.GetBoolValue;
+        if (disableRegeneration)
         {
             caveNoRegen = true;
         }
@@ -10440,14 +10443,6 @@ internal class Game : ISaveGameState
         }
     }
 
-    public bool IsDaytime
-    {
-        get
-        {
-            return (CurrentGameDateTime.Value >= _dawn) && (CurrentGameDateTime.Value <= _dusk);
-        }
-    }
-
     public bool IsTurnHundred
     {
         get
@@ -10512,11 +10507,11 @@ internal class Game : ISaveGameState
                 IsHalloween = true;
             }
         }
-        if (oldDateTime < _dawn && CurrentGameDateTime.Value >= _dawn)
+        if (oldDateTime < DawnDateTime.Value && CurrentGameDateTime.Value >= DawnDateTime.Value)
         {
             IsDawn = true;
         }
-        if (oldDateTime < _dusk && CurrentGameDateTime.Value >= _dusk)
+        if (oldDateTime < DuskDateTime.Value && CurrentGameDateTime.Value >= DuskDateTime.Value)
         {
             IsDusk = true;
         }
@@ -10525,18 +10520,68 @@ internal class Game : ISaveGameState
         {
             CurrentGameDateTime.SetValue(CurrentGameDateTime.Value.AddYears(1297 - year));
         }
-
     }
 
+    private void RefreshDateTime()
+    {
+        RecalculateDawnAndDusk();
+        ReverseEngineerTurn();
+        Tick();
+        DecayFavour();
+        SingletonRepository.Get<FlaggedAction>(nameof(UpdateHealthFlaggedAction)).Set();
+        SingletonRepository.Get<FlaggedAction>(nameof(UpdateManaFlaggedAction)).Set();
+        SetFood(Constants.PyFoodMax - 1);
+        foreach (Town town in SingletonRepository.Get<Town>())
+        {
+            foreach (Store store in town.Stores)
+            {
+                if (store.StoreFactory.PerformsMaintenanceWhenResting)
+                {
+                    store.StoreMaint();
+                }
+            }
+        }
+        // TODO: This is missing telepathy
+        HasteTimer.SetValue();
+        SlowTimer.SetValue();
+        BlindnessTimer.SetValue();
+        ParalysisTimer.SetValue();
+        ConfusionTimer.SetValue();
+        FearTimer.SetValue();
+        HallucinationsTimer.SetValue();
+        PoisonTimer.SetValue();
+        BleedingTimer.SetValue();
+        StunTimer.SetValue();
+        ProtectionFromEvilTimer.SetValue();
+        InvulnerabilityTimer.SetValue();
+        HeroismTimer.SetValue();
+        SuperheroismTimer.SetValue();
+        StoneskinTimer.SetValue();
+        RunScript(nameof(BlessingQuietResetTimerScript));
+        SeeInvisibilityTimer.SetValue();
+        EtherealnessTimer.SetValue();
+        InfravisionTimer.SetValue();
+        RunScript(nameof(AcidResistanceQuietResetTimerScript));
+        LightningResistanceTimer.SetValue();
+        RunScript(nameof(FireResistanceQuietResetTimerScript));
+        ColdResistanceTimer.SetValue();
+        PoisonResistanceTimer.SetValue();
+        Health.SetValue(MaxHealth.Value);
+        Mana.SetValue(MaxMana.Value);
+        BlindnessTimer.SetValue();
+        ConfusionTimer.SetValue();
+        StunTimer.SetValue();
+        NewLevelFlag = true;
+        CameFrom = LevelStartEnum.StartWalk;
+    }
     public void ToNextDawn()
     {
         var midnight = new DateTime(CurrentGameDateTime.Value.Year, CurrentGameDateTime.Value.Month, CurrentGameDateTime.Value.Day, 0, 0, 0);
         midnight += new TimeSpan(1, 0, 0, 0);
         CurrentGameDateTime.SetValue(midnight);
         RecalculateDawnAndDusk();
-        CurrentGameDateTime.SetValue(_dawn);
-        ReverseEngineerTurn();
-        Tick();
+        CurrentGameDateTime.SetValue(DawnDateTime.Value);
+        RefreshDateTime();
     }
 
     public void ToNextDusk()
@@ -10545,9 +10590,8 @@ internal class Game : ISaveGameState
         midnight += new TimeSpan(1, 0, 0, 0);
         CurrentGameDateTime.SetValue(midnight);
         RecalculateDawnAndDusk();
-        CurrentGameDateTime.SetValue(_dusk);
-        ReverseEngineerTurn();
-        Tick();
+        CurrentGameDateTime.SetValue(DuskDateTime.Value);
+        RefreshDateTime();
     }
 
     private void RecalculateDawnAndDusk()
@@ -10555,15 +10599,15 @@ internal class Game : ISaveGameState
         var midnight = new DateTime(CurrentGameDateTime.Value.Year, CurrentGameDateTime.Value.Month, CurrentGameDateTime.Value.Day, 0, 0, 0);
         var n = midnight.DayOfYear;
         var delta = 23.45 * Math.Sin((360.0 / 365.0 * (n + 284)) * (Math.PI / 180.0)) * (Math.PI / 180.0);
-        const double phi = 50.838 * (Math.PI / 180.0);
+        const double phi = 50.838 * (Math.PI / 180.0); // TODO: 50.838 is the latitude of England
         var omega = Math.Acos(Math.Tan(delta) * -Math.Tan(phi)) * (180.0 / Math.PI);
         var sunriseHoursBeforeNoon = omega / 15.0;
         var sunrise = TimeSpan.FromHours(12.0 - sunriseHoursBeforeNoon);
         sunrise = new TimeSpan(0, 0, 0, (int)sunrise.TotalSeconds, 0);
         var sunset = TimeSpan.FromHours(12.0 + sunriseHoursBeforeNoon);
         sunset = new TimeSpan(0, 0, 0, (int)sunset.TotalSeconds, 0);
-        _dawn = midnight + sunrise;
-        _dusk = midnight + sunset;
+        DawnDateTime.SetValue(midnight + sunrise);
+        DuskDateTime.SetValue(midnight + sunset);
     }
 
     private void ReverseEngineerTurn()
@@ -10585,11 +10629,11 @@ internal class Game : ISaveGameState
         RecalculateDawnAndDusk();
         if (startAtDusk)
         {
-            _gameStartDateTime = _dusk;
+            _gameStartDateTime = DuskDateTime.Value;
         }
         else
         {
-            _gameStartDateTime = _dawn;
+            _gameStartDateTime = DawnDateTime.Value;
         }
         CurrentGameDateTime.SetValue(_gameStartDateTime);
         Tick();

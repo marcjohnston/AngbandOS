@@ -47,10 +47,10 @@ internal sealed class Conditional : IChangeTracker, IGetKey, IBoolValue, IToJson
     {
         Dependencies = Game.SingletonRepository.GetNullable<IChangeTracker>(DependencyNames);
         List<(IBoolValue, bool, int)> conditionalList = new();
-        foreach ((string enabledName, bool isTrue, int productOfSumsTerm) in EnabledNames)
+        foreach ((string enabledName, bool isTrue, int termIndex) in EnabledNames)
         {
             IBoolValue boolValue = Game.SingletonRepository.Get<IBoolValue>(enabledName);
-            conditionalList.Add((boolValue, isTrue, productOfSumsTerm));
+            conditionalList.Add((boolValue, isTrue, termIndex));
         }
         Enabled = conditionalList.ToArray();
     }
@@ -66,16 +66,16 @@ internal sealed class Conditional : IChangeTracker, IGetKey, IBoolValue, IToJson
     /// the conditions that make up a term.  All conditions with the same term value are considered to belong to the same term (sum).  Use Gaussian Elimination to convert existing
     /// boolean expressions into POS format.
     /// </summary>
-    private (string conditionalName, bool valueConditionalMustBe, int productOfSumsTerm)[] EnabledNames { get; }
+    private (string conditionalName, bool valueConditionalMustBe, int termIndex)[] EnabledNames { get; }
 
     /// <summary>
     /// Returns an array of conditionals that need to be met for the widget to rendered; or null, if there are no conditions.  All conditions must return true for the widget
     /// to be enabled.  This property is bound from the EnabledNames property during the binding phase.  The conditions are a boolean expression in the form of a product of sums (POS)
-    /// that determine if the widget is enabled when the result matches the <see cref="valueConditionalMustBe"/> parameter.  The <see cref="productOfSumsTerm"/> parameter is used to determine
+    /// that determine if the widget is enabled when the result matches the <see cref="valueConditionalMustBe"/> parameter.  The <see cref="termIndex"/> parameter is used to determine
     /// the conditions that make up a term using a Product-Of-Sums formula.  All conditions with the same term value are considered to belong to the same term (sum).  Use Gaussian Elimination to convert existing
     /// boolean expressions into POS format.
     /// </summary>
-    private (IBoolValue conditional, bool valueConditionalMustBe, int productOfSumsTerm)[] Enabled { get; set; }
+    private (IBoolValue conditional, bool valueConditionalMustBe, int termIndex)[] Enabled { get; set; }
 
     /// <summary>
     /// Evaluates the <see cref="Enabled"/> property as a Product of Sums expression and returns true or false accordingly.
@@ -84,26 +84,26 @@ internal sealed class Conditional : IChangeTracker, IGetKey, IBoolValue, IToJson
     {
         get
         {
-            // Check to see if the widget is enabled.  Evaluate the product of sums.
+            // Evaluate the sum of products.
             Dictionary<int, bool> terms = new Dictionary<int, bool>();
-            foreach ((IBoolValue condition, bool valueConditionMustBe, int productOfSumsTerm) in Enabled)
+
+            foreach ((IBoolValue condition, bool valueConditionMustBe, int termIndex) in Enabled)
             {
-                // Check to see if the term exists.  
-                if (!terms.ContainsKey(productOfSumsTerm))
+                bool boolValue = condition.GetBoolValue;
+                bool conditionResult = boolValue == valueConditionMustBe;
+
+                if (!terms.ContainsKey(termIndex))
                 {
-                    // It does not, perform the boolean test and store the result.
-                    bool boolValue = condition.GetBoolValue;
-                    terms.Add(productOfSumsTerm, boolValue == valueConditionMustBe);
+                    terms.Add(termIndex, conditionResult);
                 }
-                else if (terms[productOfSumsTerm] == false) // Short circuit evaluation ... if the term is already true, no need to retest.
+                else
                 {
-                    bool boolValue = condition.GetBoolValue;
-                    terms[productOfSumsTerm] |= boolValue == valueConditionMustBe;
+                    terms[termIndex] &= conditionResult;
                 }
             }
 
-            // All products must be true.
-            return terms.All(_termResult => _termResult.Value == true);
+            // At least one product must be true.
+            return terms.Any(_termResult => _termResult.Value);
         }
     }
 }

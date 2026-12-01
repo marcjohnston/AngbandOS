@@ -4,9 +4,15 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.EventArgs;
+namespace AngbandOS.GamePacks.Cthangband;
 
-internal class ProcessWorldEventArgs
+public class ToNextDawnWizardCommand : WizardCommandGameConfiguration
 {
-    public bool DisableRegeneration = false;
+    public override char KeyChar => '=';
+
+    public override string HelpDescription => "Set Dawn";
+
+    public override string? HelpGroupName => nameof(WizardGeneralCommandsHelpGroup);
+
+    public override string? ExecuteScriptName => nameof(SystemScriptsEnum.ToNextDawnScript);
 }
