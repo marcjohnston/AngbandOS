@@ -13,14 +13,19 @@ internal class LocationTarget : Target
 
     public override string SelectionMessage => "Location Targeted.";
 
-    public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
+    public override GameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(base.SaveGame(saveGameState),
-            (nameof(_location), saveGameState.CreateGameStateBag(_location))
-        );
+            (nameof(_location), saveGameState.CreateDerivedGameStateBag(_location)));
     }
-    public LocationTarget(GridCoordinate location)
+
+    public LocationTarget(Game game, GridCoordinate location) : base(game)
     {
         _location = location;
+    }
+
+    public LocationTarget(Game game, RestoreGameState restoreGameState) : base(game, restoreGameState)
+    {
+        _location = restoreGameState.GetByKey(nameof(_location)).GetDerivedReference<GridCoordinate>(restoreGameState => new GridCoordinate(game, restoreGameState));
     }
 }

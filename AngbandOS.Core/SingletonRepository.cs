@@ -29,6 +29,9 @@ internal sealed class SingletonRepository : ISaveGameState
         foreach (IGetKey singleton in _allSingletonsList)
         {
             string key = singleton.GetKey;
+            if (key == "MetallicRedCentipedeMonsterRace")
+            {
+            }
             GameStateBag singletonGameStateBag = saveGameState.CreateDerivedGameStateBag(singleton); // TODO: this should be converted to a list of derived types for every singleton
             result.Add(key, singletonGameStateBag);
         }
@@ -472,7 +475,12 @@ internal sealed class SingletonRepository : ISaveGameState
                 RestoreGameState singletonRestoreGameState = restoreGameState.GetByKey(singleton.GetKey);
                 if (singletonRestoreGameState.GameStateBag is ReferenceGameStateBag referenceGameStateBag)
                 {
-                    singletonRestoreGameState = restoreGameState.New(restoreGameState.GetObjectGameStateBag(referenceGameStateBag.ObjectId));
+                    GameStateBag? gameStateBag = restoreGameState.GetObjectGameStateBag(referenceGameStateBag.ObjectId);
+                    if (gameStateBag is null)
+                    {
+                        throw new Exception($"An error occured while restoring the {nameof(SingletonRepository)}.  The object#{referenceGameStateBag.ObjectId} '{singleton.GetKey}' was not found in the saved game.");
+                    }
+                    singletonRestoreGameState = restoreGameState.New(gameStateBag);
                 }
 
                 singleton.RestoreGame(singletonRestoreGameState);

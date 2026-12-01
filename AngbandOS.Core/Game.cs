@@ -261,7 +261,7 @@ internal class Game : ISaveGameState
             (nameof(RecallDungeon), saveGameState.CreateDerivedGameStateBag(RecallDungeon, typeof(Dungeon))),
             (nameof(Resting), saveGameState.CreateGameStateBag(Resting)),
             (nameof(Running), saveGameState.CreateGameStateBag(Running)),
-            (nameof(TargetWho), saveGameState.CreateDerivedGameStateBag(TargetWho, typeof(Target))),
+            (nameof(TargetWho), saveGameState.CreateDerivedGameStateBag(TargetWho, typeof(LocationTarget), typeof(MonsterTarget))),
             (nameof(TotalFriendLevels), saveGameState.CreateGameStateBag(TotalFriendLevels)),
             (nameof(TotalFriends), saveGameState.CreateGameStateBag(TotalFriends)),
             (nameof(_seedFlavor), saveGameState.CreateGameStateBag(_seedFlavor)),
@@ -553,7 +553,7 @@ internal class Game : ISaveGameState
             RecallDungeon = restoreGameState.GetByKey(nameof(RecallDungeon)).GetDerivedReference<Dungeon>();
             Resting = restoreGameState.GetByKey(nameof(Resting)).GetInt();
             Running = restoreGameState.GetByKey(nameof(Running)).GetInt();
-            TargetWho = restoreGameState.GetByKey(nameof(TargetWho)).GetDerivedReferenceOrDefault<Target>();
+            TargetWho = restoreGameState.GetByKey(nameof(TargetWho)).GetDerivedReferenceOrDefault<Target>(_restoreGameState => new LocationTarget(this, _restoreGameState), _restoreGameState => new MonsterTarget(this, _restoreGameState));
             TotalFriendLevels = restoreGameState.GetByKey(nameof(TotalFriendLevels)).GetInt();
             TotalFriends = restoreGameState.GetByKey(nameof(TotalFriends)).GetInt();
             _seedFlavor = restoreGameState.GetByKey(nameof(_seedFlavor)).GetInt();
@@ -11505,7 +11505,7 @@ internal class Game : ISaveGameState
                         break;
                     }
                 case 'l':
-                    TargetWho = new LocationTarget(new GridCoordinate(x, y));
+                    TargetWho = new LocationTarget(this, new GridCoordinate(x, y));
                     done = true;
                     break;
 

@@ -14,7 +14,7 @@ namespace AngbandOS.Core;
 internal class RestoreGameState
 {
     private Game Game { get; }
-    private Dictionary<int, object> ObjectIdToReferenceDictionary { get; }
+    private Dictionary<int, object> ObjectIdToReferenceDictionary { get; } // Tracks the instantiates objects as they are being constructed.
     private Dictionary<int, GameStateBag> ObjectIdToObjectGameStateBagDictionary { get; }
     public GameStateBag GameStateBag { get; }
     private int CurrentSequentialIndex = 0;
@@ -43,7 +43,39 @@ internal class RestoreGameState
         Game = game;
         ObjectIdToReferenceDictionary = new Dictionary<int, object>();
         ObjectIdToObjectGameStateBagDictionary = new Dictionary<int, GameStateBag>();
+        BuildObjectIdToObjectGameStateBagDictionary(gameStateBag);
         GameStateBag = gameStateBag;
+    }
+
+    private void BuildObjectIdToObjectGameStateBagDictionary(GameStateBag? gameStateBag)
+    {
+        if (gameStateBag is null)
+        {
+            return;
+        }
+        switch (gameStateBag)
+        {
+            case DerivedObjectGameStateBag derivedObjectGameStateBag:
+                ObjectIdToObjectGameStateBagDictionary.Add(derivedObjectGameStateBag.ObjectId, derivedObjectGameStateBag);
+                BuildObjectIdToObjectGameStateBagDictionary(derivedObjectGameStateBag.Values);
+                break;
+            case ObjectGameStateBag objectGameStateBag:
+                ObjectIdToObjectGameStateBagDictionary.Add(objectGameStateBag.ObjectId, objectGameStateBag);
+                BuildObjectIdToObjectGameStateBagDictionary(objectGameStateBag.Values);
+                break;
+            case ListGameStateBag listGameStateBag:
+                foreach (GameStateBag listChildGameStateBag in listGameStateBag.Values)
+                {
+                    BuildObjectIdToObjectGameStateBagDictionary(listChildGameStateBag);
+                }
+                break;
+            case DictionaryGameStateBag dictionaryGameStateBag:
+                foreach ((string key, GameStateBag dictionaryChildGameStateBag) in dictionaryGameStateBag.Values)
+                {
+                    BuildObjectIdToObjectGameStateBagDictionary(dictionaryChildGameStateBag);
+                }
+                break;
+        }
     }
 
     public void TrackObject(int objectId, object singleton)
@@ -52,10 +84,10 @@ internal class RestoreGameState
         ObjectIdToReferenceDictionary.Add(objectId, singleton);
     }
 
-    public void TrackGameStateBag(int objectId, GameStateBag objectGameStateBag)
-    {
-        ObjectIdToObjectGameStateBagDictionary.Add(objectId, objectGameStateBag);
-    }
+    //public void TrackGameStateBag(int objectId, GameStateBag objectGameStateBag)
+    //{
+    //    ObjectIdToObjectGameStateBagDictionary.Add(objectId, objectGameStateBag);
+    //}
 
     public object GetObjectById(int objectId)
     {
@@ -76,9 +108,21 @@ internal class RestoreGameState
 #endif
     }
 
-    public GameStateBag GetObjectGameStateBag(int objectId)
+    /// <summary>
+    /// Returns the game state bag for a specific object so that it can be used to deserialize/construct the object; or null, if the object
+    /// does not exist.
+    /// </summary>
+    /// <param name="objectId"></param>
+    /// <returns></returns>
+    /// <exception cref="Exception"></exception>
+    public GameStateBag? GetObjectGameStateBag(int objectId)
     {
-        return ObjectIdToObjectGameStateBagDictionary[objectId];
+
+        if (ObjectIdToObjectGameStateBagDictionary.TryGetValue(objectId, out GameStateBag? gameStateBag))
+        {
+            return gameStateBag;
+        }
+        return null;
     }
 
     public RestoreGameState GetByKey(string key)
@@ -344,6 +388,20 @@ internal class RestoreGameState
                 T typedReference = (T)singleton;
                 return typedReference;
             }
+
+            // The reference appearst to be out-of-order with singleton creation.
+            if (constructors.Length == 1)
+            {
+                Func<RestoreGameState, T> constructor = constructors[0];
+                GameStateBag? gameStateBag = GetObjectGameStateBag(objectId);
+                if (gameStateBag is null)
+                {
+                    throw new Exception("Cannot find state for out-of-order reference object construction.");
+                }
+                RestoreGameState restoreGameState = New(gameStateBag);
+                T t = constructor(restoreGameState);
+                return t;
+            }
             throw new Exception("Reference ID not found in ObjectIdToReferenceDictionary.");
         }
 
@@ -354,7 +412,6 @@ internal class RestoreGameState
             if (ObjectIdToReferenceDictionary.TryGetValue(objectId, out object? singleton))
             {
                 T typedReference = (T)singleton;
-                TrackGameStateBag(objectId, derivedObjectGameStateBag);
                 return typedReference;
             }
 
@@ -504,7 +561,6 @@ internal class RestoreGameState
 #endif
 
                 T typedReference = (T)singleton;
-                TrackGameStateBag(objectId, objectGameStateBag);
                 return typedReference;
             }
 

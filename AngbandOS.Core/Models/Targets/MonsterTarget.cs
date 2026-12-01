@@ -8,13 +8,11 @@ namespace AngbandOS.Core;
 
 internal class MonsterTarget : Target
 {
-    private Game Game { get; }
     private readonly Monster _monster;
-    public override DictionaryGameStateBag? SaveGame(SaveGameState saveGameState)
+    public override GameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(base.SaveGame(saveGameState),
-            (nameof(_monster), saveGameState.CreateGameStateBag(_monster))
-        );
+            (nameof(_monster), saveGameState.CreateDerivedGameStateBag(_monster, typeof(Monster))));
     }
     public override GridCoordinate? GetTargetLocation()
     {
@@ -33,9 +31,13 @@ internal class MonsterTarget : Target
 
     public override string SelectionMessage => "Target Selected.";
 
-    public MonsterTarget(Game game, Monster monster)
+    public MonsterTarget(Game game, Monster monster) : base(game)
     {
-        Game = game;
         _monster = monster;
+    }
+
+    public MonsterTarget(Game game, RestoreGameState restoreGameState) : base(game, restoreGameState)
+    {
+        _monster = restoreGameState.GetByKey(nameof(_monster)).GetDerivedReference<Monster>(_restoreGameState => new Monster(game, _restoreGameState)); // The monster might be dead.
     }
 }

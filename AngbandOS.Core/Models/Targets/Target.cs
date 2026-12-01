@@ -8,6 +8,15 @@ namespace AngbandOS.Core;
 
 internal abstract class Target : ISaveGameState
 {
+    protected Game Game { get; }
+
+    protected Target(Game game)
+    {
+        Game = game;
+    }
+
+    protected Target(Game game, RestoreGameState restoreGameState) : this(game) { }
+
     /// <summary>
     /// Returns the location of the target; or null, if the target is not valid.
     /// </summary>
