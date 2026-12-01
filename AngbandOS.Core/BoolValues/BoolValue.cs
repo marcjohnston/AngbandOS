@@ -27,21 +27,8 @@ internal abstract class BoolValue : ChangeTracker, IBoolValue
 
     public void SetValue(bool value)
     {
-        // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
-        // Allow derived classes to perform additional after set functionality.
-        OnBeforeSet();
-
-        Value = value;
-
-        // Call the set method for the base Property class.
-        SetChangedFlag();
-
-        // Allow derived classes to perform additional after set functionality.
-        OnAfterSet();
+        SetValueWithChangeDetection(Value == value, () => Value = value);
     }
-
-    protected virtual void OnBeforeSet() { }
-    protected virtual void OnAfterSet() { }
 
     public override string ToString()
     {

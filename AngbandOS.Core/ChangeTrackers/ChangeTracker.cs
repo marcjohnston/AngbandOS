@@ -67,4 +67,28 @@ internal abstract class ChangeTracker : IChangeTracker, IGetKey, ISaveGameState
         IsChanged = restoreGameState.GetByKey(nameof(IsChanged)).GetBool();
     }
     public virtual void InitializationComplete() { }
+
+    protected void SetValueWithChangeDetection(bool areEqual, Action assignValue)
+    {
+        // TODO: Currently there is no detection that the value is actually changing.  This allows us to use the Gold = Gold to set the flag for FlaggedActions compatability
+        // Allow derived classes to perform additional after set functionality.
+        OnBeforeSet();
+
+        assignValue();
+
+        // Call the set method for the base Property class.
+        if (!areEqual)
+        {
+            SetChangedFlag();
+        }
+
+        // Call the set method for the base Property class.
+        SetChangedFlag();
+
+        // Allow derived classes to perform additional after set functionality.
+        OnAfterSet();
+    }
+
+    protected virtual void OnBeforeSet() { }
+    protected virtual void OnAfterSet() { }
 }
