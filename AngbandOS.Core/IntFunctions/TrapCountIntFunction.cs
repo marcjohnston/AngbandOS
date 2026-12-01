@@ -16,6 +16,6 @@ internal class TrapCountIntFunction : IntFunction
     {
         nameof(MapXIntValue),
         nameof(MapYIntValue),
-        nameof(TrapsDetectedProperty)
+        nameof(TrapsDetectedChangeTracker)
     };
 }

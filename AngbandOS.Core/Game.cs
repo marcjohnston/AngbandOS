@@ -495,10 +495,6 @@ internal class Game : ISaveGameState
 
             // Now we can initialize the allocation tables.  This step must be performed after the singletons are loaded and bound.
             InitializeAllocationTables(); // This is not performed on a restore. // TODO: This might be the start of the "NewGame" or "GenerateNewGame" method that is called after the game is constructed.  This should be moved to a new method that every singleton receives after the binding.
-
-            // Reset the targeting.
-            TargetWho = null;
-            TrackMonsterHealth(null);
         }
         else
         {
@@ -700,11 +696,11 @@ internal class Game : ISaveGameState
 
         TrackedMonster = SingletonRepository.Get<NullableMonsterValue>(nameof(TrackedMonsterNullableMonsterValue));
 
-        GameMessage = (GameMessageProperty)SingletonRepository.Get<Value>(nameof(GameMessageProperty));
-        PlayerName = (PlayerNameStringValue)SingletonRepository.Get<Value>(nameof(PlayerNameStringValue));
-        CurrentGameDateTime = (CurrentGameDateTimeValue)SingletonRepository.Get<Value>(nameof(CurrentGameDateTimeValue));
-        RefreshMap = (RefreshMapProperty)SingletonRepository.Get<Value>(nameof(RefreshMapProperty));
-        TrackedMonsterChanged = (TrackedMonsterChangedProperty)SingletonRepository.Get<Value>(nameof(TrackedMonsterChangedProperty));
+        GameMessage = (GameMessageValue)SingletonRepository.Get<ChangeTracker>(nameof(GameMessageValue));
+        PlayerName = (PlayerNameStringValue)SingletonRepository.Get<ChangeTracker>(nameof(PlayerNameStringValue));
+        CurrentGameDateTime = (CurrentGameDateTimeValue)SingletonRepository.Get<ChangeTracker>(nameof(CurrentGameDateTimeValue));
+        RefreshMap = (RefreshMapChangeTracker)SingletonRepository.Get<ChangeTracker>(nameof(RefreshMapChangeTracker));
+        TrackedMonsterChanged = (TrackedMonsterChangeTracker)SingletonRepository.Get<ChangeTracker>(nameof(TrackedMonsterChangeTracker));
 
         AcidResistanceTimer = SingletonRepository.Get<Timer>(nameof(Timers.AcidResistanceTimer));
         BleedingTimer = SingletonRepository.Get<Timer>(nameof(Timers.BleedingTimer));
@@ -1817,8 +1813,8 @@ internal class Game : ISaveGameState
 
     public int TreasureFeeling;
 
-    public RefreshMapProperty RefreshMap { get; }
-    public TrackedMonsterChangedProperty TrackedMonsterChanged { get; }
+    public RefreshMapChangeTracker RefreshMap { get; }
+    public TrackedMonsterChangeTracker TrackedMonsterChanged { get; }
 
     private const int LevelFeelDelay = 2500;
     private const int MillisecondsPerTurn = 800;
@@ -2453,7 +2449,7 @@ internal class Game : ISaveGameState
     /// <summary>
     /// Returns the property that maintains the game message.
     /// </summary>
-    public GameMessageProperty GameMessage { get; }
+    public GameMessageValue GameMessage { get; }
 
     /// <summary>
     /// Returns the unique index of the first message in the MessageLog.  When messages drop out of the list due to the size of the MessageLog, this index is incremented
@@ -4098,6 +4094,10 @@ internal class Game : ISaveGameState
         {
             mutation.RegenerateAttributeSets();
         }
+
+        // Reset the targeting.
+        TargetWho = null;
+        TrackMonsterHealth(null);
 
         Screen.Clear();
 

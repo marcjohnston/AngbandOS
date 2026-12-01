@@ -347,7 +347,7 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<UniversalScript>();
         RegisterIndex<WieldSlot>();
         RegisterIndex<Widget>(); // View will be loading different types of widgets, so we need them registered to retrieval.
-        RegisterIndex<Value>();
+        RegisterIndex<ChangeTracker>();
 
         // Load system singletons.
         LoadAllAssemblyTypes<IGetKey>(restoreGameState);

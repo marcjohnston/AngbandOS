@@ -9,7 +9,7 @@ namespace AngbandOS.Core.Properties;
 /// <summary>
 /// Represents a property that includes change tracking for a nullable monster.
 /// </summary>
-internal abstract class NullableMonsterValue : Value, INullableMonsterValue
+internal abstract class NullableMonsterValue : ChangeTracker, INullableMonsterValue
 {
     protected NullableMonsterValue(Game game) : base(game) { }
 

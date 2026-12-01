@@ -12,7 +12,7 @@ namespace AngbandOS.Core;
 internal class GridTile : IItemContainer, ISaveGameState
 {
     private Game Game { get; }
-    private TrapsDetectedProperty _trapsDetectedProperty { get; }
+    private TrapsDetectedChangeTracker _trapsDetectedChangeTracker { get; }
 
     /// <summary>
     /// The type of feature in this grid tile
@@ -30,7 +30,7 @@ internal class GridTile : IItemContainer, ISaveGameState
     public GridTile(Game game)
     {
         Game = game;
-        _trapsDetectedProperty = (TrapsDetectedProperty)Game.SingletonRepository.Get<Value>(nameof(TrapsDetectedProperty));
+        _trapsDetectedChangeTracker = (TrapsDetectedChangeTracker)Game.SingletonRepository.Get<ChangeTracker>(nameof(TrapsDetectedChangeTracker));
         _backgroundFeature = Game.SingletonRepository.Get<Tile>(nameof(NothingTile));
         _featureType = _backgroundFeature;
     }
@@ -125,8 +125,6 @@ internal class GridTile : IItemContainer, ISaveGameState
 
     #endregion
 
-    private TrapsDetectedProperty TrapsDetectedProperty { get; }
-
     /// <summary>
     /// Set if the grid tile has had a Detect Traps used on it
     /// </summary>
@@ -139,7 +137,7 @@ internal class GridTile : IItemContainer, ISaveGameState
         set
         {
             _trapsDetected = value;
-            _trapsDetectedProperty.SetChangedFlag();
+            _trapsDetectedChangeTracker.SetChangedFlag();
         }
     }
     public string DescribeItemLocation(Item oPtr) => $"On the ground:";

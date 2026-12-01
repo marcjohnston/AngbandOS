@@ -9,11 +9,7 @@ namespace AngbandOS.Core.Properties;
 /// <summary>
 /// Represents a property that is used to manually track when the tracked monster is updated.  This property is only used to flag a manual refresh for the tracked monster.
 /// </summary>
-internal class TrackedMonsterChangedProperty : Value
+internal class TrackedMonsterChangeTracker : ChangeTracker
 {
-    private TrackedMonsterChangedProperty(Game game) : base(game) { } // This object is a singleton.
-    public new void SetChangedFlag() // We need to make the SetChangedFlag property public
-    {
-        base.SetChangedFlag();
-    }
+    private TrackedMonsterChangeTracker(Game game) : base(game) { } // This object is a singleton.
 }

@@ -6,9 +6,9 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Properties;
 
-internal class GameMessageProperty : Value
+internal class GameMessageValue : ChangeTracker
 {
-    private GameMessageProperty(Game game) : base(game) { }
+    private GameMessageValue(Game game) : base(game) { }
     public Queue<string?> MessageQueue = new Queue<string?>();
 
     /// <summary>

@@ -14,5 +14,5 @@ internal class TrackedMonsterHealthIntFunction : IntFunction
 {
     private TrackedMonsterHealthIntFunction(Game game) : base(game) { } // This object is a singleton.
     public override int Value => Game.TrackedMonster.Value == null ? -1 : Game.TrackedMonster.Value.Health;
-    protected override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterValue), nameof(TrackedMonsterChangedProperty) };
+    protected override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterValue), nameof(TrackedMonsterChangeTracker) };
 }

@@ -9,6 +9,4 @@ namespace AngbandOS.Core.Interface;
 public enum ValuesEnum
 {
     GameMessageValue,
-    RefreshMapValue,
-    TrapsDetectedValue,
 }

@@ -19,6 +19,6 @@ internal class TrapsDetectedBoolFunction : BoolFunction
     {
         nameof(MapXIntValue),
         nameof(MapYIntValue),
-        nameof(TrapsDetectedProperty)
+        nameof(TrapsDetectedChangeTracker)
     };
 }
