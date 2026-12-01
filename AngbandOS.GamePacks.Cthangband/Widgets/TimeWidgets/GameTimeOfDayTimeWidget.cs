@@ -13,6 +13,6 @@ public class GameTimeOfDayTimeWidget : TimeWidgetGameConfiguration
     public override int? Width => 8;
     public override ColorEnum Color => ColorEnum.BrightGreen;
     public override JustificationsEnum JustificationEnumValue => JustificationsEnum.RightJustification;
-    public override string DateAndTimeValueName => nameof(DateTimeValuesEnum.CurrentGameDateTimeValue);
-    public override string[]? ChangeTrackerNames => new string[] { nameof(DateTimeValuesEnum.CurrentGameDateTimeValue) };
+    public override string DateAndTimeValueName => nameof(DateTimeFieldsEnum.CurrentGameDateTimeField);
+    public override string[]? ChangeTrackerNames => new string[] { nameof(DateTimeFieldsEnum.CurrentGameDateTimeField) };
 }

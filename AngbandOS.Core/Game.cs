@@ -696,7 +696,7 @@ internal class Game : ISaveGameState
 
         TrackedMonster = SingletonRepository.Get<NullableMonsterField>(nameof(TrackedMonsterNullableMonsterField));
 
-        GameMessage = (GameMessageValue)SingletonRepository.Get<ChangeTracker>(nameof(GameMessageValue));
+        GameMessage = (GameMessagesField)SingletonRepository.Get<ChangeTracker>(nameof(GameMessagesField));
         PlayerName = (PlayerNameStringField)SingletonRepository.Get<ChangeTracker>(nameof(PlayerNameStringField));
         CurrentGameDateTime = (CurrentGameDateTimeField)SingletonRepository.Get<ChangeTracker>(nameof(CurrentGameDateTimeField));
         RefreshMap = (RefreshMapChangeTracker)SingletonRepository.Get<ChangeTracker>(nameof(RefreshMapChangeTracker));
@@ -2449,7 +2449,7 @@ internal class Game : ISaveGameState
     /// <summary>
     /// Returns the property that maintains the game message.
     /// </summary>
-    public GameMessageValue GameMessage { get; }
+    public GameMessagesField GameMessage { get; }
 
     /// <summary>
     /// Returns the unique index of the first message in the MessageLog.  When messages drop out of the list due to the size of the MessageLog, this index is incremented

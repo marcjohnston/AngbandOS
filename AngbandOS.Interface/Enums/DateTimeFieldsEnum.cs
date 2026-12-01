@@ -6,7 +6,7 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Interface;
 
-public enum StringValuesEnum
+public enum DateTimeFieldsEnum
 {
-    PlayerNameStringValue,
+    CurrentGameDateTimeField,
 }

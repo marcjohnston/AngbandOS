@@ -6,8 +6,6 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.Interface;
 
-public enum BoolValuesEnum
+public enum NullableIntFieldsEnum
 {
-    IsWinnerBoolValue,
-    IsWizardBoolValue,
 }

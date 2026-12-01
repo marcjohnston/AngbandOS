@@ -29,7 +29,7 @@ internal sealed class GameMessageWidget : Widget, IGetKey, IToJson, ISaveGameSta
     
     public void Bind()
     {
-        ChangeTrackers = new IChangeTracker[] { Game.SingletonRepository.Get<IChangeTracker>(nameof(GameMessageValue)) };
+        ChangeTrackers = new IChangeTracker[] { Game.SingletonRepository.Get<IChangeTracker>(nameof(GameMessagesField)) };
     }
     public void RestoreGame(RestoreGameState restoreGameState)
     {
