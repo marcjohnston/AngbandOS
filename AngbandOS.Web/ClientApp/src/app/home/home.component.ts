@@ -10,7 +10,7 @@ import { AvailableGames } from './available-games';
 import { MatSnackBar as MatSnackBar } from '@angular/material/snack-bar';
 import { ErrorMessages } from '../modules/error-messages/error-messages.module';
 import { ActiveGameDetails } from './active-game-details';
-import { DatePipe, NgClass, NgIf } from '@angular/common';
+import { DatePipe, NgClass } from '@angular/common';
 import { MatIconModule } from '@angular/material/icon';
 import { MatTableModule } from '@angular/material/table';
 import { ChangeDetectorRef } from '@angular/core';
@@ -26,7 +26,6 @@ const idleTimeSpanUpdateIntervalInMilliseconds = 1000;
   styleUrls: ['./home.component.scss'],
   standalone: true,
   imports: [
-    NgIf,
     NgClass,
     MatIconModule,
     DatePipe,
