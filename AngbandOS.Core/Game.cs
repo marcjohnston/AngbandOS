@@ -5771,11 +5771,12 @@ internal class Game : ISaveGameState
         // Allow all wield slots access to the process world.
         foreach (WieldSlot inventorySlot in SingletonRepository.Get<EquipmentWieldSlot>().Concat(new WieldSlot[] { PackWieldSlot }))
         {
-            inventorySlot.ProcessWorld();
+            inventorySlot.TurnCompleted();
         }
 
-        // Allow the race access to the process world.
-        Race.ProcessWorld();
+        // Allow the race access to the turn completed event, if there is a script defined.
+        Race.TurnCompletedScript?.ExecuteScript();
+
         bool disableRegeneration = Race.DisableRegeneration is not null && Race.DisableRegeneration.GetBoolValue;
         if (disableRegeneration)
         {

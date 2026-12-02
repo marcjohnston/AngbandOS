@@ -35,9 +35,9 @@ internal abstract class EquipmentWieldSlot : WieldSlot
     /// Allows wielded equipment items to process world.  By default, initiates the hook for all items in the inventory slot to perform processing during the ProcessWorld event through
     /// the EquipmentProcessWorld method.
     /// </summary>
-    public override void ProcessWorld()
+    public override void TurnCompleted()
     {
-        base.ProcessWorld();
+        base.TurnCompleted();
 
         // Allow each item in this inventory slot to process the world turn.
         foreach (int index in InventorySlots)

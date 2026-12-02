@@ -27,10 +27,10 @@ internal class LightsourceWieldSlot : EquipmentWieldSlot
     /// Consumes a turn of light during the ProcessWorldHook event.  Base inventory slot ProcessWorldHook processing occurs first, allowing light source items to process the event first.
     /// </summary>
     /// <param name="processWorldEventArgs"></param>
-    public override void ProcessWorld()
+    public override void TurnCompleted()
     {
         // Allow base processing to process the event.
-        base.ProcessWorld();
+        base.TurnCompleted();
 
         // Consume a turn of light.  The number of available turns of light is reduced by one for every item of light being wielded.
         bool hadLight = false; // True, if the player had light during the turn.

@@ -77,6 +77,7 @@ internal abstract class Race : IGetKey, ISaveGameState
         ExperienceLevelAndEnhancementTuples = ExperienceLevelAndEnhancementBindingTuples?.Select(((int MinimumExperienceLevel, string ItemEnhancementBindingKey) _item) => (_item.MinimumExperienceLevel, Game.SingletonRepository.Get<ItemEnhancement>(_item.ItemEnhancementBindingKey))).ToArray();
         RandomSelectionAvailableCharacterClasses = Game.SingletonRepository.Get<CharacterClass>(RandomSelectionAvailableCharacterClassesBindingKeys);
         DisableRegeneration = Game.SingletonRepository.GetNullable<Conditional>(DisableRegenerationConditionalBindingKey);
+        TurnCompletedScript = Game.SingletonRepository.GetNullable<IScript>(TurnCompletedScriptBindingKey);
     }
     public void RestoreGame(RestoreGameState restoreGameState) 
     { 
@@ -162,7 +163,10 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// Allows the race to process world.  Does nothing by default.  Vampire races override this method to take a hit when exposed to sunlight.
     /// </summary>
     /// <param name="processWorldEventArgs"></param>
-    public virtual void ProcessWorld() { }
+    protected virtual string? TurnCompletedScriptBindingKey => null;
+
+    public IScript? TurnCompletedScript { get; private set; }
+
 
     protected virtual string? DisableRegenerationConditionalBindingKey => null;
 

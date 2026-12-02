@@ -126,7 +126,7 @@ internal abstract class WieldSlot : IEnumerable<int>, IItemContainer, IGetKey, I
     /// Hooks into the ProcessWorld event.  All inventory slots receive this event and can perform additional processing based on the items being carried, either in a pack or by being
     /// worn/wielded.  Does nothing, by default.
     /// </summary>
-    public virtual void ProcessWorld() { }
+    public virtual void TurnCompleted() { }
 
     protected virtual string? DisableRegenerationConditionalBindingKey => null;
 
