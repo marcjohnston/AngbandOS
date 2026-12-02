@@ -48,15 +48,15 @@
       <mat-label>Confirm</mat-label>
       <input matInput type="password" formControlName="confirmPassword" />
       @if (formGroup.confirmPassword.hasError('required')) {
-        <mat-error>Password confirmartion is required.</mat-error>
+      <mat-error>Password confirmartion is required.</mat-error>
       }
     </mat-form-field>
     @if (formGroup.hasError('passwordMismatch') && formGroup.confirmPassword.touched) {
-      <mat-error>Passwords do not match.</mat-error>
+    <mat-error>Passwords do not match.</mat-error>
     }
-    <ng-template ngFor [ngForOf]="messages" let-message>
-      <div>{{message}}</div>
-    </ng-template>
+    @for (message of messages; track $index) {
+    <div>{{message}}</div>
+    }
     <button mat-button mat-flat-button>Register</button>
   </form>
   }

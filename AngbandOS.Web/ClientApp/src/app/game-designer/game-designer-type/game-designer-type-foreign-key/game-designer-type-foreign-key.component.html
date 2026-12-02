@@ -18,9 +18,9 @@
           @if (propertyMetadataAndConfiguration.propertyMetadata.labelIfNullable !== null) {
           <option value="">{{propertyMetadataAndConfiguration.propertyMetadata.labelIfNullable}}</option>
           }
-          <ng-container *ngFor="let selectOption of selectOptions">
-            <option value="{{selectOption.value}}">{{selectOption.text}}</option>
-          </ng-container>
+          @for (selectOption of selectOptions; track selectOption) {
+          <option value="{{selectOption.value}}">{{selectOption.text}}</option>
+          }
         </select>
         @if (unmodifiedValue !== getValue()) {
           <span id="modified-span"><mat-icon class="game-designer-undo-icon" (click)="undo()">undo</mat-icon></span>

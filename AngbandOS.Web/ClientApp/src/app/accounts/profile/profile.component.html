@@ -11,9 +11,9 @@
       <input matInput formControlName="emailAddress" placeholder="Email Address" />
     </mat-form-field>
   </form>
-  <ng-template ngFor [ngForOf]="messages" let-message>
-    <div class="mat-error">{{message}}</div>
-  </ng-template>
+  @for (message of messages; track $index) {
+  <div class="mat-error">{{message}}</div>
+  }
   @if (formGroup.disabled) {
   <button mat-button mat-flat-button [routerLink]="['/accounts/change-password']">Change Password</button>
   <button mat-button mat-flat-button (click)="onEditClick()">Edit</button>

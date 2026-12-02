@@ -10,37 +10,37 @@
       @if (rootTreeNodes !== undefined && gameConfiguration !== undefined && gamePropertyMetadata !== undefined) {
       <div id="tree-panel">
         <table>
-          <ng-container *ngFor="let treeNode of rootTreeNodes">
-            <tr (click)="treeNodeClicked(treeNode)">
-              <td (click)="treeNode.isOpen=!treeNode.isOpen">
-                @if (treeNode.children != null) {
-                @if (!treeNode.isOpen) {
-                <mat-icon class="game-designer-add-icon">add</mat-icon>
-                } @else {
-                <mat-icon class="game-designer-add-icon">remove</mat-icon>
-                }
-                }
-              </td>
-              <td colspan="2">{{treeNode.title}}</td>
-            </tr>
-            @if (treeNode.children != null && treeNode.isOpen) {
-              <ng-container *ngFor="let childTreeNode of treeNode.children">
-                <tr (click)="treeNodeClicked(childTreeNode)">
-                  <td></td>
-                  <td>-</td>
-                  <td>{{childTreeNode.title}}</td>
-                </tr>
-              </ng-container>
+          @for (treeNode of rootTreeNodes; track treeNode) {
+          <tr (click)="treeNodeClicked(treeNode)">
+            <td (click)="treeNode.isOpen=!treeNode.isOpen">
+              @if (treeNode.children != null) {
+              @if (!treeNode.isOpen) {
+              <mat-icon class="game-designer-add-icon">add</mat-icon>
+              } @else {
+              <mat-icon class="game-designer-add-icon">remove</mat-icon>
+              }
+              }
+            </td>
+            <td colspan="2">{{treeNode.title}}</td>
+          </tr>
+          @if (treeNode.children != null && treeNode.isOpen) {
+          @for (childTreeNode of treeNode.children; track childTreeNode) {
+          <tr (click)="treeNodeClicked(childTreeNode)">
+            <td></td>
+            <td>-</td>
+            <td>{{childTreeNode.title}}</td>
+          </tr>
           }
-          </ng-container>
+          }
+          }
         </table>
       </div>
       <div id="entity-panel">
         @if (selectedPropertyMetadataAndConfigurations !== null) {
-          <!-- Render all of metadatas and configurations for the selection.  The game settings will have multiple metadatas and configuraitons; everything else will have a single element -->
-          <ng-container *ngFor="let propertyMetadataAndConfiguration of selectedPropertyMetadataAndConfigurations">
-            <app-game-designer-property [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-property>
-          </ng-container>
+        <!-- Render all of metadatas and configurations for the selection.  The game settings will have multiple metadatas and configuraitons; everything else will have a single element -->
+        @for (propertyMetadataAndConfiguration of selectedPropertyMetadataAndConfigurations; track propertyMetadataAndConfiguration) {
+        <app-game-designer-property [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-property>
+        }
         }
       </div>
       }

@@ -26,16 +26,16 @@
   }
   <table>
     <tbody>
-      <ng-container *ngFor="let entity of propertyMetadataAndConfiguration.configuration; let index=index">
-        <tr>
-          <td>
-            {{getEntityName(entity)}}
-          </td>
-          <td>
-            <mat-icon class="game-designer-delete-icon" (click)="deleteEntity(index)">delete</mat-icon>
-          </td>
-        </tr>
-      </ng-container>
+      @for (entity of propertyMetadataAndConfiguration.configuration; track entity; let index = $index) {
+      <tr>
+        <td>
+          {{getEntityName(entity)}}
+        </td>
+        <td>
+          <mat-icon class="game-designer-delete-icon" (click)="deleteEntity(index)">delete</mat-icon>
+        </td>
+      </tr>
+      }
     </tbody>
     <tfoot>
       <tr>
@@ -46,11 +46,13 @@
     </tfoot>
   </table>
   } @else {
-  <!-- Render a the properties of a single entity that belongs to a collection -->
+  <!-- Render the properties of a single entity that belongs to a collection -->
   <span class="collection-property-metadata-title">{{propertyMetadataAndConfiguration.propertyMetadata.entityNounTitle}} - {{getEntityName(propertyMetadataAndConfiguration.configuration)}}</span><br />
-  <div class="property-container-div" *ngFor="let childPropertyMetadata of propertyMetadataAndConfiguration.propertyMetadata.associatedProperties">
+  @for (childPropertyMetadata of propertyMetadataAndConfiguration.propertyMetadata.associatedProperties; track childPropertyMetadata) {
+  <div class="property-container-div">
     <app-game-designer-property [propertyMetadataAndConfiguration]="createChild(childPropertyMetadata)" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-property> <!-- Recursion -->
   </div>
+  }
   }
 </div>
 <!-- Render a single Game Setting.  The parent component is rendering this in a loop for multiple game settings -->
@@ -58,11 +60,11 @@
 <span class="collection-property-metadata-title">{{propertyMetadataAndConfiguration.propertyMetadata.renderTitle}}</span>
 <br />
       @if (propertyMetadataAndConfiguration.propertyMetadata.description !== null && propertyMetadataAndConfiguration.propertyMetadata.description !== '') {
-        <span class="property-metadata-description">{{propertyMetadataAndConfiguration.propertyMetadata.description}}</span>
-        <br />
+<span class="property-metadata-description">{{propertyMetadataAndConfiguration.propertyMetadata.description}}</span>
+<br />
       }
-    <div class="type-container-div">
-      <app-game-designer-type [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-type>
-    </div>    
+<div class="type-container-div">
+  <app-game-designer-type [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-type>
+</div>
   }
 }
