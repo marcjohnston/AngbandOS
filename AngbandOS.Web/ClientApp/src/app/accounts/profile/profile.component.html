@@ -14,8 +14,8 @@
   <ng-template ngFor [ngForOf]="messages" let-message>
     <div class="mat-error">{{message}}</div>
   </ng-template>
-  <button mat-button mat-flat-button [routerLink]="['/accounts/change-password']">Change Password</button>
   @if (formGroup.disabled) {
+  <button mat-button mat-flat-button [routerLink]="['/accounts/change-password']">Change Password</button>
   <button mat-button mat-flat-button (click)="onEditClick()">Edit</button>
   @if (!emailVerified) {
   <button mat-button mat-flat-button (click)="onResendConfirmationEmailClick()">Resend Confirmation Email</button>
