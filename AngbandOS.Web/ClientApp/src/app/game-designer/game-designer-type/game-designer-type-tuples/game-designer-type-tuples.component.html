@@ -1,4 +1,4 @@
-<ng-container *ngIf="propertyMetadataAndConfiguration !== undefined">
+@if (propertyMetadataAndConfiguration !== undefined){
   <table id="tuple-table">
     <thead>
       <tr>
@@ -44,7 +44,7 @@
       }
     </tbody>
     @if(arrayOf === true) {
-    <ng-container *ngIf="propertyMetadataAndConfiguration.propertyMetadata.associatedProperties !== null">
+    @if (propertyMetadataAndConfiguration.propertyMetadata.associatedProperties !== null) {
       <tfoot>
         <tr>
           <td [attr.colspan]="propertyMetadataAndConfiguration.propertyMetadata.associatedProperties.length + 1">
@@ -52,7 +52,7 @@
           </td>
         </tr>
       </tfoot>
-    </ng-container>
+      }
     }
   </table>
-</ng-container>
+}

@@ -6,7 +6,7 @@ import { PageOfGameMessages } from './page-of-game-messages';
 import { JsonPageOfGameMessages } from './json-page-of-game-messages';
 import { JsonGameMessage } from './json-game-message';
 import { MatRow, MatTableModule } from '@angular/material/table';
-import { NgIf } from '@angular/common';
+
 
 @Component({
   selector: 'app-messages-window',
@@ -14,7 +14,6 @@ import { NgIf } from '@angular/common';
   styleUrls: ['./messages-window.component.scss'],
   standalone: true,
   imports: [
-    NgIf,
     MatTableModule
   ]
 })

@@ -3,7 +3,7 @@ import { PropertyMetadataAndConfiguration } from '../property-metadata-and-confi
 import { PropertyMetadata } from '../property-metadata';
 import { getEntityName as importedGetEntityName } from '../game-designer-library.module';
 import { SelectOption } from '../select-option';
-import { NgFor, NgIf } from '@angular/common';
+import { NgFor } from '@angular/common';
 import { MatIconModule } from '@angular/material/icon';
 import { GameDesignerTypeComponent } from '../game-designer-type/game-designer-type.component';
 import { JsonPipe } from '@angular/common';
@@ -17,7 +17,6 @@ import { JsonPipe } from '@angular/common';
   styleUrls: ['./game-designer-property.component.scss'],
   standalone: true,
   imports: [
-    NgIf,
     NgFor,
     JsonPipe,
     MatIconModule,
