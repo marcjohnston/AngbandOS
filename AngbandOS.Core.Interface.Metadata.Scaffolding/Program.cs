@@ -312,27 +312,45 @@ static PropertyMetadata[] ScaffoldType(Type type, ref List<Type> reachableTypes)
     }
     reachableTypes.Add(type);
 
-    // Retrieve all of the properties for the type we are traversing and that they are get/set properties.
+    // Retrieve all of the properties for the type we are traversing.
     PropertyInfo[] properties = type
         .GetProperties(
             BindingFlags.Instance |
             BindingFlags.Public |
             BindingFlags.DeclaredOnly)
-        .Where(x => x.CanRead && x.CanWrite)
         .OrderBy(x => x.MetadataToken)
         .ToArray();
 
     // We need a list to gather all of the return values.
     List<PropertyMetadata> associatedProperties = new();
 
-    // Enumerate all properties of the configuration type and traverse any properties that are themselves configuration types.
+    // Enumerate all of the configuration type properties and traverse any properties that are themselves configuration types.
     foreach (PropertyInfo property in properties)
     {
         // We use the property name from reflection.
         string propertyName = property.Name;
 
-        // Check to see if this is a collection.  Collections are mutually exclusive with other attributes, except for the ConfigurationCategoryAttribute.
+        // Retrieve the configuration attributes.
         ConfigurationCollectionAttribute? configurationCollectionAttribute = property.GetCustomAttribute<ConfigurationCollectionAttribute>();
+        ConfigurationPropertyAttribute? configurationPropertyAttribute = property.GetCustomAttribute<ConfigurationPropertyAttribute>();
+
+        // All configuration properties and collections require get/set accessors.
+        if (configurationCollectionAttribute is not null || configurationPropertyAttribute is not null)
+        {
+            // We need to ensure the property has both a get and set accessor.
+            if (!property.CanRead || !property.CanWrite)
+            {
+                throw new Exception($"The property '{type.Name}.{propertyName}' must have both a getter and setter.");
+            }
+
+            // Computed properties are not supported as configuration properties.
+            if (configurationPropertyAttribute is not null && !type.GetFields(BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.DeclaredOnly).Any(x => x.Name == $"<{propertyName}>k__BackingField"))
+            {
+                throw new Exception($"The property '{type.Name}.{propertyName}' is a computed property and cannot be a configuration property.");
+            }
+        }
+
+        // Check to see if this is a collection. Collections are mutually exclusive with other attributes, except for the ConfigurationCategoryAttribute.
         if (configurationCollectionAttribute is not null)
         {
             // Collections are only supported on the GameConfiguration object.
@@ -392,24 +410,20 @@ static PropertyMetadata[] ScaffoldType(Type type, ref List<Type> reachableTypes)
         }
         else
         {
-            // This is not a collection.  Retrieve the ConfigurationPropertyAttribute metadata for the property.
-            ConfigurationPropertyAttribute? configurationPropertyAttribute = property.GetCustomAttribute<ConfigurationPropertyAttribute>();
-
-            // Every property must have a ConfigurationPropertyAttribute. If it does not, then it is not a valid configuration property and we will skip it.
+            // Skip properties that are not configuration properties.  We already validated for get; set; and annotations.
             if (configurationPropertyAttribute is null)
             {
-                throw new Exception($"Property '{type.FullName}.{propertyName}' is not annotated with either the {nameof(ConfigurationCollectionAttribute)} or the {nameof(ConfigurationPropertyAttribute)}.");
+                continue;
             }
-
-            // Parse the annotated data type.  This applies to both the collection and non-collection properties.
+            
+            // Parse the annotated data type. This applies to both the collection and non-collection properties.
             string? annotatedDataTypeAsString = configurationPropertyAttribute.DataType;
             if (annotatedDataTypeAsString is null)
             {
                 throw new Exception($"The property '{type.Name}.{propertyName}' has no DataType.");
             }
 
-            // We need to parse the data type.  This parsing will throw (needed for unit testing), so we need to convert those exceptions to error messages
-            // and exit cleanly.
+            // We need to parse the data type. This parsing will throw (needed for unit testing), so we need to convert those exceptions to error messages and exit cleanly.
             AnnotatedDataType annotatedDataType;
             try
             {
@@ -456,12 +470,13 @@ static PropertyMetadata[] ScaffoldType(Type type, ref List<Type> reachableTypes)
                 propertyMetadata.CategoryTitle = configurationCategoryAttribute.Title;
             }
 
-            // If there is a foreign key attribute, then we will use it to override the associated properties
+            // If there is a foreign key attribute, then we will use it to override the associated properties.
             ConfigurationForeignKeyAttribute? configurationForeignKeyAttribute = property.GetCustomAttribute<ConfigurationForeignKeyAttribute>();
             if (configurationForeignKeyAttribute is not null)
             {
                 // Check to see if this is an array, where the subtype is the foreign key.
                 PropertyMetadata stringPropertyMetadata;
+
                 // Check to see if the property metadata is a string.
                 if (propertyMetadata.Type == "string")
                 {
@@ -476,6 +491,7 @@ static PropertyMetadata[] ScaffoldType(Type type, ref List<Type> reachableTypes)
                 {
                     throw new Exception($"The property '{type.Name}.{propertyName}' is a foreign key but foreign keys must be of type string.");
                 }
+
                 // Convert the type to a foreign-key.
                 stringPropertyMetadata.Type = "foreign-key";
                 stringPropertyMetadata.ForeignCollectionName = configurationForeignKeyAttribute.CollectionName;
@@ -487,9 +503,9 @@ static PropertyMetadata[] ScaffoldType(Type type, ref List<Type> reachableTypes)
             associatedProperties.Add(propertyMetadata);
         }
     }
+
     return associatedProperties.ToArray();
 }
-
 static void RecursivelyCollapseAndConfigureArrayOfTuples(PropertyInfo property, PropertyMetadata propertyMetadata, string typeName, string targetPropertyName = "")
 {
     // Perform a collapse, if this is an array of tuples.

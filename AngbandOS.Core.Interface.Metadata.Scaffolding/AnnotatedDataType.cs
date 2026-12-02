@@ -45,6 +45,7 @@ public class AnnotatedDataType
             "boolean" => "bool",
             "character" => "char",
             "integer" => "int",
+            "double" => "double",
             "string" => "string",
             "enum" => EnumName!,
             "tuple" => $"({string.Join(", ", AssociatedProperties!.Select(x => x.ToString()))})",
@@ -141,6 +142,7 @@ public class AnnotatedDataType
                     "bool" => "boolean",
                     "char" => "character",
                     "int" => "integer",
+                    "double" => "double",
                     "string" => "string",
                     _ => "enum"
                 };

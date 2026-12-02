@@ -942,6 +942,11 @@ public class GameConfiguration
         4000000, 4500000, 5000000
     };
 
+    [ConfigurationProperty("double",
+        Title = "Sunrise And Sunset Latitude",
+        Description = "The latitude that is used to determine the time for sunrise and sunset.")]
+    public virtual double SunriseAndSunsetLatitude { get; set; } = 50.838;
+
     [ConfigurationProperty("int[]",
         Title = "Extract Energy",
         Description = "Energy extracted per speed class.")]

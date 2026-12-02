@@ -37,7 +37,7 @@ public static class ProductOfSumsBoolFunctionsMetadata
                         {
                             PropertyName = "Item3",
                             Type = "integer",
-                            Title = "Product Of Sums Term",
+                            Title = "Sum of Products Term Index",
                             Inline = true,
                         },
                     },

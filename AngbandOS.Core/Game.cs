@@ -655,6 +655,8 @@ internal class Game : ISaveGameState
         WaterTile = SingletonRepository.Get<Tile>().Single(_tile => _tile.IsWater);
 
         GameTickEvents = SingletonRepository.GetNullable<IScript>(gameConfiguration.GameTickEventBindingKeys);
+
+        // Game Configuration Settings
         RequiredExperiencePerLevel = gameConfiguration.RequiredExperiencePerLevel;
         ExtractEnergy = gameConfiguration.ExtractEnergy;
         BlowsTable = gameConfiguration.BlowsTable;
@@ -664,7 +666,7 @@ internal class Game : ISaveGameState
         MaxMonsterCount = gameConfiguration.MaxMonsterCount;
         CompactMonsterCutIn = gameConfiguration.CompactMonsterCutIn;
         CompactMonsterCutOutTarget = gameConfiguration.CompactMonsterCutOutTarget;
-
+        SunriseAndSunsetLatitude = gameConfiguration.SunriseAndSunsetLatitude;
         ElvishTexts = gameConfiguration.ElvishTexts ?? new string[] { };
         HorrificDescriptions = gameConfiguration.HorrificDescriptions ?? new string[] { };
         FunnyComments = gameConfiguration.FunnyComments ?? new string[] { };
@@ -1076,13 +1078,6 @@ internal class Game : ISaveGameState
     public const string RandomAttributeKey = "random";
     public const string RareAttributeKey = "rare";
     public const string FixedAttributeKey = "fixed";
-    #endregion
-
-    #region Stores & Shopkeepers
-    public string[] ShopkeeperAcceptedComments { get; }
-    public string[] FunnyDescriptions { get; }
-    public string[] FunnyComments { get; }
-    public string[] HorrificDescriptions { get; }
     #endregion
 
     #region Expression Parsing
@@ -1726,6 +1721,44 @@ internal class Game : ISaveGameState
     }
     #endregion
 
+    #region Declarations for Configuration Settings
+    /// <summary>
+    /// Returns the maximum number of monsters.  The game will keep the monster list count below this value.
+    /// </summary>
+    public int MaxMonsterCount { get; } = 512;
+
+    /// <summary>
+    /// Returns the target number of monsters for the compact to reach before it stops compacting.
+    /// </summary>
+    public int CompactMonsterCutOutTarget { get; } = 64;
+
+    public double SunriseAndSunsetLatitude { get; }
+
+    public int[] RequiredExperiencePerLevel { get; }
+
+    /// <summary>
+    /// Returns the distance at which a pet will move closer to the player.
+    /// </summary>
+    public readonly int FollowDistance;
+    private readonly int DecayRate;
+    public string[] IllegibleFlavorSyllables { get; }
+    public string[] FindQuests { get; }
+    public string[] ElvishTexts { get; }
+    public int[][] BlowsTable { get; }
+    public int[] ExtractEnergy { get; }
+    private int PatronRestingFavor { get; }
+
+    /// <summary>
+    /// Returns the number of monsters below the maximum when compacting should start.
+    /// </summary>
+    public int CompactMonsterCutIn = 32;
+
+    public string[] ShopkeeperAcceptedComments { get; }
+    public string[] FunnyDescriptions { get; }
+    public string[] FunnyComments { get; }
+    public string[] HorrificDescriptions { get; }
+    #endregion
+
     #region WIP Methods Not Yet Categorized
     /// <summary>
     /// Returns true, if the player successfully avoids theft.  This is based on the player's dexterity and experience level, as well as whether the player has anti-theft protection.
@@ -1788,19 +1821,6 @@ internal class Game : ISaveGameState
         }
         return bonus;
     }
-
-    /// <summary>
-    /// Returns the distance at which a pet will move closer to the player.
-    /// </summary>
-    public readonly int FollowDistance;
-    private readonly int DecayRate;
-    public string[] IllegibleFlavorSyllables { get; }
-    public string[] FindQuests { get; }
-    public string[] ElvishTexts { get; }
-    public int[][] BlowsTable { get; }
-    public int[] RequiredExperiencePerLevel { get; }
-    public int[] ExtractEnergy { get; }
-    private int PatronRestingFavor { get; }
 
     /// <summary>
     /// Represents the god that the player selected during birth.
@@ -2241,21 +2261,6 @@ internal class Game : ISaveGameState
     /// Returns a fixed array of monsters.  All items in the array are pre-instantiates instances of the Monster class.  A dead or no-monster is when Monster.Race==null.
     /// </summary>
     public List<Monster> MonsterList = new List<Monster>();
-
-    /// <summary>
-    /// Returns the maximum number of monsters.  The game will keep the monster list count below this value.
-    /// </summary>
-    public int MaxMonsterCount = 512;
-
-    /// <summary>
-    /// Returns the target number of monsters for the compact to reach before it stops compacting.
-    /// </summary>
-    public int CompactMonsterCutOutTarget = 64;
-
-    /// <summary>
-    /// Returns the number of monsters below the maximum when compacting should start.
-    /// </summary>
-    public int CompactMonsterCutIn = 32;
 
     public void DeleteMonster(Monster mPtr)
     {
@@ -10600,7 +10605,7 @@ internal class Game : ISaveGameState
         var midnight = new DateTime(CurrentGameDateTime.Value.Year, CurrentGameDateTime.Value.Month, CurrentGameDateTime.Value.Day, 0, 0, 0);
         var n = midnight.DayOfYear;
         var delta = 23.45 * Math.Sin((360.0 / 365.0 * (n + 284)) * (Math.PI / 180.0)) * (Math.PI / 180.0);
-        const double phi = 50.838 * (Math.PI / 180.0); // TODO: 50.838 is the latitude of England
+        double phi = SunriseAndSunsetLatitude * (Math.PI / 180.0); // TODO: 50.838 is the latitude of England
         var omega = Math.Acos(Math.Tan(delta) * -Math.Tan(phi)) * (180.0 / Math.PI);
         var sunriseHoursBeforeNoon = omega / 15.0;
         var sunrise = TimeSpan.FromHours(12.0 - sunriseHoursBeforeNoon);

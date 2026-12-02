@@ -1,6 +1,6 @@
 @if (propertyMetadataAndConfiguration !== undefined) {
   @switch (propertyMetadataAndConfiguration.propertyMetadata.type) {
-    <!-- Array -->
+<!-- Array -->
     @case ('array') {
 <div class="array-div">
   <!-- Enumerate the configured children of the array -->
@@ -15,69 +15,69 @@
     }
 <!-- Foreign Key -->
     @case ('foreign-key') {
-      <div>
-        <app-game-designer-type-foreign-key [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata"></app-game-designer-type-foreign-key>
-      </div>
+<div>
+  <app-game-designer-type-foreign-key [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata"></app-game-designer-type-foreign-key>
+</div>
     }
 <!-- TextArea -->
     @case ('strings') {
-      <div>
-        <app-game-designer-type-string-array [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-string-array>
-      </div>
+<div>
+  <app-game-designer-type-string-array [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-string-array>
+</div>
     }
 <!-- String -->
     @case ('string') {
-      <div>
-        <app-game-designer-type-string [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-string>
-      </div>
+<div>
+  <app-game-designer-type-string [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-string>
+</div>
     }
 <!-- Boolean -->
     @case ('boolean') {
-      <div>
-        <app-game-designer-type-boolean [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-boolean>
-      </div>
+<div>
+  <app-game-designer-type-boolean [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-boolean>
+</div>
     }
 <!-- Color -->
     @case ('color') {
-      <div>
-        <app-game-designer-type-color [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-color>
-      </div>
+<div>
+  <app-game-designer-type-color [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-color>
+</div>
     }
 <!-- Tuple -->
     @case ('tuple') {
-      <div>
-        <app-game-designer-type-tuples [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap" [arrayOf]="false" [nullableItems]="false"></app-game-designer-type-tuples>
-      </div>
+<div>
+  <app-game-designer-type-tuples [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap" [arrayOf]="false" [nullableItems]="false"></app-game-designer-type-tuples>
+</div>
     }
 <!-- Tuples -->
     @case ('tuples') {
-      <div>
-        <app-game-designer-type-tuples [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap" [arrayOf]="true" [nullableItems]="false"></app-game-designer-type-tuples>
-      </div>
+<div>
+  <app-game-designer-type-tuples [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap" [arrayOf]="true" [nullableItems]="false"></app-game-designer-type-tuples>
+</div>
     }
 <!-- Tuples? -->
     @case ('tuples?') {
-      <div>
-        <app-game-designer-type-tuples [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap" [arrayOf]="true" [nullableItems]="true"></app-game-designer-type-tuples>
-      </div>
+<div>
+  <app-game-designer-type-tuples [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap" [arrayOf]="true" [nullableItems]="true"></app-game-designer-type-tuples>
+</div>
     }
 <!-- Integer -->
     @case ('integer') {
-      <div>
-        <app-game-designer-type-integer [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-integer>
-      </div>
+<div>
+  <app-game-designer-type-integer [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-integer>
+</div>
     }
 <!-- Character -->
     @case ('character') {
-      <div>
-        <app-game-designer-type-character [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-character>
-      </div>
+<div>
+  <app-game-designer-type-character [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"></app-game-designer-type-character>
+</div>
     }
 <!-- Enum -->
     @case ('enum') {
-      <div>
-        <app-game-designer-type-enum [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-type-enum>
-      </div>
+<div>
+  <app-game-designer-type-enum [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-type-enum>
+</div>
     }
   }
 }

@@ -1392,6 +1392,13 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
+                    PropertyName = "SunriseAndSunsetLatitude",
+                    Type = "double",
+                    Title = "Sunrise And Sunset Latitude",
+                    Description = "The latitude that is used to determine the time for sunrise and sunset.",
+                },
+                new PropertyMetadata()
+                {
                     PropertyName = "ExtractEnergy",
                     Type = "array",
                     Title = "Extract Energy",
