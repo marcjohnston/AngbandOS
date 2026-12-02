@@ -9,8 +9,8 @@ internal class PanicHitMutationScript : ActiveMutationScript
         {
             return;
         }
-        int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
-        int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
+        int y = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
+        int x = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
         if (Game.Grid[y][x].Monster is not null)
         {
             Game.PlayerAttackMonster(y, x);

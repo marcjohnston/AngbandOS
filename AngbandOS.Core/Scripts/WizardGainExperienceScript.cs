@@ -32,7 +32,7 @@ internal class WizardGainExperienceScript : Script, IScript, ICastSpellScript
         }
         else
         {
-            Game.GainExperience(Game.ExperiencePoints.IntValue + 1);
+            Game.GainExperience(Game.ExperiencePoints.Value + 1);
         }
     }
 }

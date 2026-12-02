@@ -23,8 +23,8 @@ internal class WhirlwindAttackScript : Script, IScript, ICastSpellScript
     {
         for (int dir = 0; dir <= 9; dir++)
         {
-            int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
-            int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
+            int y = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
+            int x = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
             GridTile cPtr = Game.Grid[y][x];
             Monster mPtr = cPtr.Monster;
             if (mPtr is not null && (mPtr.IsVisible || Game.GridPassable(y, x)))

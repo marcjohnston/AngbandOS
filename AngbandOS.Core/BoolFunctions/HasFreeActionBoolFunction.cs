@@ -10,5 +10,5 @@ namespace AngbandOS.Core.Functions;
 internal class HasFreeActionBoolFunction : BoolFunction
 {
     private HasFreeActionBoolFunction(Game game) : base(game) { } // This object is a singleton.
-    public override bool BoolValue => Game.HasFreeAction;
+    public override bool GetBoolValue => Game.HasFreeAction;
 }

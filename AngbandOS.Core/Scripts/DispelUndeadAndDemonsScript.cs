@@ -24,5 +24,5 @@ internal class DispelUndeadAndDemonsScript : Script, IScript, ICastSpellScript
         Game.RunScript(nameof(DispelUndeadAtLos3xProjectileScript));
         Game.RunScript(nameof(DispelDemonAtLos3xProjectileScript));
     }
-    public string LearnedDetails => $"dam {3 * Game.ExperienceLevel.IntValue}+{3 * Game.ExperienceLevel.IntValue}";
+    public string LearnedDetails => $"dam {3 * Game.ExperienceLevel.Value}+{3 * Game.ExperienceLevel.Value}";
 }

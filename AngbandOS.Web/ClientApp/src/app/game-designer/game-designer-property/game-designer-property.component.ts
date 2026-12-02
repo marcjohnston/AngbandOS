@@ -3,44 +3,52 @@ import { PropertyMetadataAndConfiguration } from '../property-metadata-and-confi
 import { PropertyMetadata } from '../property-metadata';
 import { getEntityName as importedGetEntityName } from '../game-designer-library.module';
 import { SelectOption } from '../select-option';
+import { NgFor, NgIf } from '@angular/common';
 import { MatIconModule } from '@angular/material/icon';
 import { GameDesignerTypeComponent } from '../game-designer-type/game-designer-type.component';
-import { GameDesignerPropertyCollectionComponent } from './game-designer-property-collection/game-designer-property-collection.component';
+import { JsonPipe } from '@angular/common';
 
+/**
+ * Represents a component that renders a single PropertyAndMetadata.
+ */
 @Component({
   selector: 'app-game-designer-property',
   templateUrl: './game-designer-property.component.html',
   styleUrls: ['./game-designer-property.component.scss'],
   standalone: true,
   imports: [
+    NgIf,
+    NgFor,
+    JsonPipe,
     MatIconModule,
-    GameDesignerTypeComponent,
-    GameDesignerPropertyCollectionComponent
+    GameDesignerTypeComponent
   ]
 })
 export class GameDesignerPropertyComponent {
-  @Input() activePropertyMetadataAndConfiguration: PropertyMetadataAndConfiguration | undefined = undefined; // Undefined until Angular loads the parameters.
-  @Input() collectionMap: Map<string, SelectOption[]> | undefined = undefined; // Undefined until Angular loads the parameters.
-
+  @Input({ required: true }) public propertyMetadataAndConfiguration!: PropertyMetadataAndConfiguration;
+  @Input({ required: true }) public gameConfiguration!: Record<string, unknown>;
+  @Input({ required: true }) public gamePropertyMetadata!: PropertyMetadata[];
+  @Input({ required: true }) public enumMap!: Map<string, SelectOption[]>;
+  public showDebug: boolean = false;
 
   /***
    * Returns an entity name.  If the entity doesn't have a defined property name, the property key value will be returned.
    */
   public getEntityName(entity: any) {
-    return importedGetEntityName(this.activePropertyMetadataAndConfiguration!.propertyMetadata, entity);
+    return importedGetEntityName(this.propertyMetadataAndConfiguration.propertyMetadata, entity);
   }
 
   public addEntity() {
     const newCollectionEntity: any[] = [];
-    for (let index = 0; index < this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyMetadatas!.length; index++) {
-      const tuplePropertyMetadata: PropertyMetadata = this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyMetadatas![index];
+    for (let index = 0; index < this.propertyMetadataAndConfiguration.propertyMetadata.associatedProperties!.length; index++) {
+      const tuplePropertyMetadata: PropertyMetadata = this.propertyMetadataAndConfiguration!.propertyMetadata.associatedProperties![index];
       newCollectionEntity.push(tuplePropertyMetadata.defaultValue);
     }
-    this.activePropertyMetadataAndConfiguration?.configuration.push(newCollectionEntity);
+    this.propertyMetadataAndConfiguration?.configuration.push(newCollectionEntity);
   }
 
   public deleteEntity(index: number) {
-    this.activePropertyMetadataAndConfiguration?.configuration.splice(index, 1);
+    this.propertyMetadataAndConfiguration.configuration.splice(index, 1);
   }
 
   /**
@@ -48,7 +56,11 @@ export class GameDesignerPropertyComponent {
    * @param propertyMetadata
    * @returns
    */
-  public createChild(activePropertyMetadataAndConfiguration: PropertyMetadataAndConfiguration, childPropertyMetadata: PropertyMetadata): PropertyMetadataAndConfiguration {
-    return new PropertyMetadataAndConfiguration(childPropertyMetadata, activePropertyMetadataAndConfiguration.configuration);
+  public createChild(childPropertyMetadata: PropertyMetadata): PropertyMetadataAndConfiguration {
+    if (this.propertyMetadataAndConfiguration === null || this.propertyMetadataAndConfiguration === undefined) {
+      throw new Error('propertyMetadataAndConfiguration is null or undefined');
+    }
+
+    return new PropertyMetadataAndConfiguration(childPropertyMetadata, this.propertyMetadataAndConfiguration.configuration);
   }
 }

@@ -3,9 +3,10 @@ import { PropertyMetadataAndConfiguration } from '../../property-metadata-and-co
 import { SelectOption } from '../../select-option';
 import { ColorEnum } from '../../../modules/color-enum/color-enum.module';
 import { convertToTitleCase } from '../../../modules/strings-library/strings-library.module';
-import { NgFor } from '@angular/common';
+import { NgFor, NgIf } from '@angular/common';
 import { MatIconModule } from '@angular/material/icon';
 import { FormsModule } from '@angular/forms';
+import { PropertyMetadata } from '../../property-metadata';
 
 @Component({
   selector: 'app-game-designer-type-color',
@@ -13,14 +14,16 @@ import { FormsModule } from '@angular/forms';
   styleUrls: ['./game-designer-type-color.component.scss'],
   standalone: true,
   imports: [
+    NgIf,
     NgFor,
     MatIconModule,
     FormsModule
   ]
 })
 export class GameDesignerTypeColorComponent implements OnInit {
-  @Input() activePropertyMetadataAndConfiguration: PropertyMetadataAndConfiguration | undefined = undefined; // Undefined until Angular loads the parameters.
+  @Input({ required: true }) public propertyMetadataAndConfiguration!: PropertyMetadataAndConfiguration;
   @ViewChild('select') select!: ElementRef;
+
   public errorMessage: string = "";
   public unmodifiedValue: ColorEnum | undefined = undefined; // The possible values will be true, false or "" to represent null.
   public colorOptions: SelectOption[] | undefined = undefined;
@@ -46,14 +49,14 @@ export class GameDesignerTypeColorComponent implements OnInit {
    * @returns "true", "false" or "" for null
    */
   public getValue(): ColorEnum {
-    return this.activePropertyMetadataAndConfiguration!.configuration[this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyName] ?? "";
+    return this.propertyMetadataAndConfiguration!.configuration[this.propertyMetadataAndConfiguration!.propertyMetadata.propertyName] ?? "";
   }
 
   public setValue() {
-    this.activePropertyMetadataAndConfiguration!.configuration[this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyName] = this.select.nativeElement.value === "" ? null : this.select.nativeElement.value;
+    this.propertyMetadataAndConfiguration!.configuration[this.propertyMetadataAndConfiguration!.propertyMetadata.propertyName] = this.select.nativeElement.value === "" ? null : this.select.nativeElement.value;
   }
 
   public undo() {
-    this.activePropertyMetadataAndConfiguration!.configuration[this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyName] = this.unmodifiedValue;
+    this.propertyMetadataAndConfiguration!.configuration[this.propertyMetadataAndConfiguration!.propertyMetadata.propertyName] = this.unmodifiedValue;
   }
 }

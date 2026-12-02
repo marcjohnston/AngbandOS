@@ -8,7 +8,7 @@ internal class HalfTrollRacialPowerScript : Script, IScript
     {
         Game.MsgPrint("RAAAGH!");
         Game.FearTimer.ResetTimer();
-        Game.SuperheroismTimer.AddTimer(10 + Game.DieRoll(Game.ExperienceLevel.IntValue));
+        Game.SuperheroismTimer.AddTimer(10 + Game.DieRoll(Game.ExperienceLevel.Value));
         Game.RestoreHealth(30);
     }
 }

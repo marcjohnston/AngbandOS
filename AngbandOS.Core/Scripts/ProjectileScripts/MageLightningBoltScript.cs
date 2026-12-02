@@ -25,7 +25,7 @@ internal class MageLightningBoltScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        Game.FireBoltOrBeam(Game.ExperienceLevel.IntValue - 10, Game.SingletonRepository.Get<Projectile>(nameof(ElectricityProjectile)), dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+        Game.FireBoltOrBeam(Game.ExperienceLevel.Value - 10, Game.SingletonRepository.Get<Projectile>(nameof(ElectricityProjectile)), dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
     }
-    public string LearnedDetails => $"dam {3 + ((Game.ExperienceLevel.IntValue - 5) / 4)}d8";
+    public string LearnedDetails => $"dam {3 + ((Game.ExperienceLevel.Value - 5) / 4)}d8";
 }

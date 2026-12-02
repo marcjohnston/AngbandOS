@@ -22,7 +22,7 @@ internal class SkeletonRace : Race
     public override int BaseAge => 100;
     public override int AgeRange => 35;
     public override int InfraVision => 2;
-    public override uint Choice => 0x5F0F;
+    public override string[] RandomSelectionAvailableCharacterClassesBindingKeys => new string[] { nameof(WarriorCharacterClass), nameof(MageCharacterClass), nameof(PriestCharacterClass), nameof(RogueCharacterClass), nameof(MonkCharacterClass), nameof(MindcrafterCharacterClass), nameof(HighMageCharacterClass), nameof(DruidCharacterClass), nameof(CultistCharacterClass), nameof(ChosenOneCharacterClass) };
     public override string Description => "Skeletons are undead creatures. Being without eyes, they\nuse magical sight which can see invisible creatures. Their\nlack of flesh means that they resist poison and shards, and\ntheir life force is hard to drain. They can learn to resist\ncold (at lvl 10), and restore their life force (at lvl 30).";
 
     /// <summary>
@@ -56,7 +56,7 @@ internal class SkeletonRace : Race
             // Spawn a new food item on the floor to make up for the one that will be destroyed
             Item floorItem = item.TakeFromStack(1);
             Game.MsgPrint("The food falls through your jaws!");
-            Game.DropNear(floorItem, null, Game.MapY.IntValue, Game.MapX.IntValue);
+            Game.DropNear(floorItem, null, Game.MapY.Value, Game.MapX.Value);
         }
     }
 
@@ -65,7 +65,7 @@ internal class SkeletonRace : Race
         if (Game.DieRoll(12) == 1)
         {
             Game.MsgPrint("Some of the fluid falls through your jaws!");
-            item.Smash(null, Game.MapY.IntValue, Game.MapX.IntValue);
+            item.Smash(null, Game.MapY.Value, Game.MapX.Value);
         }
     }
     public override int? ImmuneToBleedingAtLevel => 1;

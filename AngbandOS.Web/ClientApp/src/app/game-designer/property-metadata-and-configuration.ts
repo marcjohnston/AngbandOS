@@ -1,7 +1,8 @@
 import { PropertyMetadata } from "./property-metadata";
 
 /**
- * Represents the active metadata and configuration that is being presented to the user.
+ * Represents the metadata and configuration that is being presented to the user.  This class glues both structures together with some additional
+ * helper methods because these objects are ties to tree nodes as a single object.
  */
 export class PropertyMetadataAndConfiguration {
   /**
@@ -10,10 +11,9 @@ export class PropertyMetadataAndConfiguration {
   public propertyMetadata: PropertyMetadata;
 
   /**
-   * Returns the configuration that is applicable for the property metadata or null, when there is no applicable configuration.  This may occur when the user selects a collection root node and not
-   * an entity belonging to the collection.  The UI will then render details about the collection and not an entity.
+   * Returns the configuration that is applicable for the property metadata.  It cannot be null or undefined.
    */
-  public configuration: any | null;
+  public configuration: any; // TODO: Any allows null and undefined.
 
   /**
    * Returns true, if the configuration is an array.  This is used to determine if the configuration is a collection or a single entry in the collection.
@@ -26,7 +26,7 @@ export class PropertyMetadataAndConfiguration {
     return this.configuration[this.propertyMetadata.entityKeyPropertyName!]; // collectionKeyPropertyName was already verified in the json validation routine.
   }
 
-  constructor(propertyMetadata: PropertyMetadata, configuration: any | null) {
+  constructor(propertyMetadata: PropertyMetadata, configuration: any) {
     this.propertyMetadata = propertyMetadata;
     this.configuration = configuration;
   }

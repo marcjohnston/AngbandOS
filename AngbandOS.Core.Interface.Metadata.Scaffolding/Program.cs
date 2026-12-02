@@ -1,389 +1,176 @@
 ﻿using System.Reflection;
-using AngbandOS.Core.Interface;
+using AngbandOS.Core.Interface.Metadata;
 using AngbandOS.Core.Interface.Configuration;
 using AngbandOS.Core.Interface.Configuration.Annotations;
+using AngbandOS.Core.Interface;
 
-if (args.Length != 1)
+try
 {
-    Console.Error.WriteLine(
-        "syntax: scaffold-metadata {output_folder}");
+    string outputFolder = GetOutputFolderFromCommandLine(args);
 
+    // Enumerate the game configuration object and generate the property metadatas.
+    List<Type> reachableTypes = new();
+
+    PropertyMetadata[] propertyMetadatas = ScaffoldType(typeof(GameConfiguration), ref reachableTypes);
+    if (propertyMetadatas.Length == 0)
+    {
+        throw new Exception($"No properties were found in the {nameof(GameConfiguration)} type.");
+    }
+
+    ValidateForeignKeyCollectionsExist(propertyMetadatas);
+
+    // Now build the enum metadata.
+    Dictionary<string, (string Name, int Value)[]> enumerationsDictionary = GenerateEnumMetadata(propertyMetadatas);
+
+    // Now we have the property metadata for the GameConfiguration.  We need to write the files to disk.  First step is to purge the old
+    // folder and create a new one.
+    PurgeFolderAndCreateNew(outputFolder);
+
+    // Write the top-level game-configuration type.  The separate collection files are also written.
+    WriteMetadataFile(outputFolder, nameof(GameConfiguration), (StreamWriter _writer) =>
+    {
+        // Write the enumerations into the top-level game configuration type.
+        WriteEnumMetadata(_writer, enumerationsDictionary);
+
+        // Now write all of the metadata properties.
+        WriteMetadataProperty(_writer, propertyMetadatas, outputFolder);
+    });
+
+    Console.WriteLine($"Generated {reachableTypes.Count} metadata classes in '{outputFolder}'.");
+    return 0;
+}
+catch (Exception ex)
+{
+    // Unsuccessful run.  Errors generated.
+    Console.Error.WriteLine(ex.Message);
     return 1;
 }
-
-string outputFolder = Path.GetFullPath(args[0]);
-
-if (File.Exists(outputFolder))
+static void WriteMetadataFile(string outputFolder, string classNamePrefix, Action<StreamWriter> callBack)
 {
-    Console.Error.WriteLine(
-        $"The output path '{outputFolder}' is a file. " +
-        "The output path must be either nonexistent or an existing directory.");
-
-    return 1;
-}
-
-List<string> errors = new();
-
-HashSet<Type> reachableTypes = new();
-HashSet<Type> activeTypes = new();
-HashSet<Type> completedTypes = new();
-
-VisitConfigurationType(typeof(GameConfiguration), reachableTypes, activeTypes, completedTypes, errors);
-
-if (errors.Count > 0)
-{
-    foreach (string error in errors)
-    {
-        Console.Error.WriteLine($"error: {error}");
-    }
-
-    return 1;
-}
-
-HashSet<Type> enumTypes =
-    reachableTypes
-        .SelectMany(type => GetConfigurationProperties(type))
-        .Select(property => GetEnumType(property.PropertyType))
-        .Where(enumType => enumType != null)
-        .Select(enumType => enumType!)
-        .ToHashSet();
-
-if (Directory.Exists(outputFolder))
-{
-    try
-    {
-        Directory.Delete(outputFolder, recursive: true);
-    }
-    catch (Exception exception)
-    {
-        Console.Error.WriteLine(
-            $"Unable to delete existing output directory '{outputFolder}': {exception.Message}");
-
-        return 1;
-    }
-}
-
-Directory.CreateDirectory(outputFolder);
-
-foreach (Type configurationType in reachableTypes
-    .OrderBy(x => x.Name, StringComparer.Ordinal))
-{
-    WriteMetadataClass(
-        outputFolder,
-        configurationType,
-        enumTypes);
-}
-
-Console.WriteLine(
-    $"Generated {reachableTypes.Count} metadata classes in '{outputFolder}'.");
-
-return 0;
-
-static bool IsConfigurationType(Type type)
-{
-    return type.IsClass &&
-        !type.IsAbstract &&
-        (
-            type == typeof(GameConfiguration) ||
-            typeof(NonCompositeSingletonGameConfiguration)
-                .IsAssignableFrom(type) ||
-            typeof(IGetKeyGameConfiguration)
-                .IsAssignableFrom(type));
-}
-
-static void VisitConfigurationType(
-    Type configurationType,
-    ISet<Type> reachableTypes,
-    ISet<Type> activeTypes,
-    ISet<Type> completedTypes,
-    ICollection<string> errors)
-{
-    if (completedTypes.Contains(configurationType))
-    {
-        return;
-    }
-
-    if (!activeTypes.Add(configurationType))
-    {
-        errors.Add(
-            $"Configuration type '{configurationType.FullName}' contains a recursive property relationship.");
-
-        return;
-    }
-
-    reachableTypes.Add(configurationType);
-
-    foreach (PropertyInfo property in GetConfigurationProperties(configurationType))
-    {
-        Type? referencedType = GetReferencedConfigurationType(property.PropertyType);
-
-        if (referencedType != null)
-        {
-            VisitConfigurationType(referencedType, reachableTypes, activeTypes, completedTypes, errors);
-        }
-
-        ConfigurationMetadataAttribute? metadata = property.GetCustomAttribute<ConfigurationMetadataAttribute>(inherit: false);
-
-        if (metadata == null)
-        {
-            errors.Add($"Property '{configurationType.FullName}.{property.Name}' is not annotated with ConfigurationMetadataAttribute.");
-            continue;
-        }
-
-        if (string.IsNullOrWhiteSpace(metadata.Title))
-        {
-            errors.Add($"Property '{configurationType.FullName}.{property.Name}' has no metadata Title.");
-        }
-
-        if (string.IsNullOrWhiteSpace(metadata.Summary))
-        {
-            errors.Add($"Property '{configurationType.FullName}.{property.Name}' has no metadata Summary.");
-        }
-
-        if (string.IsNullOrWhiteSpace(metadata.DataType))
-        {
-            errors.Add($"Property '{configurationType.FullName}.{property.Name}' has no metadata DataType.");
-        }
-    }
-
-    activeTypes.Remove(configurationType);
-    completedTypes.Add(configurationType);
-}
-
-static IEnumerable<PropertyInfo> GetConfigurationProperties(
-    Type configurationType)
-{
-    return configurationType
-        .GetProperties(
-            BindingFlags.Instance |
-            BindingFlags.Public |
-            BindingFlags.DeclaredOnly)
-        .Where(x =>
-            x.GetIndexParameters().Length == 0 &&
-            x.GetMethod?.IsPublic == true &&
-            x.SetMethod?.IsPublic == true)
-        .OrderBy(x => x.MetadataToken);
-}
-
-static Type? GetReferencedConfigurationType(Type propertyType)
-{
-    Type unwrappedType =
-        Nullable.GetUnderlyingType(propertyType)
-        ?? propertyType;
-
-    while (unwrappedType.IsArray)
-    {
-        unwrappedType =
-            unwrappedType.GetElementType()
-            ?? throw new InvalidOperationException(
-                $"Unable to determine the element type for '{propertyType}'.");
-
-        unwrappedType =
-            Nullable.GetUnderlyingType(unwrappedType)
-            ?? unwrappedType;
-    }
-
-    return IsConfigurationType(unwrappedType)
-        ? unwrappedType
-        : null;
-}
-
-static void WriteMetadataClass(
-    string outputFolder,
-    Type configurationType,
-    IReadOnlyCollection<Type> enumTypes)
-{
-    string metadataClassName =
-        GetMetadataClassName(configurationType);
-
-    string outputPath =
-        Path.Combine(outputFolder, $"{metadataClassName}.cs");
-
+    // Add the path to it.
+    string outputPath = Path.Combine(outputFolder, $"{classNamePrefix}Metadata.cs");
     using StreamWriter writer = new(outputPath, false);
 
-    writer.WriteLine("// <auto-generated>");
-    writer.WriteLine("// This code was generated by scaffold-metadata.");
-    writer.WriteLine("// Changes to this file may cause incorrect behavior and will be lost if the code is regenerated.");
-    writer.WriteLine("// </auto-generated>");
-    writer.WriteLine("namespace AngbandOS.Core.Interface.Metadata;");
-    writer.WriteLine();
-    writer.WriteLine($"public static class {metadataClassName}");
-    writer.WriteLine("{");
+    writer.WriteLine($"// <auto-generated>");
+    writer.WriteLine($"// This code was generated by scaffold-metadata.");
+    writer.WriteLine($"// Changes to this file may cause incorrect behavior and will be lost if the code is regenerated.");
+    writer.WriteLine($"// </auto-generated>");
+    writer.WriteLine($"namespace {typeof(PropertyMetadata).Namespace};"); // The namesace will be the same as the PropertyMetadata type.
+    writer.WriteLine($"public static class {classNamePrefix}Metadata");
+    writer.WriteLine($"{{");
 
-    if (configurationType == typeof(GameConfiguration))
-    {
-        WriteEnumMetadata(
-            writer,
-            enumTypes);
-    }
+    callBack(writer);
 
-    writer.WriteLine("    public static PropertyMetadata[] Metadata");
-    writer.WriteLine("    {");
-    writer.WriteLine("        get");
-    writer.WriteLine("        {");
-    writer.WriteLine("            return new PropertyMetadata[]");
-    writer.WriteLine("            {");
-
-    foreach (PropertyInfo property in GetConfigurationProperties(configurationType))
-    {
-        ConfigurationMetadataAttribute metadata =
-            property.GetCustomAttribute<ConfigurationMetadataAttribute>(
-                inherit: false)
-            ?? throw new InvalidOperationException(
-                $"Property '{configurationType.FullName}.{property.Name}' is missing ConfigurationMetadataAttribute.");
-
-        WriteProperty(
-            writer,
-            property,
-            metadata,
-            4);
-    }
-
-    writer.WriteLine("            };");
-    writer.WriteLine("        }");
-    writer.WriteLine("    }");
-    writer.WriteLine("}");
+    writer.WriteLine($"}}");
 }
 
-static void WriteProperty(
-    StreamWriter writer,
-    PropertyInfo property,
-    ConfigurationMetadataAttribute metadata,
-    int indentLevel)
+static void WriteMetadataProperty(StreamWriter writer, PropertyMetadata[] propertyMetadatas, string outputFolder)
 {
-    ConfigurationCollectionAttribute? collection =
-        property.GetCustomAttribute<ConfigurationCollectionAttribute>(
-            inherit: true);
+    writer.WriteLine($"    public static {nameof(PropertyMetadata)}[] Metadata");
+    writer.WriteLine($"    {{");
+    writer.WriteLine($"        get");
+    writer.WriteLine($"        {{");
+    writer.WriteLine($"            return new {nameof(PropertyMetadata)}[]");
+    writer.WriteLine($"            {{");
 
-    ConfigurationForeignKeyAttribute? foreignCollection =
-        property.GetCustomAttribute<ConfigurationForeignKeyAttribute>(
-            inherit: true);
+    // Now write the property metadata to class files.
+    foreach (PropertyMetadata propertyMetadata in propertyMetadatas)
+    {
+        // Write the property metadata, but collections will persist in a separate file.
+        if (propertyMetadata.Type == "collection")
+        {
+            // These are for the collections.  Collections are scaffolded to separate files so write the metadata with a reference.
+            WritePropertyMetadata(writer, propertyMetadata, 4, true);
 
-    string dataType =
-        metadata.DataType?.Trim()
-        ?? throw new InvalidOperationException(
-            $"The property '{property.DeclaringType?.FullName}.{property.Name}' has no DataType.");
+            // Now write the separate file.
+            WriteMetadataFile(outputFolder, propertyMetadata.PropertyName, (StreamWriter _writer) =>
+            {
+                WriteMetadataProperty(_writer, propertyMetadata.AssociatedProperties!, outputFolder);
+            });
+        }
+        else
+        {
+            // These are for game setting foreign keys, tuples and arrays.
+            WritePropertyMetadata(writer, propertyMetadata, 4, false);
+        }
+    }
 
-    string indentation =
-        new(' ', indentLevel * 4);
+    writer.WriteLine($"            }};");
+    writer.WriteLine($"        }}");
+    writer.WriteLine($"    }}");
+}
 
-    Type propertyType =
-        Nullable.GetUnderlyingType(property.PropertyType)
-        ?? property.PropertyType;
+static void WritePropertyMetadata(StreamWriter writer, PropertyMetadata propertyMetadata, int indent, bool scaffoldAssociatedPropertiesAsSeparateType)
+{
+    string indentation = new(' ', 4 * indent);
 
-    bool isArray =
-        propertyType.IsArray;
-
-    Type? elementType =
-        isArray
-            ? propertyType.GetElementType()
-            : null;
-
-    string metadataType =
-        GetMetadataType(
-            dataType,
-            propertyType,
-            elementType,
-            property,
-            foreignCollection,
-            collection);
-
-    writer.WriteLine(
-        $"{indentation}new {metadataType}(\"{Escape(property.Name)}\")");
-
+    writer.WriteLine($"{indentation}new {nameof(PropertyMetadata)}()");
     writer.WriteLine($"{indentation}{{");
-
-    if (foreignCollection != null)
+    writer.WriteLine($"{indentation}    PropertyName = \"{Escape(propertyMetadata.PropertyName)}\",");
+    writer.WriteLine($"{indentation}    Type = \"{Escape(propertyMetadata.Type)}\",");
+    if (propertyMetadata.Title is not null)
     {
-        writer.WriteLine(
-            $"{indentation}    ForeignCollectionName = " +
-            $"\"{Escape(foreignCollection.CollectionName)}\",");
-
-        writer.WriteLine(
-            $"{indentation}    Inline = " +
-            $"{foreignCollection.Inline.ToString().ToLowerInvariant()},");
+        writer.WriteLine($"{indentation}    Title = \"{Escape(propertyMetadata.Title)}\",");
     }
-
-    if (metadataType == nameof(CollectionPropertyMetadata) &&
-        collection != null)
+    if (propertyMetadata.CategoryTitle != "")
     {
-        string childMetadataClassName =
-            GetMetadataClassName(
-                elementType
-                ?? throw new InvalidOperationException(
-                    $"Unable to determine the element type for collection property '{property.Name}'."));
-
-        writer.WriteLine(
-            $"{indentation}    PropertyMetadatas = " +
-            $"{childMetadataClassName}.Metadata,");
-
-        writer.WriteLine(
-            $"{indentation}    ForeignCollectionName = " +
-            $"\"{Escape(collection.CollectionName)}\",");
-
-        writer.WriteLine(
-            $"{indentation}    EntityNoun = " +
-            $"\"{Escape(collection.EntityNoun ?? string.Empty)}\",");
-
-        writer.WriteLine(
-            $"{indentation}    EntityKeyPropertyName = " +
-            $"\"GetKey\",");
-
-        writer.WriteLine(
-            $"{indentation}    EntityNamePropertyName = " +
-            $"\"{Escape(collection.EntityNamePropertyName ?? "GetKey")}\",");
+        writer.WriteLine($"{indentation}    CategoryTitle = \"{Escape(propertyMetadata.CategoryTitle)}\",");
     }
-
-    writer.WriteLine(
-        $"{indentation}    Description = " +
-        $"\"{Escape(metadata.Summary ?? string.Empty)}\",");
-
-    writer.WriteLine(
-        $"{indentation}    LabelIfNullable = " +
-        $"{(DataTypeIsNullable(dataType) ? $"\"{Escape(metadata.LabelIfNullable ?? "Default")}\"" : "null")},");
-
-    if (metadata.Title != null)
+    if (propertyMetadata.LabelIfNullable is not null)
     {
-        writer.WriteLine(
-            $"{indentation}    Title = " +
-            $"\"{Escape(metadata.Title)}\",");
+        writer.WriteLine($"{indentation}    LabelIfNullable = \"{Escape(propertyMetadata.LabelIfNullable)}\",");
     }
-
-    ConfigurationCategoryAttribute? propertyCategory =
-        property.GetCustomAttribute<ConfigurationCategoryAttribute>(
-            inherit: true);
-
-    writer.WriteLine(
-        $"{indentation}    CategoryTitle = " +
-        $"\"{Escape(propertyCategory?.Title ?? string.Empty)}\",");
-
-    if (metadataType == nameof(EnumPropertyMetadata))
+    if (propertyMetadata.Description != "")
     {
-        Type enumType =
-            GetEnumType(property.PropertyType)
-            ?? throw new InvalidOperationException(
-                $"Unable to determine the enum type for property '{property.Name}'.");
-
-        writer.WriteLine(
-            $"{indentation}    EnumName = " +
-            $"\"{Escape(enumType.Name)}\",");
+        writer.WriteLine($"{indentation}    Description = \"{Escape(propertyMetadata.Description)}\",");
     }
-
-    if (metadataType == nameof(TuplePropertyMetadata))
+    if (propertyMetadata.EntityKeyPropertyName is not null)
     {
-        WriteTupleTypes(
-            writer,
-            property,
-            dataType,
-            indentation);
+        writer.WriteLine($"{indentation}    EntityKeyPropertyName = \"{Escape(propertyMetadata.EntityKeyPropertyName)}\",");
     }
-
+    if (propertyMetadata.EntityNamePropertyName is not null)
+    {
+        writer.WriteLine($"{indentation}    EntityNamePropertyName = \"{Escape(propertyMetadata.EntityNamePropertyName)}\",");
+    }
+    if (propertyMetadata.EntityNounTitle is not null)
+    {
+        writer.WriteLine($"{indentation}    EntityNounTitle = \"{Escape(propertyMetadata.EntityNounTitle)}\",");
+    }
+    if (propertyMetadata.ForeignCollectionName is not null)
+    {
+        writer.WriteLine($"{indentation}    ForeignCollectionName = \"{Escape(propertyMetadata.ForeignCollectionName)}\",");
+    }
+    if (propertyMetadata.DefaultValue is not null)
+    {
+        string[] stringValues = propertyMetadata.DefaultValue.Select(value => value is null ? "null" : $"\"{Escape(value)}\"").ToArray();
+        string stringList = string.Join(", ", stringValues);
+        writer.WriteLine($"{indentation}    DefaultValue = new string?[] {{ {stringList} }},");
+    }
+    if (propertyMetadata.Inline is not null)
+    {
+        writer.WriteLine($"{indentation}    Inline = {propertyMetadata.Inline.ToString()!.ToLowerInvariant()},");
+    }
+    if (propertyMetadata.AssociatedProperties is not null)
+    {
+        if (!scaffoldAssociatedPropertiesAsSeparateType)
+        {
+            writer.WriteLine($"{indentation}    AssociatedProperties = new {nameof(PropertyMetadata)}[]");
+            writer.WriteLine($"{indentation}    {{");
+            foreach (PropertyMetadata associatedPropertyMetadata in propertyMetadata.AssociatedProperties)
+            {
+                WritePropertyMetadata(writer, associatedPropertyMetadata, indent + 2, false);
+            }
+            writer.WriteLine($"{indentation}    }},");
+        }
+        else
+        {
+            writer.WriteLine($"{indentation}    AssociatedProperties = {propertyMetadata.PropertyName}Metadata.Metadata,");
+        }
+    }
     writer.WriteLine($"{indentation}}},");
 }
 
-static void WriteEnumMetadata(
-    StreamWriter writer,
-    IReadOnlyCollection<Type> enumTypes)
+static void WriteEnumMetadata(StreamWriter writer, Dictionary<string, (string Name, int Value)[]> enumerationsDictionary)
 {
     writer.WriteLine("    public static EnumMetadata[] Enums");
     writer.WriteLine("    {");
@@ -392,26 +179,14 @@ static void WriteEnumMetadata(
     writer.WriteLine("            return new EnumMetadata[]");
     writer.WriteLine("            {");
 
-    foreach (Type enumType in enumTypes
-        .OrderBy(x => x.Name, StringComparer.Ordinal))
+    foreach (KeyValuePair<string, (string Name, int Value)[]> enumerationNameAndTuples in enumerationsDictionary)
     {
-        writer.WriteLine(
-            $"                new EnumMetadata(" +
-            $"\"{Escape(enumType.Name)}\", " +
-            "new EnumOptionMetadata[]");
+        writer.WriteLine($"                new EnumMetadata(\"{Escape(enumerationNameAndTuples.Key)}\", new EnumOptionMetadata[]");
         writer.WriteLine("                {");
 
-        foreach (string enumName in Enum.GetNames(enumType))
+        foreach ((string Name, int Value) in enumerationNameAndTuples.Value)
         {
-            long enumValue =
-                Convert.ToInt64(
-                    Enum.Parse(
-                        enumType,
-                        enumName));
-
-            writer.WriteLine(
-                $"                    new EnumOptionMetadata(" +
-                $"\"{Escape(enumName)}\", {enumValue}),");
+            writer.WriteLine($"                    new(\"{Escape(Name)}\", {Value}),");
         }
 
         writer.WriteLine("                }),");
@@ -423,344 +198,390 @@ static void WriteEnumMetadata(
     writer.WriteLine();
 }
 
-static string GetMetadataType(
-    string dataType,
-    Type propertyType,
-    Type? elementType,
-    PropertyInfo property,
-    ConfigurationForeignKeyAttribute? foreignCollection,
-    ConfigurationCollectionAttribute? collection)
+static string[] GetEnumPropertyNames(PropertyMetadata[] propertyMetadatas)
 {
-    if (IsTuple(dataType))
+    List<string> enumPropertyNames = new();
+
+    foreach (PropertyMetadata propertyMetadata in propertyMetadatas)
     {
-        return nameof(TuplePropertyMetadata);
-    }
-
-    if (foreignCollection != null)
-    {
-        return IsStringArray(dataType, propertyType, elementType)
-            ? nameof(ForeignKeysPropertyMetadata)
-            : nameof(ForeignKeyPropertyMetadata);
-    }
-
-    if (collection != null)
-    {
-        return nameof(CollectionPropertyMetadata);
-    }
-
-    string normalizedType =
-        RemoveNullableAndArraySuffixes(dataType);
-
-    return normalizedType switch
-    {
-        "bool" => nameof(BooleanPropertyMetadata),
-        "char" => nameof(CharacterPropertyMetadata),
-        "int" => nameof(IntegerPropertyMetadata),
-        "string" when IsArray(dataType) => nameof(StringsPropertyMetadata),
-        "string" => nameof(StringPropertyMetadata),
-        "ColorEnum" => nameof(ColorPropertyMetadata),
-        _ when propertyType.IsEnum => nameof(EnumPropertyMetadata),
-        _ => throw new InvalidOperationException(
-            $"The data type '{dataType}' is not supported in " +
-            $"file '{property.DeclaringType?.Name}.cs' for property '{property.Name}'.")
-    };
-}
-
-static string GetMetadataClassName(Type configurationType)
-{
-    if (configurationType == typeof(GameConfiguration))
-    {
-        return "GameConfigurationMetadata";
-    }
-
-    return configurationType.Name.Replace(
-        "GameConfiguration",
-        "Metadata",
-        StringComparison.Ordinal);
-}
-
-static bool IsTuple(string dataType)
-{
-    return RemoveNullableAndArraySuffixes(dataType)
-        .TrimStart()
-        .StartsWith("(");
-}
-
-static bool IsArray(string dataType)
-{
-    return dataType.Contains("[]", StringComparison.Ordinal);
-}
-
-static bool DataTypeIsNullable(string dataType)
-{
-    return dataType.TrimEnd().EndsWith("?", StringComparison.Ordinal);
-}
-
-static string RemoveNullableAndArraySuffixes(string dataType)
-{
-    string result =
-        dataType.Trim();
-
-    bool changed;
-
-    do
-    {
-        changed = false;
-
-        if (result.EndsWith("?", StringComparison.Ordinal))
+        if (propertyMetadata.Type == "enum")
         {
-            result = result[..^1].TrimEnd();
-            changed = true;
+            enumPropertyNames.Add(propertyMetadata.ForeignCollectionName);
         }
 
-        if (result.EndsWith("[]", StringComparison.Ordinal))
+        if (propertyMetadata.AssociatedProperties is not null)
         {
-            result = result[..^2].TrimEnd();
-            changed = true;
+            string[] associatedPropertiesEnumNames = GetEnumPropertyNames(propertyMetadata.AssociatedProperties);
+            enumPropertyNames.AddRange(associatedPropertiesEnumNames);
         }
     }
-    while (changed);
 
-    return result;
+    return enumPropertyNames.ToArray();
 }
 
+static Dictionary<string, (string Name, int Value)[]> GenerateEnumMetadata(PropertyMetadata[] propertyMetadatas)
+{
+    // Now gather all of the enumerations by name.
+    string[] enumPropertyNames = GetEnumPropertyNames(propertyMetadatas).Distinct().ToArray();
+
+    // Retrieve the assembly where the enums are stored.  We use ColorEnum, because it is in the .Interface project.
+    Assembly assembly = typeof(ColorEnum).Assembly;
+
+    // Now build the enum metadata.
+    Dictionary<string, (string Name, int Value)[]> enumerationsDictionary = new();
+    foreach (string enumPropertyName in enumPropertyNames.OrderBy(_enumPropertyName => _enumPropertyName))
+    {
+        // We need to get the type for the enumeration so that we can generate the metadata for all of the items.  The enumeration should exist within the same
+        // assembly as the GameConfiguration assembly (which is the Configuration project).
+        Type enumType = assembly.GetTypes().Single(type => type.IsEnum && type.Name == enumPropertyName);
+
+        // Now we need to get the values and cast them into an enum so that we can generate tuples.
+        Enum[] enumValues = Enum.GetValues(enumType).Cast<Enum>().ToArray();
+
+        // Now generate tuples.
+        (string Name, int Value)[] enumItems = enumValues.Select(value => (Name: value.ToString(), Value: Convert.ToInt32(value))).ToArray();
+
+        // Add it to the dictionary.
+        enumerationsDictionary.Add(enumPropertyName, enumItems);
+    }
+    return enumerationsDictionary;
+}
+
+static void ValidateForeignKeyCollectionsExist(PropertyMetadata[] propertyMetadatas)
+{
+    // Now we need to validate that the foreign keys have matching collections.  Gather all of the foreign key collection names that were 
+    // specified.
+    string[] foreignKeyCollectionNames = propertyMetadatas
+        .Where(propertyMetadata => propertyMetadata.Type == "foreign-key")
+        .Select(propertyMetadata => propertyMetadata.ForeignCollectionName!) // This is already verified ... so we use !.
+        .Distinct()
+        .ToArray();
+
+    // Now ensure those foreign collections exist.
+    string[] missingForeignCollectionNames = foreignKeyCollectionNames.Where(foreignCollectionName => !propertyMetadatas.Any(propertyMetadata => propertyMetadata.ForeignCollectionName == foreignCollectionName)).ToArray();
+    if (missingForeignCollectionNames.Length > 0)
+    {
+        throw new Exception($"The {String.Join(", ", missingForeignCollectionNames)} foreign collections do not exist.");
+    }
+}
+
+static string GetOutputFolderFromCommandLine(string[] args)
+{
+    // Validate a parameter was sent on the command line.
+    if (args.Length != 1)
+    {
+        string currentExecutableName = Path.GetFileNameWithoutExtension(Environment.ProcessPath) ?? "scaffold-metadata";
+        throw new Exception($"syntax: {currentExecutableName} {{output_folder}}");
+    }
+
+    string outputFolder = Path.GetFullPath(args[0]);
+
+    // Ensure the output folder isn't a file that we do not want to accidentally overwrite or delete.
+    if (File.Exists(outputFolder))
+    {
+        throw new Exception($"The output path '{outputFolder}' is a file. The output path must be either nonexistent or an existing directory.");
+   }
+    return outputFolder;
+}
+
+static void PurgeFolderAndCreateNew(string outputFolder)
+{
+    if (Directory.Exists(outputFolder))
+    {
+        try
+        {
+            Directory.Delete(outputFolder, recursive: true);
+        }
+        catch (Exception exception)
+        {
+            throw new Exception($"Unable to delete existing output directory '{outputFolder}': {exception.Message}");
+        }
+    }
+    Directory.CreateDirectory(outputFolder);
+}
+
+static PropertyMetadata[] ScaffoldType(Type type, ref List<Type> reachableTypes)
+{
+    // Collections are only allowed on the top level configuration object.
+    bool collectionsSupported = reachableTypes.Count == 0;
+
+    // Ensure we are not traversing a type that has already been traversed.
+    if (reachableTypes.Contains(type))
+    {
+        throw new Exception($"Configuration type '{type.FullName}' contains a recursive property relationship.");
+    }
+    reachableTypes.Add(type);
+
+    // Retrieve all of the properties for the type we are traversing and that they are get/set properties.
+    PropertyInfo[] properties = type
+        .GetProperties(
+            BindingFlags.Instance |
+            BindingFlags.Public |
+            BindingFlags.DeclaredOnly)
+        .Where(x => x.CanRead && x.CanWrite)
+        .OrderBy(x => x.MetadataToken)
+        .ToArray();
+
+    // We need a list to gather all of the return values.
+    List<PropertyMetadata> associatedProperties = new();
+
+    // Enumerate all properties of the configuration type and traverse any properties that are themselves configuration types.
+    foreach (PropertyInfo property in properties)
+    {
+        // We use the property name from reflection.
+        string propertyName = property.Name;
+
+        // Check to see if this is a collection.  Collections are mutually exclusive with other attributes, except for the ConfigurationCategoryAttribute.
+        ConfigurationCollectionAttribute? configurationCollectionAttribute = property.GetCustomAttribute<ConfigurationCollectionAttribute>();
+        if (configurationCollectionAttribute is not null)
+        {
+            // Collections are only supported on the GameConfiguration object.
+            if (!collectionsSupported)
+            {
+                throw new Exception($"The property '{type.Name}.{propertyName}' is a collection but collections are only supported on the GameConfiguration object.");
+            }
+
+            ConfigurationForeignKeyAttribute? configurationForeignKeyAttribute = property.GetCustomAttribute<ConfigurationForeignKeyAttribute>();
+            if (configurationForeignKeyAttribute is not null)
+            {
+                throw new Exception($"The property '{type.Name}.{propertyName}' is a collection but collections cannot have foreign keys.");
+            }
+
+            ConfigurationTupleItemAttribute[]? configurationTupleItemAttributes = property.GetCustomAttributes<ConfigurationTupleItemAttribute>().ToArray();
+            if (configurationTupleItemAttributes.Length > 0)
+            {
+                throw new Exception($"The property '{type.Name}.{propertyName}' is a collection but collections cannot have tuple item attributes.");
+            }
+
+            // Use Reflection to retrieve the collection type, ensure it is an array and determine if it is nullable.
+            if (!property.PropertyType.IsArray)
+            {
+                throw new Exception($"The property '{type.Name}.{propertyName}' is a collection but collections must be of type List<T>.");
+            }
+            Type arrayType = property.PropertyType;
+            Type collectionType = arrayType.GetElementType()!;
+            NullabilityInfo nullability = new NullabilityInfoContext().Create(property);
+            bool isNullable = nullability.ReadState == NullabilityState.Nullable;
+
+            // Generate the property metadata for the collection.
+            PropertyMetadata[] collectionPropertyMetadata = ScaffoldType(collectionType, ref reachableTypes);
+
+            // Generate the parent property metadata for the collection property.
+            PropertyMetadata propertyMetadata = new()
+            {
+                Type = "collection",
+                PropertyName = propertyName,
+                Title = configurationCollectionAttribute.Title,
+                LabelIfNullable = configurationCollectionAttribute.LabelIfNullable,
+                Description = configurationCollectionAttribute.Summary ?? "",
+                EntityKeyPropertyName = "GetKey",
+                EntityNamePropertyName = configurationCollectionAttribute.EntityNamePropertyName ?? "GetKey",
+                EntityNounTitle = configurationCollectionAttribute.EntityNounTitle,
+                ForeignCollectionName = configurationCollectionAttribute.CollectionName,
+                AssociatedProperties = collectionPropertyMetadata
+            };
+
+            // If there is a category attribute, then we will use it to override the category title.
+            ConfigurationCategoryAttribute? configurationCategoryAttribute = property.GetCustomAttribute<ConfigurationCategoryAttribute>();
+            if (configurationCategoryAttribute is not null)
+            {
+                propertyMetadata.CategoryTitle = configurationCategoryAttribute.Title;
+            }
+
+            associatedProperties.Add(propertyMetadata);
+        }
+        else
+        {
+            // This is not a collection.  Retrieve the ConfigurationPropertyAttribute metadata for the property.
+            ConfigurationPropertyAttribute? configurationPropertyAttribute = property.GetCustomAttribute<ConfigurationPropertyAttribute>();
+
+            // Every property must have a ConfigurationPropertyAttribute. If it does not, then it is not a valid configuration property and we will skip it.
+            if (configurationPropertyAttribute is null)
+            {
+                throw new Exception($"Property '{type.FullName}.{propertyName}' is not annotated with either the {nameof(ConfigurationCollectionAttribute)} or the {nameof(ConfigurationPropertyAttribute)}.");
+            }
+
+            // Parse the annotated data type.  This applies to both the collection and non-collection properties.
+            string? annotatedDataTypeAsString = configurationPropertyAttribute.DataType;
+            if (annotatedDataTypeAsString is null)
+            {
+                throw new Exception($"The property '{type.Name}.{propertyName}' has no DataType.");
+            }
+
+            // We need to parse the data type.  This parsing will throw (needed for unit testing), so we need to convert those exceptions to error messages
+            // and exit cleanly.
+            AnnotatedDataType annotatedDataType;
+            try
+            {
+                annotatedDataType = AnnotatedDataType.Parse(annotatedDataTypeAsString);
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"Error occured parsing the data type for property {type.Name}.{property.Name}. {ex.Message}");
+            }
+
+            // Assert that the annotated data type is valid for the property type.
+            if (annotatedDataType.ToString() != annotatedDataTypeAsString)
+            {
+                throw new Exception($"Unable to parse the DataType '{annotatedDataTypeAsString}' for the '{type.Name}.{propertyName}' property.");
+            }
+
+            // Generate the property metadata for the collection property.
+            PropertyMetadata propertyMetadata = annotatedDataType.ToPropertyMetadata();
+
+            // Establish the nullability and verify annotation.
+            if (propertyMetadata.LabelIfNullable is null)
+            {
+                // The property is not nullable.  Ensure a label was not provided in the annotation.
+                if (configurationPropertyAttribute.LabelIfNullable is not null)
+                {
+                    throw new Exception($"Cannot provide a label for null when property is not nullable for the '{type.Name}.{propertyName}' property.");
+                }
+            }
+            else
+            {
+                // The property is nullable.  Check to see if a custom label was provided.
+                propertyMetadata.LabelIfNullable = configurationPropertyAttribute.LabelIfNullable ?? propertyMetadata.LabelIfNullable;
+            }
+
+            // Copy the ConfigurationPropertyAttribute properties.
+            propertyMetadata.PropertyName = propertyName;
+            propertyMetadata.Title = configurationPropertyAttribute.Title;
+            propertyMetadata.Description = configurationPropertyAttribute.Description ?? "";
+
+            // If there is a category attribute, then we will use it to override the category title.
+            ConfigurationCategoryAttribute? configurationCategoryAttribute = property.GetCustomAttribute<ConfigurationCategoryAttribute>();
+            if (configurationCategoryAttribute is not null)
+            {
+                propertyMetadata.CategoryTitle = configurationCategoryAttribute.Title;
+            }
+
+            // If there is a foreign key attribute, then we will use it to override the associated properties
+            ConfigurationForeignKeyAttribute? configurationForeignKeyAttribute = property.GetCustomAttribute<ConfigurationForeignKeyAttribute>();
+            if (configurationForeignKeyAttribute is not null)
+            {
+                // Check to see if this is an array, where the subtype is the foreign key.
+                PropertyMetadata stringPropertyMetadata;
+                // Check to see if the property metadata is a string.
+                if (propertyMetadata.Type == "string")
+                {
+                    stringPropertyMetadata = propertyMetadata;
+                }
+                else if ((propertyMetadata.Type == "array" || propertyMetadata.Type == "2d-array") && propertyMetadata.AssociatedProperties is not null && propertyMetadata.AssociatedProperties.Length == 1 && propertyMetadata.AssociatedProperties[0].Type == "string")
+                {
+                    // Convert the associated property type to a foreign-key.
+                    stringPropertyMetadata = propertyMetadata.AssociatedProperties[0];
+                }
+                else
+                {
+                    throw new Exception($"The property '{type.Name}.{propertyName}' is a foreign key but foreign keys must be of type string.");
+                }
+                // Convert the type to a foreign-key.
+                stringPropertyMetadata.Type = "foreign-key";
+                stringPropertyMetadata.ForeignCollectionName = configurationForeignKeyAttribute.CollectionName;
+                stringPropertyMetadata.Inline = configurationForeignKeyAttribute.Inline;
+            }
+
+            RecursivelyCollapseAndConfigureArrayOfTuples(property, propertyMetadata, $"{type.Name}.{propertyName}");
+
+            associatedProperties.Add(propertyMetadata);
+        }
+    }
+    return associatedProperties.ToArray();
+}
+
+static void RecursivelyCollapseAndConfigureArrayOfTuples(PropertyInfo property, PropertyMetadata propertyMetadata, string typeName, string targetPropertyName = "")
+{
+    // Perform a collapse, if this is an array of tuples.
+    if (propertyMetadata.Type == "array" || propertyMetadata.Type == "2d-array")
+    {
+        // Ensure the associated properties has exactly one item.
+        if (propertyMetadata.AssociatedProperties is null || propertyMetadata.AssociatedProperties.Length != 1)
+        {
+            throw new Exception($"The {typeName} array does not have exactly one associated property.");
+        }
+
+        // Now check if this array is a tuple.
+        if (propertyMetadata.AssociatedProperties[0].Type == "tuple")
+        {
+            if (propertyMetadata.AssociatedProperties[0].LabelIfNullable is null)
+            {
+                propertyMetadata.Type = "tuples";
+            }
+            else
+            {
+                propertyMetadata.Type =  "tuples?"; // TODO: This is lossy, the label if nullable is lost.
+            }
+
+            // Arrays of tuples need to render as a single html table and have their own special type .. "tuples".  We 
+            // need to modify the structure and collapse the array of tuple into tuples.
+            propertyMetadata.AssociatedProperties = propertyMetadata.AssociatedProperties[0].AssociatedProperties;
+        }
+    }
+
+    // Now check if this is a tuple or tuples.
+    if (propertyMetadata.Type == "tuple" || propertyMetadata.Type == "tuples" || propertyMetadata.Type == "tuples?")
+    {
+        // Retrieve the tuple annotations that were specified.
+        ConfigurationTupleItemAttribute[]? configurationTupleItemAttributes = property.GetCustomAttributes<ConfigurationTupleItemAttribute>().ToArray();
+
+        // Check the annotation count with the tuple count.
+        if (configurationTupleItemAttributes is null || propertyMetadata.AssociatedProperties is null || configurationTupleItemAttributes.Length != propertyMetadata.AssociatedProperties.Length)
+        {
+            throw new Exception($"The {typeName} tuple does not have a matching number of {nameof(ConfigurationTupleItemAttribute)} annotations.");
+        }
+
+        // Generate a dictionary for easy lookup.  We will use them to override the associated properties.  This also allows the 
+        // tuple item annotations to be specified out of order.
+        Dictionary<string, ConfigurationTupleItemAttribute> configurationTupleItemAttributeDictionary = configurationTupleItemAttributes.ToDictionary(x => x.Name, x => x);
+
+        // Enumerate the tuple items.
+        int index = 0;
+        foreach (PropertyMetadata associatedPropertyMetadata in propertyMetadata.AssociatedProperties)
+        {
+            index++;
+
+            // Concatenate the parent/prefix name with the current property name for the lookup.
+            string tuplePropertyName = targetPropertyName == "" ? associatedPropertyMetadata.PropertyName : $"{targetPropertyName}.{associatedPropertyMetadata.PropertyName}";
+
+            // Retrieve the tuple item attribute for the associated property metadata.
+            ConfigurationTupleItemAttribute? configurationTupleItemAttribute = configurationTupleItemAttributeDictionary.GetValueOrDefault(tuplePropertyName);
+
+            // Ensure the tuple item attribute exists for the associated property metadata.
+            if (configurationTupleItemAttribute is null)
+            {
+                throw new Exception($"The tuple item attribute for the property '{targetPropertyName}' was not found.");
+            }
+
+            // Remove the tuple item from the dictionary, now that we used it.
+            configurationTupleItemAttributeDictionary.Remove(tuplePropertyName);
+
+            // Modify the property name for tuple Item# lookup.
+            associatedPropertyMetadata.PropertyName = $"Item{index}";
+
+            // Copy the properties.
+            associatedPropertyMetadata.Title = configurationTupleItemAttribute.Title;
+            associatedPropertyMetadata.Description = configurationTupleItemAttribute.Description ?? "";
+            associatedPropertyMetadata.Inline = configurationTupleItemAttribute.Inline;
+            associatedPropertyMetadata.LabelIfNullable = configurationTupleItemAttribute.LabelIfNullable;
+
+            // The foreign collection name is being shared with enum name.  Enums can't be strings and foreign-keys can only be strings.
+            // We need to preserve the ForeignCollectionName, when the tuple item attribute is null.
+            associatedPropertyMetadata.ForeignCollectionName = configurationTupleItemAttribute.ForeignCollectionName ?? associatedPropertyMetadata.ForeignCollectionName;
+
+            // Recurively check for nested tuples.  Since the call can do the check and return when not applicable, we can simple make the recursive vall.
+            RecursivelyCollapseAndConfigureArrayOfTuples(property, associatedPropertyMetadata, typeName, tuplePropertyName);
+        }
+
+        // Ensure all of the dictionary items were matched.
+        if (configurationTupleItemAttributeDictionary.Count > 0)
+        {
+            throw new Exception($"The property '{typeName}' has tuple items that did not match any tuple item.");
+        }
+    }
+}
 
 static string Escape(string value)
 {
-    return value
-        .Replace("\\", "\\\\", StringComparison.Ordinal)
-        .Replace("\"", "\\\"", StringComparison.Ordinal)
-        .Replace("\r", "\\r", StringComparison.Ordinal)
-        .Replace("\n", "\\n", StringComparison.Ordinal);
-}
-
-static Type? GetEnumType(Type propertyType)
-{
-    Type unwrappedType =
-        Nullable.GetUnderlyingType(propertyType)
-        ?? propertyType;
-
-    return unwrappedType.IsEnum
-        ? unwrappedType
-        : null;
-}
-
-static bool IsStringArray(
-    string dataType,
-    Type propertyType,
-    Type? elementType)
-{
-    return propertyType.IsArray &&
-        elementType == typeof(string) &&
-        RemoveNullableAndArraySuffixes(dataType)
-            .Equals("string", StringComparison.Ordinal);
-}
-
-static void WriteTupleTypes(
-    StreamWriter writer,
-    PropertyInfo property,
-    string dataType,
-    string indentation)
-{
-    Type tupleType =
-        Nullable.GetUnderlyingType(property.PropertyType)
-        ?? property.PropertyType;
-
-    while (tupleType.IsArray)
-    {
-        tupleType =
-            tupleType.GetElementType()
-            ?? throw new InvalidOperationException(
-                $"Unable to determine the tuple element type for property '{property.Name}'.");
-    }
-
-    if (!tupleType.IsGenericType)
-    {
-        throw new InvalidOperationException(
-            $"Unable to determine tuple element types for property '{property.Name}'.");
-    }
-
-    Type[] tupleElementTypes =
-        tupleType.GetGenericArguments();
-
-    string[] tupleElementDataTypes =
-        GetTupleElementDataTypes(dataType);
-
-    ConfigurationTupleItemAttribute[] tupleItems =
-        property
-            .GetCustomAttributes<ConfigurationTupleItemAttribute>(
-                inherit: true)
-            .ToArray();
-
-    if (tupleItems.Length != tupleElementTypes.Length ||
-        tupleItems.Length != tupleElementDataTypes.Length)
-    {
-        throw new InvalidOperationException(
-            $"Property '{property.DeclaringType?.FullName}.{property.Name}' " +
-            "must have one ConfigurationTupleItemAttribute for each tuple element.");
-    }
-
-    writer.WriteLine(
-        $"{indentation}    Types = new PropertyMetadata[]");
-
-    writer.WriteLine(
-        $"{indentation}    {{");
-
-    for (int index = 0; index < tupleItems.Length; index++)
-    {
-        ConfigurationTupleItemAttribute tupleItem =
-            tupleItems[index];
-
-        string tupleItemDataType =
-            tupleElementDataTypes[index];
-
-        Type tupleItemType =
-            tupleElementTypes[index];
-
-        string metadataType =
-            GetTupleItemMetadataType(
-                tupleItemDataType,
-                tupleItemType,
-                tupleItem.ForeignCollectionName != null);
-
-        writer.WriteLine(
-            $"{indentation}        new {metadataType}(" +
-            $"\"{Escape(tupleItem.Name)}\")");
-
-        writer.WriteLine(
-            $"{indentation}        {{");
-
-        if (tupleItem.ForeignCollectionName != null)
-        {
-            writer.WriteLine(
-                $"{indentation}            ForeignCollectionName = " +
-                $"\"{Escape(tupleItem.ForeignCollectionName)}\",");
-
-            if (tupleItem.Inline)
-            {
-                writer.WriteLine(
-                    $"{indentation}            Inline = " +
-                    $"{tupleItem.Inline.ToString().ToLowerInvariant()},");
-            }
-        }
-
-        if (tupleItem.Summary != null)
-        {
-            writer.WriteLine(
-                $"{indentation}            Description = " +
-                $"\"{Escape(tupleItem.Summary)}\",");
-        }
-
-        writer.WriteLine(
-            $"{indentation}            LabelIfNullable = " +
-            $"{(DataTypeIsNullable(tupleItemDataType) ? "\"Null\"" : "null")},");
-
-        if (tupleItem.Title != null)
-        {
-            writer.WriteLine(
-                $"{indentation}            Title = " +
-                $"\"{Escape(tupleItem.Title)}\",");
-        }
-
-        writer.WriteLine(
-            $"{indentation}            CategoryTitle = \"\",");
-
-        writer.WriteLine(
-            $"{indentation}        }},");    }
-
-    writer.WriteLine(
-        $"{indentation}    }},");    }
-
-static string GetTupleItemMetadataType(
-    string dataType,
-    Type propertyType,
-    bool isForeignKey)
-{
-    if (isForeignKey)
-    {
-        return nameof(ForeignKeyPropertyMetadata);
-    }
-
-    string normalizedType =
-        RemoveNullableAndArraySuffixes(dataType);
-
-    return normalizedType switch
-    {
-        "bool" => nameof(BooleanPropertyMetadata),
-        "char" => nameof(CharacterPropertyMetadata),
-        "int" => nameof(IntegerPropertyMetadata),
-        "string" => nameof(StringPropertyMetadata),
-        _ when propertyType.IsEnum => nameof(EnumPropertyMetadata),
-        _ => throw new InvalidOperationException(
-            $"The tuple data type '{dataType}' is not supported.")
-    };
-}
-
-static string[] GetTupleElementDataTypes(string dataType)
-{
-    string tupleDataType =
-        RemoveNullableAndArraySuffixes(dataType).Trim();
-
-    if (!tupleDataType.StartsWith("(") ||
-        !tupleDataType.EndsWith(")"))
-    {
-        throw new InvalidOperationException(
-            $"The data type '{dataType}' is not a tuple type.");
-    }
-
-    tupleDataType =
-        tupleDataType[1..^1];
-
-    List<string> elementDataTypes = new();
-    int nestingDepth = 0;
-    int elementStart = 0;
-
-    for (int index = 0; index < tupleDataType.Length; index++)
-    {
-        char character = tupleDataType[index];
-
-        if (character is '<' or '(' or '[')
-        {
-            nestingDepth++;
-        }
-        else if (character is '>' or ')' or ']')
-        {
-            nestingDepth--;
-        }
-        else if (character == ',' && nestingDepth == 0)
-        {
-            elementDataTypes.Add(
-                tupleDataType[elementStart..index].Trim());
-
-            elementStart = index + 1;
-        }
-    }
-
-    elementDataTypes.Add(
-        tupleDataType[elementStart..].Trim());
-
-    return elementDataTypes
-        .Select(RemoveTupleElementName)
-        .ToArray();
-}
-
-static string RemoveTupleElementName(string elementDataType)
-{
-    int separatorIndex =
-        elementDataType.LastIndexOf(' ');
-
-    if (separatorIndex < 0)
-    {
-        return elementDataType;
-    }
-
-    string possibleName =
-        elementDataType[(separatorIndex + 1)..];
-
-    return possibleName.All(
-        character =>
-            char.IsLetterOrDigit(character) ||
-            character == '_')
-        ? elementDataType[..separatorIndex].TrimEnd()
-        : elementDataType;
+    return value.Replace("\\", "\\\\").Replace("\"", "\\\"").Replace("\r", "\\r").Replace("\n", "\\n");
 }

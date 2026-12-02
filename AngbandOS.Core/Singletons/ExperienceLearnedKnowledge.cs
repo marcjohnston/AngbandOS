@@ -21,7 +21,7 @@ internal sealed class ExperienceLearnedKnowledge : LearnedKnowledge, IGetKey, IT
         get
         {
             int index = 0;
-            while (Game.ExperienceLevel.IntValue > ExperienceLearnedKnowledgeTuples[index].MaxExperienceLevel)
+            while (Game.ExperienceLevel.Value > ExperienceLearnedKnowledgeTuples[index].MaxExperienceLevel)
             {
                 index++;
             }

@@ -4,45 +4,38 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class MartialArtsAttackGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Chance",
-        Summary = "Specifies the chance of performing the martial arts attack.",
-        DataType = "int")]
+        Description = "Specifies the chance of performing the martial arts attack.")]
     public virtual int Chance { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Damage Dice",
-        Summary = "Specifies the number of damage dice used by the attack.",
-        DataType = "int")]
+        Description = "Specifies the number of damage dice used by the attack.")]
     public virtual int Dd { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Description",
-        Summary = "Specifies the description of the martial arts attack.",
-        DataType = "string")]
+        Description = "Specifies the description of the martial arts attack.")]
     public virtual string Desc { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Damage Sides",
-        Summary = "Specifies the number of sides on each damage die.",
-        DataType = "int")]
+        Description = "Specifies the number of sides on each damage die.")]
     public virtual int Ds { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Martial Arts Effect Binding Key",
-        Summary = "Specifies the binding key of the effect applied by the martial arts attack.",
-        DataType = "string")]
+        Description = "Specifies the binding key of the effect applied by the martial arts attack.")]
     public virtual string MartialArtsEffectBindingKey { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Minimum Level",
-        Summary = "Specifies the minimum level at which the martial arts attack is available.",
-        DataType = "int")]
+        Description = "Specifies the minimum level at which the martial arts attack is available.")]
     public virtual int MinLevel { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Is Default",
-        Summary = "Determines whether the martial arts attack is the default attack.",
-        DataType = "bool")]
+        Description = "Determines whether the martial arts attack is the default attack.")]
     public virtual bool IsDefault { get; set; }
 }

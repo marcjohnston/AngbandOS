@@ -22,7 +22,7 @@ internal class ViewMapScript : UniversalScript
         ScreenBuffer savedScreen = Game.Screen.Clone();
         Game.Screen.Clear();
         // If we're on the surface, display the island map
-        if (Game.CurrentDepth == 0)
+        if (Game.CurrentDepth.Value == 0)
         {
             Game.SetBackground(BackgroundImageEnum.WildMap);
             Game.DisplayWildMap();
@@ -35,7 +35,7 @@ internal class ViewMapScript : UniversalScript
         }
         // Give us a prompt, and display the cursor in the player's location
         Game.Screen.Print(ColorEnum.Orange, "[Press any key to continue]", 43, 26);
-        if (Game.CurrentDepth == 0)
+        if (Game.CurrentDepth.Value == 0)
         {
             Game.Screen.Goto(Game.WildernessY + 2, Game.WildernessX + 2);
         }
@@ -161,7 +161,7 @@ internal class ViewMapScript : UniversalScript
                 Game.Screen.Print(tempColor, tempCharacter.ToString());
             }
         }
-        cy = yOffset + (Game.MapY.IntValue / _ratio) + 1;
-        cx = xOffset + (Game.MapX.IntValue / _ratio) + 1;
+        cy = yOffset + (Game.MapY.Value / _ratio) + 1;
+        cx = xOffset + (Game.MapX.Value / _ratio) + 1;
     }
 }

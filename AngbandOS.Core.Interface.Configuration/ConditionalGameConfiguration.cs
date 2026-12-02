@@ -10,18 +10,17 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class ConditionalGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("(string conditionalName, bool valueConditionalMustBe, int termIndex)[]",
         Title = "Enabled Names",
-        Summary = "The conditional names and required values used to determine whether configuration conditions are enabled.",
-        DataType = "(string conditionalName, bool valueConditionalMustBe, int productOfSumsTerm)[]")]
-    [ConfigurationTupleItemAttribute(
+        Description = "The conditional names and required values used to determine whether configuration conditions are enabled.")]
+    [ConfigurationTupleItem(
         "conditionalName",
         Title = "Conditional Name")]
-    [ConfigurationTupleItemAttribute(
+    [ConfigurationTupleItem(
         "valueConditionalMustBe",
         Title = "Value Conditional Must Be")]
-    [ConfigurationTupleItemAttribute(
-        "productOfSumsTerm",
-        Title = "Product Of Sums Term")]
-    public virtual (string conditionalName, bool valueConditionalMustBe, int productOfSumsTerm)[] EnabledNames { get; set; }
+    [ConfigurationTupleItem(
+        "termIndex",
+        Title = "Sum of Products Term Index")]
+    public virtual (string conditionalName, bool valueConditionalMustBe, int termIndex)[] EnabledNames { get; set; }
 }

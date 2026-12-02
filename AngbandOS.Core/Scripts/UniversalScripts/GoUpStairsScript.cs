@@ -17,7 +17,7 @@ internal class GoUpStairsScript : UniversalScript
     public override void ExecuteScript()
     {
         // We need to actually be on an up staircase
-        GridTile tile = Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue];
+        GridTile tile = Game.Grid[Game.MapY.Value][Game.MapX.Value];
         if (!tile.FeatureType.IsUpStaircase)
         {
             Game.MsgPrint("I see no up staircase here.");
@@ -27,7 +27,7 @@ internal class GoUpStairsScript : UniversalScript
         // Use no energy, so monsters in the new level don't get to go first
         Game.EnergyUse = 0;
         // If we're outside then we must be entering a tower
-        if (Game.CurrentDepth == 0)
+        if (Game.CurrentDepth.Value == 0)
         {
             Game.CurDungeon = Game.Wilderness[Game.WildernessY][Game.WildernessX].Dungeon;
             Game.MsgPrint($"You enter {Game.CurDungeon.Name}");
@@ -43,39 +43,39 @@ internal class GoUpStairsScript : UniversalScript
         if (Game.CurDungeon.Tower)
         {
             int stairLength = Game.DieRoll(5);
-            if (stairLength > Game.CurrentDepth)
+            if (stairLength > Game.CurrentDepth.Value)
             {
                 stairLength = 1;
             }
             // Make sure we don't go past a quest level
             for (int i = 0; i < stairLength; i++)
             {
-                Game.CurrentDepth++;
-                if (Game.IsQuest(Game.CurrentDepth))
+                Game.CurrentDepth.AddValue(1);
+                if (Game.IsQuest(Game.CurrentDepth.Value))
                 {
                     break;
                 }
             }
             // Make sure we don't go deeper than the dungeon depth
-            if (Game.CurrentDepth > Game.CurDungeon.MaxLevel)
+            if (Game.CurrentDepth.Value > Game.CurDungeon.MaxLevel)
             {
-                Game.CurrentDepth = Game.CurDungeon.MaxLevel;
+                Game.CurrentDepth.SetValue(Game.CurDungeon.MaxLevel);
             }
         }
         else
         {
             // We're not in a tower, so going up decreases our level number
             int j = Game.DieRoll(Game.OneInChanceUpStairsReturnsToTownLevel);
-            if (j > Game.CurrentDepth)
+            if (j > Game.CurrentDepth.Value)
             {
                 j = 1;
             }
-            Game.CurrentDepth -= j;
-            if (Game.CurrentDepth < 0)
+            Game.CurrentDepth.SetValue(-j);
+            if (Game.CurrentDepth.Value < 0)
             {
-                Game.CurrentDepth = 0;
+                Game.CurrentDepth.SetValue(0);
             }
-            if (Game.CurrentDepth == 0)
+            if (Game.CurrentDepth.Value == 0)
             {
                 Game.WildernessX = Game.CurDungeon.X;
                 Game.WildernessY = Game.CurDungeon.Y;

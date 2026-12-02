@@ -18,7 +18,7 @@ internal class CombinedArmorClassIntFunction : IChangeTracker, IGetKey, IIntValu
     public bool IsChanged => !OldValue.HasValue || OldValue.Value != Game.BaseArmorClass + Game.KnownBonusArmorClass;
     public string GetKey => GetType().Name;
 
-    public int IntValue => Game.BaseArmorClass + Game.KnownBonusArmorClass;
+    public int GetIntValue => Game.BaseArmorClass + Game.KnownBonusArmorClass;
 
     public void Bind() { }
     public void RestoreGame(RestoreGameState restoreGameState) 
@@ -29,7 +29,7 @@ internal class CombinedArmorClassIntFunction : IChangeTracker, IGetKey, IIntValu
 
     public void ClearChangedFlag()
     {
-        OldValue = IntValue;
+        OldValue = GetIntValue;
     }
 
     public GameStateBag? SaveGame(SaveGameState saveGameState)

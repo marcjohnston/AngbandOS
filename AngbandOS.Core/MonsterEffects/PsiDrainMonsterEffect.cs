@@ -35,7 +35,7 @@ internal class PsiDrainMonsterEffect : MonsterEffect
         {
             dam /= 3;
             note = " resists.";
-            if ((rPtr.Undead || rPtr.Demon) && rPtr.Level > Game.ExperienceLevel.IntValue / 2 && Game.DieRoll(2) == 1)
+            if ((rPtr.Undead || rPtr.Demon) && rPtr.Level > Game.ExperienceLevel.Value / 2 && Game.DieRoll(2) == 1)
             {
                 note = null;
                 string s = seen ? "'s" : "s";
@@ -48,7 +48,7 @@ internal class PsiDrainMonsterEffect : MonsterEffect
                 {
                     string killer = mPtr.IndefiniteVisibleName;
                     Game.MsgPrint("Your psychic energy is drained!");
-                    Game.Mana.IntValue = Math.Max(0, Game.Mana.IntValue - (Game.DiceRoll(5, dam) / 2));
+                    Game.Mana.SetValue(Math.Max(0, Game.Mana.Value - (Game.DiceRoll(5, dam) / 2)));
                     Game.TakeHit(dam, killer);
                 }
                 dam = 0;
@@ -59,8 +59,8 @@ internal class PsiDrainMonsterEffect : MonsterEffect
             int b = Game.DiceRoll(5, dam) / 4;
             string s = seen ? "'s" : "s";
             Game.MsgPrint($"You convert {mName}{s} pain into psychic energy!");
-            b = Math.Min(Game.MaxMana.IntValue, Game.Mana.IntValue + b);
-            Game.Mana.IntValue = b;
+            b = Math.Min(Game.MaxMana.Value, Game.Mana.Value + b);
+            Game.Mana.SetValue(b);
         }
         string noteDies = " collapses, a mindless husk.";
         ApplyProjectileDamageToMonster(mPtr, dam, note, noteDies, 0);

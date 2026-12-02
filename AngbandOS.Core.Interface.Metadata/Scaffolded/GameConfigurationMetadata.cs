@@ -3,7 +3,6 @@
 // Changes to this file may cause incorrect behavior and will be lost if the code is regenerated.
 // </auto-generated>
 namespace AngbandOS.Core.Interface.Metadata;
-
 public static class GameConfigurationMetadata
 {
     public static EnumMetadata[] Enums
@@ -12,53 +11,74 @@ public static class GameConfigurationMetadata
         {
             return new EnumMetadata[]
             {
+                new EnumMetadata("AbilitiesEnum", new EnumOptionMetadata[]
+                {
+                    new("CharismaAbility", 0),
+                    new("ConstitutionAbility", 1),
+                    new("DexterityAbility", 2),
+                    new("IntelligenceAbility", 3),
+                    new("StrengthAbility", 4),
+                    new("WisdomAbility", 5),
+                }),
+                new EnumMetadata("AlignmentsEnum", new EnumOptionMetadata[]
+                {
+                    new("TopAlignment", 0),
+                    new("MiddleAlignment", 1),
+                    new("BottomAlignment", 2),
+                }),
                 new EnumMetadata("ColorEnum", new EnumOptionMetadata[]
                 {
-                    new EnumOptionMetadata("Background", 0),
-                    new EnumOptionMetadata("Black", 1),
-                    new EnumOptionMetadata("Grey", 2),
-                    new EnumOptionMetadata("BrightGrey", 3),
-                    new EnumOptionMetadata("Silver", 4),
-                    new EnumOptionMetadata("Beige", 5),
-                    new EnumOptionMetadata("BrightBeige", 6),
-                    new EnumOptionMetadata("White", 7),
-                    new EnumOptionMetadata("BrightWhite", 8),
-                    new EnumOptionMetadata("Red", 9),
-                    new EnumOptionMetadata("BrightRed", 10),
-                    new EnumOptionMetadata("Copper", 11),
-                    new EnumOptionMetadata("Orange", 12),
-                    new EnumOptionMetadata("BrightOrange", 13),
-                    new EnumOptionMetadata("Brown", 14),
-                    new EnumOptionMetadata("BrightBrown", 15),
-                    new EnumOptionMetadata("Gold", 16),
-                    new EnumOptionMetadata("Yellow", 17),
-                    new EnumOptionMetadata("BrightYellow", 18),
-                    new EnumOptionMetadata("Chartreuse", 19),
-                    new EnumOptionMetadata("BrightChartreuse", 20),
-                    new EnumOptionMetadata("Green", 21),
-                    new EnumOptionMetadata("BrightGreen", 22),
-                    new EnumOptionMetadata("Turquoise", 23),
-                    new EnumOptionMetadata("BrightTurquoise", 24),
-                    new EnumOptionMetadata("Blue", 25),
-                    new EnumOptionMetadata("BrightBlue", 26),
-                    new EnumOptionMetadata("Diamond", 27),
-                    new EnumOptionMetadata("Purple", 28),
-                    new EnumOptionMetadata("BrightPurple", 29),
-                    new EnumOptionMetadata("Pink", 30),
-                    new EnumOptionMetadata("BrightPink", 31),
+                    new("Background", 0),
+                    new("Black", 1),
+                    new("Grey", 2),
+                    new("BrightGrey", 3),
+                    new("Silver", 4),
+                    new("Beige", 5),
+                    new("BrightBeige", 6),
+                    new("White", 7),
+                    new("BrightWhite", 8),
+                    new("Red", 9),
+                    new("BrightRed", 10),
+                    new("Copper", 11),
+                    new("Orange", 12),
+                    new("BrightOrange", 13),
+                    new("Brown", 14),
+                    new("BrightBrown", 15),
+                    new("Gold", 16),
+                    new("Yellow", 17),
+                    new("BrightYellow", 18),
+                    new("Chartreuse", 19),
+                    new("BrightChartreuse", 20),
+                    new("Green", 21),
+                    new("BrightGreen", 22),
+                    new("Turquoise", 23),
+                    new("BrightTurquoise", 24),
+                    new("Blue", 25),
+                    new("BrightBlue", 26),
+                    new("Diamond", 27),
+                    new("Purple", 28),
+                    new("BrightPurple", 29),
+                    new("Pink", 30),
+                    new("BrightPink", 31),
+                }),
+                new EnumMetadata("JustificationsEnum", new EnumOptionMetadata[]
+                {
+                    new("LeftJustification", 0),
+                    new("CenterJustification", 1),
+                    new("RightJustification", 2),
                 }),
                 new EnumMetadata("LearnedDetailsWeightedRandomEnum", new EnumOptionMetadata[]
                 {
-                    new EnumOptionMetadata("Default", 0),
-                    new EnumOptionMetadata("InheritFromFirstDefined", 1),
+                    new("Default", 0),
+                    new("InheritFromFirstDefined", 1),
                 }),
                 new EnumMetadata("NonDirectionalProjectileModeEnum", new EnumOptionMetadata[]
                 {
-                    new EnumOptionMetadata("Default", 0),
-                    new EnumOptionMetadata("PlayerSpecified", 0),
-                    new EnumOptionMetadata("AllDirections", 1),
-                    new EnumOptionMetadata("AllMonstersInLos", 2),
-                    new EnumOptionMetadata("AtPlayerLocation", 3),
+                    new("Default", 0),
+                    new("Default", 0),
+                    new("AllDirections", 1),
+                    new("AllMonstersInLos", 2),
+                    new("AtPlayerLocation", 3),
                 }),
             };
         }
@@ -70,1206 +90,1335 @@ public static class GameConfigurationMetadata
         {
             return new PropertyMetadata[]
             {
-                new StringsPropertyMetadata("GameTickEventBindingKeys")
+                new PropertyMetadata()
                 {
-                    Description = "Binding keys for events that occur on each game tick.",
-                    LabelIfNullable = "Default",
-                    Title = "Game Tick Event Binding Keys",
-                    CategoryTitle = "",
-                },
-                new IntegerPropertyMetadata("MaxMonsterCount")
-                {
-                    Description = "Maximum number of monsters allowed.",
-                    LabelIfNullable = null,
-                    Title = "Max Monster Count",
-                    CategoryTitle = "",
-                },
-                new IntegerPropertyMetadata("CompactMonsterCutIn")
-                {
-                    Description = "Number of monsters at which compacting begins.",
-                    LabelIfNullable = null,
-                    Title = "Compact Monster Cut In",
-                    CategoryTitle = "",
-                },
-                new IntegerPropertyMetadata("CompactMonsterCutOutTarget")
-                {
-                    Description = "Target number of monsters to reduce to when compacting.",
-                    LabelIfNullable = null,
-                    Title = "Compact Monster Cut Out Target",
-                    CategoryTitle = "",
-                },
-                new IntegerPropertyMetadata("MaxMessageLogLength")
-                {
-                    Description = "Number of log items that the message history may store. Null indicates no limit.",
-                    LabelIfNullable = "Default",
-                    Title = "Max Message Log Length",
-                    CategoryTitle = "",
-                },
-                new IntegerPropertyMetadata("FollowDistance")
-                {
-                    Description = "Distance at which followers remain from the player.",
-                    LabelIfNullable = null,
-                    Title = "Follow Distance",
-                    CategoryTitle = "",
-                },
-                new IntegerPropertyMetadata("DecayRate")
-                {
-                    Description = "Rate at which certain game elements decay.",
-                    LabelIfNullable = null,
-                    Title = "Decay Rate",
-                    CategoryTitle = "",
-                },
-                new IntegerPropertyMetadata("PatronRestingFavour")
-                {
-                    Description = "Favour amount awarded when resting with a patron.",
-                    LabelIfNullable = null,
-                    Title = "Patron Resting Favour",
-                    CategoryTitle = "",
-                },
-                new StringPropertyMetadata("DungeonViewBindingKey")
-                {
-                    Description = "Binding key for the dungeon view.",
-                    LabelIfNullable = "Default",
-                    Title = "Dungeon View Binding Key",
-                    CategoryTitle = "",
-                },
-                new StringPropertyMetadata("StartupTownName")
-                {
-                    Description = "Name of the town where the player will start, or null to choose a random startup town from available towns.",
-                    LabelIfNullable = "Default",
-                    Title = "Startup Town Name",
-                    CategoryTitle = "",
-                },
-                new StringsPropertyMetadata("GoldFactoriesBindingKeys")
-                {
-                    Description = "Binding keys for gold factories.",
-                    LabelIfNullable = "Default",
-                    Title = "Gold Factories Binding Keys",
-                    CategoryTitle = "",
-                },
-                new StringPropertyMetadata("GoldItemIsGreatProbabilityExpression")
-                {
-                    Description = "Probability expression that determines whether a gold-containing item is considered 'great'.",
-                    LabelIfNullable = null,
-                    Title = "Gold Item Is Great Probability Expression",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Towns")
-                {
-                    PropertyMetadatas = TownMetadata.Metadata,
-                    ForeignCollectionName = "Towns",
-                    EntityNoun = "Town",
-                    EntityKeyPropertyName = "GetKey",
-                    EntityNamePropertyName = "GetKey",
-                    Description = "Null to load towns from the assembly; otherwise a collection of towns to load into the SingletonRepository.",
-                    LabelIfNullable = "Default",
+                    PropertyName = "Towns",
+                    Type = "collection",
                     Title = "Towns",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Shopkeepers")
-                {
-                    PropertyMetadatas = ShopkeeperMetadata.Metadata,
-                    ForeignCollectionName = "Shopkeepers",
-                    EntityNoun = "Shopkeeper",
+                    Description = "Null to load towns from the assembly; otherwise a collection of towns to load into the SingletonRepository.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of shopkeeper configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Town",
+                    ForeignCollectionName = "Towns",
+                    AssociatedProperties = TownsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Shopkeepers",
+                    Type = "collection",
                     Title = "Shopkeepers",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("GameCommands")
-                {
-                    PropertyMetadatas = GameCommandMetadata.Metadata,
-                    ForeignCollectionName = "GameCommands",
-                    EntityNoun = "Game Command",
+                    Description = "Collection of shopkeeper configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of game command configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Shopkeeper",
+                    ForeignCollectionName = "Shopkeepers",
+                    AssociatedProperties = ShopkeepersMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "GameCommands",
+                    Type = "collection",
                     Title = "Game Commands",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("StoreCommands")
-                {
-                    PropertyMetadatas = StoreCommandMetadata.Metadata,
-                    ForeignCollectionName = "StoreCommands",
-                    EntityNoun = "Store Command",
+                    Description = "Collection of game command configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of store command configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Game Command",
+                    ForeignCollectionName = "GameCommands",
+                    AssociatedProperties = GameCommandsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StoreCommands",
+                    Type = "collection",
                     Title = "Store Commands",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("HelpGroups")
-                {
-                    PropertyMetadatas = HelpGroupMetadata.Metadata,
-                    ForeignCollectionName = "HelpGroups",
-                    EntityNoun = "Help Group",
+                    Description = "Collection of store command configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of help group configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Store Command",
+                    ForeignCollectionName = "StoreCommands",
+                    AssociatedProperties = StoreCommandsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "HelpGroups",
+                    Type = "collection",
                     Title = "Help Groups",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("MonsterRaces")
-                {
-                    PropertyMetadatas = MonsterRaceMetadata.Metadata,
-                    ForeignCollectionName = "MonsterRaces",
-                    EntityNoun = "Monster Race",
+                    Description = "Collection of help group configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of monster race configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Help Group",
+                    ForeignCollectionName = "HelpGroups",
+                    AssociatedProperties = HelpGroupsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MonsterRaces",
+                    Type = "collection",
                     Title = "Monster Races",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("OutfitManifests")
-                {
-                    PropertyMetadatas = OutfitManifestMetadata.Metadata,
-                    ForeignCollectionName = "OutfitManifests",
-                    EntityNoun = "Outfit Manifest",
+                    Description = "Collection of monster race configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of outfit manifest configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Monster Race",
+                    ForeignCollectionName = "MonsterRaces",
+                    AssociatedProperties = MonsterRacesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "OutfitManifests",
+                    Type = "collection",
                     Title = "Outfit Manifests",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Symbols")
-                {
-                    PropertyMetadatas = SymbolMetadata.Metadata,
-                    ForeignCollectionName = "Symbols",
-                    EntityNoun = "Symbol",
+                    Description = "Collection of outfit manifest configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of symbol configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Outfit Manifest",
+                    ForeignCollectionName = "OutfitManifests",
+                    AssociatedProperties = OutfitManifestsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Symbols",
+                    Type = "collection",
                     Title = "Symbols",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Vaults")
-                {
-                    PropertyMetadatas = VaultMetadata.Metadata,
-                    ForeignCollectionName = "Vaults",
-                    EntityNoun = "Vault",
+                    Description = "Collection of symbol configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of vault configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Symbol",
+                    ForeignCollectionName = "Symbols",
+                    AssociatedProperties = SymbolsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Vaults",
+                    Type = "collection",
                     Title = "Vaults",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("DungeonGuardians")
-                {
-                    PropertyMetadatas = DungeonGuardianMetadata.Metadata,
-                    ForeignCollectionName = "DungeonGuardians",
-                    EntityNoun = "Dungeon Guardian",
+                    Description = "Collection of vault configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of dungeon guardian configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Vault",
+                    ForeignCollectionName = "Vaults",
+                    AssociatedProperties = VaultsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DungeonGuardians",
+                    Type = "collection",
                     Title = "Dungeon Guardians",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("DamageLearnedKnowledges")
-                {
-                    PropertyMetadatas = DamageLearnedKnowledgeMetadata.Metadata,
-                    ForeignCollectionName = "DamageLearnedKnowledges",
-                    EntityNoun = "Damage Learned Knowledge",
+                    Description = "Collection of dungeon guardian configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of damage learned-knowledge configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Dungeon Guardian",
+                    ForeignCollectionName = "DungeonGuardians",
+                    AssociatedProperties = DungeonGuardiansMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DamageLearnedKnowledges",
+                    Type = "collection",
                     Title = "Damage Learned Knowledges",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("DurationLearnedKnowledges")
-                {
-                    PropertyMetadatas = DurationLearnedKnowledgeMetadata.Metadata,
-                    ForeignCollectionName = "DurationLearnedKnowledges",
-                    EntityNoun = "Duration Learned Knowledge",
+                    Description = "Collection of damage learned-knowledge configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of duration learned-knowledge configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Damage Learned Knowledge",
+                    ForeignCollectionName = "DamageLearnedKnowledges",
+                    AssociatedProperties = DamageLearnedKnowledgesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DurationLearnedKnowledges",
+                    Type = "collection",
                     Title = "Duration Learned Knowledges",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RangeLearnedKnowledges")
-                {
-                    PropertyMetadatas = RangeLearnedKnowledgeMetadata.Metadata,
-                    ForeignCollectionName = "RangeLearnedKnowledges",
-                    EntityNoun = "Range Learned Knowledge",
+                    Description = "Collection of duration learned-knowledge configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of range learned-knowledge configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Duration Learned Knowledge",
+                    ForeignCollectionName = "DurationLearnedKnowledges",
+                    AssociatedProperties = DurationLearnedKnowledgesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RangeLearnedKnowledges",
+                    Type = "collection",
                     Title = "Range Learned Knowledges",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ExperienceLearnedKnowledges")
-                {
-                    PropertyMetadatas = ExperienceLearnedKnowledgeMetadata.Metadata,
-                    ForeignCollectionName = "ExperienceLearnedKnowledges",
-                    EntityNoun = "Experience Learned Knowledge",
+                    Description = "Collection of range learned-knowledge configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of experience learned-knowledge configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Range Learned Knowledge",
+                    ForeignCollectionName = "RangeLearnedKnowledges",
+                    AssociatedProperties = RangeLearnedKnowledgesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ExperienceLearnedKnowledges",
+                    Type = "collection",
                     Title = "Experience Learned Knowledges",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Dungeons")
-                {
-                    PropertyMetadatas = DungeonMetadata.Metadata,
-                    ForeignCollectionName = "Dungeons",
-                    EntityNoun = "Dungeon",
+                    Description = "Collection of experience learned-knowledge configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of dungeon configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Experience Learned Knowledge",
+                    ForeignCollectionName = "ExperienceLearnedKnowledges",
+                    AssociatedProperties = ExperienceLearnedKnowledgesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Dungeons",
+                    Type = "collection",
                     Title = "Dungeons",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("StoreFactories")
-                {
-                    PropertyMetadatas = StoreFactoryMetadata.Metadata,
-                    ForeignCollectionName = "StoreFactories",
-                    EntityNoun = "Store Factory",
+                    Description = "Collection of dungeon configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Factories used to create stores within towns.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Dungeon",
+                    ForeignCollectionName = "Dungeons",
+                    AssociatedProperties = DungeonsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StoreFactories",
+                    Type = "collection",
                     Title = "Store Factories",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ProjectileGraphics")
-                {
-                    PropertyMetadatas = ProjectileGraphicMetadata.Metadata,
-                    ForeignCollectionName = "ProjectileGraphics",
-                    EntityNoun = "Projectile Graphic",
+                    Description = "Factories used to create stores within towns.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of projectile graphic configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Store Factory",
+                    ForeignCollectionName = "StoreFactories",
+                    AssociatedProperties = StoreFactoriesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ProjectileGraphics",
+                    Type = "collection",
                     Title = "Projectile Graphics",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ItemFlavors")
-                {
-                    PropertyMetadatas = ItemFlavorMetadata.Metadata,
-                    ForeignCollectionName = "ItemFlavors",
-                    EntityNoun = "Item Flavor",
+                    Description = "Collection of projectile graphic configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of item flavor configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Projectile Graphic",
+                    ForeignCollectionName = "ProjectileGraphics",
+                    AssociatedProperties = ProjectileGraphicsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ItemFlavors",
+                    Type = "collection",
                     Title = "Item Flavors",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ClassSpells")
-                {
-                    PropertyMetadatas = CharacterClassSpellMetadata.Metadata,
-                    ForeignCollectionName = "ClassSpells",
-                    EntityNoun = "Character Class Spell",
+                    Description = "Collection of item flavor configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of character class spell configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Item Flavor",
+                    ForeignCollectionName = "ItemFlavors",
+                    AssociatedProperties = ItemFlavorsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ClassSpells",
+                    Type = "collection",
                     Title = "Class Spells",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("WizardCommands")
-                {
-                    PropertyMetadatas = WizardCommandMetadata.Metadata,
-                    ForeignCollectionName = "WizardCommands",
-                    EntityNoun = "Wizard Command",
+                    Description = "Collection of character class spell configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of wizard command configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Character Class Spell",
+                    ForeignCollectionName = "ClassSpells",
+                    AssociatedProperties = ClassSpellsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "WizardCommands",
+                    Type = "collection",
                     Title = "Wizard Commands",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Tiles")
-                {
-                    PropertyMetadatas = TileMetadata.Metadata,
-                    ForeignCollectionName = "Tiles",
-                    EntityNoun = "Tile",
+                    Description = "Collection of wizard command configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of tile configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Wizard Command",
+                    ForeignCollectionName = "WizardCommands",
+                    AssociatedProperties = WizardCommandsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Tiles",
+                    Type = "collection",
                     Title = "Tiles",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Animations")
-                {
-                    PropertyMetadatas = AnimationMetadata.Metadata,
-                    ForeignCollectionName = "Animations",
-                    EntityNoun = "Animation",
+                    Description = "Collection of tile configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of animation configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Tile",
+                    ForeignCollectionName = "Tiles",
+                    AssociatedProperties = TilesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Animations",
+                    Type = "collection",
                     Title = "Animations",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Spells")
-                {
-                    PropertyMetadatas = SpellMetadata.Metadata,
-                    ForeignCollectionName = "Spells",
-                    EntityNoun = "Spell",
+                    Description = "Collection of animation configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of spell configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Animation",
+                    ForeignCollectionName = "Animations",
+                    AssociatedProperties = AnimationsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Spells",
+                    Type = "collection",
                     Title = "Spells",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Plurals")
-                {
-                    PropertyMetadatas = PluralMetadata.Metadata,
-                    ForeignCollectionName = "Plurals",
-                    EntityNoun = "Plural",
+                    Description = "Collection of spell configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of pluralization configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Spell",
+                    ForeignCollectionName = "Spells",
+                    AssociatedProperties = SpellsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Plurals",
+                    Type = "collection",
                     Title = "Plurals",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Attacks")
-                {
-                    PropertyMetadatas = AttackMetadata.Metadata,
-                    ForeignCollectionName = "Attacks",
-                    EntityNoun = "Attack",
+                    Description = "Collection of pluralization configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of attack configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Plural",
+                    ForeignCollectionName = "Plurals",
+                    AssociatedProperties = PluralsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Attacks",
+                    Type = "collection",
                     Title = "Attacks",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("AttributeFilters")
-                {
-                    PropertyMetadatas = AttributeFilterMetadata.Metadata,
-                    ForeignCollectionName = "AttributeFilters",
-                    EntityNoun = "Attribute Filter",
+                    Description = "Collection of attack configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of attribute filter configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Attack",
+                    ForeignCollectionName = "Attacks",
+                    AssociatedProperties = AttacksMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "AttributeFilters",
+                    Type = "collection",
                     Title = "Attribute Filters",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("OrAttributes")
-                {
-                    PropertyMetadatas = BitwiseOrAttributeMetadata.Metadata,
-                    ForeignCollectionName = "OrAttributes",
-                    EntityNoun = "Bitwise-Or Attribute",
+                    Description = "Collection of attribute filter configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of bitwise-or attribute configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Attribute Filter",
+                    ForeignCollectionName = "AttributeFilters",
+                    AssociatedProperties = AttributeFiltersMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "OrAttributes",
+                    Type = "collection",
                     Title = "Or Attributes",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("SumAttributes")
-                {
-                    PropertyMetadatas = SummationAttributeMetadata.Metadata,
-                    ForeignCollectionName = "SumAttributes",
-                    EntityNoun = "Summation Attribute",
+                    Description = "Collection of bitwise-or attribute configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of summation attribute configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Bitwise-Or Attribute",
+                    ForeignCollectionName = "OrAttributes",
+                    AssociatedProperties = OrAttributesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "SumAttributes",
+                    Type = "collection",
                     Title = "Sum Attributes",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ScriptsAttributes")
-                {
-                    PropertyMetadatas = ScriptsAttributeMetadata.Metadata,
-                    ForeignCollectionName = "ScriptsAttributes",
-                    EntityNoun = "Scripts Attribute",
+                    Description = "Collection of summation attribute configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of scripts attribute configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Summation Attribute",
+                    ForeignCollectionName = "SumAttributes",
+                    AssociatedProperties = SumAttributesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ScriptsAttributes",
+                    Type = "collection",
                     Title = "Scripts Attributes",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ColorEnumAttributes")
-                {
-                    PropertyMetadatas = ColorEnumAttributeMetadata.Metadata,
-                    ForeignCollectionName = "ColorEnumAttributes",
-                    EntityNoun = "Color Enum Attribute",
+                    Description = "Collection of scripts attribute configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of color-enum attribute configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Scripts Attribute",
+                    ForeignCollectionName = "ScriptsAttributes",
+                    AssociatedProperties = ScriptsAttributesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ColorEnumAttributes",
+                    Type = "collection",
                     Title = "Color Enum Attributes",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ArtifactBiasAttributes")
-                {
-                    PropertyMetadatas = ArtifactBiasNullableReferenceAttributeMetadata.Metadata,
-                    ForeignCollectionName = "ArtifactBiasAttributes",
-                    EntityNoun = "Artifact Bias Attribute",
+                    Description = "Collection of color-enum attribute configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of artifact-bias attribute configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Color Enum Attribute",
+                    ForeignCollectionName = "ColorEnumAttributes",
+                    AssociatedProperties = ColorEnumAttributesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ArtifactBiasAttributes",
+                    Type = "collection",
                     Title = "Artifact Bias Attributes",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("StringAttributes")
-                {
-                    PropertyMetadatas = StringNullableReferenceAttributeMetadata.Metadata,
-                    ForeignCollectionName = "StringAttributes",
-                    EntityNoun = "String Attribute",
+                    Description = "Collection of artifact-bias attribute configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of string attribute configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Artifact Bias Attribute",
+                    ForeignCollectionName = "ArtifactBiasAttributes",
+                    AssociatedProperties = ArtifactBiasAttributesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StringAttributes",
+                    Type = "collection",
                     Title = "String Attributes",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Gods")
-                {
-                    PropertyMetadatas = GodMetadata.Metadata,
-                    ForeignCollectionName = "Gods",
-                    EntityNoun = "God",
+                    Description = "Collection of string attribute configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of god configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "String Attribute",
+                    ForeignCollectionName = "StringAttributes",
+                    AssociatedProperties = StringAttributesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Gods",
+                    Type = "collection",
                     Title = "Gods",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("SyllableSets")
-                {
-                    PropertyMetadatas = SyllableSetMetadata.Metadata,
-                    ForeignCollectionName = "SyllableSets",
-                    EntityNoun = "Syllable Set",
+                    Description = "Collection of god configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of syllable set configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "God",
+                    ForeignCollectionName = "Gods",
+                    AssociatedProperties = GodsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "SyllableSets",
+                    Type = "collection",
                     Title = "Syllable Sets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Projectiles")
-                {
-                    PropertyMetadatas = ProjectileMetadata.Metadata,
-                    ForeignCollectionName = "Projectiles",
-                    EntityNoun = "Projectile",
+                    Description = "Collection of syllable set configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of projectile configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Syllable Set",
+                    ForeignCollectionName = "SyllableSets",
+                    AssociatedProperties = SyllableSetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Projectiles",
+                    Type = "collection",
                     Title = "Projectiles",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ProjectileScripts")
-                {
-                    PropertyMetadatas = ProjectileScriptMetadata.Metadata,
-                    ForeignCollectionName = "ProjectileScripts",
-                    EntityNoun = "Projectile Script",
+                    Description = "Collection of projectile configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of projectile script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Projectile",
+                    ForeignCollectionName = "Projectiles",
+                    AssociatedProperties = ProjectilesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ProjectileScripts",
+                    Type = "collection",
                     Title = "Projectile Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ProjectileMonsterSpells")
-                {
-                    PropertyMetadatas = ProjectileMonsterSpellMetadata.Metadata,
-                    ForeignCollectionName = "MonsterSpells",
-                    EntityNoun = "Projectile Monster Spell",
+                    Description = "Collection of projectile script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of projectile monster spell configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Projectile Script",
+                    ForeignCollectionName = "ProjectileScripts",
+                    AssociatedProperties = ProjectileScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ProjectileMonsterSpells",
+                    Type = "collection",
                     Title = "Projectile Monster Spells",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("CauseWoundsMonsterSpells")
-                {
-                    PropertyMetadatas = CauseWoundsMonsterSpellMetadata.Metadata,
-                    ForeignCollectionName = "MonsterSpells",
-                    EntityNoun = "Cause Wounds Monster Spell",
+                    Description = "Collection of projectile monster spell configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of cause-wounds monster spell configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Projectile Monster Spell",
+                    ForeignCollectionName = "MonsterSpells",
+                    AssociatedProperties = ProjectileMonsterSpellsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "CauseWoundsMonsterSpells",
+                    Type = "collection",
                     Title = "Cause Wounds Monster Spells",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ScriptMonsterSpells")
-                {
-                    PropertyMetadatas = ScriptMonsterSpellMetadata.Metadata,
-                    ForeignCollectionName = "MonsterSpells",
-                    EntityNoun = "Script Monster Spell",
+                    Description = "Collection of cause-wounds monster spell configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of script monster spell configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Cause Wounds Monster Spell",
+                    ForeignCollectionName = "MonsterSpells",
+                    AssociatedProperties = CauseWoundsMonsterSpellsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ScriptMonsterSpells",
+                    Type = "collection",
                     Title = "Script Monster Spells",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("SummonMonsterSpells")
-                {
-                    PropertyMetadatas = SummonMonsterSpellMetadata.Metadata,
+                    Description = "Collection of script monster spell configurations.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Script Monster Spell",
                     ForeignCollectionName = "MonsterSpells",
-                    EntityNoun = "Summon Monster Spell",
-                    EntityKeyPropertyName = "GetKey",
-                    EntityNamePropertyName = "GetKey",
-                    Description = "Collection of summon monster spell configurations.",
-                    LabelIfNullable = "Default",
+                    AssociatedProperties = ScriptMonsterSpellsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "SummonMonsterSpells",
+                    Type = "collection",
                     Title = "Summon Monster Spells",
-                    CategoryTitle = "",
-                },
-                new StringsPropertyMetadata("ShopkeeperAcceptedComments")
-                {
-                    Description = "Accepted shopkeeper comment strings.",
-                    LabelIfNullable = "Default",
-                    Title = "Shopkeeper Accepted Comments",
-                    CategoryTitle = "",
-                },
-                new StringsPropertyMetadata("IllegibleFlavorSyllables")
-                {
-                    Description = "Syllables used to represent illegible flavors.",
-                    LabelIfNullable = "Default",
-                    Title = "Illegible Flavor Syllables",
-                    CategoryTitle = "",
-                },
-                new StringsPropertyMetadata("FindQuests")
-                {
-                    Description = "Find-quest strings.",
-                    LabelIfNullable = "Default",
-                    Title = "Find Quests",
-                    CategoryTitle = "",
-                },
-                new StringsPropertyMetadata("ElvishTexts")
-                {
-                    Description = "Elvish text strings.",
-                    LabelIfNullable = "Default",
-                    Title = "Elvish Texts",
-                    CategoryTitle = "",
-                },
-                new StringsPropertyMetadata("FunnyDescriptions")
-                {
-                    Description = "Funny description strings.",
-                    LabelIfNullable = "Default",
-                    Title = "Funny Descriptions",
-                    CategoryTitle = "",
-                },
-                new StringsPropertyMetadata("FunnyComments")
-                {
-                    Description = "Funny comment strings.",
-                    LabelIfNullable = "Default",
-                    Title = "Funny Comments",
-                    CategoryTitle = "",
-                },
-                new StringsPropertyMetadata("HorrificDescriptions")
-                {
-                    Description = "Horrific description strings.",
-                    LabelIfNullable = "Default",
-                    Title = "Horrific Descriptions",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ArtifactBiasWeightedRandoms")
-                {
-                    PropertyMetadatas = ArtifactBiasWeightedRandomMetadata.Metadata,
-                    ForeignCollectionName = "ArtifactBiasWeightedRandoms",
-                    EntityNoun = "Artifact Bias Weighted Random",
+                    Description = "Collection of summon monster spell configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of artifact-bias weighted-random configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Summon Monster Spell",
+                    ForeignCollectionName = "MonsterSpells",
+                    AssociatedProperties = SummonMonsterSpellsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ArtifactBiasWeightedRandoms",
+                    Type = "collection",
                     Title = "Artifact Bias Weighted Randoms",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ItemClasses")
-                {
-                    PropertyMetadatas = ItemClassMetadata.Metadata,
-                    ForeignCollectionName = "ItemClasses",
-                    EntityNoun = "Item Class",
+                    Description = "Collection of artifact-bias weighted-random configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of item class configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Artifact Bias Weighted Random",
+                    ForeignCollectionName = "ArtifactBiasWeightedRandoms",
+                    AssociatedProperties = ArtifactBiasWeightedRandomsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ItemClasses",
+                    Type = "collection",
                     Title = "Item Classes",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ItemEnhancements")
-                {
-                    PropertyMetadatas = ItemEnhancementMetadata.Metadata,
-                    ForeignCollectionName = "ItemEnhancements",
-                    EntityNoun = "Item Enhancement",
+                    Description = "Collection of item class configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of item enhancement configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Item Class",
+                    ForeignCollectionName = "ItemClasses",
+                    AssociatedProperties = ItemClassesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ItemEnhancements",
+                    Type = "collection",
                     Title = "Item Enhancements",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ItemEnhancementWeightedRandoms")
-                {
-                    PropertyMetadatas = ItemEnhancementWeightedRandomMetadata.Metadata,
-                    ForeignCollectionName = "ItemEnhancementWeightedRandoms",
-                    EntityNoun = "Item Enhancement Weighted Random",
+                    Description = "Collection of item enhancement configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of item-enhancement weighted-random configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Item Enhancement",
+                    ForeignCollectionName = "ItemEnhancements",
+                    AssociatedProperties = ItemEnhancementsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ItemEnhancementWeightedRandoms",
+                    Type = "collection",
                     Title = "Item Enhancement Weighted Randoms",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ItemIdentifications")
-                {
-                    PropertyMetadatas = ItemIdentificationMetadata.Metadata,
-                    ForeignCollectionName = "ItemIdentifications",
-                    EntityNoun = "Item Identification",
+                    Description = "Collection of item-enhancement weighted-random configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of item identification configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Item Enhancement Weighted Random",
+                    ForeignCollectionName = "ItemEnhancementWeightedRandoms",
+                    AssociatedProperties = ItemEnhancementWeightedRandomsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ItemIdentifications",
+                    Type = "collection",
                     Title = "Item Identifications",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ItemFactories")
-                {
-                    PropertyMetadatas = ItemFactoryMetadata.Metadata,
-                    ForeignCollectionName = "ItemFactories",
-                    EntityNoun = "Item Factory",
+                    Description = "Collection of item identification configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of item factory configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Item Identification",
+                    ForeignCollectionName = "ItemIdentifications",
+                    AssociatedProperties = ItemIdentificationsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ItemFactories",
+                    Type = "collection",
                     Title = "Item Factories",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ProjectileWeightedRandomScripts")
-                {
-                    PropertyMetadatas = ProjectileScriptWeightedRandomMetadata.Metadata,
-                    ForeignCollectionName = "ProjectileWeightedRandomScripts",
-                    EntityNoun = "Projectile Script Weighted Random",
+                    Description = "Collection of item factory configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of projectile-weighted-random script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Item Factory",
+                    ForeignCollectionName = "ItemFactories",
+                    AssociatedProperties = ItemFactoriesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ProjectileWeightedRandomScripts",
+                    Type = "collection",
                     Title = "Projectile Weighted Random Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ConditionalWidgets")
-                {
-                    PropertyMetadatas = ConditionalWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Conditional Widget",
+                    Description = "Collection of projectile-weighted-random script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of conditional widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Projectile Script Weighted Random",
+                    ForeignCollectionName = "ProjectileWeightedRandomScripts",
+                    AssociatedProperties = ProjectileWeightedRandomScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ConditionalWidgets",
+                    Type = "collection",
                     Title = "Conditional Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("DateWidgets")
-                {
-                    PropertyMetadatas = DateWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Date Widget",
+                    Description = "Collection of conditional widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of date widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Conditional Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = ConditionalWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DateWidgets",
+                    Type = "collection",
                     Title = "Date Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("IntWidgets")
-                {
-                    PropertyMetadatas = IntWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Int Widget",
+                    Description = "Collection of date widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of int widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Date Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = DateWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "IntWidgets",
+                    Type = "collection",
                     Title = "Int Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("MapWidgets")
-                {
-                    PropertyMetadatas = MapWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Map Widget",
+                    Description = "Collection of int widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of map widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Int Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = IntWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MapWidgets",
+                    Type = "collection",
                     Title = "Map Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("MaxRangedWidgets")
-                {
-                    PropertyMetadatas = MaxRangedWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Max Ranged Widget",
+                    Description = "Collection of map widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of max-ranged widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Map Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = MapWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MaxRangedWidgets",
+                    Type = "collection",
                     Title = "Max Ranged Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RangedWidgets")
-                {
-                    PropertyMetadatas = RangedWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Ranged Widget",
+                    Description = "Collection of max-ranged widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of ranged widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Max Ranged Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = MaxRangedWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RangedWidgets",
+                    Type = "collection",
                     Title = "Ranged Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RangedWeaponBonuses")
-                {
-                    PropertyMetadatas = RangedWeaponBonusMetadata.Metadata,
-                    ForeignCollectionName = "RangedWeaponBonuses",
-                    EntityNoun = "Ranged Weapon Bonus",
+                    Description = "Collection of ranged widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of ranged weapon bonus configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Ranged Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = RangedWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RangedWeaponBonuses",
+                    Type = "collection",
                     Title = "Ranged Weapon Bonuses",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("StringWidgets")
-                {
-                    PropertyMetadatas = StringWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "String Widget",
+                    Description = "Collection of ranged weapon bonus configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of string widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Ranged Weapon Bonus",
+                    ForeignCollectionName = "RangedWeaponBonuses",
+                    AssociatedProperties = RangedWeaponBonusesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StringWidgets",
+                    Type = "collection",
                     Title = "String Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("GameMessageWidgets")
-                {
-                    PropertyMetadatas = GameMessageWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Game Message Widget",
+                    Description = "Collection of string widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of game-message widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "String Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = StringWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "GameMessageWidgets",
+                    Type = "collection",
                     Title = "Game Message Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("LabelWidgets")
-                {
-                    PropertyMetadatas = LabelWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Label Widget",
+                    Description = "Collection of game-message widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of label widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Game Message Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = GameMessageWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "LabelWidgets",
+                    Type = "collection",
                     Title = "Label Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("TimeWidgets")
-                {
-                    PropertyMetadatas = TimeWidgetMetadata.Metadata,
-                    ForeignCollectionName = "Widgets",
-                    EntityNoun = "Time Widget",
+                    Description = "Collection of label widget configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of time widget configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Label Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = LabelWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "TimeWidgets",
+                    Type = "collection",
                     Title = "Time Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("NullableStringsTextAreaWidgets")
-                {
-                    PropertyMetadatas = TextWidgetMetadata.Metadata,
+                    Description = "Collection of time widget configurations.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Time Widget",
                     ForeignCollectionName = "Widgets",
-                    EntityNoun = "Text Widget",
-                    EntityKeyPropertyName = "GetKey",
-                    EntityNamePropertyName = "GetKey",
-                    Description = "Collection of text widget configurations used for nullable string text areas.",
-                    LabelIfNullable = "Default",
+                    AssociatedProperties = TimeWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "NullableStringsTextAreaWidgets",
+                    Type = "collection",
                     Title = "Nullable Strings Text Area Widgets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RaceGenders")
-                {
-                    PropertyMetadatas = RaceGenderMetadata.Metadata,
-                    ForeignCollectionName = "RaceGenders",
-                    EntityNoun = "Race Gender",
+                    Description = "Collection of text widget configurations used for nullable string text areas.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of race-gender configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Text Widget",
+                    ForeignCollectionName = "Widgets",
+                    AssociatedProperties = NullableStringsTextAreaWidgetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RaceGenders",
+                    Type = "collection",
                     Title = "Race Genders",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Genders")
-                {
-                    PropertyMetadatas = GenderMetadata.Metadata,
-                    ForeignCollectionName = "Genders",
-                    EntityNoun = "Gender",
+                    Description = "Collection of race-gender configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of gender configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Race Gender",
+                    ForeignCollectionName = "RaceGenders",
+                    AssociatedProperties = RaceGendersMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Genders",
+                    Type = "collection",
                     Title = "Genders",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("PhysicalAttributeSets")
-                {
-                    PropertyMetadatas = PhysicalAttributeSetMetadata.Metadata,
-                    ForeignCollectionName = "PhysicalAttributeSets",
-                    EntityNoun = "Physical Attribute Set",
+                    Description = "Collection of gender configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of physical attribute set configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Gender",
+                    ForeignCollectionName = "Genders",
+                    AssociatedProperties = GendersMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "PhysicalAttributeSets",
+                    Type = "collection",
                     Title = "Physical Attribute Sets",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Realms")
-                {
-                    PropertyMetadatas = RealmMetadata.Metadata,
-                    ForeignCollectionName = "Realms",
-                    EntityNoun = "Realm",
+                    Description = "Collection of physical attribute set configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of realm configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Physical Attribute Set",
+                    ForeignCollectionName = "PhysicalAttributeSets",
+                    AssociatedProperties = PhysicalAttributeSetsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Realms",
+                    Type = "collection",
                     Title = "Realms",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RealmCharacterClasses")
-                {
-                    PropertyMetadatas = RealmCharacterClassMetadata.Metadata,
-                    ForeignCollectionName = "RealmCharacterClasses",
-                    EntityNoun = "Realm Character Class",
+                    Description = "Collection of realm configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of realm character class configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Realm",
+                    ForeignCollectionName = "Realms",
+                    AssociatedProperties = RealmsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RealmCharacterClasses",
+                    Type = "collection",
                     Title = "Realm Character Classes",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Views")
-                {
-                    PropertyMetadatas = ViewMetadata.Metadata,
-                    ForeignCollectionName = "Views",
-                    EntityNoun = "View",
+                    Description = "Collection of realm character class configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of view configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Realm Character Class",
+                    ForeignCollectionName = "RealmCharacterClasses",
+                    AssociatedProperties = RealmCharacterClassesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Views",
+                    Type = "collection",
                     Title = "Views",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("SummonScripts")
-                {
-                    PropertyMetadatas = SummonScriptMetadata.Metadata,
-                    ForeignCollectionName = "SummonScripts",
-                    EntityNoun = "Summon Script",
+                    Description = "Collection of view configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of summon script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "View",
+                    ForeignCollectionName = "Views",
+                    AssociatedProperties = ViewsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "SummonScripts",
+                    Type = "collection",
                     Title = "Summon Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("MappedSpellScripts")
-                {
-                    PropertyMetadatas = MappedSpellScriptMetadata.Metadata,
-                    ForeignCollectionName = "MappedSpellScripts",
-                    EntityNoun = "Mapped Spell Script",
+                    Description = "Collection of summon script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of mapped-spell script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Summon Script",
+                    ForeignCollectionName = "SummonScripts",
+                    AssociatedProperties = SummonScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MappedSpellScripts",
+                    Type = "collection",
                     Title = "Mapped Spell Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("SummonWeightedRandoms")
-                {
-                    PropertyMetadatas = SummonWeightedRandomMetadata.Metadata,
-                    ForeignCollectionName = "SummonWeightedRandoms",
-                    EntityNoun = "Summon Weighted Random",
+                    Description = "Collection of mapped-spell script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of summon-weighted-random configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Mapped Spell Script",
+                    ForeignCollectionName = "MappedSpellScripts",
+                    AssociatedProperties = MappedSpellScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "SummonWeightedRandoms",
+                    Type = "collection",
                     Title = "Summon Weighted Randoms",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ItemFactoryWeightedRandoms")
-                {
-                    PropertyMetadatas = ItemFactoryWeightedRandomMetadata.Metadata,
-                    ForeignCollectionName = "ItemFactoryWeightedRandoms",
-                    EntityNoun = "Item Factory Weighted Random",
+                    Description = "Collection of summon-weighted-random configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of item-factory weighted-random configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Summon Weighted Random",
+                    ForeignCollectionName = "SummonWeightedRandoms",
+                    AssociatedProperties = SummonWeightedRandomsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ItemFactoryWeightedRandoms",
+                    Type = "collection",
                     Title = "Item Factory Weighted Randoms",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("TimerScripts")
-                {
-                    PropertyMetadatas = TimerScriptMetadata.Metadata,
-                    ForeignCollectionName = "TimerScripts",
-                    EntityNoun = "Timer Script",
+                    Description = "Collection of item-factory weighted-random configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of timer script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Item Factory Weighted Random",
+                    ForeignCollectionName = "ItemFactoryWeightedRandoms",
+                    AssociatedProperties = ItemFactoryWeightedRandomsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "TimerScripts",
+                    Type = "collection",
                     Title = "Timer Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RenderMessageScripts")
-                {
-                    PropertyMetadatas = RenderMessageScriptMetadata.Metadata,
-                    ForeignCollectionName = "RenderMessageScripts",
-                    EntityNoun = "Render Message Script",
+                    Description = "Collection of timer script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of render-message script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Timer Script",
+                    ForeignCollectionName = "TimerScripts",
+                    AssociatedProperties = TimerScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RenderMessageScripts",
+                    Type = "collection",
                     Title = "Render Message Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("MartialArtsAttacks")
-                {
-                    PropertyMetadatas = MartialArtsAttackMetadata.Metadata,
-                    ForeignCollectionName = "MartialArtsAttacks",
-                    EntityNoun = "Martial Arts Attack",
+                    Description = "Collection of render-message script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of martial-arts attack configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Render Message Script",
+                    ForeignCollectionName = "RenderMessageScripts",
+                    AssociatedProperties = RenderMessageScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MartialArtsAttacks",
+                    Type = "collection",
                     Title = "Martial Arts Attacks",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("AbilityScoreScripts")
-                {
-                    PropertyMetadatas = AbilityScoreScriptMetadata.Metadata,
-                    ForeignCollectionName = "AbilityScoreScripts",
-                    EntityNoun = "Ability Score Script",
+                    Description = "Collection of martial-arts attack configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of ability-score script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Martial Arts Attack",
+                    ForeignCollectionName = "MartialArtsAttacks",
+                    AssociatedProperties = MartialArtsAttacksMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "AbilityScoreScripts",
+                    Type = "collection",
                     Title = "Ability Score Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ChestTrapCombinations")
-                {
-                    PropertyMetadatas = ChestTrapCombinationMetadata.Metadata,
-                    ForeignCollectionName = "ChestTrapCombinations",
-                    EntityNoun = "Chest Trap Combination",
+                    Description = "Collection of ability-score script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of chest-trap combination configurations.",
-                    LabelIfNullable = "Default",
-                    Title = "Chest Trap Combinations",
-                    CategoryTitle = "",
+                    EntityNounTitle = "Ability Score Script",
+                    ForeignCollectionName = "AbilityScoreScripts",
+                    AssociatedProperties = AbilityScoreScriptsMetadata.Metadata,
                 },
-                new CollectionPropertyMetadata("Patrons")
+                new PropertyMetadata()
                 {
-                    PropertyMetadatas = PatronMetadata.Metadata,
-                    ForeignCollectionName = "Patrons",
-                    EntityNoun = "Patron",
+                    PropertyName = "ChestTrapCombinations",
+                    Type = "collection",
+                    Title = "Chest Trap Combinations",
+                    Description = "Collection of chest-trap combination configurations.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Chest Trap Combination",
+                    ForeignCollectionName = "ChestTrapCombinations",
+                    AssociatedProperties = ChestTrapCombinationsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Patrons",
+                    Type = "collection",
+                    Title = "Patrons",
+                    Description = "Collection of patron configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "LongName",
-                    Description = "Collection of patron configurations.",
-                    LabelIfNullable = "Default",
-                    Title = "Patrons",
-                    CategoryTitle = "",
+                    EntityNounTitle = "Patron",
+                    ForeignCollectionName = "Patrons",
+                    AssociatedProperties = PatronsMetadata.Metadata,
                 },
-                new CollectionPropertyMetadata("RacialPowerTests")
+                new PropertyMetadata()
                 {
-                    PropertyMetadatas = RacialPowerTestMetadata.Metadata,
-                    ForeignCollectionName = "RacialPowerTests",
-                    EntityNoun = "Racial Power Test",
-                    EntityKeyPropertyName = "GetKey",
-                    EntityNamePropertyName = "GetKey",
-                    Description = "Collection of racial-power test configurations.",
-                    LabelIfNullable = "Default",
+                    PropertyName = "RacialPowerTests",
+                    Type = "collection",
                     Title = "Racial Power Tests",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RaceAbilities")
-                {
-                    PropertyMetadatas = RaceAbilityMetadata.Metadata,
-                    ForeignCollectionName = "RaceAbilities",
-                    EntityNoun = "Race Ability",
+                    Description = "Collection of racial-power test configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of race-ability configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Racial Power Test",
+                    ForeignCollectionName = "RacialPowerTests",
+                    AssociatedProperties = RacialPowerTestsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RaceAbilities",
+                    Type = "collection",
                     Title = "Race Abilities",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RacialPowers")
-                {
-                    PropertyMetadatas = RacePowerMetadata.Metadata,
-                    ForeignCollectionName = "RacialPowers",
-                    EntityNoun = "Racial Power",
+                    Description = "Collection of race-ability configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of racial-power configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Race Ability",
+                    ForeignCollectionName = "RaceAbilities",
+                    AssociatedProperties = RaceAbilitiesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RacialPowers",
+                    Type = "collection",
                     Title = "Racial Powers",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ConditionalScripts")
-                {
-                    PropertyMetadatas = ConditionalScriptMetadata.Metadata,
-                    ForeignCollectionName = "ConditionalScripts",
-                    EntityNoun = "Conditional Script",
+                    Description = "Collection of racial-power configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of conditional script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Racial Power",
+                    ForeignCollectionName = "RacialPowers",
+                    AssociatedProperties = RacialPowersMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ConditionalScripts",
+                    Type = "collection",
                     Title = "Conditional Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("CharacterClassAbilities")
-                {
-                    PropertyMetadatas = CharacterClassAbilityMetadata.Metadata,
-                    ForeignCollectionName = "CharacterClassAbilities",
-                    EntityNoun = "Character Class Ability",
+                    Description = "Collection of conditional script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of character-class ability configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Conditional Script",
+                    ForeignCollectionName = "ConditionalScripts",
+                    AssociatedProperties = ConditionalScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "CharacterClassAbilities",
+                    Type = "collection",
                     Title = "Character Class Abilities",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("CharacterClassAndRaceInnateTotals")
-                {
-                    PropertyMetadatas = InnateTotalsMetadata.Metadata,
-                    ForeignCollectionName = "CharacterClassAndRaceInnateTotals",
-                    EntityNoun = "Character Class And Race Innate Total",
+                    Description = "Collection of character-class ability configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of innate-total configurations for character classes and races.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Character Class Ability",
+                    ForeignCollectionName = "CharacterClassAbilities",
+                    AssociatedProperties = CharacterClassAbilitiesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "CharacterClassAndRaceInnateTotals",
+                    Type = "collection",
                     Title = "Character Class And Race Innate Totals",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Activations")
-                {
-                    PropertyMetadatas = ActivationMetadata.Metadata,
-                    ForeignCollectionName = "Activations",
-                    EntityNoun = "Activation",
+                    Description = "Collection of innate-total configurations for character classes and races.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of activation configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Character Class And Race Innate Total",
+                    ForeignCollectionName = "CharacterClassAndRaceInnateTotals",
+                    AssociatedProperties = CharacterClassAndRaceInnateTotalsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Activations",
+                    Type = "collection",
                     Title = "Activations",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ItemFilters")
-                {
-                    PropertyMetadatas = ItemFilterMetadata.Metadata,
-                    ForeignCollectionName = "ItemFilters",
-                    EntityNoun = "Item Filter",
+                    Description = "Collection of activation configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of item filter configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Activation",
+                    ForeignCollectionName = "Activations",
+                    AssociatedProperties = ActivationsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ItemFilters",
+                    Type = "collection",
                     Title = "Item Filters",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ProductOfSumsBoolFunctions")
-                {
-                    PropertyMetadatas = ConditionalMetadata.Metadata,
-                    ForeignCollectionName = "ProductOfSumsBoolFunctions",
-                    EntityNoun = "Conditional",
+                    Description = "Collection of item filter configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of conditional (product-of-sums) boolean function configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Item Filter",
+                    ForeignCollectionName = "ItemFilters",
+                    AssociatedProperties = ItemFiltersMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ProductOfSumsBoolFunctions",
+                    Type = "collection",
                     Title = "Product Of Sums Bool Functions",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("RechargeItemScripts")
-                {
-                    PropertyMetadatas = RechargeItemScriptMetadata.Metadata,
-                    ForeignCollectionName = "RechargeItemScripts",
-                    EntityNoun = "Recharge Item Script",
+                    Description = "Collection of conditional (product-of-sums) boolean function configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of recharge-item script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Conditional",
+                    ForeignCollectionName = "ProductOfSumsBoolFunctions",
+                    AssociatedProperties = ProductOfSumsBoolFunctionsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RechargeItemScripts",
+                    Type = "collection",
                     Title = "Recharge Item Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("Talents")
-                {
-                    PropertyMetadatas = TalentMetadata.Metadata,
-                    ForeignCollectionName = "Talents",
-                    EntityNoun = "Talent",
+                    Description = "Collection of recharge-item script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of talent configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Recharge Item Script",
+                    ForeignCollectionName = "RechargeItemScripts",
+                    AssociatedProperties = RechargeItemScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "Talents",
+                    Type = "collection",
                     Title = "Talents",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("TeleportSelfScripts")
-                {
-                    PropertyMetadatas = TeleportSelfScriptMetadata.Metadata,
-                    ForeignCollectionName = "TeleportSelfScripts",
-                    EntityNoun = "Teleport Self Script",
+                    Description = "Collection of talent configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of teleport-self script configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Talent",
+                    ForeignCollectionName = "Talents",
+                    AssociatedProperties = TalentsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "TeleportSelfScripts",
+                    Type = "collection",
                     Title = "Teleport Self Scripts",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("MappedItemEnhancements")
-                {
-                    PropertyMetadatas = MappedItemEnhancementMetadata.Metadata,
-                    ForeignCollectionName = "MappedItemEnhancements",
-                    EntityNoun = "Mapped Item Enhancement",
+                    Description = "Collection of teleport-self script configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of mapped-item enhancement configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Teleport Self Script",
+                    ForeignCollectionName = "TeleportSelfScripts",
+                    AssociatedProperties = TeleportSelfScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MappedItemEnhancements",
+                    Type = "collection",
                     Title = "Mapped Item Enhancements",
-                    CategoryTitle = "",
-                },
-                new CollectionPropertyMetadata("ChestTraps")
-                {
-                    PropertyMetadatas = ChestTrapMetadata.Metadata,
-                    ForeignCollectionName = "ChestTraps",
-                    EntityNoun = "Chest Trap",
+                    Description = "Collection of mapped-item enhancement configurations.",
                     EntityKeyPropertyName = "GetKey",
                     EntityNamePropertyName = "GetKey",
-                    Description = "Collection of chest-trap configurations.",
-                    LabelIfNullable = "Default",
+                    EntityNounTitle = "Mapped Item Enhancement",
+                    ForeignCollectionName = "MappedItemEnhancements",
+                    AssociatedProperties = MappedItemEnhancementsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ChestTraps",
+                    Type = "collection",
                     Title = "Chest Traps",
-                    CategoryTitle = "",
+                    Description = "Collection of chest-trap configurations.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Chest Trap",
+                    ForeignCollectionName = "ChestTraps",
+                    AssociatedProperties = ChestTrapsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "GameTickEventBindingKeys",
+                    Type = "array",
+                    Title = "Game Tick Event Binding Keys",
+                    LabelIfNullable = "",
+                    Description = "Binding keys for events that occur on each game tick.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MaxMonsterCount",
+                    Type = "integer",
+                    Title = "Max Monster Count",
+                    Description = "Maximum number of monsters allowed.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "CompactMonsterCutIn",
+                    Type = "integer",
+                    Title = "Compact Monster Cut In",
+                    Description = "Number of monsters at which compacting begins.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "CompactMonsterCutOutTarget",
+                    Type = "integer",
+                    Title = "Compact Monster Cut Out Target",
+                    Description = "Target number of monsters to reduce to when compacting.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MaxMessageLogLength",
+                    Type = "integer",
+                    Title = "Max Message Log Length",
+                    LabelIfNullable = "",
+                    Description = "Number of log items that the message history may store. Null indicates no limit.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "FollowDistance",
+                    Type = "integer",
+                    Title = "Follow Distance",
+                    Description = "Distance at which followers remain from the player.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DecayRate",
+                    Type = "integer",
+                    Title = "Decay Rate",
+                    Description = "Rate at which certain game elements decay.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "PatronRestingFavour",
+                    Type = "integer",
+                    Title = "Patron Resting Favour",
+                    Description = "Favour amount awarded when resting with a patron.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "DungeonViewBindingKey",
+                    Type = "string",
+                    Title = "Dungeon View Binding Key",
+                    LabelIfNullable = "",
+                    Description = "Binding key for the dungeon view.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "StartupTownName",
+                    Type = "string",
+                    Title = "Startup Town Name",
+                    LabelIfNullable = "",
+                    Description = "Name of the town where the player will start, or null to choose a random startup town from available towns.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "GoldFactoriesBindingKeys",
+                    Type = "array",
+                    Title = "Gold Factories Binding Keys",
+                    LabelIfNullable = "",
+                    Description = "Binding keys for gold factories.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "GoldItemIsGreatProbabilityExpression",
+                    Type = "string",
+                    Title = "Gold Item Is Great Probability Expression",
+                    Description = "Probability expression that determines whether a gold-containing item is considered 'great'.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ShopkeeperAcceptedComments",
+                    Type = "array",
+                    Title = "Shopkeeper Accepted Comments",
+                    LabelIfNullable = "",
+                    Description = "Accepted shopkeeper comment strings.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "IllegibleFlavorSyllables",
+                    Type = "array",
+                    Title = "Illegible Flavor Syllables",
+                    LabelIfNullable = "",
+                    Description = "Syllables used to represent illegible flavors.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "FindQuests",
+                    Type = "array",
+                    Title = "Find Quests",
+                    LabelIfNullable = "",
+                    Description = "Find-quest strings.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ElvishTexts",
+                    Type = "array",
+                    Title = "Elvish Texts",
+                    LabelIfNullable = "",
+                    Description = "Elvish text strings.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "FunnyDescriptions",
+                    Type = "array",
+                    Title = "Funny Descriptions",
+                    LabelIfNullable = "",
+                    Description = "Funny description strings.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "FunnyComments",
+                    Type = "array",
+                    Title = "Funny Comments",
+                    LabelIfNullable = "",
+                    Description = "Funny comment strings.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "HorrificDescriptions",
+                    Type = "array",
+                    Title = "Horrific Descriptions",
+                    LabelIfNullable = "",
+                    Description = "Horrific description strings.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "string",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "RequiredExperiencePerLevel",
+                    Type = "array",
+                    Title = "Required Experience Per Level",
+                    Description = "Array of required experience values for each level.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "ExtractEnergy",
+                    Type = "array",
+                    Title = "Extract Energy",
+                    Description = "Energy extracted per speed class.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "BlowsTable",
+                    Type = "2d-array",
+                    Title = "Blows Table",
+                    Description = "Table describing number of blows by attack/speed group.",
+                    AssociatedProperties = new PropertyMetadata[]
+                    {
+                        new PropertyMetadata()
+                        {
+                            PropertyName = "",
+                            Type = "integer",
+                        },
+                    },
                 },
             };
         }

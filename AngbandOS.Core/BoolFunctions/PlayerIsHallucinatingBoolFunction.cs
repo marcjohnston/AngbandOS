@@ -14,6 +14,6 @@ namespace AngbandOS.Core.Functions;
 internal class PlayerIsHallucinatingBoolFunction : BoolFunction
 {
     private PlayerIsHallucinatingBoolFunction(Game game) : base(game) { } // This object is a singleton.
-    public override bool BoolValue => Game.HallucinationsTimer.Value != 0;
-    public override string[]? DependencyNames => new string[] { nameof(HallucinatingTimer) };
+    public override bool GetBoolValue => Game.HallucinationsTimer.Value != 0;
+    protected override string[]? DependencyNames => new string[] { nameof(HallucinatingTimer) };
 }

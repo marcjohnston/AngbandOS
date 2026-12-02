@@ -11,14 +11,14 @@ internal sealed class TextWidget : Widget, IGetKey, IToJson, ISaveGameState
     public TextWidget(Game game, TextWidgetGameConfiguration gameConfiguration) : base(game)
     {
         Key = gameConfiguration.GetKey;
-        NullableStringsValueName = gameConfiguration.NullableStringsValueName;
+        TextValueBindingKey = gameConfiguration.NullableStringsValueName;
         Color = gameConfiguration.Color;
         X = gameConfiguration.X;
         Y = gameConfiguration.Y;
         Width = gameConfiguration.Width;
         Height = gameConfiguration.Height;
-        JustificationName = gameConfiguration.JustificationName;
-        AlignmentName = gameConfiguration.AlignmentName;
+        JustificationEnumValue = gameConfiguration.JustificationEnumValue;
+        AlignmentEnumValue = gameConfiguration.AlignmentEnumValue;
         ChangeTrackerNames = gameConfiguration.ChangeTrackerNames;
     }
 
@@ -36,9 +36,9 @@ internal sealed class TextWidget : Widget, IGetKey, IToJson, ISaveGameState
     public void Bind()
     {
         ChangeTrackers = Game.SingletonRepository.GetNullable<IChangeTracker>(ChangeTrackerNames);
-        Justification = Game.SingletonRepository.Get<Justification>(JustificationName);
-        Alignment = Game.SingletonRepository.Get<Alignment>(AlignmentName);
-        NullableStringsValue = Game.SingletonRepository.Get<ITextValue>(NullableStringsValueName);
+        Justification = Game.SingletonRepository.GetFromEnum<Justification, JustificationsEnum>(JustificationEnumValue);
+        Alignment = Game.SingletonRepository.GetFromEnum<Alignment, AlignmentsEnum>(AlignmentEnumValue);
+        TextValue = Game.SingletonRepository.Get<ITextValue>(TextValueBindingKey);
     }
     public void RestoreGame(RestoreGameState restoreGameState) { }
     public void InitializationComplete() { }
@@ -75,7 +75,7 @@ internal sealed class TextWidget : Widget, IGetKey, IToJson, ISaveGameState
     private Justification Justification { get; set; }
 
     /// <summary>
-    /// Returns the <see cref="Alignment"/> object to be used to align the text in the <see cref="Height"/> specified.  This property is bound using the <see cref="AlignmentName"/>
+    /// Returns the <see cref="Alignment"/> object to be used to align the text in the <see cref="Height"/> specified.  This property is bound using the <see cref="AlignmentEnumValue"/>
     /// property during the bind phase.
     /// </summary>
     private Alignment Alignment { get; set; }
@@ -84,18 +84,13 @@ internal sealed class TextWidget : Widget, IGetKey, IToJson, ISaveGameState
     /// Returns the name of the <see cref="Alignment"/> object to be used to align the text in the <see cref="Height"/> specified.  This property is used to bind the <see cref="Alignment"/>
     /// property during the bind phase.
     /// </summary>
-    public string AlignmentName { get; }
+    public AlignmentsEnum AlignmentEnumValue { get; }
 
     /// <summary>
     /// Returns the name of the <see cref="Justification"/> object to be used to justify the text within the <see cref="Width"/> of the <see cref="LabelWidget" />.  This property
     /// is used to bind the <see cref="Justification"/> property.  Defaults to <see cref="LeftJustification"/>.
     /// </summary>
-    public string JustificationName { get; } = nameof(LeftJustification);
-
-    ///// <summary>
-    ///// Returns the text to be rendered for the widget.
-    ///// </summary>
-    //public string[] Text => NullableText ?? NullText;
+    public JustificationsEnum JustificationEnumValue { get; }
 
     /// <summary>
     /// Paint the widget on the screen.  No checks or resets of the validation status are or should be performed during this method.
@@ -103,7 +98,7 @@ internal sealed class TextWidget : Widget, IGetKey, IToJson, ISaveGameState
     protected override void Paint()
     {
         // Align the text vertically.
-        string[] text = NullableStringsValue.NullableStringsValue ?? DefaultText;
+        string[] text = TextValue.GetTextValue ?? DefaultText;
         string[] alignedText = Alignment.Align(text, Height);
 
         // Ensure we do not exceed the maximum height.
@@ -127,24 +122,21 @@ internal sealed class TextWidget : Widget, IGetKey, IToJson, ISaveGameState
     /// <summary>
     /// Returns the binding key for an <see cref="ITextValue"> function used to generate the value to render.
     /// </summary>
-    public string NullableStringsValueName { get; }
+    private string TextValueBindingKey { get; }
 
-    public ITextValue NullableStringsValue { get; private set; }
-    /// <summary>
-    /// Returns the text to be rendered for the widget.
-    /// </summary>
-    public string[]? NullableText { get; }
+    public ITextValue TextValue { get; private set; }
+
     public string ToJson()
     {
         TextWidgetGameConfiguration nullableStringsTextAreaWidgetGameConfiguration = new TextWidgetGameConfiguration()
         {
             Key = Key,
-            NullableStringsValueName = NullableStringsValueName,
+            NullableStringsValueName = TextValueBindingKey,
             Color = Color,
             X = X,
             Y = Y,
-            JustificationName = JustificationName,
-            AlignmentName = AlignmentName,
+            JustificationEnumValue = JustificationEnumValue,
+            AlignmentEnumValue = AlignmentEnumValue,
             ChangeTrackerNames = ChangeTrackerNames,
         };
         return JsonSerializer.Serialize(nullableStringsTextAreaWidgetGameConfiguration, Game.GetJsonSerializerOptions());

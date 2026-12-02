@@ -3,6 +3,6 @@ public class TrackedMonsterHealthIsInvisibleConditional : ConditionalGameConfigu
 {
     public override (string, bool, int)[] EnabledNames => new (string, bool, int)[]
     {
-        (nameof(FunctionsEnum.TrackedMonsterIsInvisibleBoolFunction), true, 0)
+        (nameof(BoolValuesEnum.TrackedMonsterIsInvisibleBoolFunction), true, 0)
     };
 }

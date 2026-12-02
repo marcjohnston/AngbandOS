@@ -39,7 +39,7 @@ internal class TrapDoorScript : Script, IScript, ICastSpellScript
             string name = "a trap door";
             Game.TakeHit(damage, name);
             // Even if we survived, we need a new level
-            if (Game.Health.IntValue >= 0)
+            if (Game.Health.Value >= 0)
             {
                 Game.MsgPrint(string.Empty);
                 Game.HandleStuff();
@@ -50,11 +50,11 @@ internal class TrapDoorScript : Script, IScript, ICastSpellScript
             // shallower level because they go up instead of down
             if (Game.CurDungeon.Tower)
             {
-                Game.CurrentDepth--;
+                Game.CurrentDepth.AddValue(-1);
             }
             else
             {
-                Game.CurrentDepth++;
+                Game.CurrentDepth.AddValue(1);
             }
         }
     }

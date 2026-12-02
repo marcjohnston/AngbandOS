@@ -7,11 +7,10 @@ namespace AngbandOS.Core.Interface.Configuration;
 /// </summary>
 public class ItemEnhancementWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("(string? ItemEnhancementName, int Weight)[]",
         Title = "Name and Weight Bindings",
-        Summary = "The names of item enhancements and their corresponding weights used for weighted random selection.",
-        DataType = "(string?, int)[]")]
+        Description = "The names of item enhancements and their corresponding weights used for weighted random selection.")]
     [ConfigurationTupleItem("ItemEnhancementName", Title = "Item Enhancement Name")]
     [ConfigurationTupleItem("Weight", Title = "Weight")]
-    public virtual (string?, int)[] NameAndWeightBindings { get; set; }
+    public virtual (string? ItemEnhancementName, int Weight)[] NameAndWeightBindings { get; set; }
 }

@@ -28,10 +28,10 @@ internal class SlowMartialArtsEffect : MartialArtsEffect
         int totalDamage = Game.DiceRoll(martialArtsAttack.Dd, martialArtsAttack.Ds);
 
         // It might be a critical hit
-        totalDamage = Game.PlayerCriticalMelee(Game.ExperienceLevel.IntValue * Game.DieRoll(10), martialArtsAttack.MinLevel, totalDamage);
+        totalDamage = Game.PlayerCriticalMelee(Game.ExperienceLevel.Value * Game.DieRoll(10), martialArtsAttack.MinLevel, totalDamage);
         if (totalDamage + Game.Bonuses.DamageBonus < monster.Health)
         {
-            if (!race.Unique && Game.DieRoll(Game.ExperienceLevel.IntValue) > race.Level && monster.Speed > 60)
+            if (!race.Unique && Game.DieRoll(Game.ExperienceLevel.Value) > race.Level && monster.Speed > 60)
             {
                 Game.MsgPrint($"{monsterName} starts limping slower.");
                 monster.Speed -= 10;

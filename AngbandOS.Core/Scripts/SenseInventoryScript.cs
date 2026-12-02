@@ -26,12 +26,12 @@ internal class SenseInventoryScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        int playerLevel = Game.ExperienceLevel.IntValue;
+        int playerLevel = Game.ExperienceLevel.Value;
         if (Game.ConfusionTimer.Value != 0)
         {
             return;
         }
-        if (!Game.CharacterClass.SenseInventoryTest(Game.ExperienceLevel.IntValue))
+        if (!Game.CharacterClass.SenseInventoryTest(Game.ExperienceLevel.Value))
         {
             return;
         }

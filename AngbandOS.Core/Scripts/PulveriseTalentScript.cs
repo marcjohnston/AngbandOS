@@ -16,6 +16,6 @@ internal class PulveriseTalentScript : UniversalScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(SoundProjectile));
-        projectile.TargetedFire(dir, Game.DiceRoll(8 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8), Game.ExperienceLevel.IntValue > 20 ? ((Game.ExperienceLevel.IntValue - 20) / 8) + 1 : 0, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(dir, Game.DiceRoll(8 + ((Game.ExperienceLevel.Value - 5) / 4), 8), Game.ExperienceLevel.Value > 20 ? ((Game.ExperienceLevel.Value - 20) / 8) + 1 : 0, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
     }
 }

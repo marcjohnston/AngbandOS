@@ -1,4 +1,3 @@
-@if (activePropertyMetadataAndConfiguration !== undefined) {              
-  <input type="text" [(ngModel)]="activePropertyMetadataAndConfiguration.configuration[activePropertyMetadataAndConfiguration.propertyMetadata.propertyName]" />
-}
-
+<ng-container *ngIf="propertyMetadataAndConfiguration !== undefined">
+  <input type="text" [(ngModel)]="propertyMetadataAndConfiguration.configuration[propertyMetadataAndConfiguration.propertyMetadata.propertyName]" />
+</ng-container>

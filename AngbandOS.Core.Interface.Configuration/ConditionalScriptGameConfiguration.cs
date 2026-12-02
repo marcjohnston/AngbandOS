@@ -10,21 +10,18 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class ConditionalScriptGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Conditional Key",
-        Summary = "The key identifying the conditional evaluated by the script.",
-        DataType = "string")]
+        Description = "The key identifying the conditional evaluated by the script.")]
     public virtual string ConditionalKey { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string[]?",
         Title = "True Script Binding Keys",
-        Summary = "The binding keys of the scripts executed when the conditional evaluates to true.",
-        DataType = "string[]?")]
+        Description = "The binding keys of the scripts executed when the conditional evaluates to true.")]
     public virtual string[]? TrueScriptBindingKeys { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string[]?",
         Title = "False Script Binding Keys",
-        Summary = "The binding keys of the scripts executed when the conditional evaluates to false.",
-        DataType = "string[]?")]
+        Description = "The binding keys of the scripts executed when the conditional evaluates to false.")]
     public virtual string[]? FalseScriptBindingKeys { get; set; } = null;
 }

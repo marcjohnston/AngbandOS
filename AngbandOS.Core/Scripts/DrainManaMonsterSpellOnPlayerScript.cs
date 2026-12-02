@@ -16,19 +16,19 @@ internal class DrainManaMonsterSpellOnPlayerScript : Script, IScriptMonster
         int monsterLevel = monster.Race.Level >= 1 ? monster.Race.Level : 1;
         bool seenByPlayer = !playerIsBlind && monster.IsVisible;
 
-        if (Game.Mana.IntValue != 0)
+        if (Game.Mana.Value != 0)
         {
             Game.MsgPrint($"{monsterName} draws psychic energy from you!");
             int r1 = (base.Game.DieRoll(monsterLevel) / 2) + 1;
-            if (r1 >= Game.Mana.IntValue)
+            if (r1 >= Game.Mana.Value)
             {
-                r1 = Game.Mana.IntValue;
-                Game.Mana.IntValue = 0;
+                r1 = Game.Mana.Value;
+                Game.Mana.SetValue(0);
                 Game.FractionalMana = 0;
             }
             else
             {
-                Game.Mana.IntValue -= r1;
+                Game.Mana.AddValue(-r1);
             }
             if (monster.Health < monster.MaxHealth)
             {

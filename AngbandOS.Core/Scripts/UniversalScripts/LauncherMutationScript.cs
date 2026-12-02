@@ -5,6 +5,6 @@ internal class LauncherMutationScript : ActiveMutationScript
     public override string Name => "throw object";
     public override void ExecuteScript()
     {
-        Game.DoCmdThrow(2 + (Game.ExperienceLevel.IntValue / 16));
+        Game.DoCmdThrow(2 + (Game.ExperienceLevel.Value / 16));
     }
 }

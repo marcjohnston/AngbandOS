@@ -12,39 +12,33 @@ public class CharacterClassSpellGameConfiguration : CompositeSingletonGameConfig
 {
     public sealed override string?[] CompositeKeys => new string?[] { CharacterClassName, SpellName }; // CONFIRMED
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Spell Name",
-        Summary = "The name of the spell associated with the character class.",
-        DataType = "string")]
+        Description = "The name of the spell associated with the character class.")]
     public virtual string SpellName { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Character Class Name",
-        Summary = "The name of the character class associated with the spell.",
-        DataType = "string")]
+        Description = "The name of the character class associated with the spell.")]
     public virtual string CharacterClassName { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "Level",
-        Summary = "The character class level at which the spell becomes available.",
-        DataType = "int")]
+        Description = "The character class level at which the spell becomes available.")]
     public virtual int Level { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "Mana Cost",
-        Summary = "The amount of mana required to cast the spell.",
-        DataType = "int")]
+        Description = "The amount of mana required to cast the spell.")]
     public virtual int ManaCost { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "Base Failure",
-        Summary = "The base chance that casting the spell will fail.",
-        DataType = "int")]
+        Description = "The base chance that casting the spell will fail.")]
     public virtual int BaseFailure { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "First Cast Experience",
-        Summary = "The experience gained the first time the spell is cast.",
-        DataType = "int")]
+        Description = "The experience gained the first time the spell is cast.")]
     public virtual int FirstCastExperience { get; set; }
 }

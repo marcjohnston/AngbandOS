@@ -5,26 +5,23 @@ namespace AngbandOS.Core.Interface.Configuration;
 public class ProjectileScriptWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration
 {
     [ConfigurationTupleItem(
-        "Item1",
-        Title = "Item 1")]
+        "Name",
+        Title = "Name")]
     [ConfigurationTupleItem(
-        "Item2",
-        Title = "Item 2")]
-    [ConfigurationMetadata(
+        "Weight",
+        Title = "Weight")]
+    [ConfigurationProperty("(string Name, int Weight)[]",
         Title = "Name and Weight Bindings",
-        Summary = "Specifies the projectile script names and their associated weights used for weighted random selection.",
-        DataType = "(string, int)[]")]
-    public virtual (string, int)[] NameAndWeightBindings { get; set; }
+        Description = "Specifies the projectile script names and their associated weights used for weighted random selection.")]
+    public virtual (string Name, int Weight)[] NameAndWeightBindings { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Learned Details",
-        Summary = "Specifies the details revealed when the projectile script is learned.",
-        DataType = "string")]
+        Description = "Specifies the details revealed when the projectile script is learned.")]
     public virtual string LearnedDetails { get; set; } = "";
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("LearnedDetailsWeightedRandomEnum",
         Title = "Learned Details Mode",
-        Summary = "Specifies how the learned details are determined.",
-        DataType = "LearnedDetailsWeightedRandomEnum")]
+        Description = "Specifies how the learned details are determined.")]
     public virtual LearnedDetailsWeightedRandomEnum LearnedDetailsMode { get; set; } = LearnedDetailsWeightedRandomEnum.Default;
 }

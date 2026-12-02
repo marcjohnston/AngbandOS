@@ -6,7 +6,7 @@ internal class ShriekMutationScript : ActiveMutationScript
     public override void ExecuteScript()
     {
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(SoundProjectile));
-        projectile.TargetedFire(0, 4 * Game.ExperienceLevel.IntValue, 8, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(0, 4 * Game.ExperienceLevel.Value, 8, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         Game.AggravateMonsters();
     }
 }

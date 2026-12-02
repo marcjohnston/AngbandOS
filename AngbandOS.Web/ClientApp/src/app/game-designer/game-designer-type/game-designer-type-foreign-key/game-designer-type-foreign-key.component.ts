@@ -1,10 +1,13 @@
 import { Component, ElementRef, Input, OnInit, ViewChild } from '@angular/core';
 import { PropertyMetadataAndConfiguration } from '../../property-metadata-and-configuration';
 import { SelectOption } from '../../select-option';
-import { NgFor } from '@angular/common';
+import { NgFor, NgIf } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { MatIconModule } from '@angular/material/icon';
 import { MatSnackBar } from '@angular/material/snack-bar';
+import { getEntityName as importedGetEntityName } from '../../game-designer-library.module';
+import { PropertyMetadata } from '../../property-metadata';
+import { JsonPipe } from '@angular/common';
 
 @Component({
   selector: 'app-game-designer-type-foreign-key',
@@ -13,55 +16,78 @@ import { MatSnackBar } from '@angular/material/snack-bar';
   standalone: true,
   imports: [
     NgFor,
+    NgIf,
+    JsonPipe,
     FormsModule,
     MatIconModule
   ]
 })
 export class GameDesignerTypeForeignKeyComponent implements OnInit {
-  @Input() activePropertyMetadataAndConfiguration: PropertyMetadataAndConfiguration | undefined = undefined; // Undefined until Angular loads the parameters.
-  @Input() collectionMap: Map<string, SelectOption[]> | undefined = undefined; // Undefined until Angular loads the parameters.
+  @Input({ required: true }) public propertyMetadataAndConfiguration!: PropertyMetadataAndConfiguration;
+  @Input({ required: true }) public gameConfiguration!: Record<string, unknown>;
+  @Input({ required: true }) public gamePropertyMetadata!: PropertyMetadata[];
   @ViewChild('select') select!: ElementRef;
-  public unmodifiedValue: string | null | undefined = undefined;
-  public errorMessage: string = "";
+  public showDebug: boolean = false;
 
-  constructor(
-    private _snackBar: MatSnackBar
-  ) { }
+  public selectOptions: SelectOption[] = [];
+  public unmodifiedValue: string | null | undefined = undefined;
 
   ngOnInit(): void {
     this.unmodifiedValue = this.getValue();
 
-    const foreignCollectionName =
-      this.activePropertyMetadataAndConfiguration?.propertyMetadata.foreignCollectionName;
+    const foreignCollectionName = this.propertyMetadataAndConfiguration.propertyMetadata.foreignCollectionName;
 
-    if (foreignCollectionName === null || foreignCollectionName === undefined) {
-      this._snackBar.open(
-        'The foreign-key metadata does not specify a foreign collection name.',
-        '',
-        { duration: 5000 }
-      );
-      return;
+    // The foreign collection name must be present.
+    if (foreignCollectionName === null) {
+      throw new Error('The foreign-key metadata does not specify a foreign collection name.');
     }
 
-    if (this.collectionMap === undefined || !this.collectionMap.has(foreignCollectionName)) {
-      this._snackBar.open(
-        `The foreign collection '${foreignCollectionName}' could not be found on the '${this.activePropertyMetadataAndConfiguration?.propertyMetadata.propertyName}' property.`,
-        '',
-        { duration: 5000 }
-      );
-      return;
+    // Track for an error where no collections exist.
+    let collectionFound = false;
+
+    // A foreign collection can be represented by multiple metadata entries.
+    for (const foreignCollectionPropertyMetadata of this.gamePropertyMetadata.values()) {
+      // Check to see if the foreign collection name matches.
+      if (foreignCollectionPropertyMetadata.foreignCollectionName !== foreignCollectionName) {
+        continue;
+      }
+
+      // It does.  Validate the collection.
+      const foreignCollection: unknown = this.gameConfiguration[foreignCollectionPropertyMetadata.propertyName];
+      if (!Array.isArray(foreignCollection)) {
+        continue;
+      }
+
+      // Prevent the no collection found error from being thrown.
+      collectionFound = true;
+
+      // Generate the select options for the foreign collection.
+      for (const foreignEntity of foreignCollection) {
+        // Get the key value for the entity.
+        const keyValue = foreignEntity[foreignCollectionPropertyMetadata.entityKeyPropertyName!];
+
+        // Now generate the entity name for the tree node title.
+        const entityName = importedGetEntityName(foreignCollectionPropertyMetadata, foreignEntity);
+
+        const selectOption = new SelectOption(entityName, keyValue)
+        this.selectOptions.push(selectOption);
+      }
+    }
+
+    if (!collectionFound) {
+      throw new Error(`No collections found for '${foreignCollectionName}'.`);
     }
   }
 
   public undo() {
-    this.activePropertyMetadataAndConfiguration!.configuration[this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyName] = this.unmodifiedValue;
+    this.propertyMetadataAndConfiguration!.configuration[this.propertyMetadataAndConfiguration!.propertyMetadata.propertyName] = this.unmodifiedValue;
   }
 
   public getValue(): string | null {
-    return this.activePropertyMetadataAndConfiguration!.configuration[this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyName] ?? "";
+    return this.propertyMetadataAndConfiguration!.configuration[this.propertyMetadataAndConfiguration!.propertyMetadata.propertyName] ?? "";
   }
 
   public setValue() {
-    this.activePropertyMetadataAndConfiguration!.configuration[this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyName] = this.select.nativeElement.value == "" ? null : this.select.nativeElement.value;
+    this.propertyMetadataAndConfiguration!.configuration[this.propertyMetadataAndConfiguration!.propertyMetadata.propertyName] = this.select.nativeElement.value == "" ? null : this.select.nativeElement.value;
   }
 }

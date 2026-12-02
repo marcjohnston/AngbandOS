@@ -10,396 +10,525 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class MonsterRaceGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Can Teleport Self",
-        Summary = "Determines whether the monster can teleport itself.",
-        DataType = "bool")]
+        Description = "Determines whether the monster can teleport itself.")]
     public virtual bool CanTeleportSelf { get; set; } = false;
 
-    [ConfigurationMetadata(
-        Title = "Spell Names",
-        Summary = "Specifies the monster spell binding keys available to the monster race.",
-        DataType = "string[]?")]
-    [ConfigurationForeignKey("MonsterSpells", Inline = false)]
+    [ConfigurationProperty("string[]?",
+        Title = "Spells",
+        Description = "Specifies the spells that are available to monsters of this race.")]
+    [ConfigurationForeignKey("MonsterSpells")]
     public virtual string[]? MonsterSpellBindingKeys { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string?",
         Title = "Multiline Name",
-        Summary = "Specifies the multiline name displayed to the player. When null, the friendly name is used.",
-        DataType = "string?")]
+        Description = "Specifies the multiline name displayed to the player. When null, the friendly name is used.")]
     public virtual string? MultilineName { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Symbol Name",
-        Summary = "Specifies the binding key for the symbol used to render the monster.",
-        DataType = "string")]
-    [ConfigurationForeignKey("Symbols", Inline = false)]
+        Description = "Specifies the binding key for the symbol used to render the monster.")]
+    [ConfigurationForeignKey("Symbols")]
     public virtual string SymbolName { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("ColorEnum",
         Title = "Color",
-        Summary = "Specifies the color used to display the monster.",
-        DataType = "ColorEnum")]
+        Description = "Specifies the color used to display the monster.")]
     public virtual ColorEnum Color { get; set; } = ColorEnum.White;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Animal",
-        Summary = "Determines whether the monster is an animal.",
-        DataType = "bool")]
+        Description = "Determines whether the monster is an animal.")]
     public virtual bool Animal { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Armor Class",
-        Summary = "Specifies the monster's armor class.",
-        DataType = "int")]
+        Description = "Specifies the monster's armor class.")]
     public virtual int ArmorClass { get; set; }
 
     [ConfigurationTupleItem(
         "MethodName",
         Title = "Method Name",
-        ForeignCollectionName = "Attacks", 
-        Inline = false)]
+        ForeignCollectionName = "Attacks")]
     [ConfigurationTupleItem(
         "EffectName",
-        Title = "Effect Name",
-        ForeignCollectionName = "AttackEffects",
-        Inline = false)]
+        Title = "Effect Name")]
     [ConfigurationTupleItem("Dice", Title = "Dice")]
     [ConfigurationTupleItem("Sides", Title = "Sides")]
-    [ConfigurationMetadata(
+    [ConfigurationProperty("(string MethodName, string? EffectName, int Dice, int Sides)[]?",
         Title = "Attack Definitions",
-        Summary = "Specifies the attack definitions for the monster. When null, the monster cannot attack.",
-        DataType = "(string MethodName, string? EffectName, int Dice, int Sides)[]?")]
+        Description = "Specifies the attack definitions for the monster. When null, the monster cannot attack.")]
     public virtual (string MethodName, string? EffectName, int Dice, int Sides)[]? AttackDefinitions { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Attribute Any",
-        Summary = "Determines whether the monster can use any color when its color changes.",
-        DataType = "bool")]
+        Description = "Determines whether the monster can use any color when its color changes.")]
     public virtual bool AttrAny { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Attribute Clear",
-        Summary = "Determines whether the monster is transparent.",
-        DataType = "bool")]
+        Description = "Determines whether the monster is transparent.")]
     public virtual bool AttrClear { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Attribute Multi",
-        Summary = "Determines whether the monster changes color.",
-        DataType = "bool")]
+        Description = "Determines whether the monster changes color.")]
     public virtual bool AttrMulti { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Bash Door",
-        Summary = "Determines whether the monster can break open doors.",
-        DataType = "bool")]
+        Description = "Determines whether the monster can break open doors.")]
     public virtual bool BashDoor { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Character Clear",
-        Summary = "Determines whether the monster is never seen, even with see invisible.",
-        DataType = "bool")]
+        Description = "Determines whether the monster is never seen, even with see invisible.")]
     public virtual bool CharClear { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Character Multi",
-        Summary = "Determines whether the monster changes shape randomly.",
-        DataType = "bool")]
+        Description = "Determines whether the monster changes shape randomly.")]
     public virtual bool CharMulti { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Cold Blood",
-        Summary = "Determines whether the monster is cold-blooded.",
-        DataType = "bool")]
+        Description = "Determines whether the monster is cold-blooded.")]
     public virtual bool ColdBlood { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Cthuloid",
-        Summary = "Determines whether the monster is cthuloid.",
-        DataType = "bool")]
+        Description = "Determines whether the monster is cthuloid.")]
     public virtual bool Cthuloid { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Demon",
-        Summary = "Determines whether the monster is a demon.",
-        DataType = "bool")]
+        Description = "Determines whether the monster is a demon.")]
     public virtual bool Demon { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Description",
-        Summary = "Specifies the descriptive text for the monster.",
-        DataType = "string")]
+        Description = "Specifies the descriptive text for the monster.")]
     public virtual string Description { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Dragon",
-        Summary = "Determines whether the monster is a dragon.",
-        DataType = "bool")]
+        Description = "Determines whether the monster is a dragon.")]
     public virtual bool Dragon { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Drop 1D2",
-        Summary = "Determines whether the monster drops one to two items.",
-        DataType = "bool")]
+        Description = "Determines whether the monster drops one to two items.")]
     public virtual bool Drop_1D2 { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Drop 2D2",
-        Summary = "Determines whether the monster drops two to four items.",
-        DataType = "bool")]
+        Description = "Determines whether the monster drops two to four items.")]
     public virtual bool Drop_2D2 { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Drop 3D2",
-        Summary = "Determines whether the monster drops three to six items.",
-        DataType = "bool")]
+        Description = "Determines whether the monster drops three to six items.")]
     public virtual bool Drop_3D2 { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("bool",
         Title = "Drop 4D2",
-        Summary = "Determines whether the monster drops four to eight items.",
-        DataType = "bool")]
+        Description = "Determines whether the monster drops four to eight items.")]
     public virtual bool Drop_4D2 { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Drop 60", Summary = "Determines whether the monster drops an item 60 percent of the time.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Drop 60",
+        Description = "Determines whether the monster drops an item 60 percent of the time.")]
     public virtual bool Drop60 { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Drop 90", Summary = "Determines whether the monster drops an item 90 percent of the time.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Drop 90",
+        Description = "Determines whether the monster drops an item 90 percent of the time.")]
     public virtual bool Drop90 { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Drop Good", Summary = "Determines whether the monster drops good items.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Drop Good",
+        Description = "Determines whether the monster drops good items.")]
     public virtual bool DropGood { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Drop Great", Summary = "Determines whether the monster drops great items.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Drop Great",
+        Description = "Determines whether the monster drops great items.")]
     public virtual bool DropGreat { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Eldritch Horror", Summary = "Determines whether the monster is an eldritch horror.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Eldritch Horror",
+        Description = "Determines whether the monster is an eldritch horror.")]
     public virtual bool EldritchHorror { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Empty Mind", Summary = "Determines whether the monster has an empty mind.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Empty Mind",
+        Description = "Determines whether the monster has an empty mind.")]
     public virtual bool EmptyMind { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Escorted", Summary = "Determines whether the monster comes with minions of the same character.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Escorted",
+        Description = "Determines whether the monster comes with minions of the same character.")]
     public virtual bool Escorted { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Escorts Group", Summary = "Determines whether the monster's minions come in groups.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Escorts Group",
+        Description = "Determines whether the monster's minions come in groups.")]
     public virtual bool EscortsGroup { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Evil", Summary = "Determines whether the monster is evil.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Evil",
+        Description = "Determines whether the monster is evil.")]
     public virtual bool Evil { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Female", Summary = "Determines whether the monster uses feminine pronouns.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Female",
+        Description = "Determines whether the monster uses feminine pronouns.")]
     public virtual bool Female { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Fire Aura", Summary = "Determines whether the monster has an aura of fire.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Fire Aura",
+        Description = "Determines whether the monster has an aura of fire.")]
     public virtual bool FireAura { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Force Maximum Hit Points", Summary = "Determines whether the monster has maximum hit points.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Force Maximum Hit Points",
+        Description = "Determines whether the monster has maximum hit points.")]
     public virtual bool ForceMaxHp { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Force Sleep", Summary = "Determines whether the monster always starts asleep.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Force Sleep",
+        Description = "Determines whether the monster always starts asleep.")]
     public virtual bool ForceSleep { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Innate Frequency", Summary = "Specifies the one-in-X frequency with which the monster uses innate abilities.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Innate Frequency",
+        Description = "Specifies the one-in-X frequency with which the monster uses innate abilities.")]
     public virtual int FreqInate { get; set; }
 
-    [ConfigurationMetadata(Title = "Spell Frequency", Summary = "Specifies the one-in-X frequency with which the monster uses spells.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Spell Frequency",
+        Description = "Specifies the one-in-X frequency with which the monster uses spells.")]
     public virtual int FreqSpell { get; set; }
 
-    [ConfigurationMetadata(Title = "Friendly Name", Summary = "Specifies the name displayed to the player.", DataType = "string")]
+    [ConfigurationProperty("string",
+        Title = "Friendly Name",
+        Description = "Specifies the name displayed to the player.")]
     public virtual string FriendlyName { get; set; }
 
-    [ConfigurationMetadata(Title = "Friends", Summary = "Determines whether the monster comes with friends of the same race.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Friends",
+        Description = "Determines whether the monster comes with friends of the same race.")]
     public virtual bool Friends { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Giant", Summary = "Determines whether the monster is a giant.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Giant",
+        Description = "Determines whether the monster is a giant.")]
     public virtual bool Giant { get; set; } = false;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Gold Item Factory Binding Key",
-        Summary = "Specifies the binding key of the item factory used to create gold dropped by the monster.",
-        DataType = "string")]
-    [ConfigurationForeignKey("ItemFactories", Inline = false)]
+        Description = "Specifies the binding key of the item factory used to create gold dropped by the monster.")]
+    [ConfigurationForeignKey("ItemFactories")]
     public virtual string GoldItemFactoryBindingKey { get; set; }
 
-    [ConfigurationMetadata(Title = "Good", Summary = "Determines whether the monster is good.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Good",
+        Description = "Determines whether the monster is good.")]
     public virtual bool Good { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Great Old One", Summary = "Determines whether the monster is a Great Old One.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Great Old One",
+        Description = "Determines whether the monster is a Great Old One.")]
     public virtual bool GreatOldOne { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Has Legs", Summary = "Determines whether the monster has legs.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Has Legs",
+        Description = "Determines whether the monster has legs.")]
     public virtual bool HasLegs { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Hit Dice", Summary = "Specifies the number of hit dice the monster has.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Hit Dice",
+        Description = "Specifies the number of hit dice the monster has.")]
     public virtual int Hdice { get; set; }
 
-    [ConfigurationMetadata(Title = "Hit Dice Sides", Summary = "Specifies the number of sides on the monster's hit dice.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Hit Dice Sides",
+        Description = "Specifies the number of sides on the monster's hit dice.")]
     public virtual int Hside { get; set; }
 
-    [ConfigurationMetadata(Title = "Hurt By Cold", Summary = "Determines whether the monster is hurt by cold.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Hurt By Cold",
+        Description = "Determines whether the monster is hurt by cold.")]
     public virtual bool HurtByCold { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Hurt By Fire", Summary = "Determines whether the monster is hurt by fire.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Hurt By Fire",
+        Description = "Determines whether the monster is hurt by fire.")]
     public virtual bool HurtByFire { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Hurt By Light", Summary = "Determines whether the monster is hurt by light.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Hurt By Light",
+        Description = "Determines whether the monster is hurt by light.")]
     public virtual bool HurtByLight { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Hurt By Rock", Summary = "Determines whether the monster is hurt by rock.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Hurt By Rock",
+        Description = "Determines whether the monster is hurt by rock.")]
     public virtual bool HurtByRock { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Acid", Summary = "Determines whether the monster is immune to acid.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Acid",
+        Description = "Determines whether the monster is immune to acid.")]
     public virtual bool ImmuneAcid { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Cold", Summary = "Determines whether the monster is immune to cold.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Cold",
+        Description = "Determines whether the monster is immune to cold.")]
     public virtual bool ImmuneCold { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Confusion", Summary = "Determines whether the monster is immune to confusion.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Confusion",
+        Description = "Determines whether the monster is immune to confusion.")]
     public virtual bool ImmuneConfusion { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Fear", Summary = "Determines whether the monster is immune to fear.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Fear",
+        Description = "Determines whether the monster is immune to fear.")]
     public virtual bool ImmuneFear { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Fire", Summary = "Determines whether the monster is immune to fire.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Fire",
+        Description = "Determines whether the monster is immune to fire.")]
     public virtual bool ImmuneFire { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Lightning", Summary = "Determines whether the monster is immune to lightning.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Lightning",
+        Description = "Determines whether the monster is immune to lightning.")]
     public virtual bool ImmuneLightning { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Poison", Summary = "Determines whether the monster is immune to poison.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Poison",
+        Description = "Determines whether the monster is immune to poison.")]
     public virtual bool ImmunePoison { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Sleep", Summary = "Determines whether the monster is immune to sleep.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Sleep",
+        Description = "Determines whether the monster is immune to sleep.")]
     public virtual bool ImmuneSleep { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Immune Stun", Summary = "Determines whether the monster is immune to stunning.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Immune Stun",
+        Description = "Determines whether the monster is immune to stunning.")]
     public virtual bool ImmuneStun { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Invisible", Summary = "Determines whether the monster is invisible.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Invisible",
+        Description = "Determines whether the monster is invisible.")]
     public virtual bool Invisible { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Kill Body", Summary = "Determines whether the monster can kill bodies.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Kill Body",
+        Description = "Determines whether the monster can kill bodies.")]
     public virtual bool KillBody { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Kill Item", Summary = "Determines whether the monster can destroy items.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Kill Item",
+        Description = "Determines whether the monster can destroy items.")]
     public virtual bool KillItem { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Kill Wall", Summary = "Determines whether the monster can destroy walls.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Kill Wall",
+        Description = "Determines whether the monster can destroy walls.")]
     public virtual bool KillWall { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Level Found", Summary = "Specifies the level on which the monster is normally found.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Level Found",
+        Description = "Specifies the level on which the monster is normally found.")]
     public virtual int LevelFound { get; set; }
 
-    [ConfigurationMetadata(Title = "Lightning Aura", Summary = "Determines whether the monster has an aura of electricity.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Lightning Aura",
+        Description = "Determines whether the monster has an aura of electricity.")]
     public virtual bool LightningAura { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Male", Summary = "Determines whether the monster is male.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Male",
+        Description = "Determines whether the monster is male.")]
     public virtual bool Male { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Experience", Summary = "Specifies the experience value for killing the monster.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Experience",
+        Description = "Specifies the experience value for killing the monster.")]
     public virtual int Mexp { get; set; }
 
-    [ConfigurationMetadata(Title = "Move Body", Summary = "Determines whether the monster can move bodies.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Move Body",
+        Description = "Determines whether the monster can move bodies.")]
     public virtual bool MoveBody { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Multiply", Summary = "Determines whether the monster can multiply.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Multiply",
+        Description = "Determines whether the monster can multiply.")]
     public virtual bool Multiply { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Never Attack", Summary = "Determines whether the monster never attacks.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Never Attack",
+        Description = "Determines whether the monster never attacks.")]
     public virtual bool NeverAttack { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Never Move", Summary = "Determines whether the monster never moves.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Never Move",
+        Description = "Determines whether the monster never moves.")]
     public virtual bool NeverMove { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Nonliving", Summary = "Determines whether the monster is nonliving.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Nonliving",
+        Description = "Determines whether the monster is nonliving.")]
     public virtual bool Nonliving { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Notice Range", Summary = "Specifies the distance at which the monster notices the player.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Notice Range",
+        Description = "Specifies the distance at which the monster notices the player.")]
     public virtual int NoticeRange { get; set; }
 
-    [ConfigurationMetadata(Title = "Only Drop Gold", Summary = "Determines whether the monster drops only gold.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Only Drop Gold",
+        Description = "Determines whether the monster drops only gold.")]
     public virtual bool OnlyDropGold { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Only Drop Item", Summary = "Determines whether the monster drops only items.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Only Drop Item",
+        Description = "Determines whether the monster drops only items.")]
     public virtual bool OnlyDropItem { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Open Door", Summary = "Determines whether the monster can open doors.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Open Door",
+        Description = "Determines whether the monster can open doors.")]
     public virtual bool OpenDoor { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Orc", Summary = "Determines whether the monster is an orc.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Orc",
+        Description = "Determines whether the monster is an orc.")]
     public virtual bool Orc { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Pass Wall", Summary = "Determines whether the monster can pass through walls.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Pass Wall",
+        Description = "Determines whether the monster can pass through walls.")]
     public virtual bool PassWall { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Ball And Breathe Projectile Bonus Radius", Summary = "Specifies the bonus radius applied to ball and breath projectiles used by the monster.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Ball And Breathe Projectile Bonus Radius",
+        Description = "Specifies the bonus radius applied to ball and breath projectiles used by the monster.")]
     public virtual int BallAndBreatheProjectileBonusRadius { get; set; } = 0;
 
-    [ConfigurationMetadata(Title = "Random Move 25", Summary = "Determines whether the monster randomly moves 25 percent of the time.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Random Move 25",
+        Description = "Determines whether the monster randomly moves 25 percent of the time.")]
     public virtual bool RandomMove25 { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Random Move 50", Summary = "Determines whether the monster randomly moves 50 percent of the time.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Random Move 50",
+        Description = "Determines whether the monster randomly moves 50 percent of the time.")]
     public virtual bool RandomMove50 { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Rarity", Summary = "Specifies the rarity with which the monster is found.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Rarity",
+        Description = "Specifies the rarity with which the monster is found.")]
     public virtual int Rarity { get; set; }
 
-    [ConfigurationMetadata(Title = "Reflecting", Summary = "Determines whether the monster reflects attacks.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Reflecting",
+        Description = "Determines whether the monster reflects attacks.")]
     public virtual bool Reflecting { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Reaver", Summary = "Determines whether the monster is a reaver.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Reaver",
+        Description = "Determines whether the monster is a reaver.")]
     public virtual bool Reaver { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Regenerate", Summary = "Determines whether the monster regenerates.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Regenerate",
+        Description = "Determines whether the monster regenerates.")]
     public virtual bool Regenerate { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Resist Disenchant", Summary = "Determines whether the monster resists disenchantment.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Resist Disenchant",
+        Description = "Determines whether the monster resists disenchantment.")]
     public virtual bool ResistDisenchant { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Resist Nether", Summary = "Determines whether the monster resists nether.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Resist Nether",
+        Description = "Determines whether the monster resists nether.")]
     public virtual bool ResistNether { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Resist Nexus", Summary = "Determines whether the monster resists nexus.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Resist Nexus",
+        Description = "Determines whether the monster resists nexus.")]
     public virtual bool ResistNexus { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Resist Plasma", Summary = "Determines whether the monster resists plasma.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Resist Plasma",
+        Description = "Determines whether the monster resists plasma.")]
     public virtual bool ResistPlasma { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Resist Teleport", Summary = "Determines whether the monster resists teleportation.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Resist Teleport",
+        Description = "Determines whether the monster resists teleportation.")]
     public virtual bool ResistTeleport { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Resist Water", Summary = "Determines whether the monster resists water.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Resist Water",
+        Description = "Determines whether the monster resists water.")]
     public virtual bool ResistWater { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Shapechanger", Summary = "Determines whether the monster is a shapechanger.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Shapechanger",
+        Description = "Determines whether the monster is a shapechanger.")]
     public virtual bool Shapechanger { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Sleep", Summary = "Specifies how deeply the monster sleeps.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Sleep",
+        Description = "Specifies how deeply the monster sleeps.")]
     public virtual int Sleep { get; set; }
 
-    [ConfigurationMetadata(Title = "Smart", Summary = "Determines whether the monster prioritizes disabling, summoning, or escape spells when badly injured.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Smart",
+        Description = "Determines whether the monster prioritizes disabling, summoning, or escape spells when badly injured.")]
     public virtual bool Smart { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Speed", Summary = "Specifies how fast the monster moves. A value of 110 represents normal speed.", DataType = "int")]
+    [ConfigurationProperty("int",
+        Title = "Speed",
+        Description = "Specifies how fast the monster moves. A value of 110 represents normal speed.")]
     public virtual int Speed { get; set; }
 
-    [ConfigurationMetadata(Title = "Stupid", Summary = "Determines whether the monster is stupid.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Stupid",
+        Description = "Determines whether the monster is stupid.")]
     public virtual bool Stupid { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Take Item", Summary = "Determines whether the monster can take items.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Take Item",
+        Description = "Determines whether the monster can take items.")]
     public virtual bool TakeItem { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Troll", Summary = "Determines whether the monster is a troll.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Troll",
+        Description = "Determines whether the monster is a troll.")]
     public virtual bool Troll { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Undead", Summary = "Determines whether the monster is undead.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Undead",
+        Description = "Determines whether the monster is undead.")]
     public virtual bool Undead { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Unique", Summary = "Determines whether the monster is unique.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Unique",
+        Description = "Determines whether the monster is unique.")]
     public virtual bool Unique { get; set; } = false;
 
-    [ConfigurationMetadata(Title = "Weird Mind", Summary = "Determines whether the monster has a weird mind.", DataType = "bool")]
+    [ConfigurationProperty("bool",
+        Title = "Weird Mind",
+        Description = "Determines whether the monster has a weird mind.")]
     public virtual bool WeirdMind { get; set; } = false;
 }

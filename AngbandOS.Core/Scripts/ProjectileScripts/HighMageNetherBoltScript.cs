@@ -25,7 +25,7 @@ internal class HighMageNetherBoltScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        Game.FireBoltOrBeam(Game.ExperienceLevel.IntValue + 10, Game.SingletonRepository.Get<Projectile>(nameof(NetherProjectile)), dir, Game.DiceRoll(6 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+        Game.FireBoltOrBeam(Game.ExperienceLevel.Value + 10, Game.SingletonRepository.Get<Projectile>(nameof(NetherProjectile)), dir, Game.DiceRoll(6 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
     }
-    public string LearnedDetails => $"dam {6 + ((Game.ExperienceLevel.IntValue - 5) / 4)}d8";
+    public string LearnedDetails => $"dam {6 + ((Game.ExperienceLevel.Value - 5) / 4)}d8";
 }

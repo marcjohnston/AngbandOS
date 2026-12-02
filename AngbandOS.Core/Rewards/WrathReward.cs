@@ -16,7 +16,7 @@ internal class WrathReward : Reward
         string wrathReason = $"the Wrath of {patron.ShortName}";
         Game.MsgPrint($"The voice of {patron.ShortName} thunders:");
         Game.MsgPrint("'Die, mortal!'");
-        Game.TakeHit(Game.ExperienceLevel.IntValue * 4, wrathReason);
+        Game.TakeHit(Game.ExperienceLevel.Value * 4, wrathReason);
         foreach (Ability ability in Game.SingletonRepository.Get<Ability>())
         {
             Game.DecreaseAbilityScore(ability, 10 + Game.DieRoll(15), false);

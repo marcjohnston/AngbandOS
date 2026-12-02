@@ -212,927 +212,729 @@ public class GameConfiguration
         gameConfiguration.StringAttributes = LoadFromAssembly<StringNullableReferenceAttributeGameConfiguration>(assembly);
     }
 
-    [ConfigurationMetadata(
-        Title = "Game Tick Event Binding Keys",
-        Summary = "Binding keys for events that occur on each game tick.",
-        DataType = "string[]?")]
-    public virtual string[]? GameTickEventBindingKeys { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Max Monster Count",
-        Summary = "Maximum number of monsters allowed.",
-        DataType = "int")]
-    public virtual int MaxMonsterCount { get; set; } = 512;
-
-    [ConfigurationMetadata(
-        Title = "Compact Monster Cut In",
-        Summary = "Number of monsters at which compacting begins.",
-        DataType = "int")]
-    public virtual int CompactMonsterCutIn { get; set; } = 32;
-
-    [ConfigurationMetadata(
-        Title = "Compact Monster Cut Out Target",
-        Summary = "Target number of monsters to reduce to when compacting.",
-        DataType = "int")]
-    public virtual int CompactMonsterCutOutTarget { get; set; } = 64;
-
-    [ConfigurationMetadata(
-        Title = "Max Message Log Length",
-        Summary = "Number of log items that the message history may store. Null indicates no limit.",
-        DataType = "int?")]
-    public virtual int? MaxMessageLogLength { get; set; } = 2048;
-
-    [ConfigurationMetadata(
-        Title = "Follow Distance",
-        Summary = "Distance at which followers remain from the player.",
-        DataType = "int")]
-    public virtual int FollowDistance { get; set; } = 4;
-
-    [ConfigurationMetadata(
-        Title = "Decay Rate",
-        Summary = "Rate at which certain game elements decay.",
-        DataType = "int")]
-    public virtual int DecayRate { get; set; } = 10;
-
-    [ConfigurationMetadata(
-        Title = "Patron Resting Favour",
-        Summary = "Favour amount awarded when resting with a patron.",
-        DataType = "int")]
-    public virtual int PatronRestingFavour { get; set; } = 30;
-
-    [ConfigurationMetadata(
-        Title = "Dungeon View Binding Key",
-        Summary = "Binding key for the dungeon view.",
-        DataType = "string?")]
-    public virtual string? DungeonViewBindingKey { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Startup Town Name",
-        Summary = "Name of the town where the player will start, or null to choose a random startup town from available towns.",
-        DataType = "string?")]
-    public virtual string? StartupTownName { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Gold Factories Binding Keys",
-        Summary = "Binding keys for gold factories.",
-        DataType = "string[]?")]
-    public virtual string[]? GoldFactoriesBindingKeys { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Gold Item Is Great Probability Expression",
-        Summary = "Probability expression that determines whether a gold-containing item is considered 'great'.",
-        DataType = "string")]
-    public virtual string? GoldItemIsGreatProbabilityExpression { get; set; } = "0.05"; // 1 in 20 or 5%
-
-    [ConfigurationMetadata(
-        Title = "Towns",
-        Summary = "Null to load towns from the assembly; otherwise a collection of towns to load into the SingletonRepository.",
-        DataType = "TownGameConfiguration[]?")]
     [ConfigurationCollection(
         "Towns",
-        EntityNoun = "Town")]
+        Title = "Towns",
+        Summary = "Null to load towns from the assembly; otherwise a collection of towns to load into the SingletonRepository.",
+        EntityNounTitle = "Town")]
     public virtual TownGameConfiguration[]? Towns { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Shopkeepers",
-        Summary = "Collection of shopkeeper configurations.",
-        DataType = "ShopkeeperGameConfiguration[]?")]
     [ConfigurationCollection(
         "Shopkeepers",
-        EntityNoun = "Shopkeeper")]
+        Title = "Shopkeepers",
+        Summary = "Collection of shopkeeper configurations.",
+        EntityNounTitle = "Shopkeeper")]
     public virtual ShopkeeperGameConfiguration[]? Shopkeepers { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Game Commands",
-        Summary = "Collection of game command configurations.",
-        DataType = "GameCommandGameConfiguration[]?")]
     [ConfigurationCollection(
         "GameCommands",
-        EntityNoun = "Game Command")]
+        Title = "Game Commands",
+        Summary = "Collection of game command configurations.",
+        EntityNounTitle = "Game Command")]
     public virtual GameCommandGameConfiguration[]? GameCommands { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Store Commands",
-        Summary = "Collection of store command configurations.",
-        DataType = "StoreCommandGameConfiguration[]?")]
     [ConfigurationCollection(
         "StoreCommands",
-        EntityNoun = "Store Command")]
+        Title = "Store Commands",
+        Summary = "Collection of store command configurations.",
+        EntityNounTitle = "Store Command")]
     public virtual StoreCommandGameConfiguration[]? StoreCommands { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Help Groups",
-        Summary = "Collection of help group configurations.",
-        DataType = "HelpGroupGameConfiguration[]?")]
     [ConfigurationCollection(
         "HelpGroups",
-        EntityNoun = "Help Group")]
+        Title = "Help Groups",
+        Summary = "Collection of help group configurations.",
+        EntityNounTitle = "Help Group")]
     public virtual HelpGroupGameConfiguration[]? HelpGroups { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Monster Races",
-        Summary = "Collection of monster race configurations.",
-        DataType = "MonsterRaceGameConfiguration[]?")]
     [ConfigurationCollection(
         "MonsterRaces",
-        EntityNoun = "Monster Race")]
+        Title = "Monster Races",
+        Summary = "Collection of monster race configurations.",
+        EntityNounTitle = "Monster Race")]
     public virtual MonsterRaceGameConfiguration[]? MonsterRaces { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Outfit Manifests",
-        Summary = "Collection of outfit manifest configurations.",
-        DataType = "OutfitManifestGameConfiguration[]?")]
     [ConfigurationCollection(
         "OutfitManifests",
-        EntityNoun = "Outfit Manifest")]
+        Title = "Outfit Manifests",
+        Summary = "Collection of outfit manifest configurations.",
+        EntityNounTitle = "Outfit Manifest")]
     public virtual OutfitManifestGameConfiguration[]? OutfitManifests { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Symbols",
-        Summary = "Collection of symbol configurations.",
-        DataType = "SymbolGameConfiguration[]?")]
     [ConfigurationCollection(
         "Symbols",
-        EntityNoun = "Symbol")]
+        Title = "Symbols",
+        Summary = "Collection of symbol configurations.",
+        EntityNounTitle = "Symbol")]
     public virtual SymbolGameConfiguration[]? Symbols { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Vaults",
-        Summary = "Collection of vault configurations.",
-        DataType = "VaultGameConfiguration[]?")]
     [ConfigurationCollection(
         "Vaults",
-        EntityNoun = "Vault")]
+        Title = "Vaults",
+        Summary = "Collection of vault configurations.",
+        EntityNounTitle = "Vault")]
     public virtual VaultGameConfiguration[]? Vaults { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Dungeon Guardians",
-        Summary = "Collection of dungeon guardian configurations.",
-        DataType = "DungeonGuardianGameConfiguration[]?")]
     [ConfigurationCollection(
         "DungeonGuardians",
-        EntityNoun = "Dungeon Guardian")]
+        Title = "Dungeon Guardians",
+        Summary = "Collection of dungeon guardian configurations.",
+        EntityNounTitle = "Dungeon Guardian")]
     public virtual DungeonGuardianGameConfiguration[]? DungeonGuardians { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Damage Learned Knowledges",
-        Summary = "Collection of damage learned-knowledge configurations.",
-        DataType = "DamageLearnedKnowledgeGameConfiguration[]?")]
     [ConfigurationCollection(
         "DamageLearnedKnowledges",
-        EntityNoun = "Damage Learned Knowledge")]
+        Title = "Damage Learned Knowledges",
+        Summary = "Collection of damage learned-knowledge configurations.",
+        EntityNounTitle = "Damage Learned Knowledge")]
     public virtual DamageLearnedKnowledgeGameConfiguration[]? DamageLearnedKnowledges { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Duration Learned Knowledges",
-        Summary = "Collection of duration learned-knowledge configurations.",
-        DataType = "DurationLearnedKnowledgeGameConfiguration[]?")]
     [ConfigurationCollection(
         "DurationLearnedKnowledges",
-        EntityNoun = "Duration Learned Knowledge")]
+        Title = "Duration Learned Knowledges",
+        Summary = "Collection of duration learned-knowledge configurations.",
+        EntityNounTitle = "Duration Learned Knowledge")]
     public virtual DurationLearnedKnowledgeGameConfiguration[]? DurationLearnedKnowledges { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Range Learned Knowledges",
-        Summary = "Collection of range learned-knowledge configurations.",
-        DataType = "RangeLearnedKnowledgeGameConfiguration[]?")]
     [ConfigurationCollection(
         "RangeLearnedKnowledges",
-        EntityNoun = "Range Learned Knowledge")]
+        Title = "Range Learned Knowledges",
+        Summary = "Collection of range learned-knowledge configurations.",
+        EntityNounTitle = "Range Learned Knowledge")]
     public virtual RangeLearnedKnowledgeGameConfiguration[]? RangeLearnedKnowledges { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Experience Learned Knowledges",
-        Summary = "Collection of experience learned-knowledge configurations.",
-        DataType = "ExperienceLearnedKnowledgeGameConfiguration[]?")]
     [ConfigurationCollection(
         "ExperienceLearnedKnowledges",
-        EntityNoun = "Experience Learned Knowledge")]
+        Title = "Experience Learned Knowledges",
+        Summary = "Collection of experience learned-knowledge configurations.",
+        EntityNounTitle = "Experience Learned Knowledge")]
     public virtual ExperienceLearnedKnowledgeGameConfiguration[]? ExperienceLearnedKnowledges { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Dungeons",
-        Summary = "Collection of dungeon configurations.",
-        DataType = "DungeonGameConfiguration[]?")]
     [ConfigurationCollection(
         "Dungeons",
-        EntityNoun = "Dungeon")]
+        Title = "Dungeons",
+        Summary = "Collection of dungeon configurations.",
+        EntityNounTitle = "Dungeon")]
     public virtual DungeonGameConfiguration[]? Dungeons { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Store Factories",
-        Summary = "Factories used to create stores within towns.",
-        DataType = "StoreFactoryGameConfiguration[]?")]
     [ConfigurationCollection(
         "StoreFactories",
-        EntityNoun = "Store Factory")]
+        Title = "Store Factories",
+        Summary = "Factories used to create stores within towns.",
+        EntityNounTitle = "Store Factory")]
     public virtual StoreFactoryGameConfiguration[]? StoreFactories { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Projectile Graphics",
-        Summary = "Collection of projectile graphic configurations.",
-        DataType = "ProjectileGraphicGameConfiguration[]?")]
     [ConfigurationCollection(
         "ProjectileGraphics",
-        EntityNoun = "Projectile Graphic")]
+        Title = "Projectile Graphics",
+        Summary = "Collection of projectile graphic configurations.",
+        EntityNounTitle = "Projectile Graphic")]
     public virtual ProjectileGraphicGameConfiguration[]? ProjectileGraphics { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Item Flavors",
-        Summary = "Collection of item flavor configurations.",
-        DataType = "ItemFlavorGameConfiguration[]?")]
     [ConfigurationCollection(
         "ItemFlavors",
-        EntityNoun = "Item Flavor")]
+        Title = "Item Flavors",
+        Summary = "Collection of item flavor configurations.",
+        EntityNounTitle = "Item Flavor")]
     public virtual ItemFlavorGameConfiguration[]? ItemFlavors { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Class Spells",
-        Summary = "Collection of character class spell configurations.",
-        DataType = "CharacterClassSpellGameConfiguration[]?")]
     [ConfigurationCollection(
         "ClassSpells",
-        EntityNoun = "Character Class Spell")]
+        Title = "Class Spells",
+        Summary = "Collection of character class spell configurations.",
+        EntityNounTitle = "Character Class Spell")]
     public virtual CharacterClassSpellGameConfiguration[]? ClassSpells { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Wizard Commands",
-        Summary = "Collection of wizard command configurations.",
-        DataType = "WizardCommandGameConfiguration[]?")]
     [ConfigurationCollection(
         "WizardCommands",
-        EntityNoun = "Wizard Command")]
+        Title = "Wizard Commands",
+        Summary = "Collection of wizard command configurations.",
+        EntityNounTitle = "Wizard Command")]
     public virtual WizardCommandGameConfiguration[]? WizardCommands { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Tiles",
-        Summary = "Collection of tile configurations.",
-        DataType = "TileGameConfiguration[]?")]
     [ConfigurationCollection(
         "Tiles",
-        EntityNoun = "Tile")]
+        Title = "Tiles",
+        Summary = "Collection of tile configurations.",
+        EntityNounTitle = "Tile")]
     public virtual TileGameConfiguration[]? Tiles { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Animations",
-        Summary = "Collection of animation configurations.",
-        DataType = "AnimationGameConfiguration[]?")]
     [ConfigurationCollection(
         "Animations",
-        EntityNoun = "Animation")]
+        Title = "Animations",
+        Summary = "Collection of animation configurations.",
+        EntityNounTitle = "Animation")]
     public virtual AnimationGameConfiguration[]? Animations { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Spells",
-        Summary = "Collection of spell configurations.",
-        DataType = "SpellGameConfiguration[]?")]
     [ConfigurationCollection(
         "Spells",
-        EntityNoun = "Spell")]
+        Title = "Spells",
+        Summary = "Collection of spell configurations.",
+        EntityNounTitle = "Spell")]
     public virtual SpellGameConfiguration[]? Spells { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Plurals",
-        Summary = "Collection of pluralization configurations.",
-        DataType = "PluralGameConfiguration[]?")]
     [ConfigurationCollection(
         "Plurals",
-        EntityNoun = "Plural")]
+        Title = "Plurals",
+        Summary = "Collection of pluralization configurations.",
+        EntityNounTitle = "Plural")]
     public virtual PluralGameConfiguration[]? Plurals { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Attacks",
-        Summary = "Collection of attack configurations.",
-        DataType = "AttackGameConfiguration[]?")]
     [ConfigurationCollection(
         "Attacks",
-        EntityNoun = "Attack")]
+        Title = "Attacks",
+        Summary = "Collection of attack configurations.",
+        EntityNounTitle = "Attack")]
     public virtual AttackGameConfiguration[]? Attacks { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Attribute Filters",
-        Summary = "Collection of attribute filter configurations.",
-        DataType = "AttributeFilterGameConfiguration[]?")]
     [ConfigurationCollection(
         "AttributeFilters",
-        EntityNoun = "Attribute Filter")]
+        Title = "Attribute Filters",
+        Summary = "Collection of attribute filter configurations.",
+        EntityNounTitle = "Attribute Filter")]
     public virtual AttributeFilterGameConfiguration[]? AttributeFilters { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Or Attributes",
-        Summary = "Collection of bitwise-or attribute configurations.",
-        DataType = "BitwiseOrAttributeGameConfiguration[]?")]
     [ConfigurationCollection(
         "OrAttributes",
-        EntityNoun = "Bitwise-Or Attribute")]
+        Title = "Or Attributes",
+        Summary = "Collection of bitwise-or attribute configurations.",
+        EntityNounTitle = "Bitwise-Or Attribute")]
     public virtual BitwiseOrAttributeGameConfiguration[]? OrAttributes { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Sum Attributes",
-        Summary = "Collection of summation attribute configurations.",
-        DataType = "SummationAttributeGameConfiguration[]?")]
     [ConfigurationCollection(
         "SumAttributes",
-        EntityNoun = "Summation Attribute")]
+        Title = "Sum Attributes",
+        Summary = "Collection of summation attribute configurations.",
+        EntityNounTitle = "Summation Attribute")]
     public virtual SummationAttributeGameConfiguration[]? SumAttributes { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Scripts Attributes",
-        Summary = "Collection of scripts attribute configurations.",
-        DataType = "ScriptsAttributeGameConfiguration[]?")]
     [ConfigurationCollection(
         "ScriptsAttributes",
-        EntityNoun = "Scripts Attribute")]
+        Title = "Scripts Attributes",
+        Summary = "Collection of scripts attribute configurations.",
+        EntityNounTitle = "Scripts Attribute")]
     public virtual ScriptsAttributeGameConfiguration[]? ScriptsAttributes { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Color Enum Attributes",
-        Summary = "Collection of color-enum attribute configurations.",
-        DataType = "ColorEnumAttributeGameConfiguration[]?")]
     [ConfigurationCollection(
         "ColorEnumAttributes",
-        EntityNoun = "Color Enum Attribute")]
+        Title = "Color Enum Attributes",
+        Summary = "Collection of color-enum attribute configurations.",
+        EntityNounTitle = "Color Enum Attribute")]
     public virtual ColorEnumAttributeGameConfiguration[]? ColorEnumAttributes { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Artifact Bias Attributes",
-        Summary = "Collection of artifact-bias attribute configurations.",
-        DataType = "ArtifactBiasNullableReferenceAttributeGameConfiguration[]?")]
     [ConfigurationCollection(
         "ArtifactBiasAttributes",
-        EntityNoun = "Artifact Bias Attribute")]
+        Title = "Artifact Bias Attributes",
+        Summary = "Collection of artifact-bias attribute configurations.",
+        EntityNounTitle = "Artifact Bias Attribute")]
     public virtual ArtifactBiasNullableReferenceAttributeGameConfiguration[]? ArtifactBiasAttributes { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "String Attributes",
-        Summary = "Collection of string attribute configurations.",
-        DataType = "StringNullableReferenceAttributeGameConfiguration[]?")]
     [ConfigurationCollection(
         "StringAttributes",
-        EntityNoun = "String Attribute")]
+        Title = "String Attributes",
+        Summary = "Collection of string attribute configurations.",
+        EntityNounTitle = "String Attribute")]
     public virtual StringNullableReferenceAttributeGameConfiguration[]? StringAttributes { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Gods",
-        Summary = "Collection of god configurations.",
-        DataType = "GodGameConfiguration[]?")]
     [ConfigurationCollection(
         "Gods",
-        EntityNoun = "God")]
+        Title = "Gods",
+        Summary = "Collection of god configurations.",
+        EntityNounTitle = "God")]
     public virtual GodGameConfiguration[]? Gods { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Syllable Sets",
-        Summary = "Collection of syllable set configurations.",
-        DataType = "SyllableSetGameConfiguration[]?")]
     [ConfigurationCollection(
         "SyllableSets",
-        EntityNoun = "Syllable Set")]
+        Title = "Syllable Sets",
+        Summary = "Collection of syllable set configurations.",
+        EntityNounTitle = "Syllable Set")]
     public virtual SyllableSetGameConfiguration[]? SyllableSets { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Projectiles",
-        Summary = "Collection of projectile configurations.",
-        DataType = "ProjectileGameConfiguration[]?")]
     [ConfigurationCollection(
         "Projectiles",
-        EntityNoun = "Projectile")]
+        Title = "Projectiles",
+        Summary = "Collection of projectile configurations.",
+        EntityNounTitle = "Projectile")]
     public virtual ProjectileGameConfiguration[]? Projectiles { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Projectile Scripts",
-        Summary = "Collection of projectile script configurations.",
-        DataType = "ProjectileScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "ProjectileScripts",
-        EntityNoun = "Projectile Script")]
+        Title = "Projectile Scripts",
+        Summary = "Collection of projectile script configurations.",
+        EntityNounTitle = "Projectile Script")]
     public virtual ProjectileScriptGameConfiguration[]? ProjectileScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "MonsterSpells",
         Title = "Projectile Monster Spells",
         Summary = "Collection of projectile monster spell configurations.",
-        DataType = "ProjectileMonsterSpellGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "MonsterSpells",
-        EntityNoun = "Projectile Monster Spell")]
+        EntityNounTitle = "Projectile Monster Spell")]
     public virtual ProjectileMonsterSpellGameConfiguration[]? ProjectileMonsterSpells { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "MonsterSpells",
         Title = "Cause Wounds Monster Spells",
         Summary = "Collection of cause-wounds monster spell configurations.",
-        DataType = "CauseWoundsMonsterSpellGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "MonsterSpells",
-        EntityNoun = "Cause Wounds Monster Spell")]
+        EntityNounTitle = "Cause Wounds Monster Spell")]
     public virtual CauseWoundsMonsterSpellGameConfiguration[]? CauseWoundsMonsterSpells { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "MonsterSpells",
         Title = "Script Monster Spells",
         Summary = "Collection of script monster spell configurations.",
-        DataType = "ScriptMonsterSpellGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "MonsterSpells",
-        EntityNoun = "Script Monster Spell")]
+        EntityNounTitle = "Script Monster Spell")]
     public virtual ScriptMonsterSpellGameConfiguration[]? ScriptMonsterSpells { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Summon Monster Spells",
-        Summary = "Collection of summon monster spell configurations.",
-        DataType = "SummonMonsterSpellGameConfiguration[]?")]
     [ConfigurationCollection(
         "MonsterSpells",
-        EntityNoun = "Summon Monster Spell")]
+        Title = "Summon Monster Spells",
+        Summary = "Collection of summon monster spell configurations.",
+        EntityNounTitle = "Summon Monster Spell")]
     public virtual SummonMonsterSpellGameConfiguration[]? SummonMonsterSpells { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Shopkeeper Accepted Comments",
-        Summary = "Accepted shopkeeper comment strings.",
-        DataType = "string[]?")]
-    public virtual string[]? ShopkeeperAcceptedComments { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Illegible Flavor Syllables",
-        Summary = "Syllables used to represent illegible flavors.",
-        DataType = "string[]?")]
-    public virtual string[]? IllegibleFlavorSyllables { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Find Quests",
-        Summary = "Find-quest strings.",
-        DataType = "string[]?")]
-    public virtual string[]? FindQuests { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Elvish Texts",
-        Summary = "Elvish text strings.",
-        DataType = "string[]?")]
-    public virtual string[]? ElvishTexts { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Funny Descriptions",
-        Summary = "Funny description strings.",
-        DataType = "string[]?")]
-    public virtual string[]? FunnyDescriptions { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Funny Comments",
-        Summary = "Funny comment strings.",
-        DataType = "string[]?")]
-    public virtual string[]? FunnyComments { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Horrific Descriptions",
-        Summary = "Horrific description strings.",
-        DataType = "string[]?")]
-    public virtual string[]? HorrificDescriptions { get; set; } = null;
-
-    [ConfigurationMetadata(
-        Title = "Artifact Bias Weighted Randoms",
-        Summary = "Collection of artifact-bias weighted-random configurations.",
-        DataType = "ArtifactBiasWeightedRandomGameConfiguration[]?")]
     [ConfigurationCollection(
         "ArtifactBiasWeightedRandoms",
-        EntityNoun = "Artifact Bias Weighted Random")]
+        Title = "Artifact Bias Weighted Randoms",
+        Summary = "Collection of artifact-bias weighted-random configurations.",
+        EntityNounTitle = "Artifact Bias Weighted Random")]
     public virtual ArtifactBiasWeightedRandomGameConfiguration[]? ArtifactBiasWeightedRandoms { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Item Classes",
-        Summary = "Collection of item class configurations.",
-        DataType = "ItemClassGameConfiguration[]?")]
     [ConfigurationCollection(
         "ItemClasses",
-        EntityNoun = "Item Class")]
+        Title = "Item Classes",
+        Summary = "Collection of item class configurations.",
+        EntityNounTitle = "Item Class")]
     public virtual ItemClassGameConfiguration[]? ItemClasses { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Item Enhancements",
-        Summary = "Collection of item enhancement configurations.",
-        DataType = "ItemEnhancementGameConfiguration[]?")]
     [ConfigurationCollection(
         "ItemEnhancements",
-        EntityNoun = "Item Enhancement")]
+        Title = "Item Enhancements",
+        Summary = "Collection of item enhancement configurations.",
+        EntityNounTitle = "Item Enhancement")]
     public virtual ItemEnhancementGameConfiguration[]? ItemEnhancements { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Item Enhancement Weighted Randoms",
-        Summary = "Collection of item-enhancement weighted-random configurations.",
-        DataType = "ItemEnhancementWeightedRandomGameConfiguration[]?")]
     [ConfigurationCollection(
         "ItemEnhancementWeightedRandoms",
-        EntityNoun = "Item Enhancement Weighted Random")]
+        Title = "Item Enhancement Weighted Randoms",
+        Summary = "Collection of item-enhancement weighted-random configurations.",
+        EntityNounTitle = "Item Enhancement Weighted Random")]
     public virtual ItemEnhancementWeightedRandomGameConfiguration[]? ItemEnhancementWeightedRandoms { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Item Identifications",
-        Summary = "Collection of item identification configurations.",
-        DataType = "ItemIdentificationGameConfiguration[]?")]
     [ConfigurationCollection(
         "ItemIdentifications",
-        EntityNoun = "Item Identification")]
+        Title = "Item Identifications",
+        Summary = "Collection of item identification configurations.",
+        EntityNounTitle = "Item Identification")]
     public virtual ItemIdentificationGameConfiguration[]? ItemIdentifications { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Item Factories",
-        Summary = "Collection of item factory configurations.",
-        DataType = "ItemFactoryGameConfiguration[]?")]
     [ConfigurationCollection(
         "ItemFactories",
-        EntityNoun = "Item Factory")]
+        Title = "Item Factories",
+        Summary = "Collection of item factory configurations.",
+        EntityNounTitle = "Item Factory")]
     public virtual ItemFactoryGameConfiguration[]? ItemFactories { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Projectile Weighted Random Scripts",
-        Summary = "Collection of projectile-weighted-random script configurations.",
-        DataType = "ProjectileScriptWeightedRandomGameConfiguration[]?")]
     [ConfigurationCollection(
         "ProjectileWeightedRandomScripts",
-        EntityNoun = "Projectile Script Weighted Random")]
+        Title = "Projectile Weighted Random Scripts",
+        Summary = "Collection of projectile-weighted-random script configurations.",
+        EntityNounTitle = "Projectile Script Weighted Random")]
     public virtual ProjectileScriptWeightedRandomGameConfiguration[]? ProjectileWeightedRandomScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Conditional Widgets",
         Summary = "Collection of conditional widget configurations.",
-        DataType = "ConditionalWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Conditional Widget")]
+        EntityNounTitle = "Conditional Widget")]
     public virtual ConditionalWidgetGameConfiguration[]? ConditionalWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Date Widgets",
         Summary = "Collection of date widget configurations.",
-        DataType = "DateWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Date Widget")]
+        EntityNounTitle = "Date Widget")]
     public virtual DateWidgetGameConfiguration[]? DateWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Int Widgets",
         Summary = "Collection of int widget configurations.",
-        DataType = "IntWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Int Widget")]
+        EntityNounTitle = "Int Widget")]
     public virtual IntWidgetGameConfiguration[]? IntWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Map Widgets",
         Summary = "Collection of map widget configurations.",
-        DataType = "MapWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Map Widget")]
+        EntityNounTitle = "Map Widget")]
     public virtual MapWidgetGameConfiguration[]? MapWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Max Ranged Widgets",
         Summary = "Collection of max-ranged widget configurations.",
-        DataType = "MaxRangedWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Max Ranged Widget")]
+        EntityNounTitle = "Max Ranged Widget")]
     public virtual MaxRangedWidgetGameConfiguration[]? MaxRangedWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Ranged Widgets",
         Summary = "Collection of ranged widget configurations.",
-        DataType = "RangedWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Ranged Widget")]
+        EntityNounTitle = "Ranged Widget")]
     public virtual RangedWidgetGameConfiguration[]? RangedWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Ranged Weapon Bonuses",
-        Summary = "Collection of ranged weapon bonus configurations.",
-        DataType = "RangedWeaponBonusGameConfiguration[]?")]
     [ConfigurationCollection(
         "RangedWeaponBonuses",
-        EntityNoun = "Ranged Weapon Bonus")]
+        Title = "Ranged Weapon Bonuses",
+        Summary = "Collection of ranged weapon bonus configurations.",
+        EntityNounTitle = "Ranged Weapon Bonus")]
     public virtual RangedWeaponBonusGameConfiguration[]? RangedWeaponBonuses { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "String Widgets",
         Summary = "Collection of string widget configurations.",
-        DataType = "StringWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "String Widget")]
+        EntityNounTitle = "String Widget")]
     public virtual StringWidgetGameConfiguration[]? StringWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Game Message Widgets",
         Summary = "Collection of game-message widget configurations.",
-        DataType = "GameMessageWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Game Message Widget")]
+        EntityNounTitle = "Game Message Widget")]
     public virtual GameMessageWidgetGameConfiguration[]? GameMessageWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Label Widgets",
         Summary = "Collection of label widget configurations.",
-        DataType = "LabelWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Label Widget")]
+        EntityNounTitle = "Label Widget")]
     public virtual LabelWidgetGameConfiguration[]? LabelWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+        "Widgets",
         Title = "Time Widgets",
         Summary = "Collection of time widget configurations.",
-        DataType = "TimeWidgetGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "Widgets",
-        EntityNoun = "Time Widget")]
+        EntityNounTitle = "Time Widget")]
     public virtual TimeWidgetGameConfiguration[]? TimeWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Nullable Strings Text Area Widgets",
-        Summary = "Collection of text widget configurations used for nullable string text areas.",
-        DataType = "TextWidgetGameConfiguration[]?")]
     [ConfigurationCollection(
         "Widgets",
-        EntityNoun = "Text Widget")]
+        Title = "Nullable Strings Text Area Widgets",
+        Summary = "Collection of text widget configurations used for nullable string text areas.",
+        EntityNounTitle = "Text Widget")]
     public virtual TextWidgetGameConfiguration[]? NullableStringsTextAreaWidgets { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Race Genders",
-        Summary = "Collection of race-gender configurations.",
-        DataType = "RaceGenderGameConfiguration[]?")]
     [ConfigurationCollection(
         "RaceGenders",
-        EntityNoun = "Race Gender")]
+        Title = "Race Genders",
+        Summary = "Collection of race-gender configurations.",
+        EntityNounTitle = "Race Gender")]
     public virtual RaceGenderGameConfiguration[]? RaceGenders { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Genders",
-        Summary = "Collection of gender configurations.",
-        DataType = "GenderGameConfiguration[]?")]
     [ConfigurationCollection(
         "Genders",
-        EntityNoun = "Gender")]
+        Title = "Genders",
+        Summary = "Collection of gender configurations.",
+        EntityNounTitle = "Gender")]
     public virtual GenderGameConfiguration[]? Genders { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Physical Attribute Sets",
-        Summary = "Collection of physical attribute set configurations.",
-        DataType = "PhysicalAttributeSetGameConfiguration[]?")]
     [ConfigurationCollection(
         "PhysicalAttributeSets",
-        EntityNoun = "Physical Attribute Set")]
+        Title = "Physical Attribute Sets",
+        Summary = "Collection of physical attribute set configurations.",
+        EntityNounTitle = "Physical Attribute Set")]
     public virtual PhysicalAttributeSetGameConfiguration[]? PhysicalAttributeSets { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Realms",
-        Summary = "Collection of realm configurations.",
-        DataType = "RealmGameConfiguration[]?")]
     [ConfigurationCollection(
         "Realms",
-        EntityNoun = "Realm")]
+        Title = "Realms",
+        Summary = "Collection of realm configurations.",
+        EntityNounTitle = "Realm")]
     public virtual RealmGameConfiguration[]? Realms { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Realm Character Classes",
-        Summary = "Collection of realm character class configurations.",
-        DataType = "RealmCharacterClassGameConfiguration[]?")]
     [ConfigurationCollection(
         "RealmCharacterClasses",
-        EntityNoun = "Realm Character Class")]
+        Title = "Realm Character Classes",
+        Summary = "Collection of realm character class configurations.",
+        EntityNounTitle = "Realm Character Class")]
     public virtual RealmCharacterClassGameConfiguration[]? RealmCharacterClasses { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Views",
-        Summary = "Collection of view configurations.",
-        DataType = "ViewGameConfiguration[]?")]
     [ConfigurationCollection(
         "Views",
-        EntityNoun = "View")]
+        Title = "Views",
+        Summary = "Collection of view configurations.",
+        EntityNounTitle = "View")]
     public virtual ViewGameConfiguration[]? Views { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Summon Scripts",
-        Summary = "Collection of summon script configurations.",
-        DataType = "SummonScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "SummonScripts",
-        EntityNoun = "Summon Script")]
+        Title = "Summon Scripts",
+        Summary = "Collection of summon script configurations.",
+        EntityNounTitle = "Summon Script")]
     public virtual SummonScriptGameConfiguration[]? SummonScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Mapped Spell Scripts",
-        Summary = "Collection of mapped-spell script configurations.",
-        DataType = "MappedSpellScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "MappedSpellScripts",
-        EntityNoun = "Mapped Spell Script")]
+        Title = "Mapped Spell Scripts",
+        Summary = "Collection of mapped-spell script configurations.",
+        EntityNounTitle = "Mapped Spell Script")]
     public virtual MappedSpellScriptGameConfiguration[]? MappedSpellScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Summon Weighted Randoms",
-        Summary = "Collection of summon-weighted-random configurations.",
-        DataType = "SummonWeightedRandomGameConfiguration[]?")]
     [ConfigurationCollection(
         "SummonWeightedRandoms",
-        EntityNoun = "Summon Weighted Random")]
+        Title = "Summon Weighted Randoms",
+        Summary = "Collection of summon-weighted-random configurations.",
+        EntityNounTitle = "Summon Weighted Random")]
     public virtual SummonWeightedRandomGameConfiguration[]? SummonWeightedRandoms { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Item Factory Weighted Randoms",
-        Summary = "Collection of item-factory weighted-random configurations.",
-        DataType = "ItemFactoryWeightedRandomGameConfiguration[]?")]
     [ConfigurationCollection(
         "ItemFactoryWeightedRandoms",
-        EntityNoun = "Item Factory Weighted Random")]
+        Title = "Item Factory Weighted Randoms",
+        Summary = "Collection of item-factory weighted-random configurations.",
+        EntityNounTitle = "Item Factory Weighted Random")]
     public virtual ItemFactoryWeightedRandomGameConfiguration[]? ItemFactoryWeightedRandoms { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Timer Scripts",
-        Summary = "Collection of timer script configurations.",
-        DataType = "TimerScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "TimerScripts",
-        EntityNoun = "Timer Script")]
+        Title = "Timer Scripts",
+        Summary = "Collection of timer script configurations.",
+        EntityNounTitle = "Timer Script")]
     public virtual TimerScriptGameConfiguration[]? TimerScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Render Message Scripts",
-        Summary = "Collection of render-message script configurations.",
-        DataType = "RenderMessageScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "RenderMessageScripts",
-        EntityNoun = "Render Message Script")]
+        Title = "Render Message Scripts",
+        Summary = "Collection of render-message script configurations.",
+        EntityNounTitle = "Render Message Script")]
     public virtual RenderMessageScriptGameConfiguration[]? RenderMessageScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationCollection(
+       "MartialArtsAttacks",
         Title = "Martial Arts Attacks",
         Summary = "Collection of martial-arts attack configurations.",
-        DataType = "MartialArtsAttackGameConfiguration[]?")]
-    [ConfigurationCollection(
-        "MartialArtsAttacks",
-        EntityNoun = "Martial Arts Attack")]
+        EntityNounTitle = "Martial Arts Attack")]
     public virtual MartialArtsAttackGameConfiguration[]? MartialArtsAttacks { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
-        Title = "Ability Score Scripts",
-        Summary = "Collection of ability-score script configurations.",
-        DataType = "AbilityScoreScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "AbilityScoreScripts",
-        EntityNoun = "Ability Score Script")]
+        Title = "Ability Score Scripts",
+        Summary = "Collection of ability-score script configurations.",
+        EntityNounTitle = "Ability Score Script")]
     public virtual AbilityScoreScriptGameConfiguration[]? AbilityScoreScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Chest Trap Combinations",
-        Summary = "Collection of chest-trap combination configurations.",
-        DataType = "ChestTrapCombinationGameConfiguration[]?")]
     [ConfigurationCollection(
         "ChestTrapCombinations",
-        EntityNoun = "Chest Trap Combination")]
+        Title = "Chest Trap Combinations",
+        Summary = "Collection of chest-trap combination configurations.",
+        EntityNounTitle = "Chest Trap Combination")]
     public virtual ChestTrapCombinationGameConfiguration[]? ChestTrapCombinations { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Patrons",
-        Summary = "Collection of patron configurations.",
-        DataType = "PatronGameConfiguration[]?")]
     [ConfigurationCollection(
         "Patrons",
-        EntityNoun = "Patron",
+        Title = "Patrons",
+        Summary = "Collection of patron configurations.",
+        EntityNounTitle = "Patron",
         EntityNamePropertyName = "LongName")]
     public virtual PatronGameConfiguration[]? Patrons { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Racial Power Tests",
-        Summary = "Collection of racial-power test configurations.",
-        DataType = "RacialPowerTestGameConfiguration[]?")]
     [ConfigurationCollection(
         "RacialPowerTests",
-        EntityNoun = "Racial Power Test")]
+        Title = "Racial Power Tests",
+        Summary = "Collection of racial-power test configurations.",
+        EntityNounTitle = "Racial Power Test")]
     public virtual RacialPowerTestGameConfiguration[]? RacialPowerTests { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Race Abilities",
-        Summary = "Collection of race-ability configurations.",
-        DataType = "RaceAbilityGameConfiguration[]?")]
     [ConfigurationCollection(
         "RaceAbilities",
-        EntityNoun = "Race Ability")]
+        Title = "Race Abilities",
+        Summary = "Collection of race-ability configurations.",
+        EntityNounTitle = "Race Ability")]
     public virtual RaceAbilityGameConfiguration[]? RaceAbilities { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Racial Powers",
-        Summary = "Collection of racial-power configurations.",
-        DataType = "RacePowerGameConfiguration[]?")]
     [ConfigurationCollection(
         "RacialPowers",
-        EntityNoun = "Racial Power")]
+        Title = "Racial Powers",
+        Summary = "Collection of racial-power configurations.",
+        EntityNounTitle = "Racial Power")]
     public virtual RacePowerGameConfiguration[]? RacialPowers { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Conditional Scripts",
-        Summary = "Collection of conditional script configurations.",
-        DataType = "ConditionalScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "ConditionalScripts",
-        EntityNoun = "Conditional Script")]
+        Title = "Conditional Scripts",
+        Summary = "Collection of conditional script configurations.",
+        EntityNounTitle = "Conditional Script")]
     public virtual ConditionalScriptGameConfiguration[]? ConditionalScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Character Class Abilities",
-        Summary = "Collection of character-class ability configurations.",
-        DataType = "CharacterClassAbilityGameConfiguration[]?")]
     [ConfigurationCollection(
         "CharacterClassAbilities",
-        EntityNoun = "Character Class Ability")]
+        Title = "Character Class Abilities",
+        Summary = "Collection of character-class ability configurations.",
+        EntityNounTitle = "Character Class Ability")]
     public virtual CharacterClassAbilityGameConfiguration[]? CharacterClassAbilities { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Character Class And Race Innate Totals",
-        Summary = "Collection of innate-total configurations for character classes and races.",
-        DataType = "InnateTotalsGameConfiguration[]?")]
     [ConfigurationCollection(
         "CharacterClassAndRaceInnateTotals",
-        EntityNoun = "Character Class And Race Innate Total")]
+        Title = "Character Class And Race Innate Totals",
+        Summary = "Collection of innate-total configurations for character classes and races.",
+        EntityNounTitle = "Character Class And Race Innate Total")]
     public virtual InnateTotalsGameConfiguration[]? CharacterClassAndRaceInnateTotals { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
-        Title = "Activations",
-        Summary = "Collection of activation configurations.",
-        DataType = "ActivationGameConfiguration[]?")]
     [ConfigurationCollection(
         "Activations",
-        EntityNoun = "Activation")]
+        Title = "Activations",
+        Summary = "Collection of activation configurations.",
+        EntityNounTitle = "Activation")]
     public virtual ActivationGameConfiguration[]? Activations { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Item Filters",
-        Summary = "Collection of item filter configurations.",
-        DataType = "ItemFilterGameConfiguration[]?")]
     [ConfigurationCollection(
         "ItemFilters",
-        EntityNoun = "Item Filter")]
+        Title = "Item Filters",
+        Summary = "Collection of item filter configurations.",
+        EntityNounTitle = "Item Filter")]
     public virtual ItemFilterGameConfiguration[]? ItemFilters { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Product Of Sums Bool Functions",
-        Summary = "Collection of conditional (product-of-sums) boolean function configurations.",
-        DataType = "ConditionalGameConfiguration[]?")]
     [ConfigurationCollection(
         "ProductOfSumsBoolFunctions",
-        EntityNoun = "Conditional")]
+        Title = "Product Of Sums Bool Functions",
+        Summary = "Collection of conditional (product-of-sums) boolean function configurations.",
+        EntityNounTitle = "Conditional")]
     public virtual ConditionalGameConfiguration[]? ProductOfSumsBoolFunctions { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Recharge Item Scripts",
-        Summary = "Collection of recharge-item script configurations.",
-        DataType = "RechargeItemScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "RechargeItemScripts",
-        EntityNoun = "Recharge Item Script")]
+        Title = "Recharge Item Scripts",
+        Summary = "Collection of recharge-item script configurations.",
+        EntityNounTitle = "Recharge Item Script")]
     public virtual RechargeItemScriptGameConfiguration[]? RechargeItemScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Talents",
-        Summary = "Collection of talent configurations.",
-        DataType = "TalentGameConfiguration[]?")]
     [ConfigurationCollection(
         "Talents",
-        EntityNoun = "Talent")]
+        Title = "Talents",
+        Summary = "Collection of talent configurations.",
+        EntityNounTitle = "Talent")]
     public virtual TalentGameConfiguration[]? Talents { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Teleport Self Scripts",
-        Summary = "Collection of teleport-self script configurations.",
-        DataType = "TeleportSelfScriptGameConfiguration[]?")]
     [ConfigurationCollection(
         "TeleportSelfScripts",
-        EntityNoun = "Teleport Self Script")]
+        Title = "Teleport Self Scripts",
+        Summary = "Collection of teleport-self script configurations.",
+        EntityNounTitle = "Teleport Self Script")]
     public virtual TeleportSelfScriptGameConfiguration[]? TeleportSelfScripts { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Mapped Item Enhancements",
-        Summary = "Collection of mapped-item enhancement configurations.",
-        DataType = "MappedItemEnhancementGameConfiguration[]?")]
     [ConfigurationCollection(
         "MappedItemEnhancements",
-        EntityNoun = "Mapped Item Enhancement")]
+        Title = "Mapped Item Enhancements",
+        Summary = "Collection of mapped-item enhancement configurations.",
+        EntityNounTitle = "Mapped Item Enhancement")]
     public virtual MappedItemEnhancementGameConfiguration[]? MappedItemEnhancements { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Chest Traps",
-        Summary = "Collection of chest-trap configurations.",
-        DataType = "ChestTrapGameConfiguration[]?")]
     [ConfigurationCollection(
         "ChestTraps",
-        EntityNoun = "Chest Trap")]
+        Title = "Chest Traps",
+        Summary = "Collection of chest-trap configurations.",
+        EntityNounTitle = "Chest Trap")]
     public virtual ChestTrapGameConfiguration[]? ChestTraps { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string[]?",
+        Title = "Game Tick Event Binding Keys",
+        Description = "Binding keys for events that occur on each game tick.")]
+    public virtual string[]? GameTickEventBindingKeys { get; set; } = null;
+
+    [ConfigurationProperty("int",
+        Title = "Max Monster Count",
+        Description = "Maximum number of monsters allowed.")]
+    public virtual int MaxMonsterCount { get; set; } = 512;
+
+    [ConfigurationProperty("int",
+        Title = "Compact Monster Cut In",
+        Description = "Number of monsters at which compacting begins.")]
+    public virtual int CompactMonsterCutIn { get; set; } = 32;
+
+    [ConfigurationProperty("int",
+        Title = "Compact Monster Cut Out Target",
+        Description = "Target number of monsters to reduce to when compacting.")]
+    public virtual int CompactMonsterCutOutTarget { get; set; } = 64;
+
+    [ConfigurationProperty("int?",
+        Title = "Max Message Log Length",
+        Description = "Number of log items that the message history may store. Null indicates no limit.")]
+    public virtual int? MaxMessageLogLength { get; set; } = 2048;
+
+    [ConfigurationProperty("int",
+        Title = "Follow Distance",
+        Description = "Distance at which followers remain from the player.")]
+    public virtual int FollowDistance { get; set; } = 4;
+
+    [ConfigurationProperty("int",
+        Title = "Decay Rate",
+        Description = "Rate at which certain game elements decay.")]
+    public virtual int DecayRate { get; set; } = 10;
+
+    [ConfigurationProperty("int",
+        Title = "Patron Resting Favour",
+        Description = "Favour amount awarded when resting with a patron.")]
+    public virtual int PatronRestingFavour { get; set; } = 30;
+
+    [ConfigurationProperty("string?",
+        Title = "Dungeon View Binding Key",
+        Description = "Binding key for the dungeon view.")]
+    public virtual string? DungeonViewBindingKey { get; set; } = null;
+
+    [ConfigurationProperty("string?",
+        Title = "Startup Town Name",
+        Description = "Name of the town where the player will start, or null to choose a random startup town from available towns.")]
+    public virtual string? StartupTownName { get; set; } = null;
+
+    [ConfigurationProperty("string[]?",
+        Title = "Gold Factories Binding Keys",
+        Description = "Binding keys for gold factories.")]
+    public virtual string[]? GoldFactoriesBindingKeys { get; set; } = null;
+
+    [ConfigurationProperty("string",
+        Title = "Gold Item Is Great Probability Expression",
+        Description = "Probability expression that determines whether a gold-containing item is considered 'great'.")]
+    public virtual string? GoldItemIsGreatProbabilityExpression { get; set; } = "0.05"; // 1 in 20 or 5%
+
+    [ConfigurationProperty("string[]?",
+        Title = "Shopkeeper Accepted Comments",
+        Description = "Accepted shopkeeper comment strings.")]
+    public virtual string[]? ShopkeeperAcceptedComments { get; set; } = null;
+
+    [ConfigurationProperty("string[]?",
+        Title = "Illegible Flavor Syllables",
+        Description = "Syllables used to represent illegible flavors.")]
+    public virtual string[]? IllegibleFlavorSyllables { get; set; } = null;
+
+    [ConfigurationProperty("string[]?",
+        Title = "Find Quests",
+        Description = "Find-quest strings.")]
+    public virtual string[]? FindQuests { get; set; } = null;
+
+    [ConfigurationProperty("string[]?",
+        Title = "Elvish Texts",
+        Description = "Elvish text strings.")]
+    public virtual string[]? ElvishTexts { get; set; } = null;
+
+    [ConfigurationProperty("string[]?",
+        Title = "Funny Descriptions",
+        Description = "Funny description strings.")]
+    public virtual string[]? FunnyDescriptions { get; set; } = null;
+
+    [ConfigurationProperty("string[]?",
+        Title = "Funny Comments",
+        Description = "Funny comment strings.")]
+    public virtual string[]? FunnyComments { get; set; } = null;
+
+    [ConfigurationProperty("string[]?",
+        Title = "Horrific Descriptions",
+        Description = "Horrific description strings.")]
+    public virtual string[]? HorrificDescriptions { get; set; } = null;
+
+    [ConfigurationProperty("int[]",
         Title = "Required Experience Per Level",
-        Summary = "Array of required experience values for each level.",
-        DataType = "int[]")]
-    public virtual int[] RequiredExperiencePerLevel => new int[] // TODO: Need defaults removed.
+        Description = "Array of required experience values for each level.")]
+    public virtual int[] RequiredExperiencePerLevel { get; set; } = new int[] // TODO: Need defaults removed.
     {
         10, 25, 45, 70, 100, 140, 200, 280, 380, 500, 650, 850, 1100, 1400, 1800, 2300, 2900, 3600, 4400, 5400,
         6800, 8400, 10200, 12500, 17500, 25000, 35000, 50000, 75000, 100000, 150000, 200000, 275000, 350000, 450000,
@@ -1140,11 +942,10 @@ public class GameConfiguration
         4000000, 4500000, 5000000
     };
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int[]",
         Title = "Extract Energy",
-        Summary = "Energy extracted per speed class.",
-        DataType = "int[]")]
-    public virtual int[] ExtractEnergy => new int[] // TODO: Need defaults removed.
+        Description = "Energy extracted per speed class.")]
+    public virtual int[] ExtractEnergy { get; set; } = new int[] // TODO: Need defaults removed.
     {
 	/* Slow 0-9 */       1,  1,  1,  1,  1,  1,  1,  1,  1,  1,
 	/* Slow 10-19 */     1,  1,  1,  1,  1,  1,  1,  1,  1,  1,
@@ -1168,11 +969,10 @@ public class GameConfiguration
 	/* Fast 190-199 */  49, 49, 49, 49, 49, 49, 49, 49, 49, 49
     };
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int[][]",
         Title = "Blows Table",
-        Summary = "Table describing number of blows by attack/speed group.",
-        DataType = "int[][]")]
-    public virtual int[][] BlowsTable => new int[][]
+        Description = "Table describing number of blows by attack/speed group.")]
+    public virtual int[][] BlowsTable { get; set; } = new int[][]
     {
         new[] {1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3},
         new[] {1, 1, 1, 1, 2, 2, 3, 3, 3, 4, 4, 4},

@@ -5,7 +5,7 @@ internal class ResistElementsMutationScript : ActiveMutationScript
     public override string Name => "resist elements";
     public override void ExecuteScript()
     {
-        int num = Game.ExperienceLevel.IntValue / 10;
+        int num = Game.ExperienceLevel.Value / 10;
         int dur = base.Game.DieRoll(20) + 20;
         if (base.Game.RandomLessThan(5) < num)
         {

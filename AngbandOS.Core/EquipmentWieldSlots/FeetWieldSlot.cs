@@ -13,7 +13,7 @@ internal class FeetWieldSlot : EquipmentWieldSlot
     public override int[] InventorySlots => new int[] { InventorySlotEnum.Feet };
     public override string MentionUse(int? index) => "On feet";
     public override string DescribeItemLocation(Item oPtr) => "wearing on your feet";
-    public override int BareArmorClassBonus => Game.ExperienceLevel.IntValue / 3;
+    public override int BareArmorClassBonus => Game.ExperienceLevel.Value / 3;
     public override bool IsWeightRestricting => true;
     public override bool IsArmor => true;
     public override int SortOrder => 13;

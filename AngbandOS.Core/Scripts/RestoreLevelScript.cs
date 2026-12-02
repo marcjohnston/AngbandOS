@@ -22,10 +22,10 @@ internal class RestoreLevelScript : Script, IScript, ICastSpellScript, IEatOrQua
     public IdentifiedResultEnum ExecuteEatOrQuaffScript()
     {
         // Restore life levels restores any lost experience
-        if (Game.ExperiencePoints.IntValue < Game.MaxExperienceGained.IntValue)
+        if (Game.ExperiencePoints.Value < Game.MaxExperienceGained.Value)
         {
             Game.MsgPrint("You feel your life energies returning.");
-            Game.ExperiencePoints.IntValue = Game.MaxExperienceGained.IntValue;
+            Game.ExperiencePoints.SetValue(Game.MaxExperienceGained.Value);
             Game.CheckExperience();
             return IdentifiedResultEnum.True;
         }

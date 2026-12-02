@@ -17,9 +17,9 @@ internal class RestoreManaScript : Script, IEatOrQuaffScript
     public IdentifiedResultEnum ExecuteEatOrQuaffScript()
     {
         // Restore mana restores your to maximum mana
-        if (Game.Mana.IntValue < Game.MaxMana.IntValue)
+        if (Game.Mana.Value < Game.MaxMana.Value)
         {
-            Game.Mana.IntValue = Game.MaxMana.IntValue;
+            Game.Mana.SetValue(Game.MaxMana.Value);
             Game.FractionalMana = 0;
             Game.MsgPrint("Your feel your head clear.");
             return IdentifiedResultEnum.True;

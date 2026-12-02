@@ -4,9 +4,8 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class RangeLearnedKnowledgeGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Range Expression Text",
-        Summary = "The expression that defines the range value learned from this knowledge.",
-        DataType = "string")]
+        Description = "The expression that defines the range value learned from this knowledge.")]
     public virtual string RangeExpressionText { get; set; }
 }

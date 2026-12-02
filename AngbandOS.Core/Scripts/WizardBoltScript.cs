@@ -30,8 +30,8 @@ internal class WizardBoltScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        int tx = Game.MapX.IntValue + (99 * Game.KeypadDirectionXOffset[dir]); // TODO: Fix the 99*
-        int ty = Game.MapY.IntValue + (99 * Game.KeypadDirectionYOffset[dir]); // TODO: Fix the 99*
+        int tx = Game.MapX.Value + (99 * Game.KeypadDirectionXOffset[dir]); // TODO: Fix the 99*
+        int ty = Game.MapY.Value + (99 * Game.KeypadDirectionYOffset[dir]); // TODO: Fix the 99*
         bool stop = true;
         if (dir == 5 && Game.TargetWho != null)
         {

@@ -28,12 +28,12 @@ internal class YellowSignScript : Script, IScript, ICastSpellScript, IActivateIt
     /// <returns></returns>
     public void ExecuteScript()
     {
-        if (!Game.GridOpenNoItem(Game.MapY.IntValue, Game.MapX.IntValue))
+        if (!Game.GridOpenNoItem(Game.MapY.Value, Game.MapX.Value))
         {
             Game.MsgPrint("The object resists the spell.");
             return;
         }
-        Game.CaveSetFeat(Game.MapY.IntValue, Game.MapX.IntValue, Game.SingletonRepository.Get<Tile>(nameof(YellowSignSigilTile)));
+        Game.CaveSetFeat(Game.MapY.Value, Game.MapX.Value, Game.SingletonRepository.Get<Tile>(nameof(YellowSignSigilTile)));
     }
-    public string LearnedDetails => $"dam 7d7+{Game.ExperienceLevel.IntValue / 2}";
+    public string LearnedDetails => $"dam 7d7+{Game.ExperienceLevel.Value / 2}";
 }

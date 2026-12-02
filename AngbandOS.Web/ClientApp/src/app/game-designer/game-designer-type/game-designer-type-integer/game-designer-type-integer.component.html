@@ -1,13 +1,7 @@
-@if (activePropertyMetadataAndConfiguration !== undefined) {
-<div id="container">
+<div id="container" *ngIf="propertyMetadataAndConfiguration !== undefined">
   <div id="input-div">
     <input #input type="text" [ngModel]="getValue()" (input)="validate()" (change)="setValue()" />
-    @if (unmodifiedValue !== getValue() || errorMessage !== '') {
-      <span id="modified-span"><mat-icon class="game-designer-undo-icon" (click)="undo()">undo</mat-icon></span>
-    }
+    <span id="modified-span" *ngIf="unmodifiedValue !== getValue() || errorMessage !== ''"><mat-icon class="game-designer-undo-icon" (click)="undo()">undo</mat-icon></span>
   </div>
-  @if (errorMessage !== '') {
-    <span class="game-designer-error-message-span">{{errorMessage}}</span>
-  }  
+  <span class="game-designer-error-message-span" *ngIf="errorMessage !== ''">{{errorMessage}}</span>
 </div>
-}

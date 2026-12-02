@@ -10,5 +10,5 @@ namespace AngbandOS.Core.Functions;
 internal class HasBlindnessResistanceBoolFunction : BoolFunction
 {
     private HasBlindnessResistanceBoolFunction(Game game) : base(game) { } // This object is a singleton.
-    public override bool BoolValue => Game.HasBlindnessResistance;
+    public override bool GetBoolValue => Game.HasBlindnessResistance;
 }

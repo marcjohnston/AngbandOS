@@ -17,13 +17,13 @@ internal class DreadCurseMonsterSpellOnPlayerScript : Script, IScriptMonster
         }
         else
         {
-            int dummy = (65 + base.Game.DieRoll(25)) * Game.Health.IntValue / 100;
+            int dummy = (65 + base.Game.DieRoll(25)) * Game.Health.Value / 100;
             Game.MsgPrint("Your feel your life fade away!");
             Game.TakeHit(dummy, monster.Name);
             Game.CurseEquipment(100, 20);
-            if (Game.Health.IntValue < 1)
+            if (Game.Health.Value < 1)
             {
-                Game.Health.IntValue = 1;
+                Game.Health.SetValue(1);
             }
         }
     }

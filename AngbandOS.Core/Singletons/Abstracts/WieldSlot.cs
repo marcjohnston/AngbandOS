@@ -126,7 +126,11 @@ internal abstract class WieldSlot : IEnumerable<int>, IItemContainer, IGetKey, I
     /// Hooks into the ProcessWorld event.  All inventory slots receive this event and can perform additional processing based on the items being carried, either in a pack or by being
     /// worn/wielded.  Does nothing, by default.
     /// </summary>
-    public virtual void ProcessWorld(ProcessWorldEventArgs processWorldEventArgs) { }
+    public virtual void ProcessWorld() { }
+
+    protected virtual string? DisableRegenerationConditionalBindingKey => null;
+
+    public Conditional? DisableRegeneration { get; private set; }
 
     /// <summary>
     /// Returns the zero-based sort order when displayed in a list with other inventory slots.  Lower numbers show before higher numbers.
@@ -249,7 +253,10 @@ internal abstract class WieldSlot : IEnumerable<int>, IItemContainer, IGetKey, I
     public virtual string Key => GetType().Name;
 
     public string GetKey => Key;
-    public void Bind() { }
+    public void Bind() 
+    {
+        DisableRegeneration = Game.SingletonRepository.GetNullable<Conditional>(DisableRegenerationConditionalBindingKey);
+    }
     public void RestoreGame(RestoreGameState restoreGameState) { }
     public void InitializationComplete() { }
 }

@@ -11,7 +11,7 @@ internal class FlatulentRandomMutationScript : UniversalScript
             Game.MsgPrint("BRRAAAP! Oops.");
             Game.MsgPrint(string.Empty);
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PoisonGasProjectile));
-            projectile.TargetedFire(0, Game.ExperienceLevel.IntValue, 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(0, Game.ExperienceLevel.Value, 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
     }
 }

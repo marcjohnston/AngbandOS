@@ -7,21 +7,18 @@ public class CharacterClassAbilityGameConfiguration : CompositeSingletonGameConf
 {
     public sealed override string?[] CompositeKeys => new string?[] { CharacterClassBindingKey, AbilityBindingKey }; // CONFIRMED
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "Bonus",
-        Summary = "The bonus applied to the ability for this character class.",
-        DataType = "int")]
+        Description = "The bonus applied to the ability for this character class.")]
     public virtual int Bonus { get; set; } = 0;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Character Class Binding Key",
-        Summary = "The binding key identifying the character class.",
-        DataType = "string")]
+        Description = "The binding key identifying the character class.")]
     public virtual string CharacterClassBindingKey { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Ability Binding Key",
-        Summary = "The binding key identifying the ability.",
-        DataType = "string")]
+        Description = "The binding key identifying the ability.")]
     public virtual string AbilityBindingKey { get; set; }
 }

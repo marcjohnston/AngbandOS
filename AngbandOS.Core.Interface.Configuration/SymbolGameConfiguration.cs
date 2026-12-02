@@ -4,21 +4,18 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class SymbolGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("char",
         Title = "Character",
-        Summary = "Specifies the character used to render the symbol.",
-        DataType = "char")]
+        Description = "Specifies the character used to render the symbol.")]
     public virtual char Character { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("char?",
         Title = "Query Character",
-        Summary = "Specifies the optional character used when querying the symbol.",
-        DataType = "char?")]
+        Description = "Specifies the optional character used when querying the symbol.")]
     public virtual char? QueryCharacter { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Name",
-        Summary = "Specifies the name of the symbol.",
-        DataType = "string")]
+        Description = "Specifies the name of the symbol.")]
     public virtual string Name { get; set; }
 }

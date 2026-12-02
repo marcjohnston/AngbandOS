@@ -23,7 +23,7 @@ internal class SpellOfWonderScript : Script, IScript, ICastSpellScript
     {
         IntegerExpression roll = Game.ComputeIntegerExpression(Game.CharacterClass.SpellOfWonderBeamProbabilityRoll);
         int beam = roll.Value;
-        int die = Game.DieRoll(100) + (Game.ExperienceLevel.IntValue / 5);
+        int die = Game.DieRoll(100) + (Game.ExperienceLevel.Value / 5);
         if (!Game.GetDirectionWithAim(out int dir))
         {
             return;
@@ -52,17 +52,17 @@ internal class SpellOfWonderScript : Script, IScript, ICastSpellScript
         }
         else if (die < 36)
         {
-            Game.FireBoltOrBeam(beam - 10, Game.SingletonRepository.Get<Projectile>(nameof(MissileProjectile)), dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.IntValue - 1) / 5), 4));
+            Game.FireBoltOrBeam(beam - 10, Game.SingletonRepository.Get<Projectile>(nameof(MissileProjectile)), dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.Value - 1) / 5), 4));
         }
         else if (die < 41)
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(OldConfuseProjectile));
-             projectile.TargetedFire(dir, Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+             projectile.TargetedFire(dir, Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
         }
         else if (die < 46)
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PoisonGasProjectile));
-            projectile.TargetedFire(dir, 20 + (Game.ExperienceLevel.IntValue / 2), 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(dir, 20 + (Game.ExperienceLevel.Value / 2), 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
         else if (die < 51)
         {
@@ -71,19 +71,19 @@ internal class SpellOfWonderScript : Script, IScript, ICastSpellScript
         }
         else if (die < 56)
         {
-            Game.FireBoltOrBeam(beam - 10, Game.SingletonRepository.Get<Projectile>(nameof(ElectricityProjectile)), dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+            Game.FireBoltOrBeam(beam - 10, Game.SingletonRepository.Get<Projectile>(nameof(ElectricityProjectile)), dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
         }
         else if (die < 61)
         {
-            Game.FireBoltOrBeam(beam - 10, Game.SingletonRepository.Get<Projectile>(nameof(ColdProjectile)), dir, Game.DiceRoll(5 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+            Game.FireBoltOrBeam(beam - 10, Game.SingletonRepository.Get<Projectile>(nameof(ColdProjectile)), dir, Game.DiceRoll(5 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
         }
         else if (die < 66)
         {
-            Game.FireBoltOrBeam(beam, Game.SingletonRepository.Get<Projectile>(nameof(AcidProjectile)), dir, Game.DiceRoll(6 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+            Game.FireBoltOrBeam(beam, Game.SingletonRepository.Get<Projectile>(nameof(AcidProjectile)), dir, Game.DiceRoll(6 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
         }
         else if (die < 71)
         {
-            Game.FireBoltOrBeam(beam, Game.SingletonRepository.Get<Projectile>(nameof(FireProjectile)), dir, Game.DiceRoll(8 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+            Game.FireBoltOrBeam(beam, Game.SingletonRepository.Get<Projectile>(nameof(FireProjectile)), dir, Game.DiceRoll(8 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
         }
         else if (die < 76)
         {
@@ -92,22 +92,22 @@ internal class SpellOfWonderScript : Script, IScript, ICastSpellScript
         else if (die < 81)
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(ElectricityProjectile));
-            projectile.TargetedFire(dir, 30 + (Game.ExperienceLevel.IntValue / 2), 2, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(dir, 30 + (Game.ExperienceLevel.Value / 2), 2, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
         else if (die < 86)
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(AcidProjectile));
-            projectile.TargetedFire(dir, 40 + Game.ExperienceLevel.IntValue, 2, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(dir, 40 + Game.ExperienceLevel.Value, 2, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
         else if (die < 91)
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(IceProjectile));
-            projectile.TargetedFire(dir, 70 + Game.ExperienceLevel.IntValue, 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(dir, 70 + Game.ExperienceLevel.Value, 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
         else if (die < 96)
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(FireProjectile));
-            projectile.TargetedFire(dir, 80 + Game.ExperienceLevel.IntValue, 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(dir, 80 + Game.ExperienceLevel.Value, 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
         else if (die < 101)
         {
@@ -115,11 +115,11 @@ internal class SpellOfWonderScript : Script, IScript, ICastSpellScript
         }
         else if (die < 104)
         {
-            Game.Earthquake(Game.MapY.IntValue, Game.MapX.IntValue, 12);
+            Game.Earthquake(Game.MapY.Value, Game.MapX.Value, 12);
         }
         else if (die < 106)
         {
-            Game.DestroyArea(Game.MapY.IntValue, Game.MapX.IntValue, 15);
+            Game.DestroyArea(Game.MapY.Value, Game.MapX.Value, 15);
         }
         else if (die < 108)
         {

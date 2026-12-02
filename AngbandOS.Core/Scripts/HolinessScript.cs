@@ -21,7 +21,7 @@ internal class HolinessScript : Script, IReadScrollOrUseStaffScript
         {
             isIdentified = true;
         }
-        int k = 3 * Game.ExperienceLevel.IntValue;
+        int k = 3 * Game.ExperienceLevel.Value;
         if (Game.ProtectionFromEvilTimer.AddTimer(Game.DieRoll(25) + k))
         {
             isIdentified = true;

@@ -86,7 +86,7 @@ internal sealed class MapWidget : Widget, IGetKey, IToJson, ISaveGameState
                 Game.Screen.Print(a, c, y - offsetY, x - offsetX); // TODO: The - is weird and should be +
             }
         }
-        Game.ConsoleView.RefreshMapLocation(Game.MapY.IntValue, Game.MapX.IntValue);
+        Game.ConsoleView.RefreshMapLocation(Game.MapY.Value, Game.MapX.Value);
 
         // Restore the cursor visible.
         Game.Screen.CursorVisible = v;

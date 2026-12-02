@@ -21,27 +21,27 @@ internal class CreateStairsScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        if (!Game.CaveValidBold(Game.MapY.IntValue, Game.MapX.IntValue))
+        if (!Game.CaveValidBold(Game.MapY.Value, Game.MapX.Value))
         {
             Game.MsgPrint("The object resists the spell.");
             return;
         }
-        Game.DeleteObject(Game.MapY.IntValue, Game.MapX.IntValue);
-        if (Game.CurrentDepth <= 0)
+        Game.DeleteObject(Game.MapY.Value, Game.MapX.Value);
+        if (Game.CurrentDepth.Value <= 0)
         {
-            Game.CaveSetFeat(Game.MapY.IntValue, Game.MapX.IntValue, Game.DownStaircaseTile);
+            Game.CaveSetFeat(Game.MapY.Value, Game.MapX.Value, Game.DownStaircaseTile);
         }
-        else if (Game.IsQuest(Game.CurrentDepth) || Game.CurrentDepth >= Game.CurDungeon.MaxLevel)
+        else if (Game.IsQuest(Game.CurrentDepth.Value) || Game.CurrentDepth.Value >= Game.CurDungeon.MaxLevel)
         {
-            Game.CaveSetFeat(Game.MapY.IntValue, Game.MapX.IntValue, Game.CurDungeon.Tower ? Game.DownStaircaseTile : Game.UpStaircaseTile);
+            Game.CaveSetFeat(Game.MapY.Value, Game.MapX.Value, Game.CurDungeon.Tower ? Game.DownStaircaseTile : Game.UpStaircaseTile);
         }
         else if (Game.RandomLessThan(100) < 50)
         {
-            Game.CaveSetFeat(Game.MapY.IntValue, Game.MapX.IntValue, Game.DownStaircaseTile);
+            Game.CaveSetFeat(Game.MapY.Value, Game.MapX.Value, Game.DownStaircaseTile);
         }
         else
         {
-            Game.CaveSetFeat(Game.MapY.IntValue, Game.MapX.IntValue, Game.UpStaircaseTile);
+            Game.CaveSetFeat(Game.MapY.Value, Game.MapX.Value, Game.UpStaircaseTile);
         }
     }
     public string LearnedDetails => "";

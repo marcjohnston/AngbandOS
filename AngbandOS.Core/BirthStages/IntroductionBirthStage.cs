@@ -59,7 +59,7 @@ internal class IntroductionBirthStage : BirthStage
 
     private string[]? GetMenu()
     {
-        Game.PlayerName.StringValue = Game._prevName;
+        Game.PlayerName.SetValue(Game._prevName);
         Game.Gender = Game._prevSex;
         Game.Race = Game._prevRace;
         Game.CharacterClass = Game._prevCharacterClass;
@@ -106,7 +106,7 @@ internal class IntroductionBirthStage : BirthStage
                 Game.Race = Game.SingletonRepository.Get<Race>(raceIndex);
                 Game.GetFirstLevelMutation = Game.Race.AutomaticallyGainsFirstLevelMutationAtBirth;
             }
-            while ((Game.Race.Choice & (1L << Game.CharacterClass.ID)) == 0);
+            while (!Game.Race.RandomSelectionAvailableCharacterClasses.Contains(Game.CharacterClass));
 
             // Use a weighted random to choose a the realms.
             Game.PrimaryRealm = new WeightedRandom<Realm>(Game, Game.CharacterClass.AvailablePrimaryRealms).ChooseOrDefault();
@@ -121,7 +121,7 @@ internal class IntroductionBirthStage : BirthStage
             Gender[] availableRandomGenders = Game.SingletonRepository.Get<Gender>().Where(_gender => _gender.CanBeRandomlySelected).ToArray();
             int genderIndex = Game.RandomBetween(0, availableRandomGenders.Length - 1);
             Game.Gender = availableRandomGenders[genderIndex];
-            Game.PlayerName.StringValue = Game.Race.CreateRandomName();
+            Game.PlayerName.SetValue(Game.Race.CreateRandomName());
             Game.Generation = 1;
             return Game.SingletonRepository.Get<BirthStage>(nameof(ConfirmationBirthStage));
         }
@@ -134,13 +134,13 @@ internal class IntroductionBirthStage : BirthStage
             Game.SecondaryRealm = Game._prevSecondaryRealm;
             Game.God = Game.CharacterClass.DefaultDeity(Game.SecondaryRealm);
             Game.Gender = Game._prevSex;
-            Game.PlayerName.StringValue = Game._prevName;
+            Game.PlayerName.SetValue(Game._prevName);
             Game.Generation = Game._prevGeneration + 1;
             return Game.SingletonRepository.Get<BirthStage>(nameof(ConfirmationBirthStage));
         }
         else
         {
-            Game.PlayerName.StringValue = "";
+            Game.PlayerName.SetValue("");
             Game.Generation = 1;
             Game.Gender = null; // Wait until the player has selected the gender.
             Game.CharacterClass = null; // Wait until the player has selected the character class.

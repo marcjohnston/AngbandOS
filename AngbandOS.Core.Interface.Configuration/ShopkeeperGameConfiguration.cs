@@ -10,28 +10,24 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class ShopkeeperGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Maximum Cost",
-        Summary = "Specifies the maximum cost of items handled by the shopkeeper.",
-        DataType = "int")]
+        Description = "Specifies the maximum cost of items handled by the shopkeeper.")]
     public virtual int MaxCost { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Minimum Inflate",
-        Summary = "Specifies the minimum inflation applied by the shopkeeper.",
-        DataType = "int")]
+        Description = "Specifies the minimum inflation applied by the shopkeeper.")]
     public virtual int MinInflate { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Name",
-        Summary = "Specifies the name of the shopkeeper.",
-        DataType = "string")]
+        Description = "Specifies the name of the shopkeeper.")]
     public virtual string Name { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string?",
         Title = "Race Name",
-        Summary = "Specifies the race name of the shopkeeper. When null, no race is specified.",
-        DataType = "string?")]
+        Description = "Specifies the race name of the shopkeeper. When null, no race is specified.")]
     public virtual string? RaceName { get; set; }
 }
 

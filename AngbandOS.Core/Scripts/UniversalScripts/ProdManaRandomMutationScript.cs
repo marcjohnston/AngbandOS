@@ -16,6 +16,6 @@ internal class ProdManaRandomMutationScript : UniversalScript
         // Get a direction.  We do not care if the player cancels the direction, we will release the energy anyway.
         Game.GetDirectionWithAim(out int direction);
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(ManaProjectile));
-        projectile.TargetedFire(direction, Game.ExperienceLevel.IntValue * 2, 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(direction, Game.ExperienceLevel.Value * 2, 3, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
     }
 }

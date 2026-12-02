@@ -24,12 +24,12 @@ internal class HasteScript : Script, IScript, ICastSpellScript
     {
         if (Game.HasteTimer.Value == 0)
         {
-            Game.HasteTimer.SetTimer(Game.DieRoll(20 + Game.ExperienceLevel.IntValue) + Game.ExperienceLevel.IntValue);
+            Game.HasteTimer.SetTimer(Game.DieRoll(20 + Game.ExperienceLevel.Value) + Game.ExperienceLevel.Value);
         }
         else
         {
             Game.HasteTimer.AddTimer(Game.DieRoll(5));
         }
     }
-    public string LearnedDetails => $"dur {Game.ExperienceLevel.IntValue}+d{Game.ExperienceLevel.IntValue + 20}";
+    public string LearnedDetails => $"dur {Game.ExperienceLevel.Value}+d{Game.ExperienceLevel.Value + 20}";
 }

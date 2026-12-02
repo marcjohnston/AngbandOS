@@ -16,7 +16,7 @@ internal class AcquirementIdentifableAndUsedScript : Script, IReadScrollOrUseSta
     /// <returns></returns>
     public IdentifiedAndUsedResult ExecuteReadScrollOrUseStaffScript()
     {
-        Game.Acquirement(Game.MapY.IntValue, Game.MapX.IntValue, 1, true);
+        Game.Acquirement(Game.MapY.Value, Game.MapX.Value, 1, true);
         return new IdentifiedAndUsedResult(true, true);
     }
 }

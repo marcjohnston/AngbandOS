@@ -8,8 +8,8 @@ internal class VampireRacialPowerScript : Script, IScript
     {
         if (Game.GetDirectionNoAim(out int direction))
         {
-            int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[direction];
-            int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[direction];
+            int y = Game.MapY.Value + Game.KeypadDirectionYOffset[direction];
+            int x = Game.MapX.Value + Game.KeypadDirectionXOffset[direction];
             GridTile tile = Game.Grid[y][x];
             if (tile.Monster is null)
             {
@@ -18,12 +18,12 @@ internal class VampireRacialPowerScript : Script, IScript
             else
             {
                 Game.MsgPrint("You grin and bare your fangs...");
-                int damage = Game.ExperienceLevel.IntValue + (Game.DieRoll(Game.ExperienceLevel.IntValue) * Math.Max(1, Game.ExperienceLevel.IntValue / 10));
+                int damage = Game.ExperienceLevel.Value + (Game.DieRoll(Game.ExperienceLevel.Value) * Math.Max(1, Game.ExperienceLevel.Value / 10));
                 Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(OldDrainLifeProjectile));
                 IsNoticedEnum isNoticed = projectile.TargetedFire(direction, damage, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
                 if (isNoticed == IsNoticedEnum.True)
                 {
-                    if (Game.Food.IntValue < Constants.PyFoodFull)
+                    if (Game.Food.Value < Constants.PyFoodFull)
                     {
                         Game.RestoreHealth(damage);
                     }
@@ -31,8 +31,8 @@ internal class VampireRacialPowerScript : Script, IScript
                     {
                         Game.MsgPrint("You were not hungry.");
                     }
-                    damage = Game.Food.IntValue + Math.Min(5000, 100 * damage);
-                    if (Game.Food.IntValue < Constants.PyFoodMax)
+                    damage = Game.Food.Value + Math.Min(5000, 100 * damage);
+                    if (Game.Food.Value < Constants.PyFoodMax)
                     {
                         Game.SetFood(damage >= Constants.PyFoodMax ? Constants.PyFoodMax - 1 : damage);
                     }

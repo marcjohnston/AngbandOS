@@ -5,20 +5,18 @@ namespace AngbandOS.Core.Interface.Configuration;
 public class SummonWeightedRandomGameConfiguration : NonCompositeSingletonGameConfiguration
 {
     [ConfigurationTupleItem(
-        "Item1",
-        Title = "Item 1")]
+        "Name",
+        Title = "Name")]
     [ConfigurationTupleItem(
-        "Item2",
-        Title = "Item 2")]
-    [ConfigurationMetadata(
+        "Weight",
+        Title = "Weight")]
+    [ConfigurationProperty("(string Name, int Weight)[]",
         Title = "Name and Weight Bindings",
-        Summary = "Specifies the summon names and their associated weights used for weighted random selection.",
-        DataType = "(string, int)[]")]
-    public virtual (string, int)[] NameAndWeightBindings { get; set; }
+        Description = "Specifies the summon names and their associated weights used for weighted random selection.")]
+    public virtual (string Name, int Weight)[] NameAndWeightBindings { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Learned Details",
-        Summary = "Specifies the information revealed when the summon is learned.",
-        DataType = "string")]
+        Description = "Specifies the information revealed when the summon is learned.")]
     public virtual string LearnedDetails { get; set; } = "";
 }

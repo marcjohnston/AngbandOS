@@ -39,51 +39,5 @@ internal class RestInRoomScript : Script, IScript, ICastSpellScript
             Game.MsgPrint("You awake refreshed for the new day.");
             Game.MsgPrint("You eat a hearty breakfast.");
         }
-        Game.DecayFavour();
-        Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateHealthFlaggedAction)).Set();
-        Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateManaFlaggedAction)).Set();
-        Game.SetFood(Constants.PyFoodMax - 1);
-        foreach (Town town in Game.SingletonRepository.Get<Town>())
-        {
-            foreach (Store store in town.Stores)
-            {
-                if (store.StoreFactory.PerformsMaintenanceWhenResting)
-                {
-                    store.StoreMaint();
-                }
-            }
-        }
-        // TODO: This is missing telepathy
-        Game.HasteTimer.SetValue();
-        Game.SlowTimer.SetValue();
-        Game.BlindnessTimer.SetValue();
-        Game.ParalysisTimer.SetValue();
-        Game.ConfusionTimer.SetValue();
-        Game.FearTimer.SetValue();
-        Game.HallucinationsTimer.SetValue();
-        Game.PoisonTimer.SetValue();
-        Game.BleedingTimer.SetValue();
-        Game.StunTimer.SetValue();
-        Game.ProtectionFromEvilTimer.SetValue();
-        Game.InvulnerabilityTimer.SetValue();
-        Game.HeroismTimer.SetValue();
-        Game.SuperheroismTimer.SetValue();
-        Game.StoneskinTimer.SetValue();
-        Game.RunScript(nameof(BlessingQuietResetTimerScript));
-        Game.SeeInvisibilityTimer.SetValue();
-        Game.EtherealnessTimer.SetValue();
-        Game.InfravisionTimer.SetValue();
-        Game.RunScript(nameof(AcidResistanceQuietResetTimerScript));
-        Game.LightningResistanceTimer.SetValue();
-        Game.RunScript(nameof(FireResistanceQuietResetTimerScript));
-        Game.ColdResistanceTimer.SetValue();
-        Game.PoisonResistanceTimer.SetValue();
-        Game.Health.IntValue = Game.MaxHealth.IntValue;
-        Game.Mana.IntValue = Game.MaxMana.IntValue;
-        Game.BlindnessTimer.SetValue();
-        Game.ConfusionTimer.SetValue();
-        Game.StunTimer.SetValue();
-        Game.NewLevelFlag = true;
-        Game.CameFrom = LevelStartEnum.StartWalk;
     }
 }

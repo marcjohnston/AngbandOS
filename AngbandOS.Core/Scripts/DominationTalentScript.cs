@@ -11,14 +11,14 @@ internal class DominationTalentScript : UniversalScript
     private DominationTalentScript(Game game) : base(game) { }
     public override void ExecuteScript()
     {
-        if (Game.ExperienceLevel.IntValue < 30)
+        if (Game.ExperienceLevel.Value < 30)
         {
             if (!Game.GetDirectionWithAim(out int dir))
             {
                 return;
             }
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(DominationProjectile));
-            projectile.TargetedFire(dir, Game.ExperienceLevel.IntValue, 0, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(dir, Game.ExperienceLevel.Value, 0, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
         else
         {

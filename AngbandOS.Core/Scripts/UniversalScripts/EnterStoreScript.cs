@@ -16,7 +16,7 @@ internal class EnterStoreScript : UniversalScript
     /// <returns></returns>
     public override void ExecuteScript()
     {
-        GridTile tile = Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue];
+        GridTile tile = Game.Grid[Game.MapY.Value][Game.MapX.Value];
         // Make sure we're actually on a shop tile
         if (!tile.FeatureType.IsShop)
         {

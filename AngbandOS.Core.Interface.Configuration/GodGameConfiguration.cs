@@ -4,12 +4,18 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class GodGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(Title = "Long Name", Summary = "The full name of the god.", DataType = "string")]
+    [ConfigurationProperty("string",
+        Title = "Long Name",
+        Description = "The full name of the god.")]
     public virtual string LongName { get; set; }
 
-    [ConfigurationMetadata(Title = "Short Name", Summary = "The abbreviated name of the god.", DataType = "string")]
+    [ConfigurationProperty("string",
+        Title = "Short Name",
+        Description = "The abbreviated name of the god.")]
     public virtual string ShortName { get; set; }
 
-    [ConfigurationMetadata(Title = "Favor Description", Summary = "A description of the favor granted by the god.", DataType = "string")]
+    [ConfigurationProperty("string",
+        Title = "Favor Description",
+        Description = "A description of the favor granted by the god.")]
     public virtual string FavorDescription { get; set; }
 }

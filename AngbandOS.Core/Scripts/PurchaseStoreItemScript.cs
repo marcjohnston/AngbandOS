@@ -55,7 +55,7 @@ internal class PurchaseStoreItemScript : Script, IStoreCommandScript
         if (oPtr.StackCount > 1)
         {
             // Compute the maximum number of items the player can purchase based on the available gold and the number of available items.
-            int maxBuy = Math.Min(Game.Gold.IntValue / best, oPtr.StackCount);
+            int maxBuy = Math.Min(Game.Gold.Value / best, oPtr.StackCount);
             if (maxBuy < 2)
             {
                 amt = 1;
@@ -98,11 +98,11 @@ internal class PurchaseStoreItemScript : Script, IStoreCommandScript
             }
             if (!choice)
             {
-                if (Game.Gold.IntValue >= price)
+                if (Game.Gold.Value >= price)
                 {
                     Game.SayComment_1();
                     Game.PlaySound(SoundEffectEnum.StoreTransaction);
-                    Game.Gold.IntValue -= price;
+                    Game.Gold.AddValue(-price);
                     Game.StorePrtGold();
                     jPtr.IdentFixed = false;
                     oName = jPtr.GetFullDescription(true);

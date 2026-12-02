@@ -12,10 +12,10 @@ internal class UpdateHealthFlaggedAction : FlaggedAction
     protected override void Execute()
     {
         int bonus = Game.SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)).ConHealthBonus;
-        int mhp = Game.PlayerHp[Game.ExperienceLevel.IntValue - 1] + (bonus * Game.ExperienceLevel.IntValue / 2);
-        if (mhp < Game.ExperienceLevel.IntValue + 1)
+        int mhp = Game.PlayerHp[Game.ExperienceLevel.Value - 1] + (bonus * Game.ExperienceLevel.Value / 2);
+        if (mhp < Game.ExperienceLevel.Value + 1)
         {
-            mhp = Game.ExperienceLevel.IntValue + 1;
+            mhp = Game.ExperienceLevel.Value + 1;
         }
         if (Game.HeroismTimer.Value != 0)
         {
@@ -28,14 +28,14 @@ internal class UpdateHealthFlaggedAction : FlaggedAction
         var mult = Game.SingletonRepository.Get<God>(nameof(NathHorthahGod)).AdjustedFavour + 10;
         mhp *= mult;
         mhp /= 10;
-        if (Game.MaxHealth.IntValue != mhp)
+        if (Game.MaxHealth.Value != mhp)
         {
-            if (Game.Health.IntValue >= mhp)
+            if (Game.Health.Value >= mhp)
             {
-                Game.Health.IntValue = mhp;
+                Game.Health.SetValue(mhp);
                 Game.FractionalHealth = 0;
             }
-            Game.MaxHealth.IntValue = mhp;
+            Game.MaxHealth.SetValue(mhp);
         }
     }
 }
