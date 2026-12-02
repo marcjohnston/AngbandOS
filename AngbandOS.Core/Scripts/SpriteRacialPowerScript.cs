@@ -7,7 +7,7 @@ internal class SpriteRacialPowerScript : Script, IScript
     public void ExecuteScript()
     {
         Game.MsgPrint("You throw some magic dust...");
-        if (Game.ExperienceLevel.IntValue < 25)
+        if (Game.ExperienceLevel.Value < 25)
         {
             Game.RunScript(nameof(OldSleep1xr1ProjectileScript));
         }

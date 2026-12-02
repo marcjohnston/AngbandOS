@@ -11,7 +11,7 @@ internal class VampirismMutationScript : ActiveMutationScript
         }
         if (Game.RunIdentifiedScript(nameof(OldDrainLife2xProjectileScript)))
         {
-            Game.RestoreHealth(Game.ExperienceLevel.IntValue + base.Game.DieRoll(Game.ExperienceLevel.IntValue));
+            Game.RestoreHealth(Game.ExperienceLevel.Value + base.Game.DieRoll(Game.ExperienceLevel.Value));
         }
     }
 }

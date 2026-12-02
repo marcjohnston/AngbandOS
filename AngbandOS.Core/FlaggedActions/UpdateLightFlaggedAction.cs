@@ -20,7 +20,7 @@ internal class UpdateLightFlaggedAction : FlaggedAction
         if (Game.LightLevel <= 0)
         {
             Game.SingletonRepository.Get<FlaggedAction>(nameof(RemoveLightFlaggedAction)).Check(true);
-            Game.ConsoleView.RefreshMapLocation(Game.MapY.IntValue, Game.MapX.IntValue);
+            Game.ConsoleView.RefreshMapLocation(Game.MapY.Value, Game.MapX.Value);
             return;
         }
         foreach (GridCoordinate gridCoordinate in Game.Light)
@@ -32,43 +32,43 @@ internal class UpdateLightFlaggedAction : FlaggedAction
             Game.TempN++;
         }
         Game.Light.Clear();
-        CaveLightHack(Game.MapY.IntValue, Game.MapX.IntValue);
+        CaveLightHack(Game.MapY.Value, Game.MapX.Value);
         if (Game.LightLevel >= 1)
         {
-            CaveLightHack(Game.MapY.IntValue + 1, Game.MapX.IntValue);
-            CaveLightHack(Game.MapY.IntValue - 1, Game.MapX.IntValue);
-            CaveLightHack(Game.MapY.IntValue, Game.MapX.IntValue + 1);
-            CaveLightHack(Game.MapY.IntValue, Game.MapX.IntValue - 1);
-            CaveLightHack(Game.MapY.IntValue + 1, Game.MapX.IntValue + 1);
-            CaveLightHack(Game.MapY.IntValue + 1, Game.MapX.IntValue - 1);
-            CaveLightHack(Game.MapY.IntValue - 1, Game.MapX.IntValue + 1);
-            CaveLightHack(Game.MapY.IntValue - 1, Game.MapX.IntValue - 1);
+            CaveLightHack(Game.MapY.Value + 1, Game.MapX.Value);
+            CaveLightHack(Game.MapY.Value - 1, Game.MapX.Value);
+            CaveLightHack(Game.MapY.Value, Game.MapX.Value + 1);
+            CaveLightHack(Game.MapY.Value, Game.MapX.Value - 1);
+            CaveLightHack(Game.MapY.Value + 1, Game.MapX.Value + 1);
+            CaveLightHack(Game.MapY.Value + 1, Game.MapX.Value - 1);
+            CaveLightHack(Game.MapY.Value - 1, Game.MapX.Value + 1);
+            CaveLightHack(Game.MapY.Value - 1, Game.MapX.Value - 1);
         }
         if (Game.LightLevel >= 2)
         {
-            if (Game.GridPassable(Game.MapY.IntValue + 1, Game.MapX.IntValue))
+            if (Game.GridPassable(Game.MapY.Value + 1, Game.MapX.Value))
             {
-                CaveLightHack(Game.MapY.IntValue + 2, Game.MapX.IntValue);
-                CaveLightHack(Game.MapY.IntValue + 2, Game.MapX.IntValue + 1);
-                CaveLightHack(Game.MapY.IntValue + 2, Game.MapX.IntValue - 1);
+                CaveLightHack(Game.MapY.Value + 2, Game.MapX.Value);
+                CaveLightHack(Game.MapY.Value + 2, Game.MapX.Value + 1);
+                CaveLightHack(Game.MapY.Value + 2, Game.MapX.Value - 1);
             }
-            if (Game.GridPassable(Game.MapY.IntValue - 1, Game.MapX.IntValue))
+            if (Game.GridPassable(Game.MapY.Value - 1, Game.MapX.Value))
             {
-                CaveLightHack(Game.MapY.IntValue - 2, Game.MapX.IntValue);
-                CaveLightHack(Game.MapY.IntValue - 2, Game.MapX.IntValue + 1);
-                CaveLightHack(Game.MapY.IntValue - 2, Game.MapX.IntValue - 1);
+                CaveLightHack(Game.MapY.Value - 2, Game.MapX.Value);
+                CaveLightHack(Game.MapY.Value - 2, Game.MapX.Value + 1);
+                CaveLightHack(Game.MapY.Value - 2, Game.MapX.Value - 1);
             }
-            if (Game.GridPassable(Game.MapY.IntValue, Game.MapX.IntValue + 1))
+            if (Game.GridPassable(Game.MapY.Value, Game.MapX.Value + 1))
             {
-                CaveLightHack(Game.MapY.IntValue, Game.MapX.IntValue + 2);
-                CaveLightHack(Game.MapY.IntValue + 1, Game.MapX.IntValue + 2);
-                CaveLightHack(Game.MapY.IntValue - 1, Game.MapX.IntValue + 2);
+                CaveLightHack(Game.MapY.Value, Game.MapX.Value + 2);
+                CaveLightHack(Game.MapY.Value + 1, Game.MapX.Value + 2);
+                CaveLightHack(Game.MapY.Value - 1, Game.MapX.Value + 2);
             }
-            if (Game.GridPassable(Game.MapY.IntValue, Game.MapX.IntValue - 1))
+            if (Game.GridPassable(Game.MapY.Value, Game.MapX.Value - 1))
             {
-                CaveLightHack(Game.MapY.IntValue, Game.MapX.IntValue - 2);
-                CaveLightHack(Game.MapY.IntValue + 1, Game.MapX.IntValue - 2);
-                CaveLightHack(Game.MapY.IntValue - 1, Game.MapX.IntValue - 2);
+                CaveLightHack(Game.MapY.Value, Game.MapX.Value - 2);
+                CaveLightHack(Game.MapY.Value + 1, Game.MapX.Value - 2);
+                CaveLightHack(Game.MapY.Value - 1, Game.MapX.Value - 2);
             }
         }
         if (Game.LightLevel >= 3)
@@ -78,38 +78,38 @@ internal class UpdateLightFlaggedAction : FlaggedAction
             {
                 p = 5;
             }
-            if (Game.GridPassable(Game.MapY.IntValue + 1, Game.MapX.IntValue + 1))
+            if (Game.GridPassable(Game.MapY.Value + 1, Game.MapX.Value + 1))
             {
-                CaveLightHack(Game.MapY.IntValue + 2, Game.MapX.IntValue + 2);
+                CaveLightHack(Game.MapY.Value + 2, Game.MapX.Value + 2);
             }
-            if (Game.GridPassable(Game.MapY.IntValue + 1, Game.MapX.IntValue - 1))
+            if (Game.GridPassable(Game.MapY.Value + 1, Game.MapX.Value - 1))
             {
-                CaveLightHack(Game.MapY.IntValue + 2, Game.MapX.IntValue - 2);
+                CaveLightHack(Game.MapY.Value + 2, Game.MapX.Value - 2);
             }
-            if (Game.GridPassable(Game.MapY.IntValue - 1, Game.MapX.IntValue + 1))
+            if (Game.GridPassable(Game.MapY.Value - 1, Game.MapX.Value + 1))
             {
-                CaveLightHack(Game.MapY.IntValue - 2, Game.MapX.IntValue + 2);
+                CaveLightHack(Game.MapY.Value - 2, Game.MapX.Value + 2);
             }
-            if (Game.GridPassable(Game.MapY.IntValue - 1, Game.MapX.IntValue - 1))
+            if (Game.GridPassable(Game.MapY.Value - 1, Game.MapX.Value - 1))
             {
-                CaveLightHack(Game.MapY.IntValue - 2, Game.MapX.IntValue - 2);
+                CaveLightHack(Game.MapY.Value - 2, Game.MapX.Value - 2);
             }
-            int minY = Game.MapY.IntValue - p;
+            int minY = Game.MapY.Value - p;
             if (minY < 0)
             {
                 minY = 0;
             }
-            int maxY = Game.MapY.IntValue + p;
+            int maxY = Game.MapY.Value + p;
             if (maxY > Game.CurHgt - 1)
             {
                 maxY = Game.CurHgt - 1;
             }
-            int minX = Game.MapX.IntValue - p;
+            int minX = Game.MapX.Value - p;
             if (minX < 0)
             {
                 minX = 0;
             }
-            int maxX = Game.MapX.IntValue + p;
+            int maxX = Game.MapX.Value + p;
             if (maxX > Game.CurWid - 1)
             {
                 maxX = Game.CurWid - 1;
@@ -118,8 +118,8 @@ internal class UpdateLightFlaggedAction : FlaggedAction
             {
                 for (int x = minX; x <= maxX; x++)
                 {
-                    int dy = Game.MapY.IntValue > y ? Game.MapY.IntValue - y : y - Game.MapY.IntValue;
-                    int dx = Game.MapX.IntValue > x ? Game.MapX.IntValue - x : x - Game.MapX.IntValue;
+                    int dy = Game.MapY.Value > y ? Game.MapY.Value - y : y - Game.MapY.Value;
+                    int dx = Game.MapX.Value > x ? Game.MapX.Value - x : x - Game.MapX.Value;
                     if (dy <= 2 && dx <= 2)
                     {
                         continue;

@@ -25,7 +25,7 @@ internal class SummonItemScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        Game.SummonItem(dir, Game.ExperienceLevel.IntValue * 15, true);
+        Game.SummonItem(dir, Game.ExperienceLevel.Value * 15, true);
     }
-    public string LearnedDetails => $"max wgt {Game.ExperienceLevel.IntValue * 15 / 10}";
+    public string LearnedDetails => $"max wgt {Game.ExperienceLevel.Value * 15 / 10}";
 }

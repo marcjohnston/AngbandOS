@@ -3,6 +3,6 @@ public class TrackedMonsterHealthIsSleepingConditional : ConditionalGameConfigur
 {
     public override (string, bool, int)[] EnabledNames => new (string, bool, int)[]
     {
-        (nameof(BoolFunctionsEnum.TrackedMonsterIsSleepingBoolFunction), true, 0)
+        (nameof(BoolValuesEnum.TrackedMonsterIsSleepingBoolFunction), true, 0)
     };
 }

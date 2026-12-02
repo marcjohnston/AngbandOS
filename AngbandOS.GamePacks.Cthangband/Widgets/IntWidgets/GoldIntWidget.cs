@@ -12,7 +12,7 @@ public class GoldIntWidget : IntWidgetGameConfiguration
     public override int Y => 11;
     public override int? Width => 9;
     public override ColorEnum Color => ColorEnum.BrightGreen;
-    public override string IntValueName => nameof(PropertiesEnum.GoldIntProperty);
+    public override string IntValueName => nameof(IntFieldsEnum.GoldIntField);
     public override JustificationsEnum JustificationEnumValue => JustificationsEnum.RightJustification;
-    public override string[]? ChangeTrackerNames => new string[] { nameof(PropertiesEnum.GoldIntProperty) };
+    public override string[]? ChangeTrackerNames => new string[] { nameof(IntFieldsEnum.GoldIntField) };
 }

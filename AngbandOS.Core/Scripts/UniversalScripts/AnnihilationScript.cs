@@ -16,7 +16,7 @@ internal class AnnihilationScript : UniversalScript
     /// <returns></returns>
     public override void ExecuteScript()
     {
-        Game.Mana.IntValue -= 100;
+        Game.Mana.AddValue(-100);
         foreach (Monster mPtr in Game.MonsterList)
         {
             MonsterRace rPtr = mPtr.Race;
@@ -30,12 +30,12 @@ internal class AnnihilationScript : UniversalScript
             }
             Game.DeleteMonster(mPtr);
             Game.TakeHit(Game.DieRoll(4), "the strain of casting Annihilation");
-            Game.Mana.IntValue++;
-            Game.ConsoleView.MoveCursorTo(Game.MapY.IntValue, Game.MapX.IntValue);
+            Game.Mana.AddValue(1);
+            Game.ConsoleView.MoveCursorTo(Game.MapY.Value, Game.MapX.Value);
             Game.HandleStuff();
             Game.UpdateScreen();
             Game.Pause(Constants.DelayFactorInMilliseconds);
         }
-        Game.Mana.IntValue += 100;
+        Game.Mana.AddValue(100);
     }
 }

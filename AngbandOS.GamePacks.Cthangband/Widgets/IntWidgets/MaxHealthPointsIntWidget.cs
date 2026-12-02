@@ -12,7 +12,7 @@ public class MaxHealthPointsIntWidget : IntWidgetGameConfiguration
     public override int Y => 23;
     public override int? Width => 5;
     public override ColorEnum Color => ColorEnum.BrightGreen;
-    public override string IntValueName => nameof(PropertiesEnum.MaxHealthPointsIntProperty);
+    public override string IntValueName => nameof(IntFieldsEnum.MaxHealthPointsIntField);
     public override JustificationsEnum JustificationEnumValue => JustificationsEnum.RightJustification;
-    public override string[]? ChangeTrackerNames => new string[] { nameof(PropertiesEnum.MaxHealthPointsIntProperty) };
+    public override string[]? ChangeTrackerNames => new string[] { nameof(IntFieldsEnum.MaxHealthPointsIntField) };
 }

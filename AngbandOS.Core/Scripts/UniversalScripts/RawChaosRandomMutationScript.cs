@@ -13,6 +13,6 @@ internal class RawChaosRandomMutationScript : UniversalScript
         Game.MsgPrint("You feel the world warping around you!");
         Game.MsgPrint(string.Empty);
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(ChaosProjectile));
-        projectile.TargetedFire(0, Game.ExperienceLevel.IntValue, 8, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(0, Game.ExperienceLevel.Value, 8, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
     }
 }

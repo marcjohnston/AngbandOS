@@ -31,8 +31,8 @@ internal class CloseScript : GameCommandUniversalScript, IGetKey
         mapCoordinate = null;
         for (int orderedDirection = 0; orderedDirection < 9; orderedDirection++)
         {
-            int yy = Game.MapY.IntValue + Game.OrderedDirectionYOffset[orderedDirection];
-            int xx = Game.MapX.IntValue + Game.OrderedDirectionXOffset[orderedDirection];
+            int yy = Game.MapY.Value + Game.OrderedDirectionYOffset[orderedDirection];
+            int xx = Game.MapX.Value + Game.OrderedDirectionXOffset[orderedDirection];
             // We must be aware of the door
             if (!Game.Grid[yy][xx].PlayerMemorized)
             {
@@ -65,8 +65,8 @@ internal class CloseScript : GameCommandUniversalScript, IGetKey
         // Get the location to close
         if (Game.GetDirectionNoAim(out int dir))
         {
-            int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
-            int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
+            int y = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
+            int x = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
             GridTile tile = Game.Grid[y][x];
             // Can only close actual open doors
             if (!tile.FeatureType.IsOpenDoor)

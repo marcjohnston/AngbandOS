@@ -13,6 +13,6 @@ namespace AngbandOS.Core.Functions;
 internal class TrackedMonsterIsFriendlyBoolFunction : BoolFunction
 {
     private TrackedMonsterIsFriendlyBoolFunction(Game game) : base(game) { } // This object is a singleton.
-    public override bool BoolValue => Game.TrackedMonster.Value != null && Game.TrackedMonster.Value.IsPet;
-    public override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterProperty), nameof(TrackedMonsterChangedProperty) };
+    public override bool GetBoolValue => Game.TrackedMonster.Value != null && Game.TrackedMonster.Value.IsPet;
+    protected override string[]? DependencyNames => new string[] { nameof(TrackedMonsterNullableMonsterField), nameof(TrackedMonsterChangeTracker) };
 }

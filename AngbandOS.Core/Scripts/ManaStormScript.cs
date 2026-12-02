@@ -28,7 +28,7 @@ internal class ManaStormScript : Script, IScript, ICastSpellScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(ManaProjectile));
-        projectile.TargetedFire(dir, 300 + (Game.ExperienceLevel.IntValue * 2), 4, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(dir, 300 + (Game.ExperienceLevel.Value * 2), 4, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
     }
-    public string LearnedDetails => $"dam {300 + (Game.ExperienceLevel.IntValue * 2)}";
+    public string LearnedDetails => $"dam {300 + (Game.ExperienceLevel.Value * 2)}";
 }

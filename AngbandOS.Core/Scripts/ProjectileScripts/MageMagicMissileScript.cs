@@ -25,7 +25,7 @@ internal class MageMagicMissileScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        Game.FireBoltOrBeam(Game.ExperienceLevel.IntValue - 10, Game.SingletonRepository.Get<Projectile>(nameof(MissileProjectile)), dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.IntValue - 1) / 5), 4));
+        Game.FireBoltOrBeam(Game.ExperienceLevel.Value - 10, Game.SingletonRepository.Get<Projectile>(nameof(MissileProjectile)), dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.Value - 1) / 5), 4));
     }
-    public string LearnedDetails => $"dam {3 + ((Game.ExperienceLevel.IntValue - 1) / 5)}d4";
+    public string LearnedDetails => $"dam {3 + ((Game.ExperienceLevel.Value - 1) / 5)}d4";
 }

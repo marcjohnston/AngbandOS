@@ -28,7 +28,7 @@ internal class KneeMartialArtsEffect : MartialArtsEffect
         int totalDamage = Game.DiceRoll(martialArtsAttack.Dd, martialArtsAttack.Ds);
 
         // It might be a critical hit
-        totalDamage = Game.PlayerCriticalMelee(Game.ExperienceLevel.IntValue * Game.DieRoll(10), martialArtsAttack.MinLevel, totalDamage);
+        totalDamage = Game.PlayerCriticalMelee(Game.ExperienceLevel.Value * Game.DieRoll(10), martialArtsAttack.MinLevel, totalDamage);
         if (totalDamage + Game.Bonuses.DamageBonus < monster.Health)
         {
             Game.MsgPrint($"{monsterName} moans in agony!");

@@ -28,13 +28,13 @@ internal class EnchantWeapon4h4d0acScript : Script, IScript, ICastSpellScript, I
     {
         if (!Game.ServiceHaggle(800, out int price))
         {
-            if (price > Game.Gold.IntValue)
+            if (price > Game.Gold.Value)
             {
                 Game.MsgPrint("You do not have the gold!");
             }
             else
             {
-                Game.Gold.IntValue -= price;
+                Game.Gold.AddValue(-price);
                 Game.SayComment_1();
                 Game.PlaySound(SoundEffectEnum.StoreTransaction);
                 Game.StorePrtGold();

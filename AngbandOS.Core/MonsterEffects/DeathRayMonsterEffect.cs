@@ -41,7 +41,7 @@ internal class DeathRayMonsterEffect : MonsterEffect
         }
         else
         {
-            dam = Game.ExperienceLevel.IntValue * 200;
+            dam = Game.ExperienceLevel.Value * 200;
         }
         ApplyProjectileDamageToMonster(mPtr, dam, note, null, 0);
         return obvious ? IdentifiedResultEnum.True : IdentifiedResultEnum.False;

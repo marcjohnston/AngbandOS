@@ -83,8 +83,8 @@ internal class ConfirmationBirthStage : BirthStage
         Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateHealthFlaggedAction)).Set();
         Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
         Game.UpdateStuff();
-        Game.Health.IntValue = Game.MaxHealth.IntValue;
-        Game.Mana.IntValue = Game.MaxMana.IntValue;
+        Game.Health.SetValue(Game.MaxHealth.Value);
+        Game.Mana.SetValue(Game.MaxMana.Value);
         Game.Energy = 150;
         while (!Game.Shutdown)
         {

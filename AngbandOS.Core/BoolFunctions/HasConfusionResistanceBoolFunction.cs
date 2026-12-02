@@ -10,5 +10,5 @@ namespace AngbandOS.Core.Functions;
 internal class HasConfusionResistanceBoolFunction : BoolFunction
 {
     private HasConfusionResistanceBoolFunction(Game game) : base(game) { } // This object is a singleton.
-    public override bool BoolValue => Game.HasConfusionResistance;
+    public override bool GetBoolValue => Game.HasConfusionResistance;
 }

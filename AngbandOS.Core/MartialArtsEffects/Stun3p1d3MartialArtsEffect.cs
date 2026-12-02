@@ -20,7 +20,7 @@ internal class Stun3p1d3MartialArtsEffect : MartialArtsEffect
         int totalDamage = Game.DiceRoll(martialArtsAttack.Dd, martialArtsAttack.Ds);
 
         // It might be a critical hit
-        totalDamage = Game.PlayerCriticalMelee(Game.ExperienceLevel.IntValue * Game.DieRoll(10), martialArtsAttack.MinLevel, totalDamage);
+        totalDamage = Game.PlayerCriticalMelee(Game.ExperienceLevel.Value * Game.DieRoll(10), martialArtsAttack.MinLevel, totalDamage);
         if (totalDamage + Game.Bonuses.DamageBonus < monster.Health)
         {
             DoStun(monster, resistanceToStun);

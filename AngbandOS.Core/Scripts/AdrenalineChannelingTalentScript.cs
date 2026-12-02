@@ -14,9 +14,9 @@ internal class AdrenalineChannelingTalentScript : UniversalScript
     {
         Game.FearTimer.ResetTimer();
         Game.StunTimer.ResetTimer();
-        Game.RestoreHealth(Game.ExperienceLevel.IntValue);
-        int duration = 10 + Game.DieRoll(Game.ExperienceLevel.IntValue * 3 / 2);
-        if (Game.ExperienceLevel.IntValue < 35)
+        Game.RestoreHealth(Game.ExperienceLevel.Value);
+        int duration = 10 + Game.DieRoll(Game.ExperienceLevel.Value * 3 / 2);
+        if (Game.ExperienceLevel.Value < 35)
         {
             Game.HeroismTimer.AddTimer(duration);
         }

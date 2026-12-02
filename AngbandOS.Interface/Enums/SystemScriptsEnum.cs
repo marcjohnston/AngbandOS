@@ -2,6 +2,9 @@
 {
     public enum SystemScriptsEnum
     {
+        ToNextDawnScript,
+        ToNextDuskScript,
+
         AlcoholRandomMutationScript,
         AttAnimalRandomMutationScript,
         AttDemonRandomMutationScript,

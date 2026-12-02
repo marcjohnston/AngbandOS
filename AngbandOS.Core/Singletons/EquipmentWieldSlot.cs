@@ -35,9 +35,9 @@ internal abstract class EquipmentWieldSlot : WieldSlot
     /// Allows wielded equipment items to process world.  By default, initiates the hook for all items in the inventory slot to perform processing during the ProcessWorld event through
     /// the EquipmentProcessWorld method.
     /// </summary>
-    public override void ProcessWorld(ProcessWorldEventArgs processWorldEventArgs)
+    public override void TurnCompleted()
     {
-        base.ProcessWorld(processWorldEventArgs);
+        base.TurnCompleted();
 
         // Allow each item in this inventory slot to process the world turn.
         foreach (int index in InventorySlots)
@@ -81,26 +81,6 @@ internal abstract class EquipmentWieldSlot : WieldSlot
                 }
 
                 oPtr.EquipmentProcessWorld();
-            }
-        }
-
-        if (Game.Race.IsBurnedBySunlight) // TODO: This needs to use a hook.
-        {
-            foreach (int index in InventorySlots)
-            {
-                Item? oPtr = Game.GetInventoryItem(index);
-                if (oPtr != null && oPtr.ProvidesSunlight && !Game.HasLightResistance)
-                {
-                    string oName = oPtr.GetDescription(false);
-                    Game.MsgPrint($"The {oName} scorches your undead flesh!");
-                    processWorldEventArgs.DisableRegeneration = true;
-                    oName = oPtr.GetDescription(true);
-                    string ouch = $"wielding {oName}";
-                    if (Game.InvulnerabilityTimer.Value == 0)
-                    {
-                        Game.TakeHit(1, ouch);
-                    }
-                }
             }
         }
     }

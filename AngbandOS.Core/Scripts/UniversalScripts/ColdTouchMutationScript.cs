@@ -9,8 +9,8 @@ internal class ColdTouchMutationScript : ActiveMutationScript
         {
             return;
         }
-        int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
-        int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
+        int y = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
+        int x = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
         GridTile cPtr = Game.Grid[y][x];
         if (cPtr.Monster is null)
         {
@@ -18,6 +18,6 @@ internal class ColdTouchMutationScript : ActiveMutationScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(ColdProjectile));
-        projectile.TargetedFire(dir, 2 * Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+        projectile.TargetedFire(dir, 2 * Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
     }
 }

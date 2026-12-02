@@ -129,9 +129,9 @@ internal sealed class MaxRangedWidget : Widget, IGetKey, IToJson, ISaveGameState
     public override void Update()
     {
         // Grab a copy of the value and max value so that we do not retrieve it for every range.
-        int intValue = IntValue.IntValue;
+        int intValue = IntValue.GetIntValue;
         string intTextValue = intValue.ToString();
-        int maxValue = MaxIntValue.IntValue;
+        int maxValue = MaxIntValue.GetIntValue;
 
         // Apply the default text and color.
         ColorEnum foundColor = DefaultColor;

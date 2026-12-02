@@ -10,7 +10,7 @@ internal class BrFireMutationScript : ActiveMutationScript
         if (Game.GetDirectionWithAim(out int dir))
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(FireProjectile));
-            projectile.TargetedFire(dir, Game.ExperienceLevel.IntValue * 2, -(1 + (Game.ExperienceLevel.IntValue / 20)), grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(dir, Game.ExperienceLevel.Value * 2, -(1 + (Game.ExperienceLevel.Value / 20)), grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
     }
 }

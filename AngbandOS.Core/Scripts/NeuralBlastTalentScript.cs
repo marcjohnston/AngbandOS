@@ -15,15 +15,15 @@ internal class NeuralBlastTalentScript : UniversalScript
         {
             return;
         }
-        if (Game.DieRoll(100) < Game.ExperienceLevel.IntValue * 2)
+        if (Game.DieRoll(100) < Game.ExperienceLevel.Value * 2)
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PsiProjectile));
-            projectile.TargetedFire(dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.IntValue - 1) / 4), 3 + (Game.ExperienceLevel.IntValue / 15)), 0, beam: true, kill: true, jump: false, stop: false, grid: false, item: false, thru: true, hide: false);
+            projectile.TargetedFire(dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.Value - 1) / 4), 3 + (Game.ExperienceLevel.Value / 15)), 0, beam: true, kill: true, jump: false, stop: false, grid: false, item: false, thru: true, hide: false);
         }
         else
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PsiProjectile));
-            projectile.TargetedFire(dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.IntValue - 1) / 4), 3 + (Game.ExperienceLevel.IntValue / 15)), 0, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+            projectile.TargetedFire(dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.Value - 1) / 4), 3 + (Game.ExperienceLevel.Value / 15)), 0, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         }
     }
 }

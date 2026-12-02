@@ -37,13 +37,13 @@ internal class ResearchItemScript : Script, IScript, ICastSpellScript, IStoreCom
     {
         if (!Game.ServiceHaggle(2000, out int price))
         {
-            if (price > Game.Gold.IntValue)
+            if (price > Game.Gold.Value)
             {
                 Game.MsgPrint("You do not have the gold!");
             }
             else
             {
-                Game.Gold.IntValue -= price;
+                Game.Gold.AddValue(-price);
                 Game.SayComment_1();
                 Game.PlaySound(SoundEffectEnum.StoreTransaction);
                 Game.StorePrtGold();

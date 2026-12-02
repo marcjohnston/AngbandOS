@@ -7,7 +7,7 @@ internal class DraconianRacialPowerScript : Script, IScript
     public void ExecuteScript()
     {
         // Chance of replacing the default fire/cold element with a special one
-        if (Game.DieRoll(100) < Game.ExperienceLevel.IntValue)
+        if (Game.DieRoll(100) < Game.ExperienceLevel.Value)
         {
             // Choose a racial power based on character class or default to cold/fire.
             Game.RunScript(nameof(UseRacialPowerScript));

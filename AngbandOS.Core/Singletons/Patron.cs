@@ -75,15 +75,15 @@ internal sealed class Patron : IGetKey, IToJson, ISaveGameState
             return;
         }
         RewardReceived = true;
-        if (Game.ExperienceLevel.IntValue == 13)
+        if (Game.ExperienceLevel.Value == 13)
         {
             nastyChance = 2;
         }
-        else if (Game.ExperienceLevel.IntValue % 13 == 0)
+        else if (Game.ExperienceLevel.Value % 13 == 0)
         {
             nastyChance = 3;
         }
-        else if (Game.ExperienceLevel.IntValue % 14 == 0)
+        else if (Game.ExperienceLevel.Value % 14 == 0)
         {
             nastyChance = 12;
         }

@@ -10,7 +10,7 @@ internal class EatLightRandomMutationScript : UniversalScript
         }
         Game.MsgPrint("A shadow passes over you.");
         Game.MsgPrint(string.Empty);
-        if (Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].SelfLit)
+        if (Game.Grid[Game.MapY.Value][Game.MapX.Value].SelfLit)
         {
             Game.RestoreHealth(10);
         }

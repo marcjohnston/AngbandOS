@@ -10,7 +10,7 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class ConditionalGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationProperty("(string conditionalName, bool valueConditionalMustBe, int productOfSumsTerm)[]",
+    [ConfigurationProperty("(string conditionalName, bool valueConditionalMustBe, int termIndex)[]",
         Title = "Enabled Names",
         Description = "The conditional names and required values used to determine whether configuration conditions are enabled.")]
     [ConfigurationTupleItem(
@@ -20,7 +20,7 @@ public class ConditionalGameConfiguration : NonCompositeSingletonGameConfigurati
         "valueConditionalMustBe",
         Title = "Value Conditional Must Be")]
     [ConfigurationTupleItem(
-        "productOfSumsTerm",
-        Title = "Product Of Sums Term")]
-    public virtual (string conditionalName, bool valueConditionalMustBe, int productOfSumsTerm)[] EnabledNames { get; set; }
+        "termIndex",
+        Title = "Sum of Products Term Index")]
+    public virtual (string conditionalName, bool valueConditionalMustBe, int termIndex)[] EnabledNames { get; set; }
 }

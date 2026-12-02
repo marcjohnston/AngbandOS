@@ -29,6 +29,9 @@ internal sealed class SingletonRepository : ISaveGameState
         foreach (IGetKey singleton in _allSingletonsList)
         {
             string key = singleton.GetKey;
+            if (key == "MetallicRedCentipedeMonsterRace")
+            {
+            }
             GameStateBag singletonGameStateBag = saveGameState.CreateDerivedGameStateBag(singleton); // TODO: this should be converted to a list of derived types for every singleton
             result.Add(key, singletonGameStateBag);
         }
@@ -310,12 +313,16 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<ArtifactBias>();
         RegisterIndex<AttackEffect>();
         RegisterIndex<Attribute>();
+        RegisterIndex<BoolField>();
+        RegisterIndex<BoolFunction>();
         RegisterIndex<CharacterClass>();
         RegisterIndex<BirthStage>();
+        RegisterIndex<DateTimeField>();
         RegisterIndex<EquipmentWieldSlot>();
         RegisterIndex<FixedArtifact>();
         RegisterIndex<FlaggedAction>();
         RegisterIndex<GridTileScript>();
+        RegisterIndex<IntField>();
         RegisterIndex<ItemAction>();
         RegisterIndex<ItemEffect>();
         RegisterIndex<ItemMatch>();
@@ -330,17 +337,19 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<MonsterSpell>();
         RegisterIndex<Mutation>();
         RegisterIndex<MutationAttackType>();
+        RegisterIndex<NullableMonsterField>();
         RegisterIndex<PlayerEffectUniversalScript>();
         RegisterIndex<ProbabilityExpression>();
-        RegisterIndex<Property>();
         RegisterIndex<Race>();
         RegisterIndex<Reward>();
         RegisterIndex<RoomLayout>();
         RegisterIndex<SpellResistantDetection>();
+        RegisterIndex<StringField>();
         RegisterIndex<Timer>();
         RegisterIndex<UniversalScript>();
         RegisterIndex<WieldSlot>();
         RegisterIndex<Widget>(); // View will be loading different types of widgets, so we need them registered to retrieval.
+        RegisterIndex<ChangeTracker>();
 
         // Load system singletons.
         LoadAllAssemblyTypes<IGetKey>(restoreGameState);
@@ -469,7 +478,12 @@ internal sealed class SingletonRepository : ISaveGameState
                 RestoreGameState singletonRestoreGameState = restoreGameState.GetByKey(singleton.GetKey);
                 if (singletonRestoreGameState.GameStateBag is ReferenceGameStateBag referenceGameStateBag)
                 {
-                    singletonRestoreGameState = restoreGameState.New(restoreGameState.GetObjectGameStateBag(referenceGameStateBag.ObjectId));
+                    GameStateBag? gameStateBag = restoreGameState.GetObjectGameStateBag(referenceGameStateBag.ObjectId);
+                    if (gameStateBag is null)
+                    {
+                        throw new Exception($"An error occured while restoring the {nameof(SingletonRepository)}.  The object#{referenceGameStateBag.ObjectId} '{singleton.GetKey}' was not found in the saved game.");
+                    }
+                    singletonRestoreGameState = restoreGameState.New(gameStateBag);
                 }
 
                 singleton.RestoreGame(singletonRestoreGameState);
@@ -716,7 +730,7 @@ internal sealed class SingletonRepository : ISaveGameState
                         IGetKey singleton = (IGetKey)constructors[0].Invoke(new object[] { Game });
                         IndexSingleton(singleton);
 
-                        // If we are restoring a game, we need to track the singleton we created here is phase 1 of the load with the object id.
+                        // If we are restoring a game, we need to restore and track the singleton.
                         if (restoreGameState is not null)
                         {
                             TrackSingleton(restoreGameState, singleton);

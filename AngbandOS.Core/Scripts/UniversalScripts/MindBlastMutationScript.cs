@@ -11,6 +11,6 @@ internal class MindBlastMutationScript : ActiveMutationScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PsiProjectile));
-        projectile.TargetedFire(dir, base.Game.DiceRoll(3 + ((Game.ExperienceLevel.IntValue - 1) / 5), 3), 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+        projectile.TargetedFire(dir, base.Game.DiceRoll(3 + ((Game.ExperienceLevel.Value - 1) / 5), 3), 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
     }
 }

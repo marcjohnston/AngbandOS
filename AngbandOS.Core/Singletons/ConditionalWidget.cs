@@ -84,7 +84,7 @@ internal sealed class ConditionalWidget : Widget, IGetKey, IToJson, ISaveGameSta
     {
         get
         {
-            return Conditional.BoolValue;
+            return Conditional.GetBoolValue;
         }
     }
 

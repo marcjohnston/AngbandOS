@@ -8,7 +8,7 @@ internal class HobbitRacialPowerScript : Script, IScript
     {
         ItemFactory foodItemFactory = Game.SingletonRepository.Get<ItemFactory>(nameof(RationFoodItemFactory));
         Item item = new Item(Game, foodItemFactory);
-        Game.DropNear(item, null, Game.MapY.IntValue, Game.MapX.IntValue);
+        Game.DropNear(item, null, Game.MapY.Value, Game.MapX.Value);
         Game.MsgPrint("You cook some food.");
     }
 }

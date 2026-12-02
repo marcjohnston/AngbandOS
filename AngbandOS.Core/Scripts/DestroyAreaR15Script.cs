@@ -16,7 +16,7 @@ internal class DestroyAreaR15Script : Script, IReadScrollOrUseStaffScript
     /// <returns></returns>
     public IdentifiedAndUsedResult ExecuteReadScrollOrUseStaffScript()
     {
-        Game.DestroyArea(Game.MapY.IntValue, Game.MapX.IntValue, 15);
+        Game.DestroyArea(Game.MapY.Value, Game.MapX.Value, 15);
         return new IdentifiedAndUsedResult(true, true);
     }
 }

@@ -19,7 +19,7 @@ public sealed class AnnotatedDataTypeTests
     [DataRow("int[][]")]
     [DataRow("bool?")]
     [DataRow("string[]")]
-    [DataRow("(string conditionalName, bool valueConditionalMustBe, int productOfSumsTerm)[]")]
+    [DataRow("(string conditionalName, bool valueConditionalMustBe, int termIndex)[]")]
     [DataRow("int?")]
     [DataRow("(int? MaxExperienceLevel, string LearnedKnowledgeBindingKey)[]")]
     [DataRow("int[]")]

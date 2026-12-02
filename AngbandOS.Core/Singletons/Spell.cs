@@ -114,7 +114,7 @@ internal sealed class Spell : IGetKey, IToJson, ISaveGameState
     /// <exception cref="Exception"></exception>
     public MappedSpellScript GetMappedSpellScripts(bool successScript)
     {
-        return Game.GetMappedSpellScript(this, SpellBookItemFactory.Realm, Game.CharacterClass, Game.ExperienceLevel.IntValue, successScript);
+        return Game.GetMappedSpellScript(this, SpellBookItemFactory.Realm, Game.CharacterClass, Game.ExperienceLevel.Value, successScript);
     }
 
     /// <summary>
@@ -161,11 +161,11 @@ internal sealed class Spell : IGetKey, IToJson, ISaveGameState
             return 100;
         }
         int chance = CharacterClassSpell.BaseFailure;
-        chance -= 3 * (Game.ExperienceLevel.IntValue - CharacterClassSpell.Level);
+        chance -= 3 * (Game.ExperienceLevel.Value - CharacterClassSpell.Level);
         chance -= 3 * (Game.CharacterClass.SpellAbility.SpellFailureReduction - 1);
-        if (CharacterClassSpell.ManaCost > Game.Mana.IntValue)
+        if (CharacterClassSpell.ManaCost > Game.Mana.Value)
         {
-            chance += 5 * (CharacterClassSpell.ManaCost - Game.Mana.IntValue);
+            chance += 5 * (CharacterClassSpell.ManaCost - Game.Mana.Value);
         }
         int minfail = Game.CharacterClass.SpellAbility.SpellMinFailChance;
         int characterClassMinimumSpellFailureChance = Game.CharacterClass.SpellMinFailChance ?? 0;

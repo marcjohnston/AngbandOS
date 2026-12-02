@@ -8,11 +8,12 @@ import { PropertyMetadataAndConfiguration } from './property-metadata-and-config
 import { JsonPropertyMetadata } from './json-property-metadata';
 import { getEntityName as importedGetEntityName} from './game-designer-library.module';
 import { SelectOption } from './select-option';
-import { NgFor, NgIf } from '@angular/common';
+import { NgFor } from '@angular/common';
 import { GameDesignerPropertyComponent } from './game-designer-property/game-designer-property.component';
 import { FooterComponent } from '../footer/footer.component';
 import { NavMenuComponent } from '../nav-menu/nav-menu.component';
 import { JsonGameMetadata } from './JsonGameMetadata';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'app-game-designer',
@@ -20,11 +21,11 @@ import { JsonGameMetadata } from './JsonGameMetadata';
   styleUrls: ['./game-designer.component.scss'],
   standalone: true,
   imports: [
-    NgIf,
     NgFor,
     GameDesignerPropertyComponent,
     FooterComponent,
-    NavMenuComponent
+    NavMenuComponent,
+    MatIconModule
   ]
 })
 
@@ -178,6 +179,8 @@ export class GameDesignerComponent implements OnInit {
     switch (jsonPropertyMetadata.type) {
       case "collection":
       case "tuple":
+      case "tuples":
+      case "tuples?":
       case "array":
         if (jsonPropertyMetadata.associatedProperties !== null) {
           collectionPropertyMetadataList = [];

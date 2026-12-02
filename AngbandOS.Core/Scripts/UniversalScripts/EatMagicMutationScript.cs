@@ -24,9 +24,9 @@ internal class EatMagicMutationScript : ActiveMutationScript
 
         int lev = oPtr.LevelNormallyFound;
         oPtr.EatMagicScript.ExecuteScriptItem(oPtr);
-        if (Game.Mana.IntValue > Game.MaxMana.IntValue)
+        if (Game.Mana.Value > Game.MaxMana.Value)
         {
-            Game.Mana.IntValue = Game.MaxMana.IntValue;
+            Game.Mana.SetValue(Game.MaxMana.Value);
         }
         Game.SingletonRepository.Get<FlaggedAction>(nameof(NoticeCombineAndReorderGroupSetFlaggedAction)).Set();
     }

@@ -13,7 +13,7 @@ public class HungerRangedWidget : RangedWidgetGameConfiguration
     public override int? Width => 6;
     public override ColorEnum DefaultColor => ColorEnum.BrightRed;
     public override string DefaultText => "Dead";
-    public override string IntValueName => nameof(PropertiesEnum.FoodIntProperty);
+    public override string IntValueName => nameof(IntFieldsEnum.FoodIntField);
 
     public override (int, string, ColorEnum)[] Ranges => new (int, string, ColorEnum)[]
     {
@@ -24,5 +24,5 @@ public class HungerRangedWidget : RangedWidgetGameConfiguration
         (Constants.PyFoodFaint, "Weak", ColorEnum.Orange),
         (0, "Weak", ColorEnum.Red)
     };
-    public override string[]? ChangeTrackerNames => new string[] { nameof(PropertiesEnum.FoodIntProperty) };
+    public override string[]? ChangeTrackerNames => new string[] { nameof(IntFieldsEnum.FoodIntField) };
 }

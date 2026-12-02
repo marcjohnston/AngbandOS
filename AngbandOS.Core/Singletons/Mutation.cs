@@ -52,7 +52,7 @@ internal abstract class Mutation : IGetKey
             EffectiveAttributeSet effectiveAttributeSet = new EffectiveAttributeSet(Game);
             foreach ((int minimumExperienceLevel, ReadOnlyAttributeSet attributeSet) in MinimumExperienceLevelAndEnhancementAttributeSets)
             {
-                if (Game.ExperienceLevel.IntValue >= minimumExperienceLevel)
+                if (Game.ExperienceLevel.Value >= minimumExperienceLevel)
                 {
                     effectiveAttributeSet.MergeAttributeSet(attributeSet);
                 }

@@ -15,7 +15,7 @@ internal partial class SaveGameState
 {
     /// <summary>
     /// Represents a dictionary that tracks the ID for a serialized object by the object.  Serialized objects are assigned an integer ID when they are serialized.
-    /// Future references to the object use the ID in the serialized data stream. 
+    /// Future references to the object use the ID in the serialized data stream. Object ID 0 is reserved for the null object so IDs start at 1.
     /// </summary>
     private Dictionary<object, int> ObjectToIdDictionary = new Dictionary<object, int>();
 
@@ -47,7 +47,7 @@ internal partial class SaveGameState
     /// </remarks>
     private int RegisterObject(object value)
     {
-        int objectId = ObjectToIdDictionary.Count + 1;
+        int objectId = ObjectToIdDictionary.Count + 1; // Object ID 0 is the null object.  IDs of non-null objects start at 1.
         ObjectToIdDictionary.Add(value, objectId);
         return objectId;
     }
@@ -195,7 +195,7 @@ internal partial class SaveGameState
         DictionaryGameStateBag? gameStateBag = (DictionaryGameStateBag?)value.SaveGame(this);
 
         // Now we need to support polymorphism.  We need to determine which type of object based on the types provided in the parameter list.  We only store the index of the 
-        // conforming type as it is present on the parameter list.
+        // conforming type as it is present on the parameter list with the first index being derived ID#0 (base-0).
         byte? derivedId = DetermineDerivedId(value.GetType(), derivedTypes);
 
         // Now we return the derived object.

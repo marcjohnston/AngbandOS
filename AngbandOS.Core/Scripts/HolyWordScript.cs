@@ -28,5 +28,5 @@ internal class HolyWordScript : Script, IScript, ICastSpellScript
         Game.StunTimer.ResetTimer();
         Game.PoisonTimer.ResetTimer();
     }
-    public string LearnedDetails => $"d {4 * Game.ExperienceLevel.IntValue}/h 1000";
+    public string LearnedDetails => $"d {4 * Game.ExperienceLevel.Value}/h 1000";
 }

@@ -1,28 +1,29 @@
 <div id="container">
   <app-nav-menu></app-nav-menu>
   <h6 class="window-left-right-margins">Game Configuration Designer</h6>
-  <div class="window-left-right-margins" *ngIf="gameConfiguration !== undefined">
-    {{isModified ? '--MODIFIED--' : "--unchanged--"}}
-  </div>
-  <div id="component-window" class="window-left-right-margins">
-    <ng-container *ngIf="rootTreeNodes !== undefined && gameConfiguration !== undefined && gamePropertyMetadata !== undefined">
+  @if (gameConfiguration !== undefined) {
+    <div class="window-left-right-margins">
+      {{isModified ? '--MODIFIED--' : "--unchanged--"}}
+    </div>
+  }
+    <div id="component-window" class="window-left-right-margins">
+      @if (rootTreeNodes !== undefined && gameConfiguration !== undefined && gamePropertyMetadata !== undefined) {
       <div id="tree-panel">
         <table>
           <ng-container *ngFor="let treeNode of rootTreeNodes">
             <tr (click)="treeNodeClicked(treeNode)">
               <td (click)="treeNode.isOpen=!treeNode.isOpen">
-                <ng-container *ngIf="treeNode.children != null">
-                  <ng-container *ngIf="!treeNode.isOpen">
-                    +
-                  </ng-container>
-                  <ng-container *ngIf="treeNode.isOpen">
-                    -
-                  </ng-container>
-                </ng-container>
+                @if (treeNode.children != null) {
+                @if (!treeNode.isOpen) {
+                <mat-icon class="game-designer-add-icon">add</mat-icon>
+                } @else {
+                <mat-icon class="game-designer-add-icon">remove</mat-icon>
+                }
+                }
               </td>
               <td colspan="2">{{treeNode.title}}</td>
             </tr>
-            <ng-container *ngIf="treeNode.children != null && treeNode.isOpen">
+            @if (treeNode.children != null && treeNode.isOpen) {
               <ng-container *ngFor="let childTreeNode of treeNode.children">
                 <tr (click)="treeNodeClicked(childTreeNode)">
                   <td></td>
@@ -30,22 +31,22 @@
                   <td>{{childTreeNode.title}}</td>
                 </tr>
               </ng-container>
-            </ng-container>
+          }
           </ng-container>
         </table>
       </div>
       <div id="entity-panel">
-        <ng-container *ngIf="selectedPropertyMetadataAndConfigurations !== null">
+        @if (selectedPropertyMetadataAndConfigurations !== null) {
           <!-- Render all of metadatas and configurations for the selection.  The game settings will have multiple metadatas and configuraitons; everything else will have a single element -->
           <ng-container *ngFor="let propertyMetadataAndConfiguration of selectedPropertyMetadataAndConfigurations">
             <app-game-designer-property [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-property>
           </ng-container>
-        </ng-container>
+        }
       </div>
-    </ng-container>
-    <ng-container *ngIf="rootTreeNodes === undefined">
+      }
+      @if (rootTreeNodes === undefined) {
       loading ...
-    </ng-container>
-  </div>
+      }
+    </div>
   <app-footer></app-footer>
 </div>

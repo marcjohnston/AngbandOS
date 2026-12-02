@@ -7,6 +7,6 @@ internal class RadiationMutationScript : ActiveMutationScript
     {
         Game.MsgPrint("Radiation flows from your body!");
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(NukeProjectile));
-        projectile.TargetedFire(0, Game.ExperienceLevel.IntValue * 2, 3 + (Game.ExperienceLevel.IntValue / 20), grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(0, Game.ExperienceLevel.Value * 2, 3 + (Game.ExperienceLevel.Value / 20), grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
     }
 }

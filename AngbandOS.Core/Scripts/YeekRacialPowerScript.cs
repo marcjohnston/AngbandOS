@@ -10,7 +10,7 @@ internal class YeekRacialPowerScript : Script, IScript
         {
             Game.MsgPrint("You make a horrible scream!");
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(TurnAllProjectile));
-            projectile.TargetedFire(direction, Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+            projectile.TargetedFire(direction, Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
         }
     }
 }

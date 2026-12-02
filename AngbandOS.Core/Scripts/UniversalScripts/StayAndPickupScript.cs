@@ -29,7 +29,7 @@ internal class StayAndPickupScript : UniversalScript
         Game.StepOnGrid(true);
 
         // If we're in a shop doorway, enter the shop
-        GridTile tile = Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue];
+        GridTile tile = Game.Grid[Game.MapY.Value][Game.MapX.Value];
         if (tile.FeatureType.IsShop)
         {
             Game.Disturb(false);

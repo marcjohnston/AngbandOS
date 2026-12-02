@@ -10,5 +10,5 @@ namespace AngbandOS.Core.Functions;
 internal class RaceTitleStringFunction : StringFunction
 {
     private RaceTitleStringFunction(Game game) : base(game) { } // This object is a singleton.
-    public override string StringValue => Game.Race.Title;
+    public override string GetStringValue => Game.Race.Title;
 }

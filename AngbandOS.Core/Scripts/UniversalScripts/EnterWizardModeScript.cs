@@ -16,7 +16,7 @@ internal class EnterWizardModeScript : UniversalScript
     /// <returns></returns>
     public override void ExecuteScript()
     {
-        if (Game.IsWizard.BoolValue)
+        if (Game.IsWizard.Value)
         {
             Game.RenderPromptAndGetRecordedKeystroke("Wizard Command: ", out char cmd);
             foreach (WizardCommand wizardCommand in Game.SingletonRepository.Get<WizardCommand>())
@@ -39,7 +39,7 @@ internal class EnterWizardModeScript : UniversalScript
             Game.Screen.Erase(0, 0);
             if (tmp == "Dumbledore")
             {
-                Game.IsWizard.BoolValue = true;
+                Game.IsWizard.SetValue(true);
                 Game.MsgPrint("Wizard mode activated.");
             }
         }

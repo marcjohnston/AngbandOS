@@ -16,7 +16,7 @@ internal class SayLocationAndFeelingScript : UniversalScript
     /// <returns></returns>
     public override void ExecuteScript()
     {
-        if (Game.CurrentDepth <= 0)
+        if (Game.CurrentDepth.Value <= 0)
         {
             // If we need to say where we are, do so
             if (Game.Wilderness[Game.WildernessY][Game.WildernessX].Town != null)
@@ -35,7 +35,7 @@ internal class SayLocationAndFeelingScript : UniversalScript
         else
         {
             Game.MsgPrint($"You are in {Game.CurDungeon.Name}.");
-            if (Game.IsQuest(Game.CurrentDepth))
+            if (Game.IsQuest(Game.CurrentDepth.Value))
             {
                 Game.PrintQuestMessage();
             }

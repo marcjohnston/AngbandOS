@@ -1,66 +1,68 @@
-<ng-container *ngIf="propertyMetadataAndConfiguration !== undefined">
+@if (propertyMetadataAndConfiguration !== undefined) {
   @if (true) {
-  <div (click)="showDebug = !showDebug" style="color: white; background-color: black; width: fit-content">
-    {{ showDebug ? '-' : '+' }} {{propertyMetadataAndConfiguration.propertyMetadata.type}}
-    </div>
+<div (click)="showDebug = !showDebug" style="color: white; background-color: black; width: fit-content">
+  {{ showDebug ? '-' : '+' }} {{propertyMetadataAndConfiguration.propertyMetadata.type}}
+</div>
     @if (showDebug) {
-      <div style="background-color: #1e1e1e; padding: 10px; border: 1px solid #ddd; border-radius:8px; width: fit-content">
-        Game Designer Property - Metadata
-        <pre>{{propertyMetadataAndConfiguration.propertyMetadata | json
+<div style="background-color: #1e1e1e; padding: 10px; border: 1px solid #ddd; border-radius:8px; width: fit-content">
+  Game Designer Property - Metadata
+  <pre>{{propertyMetadataAndConfiguration.propertyMetadata | json
     }}</pre>
-    Configuration
-    <pre>{{propertyMetadataAndConfiguration.configuration | json}}</pre>
-  </div>
+  Configuration
+  <pre>{{propertyMetadataAndConfiguration.configuration | json}}</pre>
+</div>
     }
   }
-  <!-- Collection -->
-  <div *ngIf="propertyMetadataAndConfiguration.propertyMetadata.type === 'collection'; else nonCollectionProperty">
-    <!-- Collection entity list, add and delete -->
-    <ng-container *ngIf="propertyMetadataAndConfiguration.configurationIsArray; else showCollectionEntity">
-      <span class="collection-property-metadata-title">{{propertyMetadataAndConfiguration.propertyMetadata.renderTitle}}</span><br />
-      <ng-container *ngIf="propertyMetadataAndConfiguration.propertyMetadata.description !== null && propertyMetadataAndConfiguration.propertyMetadata.description !== ''">
-        <span class="property-metadata-description">{{propertyMetadataAndConfiguration.propertyMetadata.description}}</span><br />
+<!-- Collection -->
+@if (propertyMetadataAndConfiguration.propertyMetadata.type === 'collection') {
+<div>
+  <!-- Collection entity list, add and delete -->
+  @if (propertyMetadataAndConfiguration.configurationIsArray) {
+  <span class="collection-property-metadata-title">{{propertyMetadataAndConfiguration.propertyMetadata.renderTitle}}</span>
+  <br />
+  @if (propertyMetadataAndConfiguration.propertyMetadata.description !== null && propertyMetadataAndConfiguration.propertyMetadata.description !== '') {
+  <span class="property-metadata-description">{{propertyMetadataAndConfiguration.propertyMetadata.description}}</span>
+  <br />
+  }
+  <table>
+    <tbody>
+      <ng-container *ngFor="let entity of propertyMetadataAndConfiguration.configuration; let index=index">
+        <tr>
+          <td>
+            {{getEntityName(entity)}}
+          </td>
+          <td>
+            <mat-icon class="game-designer-delete-icon" (click)="deleteEntity(index)">delete</mat-icon>
+          </td>
+        </tr>
       </ng-container>
-      <table>
-        <tbody>
-          <ng-container *ngFor="let entity of propertyMetadataAndConfiguration.configuration; let index=index">
-            <tr>
-              <td>
-                {{getEntityName(entity)}}
-              </td>
-              <td>
-                <mat-icon class="game-designer-delete-icon" (click)="deleteEntity(index)">delete</mat-icon>
-              </td>
-            </tr>
-          </ng-container>
-        </tbody>
-        <tfoot>
-          <tr>
-            <td [attr.colspan]="2">
-              <mat-icon class="game-designer-add-icon" (click)="addEntity()">add</mat-icon>
-            </td>
-          </tr>
-        </tfoot>
-      </table>
-    </ng-container>
-    <!-- Render a the properties of a single entity that belongs to a collection -->
-    <ng-template #showCollectionEntity>
-      <app-game-designer-property-entity
-        [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration"
-        [gameConfiguration]="gameConfiguration"
-        [gamePropertyMetadata]="gamePropertyMetadata"
-        [enumMap]="enumMap">
-      </app-game-designer-property-entity>
-    </ng-template>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td [attr.colspan]="2">
+          <mat-icon class="game-designer-add-icon" (click)="addEntity()">add</mat-icon>
+        </td>
+      </tr>
+    </tfoot>
+  </table>
+  } @else {
+  <!-- Render a the properties of a single entity that belongs to a collection -->
+  <span class="collection-property-metadata-title">{{propertyMetadataAndConfiguration.propertyMetadata.entityNounTitle}} - {{getEntityName(propertyMetadataAndConfiguration.configuration)}}</span><br />
+  <div class="property-container-div" *ngFor="let childPropertyMetadata of propertyMetadataAndConfiguration.propertyMetadata.associatedProperties">
+    <app-game-designer-property [propertyMetadataAndConfiguration]="createChild(childPropertyMetadata)" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-property> <!-- Recursion -->
   </div>
-  <!-- Render a single Game Setting.  The parent component is rendering this in a loop for multiple game settings -->
-  <ng-template #nonCollectionProperty>
-    <span class="collection-property-metadata-title">{{propertyMetadataAndConfiguration.propertyMetadata.renderTitle}}</span><br />
-    <ng-container *ngIf="propertyMetadataAndConfiguration.propertyMetadata.description !== null && propertyMetadataAndConfiguration.propertyMetadata.description !== ''">
-      <span class="property-metadata-description">{{propertyMetadataAndConfiguration.propertyMetadata.description}}</span><br />
-    </ng-container>
+  }
+</div>
+<!-- Render a single Game Setting.  The parent component is rendering this in a loop for multiple game settings -->
+} @else {
+<span class="collection-property-metadata-title">{{propertyMetadataAndConfiguration.propertyMetadata.renderTitle}}</span>
+<br />
+      @if (propertyMetadataAndConfiguration.propertyMetadata.description !== null && propertyMetadataAndConfiguration.propertyMetadata.description !== '') {
+        <span class="property-metadata-description">{{propertyMetadataAndConfiguration.propertyMetadata.description}}</span>
+        <br />
+      }
     <div class="type-container-div">
       <app-game-designer-type [propertyMetadataAndConfiguration]="propertyMetadataAndConfiguration" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-type>
-    </div>
-  </ng-template>
-</ng-container>
+    </div>    
+  }
+}

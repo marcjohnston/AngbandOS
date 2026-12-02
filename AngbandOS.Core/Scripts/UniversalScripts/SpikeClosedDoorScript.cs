@@ -19,8 +19,8 @@ internal class SpikeClosedDoorScript : UniversalScript
         // Get the location to be spiked
         if (Game.GetDirectionNoAim(out int dir))
         {
-            int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
-            int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
+            int y = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
+            int x = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
             GridTile tile = Game.Grid[y][x];
             // Make sure it can be spiked and we have spikes to do it with
             if (!tile.FeatureType.IsVisibleDoor)

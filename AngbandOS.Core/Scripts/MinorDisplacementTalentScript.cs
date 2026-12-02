@@ -11,7 +11,7 @@ internal class MinorDisplacementTalentScript : UniversalScript
     private MinorDisplacementTalentScript(Game game) : base(game) { }
     public override void ExecuteScript()
     {
-        if (Game.ExperienceLevel.IntValue < 25)
+        if (Game.ExperienceLevel.Value < 25)
         {
             Game.RunScript(nameof(TeleportSelf10TeleportSelfScript));
         }
@@ -22,8 +22,8 @@ internal class MinorDisplacementTalentScript : UniversalScript
             {
                 return;
             }
-            Game.Energy -= 60 - Game.ExperienceLevel.IntValue;
-            if (!Game.GridPassableNoCreature(j, i) || Game.Grid[j][i].InVault || !Game.Grid[j][i].FeatureType.IsWater || Game.Distance(j, i, Game.MapY.IntValue, Game.MapX.IntValue) > Game.ExperienceLevel.IntValue + 2 || Game.RandomLessThan(Game.ExperienceLevel.IntValue * Game.ExperienceLevel.IntValue / 2) == 0)
+            Game.Energy -= 60 - Game.ExperienceLevel.Value;
+            if (!Game.GridPassableNoCreature(j, i) || Game.Grid[j][i].InVault || !Game.Grid[j][i].FeatureType.IsWater || Game.Distance(j, i, Game.MapY.Value, Game.MapX.Value) > Game.ExperienceLevel.Value + 2 || Game.RandomLessThan(Game.ExperienceLevel.Value * Game.ExperienceLevel.Value / 2) == 0)
             {
                 Game.MsgPrint("Something disrupts your concentration!");
                 Game.Energy -= 100;

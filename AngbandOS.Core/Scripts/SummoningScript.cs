@@ -14,7 +14,7 @@ internal class SummoningScript : Script, IReadScrollOrUseStaffScript
     {
         for (int k = 0; k < Game.DieRoll(4); k++)
         {
-            if (Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty, null, true, false))
+            if (Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty, null, true, false))
             {
                 return new IdentifiedAndUsedResult(true, true);
             }

@@ -13,6 +13,6 @@ internal class TelekineticWaveTalentScript : UniversalScript
     {
         Game.MsgPrint("A wave of pure physical force radiates out from your body!");
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(TelekinesisProjectile));
-        projectile.Fire(null, 3 + (Game.ExperienceLevel.IntValue / 10), Game.MapY.IntValue, Game.MapX.IntValue, Game.ExperienceLevel.IntValue * (Game.ExperienceLevel.IntValue > 39 ? 4 : 3), item: true, kill: true, grid: true, jump: false, beam: false, thru: false, hide: false, stop: false);
+        projectile.Fire(null, 3 + (Game.ExperienceLevel.Value / 10), Game.MapY.Value, Game.MapX.Value, Game.ExperienceLevel.Value * (Game.ExperienceLevel.Value > 39 ? 4 : 3), item: true, kill: true, grid: true, jump: false, beam: false, thru: false, hide: false, stop: false);
     }
 }
