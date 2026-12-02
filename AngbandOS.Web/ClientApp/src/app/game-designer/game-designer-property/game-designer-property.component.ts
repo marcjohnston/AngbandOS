@@ -7,6 +7,8 @@ import { MatIconModule } from '@angular/material/icon';
 import { GameDesignerTypeComponent } from '../game-designer-type/game-designer-type.component';
 import { GameDesignerPropertyEntityComponent } from './game-designer-property-entity/game-designer-property-entity.component';
 import { JsonPipe } from '@angular/common';
+import { GameDesignerPropertyCollectionComponent } from './game-designer-property-collection/game-designer-property-collection.component';
+
 
 /**
  * Represents a component that renders a single PropertyAndMetadata.
@@ -20,7 +22,7 @@ import { JsonPipe } from '@angular/common';
     JsonPipe,
     MatIconModule,
     GameDesignerTypeComponent,
-    forwardRef(() => GameDesignerPropertyEntityComponent),
+    GameDesignerPropertyCollectionComponent
   ]
 })
 export class GameDesignerPropertyComponent {
@@ -35,19 +37,6 @@ export class GameDesignerPropertyComponent {
    */
   public getEntityName(entity: any) {
     return importedGetEntityName(this.propertyMetadataAndConfiguration.propertyMetadata, entity);
-  }
-
-  public addEntity() {
-    const newCollectionEntity: any[] = [];
-    for (let index = 0; index < this.propertyMetadataAndConfiguration.propertyMetadata.associatedProperties!.length; index++) {
-      const tuplePropertyMetadata: PropertyMetadata = this.propertyMetadataAndConfiguration!.propertyMetadata.associatedProperties![index];
-      newCollectionEntity.push(tuplePropertyMetadata.defaultValue);
-    }
-    this.propertyMetadataAndConfiguration?.configuration.push(newCollectionEntity);
-  }
-
-  public deleteEntity(index: number) {
-    this.propertyMetadataAndConfiguration.configuration.splice(index, 1);
   }
 
   /**
