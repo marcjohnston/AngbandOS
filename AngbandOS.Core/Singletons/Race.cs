@@ -224,20 +224,16 @@ internal abstract class Race : IGetKey, ISaveGameState
     public virtual bool IsDamagedByDarkness => true;
 
     /// <summary>
-    /// Allow the race to consume food.  The full value of the food item is gained, by default.  Vampires and spectres override this for lower than full nutritional value.
+    /// Apply sustenance when consuming a food.  The full value of the food item is gained, by default.  Vampires, golems, skeletons, zombies and spectres override this for lower than full nutritional value.
     /// </summary>
-    /// <param name="game"></param>
-    /// <param name="item"></param>
     protected virtual (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[]? SustenanceScriptsBindings => null;
 
     protected (ItemFactory?, SustenanceScript)[]? SustenanceScripts { get; private set; }
 
     /// <summary>
-    /// Allow the race to quaff a potion.  Does nothing by default.  Skeletons are messy drinkers.
+    /// Returns a 1 in x chance of smashing the item upon consumption and a message to display to the player, if the item is to be smashed upon consumption.  Returns null, if the item is not smashed.
     /// </summary>
-    /// <param name="game"></param>
-    /// <param name="item"></param>
-    public virtual void Quaff(Item item) { }
+    public virtual (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage => null;
 
     /// <summary>
     /// Returns null, if the race is not immune to bleeding at any level; otherwise, returns the level at which the race becomes immune to bleeding.  A level of 1, means the race is always immune to bleeding.

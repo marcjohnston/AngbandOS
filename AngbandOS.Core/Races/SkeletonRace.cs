@@ -51,14 +51,7 @@ internal class SkeletonRace : Race
         (null, nameof(SkeletonDropsOntoFloorSustenanceScript)),
     };
 
-    public override void Quaff(Item item)
-    {
-        if (Game.DieRoll(12) == 1)
-        {
-            Game.MsgPrint("Some of the fluid falls through your jaws!");
-            item.Smash(null, Game.MapY.Value, Game.MapX.Value);
-        }
-    }
+    public override (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage => (12, "Some of the fluid falls through your jaws!");
     public override int? ImmuneToBleedingAtLevel => 1;
     public override string ChanceOfSanityBlastImmunityExpressionText => "X+25";
 

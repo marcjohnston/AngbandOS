@@ -73,4 +73,3 @@ internal class SustenanceScript : IScriptItem, IGetKey, ISaveGameState, IToJson
         return JsonSerializer.Serialize(gameConfiguration, Game.GetJsonSerializerOptions());
     }
 }
-

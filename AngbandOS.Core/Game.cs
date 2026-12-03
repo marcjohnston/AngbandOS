@@ -984,6 +984,11 @@ internal class Game : ISaveGameState
         LastInputReceived = DateTime.Now.ToUniversalTime();
         ReplayPersistentStorage = replayPersistentStorage;
 
+        #region Replay Sync Verification
+        // TODO: This method is used to verify that the restored game state matches the expected state for replay synchronization. It checks various properties and logs any discrepancies.
+
+        #endregion
+
         if (Screen is null)
         {
             // This is a new game.  Initialize the screen.

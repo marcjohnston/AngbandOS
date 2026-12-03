@@ -42,7 +42,15 @@ internal class QuaffScript : UniversalScript
         IdentifiedResultEnum identifiedResult = item.QuaffTuple.Value.QuaffScript.ExecuteEatOrQuaffScript();
 
         // Skeletons are messy drinkers
-        Game.Race.Quaff(item);
+        if (Game.Race.SmashAfterConsumptionChanceAndMessage is not null)
+        {
+            if (Game.DieRoll(Game.Race.SmashAfterConsumptionChanceAndMessage.Value.Chance1In) == 1)
+            {
+                Game.MsgPrint(Game.Race.SmashAfterConsumptionChanceAndMessage.Value.SmashMessage);
+                item.Smash(null, Game.MapY.Value, Game.MapX.Value);
+            }
+        }
+
         Game.SingletonRepository.Get<FlaggedAction>(nameof(NoticeCombineAndReorderGroupSetFlaggedAction)).Set();
 
         // We may now know the potion's type
