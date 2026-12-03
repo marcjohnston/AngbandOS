@@ -17,7 +17,7 @@ import { ChangeDetectorRef } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MasterLayoutComponent } from '../master-layout/master-layout.component';
 import { GameRecovery } from './game-recovery';
-
+import { GameConfigurations } from './game-configurations';
 const idleTimeSpanUpdateIntervalInMilliseconds = 1000;
 
 @Component({
@@ -43,6 +43,8 @@ export class HomeComponent implements OnInit, OnDestroy {
   public activeUsersDisplayedColumns: string[] = ["username", "connectionId", "actions"];
   public selectedActiveUser: UserDetails | null = null;
   public selectedSavedGame: SavedGame | null = null;
+  public gameConfigurations: GameConfigurations[] | undefined = undefined;
+  public gameConfigurationsDisplayedColumns: string[] = ["name", "actions"];
 
   private readonly _initSubscriptions = new Subscription();
   private readonly _serviceConnection = new HubConnectionBuilder().withUrl("/apiv1/service-hub").build();
@@ -215,7 +217,15 @@ export class HomeComponent implements OnInit, OnDestroy {
       if (_userDetails !== null && _userDetails.username !== null) {
         this._changeDetectorRef.detectChanges();
         this._httpClient.get<AvailableGames>(`/apiv1/saved-games`).toPromise().then((_availableGames) => {
-          this.availableGames = _availableGames; 
+          this.availableGames = _availableGames;
+          this._changeDetectorRef.detectChanges();
+        }, (_errorResponse: HttpErrorResponse) => {
+          this._snackBar.open(ErrorMessages.getMessage(_errorResponse).join('\n'), "", {
+            duration: 5000
+          });
+        });
+        this._httpClient.get<GameConfigurations[]>(`/apiv1/configurations`).toPromise().then((_gameConfigurations) => {
+          this.gameConfigurations = _gameConfigurations;
           this._changeDetectorRef.detectChanges();
         }, (_errorResponse: HttpErrorResponse) => {
           this._snackBar.open(ErrorMessages.getMessage(_errorResponse).join('\n'), "", {
@@ -227,6 +237,19 @@ export class HomeComponent implements OnInit, OnDestroy {
 
     // Track the subscription so that it can be unsubscribed.
     this._initSubscriptions.add(currentUserSubscription);
+  }
+
+  public playGameConfiguration(gameConfiguration: GameConfigurations) {
+    //TODO
+    this._router.navigate(['/play']);
+  }
+
+  public editGameConfiguration(gameConfiguration: GameConfigurations) {
+    // TODO
+    this._router.navigate(['/game-designer']);
+  }
+  public deleteGameConfiguration(gameConfiguration: GameConfigurations) {
+    // TODO
   }
 
   private showMessage(message: string) {

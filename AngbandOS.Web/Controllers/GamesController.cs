@@ -127,6 +127,31 @@ namespace AngbandOS.Web.Controllers
 
         //#region Configuration Designer
         [HttpGet]
+        [Route("configurations")]
+        [Produces("application/json")]
+        [Authorize]
+        public async Task<ActionResult<GameConfigurations[]>> GetGameConfigurations()
+        {
+
+            string? emailAddress = User?.FindFirst(ClaimTypes.Email)?.Value;
+            if (emailAddress == null)
+                return Unauthorized();
+
+            ApplicationUser? user = await UserManager.FindByEmailAsync(emailAddress);
+            if (user == null)
+                return Unauthorized();
+           
+            List<GameConfigurations> gameConfigurations = new List<GameConfigurations>
+            {
+                new GameConfigurations { Name = "Cthangband", IsDefault = true }
+            };
+
+            // TODO: add user configurations
+            return Ok(gameConfigurations.ToArray());
+        }
+
+
+        [HttpGet]
         [Route("configurations/default")]
         [Produces("application/json")]
         [ResponseCache(Duration = 600, Location = ResponseCacheLocation.Any, NoStore = false)]
