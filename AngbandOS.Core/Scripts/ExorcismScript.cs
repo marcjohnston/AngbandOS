@@ -25,5 +25,5 @@ internal class ExorcismScript : Script, IScript, ICastSpellScript
         Game.RunScript(nameof(DispelDemonAtLos1xProjectileScript));
         Game.RunScript(nameof(TurnEvilAtLos1xProjectileScript));
     }
-    public string LearnedDetails => $"dam {Game.ExperienceLevel.IntValue}+{Game.ExperienceLevel.IntValue}";
+    public string LearnedDetails => $"dam {Game.ExperienceLevel.Value}+{Game.ExperienceLevel.Value}";
 }

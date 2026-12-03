@@ -11,33 +11,28 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class ActivationGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Name",
-        Summary = "The name of the activation.",
-        DataType = "string")]
+        Description = "The name of the activation.")]
     public virtual string Name { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string?",
         Title = "Pre-Activation Message",
-        Summary = "The message displayed before the activation occurs.",
-        DataType = "string?")]
+        Description = "The message displayed before the activation occurs.")]
     public virtual string? PreActivationMessage { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "Value",
-        Summary = "The value associated with the activation.",
-        DataType = "int")]
+        Description = "The value associated with the activation.")]
     public virtual int Value { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Recharge Time Roll Expression",
-        Summary = "The roll expression used to determine how long it takes for the activation to recharge.",
-        DataType = "string")]
+        Description = "The roll expression used to determine how long it takes for the activation to recharge.")]
     public virtual string RechargeTimeRollExpression { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Activation Cancellable Script Item Binding Key",
-        Summary = "The binding key of the script item that can cancel the activation.",
-        DataType = "string")]
+        Description = "The binding key of the script item that can cancel the activation.")]
     public virtual string ActivationCancellableScriptItemBindingKey { get; set; }
 }

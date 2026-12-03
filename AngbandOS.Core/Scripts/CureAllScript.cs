@@ -32,9 +32,9 @@ internal class CureAllScript : Script, IScript, ICastSpellScript
             Game.RestoreAbilityScore(ability);
         }
         Game.RunScript(nameof(RestoreLevelScript));
-        Game.Health.IntValue = Game.MaxHealth.IntValue;
+        Game.Health.SetValue(Game.MaxHealth.Value);
         Game.FractionalHealth = 0;
-        Game.Mana.IntValue = Game.MaxMana.IntValue;
+        Game.Mana.SetValue(Game.MaxMana.Value);
         Game.FractionalMana = 0;
         Game.BlindnessTimer.ResetTimer();
         Game.ConfusionTimer.ResetTimer();

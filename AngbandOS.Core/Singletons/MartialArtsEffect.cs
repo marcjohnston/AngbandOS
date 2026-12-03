@@ -43,7 +43,7 @@ internal abstract class MartialArtsEffect : IGetKey, ISaveGameState
         MonsterRace race = monster.Race;
         string monsterName = monster.Name;
         int stunLevel = Game.ComputeIntegerExpression(StunLevel).Value;
-        if (stunLevel > 0 && Game.ExperienceLevel.IntValue > Game.DieRoll(race.Level + resistanceToStun + 10))
+        if (stunLevel > 0 && Game.ExperienceLevel.Value > Game.DieRoll(race.Level + resistanceToStun + 10))
         {
             Game.MsgPrint(monster.StunLevel != 0 ? $"{monsterName} is more stunned." : $"{monsterName} is stunned.");
             monster.StunLevel += stunLevel;

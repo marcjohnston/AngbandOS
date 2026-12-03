@@ -4,15 +4,13 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class ProjectileGraphicGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("char",
         Title = "Character",
-        Summary = "Specifies the character used to render the projectile.",
-        DataType = "char")]
+        Description = "Specifies the character used to render the projectile.")]
     public virtual char Character { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("ColorEnum",
         Title = "Color",
-        Summary = "Specifies the color used to render the projectile.",
-        DataType = "ColorEnum")]
+        Description = "Specifies the color used to render the projectile.")]
     public virtual ColorEnum Color { get; set; } = ColorEnum.White;
 }

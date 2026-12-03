@@ -6,27 +6,23 @@ public class RealmCharacterClassGameConfiguration : CompositeSingletonGameConfig
 {
     public sealed override string?[] CompositeKeys => new string?[] { RealmBindingKey, CharacterClassBindingKey }; // CONFIRMED
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Character Class Binding Key",
-        Summary = "Specifies the binding key for the character class.",
-        DataType = "string")]
+        Description = "Specifies the binding key for the character class.")]
     public virtual string CharacterClassBindingKey { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Realm Binding Key",
-        Summary = "Specifies the binding key for the realm.",
-        DataType = "string")]
+        Description = "Specifies the binding key for the realm.")]
     public virtual string RealmBindingKey { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string?",
         Title = "Character Class Title",
-        Summary = "Specifies the optional title displayed for the character class.",
-        DataType = "string?")]
+        Description = "Specifies the optional title displayed for the character class.")]
     public virtual string? CharacterClassTitle { get; set; } = null;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string?",
         Title = "Deity Binding Key",
-        Summary = "Specifies the optional binding key for the deity.",
-        DataType = "string?")]
+        Description = "Specifies the optional binding key for the deity.")]
     public virtual string? DeityBindingKey { get; set; } = null;
 }

@@ -29,7 +29,7 @@ internal class MaledictionScript : Script, IScript, ICastSpellScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(HellfireProjectile));
-        projectile.TargetedFire(dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.IntValue - 1) / 5), 3), 0, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(dir, Game.DiceRoll(3 + ((Game.ExperienceLevel.Value - 1) / 5), 3), 0, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         if (Game.DieRoll(5) != 1)
         {
             return;
@@ -38,20 +38,20 @@ internal class MaledictionScript : Script, IScript, ICastSpellScript
         if (dummy == 666)
         {
             Projectile deathRayProjectile = Game.SingletonRepository.Get<Projectile>(nameof(DeathRayProjectile));
-            deathRayProjectile.TargetedFire(dir, Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+            deathRayProjectile.TargetedFire(dir, Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
         }
         if (dummy < 500)
         {
             Projectile turnAllProjectile = Game.SingletonRepository.Get<Projectile>(nameof(TurnAllProjectile));
-            turnAllProjectile.TargetedFire(dir, Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+            turnAllProjectile.TargetedFire(dir, Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
         }
         if (dummy < 800)
         {
             Projectile oldConfuseProjectile = Game.SingletonRepository.Get<Projectile>(nameof(OldConfuseProjectile));
-            oldConfuseProjectile.TargetedFire(dir, Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+            oldConfuseProjectile.TargetedFire(dir, Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
         }
         Projectile stunProjectile = Game.SingletonRepository.Get<Projectile>(nameof(StunProjectile));
-        stunProjectile.TargetedFire(dir, Game.ExperienceLevel.IntValue, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+        stunProjectile.TargetedFire(dir, Game.ExperienceLevel.Value, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
     }
-    public string LearnedDetails => $"dam {3 + ((Game.ExperienceLevel.IntValue - 1) / 5)}d3";
+    public string LearnedDetails => $"dam {3 + ((Game.ExperienceLevel.Value - 1) / 5)}d3";
 }

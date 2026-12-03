@@ -11,7 +11,7 @@ internal class PsychometryTalentScript : UniversalScript
     private PsychometryTalentScript(Game game) : base(game) { }
     public override void ExecuteScript()
     {
-        if (Game.ExperienceLevel.IntValue < 40)
+        if (Game.ExperienceLevel.Value < 40)
         {
             if (!Game.SelectItem(out Item? oPtr, "Meditate on which item? ", true, true, true, null))
             {

@@ -13,57 +13,48 @@ public class MaxRangedWidgetGameConfiguration : NonCompositeSingletonGameConfigu
     [ConfigurationTupleItem(
         "color",
         Title = "Color")]
-    [ConfigurationMetadata(
+    [ConfigurationProperty("(int percentage, string? text, ColorEnum color)[]",
         Title = "Ranges",
-        Summary = "Specifies the percentage ranges, display text, and colors used to render the widget.",
-        DataType = "(int percentage, string? text, ColorEnum color)[]")]
+        Description = "Specifies the percentage ranges, display text, and colors used to render the widget.")]
     public virtual (int percentage, string? text, ColorEnum color)[] Ranges { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("ColorEnum",
         Title = "Default Color",
-        Summary = "Specifies the color used when none of the ranges apply.",
-        DataType = "ColorEnum")]
+        Description = "Specifies the color used when none of the ranges apply.")]
     public virtual ColorEnum DefaultColor { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Maximum Integer Value Name",
-        Summary = "Specifies the name of the maximum integer value displayed by the widget.",
-        DataType = "string")]
+        Description = "Specifies the name of the maximum integer value displayed by the widget.")]
     public virtual string MaxIntValueName { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Integer Value Name",
-        Summary = "Specifies the name of the integer value displayed by the widget.",
-        DataType = "string")]
+        Description = "Specifies the name of the integer value displayed by the widget.")]
     public virtual string IntValueName { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "X",
-        Summary = "Specifies the horizontal coordinate where the widget is drawn.",
-        DataType = "int")]
+        Description = "Specifies the horizontal coordinate where the widget is drawn.")]
     public virtual int X { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Y",
-        Summary = "Specifies the vertical coordinate where the widget is drawn.",
-        DataType = "int")]
+        Description = "Specifies the vertical coordinate where the widget is drawn.")]
     public virtual int Y { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int?",
         Title = "Width",
-        Summary = "Specifies the width of the widget. When null, the width is based on the text length.",
-        DataType = "int?")]
+        Description = "Specifies the width of the widget. When null, the width is based on the text length.")]
     public virtual int? Width { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Justification Name",
-        Summary = "Specifies the name of the justification used to lay out the widget text.",
-        DataType = "string")]
-    public virtual string JustificationName { get; set; } = nameof(JustificationsEnum.LeftJustification);
+    [ConfigurationProperty("JustificationsEnum",
+        Title = "Justification",
+        Description = "Specifies the name of the justification used to lay out the widget text.")]
+    public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string[]?",
         Title = "Change Tracker Names",
-        Summary = "Specifies the property names that participate in change tracking.",
-        DataType = "string[]?")]
+        Description = "Specifies the property names that participate in change tracking.")]
     public virtual string[]? ChangeTrackerNames { get; set; }
 }

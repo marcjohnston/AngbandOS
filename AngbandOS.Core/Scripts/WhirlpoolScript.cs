@@ -28,7 +28,7 @@ internal class WhirlpoolScript : Script, IScript, ICastSpellScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(WaterProjectile));
-        projectile.TargetedFire(dir, 100 + Game.ExperienceLevel.IntValue, (Game.ExperienceLevel.IntValue / 12) + 1, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(dir, 100 + Game.ExperienceLevel.Value, (Game.ExperienceLevel.Value / 12) + 1, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
     }
-    public string LearnedDetails => $"dam {100 + Game.ExperienceLevel.IntValue}";
+    public string LearnedDetails => $"dam {100 + Game.ExperienceLevel.Value}";
 }

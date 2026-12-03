@@ -10,12 +10,12 @@ namespace AngbandOS.Core.Functions;
 internal class TrapCountIntFunction : IntFunction
 {
     private TrapCountIntFunction(Game game) : base(game) { } // This object is a singleton.
-    public override int Value => Game.CountTraps(Game.MapX.IntValue, Game.MapY.IntValue);
+    public override int Value => Game.CountTraps(Game.MapX.Value, Game.MapY.Value);
 
-    public override string[]? DependencyNames => new string[]
+    protected override string[]? DependencyNames => new string[]
     {
-        nameof(MapXIntProperty),
-        nameof(MapYIntProperty),
-        nameof(TrapsDetectedProperty)
+        nameof(MapXIntField),
+        nameof(MapYIntField),
+        nameof(TrapsDetectedChangeTracker)
     };
 }

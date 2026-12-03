@@ -12,7 +12,6 @@ global using AngbandOS.Core.CharacterClasses;
 global using AngbandOS.Core.ConsoleElements;
 global using AngbandOS.Core.Expressions;
 global using AngbandOS.Core.MonsterSelectors;
-global using AngbandOS.Core.EventArgs;
 global using AngbandOS.Core.EventsArgs;
 global using AngbandOS.Core.FlaggedActions;
 global using AngbandOS.Core.ItemFlavors;

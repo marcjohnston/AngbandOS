@@ -21,7 +21,7 @@ internal class VampireRace : Race
     public override int BaseAge => 100;
     public override int AgeRange => 30;
     public override int InfraVision => 5;
-    public override uint Choice => 0xFFFF;
+    public override string[] RandomSelectionAvailableCharacterClassesBindingKeys => new string[] { nameof(WarriorCharacterClass), nameof(MageCharacterClass), nameof(PriestCharacterClass), nameof(RogueCharacterClass), nameof(RangerCharacterClass), nameof(PaladinCharacterClass), nameof(WarriorMageCharacterClass), nameof(FanaticCharacterClass), nameof(MonkCharacterClass), nameof(MindcrafterCharacterClass), nameof(HighMageCharacterClass), nameof(DruidCharacterClass), nameof(CultistCharacterClass), nameof(ChannelerCharacterClass), nameof(ChosenOneCharacterClass), nameof(MysticCharacterClass) };
     public override string Description => "Vampires are powerful undead. They resist darkness, nether,\ncold, poison, and having their life force drained. Vampires\nproduce their own ethereal light in the dark, but are hurt\nby direct sunlight. They can learn to drain the life force\nfrom their foes (at lvl 2).";
 
     /// <summary>
@@ -46,34 +46,17 @@ internal class VampireRace : Race
 
     public override bool IsDamagedByDarkness => false;
 
-    public override void Eat(Item item)
+    protected override (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[] SustenanceScriptsBindings => new (string?, string)[]
     {
-        // Vampires only get 1/10th of the food value
-        Game.SetFood(Game.Food.IntValue + (item.NutritionalValue / 10));
-        Game.MsgPrint("Mere victuals hold scant sustenance for a being such as yourself.");
-        if (Game.Food.IntValue < Constants.PyFoodAlert)
-        {
-            Game.MsgPrint("Your hunger can only be satisfied with fresh blood!");
-        }
-    }
+        (null, nameof(VampireSustenanceScript)),
+    };
     public override bool OutfitsWithScrollsOfLight => true;
     public override string ChanceOfSanityBlastImmunityExpressionText => "X+25";
 
     /// <summary>
-    /// Vampire races that are not invulnerable, do not have resistance to light and are on the town level or deeper during the daytime will take a hit when the grid tile is
+    /// Vampire races that are not invulnerable, do not have resistance to light and are on the town level or higher during the daytime will take a hit when the grid tile is
     /// self-lit.
     /// </summary>
-    /// <param name="processWorldEventArgs"></param>
-    public override void ProcessWorld(ProcessWorldEventArgs processWorldEventArgs)
-    {
-        if (Game.CurrentDepth <= 0 && !Game.HasLightResistance && Game.InvulnerabilityTimer.Value == 0 && Game.IsLight)
-        {
-            if (Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].SelfLit)
-            {
-                Game.MsgPrint("The sun's rays scorch your undead flesh!");
-                Game.TakeHit(1, "sunlight");
-                processWorldEventArgs.DisableRegeneration = true;
-            }
-        }
-    }
+    protected override string? TurnCompletedScriptBindingKey => nameof(VampireTurnCompletedScript);
+    protected override string? DisableRegenerationConditionalBindingKey => nameof(VampireDisableRegnerationConditional);
 }

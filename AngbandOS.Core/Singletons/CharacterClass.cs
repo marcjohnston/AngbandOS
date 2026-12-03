@@ -129,7 +129,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
             return;
         }
 
-        if (spell.CharacterClassSpell.ManaCost > Game.Mana.IntValue)
+        if (spell.CharacterClassSpell.ManaCost > Game.Mana.Value)
         {
             string cast = Game.CharacterClass.CastVerb;
             Game.MsgPrint($"You do not have enough mana to {cast} this {prayer}.");
@@ -161,14 +161,14 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
         }
 
         Game.EnergyUse = 100;
-        if (spell.CharacterClassSpell.ManaCost <= Game.Mana.IntValue)
+        if (spell.CharacterClassSpell.ManaCost <= Game.Mana.Value)
         {
-            Game.Mana.IntValue -= spell.CharacterClassSpell.ManaCost;
+            Game.Mana.AddValue(-spell.CharacterClassSpell.ManaCost);
         }
         else
         {
-            int oops = spell.CharacterClassSpell.ManaCost - Game.Mana.IntValue;
-            Game.Mana.IntValue = 0;
+            int oops = spell.CharacterClassSpell.ManaCost - Game.Mana.Value;
+            Game.Mana.SetValue(0);
             Game.FractionalMana = 0;
             Game.MsgPrint("You faint from the effort!");
             Game.ParalysisTimer.AddTimer(Game.DieRoll((5 * oops) + 1));
@@ -183,7 +183,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
 
     protected void CastMentalism()
     {
-        int plev = Game.ExperienceLevel.IntValue;
+        int plev = Game.ExperienceLevel.Value;
         if (Game.ConfusionTimer.Value != 0)
         {
             Game.MsgPrint("You are too confused!");
@@ -193,7 +193,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
         {
             return;
         }
-        if (talent.ManaCost > Game.Mana.IntValue)
+        if (talent.ManaCost > Game.Mana.Value)
         {
             Game.MsgPrint("You do not have enough mana to use this talent.");
             if (!Game.GetCheck("Attempt it anyway? "))
@@ -231,8 +231,8 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
                 {
                     Game.MsgPrint("Your mind unleashes its power in an uncontrollable storm!");
                     Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(ManaProjectile));
-                    projectile.Fire(null, 2 + (plev / 10), Game.MapY.IntValue, Game.MapX.IntValue, plev * 2, kill: true, grid: true, item: true, jump: true, beam: false, thru: false, hide: false, stop: false);
-                    Game.Mana.IntValue = Math.Max(0, Game.Mana.IntValue - (plev * Math.Max(1, plev / 10)));
+                    projectile.Fire(null, 2 + (plev / 10), Game.MapY.Value, Game.MapX.Value, plev * 2, kill: true, grid: true, item: true, jump: true, beam: false, thru: false, hide: false, stop: false);
+                    Game.Mana.SetValue(Math.Max(0, Game.Mana.Value - (plev * Math.Max(1, plev / 10))));
                 }
             }
         }
@@ -241,14 +241,14 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
             talent.Use();
         }
         Game.EnergyUse = 100;
-        if (talent.ManaCost <= Game.Mana.IntValue)
+        if (talent.ManaCost <= Game.Mana.Value)
         {
-            Game.Mana.IntValue -= talent.ManaCost;
+            Game.Mana.AddValue(-talent.ManaCost);
         }
         else
         {
-            int oops = talent.ManaCost - Game.Mana.IntValue;
-            Game.Mana.IntValue = 0;
+            int oops = talent.ManaCost - Game.Mana.Value;
+            Game.Mana.SetValue(0);
             Game.FractionalMana = 0;
             Game.MsgPrint("You faint from the effort!");
             Game.ParalysisTimer.AddTimer(Game.DieRoll((5 * oops) + 1));
@@ -267,7 +267,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
         int y = 1;
         int x = 20;
         sn = null;
-        int plev = Game.ExperienceLevel.IntValue;
+        int plev = Game.ExperienceLevel.Value;
         string p = "talent";
         bool flag = false;
         ScreenBuffer? savedScreen = null;
@@ -405,7 +405,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
         {
             foreach ((int minimumExperienceLevel, bool? hasHeavyArmor, ReadOnlyAttributeSet attributeSet) in ExperienceLevelHasHeavyArmorAndEnhancementAttributeSets)
             {
-                if (Game.ExperienceLevel.IntValue >= minimumExperienceLevel && (!hasHeavyArmor.HasValue || hasHeavyArmor.Value == Game.ArmorIsHeavy()))
+                if (Game.ExperienceLevel.Value >= minimumExperienceLevel && (!hasHeavyArmor.HasValue || hasHeavyArmor.Value == Game.ArmorIsHeavy()))
                 {
                     effectiveAttributeSet.MergeAttributeSet(attributeSet);
                 }
@@ -484,12 +484,6 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     public Expression? ArmorMaxWeightExpression { get; private set; }
 
     public virtual bool IsMartialArtist => false;
-
-    /// <summary>
-    /// Returns the deprecated CharacterClass constant for backwards compatibility.
-    /// </summary>
-    /// <value>The identifier.</value>
-    public abstract int ID { get; } // TODO: Need to delete
 
     /// <summary>
     /// Returns whether or not the character can backstab.  Returns false, by default.  Rogues return true.
@@ -583,7 +577,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     public virtual bool DetailedSenseInventory => false;
 
     protected virtual string[] AvailablePrimaryRealmBindingKeys => new string[] { };
-    protected virtual string[] AvailableSecondaryRealmBindingKeys => new string[] {};
+    protected virtual string[] AvailableSecondaryRealmBindingKeys => new string[] { };
     /// <summary>
     /// Represents realms that are available to the character class.  Returns an empty array, if the character class cannot cast spells.
     /// </summary>

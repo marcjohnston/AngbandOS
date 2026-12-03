@@ -9,17 +9,17 @@ internal class HpToSpRandomMutationScript : UniversalScript
         {
             return;
         }
-        int wounds = Game.MaxMana.IntValue - Game.Mana.IntValue;
+        int wounds = Game.MaxMana.Value - Game.Mana.Value;
         if (wounds <= 0)
         {
             return;
         }
-        int healing = Game.Health.IntValue;
+        int healing = Game.Health.Value;
         if (healing > wounds)
         {
             healing = wounds;
         }
-        Game.Mana.IntValue += healing;
+        Game.Mana.AddValue(healing);
         Game.TakeHit(healing, "blood rushing to the head");
     }
 }

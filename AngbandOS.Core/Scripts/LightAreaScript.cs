@@ -21,7 +21,7 @@ internal class LightAreaScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        Game.LightArea(Game.DiceRoll(2, Game.ExperienceLevel.IntValue / 2), (Game.ExperienceLevel.IntValue / 10) + 1);
+        Game.LightArea(Game.DiceRoll(2, Game.ExperienceLevel.Value / 2), (Game.ExperienceLevel.Value / 10) + 1);
     }
-    public string LearnedDetails => $"dam 2d{Game.ExperienceLevel.IntValue / 2}";
+    public string LearnedDetails => $"dam 2d{Game.ExperienceLevel.Value / 2}";
 }

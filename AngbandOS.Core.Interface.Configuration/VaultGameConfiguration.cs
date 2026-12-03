@@ -10,45 +10,38 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class VaultGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("ColorEnum",
         Title = "Color",
-        Summary = "Specifies the display color of the vault.",
-        DataType = "ColorEnum")]
+        Description = "Specifies the display color of the vault.")]
     public virtual ColorEnum Color { get; set; } = ColorEnum.White;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Name",
-        Summary = "Specifies the name of the vault.",
-        DataType = "string")]
+        Description = "Specifies the name of the vault.")]
     public virtual string Name { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Category",
-        Summary = "Specifies the category of the vault.",
-        DataType = "int")]
+        Description = "Specifies the category of the vault.")]
     public virtual int Category { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Height",
-        Summary = "Specifies the height of the vault.",
-        DataType = "int")]
+        Description = "Specifies the height of the vault.")]
     public virtual int Height { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Rating",
-        Summary = "Specifies the difficulty rating of the vault.",
-        DataType = "int")]
+        Description = "Specifies the difficulty rating of the vault.")]
     public virtual int Rating { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Text",
-        Summary = "Specifies the layout text of the vault.",
-        DataType = "string")]
+        Description = "Specifies the layout text of the vault.")]
     public virtual string Text { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Width",
-        Summary = "Specifies the width of the vault.",
-        DataType = "int")]
+        Description = "Specifies the width of the vault.")]
     public virtual int Width { get; set; }
 }

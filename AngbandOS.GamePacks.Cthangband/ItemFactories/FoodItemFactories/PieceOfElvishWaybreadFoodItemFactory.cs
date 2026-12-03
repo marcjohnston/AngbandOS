@@ -21,12 +21,6 @@ public class PieceOfElvishWaybreadFoodItemFactory : ItemFactoryGameConfiguration
     };
     public override int InitialNutritionalValue => 7500;
     public override string? EatScriptBindingKey => nameof(SystemScriptsEnum.EatElvenBreadScript);
-
-    /// <summary>
-    /// Returns true because waybread vanishes when a skeleton tries to eat it.
-    /// </summary>
-    public override bool VanishesWhenEatenBySkeletons => true;
-
     public override string ItemClassBindingKey => nameof(FoodItemClass);
     public override string BreakageChanceProbabilityExpression => "100/100";
     public override string? ItemEnhancementBindingKey => nameof(PieceOfElvishWaybreadFoodItemFactoryItemEnhancement);

@@ -11,23 +11,23 @@ internal class PrecognitionTalentScript : UniversalScript
     private PrecognitionTalentScript(Game game) : base(game) { }
     public override void ExecuteScript()
     {
-        if (Game.ExperienceLevel.IntValue > 44)
+        if (Game.ExperienceLevel.Value > 44)
         {
             Game.RunScript(nameof(LightScript));
         }
-        else if (Game.ExperienceLevel.IntValue > 19)
+        else if (Game.ExperienceLevel.Value > 19)
         {
             Game.RunScript(nameof(MapAreaScript));
         }
         bool isIdentified;
-        if (Game.ExperienceLevel.IntValue < 30)
+        if (Game.ExperienceLevel.Value < 30)
         {
             isIdentified = Game.RunIdentifiedScript(nameof(DetectNormalMonstersScript));
-            if (Game.ExperienceLevel.IntValue > 14)
+            if (Game.ExperienceLevel.Value > 14)
             {
                 isIdentified |= Game.DetectInvisibleMonsters();
             }
-            if (Game.ExperienceLevel.IntValue > 4)
+            if (Game.ExperienceLevel.Value > 4)
             {
                 isIdentified |= Game.DetectTraps();
             }
@@ -36,7 +36,7 @@ internal class PrecognitionTalentScript : UniversalScript
         {
             isIdentified = Game.RunIdentifiedScript(nameof(DetectionScript));
         }
-        if (Game.ExperienceLevel.IntValue > 24 && Game.ExperienceLevel.IntValue < 40)
+        if (Game.ExperienceLevel.Value > 24 && Game.ExperienceLevel.Value < 40)
         {
             Game.RunScript(nameof(Telepathy1xTimerScript));
         }

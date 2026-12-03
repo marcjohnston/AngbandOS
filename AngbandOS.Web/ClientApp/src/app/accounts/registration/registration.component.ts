@@ -4,7 +4,6 @@ import { Router, RouterLink } from '@angular/router';
 import { AuthenticationService } from '../authentication-service/authentication.service';
 import { PostAccount } from './post-account';
 import { RegistrationFormGroup } from './registration-form-group';
-import { NgFor, NgIf } from '@angular/common';
 import { ReactiveFormsModule } from '@angular/forms';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { MatError, MatFormField, MatLabel } from '@angular/material/form-field';
@@ -18,8 +17,6 @@ import { MatInputModule } from '@angular/material/input';
   styleUrls: ['./registration.component.scss'],
   standalone: true,
   imports: [
-    NgIf,
-    NgFor,
     MatButtonModule,
     ReactiveFormsModule,
     MatFormField,

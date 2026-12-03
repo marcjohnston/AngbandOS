@@ -15,9 +15,9 @@ internal class PsychicDrainTalentScript : UniversalScript
         {
             return;
         }
-        int i = Game.DiceRoll(Game.ExperienceLevel.IntValue / 2, 6);
+        int i = Game.DiceRoll(Game.ExperienceLevel.Value / 2, 6);
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PsiDrainProjectile));
-        IsNoticedEnum isNoticed = projectile.TargetedFire(dir, i, 0 + ((Game.ExperienceLevel.IntValue - 25) / 10), grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        IsNoticedEnum isNoticed = projectile.TargetedFire(dir, i, 0 + ((Game.ExperienceLevel.Value - 25) / 10), grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
         if (isNoticed == IsNoticedEnum.True) // TODO: Need to determine if the return hit success from the fireball is what was intended
         {
             Game.Energy -= Game.DieRoll(150);

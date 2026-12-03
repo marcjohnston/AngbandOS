@@ -32,7 +32,7 @@ internal class SelfKnowledgeScript : Script, IScript, ICastSpellScript, IEatOrQu
                 inventoryCharacteristics.MergeAttributeSet(oPtr.EffectiveAttributeSet.ToReadOnly());
             }
         }
-        string[]? selfKnowledgeInfo = Game.Race.SelfKnowledge(Game.ExperienceLevel.IntValue);
+        string[]? selfKnowledgeInfo = Game.Race.SelfKnowledge(Game.ExperienceLevel.Value);
         if (selfKnowledgeInfo != null)
         {
             foreach (string infoLine in selfKnowledgeInfo)
@@ -120,7 +120,7 @@ internal class SelfKnowledgeScript : Script, IScript, ICastSpellScript, IEatOrQu
         {
             info[infoCount++] = "You are looking around very carefully.";
         }
-        if (Game.SpareSpellSlots.IntValue != 0)
+        if (Game.SpareSpellSlots.Value != 0)
         {
             info[infoCount++] = "You can learn some spells/prayers.";
         }
@@ -243,7 +243,7 @@ internal class SelfKnowledgeScript : Script, IScript, ICastSpellScript, IEatOrQu
         {
             info[infoCount++] = "You are resistant to poison.";
         }
-        if (Game.HasLightResistance)
+        if (Game.HasLightResistance.Value)
         {
             info[infoCount++] = "You are resistant to bright light.";
         }

@@ -1,6 +1,4 @@
-﻿using System.Collections;
-
-namespace AngbandOS.Core.Interface.Configuration.Annotations;
+﻿namespace AngbandOS.Core.Interface.Configuration.Annotations;
 
 /// <summary>
 /// Identifies a configuration class as an entity that can be
@@ -22,9 +20,26 @@ public sealed class ConfigurationCollectionAttribute : Attribute
     }
 
     /// <summary>
-    /// Singular noun used when referring to an individual entity in the collection.  This noun completes a statement of "This is a(n) 'what'."
+    /// Human-readable title rendered by the UI.
     /// </summary>
-    public string? EntityNoun { get; set; }
+    public string? Title { get; set; }
+
+    /// <summary>
+    /// Human-readable summary describing the purpose of the property.
+    /// </summary>
+    public string? Summary { get; set; }
+
+    /// <summary>
+    /// Label to display if the property is nullable.  Returns null (non-nullable), by default.  
+    /// When null, nullable boolean properties will scaffold to the default value of "Default".
+    /// </summary>
+    public string? LabelIfNullable { get; set; } = null;
+
+    /// <summary>
+    /// Singular noun used when referring to an individual entity in the collection or null, to simply use the collection name.  This noun completes a statement of "This is a(n) 'what'."
+    /// Returns null, by default.
+    /// </summary>
+    public string? EntityNounTitle { get; set; } = null;
 
     /// <summary>
     /// Returns the name of the collection for the items.  Multiple properties may contribute to the same collection (e.g. CauseWoundsMonsterSpells, ProjectileMonsterSpells, ScriptMonsterSpells and SummonMonsterSpells
@@ -32,5 +47,8 @@ public sealed class ConfigurationCollectionAttribute : Attribute
     /// </summary>
     public string CollectionName { get; }
 
-    public string? EntityNamePropertyName { get; set; }
+    /// <summary>
+    /// Returns the name of the property that represents the entity name or null, to use the collection key.  Returns null, by default.
+    /// </summary>
+    public string? EntityNamePropertyName { get; set; } = null;
 }

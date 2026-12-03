@@ -36,7 +36,7 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
         else if (die < 14)
         {
             Game.MsgPrint("Oh no! It's the Devil!");
-            Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(DemonMonsterRaceFilter)), true, false);
+            Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(DemonMonsterRaceFilter)), true, false);
         }
         else if (die < 18)
         {
@@ -58,7 +58,7 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
         {
             Game.MsgPrint("It's a picture of a strange monster.");
 
-            if (!Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty * 3 / 2, Game.GetRandomBizarreMonsterSelector(), true, false))
+            if (!Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty * 3 / 2, Game.GetRandomBizarreMonsterSelector(), true, false))
             {
                 noneCame = true;
             }
@@ -106,12 +106,12 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
         else if (die < 80)
         {
             Game.MsgPrint("It's the Tower.");
-            Game.Earthquake(Game.MapY.IntValue, Game.MapX.IntValue, 5);
+            Game.Earthquake(Game.MapY.Value, Game.MapX.Value, 5);
         }
         else if (die < 82)
         {
             Game.MsgPrint("It's a picture of a friendly monster.");
-            if (!Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty * 3 / 2, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(Bizarre1MonsterRaceFilter)), false, true))
+            if (!Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty * 3 / 2, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(Bizarre1MonsterRaceFilter)), false, true))
             {
                 noneCame = true;
             }
@@ -119,7 +119,7 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
         else if (die < 84)
         {
             Game.MsgPrint("It's a picture of a friendly monster.");
-            if (!Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty * 3 / 2, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(Bizarre2MonsterRaceFilter)), false, true))
+            if (!Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty * 3 / 2, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(Bizarre2MonsterRaceFilter)), false, true))
             {
                 noneCame = true;
             }
@@ -127,7 +127,7 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
         else if (die < 86)
         {
             Game.MsgPrint("It's a picture of a friendly monster.");
-            if (!Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty * 3 / 2, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(Bizarre4MonsterRaceFilter)), false, true))
+            if (!Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty * 3 / 2, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(Bizarre4MonsterRaceFilter)), false, true))
             {
                 noneCame = true;
             }
@@ -135,7 +135,7 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
         else if (die < 88)
         {
             Game.MsgPrint("It's a picture of a friendly monster.");
-            if (!Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty * 3 / 2, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(Bizarre5MonsterRaceFilter)), false, true))
+            if (!Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty * 3 / 2, Game.SingletonRepository.Get<MonsterRaceFilter>(nameof(Bizarre5MonsterRaceFilter)), false, true))
             {
                 noneCame = true;
             }
@@ -148,7 +148,7 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
                 return;
             }
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(CharmProjectile));
-            projectile.TargetedFire(dir, Math.Min(Game.ExperienceLevel.IntValue, 20), 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
+            projectile.TargetedFire(dir, Math.Min(Game.ExperienceLevel.Value, 20), 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
         }
         else if (die < 101)
         {
@@ -175,9 +175,9 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
         else
         {
             Game.MsgPrint("It's the World.");
-            if (Game.ExperiencePoints.IntValue < Constants.PyMaxExp)
+            if (Game.ExperiencePoints.Value < Constants.PyMaxExp)
             {
-                int ee = (Game.ExperiencePoints.IntValue / 25) + 1;
+                int ee = (Game.ExperiencePoints.Value / 25) + 1;
                 if (ee > 5000)
                 {
                     ee = 5000;
@@ -255,7 +255,7 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
                 break;
 
             case 26:
-                Game.Earthquake(Game.MapY.IntValue, Game.MapX.IntValue, 5);
+                Game.Earthquake(Game.MapY.Value, Game.MapX.Value, 5);
                 break;
 
             case 27:
@@ -286,7 +286,7 @@ internal class TarotDrawScript : Script, IScript, ICastSpellScript
                 int counter = 0;
                 while (counter++ < 8)
                 {
-                    Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, Game.Difficulty * 3 / 2, Game.GetRandomBizarreMonsterSelector(), true, false);
+                    Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, Game.Difficulty * 3 / 2, Game.GetRandomBizarreMonsterSelector(), true, false);
                 }
                 break;
 

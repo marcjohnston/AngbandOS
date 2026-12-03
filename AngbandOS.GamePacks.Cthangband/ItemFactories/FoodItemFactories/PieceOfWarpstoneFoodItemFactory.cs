@@ -18,11 +18,6 @@ public class PieceOfWarpstoneFoodItemFactory : ItemFactoryGameConfiguration
         (50, 1)
     };
     public override string? EatScriptBindingKey => nameof(SystemScriptsEnum.EatWarpstoneScript);
-
-    /// <summary>
-    /// Returns true because warpstones vanish when a skeleton tries to eat it.
-    /// </summary>
-    public override bool VanishesWhenEatenBySkeletons => true;
     public override string ItemClassBindingKey => nameof(FoodItemClass);
     public override string BreakageChanceProbabilityExpression => "100/100";
     public override string? ItemEnhancementBindingKey => nameof(PieceOfWarpstoneFoodItemFactoryItemEnhancement);

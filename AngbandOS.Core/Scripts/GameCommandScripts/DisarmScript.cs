@@ -40,8 +40,8 @@ internal class DisarmScript : GameCommandUniversalScript, IGetKey
         // Get a direction if we don't already have one
         if (Game.GetDirectionNoAim(out int dir))
         {
-            int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
-            int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
+            int y = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
+            int x = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
             GridTile tile = Game.Grid[y][x];
             // Check for a chest
             Item? chestItem = Game.ChestCheck(y, x);

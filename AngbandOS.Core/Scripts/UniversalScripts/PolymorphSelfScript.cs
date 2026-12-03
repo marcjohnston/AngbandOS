@@ -47,7 +47,7 @@ internal class PolymorphSelfScript : UniversalScript
                         Game.MsgPrint($"You turn into {StringLibrary.IndefiniteArticle(newRace.Title)} {newRace.Title}!");
                         Game.ChangeRace(newRace);
                     }
-                    Game.ConsoleView.RefreshMapLocation(Game.MapY.IntValue, Game.MapX.IntValue);
+                    Game.ConsoleView.RefreshMapLocation(Game.MapY.Value, Game.MapX.Value);
                     moreEffects = false;
                     break;
 
@@ -60,7 +60,7 @@ internal class PolymorphSelfScript : UniversalScript
                     if (Game.DieRoll(6) == 1)
                     {
                         Game.MsgPrint("You find living difficult in your present form!");
-                        Game.TakeHit(Game.DiceRoll(Game.DieRoll(Game.ExperienceLevel.IntValue), Game.ExperienceLevel.IntValue), "a lethal mutation");
+                        Game.TakeHit(Game.DiceRoll(Game.DieRoll(Game.ExperienceLevel.Value), Game.ExperienceLevel.Value), "a lethal mutation");
                     }
                     Game.ShuffleAbilityScores();
                     break;

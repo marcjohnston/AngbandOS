@@ -12,9 +12,9 @@ public class HealthPointsMaxRangedWidget : MaxRangedWidgetGameConfiguration
     public override int Y => 24;
     public override int? Width => 5;
     public override ColorEnum DefaultColor => ColorEnum.BrightRed;
-    public override string IntValueName => nameof(PropertiesEnum.HealthPointsIntProperty);
-    public override string MaxIntValueName => nameof(PropertiesEnum.MaxHealthPointsIntProperty);
-    public override string JustificationName => nameof(JustificationsEnum.RightJustification);
+    public override string IntValueName => nameof(IntFieldsEnum.HealthPointsIntField);
+    public override string MaxIntValueName => nameof(IntFieldsEnum.MaxHealthPointsIntField);
+    public override JustificationsEnum JustificationEnumValue => JustificationsEnum.RightJustification;
 
     public override (int, string?, ColorEnum)[] Ranges => new (int, string?, ColorEnum)[]
     {
@@ -22,5 +22,5 @@ public class HealthPointsMaxRangedWidget : MaxRangedWidgetGameConfiguration
         (40, null, ColorEnum.BrightYellow),
         (20, null, ColorEnum.Orange)
     };
-    public override string[]? ChangeTrackerNames => new string[] { nameof(PropertiesEnum.HealthPointsIntProperty), nameof(PropertiesEnum.MaxHealthPointsIntProperty) }; // TODO: Why do we need to watch the max health also
+    public override string[]? ChangeTrackerNames => new string[] { nameof(IntFieldsEnum.HealthPointsIntField), nameof(IntFieldsEnum.MaxHealthPointsIntField) }; // TODO: Why do we need to watch the max health also
 }

@@ -4,57 +4,48 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class ConditionalWidgetGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string",
         Title = "Conditional Key",
-        Summary = "The key identifying the conditional that determines which widgets are enabled.",
-        DataType = "string")]
+        Description = "The key identifying the conditional that determines which widgets are enabled.")]
     public virtual string ConditionalKey { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string[]?",
         Title = "True Widget Names",
-        Summary = "The names of the widgets to invalidate when the conditional evaluates to true.",
-        DataType = "string[]?")]
+        Description = "The names of the widgets to invalidate when the conditional evaluates to true.")]
     public virtual string[]? TrueWidgetNames { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string[]?",
         Title = "False Widget Names",
-        Summary = "The names of the widgets to invalidate when the conditional evaluates to false.",
-        DataType = "string[]?")]
+        Description = "The names of the widgets to invalidate when the conditional evaluates to false.")]
     public virtual string[]? FalseWidgetNames { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("ColorEnum",
         Title = "Color",
-        Summary = "The color used to draw the widget text.",
-        DataType = "ColorEnum")]
+        Description = "The color used to draw the widget text.")]
     public virtual ColorEnum Color { get; set; } = ColorEnum.White;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "X",
-        Summary = "The x-coordinate on the form where the widget is drawn.",
-        DataType = "int")]
+        Description = "The x-coordinate on the form where the widget is drawn.")]
     public virtual int X { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "Y",
-        Summary = "The y-coordinate on the form where the widget is drawn.",
-        DataType = "int")]
+        Description = "The y-coordinate on the form where the widget is drawn.")]
     public virtual int Y { get; set; }
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("int",
         Title = "Width",
-        Summary = "The width of the widget.",
-        DataType = "int")]
+        Description = "The width of the widget.")]
     public virtual int Width { get; set; }
 
-    [ConfigurationMetadataAttribute(
-        Title = "Justification Name",
-        Summary = "The name of the justification used to position the widget text within its width.",
-        DataType = "string")]
-    public virtual string JustificationName { get; set; } = nameof(JustificationsEnum.LeftJustification);
+    [ConfigurationProperty("JustificationsEnum",
+        Title = "Justification",
+        Description = "The name of the justification used to position the widget text within its width.")]
+    public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("string[]?",
         Title = "Change Tracker Names",
-        Summary = "The names of the properties that participate in change tracking.",
-        DataType = "string[]?")]
+        Description = "The names of the properties that participate in change tracking.")]
     public virtual string[]? ChangeTrackerNames { get; set; } = null;
 }

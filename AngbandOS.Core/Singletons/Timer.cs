@@ -9,7 +9,7 @@ namespace AngbandOS.Core;
 /// <summary>
 /// Represents an action that occurs over a period of time.
 /// </summary>
-internal abstract class Timer : IGetKey, IIntValue, IChangeTracker, ISaveGameState
+internal abstract class Timer : IGetKey, IIntValue, IChangeTracker, ISaveGameState, IBoolValue
 {
     protected Game Game { get; }
     public Timer(Game game)
@@ -107,7 +107,9 @@ internal abstract class Timer : IGetKey, IIntValue, IChangeTracker, ISaveGameSta
     /// </summary>
     protected virtual int MaxTurns => 10000;
 
-    public int IntValue => Value;
+    public int GetIntValue => Value;
+
+    bool IBoolValue.GetBoolValue => Value > 0;
 
     /// <summary>
     /// Returns the message to be rendered when the effect transitions from above zero to zero.  This transition is noticed.

@@ -9,7 +9,8 @@ namespace AngbandOS.GamePacks.Cthangband;
 public class TrackedMonsterRaceNameTextWidget : TextWidgetGameConfiguration
 {
     public override int X => 0;
-    public override int Y => 29;
+    public override int Y => 29; 
+    public override ColorEnum Color => ColorEnum.White;
 
     /// <summary>
     /// Returns a height of 3 because the monster race name will only be given 3 screen lines of height.
@@ -20,15 +21,15 @@ public class TrackedMonsterRaceNameTextWidget : TextWidgetGameConfiguration
     /// <summary>
     /// Returns a bottom alignment to vertically align the monster name to the bottom.
     /// </summary>
-    public override string AlignmentName => nameof(AlignmentsEnum.BottomAlignment);
+    public override AlignmentsEnum AlignmentEnumValue => AlignmentsEnum.BottomAlignment;
 
     /// <summary>
     /// Returns a center justication to horizontally justify the monster name in the center.
     /// </summary>
-    public override string JustificationName => nameof(JustificationsEnum.CenterJustification);
+    public override JustificationsEnum JustificationEnumValue => JustificationsEnum.CenterJustification;
 
     /// <summary>
     /// Returns the <see cref="TrackedMonsterRaceNameNullableStringsFunction"/> function to render a multiline version of the monster race name.
     /// </summary>
-    public override string NullableStringsValueName => nameof(FunctionsEnum.TrackedMonsterRaceNameTextFunction);
+    public override string NullableStringsValueName => nameof(TextFunctionsEnum.TrackedMonsterRaceNameTextFunction);
 }

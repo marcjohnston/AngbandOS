@@ -10,5 +10,5 @@ namespace AngbandOS.Core.Functions;
 internal class UsesManaBoolFunction : BoolFunction
 {
     private UsesManaBoolFunction(Game game) : base(game) { }
-    public override bool BoolValue => Game.UsesMana;
+    public override bool GetBoolValue => Game.UsesMana;
 }

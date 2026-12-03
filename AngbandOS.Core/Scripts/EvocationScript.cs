@@ -25,5 +25,5 @@ internal class EvocationScript : Script, IScript, ICastSpellScript
         Game.RunScript(nameof(TurnAllAtLos4xProjectileScript));
         Game.RunScript(nameof(TeleportAwayAllAtLos4xProjectileScript));
     }
-    public string LearnedDetails => $"dam {Game.ExperienceLevel.IntValue * 4}";
+    public string LearnedDetails => $"dam {Game.ExperienceLevel.Value * 4}";
 }

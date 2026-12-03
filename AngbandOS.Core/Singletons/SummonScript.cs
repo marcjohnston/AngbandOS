@@ -68,7 +68,7 @@ internal sealed class SummonScript : IGetKey, IUniversalScript, IToJson, ISaveGa
         }
         IntegerExpression levelResult = Game.ComputeIntegerExpression(LevelRoll);
         BooleanExpression summonGroup = Group.Compute<BooleanExpression>(null, Game.GetExpressionProviders());
-        bool success = Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, levelResult.Value, MonsterFilter, summonGroup.Value, Pet);
+        bool success = Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, levelResult.Value, MonsterFilter, summonGroup.Value, Pet);
         if (success && SuccessMessages is not null)
         {
             Game.MsgPrint(SuccessMessages);

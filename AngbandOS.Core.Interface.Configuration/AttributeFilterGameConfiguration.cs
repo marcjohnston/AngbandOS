@@ -10,54 +10,49 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class AttributeFilterGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("(string AttributeKey, bool DesiredValue)[]?",
         Title = "Bitwise Or Attribute Filter Bindings",
-        Summary = "The attribute bindings used to filter for attributes where any specified bitwise value matches.",
-        DataType = "(string AttributeKey, bool DesiredValue)[]?")]
-    [ConfigurationTupleItemAttribute(
+        Description = "The attribute bindings used to filter for attributes where any specified bitwise value matches.")]
+    [ConfigurationTupleItem(
         "AttributeKey",
         Title = "Attribute Key")]
-    [ConfigurationTupleItemAttribute(
+    [ConfigurationTupleItem(
         "DesiredValue",
         Title = "Desired Value")]
     public virtual (string AttributeKey, bool DesiredValue)[]? BitwiseOrAttributeFilterBindings { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("(string AttributeKey, bool?[] DesiredValue)[]?",
         Title = "Boolean Attribute Filter Bindings",
-        Summary = "The attribute bindings used to filter boolean attributes by their desired values.",
-        DataType = "(string AttributeKey, bool?[] DesiredValue)[]?")]
-    [ConfigurationTupleItemAttribute(
+        Description = "The attribute bindings used to filter boolean attributes by their desired values.")]
+    [ConfigurationTupleItem(
         "AttributeKey",
         Title = "Attribute Key")]
-    [ConfigurationTupleItemAttribute(
+    [ConfigurationTupleItem(
         "DesiredValue",
         Title = "Desired Value")]
     public virtual (string AttributeKey, bool?[] DesiredValue)[]? BoolAttributeFilterBindings { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("(string AttributeKey, int? StartingValue, int? EndingValue)[]?",
         Title = "Summation Attribute Filter Bindings",
-        Summary = "The attribute bindings used to filter summed numeric attributes within a specified range.",
-        DataType = "(string AttributeKey, int? StartingValue, int? EndingValue)[]?")]
-    [ConfigurationTupleItemAttribute(
+        Description = "The attribute bindings used to filter summed numeric attributes within a specified range.")]
+    [ConfigurationTupleItem(
         "AttributeKey",
         Title = "Attribute Key")]
-    [ConfigurationTupleItemAttribute(
+    [ConfigurationTupleItem(
         "StartingValue",
         Title = "Starting Value")]
-    [ConfigurationTupleItemAttribute(
+    [ConfigurationTupleItem(
         "EndingValue",
         Title = "Ending Value")]
     public virtual (string AttributeKey, int? StartingValue, int? EndingValue)[]? SummationAttributeFilterBindings { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("bool?",
         Title = "Activation Attribute Non-Null",
-        Summary = "Determines whether the activation attribute must be non-null.",
-        DataType = "bool?")]
+        Description = "Determines whether the activation attribute must be non-null.")]
     public virtual bool? ActivationAttributeNonNull { get; set; } = null;
 
-    [ConfigurationMetadataAttribute(
+    [ConfigurationProperty("bool?",
         Title = "Artifact Bias Attribute Non-Null",
-        Summary = "Determines whether the artifact bias attribute must be non-null.",
-        DataType = "bool?")]
+        Description = "Determines whether the artifact bias attribute must be non-null.")]
     public virtual bool? ArtifactBiasAttributeNonNull { get; set; } = null;
 }

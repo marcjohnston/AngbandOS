@@ -1,0 +1,58 @@
+@if (propertyMetadataAndConfiguration !== undefined){
+  <table id="tuple-table">
+    <thead>
+      <tr>
+        <!-- Tuple table header -->
+        @if (propertyMetadataAndConfiguration.propertyMetadata.labelIfNullable !== null) {
+        <td></td>
+        }
+        @for (tupleType of propertyMetadataAndConfiguration.propertyMetadata.associatedProperties; track $index) {
+        <td>
+          <span class="tuple-table-header">{{tupleType.renderTitle}}</span>
+        </td>
+        }
+        <td></td> <!-- Action icons -->
+      </tr>
+    </thead>
+    <tbody>
+      @if(arrayOf === true) {
+      <!-- Tuple table rows of configuration values -->
+      @for (tupleValues of propertyMetadataAndConfiguration.configuration[propertyMetadataAndConfiguration.propertyMetadata.propertyName]; track tupleValues; let index = $index) {
+      <tr>
+        @for (tupleTypePropertyMetadata of propertyMetadataAndConfiguration.propertyMetadata.associatedProperties; track tupleTypePropertyMetadata; let tupleIndex = $index) {
+        <td>
+          <app-game-designer-type [propertyMetadataAndConfiguration]="createTupleChild(tupleTypePropertyMetadata, tupleValues)" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-type>
+        </td>
+        }
+        <td>
+          <mat-icon class="game-designer-delete-icon" title="Delete this setting." (click)="deleteTuple(index)">delete</mat-icon>
+        </td>
+      </tr>
+      }
+      } @else {
+      <tr>
+        @if (propertyMetadataAndConfiguration.propertyMetadata.labelIfNullable !== null) {
+        <td>{{propertyMetadataAndConfiguration.propertyMetadata.labelIfNullable}}<input type="checkbox" /></td>
+        }
+        <ng-container *ngFor="let tupleTypePropertyMetadata of propertyMetadataAndConfiguration.propertyMetadata.associatedProperties">
+          <td>
+            <app-game-designer-type [propertyMetadataAndConfiguration]="createTupleChild(tupleTypePropertyMetadata, propertyMetadataAndConfiguration.configuration[propertyMetadataAndConfiguration.propertyMetadata.propertyName])" [gameConfiguration]="gameConfiguration" [gamePropertyMetadata]="gamePropertyMetadata" [enumMap]="enumMap"></app-game-designer-type>
+          </td>
+        </ng-container>
+
+      </tr>
+      }
+    </tbody>
+    @if(arrayOf === true) {
+    @if (propertyMetadataAndConfiguration.propertyMetadata.associatedProperties !== null) {
+      <tfoot>
+        <tr>
+          <td [attr.colspan]="propertyMetadataAndConfiguration.propertyMetadata.associatedProperties.length + 1">
+            <mat-icon class="game-designer-add-icon" title="Add new setting." (click)="addTuple()">add</mat-icon>
+          </td>
+        </tr>
+      </tfoot>
+      }
+    }
+  </table>
+}

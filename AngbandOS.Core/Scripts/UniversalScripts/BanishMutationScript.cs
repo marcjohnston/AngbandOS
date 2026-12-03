@@ -10,8 +10,8 @@ internal class BanishMutationScript : ActiveMutationScript
         {
             return;
         }
-        int y = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
-        int x = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
+        int y = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
+        int x = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
         GridTile cPtr = Game.Grid[y][x];
         if (cPtr.Monster is null)
         {

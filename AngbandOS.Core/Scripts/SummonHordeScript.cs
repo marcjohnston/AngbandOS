@@ -26,12 +26,12 @@ internal class SummonHordeScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        int wy = Game.MapY.IntValue;
-        int wx = Game.MapX.IntValue;
+        int wy = Game.MapY.Value;
+        int wx = Game.MapX.Value;
         int attempts = 1000;
         while (--attempts != 0)
         {
-            (wy, wx) = Game.Scatter(Game.MapY.IntValue, Game.MapX.IntValue, 3);
+            (wy, wx) = Game.Scatter(Game.MapY.Value, Game.MapX.Value, 3);
             if (Game.GridOpenNoItemOrCreature(wy, wx))
             {
                 break;

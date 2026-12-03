@@ -89,7 +89,7 @@ internal class AlchemyScript : Script, IScript, ICastSpellScript, IActivateItemS
                 price = 30000;
             }
             Game.MsgPrint($"You turn {oName} to {price} coins worth of gold.");
-            Game.Gold.IntValue += price;
+            Game.Gold.AddValue(price);
         }
         oPtr.ModifyStackCount(-amt);
         oPtr.ItemDescribe();

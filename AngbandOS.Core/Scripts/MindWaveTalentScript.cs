@@ -12,14 +12,14 @@ internal class MindWaveTalentScript : UniversalScript
     public override void ExecuteScript()
     {
         Game.MsgPrint("Mind-warping forces emanate from your brain!");
-        if (Game.ExperienceLevel.IntValue < 25)
+        if (Game.ExperienceLevel.Value < 25)
         {
             Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(PsiProjectile));
-            projectile.Fire(null, 2 + (Game.ExperienceLevel.IntValue / 10), Game.MapY.IntValue, Game.MapX.IntValue, Game.ExperienceLevel.IntValue * 3 / 2, kill: true, jump: false, beam: false, thru: false, hide: false, grid: false, stop: false, item: false);
+            projectile.Fire(null, 2 + (Game.ExperienceLevel.Value / 10), Game.MapY.Value, Game.MapX.Value, Game.ExperienceLevel.Value * 3 / 2, kill: true, jump: false, beam: false, thru: false, hide: false, grid: false, stop: false, item: false);
         }
         else
         {
-            int dam = (Game.ExperienceLevel.IntValue * (((Game.ExperienceLevel.IntValue - 5) / 10) + 1));
+            int dam = (Game.ExperienceLevel.Value * (((Game.ExperienceLevel.Value - 5) / 10) + 1));
             Game.ProjectAtAllInLos(Game.SingletonRepository.Get<Projectile>(nameof(PsiProjectile)), dam);
         }
     }

@@ -333,7 +333,7 @@ internal sealed class ProjectileScript : IGetKey, IUniversalScript, IToJson, ISa
                     int damage = Game.ComputeIntegerExpression(DamageRoll).Value;
                     int radius = Game.ComputeIntegerExpression(RadiusRoll).Value;
                     RenderPreMessage();
-                    IsNoticedEnum isNoticed = Projectile.Fire(null, radius, Game.MapY.IntValue, Game.MapX.IntValue, damage, kill: Kill, jump: Jump, hide: Hide, beam: Beam, thru: Thru, grid: Grid, item: Item, stop: Stop);
+                    IsNoticedEnum isNoticed = Projectile.Fire(null, radius, Game.MapY.Value, Game.MapX.Value, damage, kill: Kill, jump: Jump, hide: Hide, beam: Beam, thru: Thru, grid: Grid, item: Item, stop: Stop);
                     RenderPostMessage();
                     bool identified = Identified ?? isNoticed == IsNoticedEnum.True;
                     return new IdentifiedAndUsedResult(identified, true);

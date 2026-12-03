@@ -26,8 +26,8 @@ internal class CreateDimensionDoorScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        Game.Energy -= 60 - Game.ExperienceLevel.IntValue;
-        if (!Game.GridPassableNoCreature(ij, ii) || Game.Grid[ij][ii].InVault || Game.Distance(ij, ii, Game.MapY.IntValue, Game.MapX.IntValue) > Game.ExperienceLevel.IntValue + 2 || Game.RandomLessThan(Game.ExperienceLevel.IntValue * Game.ExperienceLevel.IntValue / 2) == 0)
+        Game.Energy -= 60 - Game.ExperienceLevel.Value;
+        if (!Game.GridPassableNoCreature(ij, ii) || Game.Grid[ij][ii].InVault || Game.Distance(ij, ii, Game.MapY.Value, Game.MapX.Value) > Game.ExperienceLevel.Value + 2 || Game.RandomLessThan(Game.ExperienceLevel.Value * Game.ExperienceLevel.Value / 2) == 0)
         {
             Game.MsgPrint("You fail to exit the astral plane correctly!");
             Game.Energy -= 100;
@@ -38,5 +38,5 @@ internal class CreateDimensionDoorScript : Script, IScript, ICastSpellScript
             Game.TeleportPlayerTo(ij, ii);
         }
     }
-    public string LearnedDetails => $"range {Game.ExperienceLevel.IntValue + 2}";
+    public string LearnedDetails => $"range {Game.ExperienceLevel.Value + 2}";
 }

@@ -28,7 +28,7 @@ internal class InvokeChaosScript : Script, IScript, ICastSpellScript
             return;
         }
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(ChaosProjectile));
-        projectile.TargetedFire(dir, 66 + Game.ExperienceLevel.IntValue, Game.ExperienceLevel.IntValue / 5, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
+        projectile.TargetedFire(dir, 66 + Game.ExperienceLevel.Value, Game.ExperienceLevel.Value / 5, grid: true, item: true, kill: true, jump: false, beam: false, thru: true, hide: false, stop: true);
     }
-    public string LearnedDetails => $"dam {66 + Game.ExperienceLevel.IntValue}";
+    public string LearnedDetails => $"dam {66 + Game.ExperienceLevel.Value}";
 }

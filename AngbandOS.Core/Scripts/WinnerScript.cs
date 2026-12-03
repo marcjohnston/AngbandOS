@@ -28,7 +28,7 @@ internal class WinnerScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        Game.IsWinner.BoolValue = true;
+        Game.IsWinner.SetValue(true);
         Game.MsgPrint("*** CONGRATULATIONS ***");
         Game.MsgPrint("You have won the game!");
         Game.MsgPrint("You may retire ('Q') when you are ready.");

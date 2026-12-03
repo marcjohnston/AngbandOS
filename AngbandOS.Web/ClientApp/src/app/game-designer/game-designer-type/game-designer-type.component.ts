@@ -7,11 +7,10 @@ import { GameDesignerTypeIntegerComponent } from './game-designer-type-integer/g
 import { GameDesignerTypeBooleanComponent } from './game-designer-type-boolean/game-designer-type-boolean.component';
 import { GameDesignerTypeColorComponent } from './game-designer-type-color/game-designer-type-color.component';
 import { GameDesignerTypeForeignKeyComponent } from './game-designer-type-foreign-key/game-designer-type-foreign-key.component';
-import { GameDesignerTypeTupleArrayComponent } from './game-designer-type-tuple-array/game-designer-type-tuple-array.component';
+import { GameDesignerTypeTuplesComponent } from './game-designer-type-tuples/game-designer-type-tuples.component';
 import { GameDesignerTypeStringArrayComponent } from './game-designer-type-string-array/game-designer-type-string-array.component';
 import { GameDesignerTypeStringComponent } from './game-designer-type-string/game-designer-type-string.component';
 import { MatIconModule } from '@angular/material/icon';
-import { NgFor, NgIf } from '@angular/common';
 import { MatSelectModule } from '@angular/material/select';
 import { GameDesignerTypeEnumComponent } from './game-designer-type-enum/game-designer-type-enum.component';
 
@@ -21,8 +20,6 @@ import { GameDesignerTypeEnumComponent } from './game-designer-type-enum/game-de
   styleUrls: ['./game-designer-type.component.scss'],
   standalone: true,
   imports: [
-    NgIf,
-    NgFor,
     MatIconModule,
     MatSelectModule,
     GameDesignerTypeCharacterComponent,
@@ -30,46 +27,56 @@ import { GameDesignerTypeEnumComponent } from './game-designer-type-enum/game-de
     GameDesignerTypeBooleanComponent,
     GameDesignerTypeColorComponent,
     GameDesignerTypeForeignKeyComponent,
-    GameDesignerTypeTupleArrayComponent,
+    GameDesignerTypeTuplesComponent,
     GameDesignerTypeStringArrayComponent,
     GameDesignerTypeStringComponent,
     GameDesignerTypeEnumComponent
   ]
 })
-export class GameDesignerTypeComponent implements OnInit {
-  @Input() activePropertyMetadataAndConfiguration: PropertyMetadataAndConfiguration | undefined = undefined; // Undefined until Angular loads the parameters.
-  @Input() collectionMap: Map<string, SelectOption[]> | undefined = undefined; // Undefined until Angular loads the parameters.
+export class GameDesignerTypeComponent {
+  @Input({ required: true }) public propertyMetadataAndConfiguration!: PropertyMetadataAndConfiguration;
+  @Input({ required: true }) public gameConfiguration!: Record<string, unknown>;
+  @Input({ required: true }) public gamePropertyMetadata!: PropertyMetadata[];
+  @Input({ required: true }) public enumMap!: Map<string, SelectOption[]>;
 
-  constructor() { }
+  /**
+   * Creates a new PropertyMetadataAndConfiguration object from a child property metadata.  This is used by the game-designer-type component for recursion.
+   * @param valueIndex
+   * @returns
+   */
+  public createArrayChild(valueIndex: any): PropertyMetadataAndConfiguration {
+    if (this.propertyMetadataAndConfiguration === undefined) {
+      throw new Error("propertyMetadataAndConfiguration is undefined");
+    }
+    if (this.propertyMetadataAndConfiguration.propertyMetadata.associatedProperties === null || this.propertyMetadataAndConfiguration.propertyMetadata.associatedProperties.length !== 1) {
+      throw new Error("PropertyMetadata array type does not have exactly 1 associated property.");
+    }
 
-  ngOnInit(): void {
-  }
-
-  public createArrayChild(activePropertyMetadataAndConfiguration: PropertyMetadataAndConfiguration, valueIndex: any) {
+    const arrayTypePropertyMetadataAndConfiguration = this.propertyMetadataAndConfiguration.propertyMetadata.associatedProperties[0];
     const derivedArrayPropertyMetadata = new PropertyMetadata(
-      activePropertyMetadataAndConfiguration.propertyMetadata.type,
+      arrayTypePropertyMetadataAndConfiguration.type,
       valueIndex, // This is how the serialization is naming the tuple fields
-      activePropertyMetadataAndConfiguration.propertyMetadata.title,
-      activePropertyMetadataAndConfiguration.propertyMetadata.categoryTitle,
-      activePropertyMetadataAndConfiguration.propertyMetadata.labelIfNullable,
-      activePropertyMetadataAndConfiguration.propertyMetadata.description,
-      activePropertyMetadataAndConfiguration.propertyMetadata.defaultValue,
-      activePropertyMetadataAndConfiguration.propertyMetadata.propertyMetadatas,
-      activePropertyMetadataAndConfiguration.propertyMetadata.entityKeyPropertyName,
-      activePropertyMetadataAndConfiguration.propertyMetadata.entityNamePropertyName,
-      activePropertyMetadataAndConfiguration.propertyMetadata.entityNounTitle,
-      activePropertyMetadataAndConfiguration.propertyMetadata.entityNoun,
-      activePropertyMetadataAndConfiguration.propertyMetadata.foreignCollectionName,
-      activePropertyMetadataAndConfiguration.propertyMetadata.enumOptions);
-    return new PropertyMetadataAndConfiguration(derivedArrayPropertyMetadata, activePropertyMetadataAndConfiguration.configuration[activePropertyMetadataAndConfiguration.propertyMetadata.propertyName]);
+      arrayTypePropertyMetadataAndConfiguration.title,
+      arrayTypePropertyMetadataAndConfiguration.categoryTitle,
+      arrayTypePropertyMetadataAndConfiguration.labelIfNullable,
+      arrayTypePropertyMetadataAndConfiguration.description,
+      arrayTypePropertyMetadataAndConfiguration.defaultValue,
+      arrayTypePropertyMetadataAndConfiguration.associatedProperties,
+      arrayTypePropertyMetadataAndConfiguration.entityKeyPropertyName,
+      arrayTypePropertyMetadataAndConfiguration.entityNamePropertyName,
+      arrayTypePropertyMetadataAndConfiguration.entityNounTitle,
+      arrayTypePropertyMetadataAndConfiguration.foreignCollectionName);
+
+    // Now we need the active configuration.  Remember the property name is at the array level, not the associated property.
+    const activePropertyMetadataAndConfiguration = this.propertyMetadataAndConfiguration.configuration[this.propertyMetadataAndConfiguration.propertyMetadata.propertyName];
+    return new PropertyMetadataAndConfiguration(derivedArrayPropertyMetadata, activePropertyMetadataAndConfiguration);
   }
 
   public deleteArrayIndex(index: number) {
-    this.activePropertyMetadataAndConfiguration!.configuration[this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyName].splice(index, 1);
+    this.propertyMetadataAndConfiguration!.configuration[this.propertyMetadataAndConfiguration!.propertyMetadata.propertyName].splice(index, 1);
   }
 
   public appendArrayItem() {
-    //this.activePropertyMetadataAndConfiguration!.propertyMetadata.def
-    this.activePropertyMetadataAndConfiguration!.configuration[this.activePropertyMetadataAndConfiguration!.propertyMetadata.propertyName].push("");
+    this.propertyMetadataAndConfiguration!.configuration[this.propertyMetadataAndConfiguration!.propertyMetadata.propertyName].push("");
   }
 }

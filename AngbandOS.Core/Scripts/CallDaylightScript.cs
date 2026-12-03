@@ -22,12 +22,12 @@ internal class CallDaylightScript : Script, IScript, ICastSpellScript
     public void ExecuteScript()
     {
         Game.RunScript(nameof(LightAreaScript));
-        if (!Game.Race.IsBurnedBySunlight || Game.HasLightResistance)
+        if (!Game.Race.IsBurnedBySunlight || Game.HasLightResistance.Value)
         {
             return;
         }
         Game.MsgPrint("The daylight scorches your flesh!");
         Game.TakeHit(Game.DiceRoll(2, 2), "daylight");
     }
-    public string LearnedDetails => $"dam 2d{Game.ExperienceLevel.IntValue / 2}";
+    public string LearnedDetails => $"dam 2d{Game.ExperienceLevel.Value / 2}";
 }

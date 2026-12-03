@@ -25,8 +25,8 @@ internal class NonMageFireBoltOrBeamOfFireScript : Script, IScript, ICastSpellSc
         {
             return;
         }
-        Game.FireBoltOrBeam(Game.ExperienceLevel.IntValue / 2, Game.SingletonRepository.Get<Projectile>(nameof(FireProjectile)), dir, Game.DiceRoll(8 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+        Game.FireBoltOrBeam(Game.ExperienceLevel.Value / 2, Game.SingletonRepository.Get<Projectile>(nameof(FireProjectile)), dir, Game.DiceRoll(8 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
     }
-    public string LearnedDetails => $"dam {6 + ((Game.ExperienceLevel.IntValue - 5) / 4)}d8";
+    public string LearnedDetails => $"dam {6 + ((Game.ExperienceLevel.Value - 5) / 4)}d8";
 }
 

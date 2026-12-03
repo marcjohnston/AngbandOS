@@ -25,7 +25,7 @@ internal class VampiricDrainScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        int damage = Game.ExperienceLevel.IntValue + (Game.DieRoll(Game.ExperienceLevel.IntValue) * Math.Max(1, Game.ExperienceLevel.IntValue / 10));
+        int damage = Game.ExperienceLevel.Value + (Game.DieRoll(Game.ExperienceLevel.Value) * Math.Max(1, Game.ExperienceLevel.Value / 10));
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(OldDrainLifeProjectile));
         IsNoticedEnum isNoticed = projectile.TargetedFire(direction, damage, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
         if (isNoticed == IsNoticedEnum.False)
@@ -33,11 +33,11 @@ internal class VampiricDrainScript : Script, IScript, ICastSpellScript
             return;
         }
         Game.RestoreHealth(damage);
-        damage = Game.Food.IntValue + Math.Min(5000, 100 * damage);
-        if (Game.Food.IntValue < Constants.PyFoodMax)
+        damage = Game.Food.Value + Math.Min(5000, 100 * damage);
+        if (Game.Food.Value < Constants.PyFoodMax)
         {
             Game.SetFood(damage >= Constants.PyFoodMax ? Constants.PyFoodMax - 1 : damage);
         }
     }
-    public string LearnedDetails => $"dam {Math.Max(1, Game.ExperienceLevel.IntValue / 10)}d{Game.ExperienceLevel.IntValue}+{Game.ExperienceLevel.IntValue}";
+    public string LearnedDetails => $"dam {Math.Max(1, Game.ExperienceLevel.Value / 10)}d{Game.ExperienceLevel.Value}+{Game.ExperienceLevel.Value}";
 }

@@ -14,12 +14,6 @@ public class HardBiscuitFoodItemFactory : ItemFactoryGameConfiguration
     public override string? DescriptionSyntax => "Hard Biscuit~";
     public override int InitialNutritionalValue => 500;
     public override string? EatScriptBindingKey => nameof(SystemScriptsEnum.EatGoodFoodScript);
-
-    /// <summary>
-    /// Returns true because biscuits vanish when a skeleton tries to eat it.
-    /// </summary>
-    public override bool VanishesWhenEatenBySkeletons => true;
-
     public override string ItemClassBindingKey => nameof(FoodItemClass);
     public override string BreakageChanceProbabilityExpression => "100/100";
     public override string? ItemEnhancementBindingKey => nameof(HardBiscuitFoodItemFactoryItemEnhancement);

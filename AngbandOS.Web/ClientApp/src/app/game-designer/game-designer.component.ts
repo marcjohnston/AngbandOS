@@ -6,14 +6,13 @@ import { PropertyMetadata } from './property-metadata';
 import { TreeNode } from './tree-node';
 import { PropertyMetadataAndConfiguration } from './property-metadata-and-configuration';
 import { JsonPropertyMetadata } from './json-property-metadata';
-import { getEntityName } from './game-designer-library.module';
+import { getEntityName as importedGetEntityName} from './game-designer-library.module';
 import { SelectOption } from './select-option';
-import { JsonPipe, NgFor, NgIf } from '@angular/common';
 import { GameDesignerPropertyComponent } from './game-designer-property/game-designer-property.component';
 import { FooterComponent } from '../footer/footer.component';
 import { NavMenuComponent } from '../nav-menu/nav-menu.component';
 import { JsonGameMetadata } from './JsonGameMetadata';
-import { JsonEnumMetadata } from './JsonEnumMetadata';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'app-game-designer',
@@ -21,21 +20,14 @@ import { JsonEnumMetadata } from './JsonEnumMetadata';
   styleUrls: ['./game-designer.component.scss'],
   standalone: true,
   imports: [
-    NgIf,
-    NgFor,
     GameDesignerPropertyComponent,
     FooterComponent,
-    JsonPipe,
-    NavMenuComponent
+    NavMenuComponent,
+    MatIconModule
   ]
 })
 
 export class GameDesignerComponent implements OnInit {
-  /**
-   * A map of collection property names to the list of key values for each entity in the collection.  This is used to populate the select options for foreign key references.
-   */
-  public collectionMap = new Map<string, SelectOption[]>();
-
   /**
    * A map of enum names to the list of select options for each enum value.  This is used to populate the select options for enum properties.
    */
@@ -47,9 +39,9 @@ export class GameDesignerComponent implements OnInit {
   private jsonGameMetadata: JsonGameMetadata | undefined = undefined;
 
   /**
-   * The configuration object being worked on.
+   * The entire game configuration object.
    */
-  public configuration: any | undefined = undefined;
+  public gameConfiguration: Record<string, unknown> | undefined = undefined;
 
   /**
    * Returns the unmodified original configuration to detect changes.
@@ -63,8 +55,14 @@ export class GameDesignerComponent implements OnInit {
 
   /**
    * The property metadata and the configuration to be rendered on demand when the user clicks a tree node; null, if the user hasn't selected any tree node.
+   * It is an array because the tree node may have multiple propertyMetadataAndConfiguration objects associated with it.
    */
-  public activePropertyMetadataAndConfigurations: PropertyMetadataAndConfiguration[] | null = null;
+  public selectedPropertyMetadataAndConfigurations: PropertyMetadataAndConfiguration[] | null = null;
+
+  /**
+   * Represents the validated property metadata converted from Json mapped by the property name.  This is needed for foreign key lookups.
+   */
+  public gamePropertyMetadata: PropertyMetadata[] = [];
 
   constructor(
     private _httpClient: HttpClient,
@@ -117,8 +115,8 @@ export class GameDesignerComponent implements OnInit {
       });
       return undefined;
     }
-    if (jsonPropertyMetadata.propertyMetadatas === undefined) {
-      this._snackBar.open(`Metadata property ${parentName}.${jsonPropertyMetadata.propertyName} has an invalid propertyMetadatas value after json deserialization.`, "", {
+    if (jsonPropertyMetadata.associatedProperties === undefined) {
+      this._snackBar.open(`Metadata property ${parentName}.${jsonPropertyMetadata.propertyName} has an invalid associatedProperties value after json deserialization.`, "", {
         duration: 5000
       });
       return undefined;
@@ -136,13 +134,7 @@ export class GameDesignerComponent implements OnInit {
       return undefined;
     }
     if (jsonPropertyMetadata.entityNounTitle === undefined) {
-      this._snackBar.open(`Metadata property ${parentName}.${jsonPropertyMetadata.propertyName} has an invalid entityTitle value after json deserialization.`, "", {
-        duration: 5000
-      });
-      return undefined;
-    }
-    if (jsonPropertyMetadata.entityNoun === undefined) {
-      this._snackBar.open(`Metadata property ${parentName}.${jsonPropertyMetadata.propertyName} has an invalid entityName value after json deserialization.`, "", {
+      this._snackBar.open(`Metadata property ${parentName}.${jsonPropertyMetadata.propertyName} has an invalid entityNounTitle value after json deserialization.`, "", {
         duration: 5000
       });
       return undefined;
@@ -170,7 +162,7 @@ export class GameDesignerComponent implements OnInit {
     // Validate that foreignCollectionName is not null.
     switch (jsonPropertyMetadata.type) {
       case "foreign-key":
-      case "foreign-keys":
+      case "enum":
         if (jsonPropertyMetadata.foreignCollectionName === null) {
           this._snackBar.open(`Collection metadata property ${parentName}.${jsonPropertyMetadata.propertyName} has an null foreignCollectionName value.`, "", {
             duration: 5000
@@ -180,15 +172,17 @@ export class GameDesignerComponent implements OnInit {
         break;
     }
 
-    // Validate that propertyMetadatas is not null.
+    // Validate that associated properties is not null.
     let collectionPropertyMetadataList: PropertyMetadata[] | null = null;
     switch (jsonPropertyMetadata.type) {
       case "collection":
       case "tuple":
       case "tuples":
-        if (jsonPropertyMetadata.propertyMetadatas !== null) {
+      case "tuples?":
+      case "array":
+        if (jsonPropertyMetadata.associatedProperties !== null) {
           collectionPropertyMetadataList = [];
-          for (let jsonCollectionPropertyMetadata of jsonPropertyMetadata.propertyMetadatas) {
+          for (let jsonCollectionPropertyMetadata of jsonPropertyMetadata.associatedProperties) {
             const childParentName: string = `${parentName}.${jsonCollectionPropertyMetadata.propertyName}`;
             const collectionPropertyMetadata: PropertyMetadata | undefined = this.validateJsonPropertyMetadata(childParentName, jsonCollectionPropertyMetadata);
             if (collectionPropertyMetadata === undefined) {
@@ -215,7 +209,6 @@ export class GameDesignerComponent implements OnInit {
       jsonPropertyMetadata.entityKeyPropertyName,
       jsonPropertyMetadata.entityNamePropertyName,
       jsonPropertyMetadata.entityNounTitle,
-      jsonPropertyMetadata.entityNoun,
       jsonPropertyMetadata.foreignCollectionName);
   }
 
@@ -226,7 +219,7 @@ export class GameDesignerComponent implements OnInit {
    */
   initialize() {
     // Wait until the metadata and the configuration have been loaded before we can build the tree nodes.
-    if (this.jsonGameMetadata !== undefined && this.configuration !== undefined) {
+    if (this.jsonGameMetadata !== undefined && this.gameConfiguration !== undefined) {
       const rootTreeNodes: TreeNode[] = [];
       const gameSettingsPropertyAndMetadataAndConfigurations: PropertyMetadataAndConfiguration[] = []; // We will need to build the game settings tree node manually.
 
@@ -266,7 +259,7 @@ export class GameDesignerComponent implements OnInit {
         const selectOptions: SelectOption[] = [];
         for (const jsonEnumOption of jsonEnumMetadata.options) {
           if (jsonEnumOption.name === undefined || jsonEnumOption.value === undefined) {
-            this._snackBar.open(`Metadata enum ${jsonEnumMetadata.name} contains an invalid option after json deserialization.`, "", {
+            this._snackBar.open(`Metadata enum ${jsonEnumMetadata.name} contains an invalid enum option after json deserialization.`, "", {
               duration: 5000
             });
             return;
@@ -292,16 +285,26 @@ export class GameDesignerComponent implements OnInit {
         // We need to validate the json metadata before we can provide it to a tree node.
         const propertyMetadata = this.validateJsonPropertyMetadata("GameConfiguration", jsonPropertyMetadata);
         if (propertyMetadata === undefined) {
-          return;
+          throw new Error(`Metadata property ${jsonPropertyMetadata.propertyName} is invalid after json deserialization.`);
         }
+
+        // Append the validated property metadata to the validated property metadata array.
+        this.gamePropertyMetadata.push(propertyMetadata);
 
         switch (propertyMetadata.type) {
           case "collection":
             // Get all of the entities for this collection from the current configuration. They will become child tree nodes.
-            const entityTable: any[] | null = this.configuration[propertyMetadata.propertyName];
+            const entityTable: unknown = this.gameConfiguration[propertyMetadata.propertyName];
 
-            // Ensure the configuration matched the metadata.
-            if (entityTable === null) {
+            // Ensure the configuration matched the metadata and it must be an array.
+            if (!Array.isArray(entityTable)) {
+              this._snackBar.open(`The ${propertyMetadata.propertyName} collection does not exist in the configuration.`, "", {
+                duration: 5000
+              });
+              return;
+            }
+
+            if (!(Symbol.iterator in Object(entityTable))) {
               this._snackBar.open(`The ${propertyMetadata.propertyName} collection does not exist in the configuration.`, "", {
                 duration: 5000
               });
@@ -320,7 +323,7 @@ export class GameDesignerComponent implements OnInit {
               const keyValue = entity[propertyMetadata.entityKeyPropertyName!]; // collectionKeyPropertyName was already validated.
 
               // Now generate the entity name for the tree node title.
-              const entityName = getEntityName(propertyMetadata, entity);
+              const entityName = importedGetEntityName(propertyMetadata, entity);
 
               // Build the child tree node for each entity of the collection.
               const childPropertyMetadataAndConfiguration = new PropertyMetadataAndConfiguration(propertyMetadata, entity);
@@ -334,25 +337,14 @@ export class GameDesignerComponent implements OnInit {
             const collectionPropertyMetadataAndConfiguration = new PropertyMetadataAndConfiguration(propertyMetadata, entityTable); // This is the parent node with no children (null).
             const collectionTreeNode = new TreeNode(propertyMetadata.title!, childTreeNodes, [collectionPropertyMetadataAndConfiguration]);
             rootTreeNodes.push(collectionTreeNode);
-
-            // Add the keys to the shared foreign collection map without replacing
-            // options contributed by earlier configuration collections.
-            const collectionName = propertyMetadata.foreignCollectionName ?? propertyMetadata.propertyName;
-
-            // Now add the select options to the foreign key collection.  Do not overwrite the existing items.
-            const existingSelectOptions = this.collectionMap.get(collectionName) ?? [];
-            this.collectionMap.set(collectionName, [
-              ...existingSelectOptions,
-              ...selectOptions
-            ]);
             break;
           case "strings":
-              const stringArrayPropertyMetadataAndConfiguration = new PropertyMetadataAndConfiguration(propertyMetadata, this.configuration);
+            const stringArrayPropertyMetadataAndConfiguration = new PropertyMetadataAndConfiguration(propertyMetadata, this.gameConfiguration);
               const stringArrayTreeNode = new TreeNode(propertyMetadata.renderTitle, null, [stringArrayPropertyMetadataAndConfiguration]);
               rootTreeNodes.push(stringArrayTreeNode);
             break;
           default:
-            const gameSettingPropertyAndMetadataConfiguration = new PropertyMetadataAndConfiguration(propertyMetadata, this.configuration);
+            const gameSettingPropertyAndMetadataConfiguration = new PropertyMetadataAndConfiguration(propertyMetadata, this.gameConfiguration);
             gameSettingsPropertyAndMetadataAndConfigurations.push(gameSettingPropertyAndMetadataConfiguration);
             break;
         }
@@ -376,12 +368,12 @@ export class GameDesignerComponent implements OnInit {
   }
 
   public get isModified(): boolean {
-    return JSON.stringify(this.configuration) != this.unmodifiedConfigurationAsJson;
+    return JSON.stringify(this.gameConfiguration) != this.unmodifiedConfigurationAsJson;
   }
 
   public treeNodeClicked(treeNode: TreeNode) {
     // Activate the tree node property metadata and configuration.
-    this.activePropertyMetadataAndConfigurations = treeNode.propertyMetadataAndConfigurations;
+    this.selectedPropertyMetadataAndConfigurations = treeNode.propertyMetadataAndConfigurations;
   }
 
   ngOnInit(): void {
@@ -402,7 +394,7 @@ export class GameDesignerComponent implements OnInit {
       this._ngZone.run(() => {
         if (_configuration !== undefined) {
           // Keep a reference to the configuration.
-          this.configuration = _configuration;
+          this.gameConfiguration = _configuration;
 
           // Make a deep-copy of the configuration to detect changes.
           this.unmodifiedConfigurationAsJson = JSON.stringify(_configuration);

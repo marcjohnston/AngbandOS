@@ -22,7 +22,7 @@ internal class RodEatMagicScript : Script, IScriptItem
         }
         else
         {
-            Game.Mana.IntValue += 2 * item.LevelNormallyFound;
+            Game.Mana.AddValue(2 * item.LevelNormallyFound);
             item.RodRechargeTimeRemaining = 500;
         }
     }

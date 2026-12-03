@@ -1,13 +1,11 @@
-namespace AngbandOS.Core.Interface;
+namespace AngbandOS.Core.Interface.Metadata;
 
 /// <summary>
 /// Describes a reusable enumeration available to configuration metadata.
 /// </summary>
 public sealed class EnumMetadata
 {
-    public EnumMetadata(
-        string name,
-        EnumOptionMetadata[] options)
+    public EnumMetadata(string name, EnumOptionMetadata[] options)
     {
         Name = name;
         Options = options;

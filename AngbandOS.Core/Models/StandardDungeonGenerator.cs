@@ -73,8 +73,8 @@ internal class StandardDungeonGenerator : DungeonGenerator
         {
             return false;
         }
-        Game.MapY.IntValue = y;
-        Game.MapX.IntValue = x;
+        Game.MapY.SetValue(y);
+        Game.MapX.SetValue(x);
         return true;
     }
 
@@ -121,7 +121,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
         }
 
         ResetGuardians();
-        if (Game.IsQuest(Game.CurrentDepth))
+        if (Game.IsQuest(Game.CurrentDepth.Value))
         {
             Game.SingletonRepository.Get<MonsterRace>(GetQuestMonster()).Guardian = true;
         }
@@ -155,7 +155,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
         {
             k = 2;
         }
-        if (Game.IsQuest(Game.CurrentDepth))
+        if (Game.IsQuest(Game.CurrentDepth.Value))
         {
             int rIdx = GetQuestMonster();
             int qIdx = Game.GetQuestNumber();
@@ -471,11 +471,11 @@ internal class StandardDungeonGenerator : DungeonGenerator
                         continue;
                     }
                     GridTile cPtr = Game.Grid[y][x];
-                    if (Game.CurrentDepth <= 0)
+                    if (Game.CurrentDepth.Value <= 0)
                     {
                         cPtr.SetFeature(Game.DownStaircaseTile);
                     }
-                    else if (Game.IsQuest(Game.CurrentDepth) || Game.CurrentDepth == Game.CurDungeon.MaxLevel)
+                    else if (Game.IsQuest(Game.CurrentDepth.Value) || Game.CurrentDepth.Value == Game.CurDungeon.MaxLevel)
                     {
                         cPtr.SetFeature(Game.CurDungeon.Tower ? Game.DownStaircaseTile : Game.UpStaircaseTile);
                     }
@@ -497,7 +497,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
     {
         for (int i = 0; i < Game.Quests.Count; i++)
         {
-            if (Game.Quests[i].Level == Game.CurrentDepth && Game.Quests[i].Dungeon == Game.CurDungeon)
+            if (Game.Quests[i].Level == Game.CurrentDepth.Value && Game.Quests[i].Dungeon == Game.CurDungeon)
             {
                 return Game.Quests[i].RIdx;
             }
@@ -533,7 +533,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
                 {
                     continue;
                 }
-                if (Game.Distance(y, x, Game.MapY.IntValue, Game.MapX.IntValue) > 15)
+                if (Game.Distance(y, x, Game.MapY.Value, Game.MapX.Value) > 15)
                 {
                     break;
                 }
@@ -922,7 +922,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
         {
             destroyed = true;
         }
-        if (Game.IsQuest(Game.CurrentDepth))
+        if (Game.IsQuest(Game.CurrentDepth.Value))
         {
             destroyed = false;
         }
@@ -1743,8 +1743,8 @@ internal class StandardDungeonGenerator : DungeonGenerator
                             break;
 
                         case LevelStartEnum.StartStairs:
-                            Game.MapY.IntValue = downStairsLocation.Y;
-                            Game.MapX.IntValue = downStairsLocation.X;
+                            Game.MapY.SetValue(downStairsLocation.Y);
+                            Game.MapX.SetValue(downStairsLocation.X);
                             break;
 
                         case LevelStartEnum.StartWalk:
@@ -1757,8 +1757,8 @@ internal class StandardDungeonGenerator : DungeonGenerator
                                 {
                                     continue;
                                 }
-                                Game.MapY.IntValue = store.Y;
-                                Game.MapX.IntValue = store.X;
+                                Game.MapY.SetValue(store.Y);
+                                Game.MapX.SetValue(store.X);
                             }
                             break;
 
@@ -1792,7 +1792,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
             MakeCornerTowers(Game.WildernessX, Game.WildernessY);
             MakeTownContents();
             Game.ResolvePaths();
-            if (Game.IsLight)
+            if (Game.IsDaytime.GetBoolValue)
             {
                 for (int y = 0; y < Game.CurHgt; y++)
                 {
@@ -2620,14 +2620,14 @@ internal class StandardDungeonGenerator : DungeonGenerator
             }
             else if (Game.CameFrom == LevelStartEnum.StartStairs)
             {
-                Game.MapY.IntValue = stairY;
-                Game.MapX.IntValue = stairX;
+                Game.MapY.SetValue(stairY);
+                Game.MapX.SetValue(stairX);
             }
             else if (Game.CameFrom == LevelStartEnum.StartWalk)
             {
-                if (Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].FeatureType.IsTree || Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].FeatureType.IsWater)
+                if (Game.Grid[Game.MapY.Value][Game.MapX.Value].FeatureType.IsTree || Game.Grid[Game.MapY.Value][Game.MapX.Value].FeatureType.IsWater)
                 {
-                    Game.Grid[Game.MapY.IntValue][Game.MapX.IntValue].RevertToBackground();
+                    Game.Grid[Game.MapY.Value][Game.MapX.Value].RevertToBackground();
                 }
             }
             Game.ResolvePaths();
@@ -2641,7 +2641,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
                     }
                 }
             }
-            if (Game.IsLight)
+            if (Game.IsDaytime.GetBoolValue)
             {
                 for (y = 0; y < Game.CurHgt; y++)
                 {
@@ -2786,7 +2786,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
 
             // Allocate and reset the grid tiles.
             // Create a single traps detected property that can trigger any associated widgets.  This one property will be sent to all GridTile objects.
-            TrapsDetectedProperty trapsDetectedProperty = (TrapsDetectedProperty)Game.SingletonRepository.Get<Property>(nameof(TrapsDetectedProperty)); // TODO: GridTileObjects can retrieve the object themselves upon initialization or at runtime.  No need to store as state data.
+            ChangeTracker trapsDetectedChangeTracker = Game.SingletonRepository.Get<ChangeTracker>(nameof(TrapsDetectedChangeTracker)); // TODO: GridTileObjects can retrieve the object themselves upon initialization or at runtime.  No need to store as state data.
             Tile GrassTile = Game.GrassTile;
             Tile dungeonFloorTile = Game.SingletonRepository.Get<Tile>(nameof(DungeonFloorTile));
             Tile towerFloorTile = Game.SingletonRepository.Get<Tile>(nameof(TowerFloorTile));
@@ -2798,7 +2798,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
                 {
                     GridTile newTile = new GridTile(Game);
                     Game.Grid[y][x] = newTile;
-                    if (Game.CurrentDepth == 0)
+                    if (Game.CurrentDepth.Value == 0)
                     {
                         newTile.SetBackgroundFeature(Game.GrassTile);
                     }
@@ -2816,7 +2816,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
             Game.MonsterLevel = Game.Difficulty;
             Game.SpecialDanger = false;
             Game.DangerRating = 0;
-            if (Game.CurrentDepth == 0)
+            if (Game.CurrentDepth.Value == 0)
             {
                 if (Game.Wilderness[Game.WildernessY][Game.WildernessX].Town != null)
                 {
@@ -2905,7 +2905,7 @@ internal class StandardDungeonGenerator : DungeonGenerator
             {
                 Game.DangerFeeling = 1;
             }
-            if (Game.CurrentDepth <= 0)
+            if (Game.CurrentDepth.Value <= 0)
             {
                 Game.DangerFeeling = 0;
             }

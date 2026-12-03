@@ -48,7 +48,7 @@ internal class TeleportToDepthScript : Script, IScript, ICastSpellScript
         Game.MsgPrint(string.Empty);
         Game.HandleStuff();
         Game.UpdateScreen();
-        Game.CurrentDepth = Game.CommandArgument;
+        Game.CurrentDepth.SetValue(Game.CommandArgument);
         Game.NewLevelFlag = true;
     }
 }

@@ -38,22 +38,22 @@ internal class TeleportLevelScript : Script, IScript, ICastSpellScript, IReadScr
         }
         var downDesc = Game.CurDungeon.Tower ? "You rise up through the ceiling." : "You sink through the floor.";
         var upDesc = Game.CurDungeon.Tower ? "You sink through the floor." : "You rise up through the ceiling.";
-        if (Game.CurrentDepth <= 0)
+        if (Game.CurrentDepth.Value <= 0)
         {
             Game.MsgPrint(downDesc);
             Game.MsgPrint(string.Empty);
             Game.HandleStuff();
             Game.UpdateScreen();
-            Game.CurrentDepth++;
+            Game.CurrentDepth.AddValue(1);
             Game.NewLevelFlag = true;
         }
-        else if (Game.IsQuest(Game.CurrentDepth) || Game.CurrentDepth >= Game.CurDungeon.MaxLevel)
+        else if (Game.IsQuest(Game.CurrentDepth.Value) || Game.CurrentDepth.Value >= Game.CurDungeon.MaxLevel)
         {
             Game.MsgPrint(upDesc);
             Game.MsgPrint(string.Empty);
             Game.HandleStuff();
             Game.UpdateScreen();
-            Game.CurrentDepth--;
+            Game.CurrentDepth.AddValue(-1);
             Game.NewLevelFlag = true;
         }
         else if (Game.RandomLessThan(100) < 50)
@@ -62,7 +62,7 @@ internal class TeleportLevelScript : Script, IScript, ICastSpellScript, IReadScr
             Game.MsgPrint(string.Empty);
             Game.HandleStuff();
             Game.UpdateScreen();
-            Game.CurrentDepth--;
+            Game.CurrentDepth.AddValue(-1);
             Game.NewLevelFlag = true;
             Game.CameFrom = LevelStartEnum.StartRandom;
         }
@@ -72,13 +72,13 @@ internal class TeleportLevelScript : Script, IScript, ICastSpellScript, IReadScr
             Game.MsgPrint(string.Empty);
             Game.HandleStuff();
             Game.UpdateScreen();
-            Game.CurrentDepth++;
+            Game.CurrentDepth.AddValue(1);
             Game.NewLevelFlag = true;
         }
         Game.MsgPrint(string.Empty);
         Game.HandleStuff();
         Game.UpdateScreen();
-        Game.CurrentDepth++;
+        Game.CurrentDepth.AddValue(1);
         Game.NewLevelFlag = true;
         Game.PlaySound(SoundEffectEnum.TeleportLevel);
     }

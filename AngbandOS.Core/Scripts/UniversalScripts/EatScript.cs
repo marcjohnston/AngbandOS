@@ -49,11 +49,19 @@ internal class EatScript : UniversalScript
         if (eatResult == IdentifiedResultEnum.True && !item.IsFlavorAware)
         {
             item.IsFlavorAware = true;
-            Game.GainExperience((itemLevel + (Game.ExperienceLevel.IntValue >> 1)) / Game.ExperienceLevel.IntValue);
+            Game.GainExperience((itemLevel + (Game.ExperienceLevel.Value >> 1)) / Game.ExperienceLevel.Value);
         }
 
         // Now races process the sustenance.
-        Game.Race.Eat(item);
+        SustenanceScript? sustenanceScript = Game.Race.GetSustenanceScript(item.GetFactory);
+        if (sustenanceScript is null)
+        {
+            Game.SetFood(Game.Food.Value + item.NutritionalValue);
+        }
+        else
+        {
+            sustenanceScript.ExecuteScriptItem(item);
+        }
 
         // Dwarf bread isn't actually eaten so return early
         if (item.IsConsumedWhenEaten)

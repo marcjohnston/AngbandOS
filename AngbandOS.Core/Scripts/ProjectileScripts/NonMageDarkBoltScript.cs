@@ -25,7 +25,7 @@ internal class NonMageDarkBoltScript : Script, IScript, ICastSpellScript
         {
             return;
         }
-        Game.FireBoltOrBeam(Game.ExperienceLevel.IntValue / 2, Game.SingletonRepository.Get<Projectile>(nameof(DarknessProjectile)), dir, Game.DiceRoll(4 + ((Game.ExperienceLevel.IntValue - 5) / 4), 8));
+        Game.FireBoltOrBeam(Game.ExperienceLevel.Value / 2, Game.SingletonRepository.Get<Projectile>(nameof(DarknessProjectile)), dir, Game.DiceRoll(4 + ((Game.ExperienceLevel.Value - 5) / 4), 8));
     }
-    public string LearnedDetails => $"dam {4 + ((Game.ExperienceLevel.IntValue - 5) / 4)}d8";
+    public string LearnedDetails => $"dam {4 + ((Game.ExperienceLevel.Value - 5) / 4)}d8";
 }

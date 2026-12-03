@@ -206,8 +206,8 @@ internal sealed class SummonMonsterSpell : MonsterSpell
         int maximumSummonCount = Game.ComputeIntegerExpression(MaximumSummonCountExpression).Value;
         for (int k = 0; k < maximumSummonCount; k++)
         {
-            int playerX = Game.MapX.IntValue;
-            int playerY = Game.MapY.IntValue;
+            int playerX = Game.MapX.Value;
+            int playerY = Game.MapY.Value;
             int summonLevel = SummonLevel.HasValue ? SummonLevel.Value : monster.Race.Level >= 1 ? monster.Race.Level : 1;
 
             if (Game.SummonSpecific(playerY, playerX, summonLevel, MonsterSelector?.GetMonsterFilter(monster.Race), true, false))
@@ -252,7 +252,7 @@ internal sealed class SummonMonsterSpell : MonsterSpell
             else
             {
                 MonsterRaceFilter? monsterFilter = MonsterSelector?.GetMonsterFilter(monster.Race);
-                if (Game.SummonSpecific(Game.MapY.IntValue, Game.MapX.IntValue, summonLevel, monsterFilter, true, false))
+                if (Game.SummonSpecific(Game.MapY.Value, Game.MapX.Value, summonLevel, monsterFilter, true, false))
                 {
                     count++;
                 }

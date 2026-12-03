@@ -12,6 +12,6 @@ internal class WraithRandomMutationScript : UniversalScript
         Game.Disturb(false);
         Game.MsgPrint("You feel insubstantial!");
         Game.MsgPrint(string.Empty);
-        Game.EtherealnessTimer.AddTimer(Game.DieRoll(Game.ExperienceLevel.IntValue / 2) + Game.ExperienceLevel.IntValue / 2);
+        Game.EtherealnessTimer.AddTimer(Game.DieRoll(Game.ExperienceLevel.Value / 2) + Game.ExperienceLevel.Value / 2);
     }
 }

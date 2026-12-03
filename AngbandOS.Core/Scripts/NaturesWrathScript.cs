@@ -22,9 +22,9 @@ internal class NaturesWrathScript : Script, IScript, ICastSpellScript
     public void ExecuteScript()
     {
         Game.RunScript(nameof(DispelAllAtLos4xProjectileScript));
-        Game.Earthquake(Game.MapY.IntValue, Game.MapX.IntValue, 20 + (Game.ExperienceLevel.IntValue / 2));
+        Game.Earthquake(Game.MapY.Value, Game.MapX.Value, 20 + (Game.ExperienceLevel.Value / 2));
         Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(DisintegrateProjectile));
-        projectile.Fire(null, 1 + (Game.ExperienceLevel.IntValue / 12), Game.MapY.IntValue, Game.MapX.IntValue, 100 + Game.ExperienceLevel.IntValue, kill: true, item: true, jump: false, beam: false, thru: false, hide: false, grid: false, stop: false);
+        projectile.Fire(null, 1 + (Game.ExperienceLevel.Value / 12), Game.MapY.Value, Game.MapX.Value, 100 + Game.ExperienceLevel.Value, kill: true, item: true, jump: false, beam: false, thru: false, hide: false, grid: false, stop: false);
     }
-    public string LearnedDetails => $"dam {4 * Game.ExperienceLevel.IntValue}+{100 + Game.ExperienceLevel.IntValue}";
+    public string LearnedDetails => $"dam {4 * Game.ExperienceLevel.Value}+{100 + Game.ExperienceLevel.Value}";
 }

@@ -93,14 +93,14 @@ internal class UpdateManaFlaggedAction : FlaggedAction
         var mult = Game.SingletonRepository.Get<God>(nameof(TamashGod)).AdjustedFavour + 10;
         msp *= mult;
         msp /= 10;
-        if (Game.MaxMana.IntValue != msp)
+        if (Game.MaxMana.Value != msp)
         {
-            if (Game.Mana.IntValue >= msp)
+            if (Game.Mana.Value >= msp)
             {
-                Game.Mana.IntValue = msp;
+                Game.Mana.SetValue(msp);
                 Game.FractionalMana = 0;
             }
-            Game.MaxMana.IntValue = msp;
+            Game.MaxMana.SetValue(msp);
         }
     }
 }

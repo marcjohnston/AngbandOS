@@ -1,19 +1,21 @@
-<div id="container" *ngIf="activePropertyMetadataAndConfiguration !== undefined">
+@if (propertyMetadataAndConfiguration !== undefined){
+<div id="container">
   <div id="select-div">
-    <select [ngModel]="getValue()"
-            (ngModelChange)="setValue($event)">
-      <option *ngIf="activePropertyMetadataAndConfiguration.propertyMetadata.labelIfNullable !== null"
-              value="{{activePropertyMetadataAndConfiguration.propertyMetadata.labelIfNullable}}">
+    <select [ngModel]="getValue()" (ngModelChange)="setValue($event)">
+      @if (propertyMetadataAndConfiguration.propertyMetadata.labelIfNullable !== null) {
+      <option value="{{propertyMetadataAndConfiguration.propertyMetadata.labelIfNullable}}"></option>
+      }
+      @for (enumSelectOption of enumOptions; track enumSelectOption) {
+      <option>
+        {{enumSelectOption.text}}
       </option>
-      <option *ngFor="let enumOption of options"
-              [value]="enumOption.value">
-        {{enumOption.name}}
-      </option>
+      }
     </select>
-    <span id="modified-span"
-          *ngIf="unmodifiedValue !== getValue()">
-      <mat-icon class="game-designer-undo-icon"
-                (click)="undo()">undo</mat-icon>
+    @if (unmodifiedValue !== getValue()){
+    <span id="modified-span">
+      <mat-icon class="game-designer-undo-icon" (click)="undo()">undo</mat-icon>
     </span>
+    }
   </div>
 </div>
+}

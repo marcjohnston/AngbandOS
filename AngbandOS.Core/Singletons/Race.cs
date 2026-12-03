@@ -25,7 +25,7 @@ internal abstract class Race : IGetKey, ISaveGameState
         {
             foreach ((int minimumExperienceLevel, ReadOnlyAttributeSet attributeSet) in MinimumExperienceLevelAndEnhancementAttributeSets)
             {
-                if (Game.ExperienceLevel.IntValue >= minimumExperienceLevel)
+                if (Game.ExperienceLevel.Value >= minimumExperienceLevel)
                 {
                     effectiveAttributeSet.MergeAttributeSet(attributeSet);
                 }
@@ -75,7 +75,52 @@ internal abstract class Race : IGetKey, ISaveGameState
         RacialPowerScript = Game.SingletonRepository.GetNullable<IScript>(RacialPowerScriptBindingKey);
         ChanceOfSanityBlastImmunityExpression = Game.ParseNumericExpression(ChanceOfSanityBlastImmunityExpressionText);
         ExperienceLevelAndEnhancementTuples = ExperienceLevelAndEnhancementBindingTuples?.Select(((int MinimumExperienceLevel, string ItemEnhancementBindingKey) _item) => (_item.MinimumExperienceLevel, Game.SingletonRepository.Get<ItemEnhancement>(_item.ItemEnhancementBindingKey))).ToArray();
+        RandomSelectionAvailableCharacterClasses = Game.SingletonRepository.Get<CharacterClass>(RandomSelectionAvailableCharacterClassesBindingKeys);
+        DisableRegeneration = Game.SingletonRepository.GetNullable<Conditional>(DisableRegenerationConditionalBindingKey);
+        TurnCompletedScript = Game.SingletonRepository.GetNullable<IScript>(TurnCompletedScriptBindingKey);
+        if (SustenanceScriptsBindings is null)
+        {
+            SustenanceScripts = null;
+        }
+        else
+        {
+            List<(ItemFactory?, SustenanceScript)> consumeScriptsList = new();
+            foreach ((string? ItemFactoryBindingKey, string ConsumeScriptBindingKey) in SustenanceScriptsBindings)
+            {
+                ItemFactory? itemFactory = Game.SingletonRepository.GetNullable<ItemFactory>(ItemFactoryBindingKey);
+                SustenanceScript consumeScript = Game.SingletonRepository.Get<SustenanceScript>(ConsumeScriptBindingKey);
+                consumeScriptsList.Add((itemFactory, consumeScript));
+            }
+            SustenanceScripts = consumeScriptsList.ToArray();
+        }
     }
+    public SustenanceScript? GetSustenanceScript(ItemFactory itemFactory)
+    {
+        if (SustenanceScripts is null)
+        {
+            return null;
+        }
+        SustenanceScript[] itemFactorySustenanceScripts = SustenanceScripts.Where(((ItemFactory? ItemFactory, SustenanceScript SustenanceScript) _itemFactoryAndSustenanceScript) => _itemFactoryAndSustenanceScript.ItemFactory == itemFactory).Select(((ItemFactory? ItemFactory, SustenanceScript SustenanceScript) _itemFactoryAndSustenanceScript) => _itemFactoryAndSustenanceScript.SustenanceScript).ToArray();
+        if (itemFactorySustenanceScripts.Length > 1)
+        {
+            throw new Exception($"Too many sustenance scripts were found for the {itemFactory.Key} item factory for the {Key} race.");
+        }
+        if (itemFactorySustenanceScripts.Length == 1)
+        {
+            return itemFactorySustenanceScripts[0];
+        }
+        SustenanceScript[] defaultSustenanceScripts = SustenanceScripts.Where(((ItemFactory? ItemFactory, SustenanceScript SustenanceScript) _itemFactoryAndSustenanceScript) => _itemFactoryAndSustenanceScript.ItemFactory is null).Select(((ItemFactory? ItemFactory, SustenanceScript SustenanceScript) _itemFactoryAndSustenanceScript) => _itemFactoryAndSustenanceScript.SustenanceScript).ToArray();
+        if (defaultSustenanceScripts.Length > 1)
+        {
+            throw new Exception($"Too many default sustenance scripts were found for the {Key} race.");
+        }
+        if (defaultSustenanceScripts.Length == 1)
+        {
+            return defaultSustenanceScripts[0];
+        }
+        return null;
+    }
+
     public void RestoreGame(RestoreGameState restoreGameState) 
     { 
         AttributeSet = restoreGameState.GetByKey(nameof(AttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(Game, _restoreGameState));
@@ -106,7 +151,9 @@ internal abstract class Race : IGetKey, ISaveGameState
     public abstract int MeleeToHit { get; } // THIS HAS BEEN COPIED TO ENHANCEMENT
     public abstract int RangedToHit { get; }
     public abstract int BasePerception { get; }
-    public abstract uint Choice { get; }
+    public abstract string[] RandomSelectionAvailableCharacterClassesBindingKeys { get; } // Character classes permitted for this race.
+    public CharacterClass[] RandomSelectionAvailableCharacterClasses { get; private set; }
+    
     public abstract int ExperienceFactor { get; }
     public abstract int HitDieBonus { get; }
     public abstract int InfraVision { get; } // THIS HAS BEEN COPIED TO ENHANCEMENT
@@ -158,7 +205,18 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// Allows the race to process world.  Does nothing by default.  Vampire races override this method to take a hit when exposed to sunlight.
     /// </summary>
     /// <param name="processWorldEventArgs"></param>
-    public virtual void ProcessWorld(ProcessWorldEventArgs processWorldEventArgs) { }
+    protected virtual string? TurnCompletedScriptBindingKey => null;
+
+    public IScript? TurnCompletedScript { get; private set; }
+
+
+    protected virtual string? DisableRegenerationConditionalBindingKey => null;
+
+    /// <summary>
+    /// Returns whether or not the regeneration is disabled for the race for each turn.  Returns null, by default; which represents false (in other
+    /// words, the regeneration is enabled.)
+    /// </summary>
+    public Conditional? DisableRegeneration { get; private set; }
 
     /// <summary>
     /// Returns true, if the race is damaged by darkness.  Returns true, by default.  Only vampires return false.
@@ -166,22 +224,16 @@ internal abstract class Race : IGetKey, ISaveGameState
     public virtual bool IsDamagedByDarkness => true;
 
     /// <summary>
-    /// Allow the race to consume food.  The full value of the food item is gained, by default.  Vampires and spectres override this for lower than full nutritional value.
+    /// Apply sustenance when consuming a food.  The full value of the food item is gained, by default.  Vampires, golems, skeletons, zombies and spectres override this for lower than full nutritional value.
     /// </summary>
-    /// <param name="game"></param>
-    /// <param name="item"></param>
-    public virtual void Eat(Item item)
-    {
-        // Everyone else gets the full value
-        Game.SetFood(Game.Food.IntValue + item.NutritionalValue);
-    }
+    protected virtual (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[]? SustenanceScriptsBindings => null;
+
+    protected (ItemFactory?, SustenanceScript)[]? SustenanceScripts { get; private set; }
 
     /// <summary>
-    /// Allow the race to quaff a potion.  Does nothing by default.  Skeletons are messy drinkers.
+    /// Returns a 1 in x chance of smashing the item upon consumption and a message to display to the player, if the item is to be smashed upon consumption.  Returns null, if the item is not smashed.
     /// </summary>
-    /// <param name="game"></param>
-    /// <param name="item"></param>
-    public virtual void Quaff(Item item) { }
+    public virtual (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage => null;
 
     /// <summary>
     /// Returns null, if the race is not immune to bleeding at any level; otherwise, returns the level at which the race becomes immune to bleeding.  A level of 1, means the race is always immune to bleeding.

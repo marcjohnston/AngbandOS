@@ -4,45 +4,38 @@ namespace AngbandOS.Core.Interface.Configuration;
 
 public class LabelWidgetGameConfiguration : NonCompositeSingletonGameConfiguration
 {
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string",
         Title = "Text",
-        Summary = "Specifies the text to be rendered for the widget.",
-        DataType = "string")]
+        Description = "Specifies the text to be rendered for the widget.")]
     public virtual string Text { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("ColorEnum",
         Title = "Color",
-        Summary = "Specifies the color used to draw the widget text. Defaults to white.",
-        DataType = "ColorEnum")]
+        Description = "Specifies the color used to draw the widget text. Defaults to white.")]
     public virtual ColorEnum Color { get; set; } = ColorEnum.White;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "X",
-        Summary = "Specifies the x-coordinate on the form where the widget will be drawn.",
-        DataType = "int")]
+        Description = "Specifies the x-coordinate on the form where the widget will be drawn.")]
     public virtual int X { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int",
         Title = "Y",
-        Summary = "Specifies the y-coordinate on the form where the widget will be drawn.",
-        DataType = "int")]
+        Description = "Specifies the y-coordinate on the form where the widget will be drawn.")]
     public virtual int Y { get; set; }
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("int?",
         Title = "Width",
-        Summary = "Specifies the width of the widget. When null, the width defaults to the length of the text.",
-        DataType = "int?")]
+        Description = "Specifies the width of the widget. When null, the width defaults to the length of the text.")]
     public virtual int? Width { get; set; } = null;
 
-    [ConfigurationMetadata(
-        Title = "Justification Name",
-        Summary = "Specifies the name of the justification used to justify the text within the widget width. Defaults to LeftJustification.",
-        DataType = "string")]
-    public virtual string JustificationName { get; set; } = nameof(JustificationsEnum.LeftJustification);
+    [ConfigurationProperty("JustificationsEnum",
+        Title = "Justification",
+        Description = "Specifies the name of the justification used to justify the text within the widget width. Defaults to LeftJustification.")]
+    public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;
 
-    [ConfigurationMetadata(
+    [ConfigurationProperty("string[]?",
         Title = "Change Tracker Names",
-        Summary = "Specifies the names of the properties that participate in change tracking.",
-        DataType = "string[]?")]
+        Description = "Specifies the names of the properties that participate in change tracking.")]
     public virtual string[]? ChangeTrackerNames { get; set; }
 }

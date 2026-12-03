@@ -88,8 +88,8 @@ internal sealed class Projectile : IGetKey, IToJson, ISaveGameState
     /// <returns></returns>
     public IsNoticedEnum TargetedFire(int dir, int dam, int rad, bool jump, bool beam, bool stop, bool kill, bool grid, bool item, bool thru, bool hide)
     {
-        int tx = Game.MapX.IntValue + Game.KeypadDirectionXOffset[dir];
-        int ty = Game.MapY.IntValue + Game.KeypadDirectionYOffset[dir];
+        int tx = Game.MapX.Value + Game.KeypadDirectionXOffset[dir];
+        int ty = Game.MapY.Value + Game.KeypadDirectionYOffset[dir];
         if (dir == 5 && Game.TargetWho != null)
         {
             GridCoordinate? target = Game.TargetWho.GetTargetLocation();
@@ -146,8 +146,8 @@ internal sealed class Projectile : IGetKey, IToJson, ISaveGameState
         }
         else if (monster is null)
         {
-            x1 = Game.MapX.IntValue;
-            y1 = Game.MapY.IntValue;
+            x1 = Game.MapX.Value;
+            y1 = Game.MapY.Value;
         }
         else
         {
@@ -530,7 +530,7 @@ internal sealed class Projectile : IGetKey, IToJson, ISaveGameState
                 x = gx[i];
 
                 // Check to see if the projectile can affect the player.
-                if (x == Game.MapX.IntValue && y == Game.MapY.IntValue && monster is not null)
+                if (x == Game.MapX.Value && y == Game.MapY.Value && monster is not null)
                 {
                     // Check to see if the projectile attack bounces off the player.
                     if (!CheckBounceOffPlayer(monster, dam, rad))

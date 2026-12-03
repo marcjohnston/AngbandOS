@@ -12,7 +12,7 @@ internal class QuakeScript : Script, IActivateItemScript
 
     public UsedResultEnum ExecuteActivateItemScript(Item item) // This is run by an item activation
     {
-        Game.Earthquake(Game.MapY.IntValue, Game.MapX.IntValue, 10);
+        Game.Earthquake(Game.MapY.Value, Game.MapX.Value, 10);
         return UsedResultEnum.True;
     }
 }

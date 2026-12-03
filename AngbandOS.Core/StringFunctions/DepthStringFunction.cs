@@ -10,12 +10,12 @@ namespace AngbandOS.Core.Functions;
 internal class DepthStringFunction : StringFunction
 {
     private DepthStringFunction(Game game) : base(game) { } // This object is a singleton.
-    public override string StringValue
+    public override string GetStringValue
     {
         get
         {
             string depth;
-            if (Game.CurrentDepth == 0)
+            if (Game.CurrentDepth.Value == 0)
             {
                 if (Game.Wilderness[Game.WildernessY][Game.WildernessX].Dungeon != null)
                 {
@@ -31,7 +31,7 @@ internal class DepthStringFunction : StringFunction
             {
                 depth = $"lvl {Game.CurrentDepth}+{Game.DungeonDifficulty}";
                 Game.CurDungeon.KnownOffset = true;
-                if (Game.CurrentDepth == Game.CurDungeon.MaxLevel)
+                if (Game.CurrentDepth.Value == Game.CurDungeon.MaxLevel)
                 {
                     Game.CurDungeon.KnownDepth = true;
                 }

@@ -42,7 +42,15 @@ internal class QuaffScript : UniversalScript
         IdentifiedResultEnum identifiedResult = item.QuaffTuple.Value.QuaffScript.ExecuteEatOrQuaffScript();
 
         // Skeletons are messy drinkers
-        Game.Race.Quaff(item);
+        if (Game.Race.SmashAfterConsumptionChanceAndMessage is not null)
+        {
+            if (Game.DieRoll(Game.Race.SmashAfterConsumptionChanceAndMessage.Value.Chance1In) == 1)
+            {
+                Game.MsgPrint(Game.Race.SmashAfterConsumptionChanceAndMessage.Value.SmashMessage);
+                item.Smash(null, Game.MapY.Value, Game.MapX.Value);
+            }
+        }
+
         Game.SingletonRepository.Get<FlaggedAction>(nameof(NoticeCombineAndReorderGroupSetFlaggedAction)).Set();
 
         // We may now know the potion's type
@@ -50,11 +58,11 @@ internal class QuaffScript : UniversalScript
         if (identifiedResult == IdentifiedResultEnum.True && !item.IsFlavorAware)
         {
             item.IsFlavorAware = true;
-            Game.GainExperience((itemLevel + (Game.ExperienceLevel.IntValue >> 1)) / Game.ExperienceLevel.IntValue);
+            Game.GainExperience((itemLevel + (Game.ExperienceLevel.Value >> 1)) / Game.ExperienceLevel.Value);
         }
 
         // Most potions give us a bit of food too
-        Game.SetFood(Game.Food.IntValue + item.NutritionalValue);
+        Game.SetFood(Game.Food.Value + item.NutritionalValue);
 
         bool channeled = false;
         // If we're a channeler, we might be able to spend mana instead of using it up

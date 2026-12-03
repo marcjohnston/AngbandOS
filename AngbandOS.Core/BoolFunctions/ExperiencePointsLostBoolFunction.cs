@@ -14,10 +14,10 @@ namespace AngbandOS.Core.Functions;
 internal class ExperiencePointsLostBoolFunction : BoolFunction
 {
     private ExperiencePointsLostBoolFunction(Game game) : base(game) { }
-    public override bool BoolValue => Game.ExperiencePoints.IntValue < Game.MaxExperienceGained.IntValue;
-    public override string[]? DependencyNames => new string[]
+    public override bool GetBoolValue => Game.ExperiencePoints.Value < Game.MaxExperienceGained.Value;
+    protected override string[]? DependencyNames => new string[]
     {
-        nameof(ExperiencePointsIntProperty),
-        nameof(HighestExperiencePointsAchievedIntProperty)
+        nameof(ExperiencePointsIntField),
+        nameof(HighestExperiencePointsAchievedIntField)
     };
 }

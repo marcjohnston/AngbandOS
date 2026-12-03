@@ -22,7 +22,7 @@ internal class SkeletonRace : Race
     public override int BaseAge => 100;
     public override int AgeRange => 35;
     public override int InfraVision => 2;
-    public override uint Choice => 0x5F0F;
+    public override string[] RandomSelectionAvailableCharacterClassesBindingKeys => new string[] { nameof(WarriorCharacterClass), nameof(MageCharacterClass), nameof(PriestCharacterClass), nameof(RogueCharacterClass), nameof(MonkCharacterClass), nameof(MindcrafterCharacterClass), nameof(HighMageCharacterClass), nameof(DruidCharacterClass), nameof(CultistCharacterClass), nameof(ChosenOneCharacterClass) };
     public override string Description => "Skeletons are undead creatures. Being without eyes, they\nuse magical sight which can see invisible creatures. Their\nlack of flesh means that they resist poison and shards, and\ntheir life force is hard to drain. They can learn to resist\ncold (at lvl 10), and restore their life force (at lvl 30).";
 
     /// <summary>
@@ -43,31 +43,15 @@ internal class SkeletonRace : Race
     public override bool RestsTillDuskInsteadOfDawn => true;
 
     // Skeletons get no food sustenance
-    public override void Eat(Item item)
+    protected override (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[] SustenanceScriptsBindings => new (string?, string)[]
     {
-        // Check to see if the food item is a waybread, warpstones or a biscuit.
-        if (item.VanishesWhenEatenBySkeletons)
-        {
-            // These magical food types vanish.
-            Game.MsgPrint("The food falls through your jaws and vanishes!");
-        }
-        else
-        {
-            // Spawn a new food item on the floor to make up for the one that will be destroyed
-            Item floorItem = item.TakeFromStack(1);
-            Game.MsgPrint("The food falls through your jaws!");
-            Game.DropNear(floorItem, null, Game.MapY.IntValue, Game.MapX.IntValue);
-        }
-    }
+        (nameof(HardBiscuitFoodItemFactory), nameof(SkeletonNonSustenanceScript)),
+        (nameof(PieceOfElvishWaybreadFoodItemFactory), nameof(SkeletonNonSustenanceScript)),
+        (nameof(PieceOfWarpstoneFoodItemFactory), nameof(SkeletonNonSustenanceScript)),
+        (null, nameof(SkeletonDropsOntoFloorSustenanceScript)),
+    };
 
-    public override void Quaff(Item item)
-    {
-        if (Game.DieRoll(12) == 1)
-        {
-            Game.MsgPrint("Some of the fluid falls through your jaws!");
-            item.Smash(null, Game.MapY.IntValue, Game.MapX.IntValue);
-        }
-    }
+    public override (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage => (12, "Some of the fluid falls through your jaws!");
     public override int? ImmuneToBleedingAtLevel => 1;
     public override string ChanceOfSanityBlastImmunityExpressionText => "X+25";
 

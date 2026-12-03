@@ -38,7 +38,7 @@ internal class SpawnMonsterScript : Script, IScript, ICastSpellScript
         MonsterRace? selectedMonsterRace = Game.SelectFromConsoleTable<MonsterRace>(table, "Spawn Which Monster?");
         if (selectedMonsterRace is not null)
         {
-            (int y, int x) = Game.Scatter(Game.MapY.IntValue, Game.MapX.IntValue, 1);
+            (int y, int x) = Game.Scatter(Game.MapY.Value, Game.MapX.Value, 1);
             Monster? monsterPlaced = Game.PlaceOneMonsterByRace(y, x, selectedMonsterRace, false, false, false);
             if (monsterPlaced is null)
             {

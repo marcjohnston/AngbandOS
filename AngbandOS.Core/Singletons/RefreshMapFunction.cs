@@ -20,7 +20,7 @@ internal class RefreshMapFunction : IChangeTracker, IGetKey, ISaveGameState
     public GameStateBag? SaveGame(SaveGameState saveGameState) => null;
     public virtual string[]? DependencyNames => new string[]
     {
-        nameof(RefreshMapProperty), // Manual map refresh
+        nameof(RefreshMapChangeTracker), // Manual map refresh
         nameof(InvulnerabilityTimer), // Invulnerability // TODO: Not sure why
     };
     /// <summary>

@@ -43,29 +43,29 @@ internal class EditStatsScript : Script, IScript, ICastSpellScript
                 ability.InnateMax = abilityValue.Value;
             }
         }
-        if (Game.RenderPromptAndGetRecordedInteger("Gold: ", Game.Gold.IntValue, out int? goldValue))
+        if (Game.RenderPromptAndGetRecordedInteger("Gold: ", Game.Gold.Value, out int? goldValue))
         {
             if (goldValue < 0)
             {
                 goldValue = 0;
             }
-            Game.Gold.IntValue = goldValue.Value;
+            Game.Gold.SetValue(goldValue.Value);
         }
-        if (Game.RenderPromptAndGetRecordedInteger("Mana: ", Game.Mana.IntValue, out int? manaValue))
+        if (Game.RenderPromptAndGetRecordedInteger("Mana: ", Game.Mana.Value, out int? manaValue))
         {
             if (manaValue < 0)
             {
                 manaValue = 0;
             }
-            Game.Mana.IntValue = manaValue.Value;
+            Game.Mana.SetValue(manaValue.Value);
         }
-        if (Game.RenderPromptAndGetRecordedInteger("Experience: ", Game.MaxExperienceGained.IntValue, out int? experienceValue))
+        if (Game.RenderPromptAndGetRecordedInteger("Experience: ", Game.MaxExperienceGained.Value, out int? experienceValue))
         {
             if (experienceValue < 0)
             {
                 experienceValue = 0;
             }
-            Game.MaxExperienceGained.IntValue = experienceValue.Value;
+            Game.MaxExperienceGained.SetValue(experienceValue.Value);
         }
 
         Game.CheckExperience();

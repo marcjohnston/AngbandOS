@@ -12,7 +12,7 @@ internal class MajorDisplacementTalentScript : UniversalScript
     public override void ExecuteScript()
     {
         Game.RunScript(nameof(TeleportSelf5xTeleportSelfScript));
-        if (Game.ExperienceLevel.IntValue > 29)
+        if (Game.ExperienceLevel.Value > 29)
         {
             Game.RunScript(nameof(TeleportAwayAllAtLos1xProjectileScript));
         }

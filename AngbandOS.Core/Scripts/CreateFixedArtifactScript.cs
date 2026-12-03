@@ -39,7 +39,7 @@ internal class CreateFixedArtifactScript : Script, IScript, ICastSpellScript
             // Apply the fixed artifact.
             if (qPtr.ApplyFixedArtifact(selectedFixedArtifact))
             {
-                Game.DropNear(qPtr, null, Game.MapY.IntValue, Game.MapX.IntValue);
+                Game.DropNear(qPtr, null, Game.MapY.Value, Game.MapX.Value);
                 Game.MsgPrint("Allocated.");
             }
         }

@@ -97,7 +97,7 @@ internal class BleedingTimer : Timer
     public override bool SetTimer(int value)
     {
         int? immuneToBleedingAtLevel = Game.Race.ImmuneToBleedingAtLevel;
-        if (immuneToBleedingAtLevel is not null && Game.ExperienceLevel.IntValue >= immuneToBleedingAtLevel)
+        if (immuneToBleedingAtLevel is not null && Game.ExperienceLevel.Value >= immuneToBleedingAtLevel)
         {
             value = 0;
         }
