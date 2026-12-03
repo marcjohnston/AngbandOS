@@ -73,6 +73,12 @@ export class LoginComponent implements OnInit, OnDestroy {
         this._router.navigate(['/']);
       }
     }, (reason: any) => {
+      if (reason instanceof HttpErrorResponse && reason.status === 503) {
+        this.message = "";
+        this._snackBar.open("The game is currently unavailable. Please try again later.", "", { duration: 5000 });
+        return;
+      }
+
       // Erase the password.  We need to do this before the setting the message because we have a subscription that will erase the message.
       this.formGroup.password.setValue("");
 
@@ -86,9 +92,6 @@ export class LoginComponent implements OnInit, OnDestroy {
             break;
           case 404:
             errorMessage = "Login failed.";
-            break;
-          case 503:
-            errorMessage = "The game is currently unavailable. Please try again later.";
             break;
         }
       }
