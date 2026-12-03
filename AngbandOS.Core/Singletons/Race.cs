@@ -78,7 +78,49 @@ internal abstract class Race : IGetKey, ISaveGameState
         RandomSelectionAvailableCharacterClasses = Game.SingletonRepository.Get<CharacterClass>(RandomSelectionAvailableCharacterClassesBindingKeys);
         DisableRegeneration = Game.SingletonRepository.GetNullable<Conditional>(DisableRegenerationConditionalBindingKey);
         TurnCompletedScript = Game.SingletonRepository.GetNullable<IScript>(TurnCompletedScriptBindingKey);
+        if (SustenanceScriptsBindings is null)
+        {
+            SustenanceScripts = null;
+        }
+        else
+        {
+            List<(ItemFactory?, SustenanceScript)> consumeScriptsList = new();
+            foreach ((string? ItemFactoryBindingKey, string ConsumeScriptBindingKey) in SustenanceScriptsBindings)
+            {
+                ItemFactory? itemFactory = Game.SingletonRepository.GetNullable<ItemFactory>(ItemFactoryBindingKey);
+                SustenanceScript consumeScript = Game.SingletonRepository.Get<SustenanceScript>(ConsumeScriptBindingKey);
+                consumeScriptsList.Add((itemFactory, consumeScript));
+            }
+            SustenanceScripts = consumeScriptsList.ToArray();
+        }
     }
+    public SustenanceScript? GetSustenanceScript(ItemFactory itemFactory)
+    {
+        if (SustenanceScripts is null)
+        {
+            return null;
+        }
+        SustenanceScript[] itemFactorySustenanceScripts = SustenanceScripts.Where(((ItemFactory? ItemFactory, SustenanceScript SustenanceScript) _itemFactoryAndSustenanceScript) => _itemFactoryAndSustenanceScript.ItemFactory == itemFactory).Select(((ItemFactory? ItemFactory, SustenanceScript SustenanceScript) _itemFactoryAndSustenanceScript) => _itemFactoryAndSustenanceScript.SustenanceScript).ToArray();
+        if (itemFactorySustenanceScripts.Length > 1)
+        {
+            throw new Exception($"Too many sustenance scripts were found for the {itemFactory.Key} item factory for the {Key} race.");
+        }
+        if (itemFactorySustenanceScripts.Length == 1)
+        {
+            return itemFactorySustenanceScripts[0];
+        }
+        SustenanceScript[] defaultSustenanceScripts = SustenanceScripts.Where(((ItemFactory? ItemFactory, SustenanceScript SustenanceScript) _itemFactoryAndSustenanceScript) => _itemFactoryAndSustenanceScript.ItemFactory is null).Select(((ItemFactory? ItemFactory, SustenanceScript SustenanceScript) _itemFactoryAndSustenanceScript) => _itemFactoryAndSustenanceScript.SustenanceScript).ToArray();
+        if (defaultSustenanceScripts.Length > 1)
+        {
+            throw new Exception($"Too many default sustenance scripts were found for the {Key} race.");
+        }
+        if (defaultSustenanceScripts.Length == 1)
+        {
+            return defaultSustenanceScripts[0];
+        }
+        return null;
+    }
+
     public void RestoreGame(RestoreGameState restoreGameState) 
     { 
         AttributeSet = restoreGameState.GetByKey(nameof(AttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(Game, _restoreGameState));
@@ -186,11 +228,9 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// </summary>
     /// <param name="game"></param>
     /// <param name="item"></param>
-    public virtual void Eat(Item item)
-    {
-        // Everyone else gets the full value
-        Game.SetFood(Game.Food.Value + item.NutritionalValue);
-    }
+    protected virtual (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[]? SustenanceScriptsBindings => null;
+
+    protected (ItemFactory?, SustenanceScript)[]? SustenanceScripts { get; private set; }
 
     /// <summary>
     /// Allow the race to quaff a potion.  Does nothing by default.  Skeletons are messy drinkers.

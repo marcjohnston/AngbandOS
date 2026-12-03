@@ -43,22 +43,13 @@ internal class SkeletonRace : Race
     public override bool RestsTillDuskInsteadOfDawn => true;
 
     // Skeletons get no food sustenance
-    public override void Eat(Item item)
+    protected override (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[] SustenanceScriptsBindings => new (string?, string)[]
     {
-        // Check to see if the food item is a waybread, warpstones or a biscuit.
-        if (item.VanishesWhenEatenBySkeletons)
-        {
-            // These magical food types vanish.
-            Game.MsgPrint("The food falls through your jaws and vanishes!");
-        }
-        else
-        {
-            // Spawn a new food item on the floor to make up for the one that will be destroyed
-            Item floorItem = item.TakeFromStack(1);
-            Game.MsgPrint("The food falls through your jaws!");
-            Game.DropNear(floorItem, null, Game.MapY.Value, Game.MapX.Value);
-        }
-    }
+        (nameof(HardBiscuitFoodItemFactory), nameof(SkeletonNonSustenanceScript)),
+        (nameof(PieceOfElvishWaybreadFoodItemFactory), nameof(SkeletonNonSustenanceScript)),
+        (nameof(PieceOfWarpstoneFoodItemFactory), nameof(SkeletonNonSustenanceScript)),
+        (null, nameof(SkeletonDropsOntoFloorSustenanceScript)),
+    };
 
     public override void Quaff(Item item)
     {

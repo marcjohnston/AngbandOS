@@ -42,12 +42,10 @@ internal class ZombieRace : Race
         return null;
     }
     public override bool RestsTillDuskInsteadOfDawn => true;
-    public override void Eat(Item item)
+    protected override (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[] SustenanceScriptsBindings => new (string?, string)[]
     {
-        // This race only gets 1/20th of the food value
-        Game.MsgPrint("The food of mortals is poor sustenance for you.");
-        Game.SetFood(Game.Food.Value + (item.NutritionalValue / 20));
-    }
+        (null, nameof(ZombieSustenanceScript)),
+    };
     public override int? ImmuneToBleedingAtLevel => 12;
 
     public override string ChanceOfSanityBlastImmunityExpressionText => "X+25";

@@ -53,7 +53,15 @@ internal class EatScript : UniversalScript
         }
 
         // Now races process the sustenance.
-        Game.Race.Eat(item);
+        SustenanceScript? sustenanceScript = Game.Race.GetSustenanceScript(item.GetFactory);
+        if (sustenanceScript is null)
+        {
+            Game.SetFood(Game.Food.Value + item.NutritionalValue);
+        }
+        else
+        {
+            sustenanceScript.ExecuteScriptItem(item);
+        }
 
         // Dwarf bread isn't actually eaten so return early
         if (item.IsConsumedWhenEaten)

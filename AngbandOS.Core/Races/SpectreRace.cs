@@ -43,12 +43,10 @@ internal class SpectreRace : Race
         return null;
     }
     public override bool RestsTillDuskInsteadOfDawn => true;
-    public override void Eat(Item item)
+    protected override (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[] SustenanceScriptsBindings => new (string?, string)[]
     {
-        // This race only gets 1/20th of the food value
-        Game.MsgPrint("The food of mortals is poor sustenance for you.");
-        Game.SetFood(Game.Food.Value + (item.NutritionalValue / 20));
-    }
+        (null, nameof(SpectreSustenanceScript)),
+    };
     public override int? ImmuneToBleedingAtLevel => 1;
 
     public override bool NegatesNetherResistance => true;

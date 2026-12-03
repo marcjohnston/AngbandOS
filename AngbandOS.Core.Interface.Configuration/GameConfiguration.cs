@@ -198,6 +198,7 @@ public class GameConfiguration
         gameConfiguration.ChestTraps = LoadFromAssembly<ChestTrapGameConfiguration>(assembly);
         gameConfiguration.OutfitManifests = LoadFromAssembly<OutfitManifestGameConfiguration>(assembly);
         gameConfiguration.AttributeFilters = LoadFromAssembly<AttributeFilterGameConfiguration>(assembly);
+        gameConfiguration.SustenanceScripts = LoadFromAssembly<SustenanceScriptGameConfiguration>(assembly);
 
         gameConfiguration.ProjectileMonsterSpells = LoadFromAssembly<ProjectileMonsterSpellGameConfiguration>(assembly);
         gameConfiguration.CauseWoundsMonsterSpells = LoadFromAssembly<CauseWoundsMonsterSpellGameConfiguration>(assembly);
@@ -829,6 +830,12 @@ public class GameConfiguration
         EntityNounTitle = "Mapped Item Enhancement")]
     public virtual MappedItemEnhancementGameConfiguration[]? MappedItemEnhancements { get; set; } = null;
 
+    [ConfigurationCollection(
+        "ConsumeScripts",
+        Title = "Consume Scripts",
+        Summary = "Configurations that control food consumption behavior.",
+        EntityNounTitle = "Consume Script")]
+    public virtual SustenanceScriptGameConfiguration[]? SustenanceScripts { get; set; } = null;
     [ConfigurationCollection(
         "ChestTraps",
         Title = "Chest Traps",

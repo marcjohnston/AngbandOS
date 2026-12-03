@@ -1,6 +1,4 @@
-﻿using System.Collections;
-
-namespace AngbandOS.Core.Interface.Configuration.Annotations;
+﻿namespace AngbandOS.Core.Interface.Configuration.Annotations;
 
 /// <summary>
 /// Identifies a configuration class as an entity that can be

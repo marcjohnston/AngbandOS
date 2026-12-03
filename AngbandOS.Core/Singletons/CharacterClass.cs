@@ -577,7 +577,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     public virtual bool DetailedSenseInventory => false;
 
     protected virtual string[] AvailablePrimaryRealmBindingKeys => new string[] { };
-    protected virtual string[] AvailableSecondaryRealmBindingKeys => new string[] {};
+    protected virtual string[] AvailableSecondaryRealmBindingKeys => new string[] { };
     /// <summary>
     /// Represents realms that are available to the character class.  Returns an empty array, if the character class cannot cast spells.
     /// </summary>

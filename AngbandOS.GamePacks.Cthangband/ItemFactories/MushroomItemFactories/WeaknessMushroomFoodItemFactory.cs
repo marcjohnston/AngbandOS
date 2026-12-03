@@ -41,8 +41,6 @@ public class WeaknessMushroomFoodItemFactory : ItemFactoryGameConfiguration
     public override int PackSort => 9;
     public override int BaseValue => 5;
 
-    public override bool VanishesWhenEatenBySkeletons => false;
-
     /// <summary>
     /// Returns true, if the food item is completely consumed when eaten.  Consumed food items are removed once eaten.  Returns true, by default because 
     /// all food items are consumed except for dwarf bread.  Dwarf bread returns false.

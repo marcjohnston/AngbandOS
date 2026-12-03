@@ -46,16 +46,10 @@ internal class VampireRace : Race
 
     public override bool IsDamagedByDarkness => false;
 
-    public override void Eat(Item item)
+    protected override (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[] SustenanceScriptsBindings => new (string?, string)[]
     {
-        // Vampires only get 1/10th of the food value
-        Game.SetFood(Game.Food.Value + (item.NutritionalValue / 10));
-        Game.MsgPrint("Mere victuals hold scant sustenance for a being such as yourself.");
-        if (Game.Food.Value < Constants.PyFoodAlert)
-        {
-            Game.MsgPrint("Your hunger can only be satisfied with fresh blood!");
-        }
-    }
+        (null, nameof(VampireSustenanceScript)),
+    };
     public override bool OutfitsWithScrollsOfLight => true;
     public override string ChanceOfSanityBlastImmunityExpressionText => "X+25";
 

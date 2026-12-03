@@ -761,11 +761,6 @@ public class ItemFactoryGameConfiguration : NonCompositeSingletonGameConfigurati
         Description = "The binding key of the script run when an item from this factory is eaten, or null when items cannot be eaten.")]
     public virtual string? EatScriptBindingKey { get; set; } = null;
 
-    [ConfigurationProperty("bool",
-        Title = "Vanishes When Eaten by Skeletons",
-        Description = "Determines whether the item vanishes when eaten by skeletons.")]
-    public virtual bool VanishesWhenEatenBySkeletons { get; set; } = false;
-
     /// <summary>
     /// Returns true, if the food item is completely consumed when eaten.  Consumed food items are removed once eaten.  Returns true, by default because 
     /// all food items are consumed except for dwarf bread.  Dwarf bread returns false.

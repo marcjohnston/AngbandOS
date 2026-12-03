@@ -223,7 +223,6 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
     public int EnchantmentMaximumCount => _factory.EnchantmentMaximumCount;
     public bool IsSmall => _factory.IsSmall;
     public bool AskDestroyAll => _factory.AskDestroyAll;
-    public bool VanishesWhenEatenBySkeletons => _factory.VanishesWhenEatenBySkeletons;
     public bool CanSpikeDoorClosed => _factory.CanSpikeDoorClosed;
     public ItemFactory[]? AmmunitionItemFactories => _factory.AmmunitionItemFactories;
     public bool ProvidesSunlight => _factory.ProvidesSunlight;

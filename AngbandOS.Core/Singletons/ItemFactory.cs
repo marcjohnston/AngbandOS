@@ -124,7 +124,6 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
         CanApplyArtifactBiasResistance = gameConfiguration.CanApplyArtifactBiasResistance;
         CanBeEatenByMonsters = gameConfiguration.CanBeEatenByMonsters;
         EatScriptBindingKey = gameConfiguration.EatScriptBindingKey;
-        VanishesWhenEatenBySkeletons = gameConfiguration.VanishesWhenEatenBySkeletons;
         IsConsumedWhenEaten = gameConfiguration.IsConsumedWhenEaten;
         ReadBindingTuple = gameConfiguration.ReadBindingTuple;
         DisableStomp = gameConfiguration.DisableStomp;
@@ -312,7 +311,6 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
             CanApplyArtifactBiasResistance = CanApplyArtifactBiasResistance,
             CanBeEatenByMonsters = CanBeEatenByMonsters,
             EatScriptBindingKey = EatScriptBindingKey,
-            VanishesWhenEatenBySkeletons = VanishesWhenEatenBySkeletons,
             IsConsumedWhenEaten = IsConsumedWhenEaten,
             ReadBindingTuple = ReadBindingTuple,
             EnhancementFixedArtifactFactoriesBindingKeys = EnhancementFixedArtifactFactoriesBindingKeys,
@@ -2089,8 +2087,6 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
     /// is used to bind the <see cref="EatScript"/> property during the bind phase.
     /// </summary>
     public string? EatScriptBindingKey { get; } = null;
-
-    public bool VanishesWhenEatenBySkeletons { get; } = false;
 
     /// <summary>
     /// Returns true, if the food item is completely consumed when eaten.  Consumed food items are removed once eaten.  Returns true, by default because 

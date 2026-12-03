@@ -436,6 +436,7 @@ internal sealed class SingletonRepository : ISaveGameState
         LoadFromConfiguration<SummonMonsterSpell, SummonMonsterSpellGameConfiguration>(gameConfiguration.SummonMonsterSpells, restoreGameState);
         LoadFromConfiguration<SummonScript, SummonScriptGameConfiguration>(gameConfiguration.SummonScripts, restoreGameState);
         LoadFromConfiguration<SummonWeightedRandom, SummonWeightedRandomGameConfiguration>(gameConfiguration.SummonWeightedRandoms, restoreGameState);
+        LoadFromConfiguration<SustenanceScript, SustenanceScriptGameConfiguration>(gameConfiguration.SustenanceScripts, restoreGameState);
         LoadFromConfiguration<SyllableSet, SyllableSetGameConfiguration>(gameConfiguration.SyllableSets, restoreGameState);
         LoadFromConfiguration<Symbol, SymbolGameConfiguration>(gameConfiguration.Symbols, restoreGameState);
         LoadFromConfiguration<LabelWidget, LabelWidgetGameConfiguration>(gameConfiguration.LabelWidgets, restoreGameState);
@@ -738,7 +739,7 @@ internal sealed class SingletonRepository : ISaveGameState
                     }
                     catch (Exception ex)
                     {
-                        throw new Exception($"An error occurred instantiating the {type.Name} singleton '{ex.Message}'.  Check to ensure the constructor is private(Game game).");
+                        throw new Exception($"An error occurred instantiating the {type.Name} .Core internal singleton '{ex.Message}'.  Check to ensure the constructor is private(Game game).");
                     }
                 }
             }
