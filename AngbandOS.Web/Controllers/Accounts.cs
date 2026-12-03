@@ -123,7 +123,9 @@ namespace AngbandOS.Web.Controllers
             }
             catch
             {
-                return StatusCode(StatusCodes.Status503ServiceUnavailable);
+                return StatusCode(
+                    StatusCodes.Status503ServiceUnavailable,
+                     new[] { "The game is currently unavailable. Please try again later." });
             }
         }
 

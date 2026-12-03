@@ -102,10 +102,14 @@ export class AuthenticationService {
           reject();
         }
       }, (reason: any) => {
-        this.currentUser.next(null);
-        reject(reason)
+        if (this.currentUser.value !== null) {
+          this.currentUser.next(null);
+        }
+        reject(reason);
       }).catch(() => {
-        this.currentUser.next(null);
+        if (this.currentUser.value !== null) {
+          this.currentUser.next(null);
+        }
         reject();
       });
     })
