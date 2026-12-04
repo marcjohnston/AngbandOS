@@ -32,13 +32,10 @@ internal class SelfKnowledgeScript : Script, IScript, ICastSpellScript, IEatOrQu
                 inventoryCharacteristics.MergeAttributeSet(oPtr.EffectiveAttributeSet.ToReadOnly());
             }
         }
-        string[]? selfKnowledgeInfo = Game.Race.SelfKnowledge(Game.ExperienceLevel.Value);
+        string? selfKnowledgeInfo = Game.Race.SelfKnowledge(Game.ExperienceLevel.Value);
         if (selfKnowledgeInfo != null)
         {
-            foreach (string infoLine in selfKnowledgeInfo)
-            {
-                info[infoCount++] = infoLine;
-            }
+            info[infoCount++] = selfKnowledgeInfo;
         }
         string[] mutations = Game.GetMutationList();
         if (mutations.Length > 0)

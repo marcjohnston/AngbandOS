@@ -32,11 +32,11 @@ internal class KoboldRace : Race
     public override string RacialPowersDescription(int lvl) => lvl < 12 ? "poison dart        (racial, unusable until level 12)" : "poison dart        (racial, cost 8, dam lvl, DEX based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HobbitSyllableSet);
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 11)
         {
-            return new string[] { $"You can throw a dart of poison, dam. {level} (cost 8)." };
+            return $"You can throw a dart of poison, dam. {level} (cost 8).";
         }
         return null;
     }

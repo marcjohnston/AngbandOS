@@ -33,11 +33,11 @@ internal class HobbitRace : Race
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HobbitSyllableSet);
 
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 14)
         {
-            return new string[] { "You can produce food (cost 10)." };
+            return "You can produce food (cost 10).";
         }
         return null;
     }

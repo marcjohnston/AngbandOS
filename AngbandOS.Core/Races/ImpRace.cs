@@ -34,20 +34,17 @@ internal class ImpRace : Race
     public override string RacialPowersDescription(int lvl) => lvl < 9 ? "fire bolt/ball     (racial, unusable until level 9/30)" : "fire bolt/ball(30) (racial, cost 15, dam lvl, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(AngelicSyllableSet);
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
-        List<string> values = new List<string>();
         if (level > 29)
         {
-            values.Add($"You can cast a Fire Ball, dam. {level} (cost 15).");
+            return $"You can cast a Fire Ball, dam. {level} (cost 15).";
         }
         else if (level > 8)
         {
-            values.Add($"You can cast a Fire Bolt, dam. {level} (cost 15).");
+            return $"You can cast a Fire Bolt, dam. {level} (cost 15).";
         }
-        if (values.Count == 0)
-            return null;
-        return values.ToArray();
+        return null;
     }
     public override string ChanceOfSanityBlastImmunityExpressionText => "100";
 }

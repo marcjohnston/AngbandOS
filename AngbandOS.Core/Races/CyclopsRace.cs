@@ -32,11 +32,11 @@ internal class CyclopsRace : Race
     public override string RacialPowersDescription(int lvl) => lvl < 20 ? "throw boulder      (racial, unusable until level 20)" : "throw boulder      (racial, cost 15, dam 3*lvl, STR based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(DwarvenSyllableSet);
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 19)
         {
-            return new string[] { $"You can throw a boulder, dam. {3 * level} (cost 15)." };
+            return $"You can throw a boulder, dam. {3 * level} (cost 15).";
         }
         return null;
     }

@@ -37,8 +37,8 @@ internal class DraconianRace : Race
     public override string RacialPowersDescription(int lvl) => "breath weapon      (racial, cost lvl, dam 2*lvl, CON based)";
     protected override string? RacialPowerScriptBindingKey => nameof(DraconianRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(GnomishSyllableSet);
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
-        return new string[] { $"You can breathe, dam. {2 * level} (cost {level})." };
+        return $"You can breathe, dam. {2 * level} (cost {level}).";
     }
 }

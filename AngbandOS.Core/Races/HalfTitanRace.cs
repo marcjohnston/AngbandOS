@@ -33,11 +33,11 @@ internal class HalfTitanRace : Race
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HumanSyllableSet);
 
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 34)
         {
-            return new string[] { "You can probe monsters (cost 20)." };
+            return "You can probe monsters (cost 20).";
         }
         return null;
     }

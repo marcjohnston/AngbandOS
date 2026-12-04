@@ -33,11 +33,11 @@ internal class HalfOrcRace : Race
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(OrcishSyllableSet);
 
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 2)
         {
-            return new string[] { "You can remove fear (cost 5)." };
+            return "You can remove fear (cost 5).";
         }
         return null;
     }

@@ -33,11 +33,11 @@ internal class GnomeRace : Race
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(GnomishSyllableSet);
 
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 4)
         {
-            return new string[] { $"You can teleport, range {1 + level} (cost {5 + (level / 5)})." };
+            return $"You can teleport, range {1 + level} (cost {5 + (level / 5)}).";
         }
         return null;
     }

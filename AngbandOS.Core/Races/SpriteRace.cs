@@ -33,11 +33,11 @@ internal class SpriteRace : Race
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(ElvishSyllableSet);
 
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 11)
         {
-            return new string[] { "You can throw magic dust which induces sleep (cost 12)." };
+            return "You can throw magic dust which induces sleep (cost 12).";
         }
         return null;
     }

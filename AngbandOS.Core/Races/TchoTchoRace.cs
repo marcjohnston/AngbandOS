@@ -32,11 +32,11 @@ internal class TchoTchoRace : Race
     public override string RacialPowersDescription(int lvl) => lvl < 8 ? "berserk            (racial, unusable until level 8)" : "berserk            (racial, cost 10, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(CthuloidSyllableSet);
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 7)
         {
-            return new string[] { "You can enter berserk fury (cost 10)." };
+            return "You can enter berserk fury (cost 10).";
         }
         return null;
     }

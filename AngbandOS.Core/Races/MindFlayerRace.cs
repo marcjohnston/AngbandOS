@@ -34,11 +34,11 @@ internal class MindFlayerRace : Race
     public override string RacialPowersDescription(int lvl) => lvl < 15 ? "mind blast         (racial, unusable until level 15)" : "mind blast         (racial, cost 12, dam lvl, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(CthuloidSyllableSet);
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 14)
         {
-            return new string[] { $"You can mind blast your enemies, dam {level} (cost 12)." };
+            return $"You can mind blast your enemies, dam {level} (cost 12).";
         }
         return null;
     }

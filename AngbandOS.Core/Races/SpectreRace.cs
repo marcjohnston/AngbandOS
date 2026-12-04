@@ -34,11 +34,11 @@ internal class SpectreRace : Race
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HumanSyllableSet);
 
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 3)
         {
-            return new string[] { "You can wail to terrify your enemies (cost 3)." };
+            return "You can wail to terrify your enemies (cost 3).";
         }
         return null;
     }

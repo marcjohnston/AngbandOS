@@ -33,11 +33,11 @@ internal class ZombieRace : Race
     public override string RacialPowersDescription(int lvl) => lvl < 30 ? "restore life       (racial, unusable until level 30)" : "restore life       (racial, cost 30, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HumanSyllableSet);
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 29)
         {
-            return new string[] { "You can restore lost life forces (cost 30)." };
+            return "You can restore lost life forces (cost 30).";
         }
         return null;
     }

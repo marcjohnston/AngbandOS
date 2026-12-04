@@ -34,11 +34,11 @@ internal class GolemRace : Race
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(DwarvenSyllableSet);
 
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 19)
         {
-            return new string[] { "You can turn your skin to stone, dur d20+30 (cost 15)." };
+            return "You can turn your skin to stone, dur d20+30 (cost 15).";
         }
         return null;
     }

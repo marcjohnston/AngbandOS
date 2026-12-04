@@ -185,11 +185,11 @@ internal abstract class Race : IGetKey, ISaveGameState
     public string CreateRandomName() => GenerateNameSyllableSet.GenerateName();
 
     /// <summary>
-    /// Returns one or two lines of self knowledge or null, if the race has no additional self knowledge.  Return null, by default.
+    /// Returns a description of the racial power/self knowledge or null, if the race has no additional self knowledge.  Return null, by default.
     /// </summary>
     /// <param name="level"></param>
     /// <returns></returns>
-    public virtual string[]? SelfKnowledge(int level) => null;
+    public virtual string? SelfKnowledge(int level) => null;
 
     /// <summary>
     /// Returns true, if the race rests until dusk instead of dawn.  Vampires, zombies, spectres and skeletons return true.  Returns false, by default.

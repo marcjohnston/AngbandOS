@@ -31,11 +31,11 @@ internal class DwarfRace : Race
     public override string RacialPowersDescription(int lvl) => lvl < 5 ? "detect doors+traps (racial, unusable until level 5)" : "detect doors+traps (racial, cost 5, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(DwarvenSyllableSet);
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 4)
         {
-            return new string[] { "You can find traps, doors and stairs (cost 5)." };
+            return "You can find traps, doors and stairs (cost 5).";
         }
         return null;
     }

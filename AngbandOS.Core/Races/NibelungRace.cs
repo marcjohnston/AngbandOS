@@ -33,11 +33,11 @@ internal class NibelungRace : Race
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(DwarvenSyllableSet);
 
-    public override string[]? SelfKnowledge(int level)
+    public override string? SelfKnowledge(int level)
     {
         if (level > 4)
         {
-            return new string[] { "You can find traps, doors and stairs (cost 5)." };
+            return "You can find traps, doors and stairs (cost 5).";
         }
         return null;
     }
