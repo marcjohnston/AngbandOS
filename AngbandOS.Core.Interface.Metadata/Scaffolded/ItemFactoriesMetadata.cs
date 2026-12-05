@@ -920,13 +920,6 @@ public static class ItemFactoriesMetadata
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "VanishesWhenEatenBySkeletons",
-                    Type = "boolean",
-                    Title = "Vanishes When Eaten by Skeletons",
-                    Description = "Determines whether the item vanishes when eaten by skeletons.",
-                },
-                new PropertyMetadata()
-                {
                     PropertyName = "IsConsumedWhenEaten",
                     Type = "boolean",
                     Title = "Is Consumed When Eaten",

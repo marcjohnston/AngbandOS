@@ -637,7 +637,7 @@ public static class GameConfigurationMetadata
                     Title = "Item Factories",
                     Description = "Collection of item factory configurations.",
                     EntityKeyPropertyName = "GetKey",
-                    EntityNamePropertyName = "GetKey",
+                    EntityNamePropertyName = "Name",
                     EntityNounTitle = "Item Factory",
                     ForeignCollectionName = "ItemFactories",
                     AssociatedProperties = ItemFactoriesMetadata.Metadata,
@@ -1145,6 +1145,18 @@ public static class GameConfigurationMetadata
                     EntityNounTitle = "Mapped Item Enhancement",
                     ForeignCollectionName = "MappedItemEnhancements",
                     AssociatedProperties = MappedItemEnhancementsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "SustenanceScripts",
+                    Type = "collection",
+                    Title = "Consume Scripts",
+                    Description = "Configurations that control food consumption behavior.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Consume Script",
+                    ForeignCollectionName = "ConsumeScripts",
+                    AssociatedProperties = SustenanceScriptsMetadata.Metadata,
                 },
                 new PropertyMetadata()
                 {
