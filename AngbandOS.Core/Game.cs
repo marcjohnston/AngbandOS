@@ -1052,7 +1052,7 @@ internal class Game : ISaveGameState
     }
     #endregion
 
-    #region Game Configuration and the Singleton Repository
+    #region Singleton Repository 
     public SingletonRepository SingletonRepository { get; }
     #endregion
 
