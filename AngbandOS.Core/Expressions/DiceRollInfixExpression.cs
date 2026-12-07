@@ -32,6 +32,16 @@ internal class DiceRollInfixExpression : InfixExpression
         Expression diceExpression = Dice.Compute(providers);
         Expression sidesExpression = Sides.Compute(providers);
 
+        // Provide automatic decimal to integer conversions.
+        if (diceExpression is DecimalExpression)
+        {
+            diceExpression = new IntegerExpression((int)((DecimalExpression)diceExpression).Value);
+        }
+        if (sidesExpression is DecimalExpression)
+        {
+            sidesExpression = new IntegerExpression((int)((DecimalExpression)sidesExpression).Value);
+        }
+
         // Validate that both expressions compute to IntegerExpressions, since the number of dice and the number of sides must be integers.  If either expression does not compute to an IntegerExpression, throw an exception with a descriptive error message indicating which expression is invalid and what type it computed to.
         if (diceExpression is not IntegerExpression diceIntegerExpression)
         {
@@ -81,8 +91,38 @@ internal class DiceRollInfixExpression : InfixExpression
     /// <returns></returns>
     public override Expression Minimize(Dictionary<string, object> providers, MinimizeOptions? options = null)
     {
-        Expression minimizedDice = Dice.Minimize(providers, options);
-        Expression minimizedSides = Sides.Minimize(providers, options);
+        MinimizeOptions minimizeOptions = options ?? new MinimizeOptions();
+        minimizeOptions = minimizeOptions.Clone();
+        minimizeOptions.DivideOnlyIfIntegerResult = false;
+
+        Expression minimizedDice = Dice.Minimize(providers, minimizeOptions);
+        Expression minimizedSides = Sides.Minimize(providers, minimizeOptions);
+
+        // Provide automatic decimal to integer conversions.
+        if (minimizedDice is DecimalExpression)
+        {
+            minimizedDice = new IntegerExpression((int)((DecimalExpression)minimizedDice).Value);
+        }
+        if (minimizedSides is DecimalExpression)
+        {
+            minimizedSides = new IntegerExpression((int)((DecimalExpression)minimizedSides).Value);
+        }
+
+        if (minimizedDice is IntegerExpression diceIntegerExpression && diceIntegerExpression.Value == 0)
+        {
+            return new IntegerExpression(0);
+        }
+        if (minimizedSides is IntegerExpression sidesIntegerExpression)
+        {
+            if (sidesIntegerExpression.Value == 0)
+            {
+                return new IntegerExpression(0);
+            }
+            else if (sidesIntegerExpression.Value == 1)
+            {
+                return minimizedDice;
+            }
+        }
 
         // There is no minimized form of a dice roll.
         return new DiceRollInfixExpression(minimizedDice, minimizedSides);
