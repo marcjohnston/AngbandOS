@@ -388,7 +388,7 @@ internal class Game : ISaveGameState
     public readonly int MainSequenceGameStartSeed;
     #endregion
 
-    #region New and Existing Game Construction    
+    #region New Game Construction and Existing Game Deserialization
     /// <summary>
     /// Restore an existing game.
     /// </summary>
