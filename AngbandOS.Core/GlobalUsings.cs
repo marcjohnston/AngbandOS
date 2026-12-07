@@ -34,7 +34,6 @@ global using AngbandOS.Core.PlayerEffects;
 global using AngbandOS.Core.Properties;
 global using AngbandOS.Core.Justifications;
 global using AngbandOS.Core.PhysicalAttributeSets;
-global using AngbandOS.Core.Races;
 global using AngbandOS.Core.RaceGenders;
 global using AngbandOS.Core.RoomLayouts;
 global using AngbandOS.Core.Scripts;

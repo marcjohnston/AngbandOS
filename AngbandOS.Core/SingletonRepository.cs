@@ -340,7 +340,6 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<NullableMonsterField>();
         RegisterIndex<PlayerEffectUniversalScript>();
         RegisterIndex<ProbabilityExpression>();
-        RegisterIndex<Race>();
         RegisterIndex<Reward>();
         RegisterIndex<RoomLayout>();
         RegisterIndex<SpellResistantDetection>();
@@ -417,6 +416,7 @@ internal sealed class SingletonRepository : ISaveGameState
         LoadFromConfiguration<ProjectileMonsterSpell, ProjectileMonsterSpellGameConfiguration>(gameConfiguration.ProjectileMonsterSpells, restoreGameState);
         LoadFromConfiguration<ProjectileScript, ProjectileScriptGameConfiguration>(gameConfiguration.ProjectileScripts, restoreGameState);
         LoadFromConfiguration<ProjectileScriptWeightedRandom, ProjectileScriptWeightedRandomGameConfiguration>(gameConfiguration.ProjectileWeightedRandomScripts, restoreGameState);
+        LoadFromConfiguration<Race, RaceGameConfiguration>(gameConfiguration.Races, restoreGameState);
         LoadFromConfiguration<RaceGender, RaceGenderGameConfiguration>(gameConfiguration.RaceGenders, restoreGameState); // Composite singleton
         LoadFromConfiguration<RacePower, RacePowerGameConfiguration>(gameConfiguration.RacialPowers, restoreGameState); // Composite singleton
         LoadFromConfiguration<RacialPowerTest, RacialPowerTestGameConfiguration>(gameConfiguration.RacialPowerTests, restoreGameState);
@@ -785,7 +785,7 @@ internal sealed class SingletonRepository : ISaveGameState
                 });
             if (constructor is null)
             {
-                throw new Exception($"Cannot find constructor for {typeof(T).Name}.  Expecting ctor(Game, {typeof(TConfiguration).Name})");
+                throw new Exception($"Cannot find constructor for configuration singleton {typeof(T).Name}.  Configuration signletons expecting a public {typeof(T).Name}(Game, {typeof(TConfiguration).Name}) constructor.  Ensure the class is not abstract and that the constructor is public.");
             }
 
 

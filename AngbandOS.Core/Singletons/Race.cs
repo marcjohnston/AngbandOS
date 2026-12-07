@@ -6,12 +6,44 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core;
 
-internal abstract class Race : IGetKey, ISaveGameState
+internal class Race : IGetKey, ISaveGameState, IToJson
 {
     protected Game Game { get; }
-    protected Race(Game game)
+    public Race(Game game, RaceGameConfiguration gameConfiguration)
     {
         Game = game;
+        Key = gameConfiguration.GetKey;
+        RacialPowerDescriptionBindings = gameConfiguration.RacialPowerDescriptionBindings;
+        ExperienceLevelAndEnhancementBindingTuples = gameConfiguration.ExperienceLevelAndEnhancementBindingTuples;
+        AgeRange = gameConfiguration.AgeRange;
+        BaseAge = gameConfiguration.BaseAge;
+        MeleeToHit = gameConfiguration.MeleeToHit;
+        RangedToHit = gameConfiguration.RangedToHit;
+        BasePerception = gameConfiguration.BasePerception;
+        RandomSelectionAvailableCharacterClassesBindingKeys = gameConfiguration.RandomSelectionAvailableCharacterClassesBindingKeys;
+        ExperienceFactor = gameConfiguration.ExperienceFactor;
+        HitDieBonus = gameConfiguration.HitDieBonus;
+        InfraVision = gameConfiguration.InfraVision;
+        Title = gameConfiguration.Title;
+        Description = gameConfiguration.Description;
+        Chart = gameConfiguration.Chart;
+        GenerateNameSyllableSetBindingKey = gameConfiguration.GenerateNameSyllableSetBindingKey;
+        RestsTillDuskInsteadOfDawn = gameConfiguration.RestsTillDuskInsteadOfDawn;
+        IsBurnedBySunlight = gameConfiguration.IsBurnedBySunlight;
+        TurnCompletedScriptBindingKey = gameConfiguration.TurnCompletedScriptBindingKey;
+        DisableRegenerationConditionalBindingKey = gameConfiguration.DisableRegenerationConditionalBindingKey;
+        IsDamagedByDarkness = gameConfiguration.IsDamagedByDarkness;
+        SustenanceScriptsBindings = gameConfiguration.SustenanceScriptsBindings;
+        SmashAfterConsumptionChanceAndMessage = gameConfiguration.SmashAfterConsumptionChanceAndMessage;
+        ImmuneToBleedingAtLevel = gameConfiguration.ImmuneToBleedingAtLevel;
+        NegatesNetherResistance = gameConfiguration.NegatesNetherResistance;
+        ProjectingNetherRestoresHealth = gameConfiguration.ProjectingNetherRestoresHealth;
+        IsEthereal = gameConfiguration.IsEthereal;
+        RacialPowerScriptBindingKey = gameConfiguration.RacialPowerScriptBindingKey;
+        OutfitsWithScrollsOfLight = gameConfiguration.OutfitsWithScrollsOfLight;
+        AutomaticallyGainsFirstLevelMutationAtBirth = gameConfiguration.AutomaticallyGainsFirstLevelMutationAtBirth;
+        ChanceOfSanityBlastImmunityExpressionText = gameConfiguration.ChanceOfSanityBlastImmunityExpressionText;
+        CanBeStunned = gameConfiguration.CanBeStunned;
     }
 
     /// <summary>
@@ -66,7 +98,7 @@ internal abstract class Race : IGetKey, ISaveGameState
         )));
     }
 
-    public string Key => GetType().Name;
+    public string Key { get; set; } 
 
     public string GetKey => Key;
     public void Bind()
@@ -154,7 +186,7 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// </summary>
     public ReadOnlyAttributeSet AttributeSet { get; private set; }
 
-    protected virtual (int, string)[]? ExperienceLevelAndEnhancementBindingTuples => null;
+    protected virtual (int, string)[]? ExperienceLevelAndEnhancementBindingTuples { get; set; } = null;
     public (int, ItemEnhancement)[]? ExperienceLevelAndEnhancementTuples { get; private set; }
 
     /// <summary>
@@ -165,29 +197,29 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// </remarks>
     public (int, ReadOnlyAttributeSet)[]? MinimumExperienceLevelAndEnhancementAttributeSets { get; private set; } = null;
 
-    public abstract int AgeRange { get; }
-    public abstract int BaseAge { get; }
-    public abstract int MeleeToHit { get; } // THIS HAS BEEN COPIED TO ENHANCEMENT
-    public abstract int RangedToHit { get; }
-    public abstract int BasePerception { get; }
-    public abstract string[] RandomSelectionAvailableCharacterClassesBindingKeys { get; } // Character classes permitted for this race.
+    public virtual int AgeRange { get; set; }
+    public virtual int BaseAge { get; set; }
+    public virtual int MeleeToHit { get; set; } // THIS HAS BEEN COPIED TO ENHANCEMENT
+    public virtual int RangedToHit { get; set; }
+    public virtual int BasePerception { get; set; }
+    public virtual string[] RandomSelectionAvailableCharacterClassesBindingKeys { get; } // Character classes permitted for this race.
     public CharacterClass[] RandomSelectionAvailableCharacterClasses { get; private set; }
     
-    public abstract int ExperienceFactor { get; }
-    public abstract int HitDieBonus { get; }
-    public abstract int InfraVision { get; } // THIS HAS BEEN COPIED TO ENHANCEMENT
-    public abstract string Title { get; }
+    public virtual int ExperienceFactor { get; set; }
+    public virtual int HitDieBonus { get; set; }
+    public virtual int InfraVision { get; set; } // THIS HAS BEEN COPIED TO ENHANCEMENT
+    public virtual string Title { get; set; }
 
     /// <summary>
     /// Returns the description for the race.  The description is multi-line and has word-breaking macros \n built-in.  The description supports up to 6 lines.
     /// </summary>
-    public abstract string Description { get; }
+    public virtual string Description { get; set; }
 
     /// <summary>
     /// Returns the PlayerHistory (Game._backgroundTable) group used to produce the backstory fragments that are joined together on character generation.  Returns
     /// default argument values for races that do not have mutant powers.
     /// </summary>
-    public abstract int Chart { get; }
+    public virtual int Chart { get; set; }
 
     /// <summary>
     /// Returns a description of the racial powers, if the race has racial powers (HasRacialPowers == true).  Returns (none), by default.
@@ -237,7 +269,7 @@ internal abstract class Race : IGetKey, ISaveGameState
         }
         return description; // Description will never be null.
     }
-    protected abstract string GenerateNameSyllableSetBindingKey { get; }
+    protected virtual string GenerateNameSyllableSetBindingKey { get; set; }
     public SyllableSet GenerateNameSyllableSet { get; private set; }
 
     /// <summary>
@@ -279,25 +311,69 @@ internal abstract class Race : IGetKey, ISaveGameState
     }
 
     /// <summary>
+    /// Returns the entity serialized into a Json string.
+    /// </summary>
+    /// <returns></returns>
+    public string ToJson()
+    {
+        RaceGameConfiguration definition = new RaceGameConfiguration()
+        {
+            Key = Key,
+            RacialPowerDescriptionBindings = RacialPowerDescriptionBindings,
+            ExperienceLevelAndEnhancementBindingTuples = ExperienceLevelAndEnhancementBindingTuples,
+            AgeRange = AgeRange,
+            BaseAge = BaseAge,
+            MeleeToHit = MeleeToHit,
+            RangedToHit = RangedToHit,
+            BasePerception = BasePerception,
+            RandomSelectionAvailableCharacterClassesBindingKeys = RandomSelectionAvailableCharacterClassesBindingKeys,
+            ExperienceFactor = ExperienceFactor,
+            HitDieBonus = HitDieBonus,
+            InfraVision = InfraVision,
+            Title = Title,
+            Description = Description,
+            Chart = Chart,
+            GenerateNameSyllableSetBindingKey = GenerateNameSyllableSetBindingKey,
+            RestsTillDuskInsteadOfDawn = RestsTillDuskInsteadOfDawn,
+            IsBurnedBySunlight = IsBurnedBySunlight,
+            TurnCompletedScriptBindingKey = TurnCompletedScriptBindingKey,
+            DisableRegenerationConditionalBindingKey = DisableRegenerationConditionalBindingKey,
+            IsDamagedByDarkness = IsDamagedByDarkness,
+            SustenanceScriptsBindings = SustenanceScriptsBindings,
+            SmashAfterConsumptionChanceAndMessage = SmashAfterConsumptionChanceAndMessage,
+            ImmuneToBleedingAtLevel = ImmuneToBleedingAtLevel,
+            NegatesNetherResistance = NegatesNetherResistance,
+            ProjectingNetherRestoresHealth = ProjectingNetherRestoresHealth,
+            IsEthereal = IsEthereal,
+            RacialPowerScriptBindingKey = RacialPowerScriptBindingKey,
+            OutfitsWithScrollsOfLight = OutfitsWithScrollsOfLight,
+            AutomaticallyGainsFirstLevelMutationAtBirth = AutomaticallyGainsFirstLevelMutationAtBirth,
+            ChanceOfSanityBlastImmunityExpressionText = ChanceOfSanityBlastImmunityExpressionText,
+            CanBeStunned = CanBeStunned,
+        };
+        return JsonSerializer.Serialize(definition, Game.GetJsonSerializerOptions());
+    }
+
+    /// <summary>
     /// Returns true, if the race rests until dusk instead of dawn.  Vampires, zombies, spectres and skeletons return true.  Returns false, by default.
     /// </summary>
-    public virtual bool RestsTillDuskInsteadOfDawn => false;
+    public virtual bool RestsTillDuskInsteadOfDawn { get; set; } = false;
 
     /// <summary>
     /// Returns true, if the race is burned by sunlight.  Only vampires return true.  Returns false, by default.
     /// </summary>
-    public virtual bool IsBurnedBySunlight => false;
+    public virtual bool IsBurnedBySunlight { get; set; } = false;
 
     /// <summary>
     /// Allows the race to process world.  Does nothing by default.  Vampire races override this method to take a hit when exposed to sunlight.
     /// </summary>
     /// <param name="processWorldEventArgs"></param>
-    protected virtual string? TurnCompletedScriptBindingKey => null;
+    protected virtual string? TurnCompletedScriptBindingKey { get; set; } = null;
 
     public IScript? TurnCompletedScript { get; private set; }
 
 
-    protected virtual string? DisableRegenerationConditionalBindingKey => null;
+    protected virtual string? DisableRegenerationConditionalBindingKey { get; set; } = null;
 
     /// <summary>
     /// Returns whether or not the regeneration is disabled for the race for each turn.  Returns null, by default; which represents false (in other
@@ -308,45 +384,45 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// <summary>
     /// Returns true, if the race is damaged by darkness.  Returns true, by default.  Only vampires return false.
     /// </summary>
-    public virtual bool IsDamagedByDarkness => true;
+    public virtual bool IsDamagedByDarkness { get; set; } = true;
 
     /// <summary>
     /// Apply sustenance when consuming a food.  The full value of the food item is gained, by default.  Vampires, golems, skeletons, zombies and spectres override this for lower than full nutritional value.
     /// </summary>
-    protected virtual (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[]? SustenanceScriptsBindings => null;
+    protected virtual (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[]? SustenanceScriptsBindings { get; set; } = null;
 
     protected (ItemFactory?, SustenanceScript)[]? SustenanceScripts { get; private set; }
 
     /// <summary>
     /// Returns a 1 in x chance of smashing the item upon consumption and a message to display to the player, if the item is to be smashed upon consumption.  Returns null, if the item is not smashed.
     /// </summary>
-    public virtual (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage => null;
+    public virtual (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage { get; set; } = null;
 
     /// <summary>
     /// Returns null, if the race is not immune to bleeding at any level; otherwise, returns the level at which the race becomes immune to bleeding.  A level of 1, means the race is always immune to bleeding.
     /// </summary>
-    public virtual int? ImmuneToBleedingAtLevel => null;
+    public virtual int? ImmuneToBleedingAtLevel { get; set; } = null;
 
     /// <summary>
     /// Returns true, if the race is susceptible to nether where resistance to nether is mostly negated.  Returns false, by default.  Only spectres return true.
     /// </summary>
-    public virtual bool NegatesNetherResistance => false;
+    public virtual bool NegatesNetherResistance { get; set; } = false;
 
     /// <summary>
     /// Returns true, if the race gets a health boost, when projecting nether.  Returns false, by default.  Only spectres return true.
     /// </summary>
-    public virtual bool ProjectingNetherRestoresHealth => false;
+    public virtual bool ProjectingNetherRestoresHealth { get; set; } = false;
 
     /// <summary>
     /// Returns true, if the race is erthereal (can pass through walls).  Only spectres return true.  Returns false, by default.
     /// </summary>
-    public virtual bool IsEthereal => false;
+    public virtual bool IsEthereal { get; set; } = false;
 
     /// <summary>
     /// Returns the name of the <see cref="IScript"/> for the racial powers that are associated to this race or null, if the race has no additional
     /// bonus power.  Returns null, by default.  This property is used to bind the <see cref="RacialPowerScript"/> property during the bind phase.
     /// </summary>
-    protected virtual string? RacialPowerScriptBindingKey => null;
+    protected virtual string? RacialPowerScriptBindingKey { get; set; } = null;
 
     public IScript? RacialPowerScript { get; private set; }
 
@@ -354,22 +430,22 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// Returns true, if characters are automatically outfitted with scrolls of light.  Vampires and spectres return 
     /// true.  Returns false by default.
     /// </summary>
-    public virtual bool OutfitsWithScrollsOfLight => false;
+    public virtual bool OutfitsWithScrollsOfLight { get; set; } = false;
 
     /// <summary>
     /// Return true, if the race automatically gains the first level mutation upon birth.  Only MiriNigri races return true.  Returns false, by default.
     /// </summary>
-    public virtual bool AutomaticallyGainsFirstLevelMutationAtBirth => false;
+    public virtual bool AutomaticallyGainsFirstLevelMutationAtBirth { get; set; } = false;
 
     /// <summary>
     /// Returns a chance (0-100) of the race being immune to a sanity blast.  A chance of 100, means the race is not affected by the sanity blast.  Imps
     /// and mind flayers return 100. Skeletons, zombies, vampires and spectres all return a chance of the players' level + 25.  Returns 0, by default.
     /// </summary>
-    public virtual string ChanceOfSanityBlastImmunityExpressionText => "0";
+    public virtual string ChanceOfSanityBlastImmunityExpressionText { get; set; } = "0";
     public Expression ChanceOfSanityBlastImmunityExpression { get; private set; }
 
     /// <summary>
     /// Returns true, if the race can be stunned.  Returns false, by default.  Only golems return false.
     /// </summary>
-    public virtual bool CanBeStunned => true;
+    public virtual bool CanBeStunned { get; set; } = true;
 }

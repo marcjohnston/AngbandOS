@@ -41,6 +41,8 @@
         WeirdMindRandomMutationScript,
         WraithRandomMutationScript,
 
+        VampireTurnCompletedScript,
+
         AcidTrapScript,
         AcquirementIdentifableAndUsedScript,
         ActivateScript,
