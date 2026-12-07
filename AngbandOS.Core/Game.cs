@@ -413,21 +413,6 @@ internal class Game : ISaveGameState
     }
 
     /// <summary>
-    /// Adds all of the global expression providers to the private dictionary for the GetExpressionProviders method.
-    /// </summary>
-    private void BuildGlobalExpressionProviders()
-    {
-        // Retrieve the charisma ability singleton.
-        Ability charismaAbility = SingletonRepository.Get<Ability>(nameof(CharismaAbility));
-
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.Random), _mainSequence);
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetDifficulty), () => Difficulty); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => charismaAbility.Adjusted); // Provide a function to retrieve the current charisma.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetHealth), () => Health.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
-        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetExperienceLevel), () => ExperienceLevel.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
-    }
-
-    /// <summary>
     /// Creates a new game for all scenarios and play modes.  
     /// </summary>
     /// <param name="configuration">Represents configuration data to use when generating a new game.</param>
@@ -1765,6 +1750,21 @@ internal class Game : ISaveGameState
     #endregion
 
     #region WIP Methods Not Yet Categorized
+    /// <summary>
+    /// Adds all of the global expression providers to the private dictionary for the GetExpressionProviders method.
+    /// </summary>
+    private void BuildGlobalExpressionProviders()
+    {
+        // Retrieve the charisma ability singleton.
+        Ability charismaAbility = SingletonRepository.Get<Ability>(nameof(CharismaAbility));
+
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.Random), _mainSequence);
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetDifficulty), () => Difficulty); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetCharisma), () => charismaAbility.Adjusted); // Provide a function to retrieve the current charisma.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetHealth), () => Health.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
+        GlobalExpressionProviders.Add(nameof(ExpressionProvidersEnum.GetExperienceLevel), () => ExperienceLevel.Value); // Provide a function to retrieve the difficulty level.  If this isn't a function, then the difficulty level will not be updated during the game and will always be whatever it was when the game was created.
+    }
+
     /// <summary>
     /// Returns true, if the player successfully avoids theft.  This is based on the player's dexterity and experience level, as well as whether the player has anti-theft protection.
     /// </summary>
