@@ -30,18 +30,13 @@ internal class GolemRace : Race
     /// </summary>
     public override int Chart => 98;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 20 ? "stone skin         (racial, unusable until level 20)" : "stone skin         (racial, cost 15, dur 30+d20, CON based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(DwarvenSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 19)
-        {
-            return "You can turn your skin to stone, dur d20+30 (cost 15).";
-        }
-        return null;
-    }
+        (20, "stone skin", "15", ("dur", "1d20+30"), nameof(ConstitutionAbility), "You can turn your skin to stone")
+    };
 
     protected override (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[] SustenanceScriptsBindings => new (string?, string)[]
     {

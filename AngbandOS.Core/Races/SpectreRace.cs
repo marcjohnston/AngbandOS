@@ -30,18 +30,13 @@ internal class SpectreRace : Race
     /// </summary>
     public override int Chart => 118;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 4 ? "scare monster      (racial, unusable until level 4)" : "scare monster      (racial, cost 3, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HumanSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 3)
-        {
-            return "You can wail to terrify your enemies (cost 3).";
-        }
-        return null;
-    }
+        (4, "scare monster", "3", null, nameof(IntelligenceAbility), "You can wail to terrify your enemies")
+    };
     public override bool RestsTillDuskInsteadOfDawn => true;
     protected override (string? ItemFactoryBindingKey, string SustenanceScriptsBindingKey)[] SustenanceScriptsBindings => new (string?, string)[]
     {

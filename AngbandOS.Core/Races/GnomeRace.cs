@@ -29,16 +29,11 @@ internal class GnomeRace : Race
     /// </summary>
     public override int Chart => 13;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 5 ? "teleport           (racial, unusable until level 5)" : "teleport           (racial, cost 5 + lvl/5, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(GnomishSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 4)
-        {
-            return $"You can teleport, range {1 + level} (cost {5 + (level / 5)}).";
-        }
-        return null;
-    }
+        (5, "detect doors+traps", "5+X/5", ("range", "1+X"), nameof(IntelligenceAbility), "You can teleport")
+    };
 }

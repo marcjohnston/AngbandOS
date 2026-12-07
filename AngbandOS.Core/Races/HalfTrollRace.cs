@@ -30,16 +30,11 @@ internal class HalfTrollRace : Race
     /// </summary>
     public override int Chart => 22;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 10 ? "berserk            (racial, unusable until level 10)" : "berserk            (racial, cost 12, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(OrcishSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 9)
-        {
-            return "You enter berserk fury (cost 12).";
-        }
-        return null;
-    }
+        (10, "berserk", "12", null, nameof(WisdomAbility), "You enter berserk fury")
+    };
 }

@@ -29,15 +29,10 @@ internal class KlackonRace : Race
     /// </summary>
     public override int Chart => 84;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 9 ? "spit acid          (racial, unusable until level 9)" : "spit acid          (racial, cost 9, dam lvl, DEX based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(KlackonSyllableSet);
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 8)
-        {
-            return $"You can spit acid, dam. {level} (cost 9).";
-        }
-        return null;
-    }
+        (9, "spit acid", "9", ("dam", "X"), nameof(DexterityAbility), "You can spit acid"),
+    };
 }

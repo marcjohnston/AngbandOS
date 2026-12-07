@@ -29,16 +29,11 @@ internal class HalfOgreRace : Race
     /// </summary>
     public override int Chart => 74;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 25 ? "Yellow Sign     (racial, unusable until level 25)" : "Yellow Sign     (racial, cost 35, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(OrcishSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 24)
-        {
-            return "You can set a Yellow Sign (cost 35).";
-        }
-        return null;
-    }
+        (25, "Yellow Sign", "35", null, nameof(IntelligenceAbility), "You can set a Yellow Sign")
+    };
 }

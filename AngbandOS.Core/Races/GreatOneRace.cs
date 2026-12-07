@@ -29,20 +29,12 @@ internal class GreatOneRace : Race
     /// </summary>
     public override int Chart => 67;
 
-    public override string RacialPowersDescription(int lvl) => "dream powers    (unusable until level 30/40)";
     protected override string? RacialPowerScriptBindingKey => nameof(GreatOneRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HumanSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 39)
-        {
-            return "You can dream a better self (cost 75).";
-        }
-        if (level > 29)
-        {
-            return "You can dream travel (cost 50).";
-        }
-        return null;
-    }
+        (30, "dream powers", "50", null, null, "You can dream travel"),
+        (40, "dream powers", "75", null, null, "You can dream a better self")
+    };
 }

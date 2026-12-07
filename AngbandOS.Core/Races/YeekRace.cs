@@ -30,15 +30,10 @@ internal class YeekRace : Race
     /// </summary>
     public override int Chart => 78;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 15 ? "scare monster      (racial, unusable until level 15)" : "scare monster      (racial, cost 15, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(YeekishSyllableSet);
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 14)
-        {
-            return "You can make a terrifying scream (cost 15).";
-        }
-        return null;
-    }
+        (15, "scare monster", "15", null, nameof(WisdomAbility), "You can make a terrifying scream")
+    };
 }

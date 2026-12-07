@@ -29,16 +29,11 @@ internal class HalfTitanRace : Race
     /// </summary>
     public override int Chart => 76;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 35 ? "probing            (racial, unusable until level 35)" : "probing            (racial, cost 20, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HumanSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 34)
-        {
-            return "You can probe monsters (cost 20).";
-        }
-        return null;
-    }
+        (35, "probing", "20", null, nameof(IntelligenceAbility), "You can probe monsters")
+    };
 }

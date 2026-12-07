@@ -28,15 +28,10 @@ internal class DwarfRace : Race
     /// Dwarf 16->17->18->57->58->59->60->61->End
     /// </summary>
     public override int Chart => 16;
-    public override string RacialPowersDescription(int lvl) => lvl < 5 ? "detect doors+traps (racial, unusable until level 5)" : "detect doors+traps (racial, cost 5, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(DwarvenSyllableSet);
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 4)
-        {
-            return "You can find traps, doors and stairs (cost 5).";
-        }
-        return null;
-    }
+        (5, "detect doors+traps", "5", null, nameof(WisdomAbility), "You can find traps, doors and stairs")
+    };
 }

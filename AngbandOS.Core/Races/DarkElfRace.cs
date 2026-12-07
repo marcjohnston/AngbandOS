@@ -30,15 +30,10 @@ internal class DarkElfRace : Race
     /// </summary>
     public override int Chart => 69;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 2 ? "magic missile      (racial, unusable until level 2)" : "magic missile      (racial, cost 2, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(ElvishSyllableSet);
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 1)
-        {
-            return $"You can cast a Magic Missile, dam {3 + ((level - 1) / 5)} (cost 2).";
-        }
-        return null;
-    }
+        (2, "magic missile", "2", ("dam", "3 + ((X - 1) / 5)"), nameof(IntelligenceAbility), "You can cast a Magic Missile")
+    };
 }

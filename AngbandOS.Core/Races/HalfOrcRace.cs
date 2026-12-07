@@ -29,16 +29,11 @@ internal class HalfOrcRace : Race
     /// </summary>
     public override int Chart => 19;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 3 ? "remove fear        (racial, unusable until level 3)" : "remove fear        (racial, cost 5, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(OrcishSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+     protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 2)
-        {
-            return "You can remove fear (cost 5).";
-        }
-        return null;
-    }
+        (3, "remove fear", "5", null, nameof(WisdomAbility), "You can remove fear")
+    };
 }

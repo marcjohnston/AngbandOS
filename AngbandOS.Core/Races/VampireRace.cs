@@ -29,17 +29,12 @@ internal class VampireRace : Race
     /// </summary>
     public override int Chart => 113;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 2 ? "drain life         (racial, unusable until level 2)" : "drain life         (racial, cost 1 + lvl/3, based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HumanSyllableSet);
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 1)
-        {
-            return $"You can steal life from a foe, dam. {level + Math.Max(1, level / 10)}-{level + (level * Math.Max(1, level / 10))} (cost {1 + (level / 3)}).";
-        }
-        return null;
-    }
+        (2, "drain life", "1 + (X / 3)", ("dam", "X + (X / 10)d(X / 10)"), nameof(WisdomAbility), "You can steal life from a foe")
+    };
     public override bool RestsTillDuskInsteadOfDawn => true;
 
     public override bool IsBurnedBySunlight => true;

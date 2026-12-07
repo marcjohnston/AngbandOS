@@ -18,7 +18,7 @@ internal class VampireRacialPowerScript : Script, IScript
             else
             {
                 Game.MsgPrint("You grin and bare your fangs...");
-                int damage = Game.ExperienceLevel.Value + (Game.DieRoll(Game.ExperienceLevel.Value) * Math.Max(1, Game.ExperienceLevel.Value / 10));
+                int damage = Game.ExperienceLevel.Value + Game.DiceRoll(Game.ExperienceLevel.Value / 10, Game.ExperienceLevel.Value / 10);
                 Projectile projectile = Game.SingletonRepository.Get<Projectile>(nameof(OldDrainLifeProjectile));
                 IsNoticedEnum isNoticed = projectile.TargetedFire(direction, damage, 0, stop: true, kill: true, jump: false, beam: false, grid: false, item: false, thru: true, hide: false);
                 if (isNoticed == IsNoticedEnum.True)

@@ -31,16 +31,11 @@ internal class MindFlayerRace : Race
     /// </summary>
     public override int Chart => 92;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 15 ? "mind blast         (racial, unusable until level 15)" : "mind blast         (racial, cost 12, dam lvl, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(CthuloidSyllableSet);
-    public override string? SelfKnowledge(int level)
-    {
-        if (level > 14)
-        {
-            return $"You can mind blast your enemies, dam {level} (cost 12).";
-        }
-        return null;
-    }
     public override string ChanceOfSanityBlastImmunityExpressionText => "100";
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
+    {
+        (15, "mind blast", "12", ("dam", "X"), nameof(IntelligenceAbility), "You can mind blast your enemies"),
+    };
 }

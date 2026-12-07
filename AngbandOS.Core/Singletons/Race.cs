@@ -93,7 +93,26 @@ internal abstract class Race : IGetKey, ISaveGameState
             }
             SustenanceScripts = consumeScriptsList.ToArray();
         }
+
+        if (RacialPowerDescriptionBindings is null)
+        {
+            RacialPowerDescriptions = null;
+        }
+        else
+        {
+            List<(int Level, string ShortTitle, Expression Cost, (string Name, Expression Expression)? Effect, Ability? BasedOnAbility, string Description)> racialPowerDescriptions = new();
+            foreach ((int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string Description) in RacialPowerDescriptionBindings)
+            {
+                Expression costExpression = Game.ParseNumericExpression(CostExpressionText);
+                (string Name, Expression Expression)? effect = Effect is null ? null : (Effect.Value.Name, Game.ParseNumericExpression(Effect.Value.ExpressionText));
+                Ability? basedOnAbility = Game.SingletonRepository.GetNullable<Ability>(BasedOnAbilityBindingKey);
+                racialPowerDescriptions.Add((Level, ShortTitle, costExpression, effect, basedOnAbility, Description));
+            }
+            RacialPowerDescriptions = racialPowerDescriptions.ToArray();
+        }
     }
+    protected virtual (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings { get; set; } = null;
+    public (int Level, string ShortTitle, Expression CostExpressionText, (string Name, Expression ExpressionText)? Effect, Ability? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptions { get; private set; } = null;
     public SustenanceScript? GetSustenanceScript(ItemFactory itemFactory)
     {
         if (SustenanceScripts is null)
@@ -175,7 +194,49 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// </summary>
     /// <param name="lvl"></param>
     /// <returns></returns>
-    public virtual string RacialPowersDescription(int lvl) => "(none)";
+    public string RacialPowerDescription(int level)
+    {
+        string? description = null;
+        string defaultDescription = "(none)";
+
+        if (RacialPowerDescriptions is not null && RacialPowerDescriptions.Length > 0)
+        {
+            // Loop through each of the racial power definitions sorted by level from highest to lowest.
+            foreach ((int Level, string ShortTitle, Expression CostExpression, (string Name, Expression EffectExpression)? Effect, Ability? BasedOnAbility, string SelfKnowledgeMessage) in RacialPowerDescriptions.OrderByDescending(x => x.Level))
+            {
+                if (level >= Level)
+                {
+                    description = $"{ShortTitle.PadLeft(18)} (racial, ";
+                    IntegerExpression costIntegerValue = Game.ComputeIntegerExpression(CostExpression);
+                    description += $"cost {costIntegerValue.Value}";
+                    if (Effect is not null)
+                    {
+                        IntegerExpression effectIntegerValue = Game.ComputeIntegerExpression(Effect.Value.EffectExpression);
+                        description += $", {Effect.Value.Name} {effectIntegerValue.Minimize(Game.GetExpressionProviders()).Text}";
+                    }
+                    if (BasedOnAbility is not null)
+                    {
+                        description += $", {BasedOnAbility.Abbreviation} based";
+                    }
+                    description += ")";
+                    return description;
+                }
+                else if (description is null)
+                {
+                    // Provide a default unusable description for the racial power if the character is not yet high enough level to use any of them.
+                    // We do not do a return because the lowest/first available racial power description is used.
+                    defaultDescription = $"{ShortTitle.PadLeft(18)} (racial, unusable until level {Level})";
+                }
+            }
+        }
+
+        // There were no matching racial power definitions.
+        if (description is null)
+        {
+            description = defaultDescription;
+        }
+        return description; // Description will never be null.
+    }
     protected abstract string GenerateNameSyllableSetBindingKey { get; }
     public SyllableSet GenerateNameSyllableSet { get; private set; }
 
@@ -189,7 +250,33 @@ internal abstract class Race : IGetKey, ISaveGameState
     /// </summary>
     /// <param name="level"></param>
     /// <returns></returns>
-    public virtual string? SelfKnowledge(int level) => null;
+    public string? SelfKnowledge(int level)
+    {
+        if (RacialPowerDescriptions is null || RacialPowerDescriptions.Length == 0)
+        {
+            return null;
+        }
+
+        // Loop through each of the racial power definitions sorted by level from highest to lowest.
+        foreach ((int Level, string ShortTitle, Expression CostExpression, (string Name, Expression EffectExpression)? Effect, Ability? BasedOnAbility, string SelfKnowledgeMessage) in RacialPowerDescriptions.OrderByDescending(x => x.Level))
+        {
+            if (level >= Level)
+            {
+                string selfKnowledgeMessage = SelfKnowledgeMessage;
+                if (Effect is not null)
+                {
+                    string minimizedEffect = Effect.Value.EffectExpression.Minimize(Game.GetExpressionProviders()).Text;
+                    selfKnowledgeMessage += $", {Effect.Value.Name} {minimizedEffect}";
+                }
+                IntegerExpression costIntegerValue = Game.ComputeIntegerExpression(CostExpression);
+                selfKnowledgeMessage += $", (cost {costIntegerValue.Value}).";
+                return selfKnowledgeMessage;
+            }
+        }
+
+        // There were no matching racial power definitions.
+        return null;
+    }
 
     /// <summary>
     /// Returns true, if the race rests until dusk instead of dawn.  Vampires, zombies, spectres and skeletons return true.  Returns false, by default.
@@ -262,23 +349,6 @@ internal abstract class Race : IGetKey, ISaveGameState
     protected virtual string? RacialPowerScriptBindingKey => null;
 
     public IScript? RacialPowerScript { get; private set; }
-
-    /// <summary>
-    /// Executes the racial power script associated to this race.  If the race doesn't have a racial power, a message is rendered.
-    /// </summary>
-    public void UseRacialPower()
-    {
-        if (RacialPowerScript is not null)
-        {
-            RacialPowerScript.ExecuteScript();
-        }
-        else
-        {
-            // Other races don't have powers
-            Game.MsgPrint("This race has no bonus power.");
-            Game.EnergyUse = 0;
-        }
-    }
 
     /// <summary>
     /// Returns true, if characters are automatically outfitted with scrolls of light.  Vampires and spectres return 

@@ -29,16 +29,10 @@ internal class HobbitRace : Race
     /// </summary>
     public override int Chart => 10;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 15 ? "create food        (racial, unusable until level 15)" : "create food        (racial, cost 10, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HobbitSyllableSet);
-
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 14)
-        {
-            return "You can produce food (cost 10).";
-        }
-        return null;
-    }
+        (15, "create food", "10", null, nameof(IntelligenceAbility), "You can produce food")
+    };
 }

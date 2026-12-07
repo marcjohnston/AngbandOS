@@ -15735,15 +15735,15 @@ internal class Game : ISaveGameState
     }
 
     /// <summary>
-    /// Returns a dice roll of (num)d(sides)
+    /// Returns a dice roll of (dice)d(sides)
     /// </summary>
-    /// <param name="num"> The number of dice to roll </param>
+    /// <param name="dice"> The number of dice to roll </param>
     /// <param name="sides"> The number of sides per die </param>
     /// <returns> </returns>
-    public int DiceRoll(int num, int sides)
+    public int DiceRoll(int dice, int sides)
     {
         int sum = 0;
-        for (int i = 0; i < num; i++)
+        for (int i = 0; i < dice; i++)
         {
             sum += DieRoll(sides);
         }

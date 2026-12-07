@@ -29,16 +29,11 @@ internal class SpriteRace : Race
     /// </summary>
     public override int Chart => 124;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 12 ? "sleeping dust      (racial, unusable until level 12)" : "sleeping dust      (racial, cost 12, INT based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(ElvishSyllableSet);
 
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 11)
-        {
-            return "You can throw magic dust which induces sleep (cost 12).";
-        }
-        return null;
-    }
+        (12, "sleeping dust", "12", null, nameof(IntelligenceAbility), "You can throw magic dust which induces sleep")
+    };
 }

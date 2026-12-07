@@ -29,17 +29,8 @@ internal class SkeletonRace : Race
     /// Skeleton 102->103->104->105->106->End
     /// </summary>
     public override int Chart => 102;
-    public override string RacialPowersDescription(int lvl) => lvl < 30 ? "restore life       (racial, unusable until level 30)" : "restore life       (racial, cost 30, WIS based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(HumanSyllableSet);
-    public override string? SelfKnowledge(int level)
-    {
-        if (level > 29)
-        {
-            return "You can restore lost life forces (cost 30).";
-        }
-        return null;
-    }
     public override bool RestsTillDuskInsteadOfDawn => true;
 
     // Skeletons get no food sustenance
@@ -54,5 +45,8 @@ internal class SkeletonRace : Race
     public override (int Chance1In, string SmashMessage)? SmashAfterConsumptionChanceAndMessage => (12, "Some of the fluid falls through your jaws!");
     public override int? ImmuneToBleedingAtLevel => 1;
     public override string ChanceOfSanityBlastImmunityExpressionText => "X+25";
-
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
+    {
+        (30, "restore life", "30", null, nameof(WisdomAbility), "You can restore lost life forces")
+    };
 }

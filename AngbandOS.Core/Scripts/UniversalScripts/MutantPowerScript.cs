@@ -46,7 +46,7 @@ internal class MutantPowerScript : UniversalScript
         bool allPets = false;
         Monster monster;
         bool hasRacialPowers = Game.Race.RacialPowerScript is not null;
-        string racialPowersDescription = Game.Race.RacialPowersDescription(Game.ExperienceLevel.Value);
+        string racialPowersDescription = Game.Race.RacialPowerDescription(Game.ExperienceLevel.Value);
         for (num = 0; num < 36; num++)
         {
             powers[num] = 0;
@@ -148,7 +148,16 @@ internal class MutantPowerScript : UniversalScript
         if (powers[i] == int.MaxValue)
         {
             // Check the player's race to see what their power is
-            Game.Race.UseRacialPower();
+            if (Game.Race.RacialPowerScript is not null)
+            {
+                Game.Race.RacialPowerScript.ExecuteScript();
+            }
+            else
+            {
+                // Other races don't have powers
+                Game.MsgPrint("This race has no bonus power.");
+                Game.EnergyUse = 0;
+            }
         }
         else if (powers[i] == 3)
         {

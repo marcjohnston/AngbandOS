@@ -29,15 +29,10 @@ internal class HalfGiantRace : Race
     /// </summary>
     public override int Chart => 75;
 
-    public override string RacialPowersDescription(int lvl) => lvl < 20 ? "stone to mud       (racial, unusable until level 20)" : "stone to mud       (racial, cost 10, STR based)";
     protected override string? RacialPowerScriptBindingKey => nameof(UseRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(DwarvenSyllableSet);
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        if (level > 19)
-        {
-            return "You can break stone walls (cost 10).";
-        }
-        return null;
-    }
+        (20, "stone to mud", "10", null, nameof(StrengthAbility), "You can break stone walls")
+    };
 }

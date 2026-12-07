@@ -34,11 +34,10 @@ internal class DraconianRace : Race
     /// </summary>
     public override int Chart => 89;
 
-    public override string RacialPowersDescription(int lvl) => "breath weapon      (racial, cost lvl, dam 2*lvl, CON based)";
     protected override string? RacialPowerScriptBindingKey => nameof(DraconianRacialPowerScript);
     protected override string GenerateNameSyllableSetBindingKey => nameof(GnomishSyllableSet);
-    public override string? SelfKnowledge(int level)
+    protected override (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings => new (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedAbilityBindingKey, string SelfKnowledgeMessage)[]
     {
-        return $"You can breathe, dam. {2 * level} (cost {level}).";
-    }
+        (20, "breath weapon", "2 * X", ("dam", "2 * X"), nameof(ConstitutionAbility), "You can breathe.")
+    };
 }
