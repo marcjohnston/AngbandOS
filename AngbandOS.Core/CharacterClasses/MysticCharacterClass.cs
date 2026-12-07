@@ -40,7 +40,11 @@ internal class MysticCharacterClass : CharacterClass
     public override int SpellWeight => 300;
     public override void Cast() => CastMentalism();
     protected override string SpellAbilityBindingKey => nameof(WisdomAbility);
-    public override int MaximumMeleeAttacksPerRound(int level) => level < 40 ? 3 : 4;
+    public override (int? MinLevel, int AttackCount)[] MaximumMeleeAttacksPerRound => new (int?, int)[]
+    {
+        (null, 3),
+        (40, 4)
+    };
     public override int MaximumWeight => 40;
     public override int AttackSpeedMultiplier => 4;
     protected override (string?, int)[]? ArtifactBiasAndWeightBindingKeys => new (string?, int)[] { (nameof(PriestlyArtifactBias), 1) };

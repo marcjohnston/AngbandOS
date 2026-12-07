@@ -3602,7 +3602,7 @@ internal class Game : ISaveGameState
                 }
                 if (oPtr != null && !hasHeavyWeapon)
                 {
-                    int num = CharacterClass.MaximumMeleeAttacksPerRound(ExperienceLevel.Value);
+                    int num = CharacterClass.MaximumMeleeAttacksPerRound.Where(_maximumMeleeAttacksPerRound => _maximumMeleeAttacksPerRound.MinLevel == null || ExperienceLevel.Value >= _maximumMeleeAttacksPerRound.MinLevel).MaxBy(_maximumMeleeAttacksPerRound => _maximumMeleeAttacksPerRound.MinLevel ?? int.MinValue).AttackCount;
                     int wgt = CharacterClass.MaximumWeight;
                     int mul = CharacterClass.AttackSpeedMultiplier;
                     int div = oPtr.EffectiveAttributeSet.Weight < wgt ? wgt : oPtr.EffectiveAttributeSet.Weight;

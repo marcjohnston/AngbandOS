@@ -567,7 +567,10 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
 
     protected abstract string SpellAbilityBindingKey { get; }
     public Ability SpellAbility { get; private set; }
-    public virtual int MaximumMeleeAttacksPerRound(int level) => 5;
+    public virtual (int? MinLevel, int AttackCount)[] MaximumMeleeAttacksPerRound => new(int ?, int)[]
+    {
+        (null, 5)
+    };
     public virtual int MaximumWeight => 35;
     public virtual int AttackSpeedMultiplier => 3;
     protected virtual (string? ArtifactBiasBindingKey, int Weight)[]? ArtifactBiasAndWeightBindingKeys => null;

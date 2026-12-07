@@ -37,7 +37,10 @@ internal class ChannelerCharacterClass : CharacterClass
     /// </summary>
     public override bool CanUseManaInsteadOfConsumingItem => true;
     protected override string SpellAbilityBindingKey => nameof(CharismaAbility);
-    public override int MaximumMeleeAttacksPerRound(int level) => 4;
+    public override (int? MinLevel, int AttackCount)[] MaximumMeleeAttacksPerRound => new (int?, int)[]
+    {
+        (null, 4)
+    };
     public override int MaximumWeight => 40;
     public override int AttackSpeedMultiplier => 2;
     protected override (string?, int)[]? ArtifactBiasAndWeightBindingKeys => new (string?, int)[] { (nameof(MageArtifactBias), 1) };

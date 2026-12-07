@@ -33,7 +33,10 @@ internal class WarriorCharacterClass : CharacterClass
         "of experience to increase in level. They can learn to",
         "resist fear (at lvl 30). The ideal class for novices."
     };
-    public override int MaximumMeleeAttacksPerRound(int level) => 6;
+    public override (int? MinLevel, int AttackCount)[] MaximumMeleeAttacksPerRound => new (int?, int)[]
+    {
+        (null, 6)
+    };
     public override int MaximumWeight => 30;
     public override int AttackSpeedMultiplier => 5;
     protected override (string?, int)[]? ArtifactBiasAndWeightBindingKeys => new (string?, int)[] { (nameof(WarriorArtifactBias), 1) };
