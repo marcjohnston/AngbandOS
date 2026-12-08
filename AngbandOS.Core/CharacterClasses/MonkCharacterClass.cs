@@ -30,7 +30,7 @@ internal class MonkCharacterClass : CharacterClass
     /// </summary>
     protected override string? ArmorMaxWeightExpressionText => "100+4*X";
 
-    public override Ability PrimeStat => Game.SingletonRepository.Get<Ability>(nameof(DexterityAbility));
+    protected override string PrimaryStateAbilityBindingKey => nameof(DexterityAbility);
     public override string[] Info => new string[] {
         "Masters of unarmed combat. While wearing only light armor",
         "they can move faster and dodge blows and can learn to",

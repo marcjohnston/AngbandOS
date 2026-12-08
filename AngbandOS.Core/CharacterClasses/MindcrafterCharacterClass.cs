@@ -28,7 +28,7 @@ internal class MindcrafterCharacterClass : CharacterClass
     public override int RangedAttackBonusPerLevel => 30;
     public override int HitDieBonus => 2;
     public override int ExperienceFactor => 25;
-    public override Ability PrimeStat => Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility));
+    protected override string PrimaryStateAbilityBindingKey => nameof(WisdomAbility);
     public override string[] Info => new string[] {
         "Disciples of the psionic arts, Mindcrafters learn a range",
         "of mental abilities; which they power using WIS. As well",

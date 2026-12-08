@@ -448,6 +448,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
         AvailablePrimaryRealms = Game.SingletonRepository.Get<Realm>(AvailablePrimaryRealmBindingKeys);
         AvailableSecondaryRealms = Game.SingletonRepository.Get<Realm>(AvailableSecondaryRealmBindingKeys);
         SpellAbility = Game.SingletonRepository.Get<Ability>(SpellAbilityBindingKey);
+        PrimeStatAbility = Game.SingletonRepository.Get<Ability>(PrimaryStateAbilityBindingKey);
 
         if (ArtifactBiasAndWeightBindingKeys is null)
         {
@@ -555,7 +556,8 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
         return realmCharacterClass.Deity;
     }
 
-    public abstract Ability PrimeStat { get; }
+    protected abstract string PrimaryStateAbilityBindingKey { get; }
+    public Ability PrimeStatAbility { get; private set; }
 
     public abstract string[] Info { get; }
 

@@ -24,7 +24,7 @@ internal class PaladinCharacterClass : CharacterClass
     public override int HitDieBonus => 6;
     public override int ExperienceFactor => 35;
 
-    public override Ability PrimeStat => Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility));
+    protected override string PrimaryStateAbilityBindingKey => nameof(WisdomAbility);
     public override string[] Info => new string[] {
         "Holy warriors who use WIS based spell casting to supplement",
         "their fighting skills. Paladins can specialise in either",

@@ -21,7 +21,7 @@ internal class RangerCharacterClass : CharacterClass
     public override int RangedAttackBonusPerLevel => 45;
     public override int HitDieBonus => 4;
     public override int ExperienceFactor => 30;
-    public override Ability PrimeStat => Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility));
+    protected override string PrimaryStateAbilityBindingKey => nameof(IntelligenceAbility);
     public override string[] Info => new string[] {
         "Masters of ranged combat, especiallly using bows. Rangers",
         "supplement their shooting and stealth with INT based spell",

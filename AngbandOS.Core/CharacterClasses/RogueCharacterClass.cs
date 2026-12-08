@@ -24,7 +24,7 @@ internal class RogueCharacterClass : CharacterClass
     public override int RangedAttackBonusPerLevel => 10;
     public override int HitDieBonus => 6;
     public override int ExperienceFactor => 25;
-    public override Ability PrimeStat => Game.SingletonRepository.Get<Ability>(nameof(DexterityAbility));
+    protected override string PrimaryStateAbilityBindingKey => nameof(DexterityAbility);
     public override string[] Info => new string[] {
         "Stealth based characters who are adept at picking locks,",
         "searching, and disarming traps. Rogues can use stealth to",

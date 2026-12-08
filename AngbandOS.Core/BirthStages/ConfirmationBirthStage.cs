@@ -42,7 +42,7 @@ internal class ConfirmationBirthStage : BirthStage
             AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility)), Game.Race.AttributeSet.GetInt(nameof(BonusWisdomAttribute)) + Game.CharacterClass.AttributeSet.GetInt(nameof(BonusWisdomAttribute)) + Game.Race.AttributeSet.GetInt(nameof(BonusWisdomAttribute)));
 
             // The prime stat must be least 14, otherwise we need to reroll the stats. This is a requirement for the game to be playable.
-            if (Game.CharacterClass.PrimeStat.InnateMax >= 14)
+            if (Game.CharacterClass.PrimeStatAbility.InnateMax >= 14)
             {
                 break;
             }

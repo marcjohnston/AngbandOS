@@ -26,7 +26,7 @@ internal class FanaticCharacterClass : CharacterClass
     public override int RangedAttackBonusPerLevel => 30;
     public override int HitDieBonus => 6;
     public override int ExperienceFactor => 35;
-    public override Ability PrimeStat => Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility));
+    protected override string PrimaryStateAbilityBindingKey => nameof(IntelligenceAbility);
     public override string[] Info => new string[] {
         "Warriors who dabble in INT based Chaos magic. Have a cult",
         "patron who will randomly give them rewards or punishments",

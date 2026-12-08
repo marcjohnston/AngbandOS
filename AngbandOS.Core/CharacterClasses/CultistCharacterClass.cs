@@ -30,7 +30,7 @@ internal class CultistCharacterClass : CharacterClass
     public override int RangedAttackBonusPerLevel => 15;
     public override int HitDieBonus => 0;
     public override int ExperienceFactor => 30;
-    public override Ability PrimeStat => Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility));
+    protected override string PrimaryStateAbilityBindingKey => nameof(IntelligenceAbility);
     public override string[] Info => new string[] {
         "INT based spell casters, who use Chaos and another realm",
         "of their choice. Can't wield weapons except for powerful",

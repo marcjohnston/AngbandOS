@@ -21,7 +21,7 @@ internal class WarriorMageCharacterClass : CharacterClass
     public override int RangedAttackBonusPerLevel => 20;
     public override int HitDieBonus => 4;
     public override int ExperienceFactor => 50;
-    public override Ability PrimeStat => Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility));
+    protected override string PrimaryStateAbilityBindingKey => nameof(IntelligenceAbility);
     public override string[] Info => new string[] {
         "A blend of both warrior and mage, getting the abilities of",
         "both but not being the best at either. They use INT based",
