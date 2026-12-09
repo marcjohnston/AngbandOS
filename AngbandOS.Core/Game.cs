@@ -8499,7 +8499,7 @@ internal class Game : ISaveGameState
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateViewFlaggedAction)).Set();
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateDistancesFlaggedAction)).Set();
         RefreshMap.SetChangedFlag(); // TODO: Needs to convert to dependencies in the MapWidget
-        // If we're not actively searching, then have a chance of doing it passively
+
         if (SkillPerception >= 50 || 0 == RandomLessThan(50 - SkillPerception))
         {
             RunScript(nameof(SearchScript));
@@ -8508,6 +8508,7 @@ internal class Game : ISaveGameState
         {
             RunScript(nameof(SearchScript));
         }
+
         // Pick up an object on our tile if there is one
         StepOnGrid(!dontPickup);
         // If we've just entered a shop tile, then enter the actual shop

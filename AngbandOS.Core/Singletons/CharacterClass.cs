@@ -15,9 +15,9 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     }
 
     /// <summary>
-    /// Represents the attribute enhancements that are additive for all that apply.
+    /// Represents the race attribute enhancements.  All qualifying enhancements are merged.
     /// </summary>
-    protected virtual (int, bool?, string)[]? ExperienceLevelHasHeavyArmorAndEnhancementBindingTuples => null;
+    protected virtual (int MinLevel, bool? HasHeavyArmor, string ItemEnhancementBindingKey)[]? ExperienceLevelHasHeavyArmorAndEnhancementBindingTuples => null;
 
     public virtual GameStateBag? SaveGame(SaveGameState saveGameState)
     {
@@ -395,7 +395,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     public ReadOnlyAttributeSet AttributeSet { get; private set; }
 
     /// <summary>
-    /// Refreshed the read-only attribute set.  Performed by the <see cref="UpdateBonusesFlaggedAction"/>.
+    /// Refresh the read-only attribute set based on the experience level heavy armor ratings.  Performed by the <see cref="UpdateBonusesFlaggedAction"/>.
     /// </summary>
     /// <returns></returns>
     public void RefreshAndSquashAttributeSet()

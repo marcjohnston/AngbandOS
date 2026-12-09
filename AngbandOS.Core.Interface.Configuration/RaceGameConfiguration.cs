@@ -37,7 +37,7 @@ public class RaceGameConfiguration : NonCompositeSingletonGameConfiguration
     [ConfigurationProperty("int",
         Title = "Base Perception",
         Description = "Defines the race's base perception ability.")]
-    public virtual int BasePerception { get; set; }
+    public virtual int BasePerception { get; set; } = 0;
 
     [ConfigurationProperty("string[]",
         Title = "Available Character Classes",
