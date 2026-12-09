@@ -17,7 +17,6 @@ internal class WarriorCharacterClass : CharacterClass
     protected override string? MeleeAttacksPerRoundBonusExpression => "X/15";
     public override string Title => "Warrior";
     public override int? AttackAndDamageBonusPerExperienceLevelDivisor => 5;
-    public override int BasePerception => 2;
     public override int MeleeToHit => 70;
     public override int RangedToHit => 60;
     public override int DisarmBonusPerLevel => 12;

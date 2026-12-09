@@ -24,5 +24,6 @@ public class ZombieRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "-1"),
         (nameof(SearchAttribute), "-5"),
         (nameof(UseDeviceAttribute), "-5"),
+        (nameof(PerceptionAttribute), "10"),
     };
 }

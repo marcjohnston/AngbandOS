@@ -12,7 +12,6 @@ public class HalfOgreRace : RaceGameConfiguration
         (1, nameof(HalfOgreRaceItemEnhancement)) 
     };
     public override string Title => "Half Ogre";
-    public override int BasePerception => 5;
     public override int MeleeToHit => 20;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 12;

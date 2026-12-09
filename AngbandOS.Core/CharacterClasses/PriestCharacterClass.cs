@@ -13,7 +13,6 @@ internal class PriestCharacterClass : CharacterClass
         (1, null, nameof(PriestCharacterClassItemEnhancement)) 
     };
     public override string Title => "Priest";
-    public override int BasePerception => 8;
     public override int UnpriestlyWeaponAdditionalFailureChance => 25;
     public override int? AttackAndDamageBonusForUnpriestlyWeapon => -2;
     public override int MeleeToHit => 48;

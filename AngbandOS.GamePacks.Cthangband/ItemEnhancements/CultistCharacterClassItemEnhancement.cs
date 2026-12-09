@@ -23,6 +23,7 @@ public class CultistCharacterClassItemEnhancement : ItemEnhancementGameConfigura
         (nameof(UseDeviceAttribute), "36"),
         (nameof(UseDeviceBonusPerLevelAttribute), "13"),
         (nameof(SearchAttribute), "16"),
-        (nameof(StealthAttribute), "2")
+        (nameof(StealthAttribute), "2"),
+        (nameof(PerceptionAttribute), "36"),
     };
 }

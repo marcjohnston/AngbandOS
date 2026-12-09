@@ -21,5 +21,6 @@ public class DarkElfRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "40"),
         (nameof(BonusStrengthAttribute), "-1"),
         (nameof(UseDeviceAttribute), "15"),
+        (nameof(PerceptionAttribute), "24"),
     };
 }

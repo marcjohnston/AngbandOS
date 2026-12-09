@@ -12,7 +12,6 @@ public class GnomeRace : RaceGameConfiguration
         (1, nameof(GnomeRaceItemEnhancement)) 
     };
     public override string Title => "Gnome";
-    public override int BasePerception => 13;
     public override int MeleeToHit => -8;
     public override int RangedToHit => 12;
     public override int HitDieBonus => 8;

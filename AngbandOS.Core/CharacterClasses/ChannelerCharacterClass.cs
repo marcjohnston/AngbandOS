@@ -13,7 +13,6 @@ internal class ChannelerCharacterClass : CharacterClass
         (1, null, nameof(ChannelerCharacterClassItemEnhancement)) 
     };
     public override string Title => "Channeler";
-    public override int BasePerception => 20;
     public override bool RenderMinFail => false;
     public override bool RenderSpellsPerLevel => false;
     public override int MeleeToHit => 40;

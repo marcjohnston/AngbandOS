@@ -23,5 +23,6 @@ public class SpriteRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "4"),
         (nameof(SearchAttribute), "50"),
         (nameof(UseDeviceAttribute), "10"),
+        (nameof(PerceptionAttribute), "20"),
     };
 }

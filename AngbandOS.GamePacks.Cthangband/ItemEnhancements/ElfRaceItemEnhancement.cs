@@ -20,5 +20,6 @@ public class ElfRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "40"),
         (nameof(BonusStrengthAttribute), "-1"),
         (nameof(UseDeviceAttribute), "6"),
+        (nameof(PerceptionAttribute), "24"),
     };
 }

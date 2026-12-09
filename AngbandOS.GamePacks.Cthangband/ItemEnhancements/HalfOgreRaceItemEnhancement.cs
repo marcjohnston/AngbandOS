@@ -21,5 +21,6 @@ public class HalfOgreRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "-5"),
         (nameof(BonusStrengthAttribute), "3"),
         (nameof(UseDeviceAttribute), "-5"),
+        (nameof(PerceptionAttribute), "10"),
     };
 }

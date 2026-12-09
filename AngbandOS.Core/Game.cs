@@ -13,7 +13,6 @@ internal class Game : ISaveGameState
     #region WIP State Data
     public int SkillMelee;
     public int SkillRanged;
-    public int SkillPerception;
     public int SocialClass;
     public int SkillThrowing;
     #endregion
@@ -56,7 +55,6 @@ internal class Game : ISaveGameState
     /// Returns the radius for which the player glows.  Spectres, sprites and vampires glow.
     /// </summary>
     public int GlowRadius { get; private set; }
-    public int SkillSearching { get; private set; }
     public int SkillStealth { get; private set; }
     public int SkillSavingThrow { get; private set; }
 
@@ -225,7 +223,6 @@ internal class Game : ISaveGameState
             (nameof(ComputedDisarmTraps), saveGameState.CreateGameStateBag(ComputedDisarmTraps)),
             (nameof(SkillMelee), saveGameState.CreateGameStateBag(SkillMelee)),
             (nameof(SkillRanged), saveGameState.CreateGameStateBag(SkillRanged)),
-            (nameof(SkillPerception), saveGameState.CreateGameStateBag(SkillPerception)),
             (nameof(SkillThrowing), saveGameState.CreateGameStateBag(SkillThrowing)),
             (nameof(SocialClass), saveGameState.CreateGameStateBag(SocialClass)),
             (nameof(replayPreviousKeystrokeDateTime), saveGameState.CreateGameStateBag(replayPreviousKeystrokeDateTime)),
@@ -500,7 +497,6 @@ internal class Game : ISaveGameState
             ComputedDisarmTraps = restoreGameState.GetByKey(nameof(ComputedDisarmTraps)).GetInt();
             SkillMelee = restoreGameState.GetByKey(nameof(SkillMelee)).GetInt();
             SkillRanged = restoreGameState.GetByKey(nameof(SkillRanged)).GetInt();
-            SkillPerception = restoreGameState.GetByKey(nameof(SkillPerception)).GetInt();
             SkillThrowing = restoreGameState.GetByKey(nameof(SkillThrowing)).GetInt();
             SocialClass = restoreGameState.GetByKey(nameof(SocialClass)).GetInt();
             replayPreviousKeystrokeDateTime = restoreGameState.GetByKey(nameof(replayPreviousKeystrokeDateTime)).GetNullableDateTime();
@@ -651,6 +647,7 @@ internal class Game : ISaveGameState
         MaxMonsterCount = gameConfiguration.MaxMonsterCount;
         CompactMonsterCutIn = gameConfiguration.CompactMonsterCutIn;
         CompactMonsterCutOutTarget = gameConfiguration.CompactMonsterCutOutTarget;
+        MinimumPerceptionPercentage = gameConfiguration.MinimumPerceptionPercentage;
         SunriseAndSunsetLatitude = gameConfiguration.SunriseAndSunsetLatitude;
         ElvishTexts = gameConfiguration.ElvishTexts ?? new string[] { };
         HorrificDescriptions = gameConfiguration.HorrificDescriptions ?? new string[] { };
@@ -1070,6 +1067,14 @@ internal class Game : ISaveGameState
     public const string FixedAttributeKey = "fixed";
     #endregion
 
+    public bool PerformPerceptionTest
+    {
+        get
+        {
+            int perception = AttributeSet.GetInt(nameof(PerceptionAttribute)) + MinimumPerceptionPercentage;
+            return (perception >= 100 || RandomLessThan(100) < perception);
+        }
+    }
     #region Expression Parsing
     /// <summary>
     /// Returns the parser used to parse expressions.
@@ -1712,6 +1717,7 @@ internal class Game : ISaveGameState
     #endregion
 
     #region Declarations for Configuration Settings
+    public int MinimumPerceptionPercentage { get; } = 2;
     /// <summary>
     /// Returns the maximum number of monsters.  The game will keep the monster list count below this value.
     /// </summary>
@@ -3235,6 +3241,10 @@ internal class Game : ISaveGameState
         }
     }
 
+    /// <summary>
+    /// Returns an effective attribute set for the player which is built from the player's race, character class, mutations, and wielded equipment.
+    /// </summary>
+    /// <returns></returns>
     private EffectiveAttributeSet BuildEffectiveAttributeSetForPlayer()
     {
         EffectiveAttributeSet effectiveAttributeSet = new EffectiveAttributeSet(this);
@@ -3242,15 +3252,13 @@ internal class Game : ISaveGameState
         // Squash, refresh and apply the character class attributes.  The character class selection may not have been performed at 
         if (CharacterClass is not null)
         {
-            CharacterClass.RefreshAndSquashAttributeSet();
-            effectiveAttributeSet.MergeAttributeSet(CharacterClass.AttributeSet);
+            effectiveAttributeSet.MergeAttributeSet(CharacterClass.GetEffectiveAttributeSet());
         }
 
         if (Race is not null)
         {
             // Squash, refresh and apply the race attributes.
-            Race.RefreshAndSquashAttributeSet();
-            effectiveAttributeSet.MergeAttributeSet(Race.AttributeSet);
+            effectiveAttributeSet.MergeAttributeSet(Race.GetEffectiveAttributeSet());
         }
 
         // Apply all of the mutations that the player has.        
@@ -3336,7 +3344,6 @@ internal class Game : ISaveGameState
         UseDevice = AttributeSet.GetInt(nameof(UseDeviceAttribute)) +
             (AttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)) * ExperienceLevel.Value) / 10 +
             SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)).IntUseDeviceBonus;
-        SkillSearching = AttributeSet.GetInt(nameof(SearchAttribute));
         SkillStealth = AttributeSet.GetInt(nameof(StealthAttribute));
         if (SkillStealth > 30)
         {
@@ -3459,8 +3466,7 @@ internal class Game : ISaveGameState
         int extraBlows = extraShots = 0;
         if (Race is not null)
         {
-            ComputedDisarmTraps = Race.AttributeSet.GetInt(nameof(DisarmTrapsAttribute)) + CharacterClass.AttributeSet.GetInt(nameof(DisarmTrapsAttribute)); // done
-            SkillPerception = Race.BasePerception + CharacterClass.BasePerception; // added to attributes
+            ComputedDisarmTraps = Race.GetEffectiveAttributeSet().GetInt(nameof(DisarmTrapsAttribute)) + CharacterClass.GetEffectiveAttributeSet().GetInt(nameof(DisarmTrapsAttribute)); // done
             SkillMelee = Race.MeleeToHit + CharacterClass.MeleeToHit; // this appears to be tohit
             SkillRanged = Race.RangedToHit + CharacterClass.RangedToHit; // added rangedtohit
             SkillThrowing = Race.RangedToHit + CharacterClass.RangedToHit; // added throwingtohit
@@ -3468,7 +3474,6 @@ internal class Game : ISaveGameState
         Tunnel = 0;
         MeleeAttacksPerRound = 1;
         MissileAttacksPerRound = 1;
-        SkillPerception += SkillSearching;
         foreach (EquipmentWieldSlot equipmentWieldSlot in SingletonRepository.Get<EquipmentWieldSlot>())
         {
             foreach (int i in equipmentWieldSlot.InventorySlots)
@@ -3476,7 +3481,6 @@ internal class Game : ISaveGameState
                 Item? oPtr = GetInventoryItem(i);
                 if (oPtr != null)
                 {
-                    SkillPerception += oPtr.EffectiveAttributeSet.Search * 5;
                     Tunnel += oPtr.EffectiveAttributeSet.Tunnel * 20;
                     extraBlows += oPtr.EffectiveAttributeSet.Attacks;
                     if (oPtr.EffectiveAttributeSet.Get<BitwiseOrEffectiveAttributeValue>(nameof(XtraShotsAttribute)).Get())
@@ -8500,14 +8504,11 @@ internal class Game : ISaveGameState
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateDistancesFlaggedAction)).Set();
         RefreshMap.SetChangedFlag(); // TODO: Needs to convert to dependencies in the MapWidget
 
-        if (SkillPerception >= 50 || 0 == RandomLessThan(50 - SkillPerception))
+        // Run the search sript, if we're actively searching or perception percentage roll.
+        if (IsSearching || PerformPerceptionTest)
         {
             RunScript(nameof(SearchScript));
         }        
-        else if (IsSearching) // If we're actively searching then always do it
-        {
-            RunScript(nameof(SearchScript));
-        }
 
         // Pick up an object on our tile if there is one
         StepOnGrid(!dontPickup);

@@ -13,7 +13,6 @@ internal class RangerCharacterClass : CharacterClass
         (1, null, nameof(RangerCharacterClassItemEnhancement)) 
     };
     public override string Title => "Ranger";
-    public override int BasePerception => 16;
     public override int MeleeToHit => 56;
     public override int RangedToHit => 72;
     public override int DisarmBonusPerLevel => 8;

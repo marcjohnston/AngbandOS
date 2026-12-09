@@ -18,6 +18,7 @@ public class PaladinCharacterClassItemEnhancement : ItemEnhancementGameConfigura
         (nameof(UseDeviceAttribute), "24"),
         (nameof(UseDeviceBonusPerLevelAttribute), "10"),
         (nameof(SearchAttribute), "12"),
-        (nameof(StealthAttribute), "2")
+        (nameof(StealthAttribute), "2"),
+        (nameof(PerceptionAttribute), "4"),
     };
 }

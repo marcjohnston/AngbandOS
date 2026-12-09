@@ -16,7 +16,6 @@ internal class MonkCharacterClass : CharacterClass
         (25, false, nameof(MonkCharacterClassLevel25ItemEnhancement))
     };
     public override string Title => "Monk";
-    public override int BasePerception => 24;
     public override int MeleeToHit => 64;
     public override int RangedToHit => 50;
     public override int DisarmBonusPerLevel => 15;

@@ -20,5 +20,6 @@ public class HalfTitanRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "5"),
         (nameof(BonusStrengthAttribute), "5"),
         (nameof(UseDeviceAttribute), "5"),
+        (nameof(PerceptionAttribute), "16"),
     };
 }

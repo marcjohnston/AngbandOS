@@ -12,7 +12,6 @@ public class MiriNigriRace : RaceGameConfiguration
         (1, nameof(MiriNigriRaceItemEnhancement)) 
     };
     public override string Title => "Miri Nigri";
-    public override int BasePerception => 5;
     public override int MeleeToHit => 12;
     public override int RangedToHit => 5;
     public override int HitDieBonus => 11;

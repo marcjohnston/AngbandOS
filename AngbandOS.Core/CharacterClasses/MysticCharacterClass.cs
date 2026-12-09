@@ -20,7 +20,6 @@ internal class MysticCharacterClass : CharacterClass
     public override bool IsMartialArtist => true;
     public override string Title => "Mystic";
     public override bool RenderSpellsPerLevel => false;
-    public override int BasePerception => 24;
     public override int MeleeToHit => 64;
     public override int RangedToHit => 50;
     public override int DisarmBonusPerLevel => 14;

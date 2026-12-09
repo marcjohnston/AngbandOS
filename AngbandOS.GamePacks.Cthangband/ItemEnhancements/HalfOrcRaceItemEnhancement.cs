@@ -19,5 +19,6 @@ public class HalfOrcRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "-1"),
         (nameof(BonusStrengthAttribute), "2"),
         (nameof(UseDeviceAttribute), "-3"),
+        (nameof(PerceptionAttribute), "14"),
     };
 }

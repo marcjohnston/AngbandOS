@@ -13,7 +13,6 @@ public class MindFlayerRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusConstitutionAttribute), "-2"),
         (nameof(BonusWisdomAttribute), "4"),
         (nameof(BonusIntelligenceAttribute), "4"),
-        (nameof(BonusDexterityAttribute), "0"),
         (nameof(ValueAttribute), "1350"),
         (nameof(InfraVisionAttribute), "4"),
         (nameof(DisarmTrapsAttribute), "10"),
@@ -21,5 +20,6 @@ public class MindFlayerRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "2"),
         (nameof(SearchAttribute), "25"),
         (nameof(UseDeviceAttribute), "25"),
+        (nameof(PerceptionAttribute), "24"),
     };
 }

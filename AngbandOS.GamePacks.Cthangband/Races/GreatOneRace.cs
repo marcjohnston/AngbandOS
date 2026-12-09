@@ -12,7 +12,6 @@ public class GreatOneRace : RaceGameConfiguration
         (1, nameof(GreatOneRaceItemEnhancement)) 
     };
     public override string Title => "Great One";
-    public override int BasePerception => 13;
     public override int MeleeToHit => 15;
     public override int RangedToHit => 10;
     public override int HitDieBonus => 10;

@@ -21,5 +21,6 @@ public class YeekRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "3"),
         (nameof(SearchAttribute), "25"),
         (nameof(UseDeviceAttribute), "4"),
+        (nameof(PerceptionAttribute), "30"),
     };
 }

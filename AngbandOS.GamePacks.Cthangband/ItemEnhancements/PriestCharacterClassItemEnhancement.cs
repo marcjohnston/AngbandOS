@@ -18,6 +18,7 @@ public class PriestCharacterClassItemEnhancement : ItemEnhancementGameConfigurat
         (nameof(UseDeviceAttribute), "30"),
         (nameof(UseDeviceBonusPerLevelAttribute), "10"),
         (nameof(SearchAttribute), "16"),
-        (nameof(StealthAttribute), "3")
+        (nameof(StealthAttribute), "3"),
+        (nameof(PerceptionAttribute), "16"),
     };
 }

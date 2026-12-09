@@ -20,5 +20,6 @@ public class DwarfRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "35"),
         (nameof(BonusStrengthAttribute), "2"),
         (nameof(UseDeviceAttribute), "9"),
+        (nameof(PerceptionAttribute), "20"),
     };
 }

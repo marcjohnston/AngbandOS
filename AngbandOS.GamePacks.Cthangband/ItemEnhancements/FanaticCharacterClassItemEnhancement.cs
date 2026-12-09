@@ -22,6 +22,7 @@ public class FanaticCharacterClassItemEnhancement : ItemEnhancementGameConfigura
         (nameof(UseDeviceAttribute), "24"),
         (nameof(UseDeviceBonusPerLevelAttribute), "11"),
         (nameof(SearchAttribute), "14"),
-        (nameof(StealthAttribute), "2")
+        (nameof(StealthAttribute), "2"),
+        (nameof(PerceptionAttribute), "24"),
     };
 }

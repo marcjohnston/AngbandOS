@@ -17,7 +17,6 @@ internal class DruidCharacterClass : CharacterClass
     public override int? AttackAndDamageBonusForUnpriestlyWeapon => -2;
 
     public override int? SpellMinFailChance => 5;
-    public override int BasePerception => 8;
     public override int MeleeToHit => 48;
     public override int RangedToHit => 36;
     public override int DisarmBonusPerLevel => 8;

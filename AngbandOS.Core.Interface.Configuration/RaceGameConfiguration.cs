@@ -34,11 +34,6 @@ public class RaceGameConfiguration : NonCompositeSingletonGameConfiguration
         Description = "Defines the race's bonus or penalty to ranged attack accuracy.")]
     public virtual int RangedToHit { get; set; }
 
-    [ConfigurationProperty("int",
-        Title = "Base Perception",
-        Description = "Defines the race's base perception ability.")]
-    public virtual int BasePerception { get; set; } = 0;
-
     [ConfigurationProperty("string[]",
         Title = "Available Character Classes",
         Description = "Specifies the character classes that can be selected when creating a character of this race.")]

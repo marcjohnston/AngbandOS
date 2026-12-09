@@ -18,6 +18,7 @@ public class RangerCharacterClassItemEnhancement : ItemEnhancementGameConfigurat
         (nameof(UseDeviceAttribute), "32"),
         (nameof(UseDeviceBonusPerLevelAttribute), "10"),
         (nameof(SearchAttribute), "24"),
-        (nameof(StealthAttribute), "4")
+        (nameof(StealthAttribute), "4"),
+        (nameof(PerceptionAttribute), "32"),
     };
 }

@@ -15,7 +15,6 @@ internal class PaladinCharacterClass : CharacterClass
         (40, null, nameof(PaladinCharacterClassLevel40ItemEnhancement))
     };
     public override string Title => "Paladin";
-    public override int BasePerception => 2;
     public override int MeleeToHit => 68;
     public override int RangedToHit => 40;
     public override int DisarmBonusPerLevel => 7;

@@ -24,5 +24,6 @@ public class GolemRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "-5"),
         (nameof(BonusStrengthAttribute), "4"),
         (nameof(UseDeviceAttribute), "-5"),
+        (nameof(PerceptionAttribute), "16"),
     };
 }

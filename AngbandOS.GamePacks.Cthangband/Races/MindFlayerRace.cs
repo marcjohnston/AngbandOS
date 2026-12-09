@@ -14,7 +14,6 @@ public class MindFlayerRace : RaceGameConfiguration
         (30, nameof(MindFlayerRaceLevel30ItemEnhancement))
     };
     public override string Title => "Mind Flayer";
-    public override int BasePerception => 12;
     public override int MeleeToHit => -10;
     public override int RangedToHit => -5;
     public override int HitDieBonus => 9;

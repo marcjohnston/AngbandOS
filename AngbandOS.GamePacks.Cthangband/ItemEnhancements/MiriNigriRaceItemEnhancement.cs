@@ -20,5 +20,6 @@ public class MiriNigriRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "-1"),
         (nameof(SearchAttribute), "-5"),
         (nameof(UseDeviceAttribute), "-2"),
+        (nameof(PerceptionAttribute), "10"),
     };
 }

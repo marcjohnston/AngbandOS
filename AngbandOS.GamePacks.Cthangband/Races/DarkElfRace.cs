@@ -13,7 +13,6 @@ public class DarkElfRace : RaceGameConfiguration
         (20, nameof(DarkElfRaceLevel20ItemEnhancement))
     };
     public override string Title => "Dark Elf";
-    public override int BasePerception => 12;
     public override int MeleeToHit => -5;
     public override int RangedToHit => 10;
     public override int HitDieBonus => 9;

@@ -13,7 +13,6 @@ public class ZombieRace : RaceGameConfiguration
         (5, nameof(ZombieRaceLevel5ItemEnhancement))
     };
     public override string Title => "Zombie";
-    public override int BasePerception => 5;
     public override int MeleeToHit => 15;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 13;

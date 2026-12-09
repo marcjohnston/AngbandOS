@@ -20,5 +20,6 @@ public class ImpRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "-5"),
         (nameof(BonusStrengthAttribute), "-1"),
         (nameof(UseDeviceAttribute), "2"),
+        (nameof(PerceptionAttribute), "20"),
     };
 }

@@ -12,7 +12,6 @@ public class HumanRace : RaceGameConfiguration
         (1, nameof(HumanRaceItemEnhancement)) 
     };
     public override string Title => "Human";
-    public override int BasePerception => 10;
     public override int MeleeToHit => 0;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 10;

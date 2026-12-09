@@ -18,9 +18,9 @@ public class KlackonRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(InfraVisionAttribute), "2"),
         (nameof(DisarmTrapsAttribute), "10"),
         (nameof(SavingThrowAttribute), "5"),
-        (nameof(StealthAttribute), "0"),
         (nameof(SearchAttribute), "-5"),
         (nameof(BonusStrengthAttribute), "2"),
         (nameof(UseDeviceAttribute), "5"),
+        (nameof(PerceptionAttribute), "20"),
     };
 }

@@ -177,7 +177,7 @@ internal class SelfKnowledgeScript : Script, IScript, ICastSpellScript, IEatOrQu
         {
             info[infoCount++] = "You cannot teleport.";
         }
-        if (Game.CharacterClass.AttributeSet.GetInt(nameof(GlowRadiusAttribute)) > 0 || Game.Race.AttributeSet.GetInt(nameof(GlowRadiusAttribute)) > 0)
+        if (Game.AttributeSet.GetInt(nameof(GlowRadiusAttribute)) > 0)
         {
             info[infoCount++] = "Your skin glows in the dark.";
         }

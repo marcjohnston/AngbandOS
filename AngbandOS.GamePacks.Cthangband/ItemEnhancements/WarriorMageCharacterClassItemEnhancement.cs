@@ -18,6 +18,7 @@ public class WarriorMageCharacterClassItemEnhancement : ItemEnhancementGameConfi
         (nameof(UseDeviceAttribute), "30"),
         (nameof(UseDeviceBonusPerLevelAttribute), "10"),
         (nameof(SearchAttribute), "18"),
-        (nameof(StealthAttribute), "3")
+        (nameof(StealthAttribute), "3"),
+        (nameof(PerceptionAttribute), "32"),
     };
 }

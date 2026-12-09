@@ -18,6 +18,7 @@ public class MysticCharacterClassItemEnhancement : ItemEnhancementGameConfigurat
         (nameof(UseDeviceAttribute), "30"),
         (nameof(UseDeviceBonusPerLevelAttribute), "11"),
         (nameof(SearchAttribute), "32"),
-        (nameof(StealthAttribute), "6")
+        (nameof(StealthAttribute), "6"),
+        (nameof(PerceptionAttribute), "48"),
     };
 }

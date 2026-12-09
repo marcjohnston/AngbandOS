@@ -18,6 +18,7 @@ public class MindcrafterCharacterClassItemEnhancement : ItemEnhancementGameConfi
         (nameof(UseDeviceAttribute), "30"),
         (nameof(UseDeviceBonusPerLevelAttribute), "10"),
         (nameof(SearchAttribute), "22"),
-        (nameof(StealthAttribute), "4")
+        (nameof(StealthAttribute), "4"),
+        (nameof(PerceptionAttribute), "32"),
     };
 }

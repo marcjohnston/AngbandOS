@@ -14,7 +14,6 @@ public class ImpRace : RaceGameConfiguration
         (20, nameof(ImpRaceLevel20ItemEnhancement))
     };
     public override string Title => "Imp";
-    public override int BasePerception => 10;
     public override int MeleeToHit => 5;
     public override int RangedToHit => -5;
     public override int HitDieBonus => 10;

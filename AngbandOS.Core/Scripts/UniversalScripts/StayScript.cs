@@ -20,7 +20,7 @@ internal class StayScript : UniversalScript
         Game.EnergyUse = 100;
 
         // Periodically search if we're not actively in search mode
-        if (Game.IsSearching || Game.SkillPerception >= 50 || Game.RandomLessThan(50 - Game.SkillPerception) == 0)
+        if (Game.IsSearching || Game.PerformPerceptionTest)
         {
             Game.RunScript(nameof(SearchScript));
         }

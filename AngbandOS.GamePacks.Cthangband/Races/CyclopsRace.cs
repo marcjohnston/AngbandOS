@@ -12,7 +12,6 @@ public class CyclopsRace : RaceGameConfiguration
         (1, nameof(CyclopsRaceItemEnhancement)) 
     };
     public override string Title => "Cyclops";
-    public override int BasePerception => 5;
     public override int MeleeToHit => 20;
     public override int RangedToHit => 12;
     public override int HitDieBonus => 13;

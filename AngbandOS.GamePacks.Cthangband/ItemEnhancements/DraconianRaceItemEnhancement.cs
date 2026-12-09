@@ -20,5 +20,6 @@ public class DraconianRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "5"),
         (nameof(BonusStrengthAttribute), "2"),
         (nameof(UseDeviceAttribute), "5"),
+        (nameof(PerceptionAttribute), "20"),
     };
 }

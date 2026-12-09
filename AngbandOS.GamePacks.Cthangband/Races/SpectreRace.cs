@@ -13,7 +13,6 @@ public class SpectreRace : RaceGameConfiguration
         (35, nameof(SpectreRaceLevel35ItemEnhancement))
     };
     public override string Title => "Spectre";
-    public override int BasePerception => 14;
     public override int MeleeToHit => -15;
     public override int RangedToHit => -5;
     public override int HitDieBonus => 7;

@@ -15,7 +15,6 @@ internal class RogueCharacterClass : CharacterClass
     };
     public override bool CanBackstab => true;
     public override string Title => "Rogue";
-    public override int BasePerception => 24;
     public override string TarotDrawRollExpression => "1d110+X/5";
     public override int MeleeToHit => 60;
     public override int RangedToHit => 66;

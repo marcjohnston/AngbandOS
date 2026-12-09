@@ -13,7 +13,6 @@ public class SkeletonRace : RaceGameConfiguration
         (10, nameof(SkeletonRaceLevel10ItemEnhancement))
     };
     public override string Title => "Skeleton";
-    public override int BasePerception => 8;
     public override int MeleeToHit => 10;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 10;

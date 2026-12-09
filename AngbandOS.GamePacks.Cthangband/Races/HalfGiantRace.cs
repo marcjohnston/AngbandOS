@@ -12,7 +12,6 @@ public class HalfGiantRace : RaceGameConfiguration
         (1, nameof(HalfGiantRaceItemEnhancement)) 
     };
     public override string Title => "Half Giant";
-    public override int BasePerception => 5;
     public override int MeleeToHit => 25;
     public override int RangedToHit => 5;
     public override int HitDieBonus => 13;

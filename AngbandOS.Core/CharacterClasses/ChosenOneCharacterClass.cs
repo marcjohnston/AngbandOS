@@ -39,7 +39,6 @@ internal class ChosenOneCharacterClass : CharacterClass
         (50, null, nameof(ChosenOneCharacterClassLevel50ItemEnhancement)),
     };
     public override string Title => "Chosen One";
-    public override int BasePerception => 4;
     public override int MeleeToHit => 50;
     public override int RangedToHit => 32;
     public override int DisarmBonusPerLevel => 12;

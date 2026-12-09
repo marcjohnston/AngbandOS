@@ -10,12 +10,10 @@ public class SkeletonRaceItemEnhancement : ItemEnhancementGameConfiguration
     };
     public override (string AttributeName, string Expression)[]? SummationAttributeAndExpressionBindings => new (string AttributeName, string Expression)[]
     {
-        (nameof(BonusStrengthAttribute), "0"),
         (nameof(BonusCharismaAttribute), "-4"),
         (nameof(BonusConstitutionAttribute), "1"),
         (nameof(BonusWisdomAttribute), "-2"),
         (nameof(BonusIntelligenceAttribute), "-2"),
-        (nameof(BonusDexterityAttribute), "0"),
         (nameof(ValueAttribute), "-5400"),
         (nameof(InfraVisionAttribute), "2"),
         (nameof(DisarmTrapsAttribute), "-5"),
@@ -23,5 +21,6 @@ public class SkeletonRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "-1"),
         (nameof(SearchAttribute), "-5"),
         (nameof(UseDeviceAttribute), "-5"),
+        (nameof(PerceptionAttribute), "16"),
     };
 }

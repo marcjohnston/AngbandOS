@@ -13,7 +13,6 @@ public class YeekRace : RaceGameConfiguration
         (20, nameof(YeekRaceLevel20ItemEnhancement))
     };
     public override string Title => "Yeek";
-    public override int BasePerception => 15;
     public override int MeleeToHit => -5;
     public override int RangedToHit => -5;
     public override int HitDieBonus => 7;

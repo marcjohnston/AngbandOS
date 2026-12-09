@@ -12,7 +12,6 @@ public class HalfElfRace : RaceGameConfiguration
         (1, nameof(HalfElfRaceItemEnhancement)) 
     };
     public override string Title => "Half Elf";
-    public override int BasePerception => 11;
     public override int MeleeToHit => -1;
     public override int RangedToHit => 5;
     public override int HitDieBonus => 9;

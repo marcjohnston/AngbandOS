@@ -25,5 +25,6 @@ public class VampireRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "4"),
         (nameof(SearchAttribute), "5"),
         (nameof(UseDeviceAttribute), "10"),
+        (nameof(PerceptionAttribute), "16"),
     };
 }

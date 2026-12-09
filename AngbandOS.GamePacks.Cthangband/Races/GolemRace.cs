@@ -13,7 +13,6 @@ public class GolemRace : RaceGameConfiguration
         (35, nameof(GolemRaceLevel35ItemEnhancement))
     };
     public override string Title => "Golem";
-    public override int BasePerception => 8;
     public override int MeleeToHit => 20;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 12;

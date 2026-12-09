@@ -12,7 +12,6 @@ public class NibelungRace : RaceGameConfiguration
         (1, nameof(NibelungRaceItemEnhancement)) 
     };
     public override string Title => "Nibelung";
-    public override int BasePerception => 10;
     public override int MeleeToHit => 9;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 11;

@@ -15,7 +15,6 @@ internal class MageCharacterClass : CharacterClass
     public override int FriendsUpkeepDivider => 15;
     public override string Title => "Mage";
     public override int? SpellMinFailChance => 5;
-    public override int BasePerception => 20;
     public override string InvokeSpiritsBeamProbabilityRollExpression => "X";
     public override string SpellOfWonderBeamProbabilityRollExpression => "X";
     public override int MeleeToHit => 34;

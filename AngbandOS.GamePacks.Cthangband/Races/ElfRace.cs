@@ -12,7 +12,6 @@ public class ElfRace : RaceGameConfiguration
         (1, nameof(ElfRaceItemEnhancement)) 
     };
     public override string Title => "Elf";
-    public override int BasePerception => 12;
     public override int MeleeToHit => -5;
     public override int RangedToHit => 15;
     public override int HitDieBonus => 8;

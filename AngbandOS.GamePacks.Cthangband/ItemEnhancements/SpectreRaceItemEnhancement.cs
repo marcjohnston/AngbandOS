@@ -26,5 +26,6 @@ public class SpectreRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "5"),
         (nameof(SearchAttribute), "25"),
         (nameof(UseDeviceAttribute), "25"),
+        (nameof(PerceptionAttribute), "28"),
     };
 }

@@ -12,7 +12,6 @@ public class TchoTchoRace : RaceGameConfiguration
         (1, nameof(TchoTchoRaceItemEnhancement)) 
     };
     public override string Title => "Tcho-Tcho";
-    public override int BasePerception => 7;
     public override int MeleeToHit => 12;
     public override int RangedToHit => 10;
     public override int HitDieBonus => 11;

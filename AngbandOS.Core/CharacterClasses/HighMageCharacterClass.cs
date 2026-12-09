@@ -19,7 +19,6 @@ internal class HighMageCharacterClass : CharacterClass
     public override string TarotDrawRollExpression => "1d110+X/5";
     public override double ManaFactor => 1.25;
     public override int? SpellMinFailChance => 5;
-    public override int BasePerception => 20;
     public override int MeleeToHit => 34;
     public override int RangedToHit => 20;
     public override int DisarmBonusPerLevel => 7;

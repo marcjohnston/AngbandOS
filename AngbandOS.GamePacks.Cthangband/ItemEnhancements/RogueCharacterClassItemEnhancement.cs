@@ -18,6 +18,7 @@ public class RogueCharacterClassItemEnhancement : ItemEnhancementGameConfigurati
         (nameof(UseDeviceAttribute), "32"),
         (nameof(UseDeviceBonusPerLevelAttribute), "10"),
         (nameof(SearchAttribute), "32"),
-        (nameof(StealthAttribute), "6")
+        (nameof(StealthAttribute), "6"),
+        (nameof(PerceptionAttribute), "48"),
     };
 }

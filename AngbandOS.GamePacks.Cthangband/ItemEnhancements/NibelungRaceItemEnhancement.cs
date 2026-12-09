@@ -13,7 +13,6 @@ public class NibelungRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusConstitutionAttribute), "2"),
         (nameof(BonusWisdomAttribute), "2"),
         (nameof(BonusIntelligenceAttribute), "-1"),
-        (nameof(BonusDexterityAttribute), "0"),
         (nameof(ValueAttribute), "3000"),
         (nameof(InfraVisionAttribute), "5"),
         (nameof(DisarmTrapsAttribute), "3"),
@@ -21,5 +20,6 @@ public class NibelungRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(StealthAttribute), "1"),
         (nameof(SearchAttribute), "25"),
         (nameof(UseDeviceAttribute), "5"),
+        (nameof(PerceptionAttribute), "20"),
     };
 }

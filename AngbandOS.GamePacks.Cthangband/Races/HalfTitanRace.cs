@@ -12,7 +12,6 @@ public class HalfTitanRace : RaceGameConfiguration
         (1, nameof(HalfTitanRaceItemEnhancement)) 
     };
     public override string Title => "Half Titan";
-    public override int BasePerception => 8;
     public override int MeleeToHit => 25;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 14;

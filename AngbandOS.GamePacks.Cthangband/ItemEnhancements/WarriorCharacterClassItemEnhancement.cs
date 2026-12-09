@@ -18,6 +18,7 @@ public class WarriorCharacterClassItemEnhancement : ItemEnhancementGameConfigura
         (nameof(UseDeviceAttribute), "18"),
         (nameof(UseDeviceBonusPerLevelAttribute), "7"),
         (nameof(SearchAttribute), "14"),
-        (nameof(StealthAttribute), "2")
+        (nameof(StealthAttribute), "2"),
+        (nameof(PerceptionAttribute), "4"),
     };
 }

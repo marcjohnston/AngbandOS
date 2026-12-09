@@ -34,12 +34,14 @@ internal class ConfirmationBirthStage : BirthStage
             }
 
             // Adjust each ability with the race and character class bonuses. The bonuses are applied to the innate max value to get the adjusted value.
-            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(CharismaAbility)), Game.Race.AttributeSet.GetInt(nameof(BonusCharismaAttribute)) + Game.CharacterClass.AttributeSet.GetInt(nameof(BonusCharismaAttribute)) + Game.Race.AttributeSet.GetInt(nameof(BonusCharismaAttribute)));
-            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)), Game.Race.AttributeSet.GetInt(nameof(BonusConstitutionAttribute)) + Game.CharacterClass.AttributeSet.GetInt(nameof(BonusConstitutionAttribute)) + Game.Race.AttributeSet.GetInt(nameof(BonusCharismaAttribute)));
-            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(DexterityAbility)), Game.Race.AttributeSet.GetInt(nameof(BonusDexterityAttribute)) + Game.CharacterClass.AttributeSet.GetInt(nameof(BonusDexterityAttribute)) + Game.Race.AttributeSet.GetInt(nameof(BonusCharismaAttribute)));
-            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)), Game.Race.AttributeSet.GetInt(nameof(BonusIntelligenceAttribute)) + Game.CharacterClass.AttributeSet.GetInt(nameof(BonusIntelligenceAttribute)) + Game.Race.AttributeSet.GetInt(nameof(BonusIntelligenceAttribute)));
-            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)), Game.Race.AttributeSet.GetInt(nameof(BonusStrengthAttribute)) + Game.CharacterClass.AttributeSet.GetInt(nameof(BonusStrengthAttribute)) + Game.Race.AttributeSet.GetInt(nameof(BonusStrengthAttribute)));
-            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility)), Game.Race.AttributeSet.GetInt(nameof(BonusWisdomAttribute)) + Game.CharacterClass.AttributeSet.GetInt(nameof(BonusWisdomAttribute)) + Game.Race.AttributeSet.GetInt(nameof(BonusWisdomAttribute)));
+            ReadOnlyAttributeSet characterClassAttributeSet = Game.CharacterClass.GetEffectiveAttributeSet();
+            ReadOnlyAttributeSet raceAttributeSet = Game.Race.GetEffectiveAttributeSet();
+            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(CharismaAbility)), raceAttributeSet.GetInt(nameof(BonusCharismaAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusCharismaAttribute)) + raceAttributeSet.GetInt(nameof(BonusCharismaAttribute)));
+            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)), raceAttributeSet.GetInt(nameof(BonusConstitutionAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusConstitutionAttribute)) + raceAttributeSet.GetInt(nameof(BonusCharismaAttribute)));
+            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(DexterityAbility)), raceAttributeSet.GetInt(nameof(BonusDexterityAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusDexterityAttribute)) + raceAttributeSet.GetInt(nameof(BonusCharismaAttribute)));
+            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)), raceAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)) + raceAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)));
+            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)), raceAttributeSet.GetInt(nameof(BonusStrengthAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusStrengthAttribute)) + raceAttributeSet.GetInt(nameof(BonusStrengthAttribute)));
+            AdjustAbility(Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility)), raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)) + characterClassAttributeSet.GetInt(nameof(BonusWisdomAttribute)) + raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)));
 
             // The prime stat must be least 14, otherwise we need to reroll the stats. This is a requirement for the game to be playable.
             if (Game.CharacterClass.PrimeStatAbility.InnateMax >= 14)

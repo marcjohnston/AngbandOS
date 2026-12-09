@@ -20,7 +20,6 @@ internal class MindcrafterCharacterClass : CharacterClass
     };
     public override string Title => "Mindcrafter";
     public override bool RenderSpellsPerLevel => false;
-    public override int BasePerception => 16;
     public override int MeleeToHit => 50;
     public override int RangedToHit => 40;
     public override int DisarmBonusPerLevel => 10;

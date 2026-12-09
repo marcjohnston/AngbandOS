@@ -18,6 +18,7 @@ public class DruidCharacterClassItemEnhancement : ItemEnhancementGameConfigurati
         (nameof(UseDeviceAttribute), "30"),
         (nameof(UseDeviceBonusPerLevelAttribute), "10"),
         (nameof(SearchAttribute), "20"),
-        (nameof(StealthAttribute), "4")
+        (nameof(StealthAttribute), "4"),
+        (nameof(PerceptionAttribute), "18"),
     };
 }

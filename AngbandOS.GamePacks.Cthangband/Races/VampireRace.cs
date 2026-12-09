@@ -12,7 +12,6 @@ public class VampireRace : RaceGameConfiguration
         (1, nameof(VampireRaceItemEnhancement)) 
     };
     public override string Title => "Vampire";
-    public override int BasePerception => 8;
     public override int MeleeToHit => 5;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 11;

@@ -13,7 +13,6 @@ internal class WarriorMageCharacterClass : CharacterClass
         (1, null, nameof(WarriorMageCharacterClassItemEnhancement)) 
     };
     public override string Title => "Warrior-Mage";
-    public override int BasePerception => 16;
     public override int MeleeToHit => 50;
     public override int RangedToHit => 26;
     public override int DisarmBonusPerLevel => 7;

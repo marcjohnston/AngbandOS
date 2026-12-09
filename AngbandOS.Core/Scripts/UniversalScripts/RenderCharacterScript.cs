@@ -168,40 +168,42 @@ internal class RenderCharacterScript : UniversalScript
         Game.Screen.Print(ColorEnum.Red, "Reduced", row - 1, statCol + 36);
 
         // Render the ability scores
+        ReadOnlyAttributeSet characterClassAttributeSet = Game.CharacterClass.GetEffectiveAttributeSet();
+        ReadOnlyAttributeSet raceAttributeSet = Game.Race.GetEffectiveAttributeSet();
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(CharismaAbility)), 
-            Game.Race.AttributeSet.GetInt(nameof(BonusCharismaAttribute)),
-            Game.CharacterClass.AttributeSet.GetInt(nameof(BonusCharismaAttribute)),
+            raceAttributeSet.GetInt(nameof(BonusCharismaAttribute)),
+            characterClassAttributeSet.GetInt(nameof(BonusCharismaAttribute)),
             Game.EquipmentAttributeSet.GetInt(nameof(BonusCharismaAttribute)),
             row + 0, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)),
-            Game.Race.AttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
-            Game.CharacterClass.AttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
+            raceAttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
+            characterClassAttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
             Game.EquipmentAttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
             row + 1, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(DexterityAbility)),
-            Game.Race.AttributeSet.GetInt(nameof(BonusDexterityAttribute)),
-            Game.CharacterClass.AttributeSet.GetInt(nameof(BonusDexterityAttribute)),
+            raceAttributeSet.GetInt(nameof(BonusDexterityAttribute)),
+            characterClassAttributeSet.GetInt(nameof(BonusDexterityAttribute)),
             Game.EquipmentAttributeSet.GetInt(nameof(BonusDexterityAttribute)),
             row + 2, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)),
-            Game.Race.AttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
-            Game.CharacterClass.AttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
+            raceAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
+            characterClassAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
             Game.EquipmentAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
             row + 3, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)),
-            Game.Race.AttributeSet.GetInt(nameof(BonusStrengthAttribute)),
-            Game.CharacterClass.AttributeSet.GetInt(nameof(BonusStrengthAttribute)),
+            raceAttributeSet.GetInt(nameof(BonusStrengthAttribute)),
+            characterClassAttributeSet.GetInt(nameof(BonusStrengthAttribute)),
             Game.EquipmentAttributeSet.GetInt(nameof(BonusStrengthAttribute)),
             row + 4, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility)),
-            Game.Race.AttributeSet.GetInt(nameof(BonusWisdomAttribute)),
-            Game.CharacterClass.AttributeSet.GetInt(nameof(BonusWisdomAttribute)),
+            raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)),
+            characterClassAttributeSet.GetInt(nameof(BonusWisdomAttribute)),
             Game.EquipmentAttributeSet.GetInt(nameof(BonusWisdomAttribute)),
             row + 5, statCol);
 
@@ -393,23 +395,25 @@ internal class RenderCharacterScript : UniversalScript
         int disarmTraps = Game.ComputedDisarmTraps;
         int savingThrow = Game.SkillSavingThrow;
         int stealth = Game.SkillStealth;
-        int perception = Game.SkillPerception;
+
+        int perception = Game.AttributeSet.GetInt(nameof(PerceptionAttribute));
+        int search = Game.AttributeSet.GetInt(nameof(SearchAttribute));
         Game.Screen.Print(ColorEnum.Blue, "Fighting    :", 36, 1);
-        PrintCategorisedNumber(fighting, 12, 36, 15);
+        PrintCategorizedNumber(fighting, 12, 36, 15);
         Game.Screen.Print(ColorEnum.Blue, "Shooting    :", 37, 1);
-        PrintCategorisedNumber(shooting, 12, 37, 15);
+        PrintCategorizedNumber(shooting, 12, 37, 15);
         Game.Screen.Print(ColorEnum.Blue, "Saving Throw:", 38, 1);
-        PrintCategorisedNumber(savingThrow, 6, 38, 15);
+        PrintCategorizedNumber(savingThrow, 6, 38, 15);
         Game.Screen.Print(ColorEnum.Blue, "Stealth     :", 39, 1);
-        PrintCategorisedNumber(stealth, 1, 39, 15);
+        PrintCategorizedNumber(stealth, 1, 39, 15);
         Game.Screen.Print(ColorEnum.Blue, "Perception  :", 36, 28);
-        PrintCategorisedNumber(perception, 6, 36, 42);
+        PrintCategorizedNumber(perception, 6, 36, 42);
         Game.Screen.Print(ColorEnum.Blue, "Searching   :", 37, 28);
-        PrintCategorisedNumber(Game.SkillSearching, 6, 37, 42);
+        PrintCategorizedNumber(search, 6, 37, 42);
         Game.Screen.Print(ColorEnum.Blue, "Disarming   :", 38, 28);
-        PrintCategorisedNumber(disarmTraps, 8, 38, 42);
+        PrintCategorizedNumber(disarmTraps, 8, 38, 42);
         Game.Screen.Print(ColorEnum.Blue, "Magic Device:", 39, 28);
-        PrintCategorisedNumber(Game.UseDevice, 6, 39, 42);
+        PrintCategorizedNumber(Game.UseDevice, 6, 39, 42);
         Game.Screen.Print(ColorEnum.Blue, "Blows/Action:", 36, 55);
         Game.Screen.Print(ColorEnum.Green, $"{Game.MeleeAttacksPerRound}", 36, 69);
         Game.Screen.Print(ColorEnum.Blue, "Tot.Dmg./Act:", 37, 55);
@@ -523,7 +527,7 @@ internal class RenderCharacterScript : UniversalScript
     /// <param name="divider"> The divider for categories </param>
     /// <param name="screenRow"> The row at which to print the text </param>
     /// <param name="screenCol"> The column at which to print the text </param>
-    private void PrintCategorisedNumber(int score, int divider, int screenRow, int screenCol)
+    private void PrintCategorizedNumber(int score, int divider, int screenRow, int screenCol)
     {
         if (divider <= 0)
         {

@@ -12,7 +12,6 @@ public class DwarfRace : RaceGameConfiguration
         (1, nameof(DwarfRaceItemEnhancement)) 
     };
     public override string Title => "Dwarf";
-    public override int BasePerception => 10;
     public override int MeleeToHit => 15;
     public override int RangedToHit => 0;
     public override int HitDieBonus => 11;

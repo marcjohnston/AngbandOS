@@ -12,7 +12,6 @@ public class KoboldRace : RaceGameConfiguration
         (1, nameof(KoboldRaceItemEnhancement)) 
     };
     public override string Title => "Kobold";
-    public override int BasePerception => 8;
     public override int MeleeToHit => 10;
     public override int RangedToHit => -8;
     public override int HitDieBonus => 9;

@@ -18,6 +18,7 @@ public class ChannelerCharacterClassItemEnhancement : ItemEnhancementGameConfigu
         (nameof(UseDeviceAttribute), "40"),
         (nameof(UseDeviceBonusPerLevelAttribute), "13"),
         (nameof(SearchAttribute), "16"),
-        (nameof(StealthAttribute), "3")
+        (nameof(StealthAttribute), "3"),
+        (nameof(PerceptionAttribute), "40"),
     };
 }

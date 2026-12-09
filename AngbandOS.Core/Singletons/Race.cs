@@ -19,7 +19,6 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
         BaseAge = gameConfiguration.BaseAge;
         MeleeToHit = gameConfiguration.MeleeToHit;
         RangedToHit = gameConfiguration.RangedToHit;
-        BasePerception = gameConfiguration.BasePerception;
         RandomSelectionAvailableCharacterClassesBindingKeys = gameConfiguration.RandomSelectionAvailableCharacterClassesBindingKeys;
         ExperienceFactor = gameConfiguration.ExperienceFactor;
         HitDieBonus = gameConfiguration.HitDieBonus;
@@ -50,7 +49,7 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
     /// Refreshed the read-only attribute set.  Performed by the <see cref="UpdateBonusesFlaggedAction"/>.
     /// </summary>
     /// <returns></returns>
-    public void RefreshAndSquashAttributeSet()
+    public ReadOnlyAttributeSet GetEffectiveAttributeSet()
     {
         EffectiveAttributeSet effectiveAttributeSet = new EffectiveAttributeSet(Game);
         if (MinimumExperienceLevelAndEnhancementAttributeSets is not null)
@@ -63,11 +62,11 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
                 }
             }
         }
-        AttributeSet = effectiveAttributeSet.ToReadOnly();
+        return effectiveAttributeSet.ToReadOnly();
     }
 
     /// <summary>
-    /// Generates the <see cref="ReadOnlyAttributeSet"/> for each enhancement.  This process should only be done during birth.  The enhancements may have random
+    /// Generates the <see cref="ReadOnlyAttributeSet"/> for each enhancement.  This process is only done during the birth stage.  The enhancements may have random
     /// configuration embedded and this generate fixes those random values to be used throughout the game.
     /// </summary>
     public void RegenerateAttributeSets()
@@ -85,13 +84,11 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
             }
             MinimumExperienceLevelAndEnhancementAttributeSets = tupleList.ToArray();
         }
-        RefreshAndSquashAttributeSet();
     }
 
     public GameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(
-            (nameof(AttributeSet), saveGameState.CreateDerivedGameStateBag(AttributeSet, typeof(ReadOnlyAttributeSet))),
             (nameof(MinimumExperienceLevelAndEnhancementAttributeSets), saveGameState.CreateTuplesGameStateBag<int, ReadOnlyAttributeSet>(MinimumExperienceLevelAndEnhancementAttributeSets,
                 _minimumExperienceLevel => saveGameState.CreateGameStateBag(_minimumExperienceLevel),
                 _attributeSet => saveGameState.CreateDerivedGameStateBag(_attributeSet, typeof(ReadOnlyAttributeSet))
@@ -174,17 +171,11 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
 
     public void RestoreGame(RestoreGameState restoreGameState) 
     { 
-        AttributeSet = restoreGameState.GetByKey(nameof(AttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(Game, _restoreGameState));
         MinimumExperienceLevelAndEnhancementAttributeSets = restoreGameState.GetByKey(nameof(MinimumExperienceLevelAndEnhancementAttributeSets)).GetTuplesOrDefault<int, ReadOnlyAttributeSet>(
             _restoreGameState => _restoreGameState.GetInt(),
             _restoreGameState => _restoreGameState.GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(Game, _restoreGameState)));
     }
     public void InitializationComplete() { }
-
-    /// <summary>
-    /// Represents a set of generated attributes.
-    /// </summary>
-    public ReadOnlyAttributeSet AttributeSet { get; private set; }
 
     protected (int, string)[]? ExperienceLevelAndEnhancementBindingTuples { get; set; } = null;
     public (int, ItemEnhancement)[]? ExperienceLevelAndEnhancementTuples { get; private set; }
@@ -201,7 +192,6 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
     public int BaseAge { get; set; }
     public int MeleeToHit { get; set; } // THIS HAS BEEN COPIED TO ENHANCEMENT
     public int RangedToHit { get; set; }
-    public int BasePerception { get; set; }
     public string[] RandomSelectionAvailableCharacterClassesBindingKeys { get; } // Character classes permitted for this race.
     public CharacterClass[] RandomSelectionAvailableCharacterClasses { get; private set; }
     
@@ -325,7 +315,6 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
             BaseAge = BaseAge,
             MeleeToHit = MeleeToHit,
             RangedToHit = RangedToHit,
-            BasePerception = BasePerception,
             RandomSelectionAvailableCharacterClassesBindingKeys = RandomSelectionAvailableCharacterClassesBindingKeys,
             ExperienceFactor = ExperienceFactor,
             HitDieBonus = HitDieBonus,

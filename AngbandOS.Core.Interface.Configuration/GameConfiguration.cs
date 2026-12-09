@@ -868,6 +868,12 @@ public class GameConfiguration
         Description = "Target number of monsters to reduce to when compacting.")]
     public virtual int CompactMonsterCutOutTarget { get; set; } = 64;
 
+    [ConfigurationProperty("int",
+        Title = "Minimum Perception Percentage",
+        Description = "The minimum perception percentage.",
+        DefaultValue = new string[] { "2" })]
+    public virtual int MinimumPerceptionPercentage { get; set; } = 2;
+
     [ConfigurationProperty("int?",
         Title = "Max Message Log Length",
         Description = "Number of log items that the message history may store. Null indicates no limit.")]

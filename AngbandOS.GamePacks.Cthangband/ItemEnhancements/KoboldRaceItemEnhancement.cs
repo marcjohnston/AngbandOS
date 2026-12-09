@@ -8,8 +8,6 @@ public class KoboldRaceItemEnhancement : ItemEnhancementGameConfiguration
     public override (string AttributeName, string Expression)[]? SummationAttributeAndExpressionBindings => new (string AttributeName, string Expression)[]
     {
         (nameof(BonusCharismaAttribute), "-4"),
-        (nameof(BonusConstitutionAttribute), "0"),
-        (nameof(BonusWisdomAttribute), "0"),
         (nameof(BonusIntelligenceAttribute), "-1"),
         (nameof(BonusDexterityAttribute), "1"),
         (nameof(ValueAttribute), "-600"),
@@ -20,5 +18,6 @@ public class KoboldRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "5"),
         (nameof(BonusStrengthAttribute), "1"),
         (nameof(UseDeviceAttribute), "-3"),
+        (nameof(PerceptionAttribute), "16"),
     };
 }

@@ -22,7 +22,6 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     public virtual GameStateBag? SaveGame(SaveGameState saveGameState)
     {
         return new DictionaryGameStateBag(
-            (nameof(AttributeSet), saveGameState.CreateDerivedGameStateBag(AttributeSet, typeof(ReadOnlyAttributeSet))),
             (nameof(ExperienceLevelHasHeavyArmorAndEnhancementAttributeSets), saveGameState.CreateTuplesGameStateBag<int, bool?, ReadOnlyAttributeSet>(ExperienceLevelHasHeavyArmorAndEnhancementAttributeSets,
                 _minimumExperienceLevel => saveGameState.CreateGameStateBag(_minimumExperienceLevel),
                 _hasHeavyArmor => saveGameState.CreateGameStateBag(_hasHeavyArmor),
@@ -392,13 +391,14 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     /// </summary>
     public (int, bool?, ItemEnhancement)[]? ExperienceLevelHasHeavyArmorAndEnhancementTuples { get; private set; }
 
-    public ReadOnlyAttributeSet AttributeSet { get; private set; }
+    //public ReadOnlyAttributeSet AttributeSet { get; private set; }
 
     /// <summary>
-    /// Refresh the read-only attribute set based on the experience level heavy armor ratings.  Performed by the <see cref="UpdateBonusesFlaggedAction"/>.
+    /// Return the effective character class attributes based on the experience level heavy armor ratings.  The base attributes that apply and are merged into the effective
+    /// attributes will have been generated during the birth stage and are preserved in the save game.
     /// </summary>
     /// <returns></returns>
-    public void RefreshAndSquashAttributeSet()
+    public ReadOnlyAttributeSet GetEffectiveAttributeSet()
     {
         EffectiveAttributeSet effectiveAttributeSet = new EffectiveAttributeSet(Game);
         if (ExperienceLevelHasHeavyArmorAndEnhancementAttributeSets is not null)
@@ -411,12 +411,12 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
                 }
             }
         }
-        AttributeSet = effectiveAttributeSet.ToReadOnly();
+        return effectiveAttributeSet.ToReadOnly();
     }
 
     /// <summary>
     /// Generates the <see cref="ReadOnlyAttributeSet"/> for each enhancement.  This process should only be done during birth.  The enhancements may have random
-    /// configuration embedded and this generate fixes those random values to be used throughout the game.
+    /// configuration embedded and this generate fixes those random values to be used throughout the game.  These attribute sets are preserved in the save game.
     /// </summary>
     public void RegenerateAttributeSets()
     {
@@ -433,7 +433,7 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
             }
             ExperienceLevelHasHeavyArmorAndEnhancementAttributeSets = tupleList.ToArray();
         }
-        RefreshAndSquashAttributeSet();
+        //RefreshAndSquashAttributeSet();
     }
 
     public void Bind()
@@ -461,7 +461,6 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     }
     public void RestoreGame(RestoreGameState restoreGameState) 
     { 
-        AttributeSet = restoreGameState.GetByKey(nameof(AttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(Game, _restoreGameState));
         ExperienceLevelHasHeavyArmorAndEnhancementAttributeSets = restoreGameState.GetByKey(nameof(ExperienceLevelHasHeavyArmorAndEnhancementAttributeSets)).GetTuplesOrDefault<int, bool?, ReadOnlyAttributeSet>(
             _restoreGameState => _restoreGameState.GetInt(),
             _restoreGameState => _restoreGameState.GetBoolOrDefault(),
@@ -499,8 +498,6 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     public abstract int MeleeToHit { get; }
 
     public abstract int RangedToHit { get; }
-
-    public abstract int BasePerception { get; }
 
     public abstract int DisarmBonusPerLevel { get; }
 

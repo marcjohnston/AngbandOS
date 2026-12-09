@@ -12,7 +12,6 @@ public class HobbitRace : RaceGameConfiguration
         (1, nameof(HobbitRaceItemEnhancement)) 
     };
     public override string Title => "Hobbit";
-    public override int BasePerception => 15;
     public override int MeleeToHit => -10;
     public override int RangedToHit => 20;
     public override int HitDieBonus => 7;

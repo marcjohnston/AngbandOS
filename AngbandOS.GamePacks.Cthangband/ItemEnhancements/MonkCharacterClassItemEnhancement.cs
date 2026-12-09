@@ -18,6 +18,7 @@ public class MonkCharacterClassItemEnhancement : ItemEnhancementGameConfiguratio
         (nameof(UseDeviceAttribute), "32"),
         (nameof(UseDeviceBonusPerLevelAttribute), "12"),
         (nameof(SearchAttribute), "32"),
-        (nameof(StealthAttribute), "6")
+        (nameof(StealthAttribute), "6"),
+        (nameof(PerceptionAttribute), "48"),
     };
 }

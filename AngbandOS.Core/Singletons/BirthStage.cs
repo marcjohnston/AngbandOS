@@ -86,21 +86,23 @@ internal abstract class BirthStage : IGetKey, ISaveGameState
         Game.Screen.Print(ColorEnum.Blue, "Modifications", 28, 45);
         if (Game.CharacterClass is not null)
         {
-            Game.Screen.Print(ColorEnum.Brown, Game.CharacterClass.AttributeSet.GetInt(nameof(BonusStrengthAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 0, 20);
-            Game.Screen.Print(ColorEnum.Brown, Game.CharacterClass.AttributeSet.GetInt(nameof(BonusIntelligenceAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 1, 20);
-            Game.Screen.Print(ColorEnum.Brown, Game.CharacterClass.AttributeSet.GetInt(nameof(BonusWisdomAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 2, 20);
-            Game.Screen.Print(ColorEnum.Brown, Game.CharacterClass.AttributeSet.GetInt(nameof(BonusDexterityAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 3, 20);
-            Game.Screen.Print(ColorEnum.Brown, Game.CharacterClass.AttributeSet.GetInt(nameof(BonusConstitutionAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 4, 20);
-            Game.Screen.Print(ColorEnum.Brown, Game.CharacterClass.AttributeSet.GetInt(nameof(BonusCharismaAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 5, 20);
+            ReadOnlyAttributeSet characterClassAttributeSet = Game.CharacterClass.GetEffectiveAttributeSet();
+            Game.Screen.Print(ColorEnum.Brown, characterClassAttributeSet.GetInt(nameof(BonusStrengthAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 0, 20);
+            Game.Screen.Print(ColorEnum.Brown, characterClassAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 1, 20);
+            Game.Screen.Print(ColorEnum.Brown, characterClassAttributeSet.GetInt(nameof(BonusWisdomAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 2, 20);
+            Game.Screen.Print(ColorEnum.Brown, characterClassAttributeSet.GetInt(nameof(BonusDexterityAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 3, 20);
+            Game.Screen.Print(ColorEnum.Brown, characterClassAttributeSet.GetInt(nameof(BonusConstitutionAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 4, 20);
+            Game.Screen.Print(ColorEnum.Brown, characterClassAttributeSet.GetInt(nameof(BonusCharismaAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 5, 20);
         }
         if (Game.Race is not null)
         {
-            Game.Screen.Print(ColorEnum.Brown, Game.Race.AttributeSet.GetInt(nameof(BonusStrengthAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 0, 14);
-            Game.Screen.Print(ColorEnum.Brown, Game.Race.AttributeSet.GetInt(nameof(BonusIntelligenceAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 1, 14);
-            Game.Screen.Print(ColorEnum.Brown, Game.Race.AttributeSet.GetInt(nameof(BonusWisdomAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 2, 14);
-            Game.Screen.Print(ColorEnum.Brown, Game.Race.AttributeSet.GetInt(nameof(BonusDexterityAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 3, 14);
-            Game.Screen.Print(ColorEnum.Brown, Game.Race.AttributeSet.GetInt(nameof(BonusConstitutionAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 4, 14);
-            Game.Screen.Print(ColorEnum.Brown, Game.Race.AttributeSet.GetInt(nameof(BonusCharismaAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 5, 14);
+            ReadOnlyAttributeSet raceAttributeSet = Game.Race.GetEffectiveAttributeSet();
+            Game.Screen.Print(ColorEnum.Brown, raceAttributeSet.GetInt(nameof(BonusStrengthAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 0, 14);
+            Game.Screen.Print(ColorEnum.Brown, raceAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 1, 14);
+            Game.Screen.Print(ColorEnum.Brown, raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 2, 14);
+            Game.Screen.Print(ColorEnum.Brown, raceAttributeSet.GetInt(nameof(BonusDexterityAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 3, 14);
+            Game.Screen.Print(ColorEnum.Brown, raceAttributeSet.GetInt(nameof(BonusConstitutionAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 4, 14);
+            Game.Screen.Print(ColorEnum.Brown, raceAttributeSet.GetInt(nameof(BonusCharismaAttribute)).ToString("+0;-0;+0").PadLeft(3), 22 + 5, 14);
          }
     }
 }

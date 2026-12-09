@@ -13,7 +13,6 @@ public class HalfTrollRace : RaceGameConfiguration
         (15, nameof(HalfTrollRaceLevel15ItemEnhancement))
     };
     public override string Title => "Half Troll";
-    public override int BasePerception => 5;
     public override int MeleeToHit => 20;
     public override int RangedToHit => -10;
     public override int HitDieBonus => 12;

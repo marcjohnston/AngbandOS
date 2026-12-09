@@ -21,5 +21,6 @@ public class HalfGiantRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "-5"),
         (nameof(BonusStrengthAttribute), "4"),
         (nameof(UseDeviceAttribute), "-8"),
+        (nameof(PerceptionAttribute), "10"),
     };
 }

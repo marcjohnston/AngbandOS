@@ -12,7 +12,6 @@ public class KlackonRace : RaceGameConfiguration
         (1, nameof(KlackonRaceItemEnhancement)) 
     };
     public override string Title => "Klackon";
-    public override int BasePerception => 10;
     public override int MeleeToHit => 5;
     public override int RangedToHit => 5;
     public override int HitDieBonus => 12;

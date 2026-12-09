@@ -78,21 +78,22 @@ internal class CharacterClassSelectionBirthStage : BirthStage
         CharacterClass[] classes = Game.SingletonRepository.Get<CharacterClass>()
             .OrderBy(_characterClass => _characterClass.Title)
             .ToArray();
-        Array.ForEach(classes, _characterClass => _characterClass.RefreshAndSquashAttributeSet());
+        //Array.ForEach(classes, _characterClass => _characterClass.RefreshAndSquashAttributeSet());
 
         CharacterClass characterClass = classes[index];
+        ReadOnlyAttributeSet charcterClassAttributeSet = characterClass.GetEffectiveAttributeSet();
         Game.Screen.Print(ColorEnum.Purple, "STR:", 36, 21);
         Game.Screen.Print(ColorEnum.Purple, "INT:", 37, 21);
         Game.Screen.Print(ColorEnum.Purple, "WIS:", 38, 21);
         Game.Screen.Print(ColorEnum.Purple, "DEX:", 39, 21);
         Game.Screen.Print(ColorEnum.Purple, "CON:", 40, 21);
         Game.Screen.Print(ColorEnum.Purple, "CHA:", 41, 21);
-        Game.DisplayStatBonus(26, 36, characterClass.AttributeSet.GetInt(nameof(BonusStrengthAttribute)));
-        Game.DisplayStatBonus(26, 37, characterClass.AttributeSet.GetInt(nameof(BonusIntelligenceAttribute)));
-        Game.DisplayStatBonus(26, 38, characterClass.AttributeSet.GetInt(nameof(BonusWisdomAttribute)));
-        Game.DisplayStatBonus(26, 39, characterClass.AttributeSet.GetInt(nameof(BonusDexterityAttribute)));
-        Game.DisplayStatBonus(26, 40, characterClass.AttributeSet.GetInt(nameof(BonusConstitutionAttribute)));
-        Game.DisplayStatBonus(26, 41, characterClass.AttributeSet.GetInt(nameof(BonusCharismaAttribute)));
+        Game.DisplayStatBonus(26, 36, charcterClassAttributeSet.GetInt(nameof(BonusStrengthAttribute)));
+        Game.DisplayStatBonus(26, 37, charcterClassAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)));
+        Game.DisplayStatBonus(26, 38, charcterClassAttributeSet.GetInt(nameof(BonusWisdomAttribute)));
+        Game.DisplayStatBonus(26, 39, charcterClassAttributeSet.GetInt(nameof(BonusDexterityAttribute)));
+        Game.DisplayStatBonus(26, 40, charcterClassAttributeSet.GetInt(nameof(BonusConstitutionAttribute)));
+        Game.DisplayStatBonus(26, 41, charcterClassAttributeSet.GetInt(nameof(BonusCharismaAttribute)));
         Game.Screen.Print(ColorEnum.Purple, "Disarming   :", 36, 53);
         Game.Screen.Print(ColorEnum.Purple, "Magic Device:", 37, 53);
         Game.Screen.Print(ColorEnum.Purple, "Saving Throw:", 38, 53);
@@ -104,10 +105,10 @@ internal class CharacterClassSelectionBirthStage : BirthStage
         Game.Screen.Print(ColorEnum.Purple, "Infra-Vision:", 38, 31);
         Game.Screen.Print(ColorEnum.Purple, "Searching   :", 39, 31);
         Game.Screen.Print(ColorEnum.Purple, "Perception  :", 40, 31);
-        Game.DisplayAPlusB(67, 36, characterClass.AttributeSet.GetInt(nameof(DisarmTrapsAttribute)), characterClass.DisarmBonusPerLevel);
-        Game.DisplayAPlusB(67, 37, characterClass.AttributeSet.GetInt(nameof(UseDeviceAttribute)), characterClass.AttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)));
-        Game.DisplayAPlusB(67, 38, characterClass.AttributeSet.GetInt(nameof(SavingThrowAttribute)), characterClass.AttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)));
-        Game.DisplayAPlusB(67, 39, characterClass.AttributeSet.GetInt(nameof(StealthAttribute)), characterClass.AttributeSet.GetInt(nameof(StealthBonusPerLevelAttribute)));
+        Game.DisplayAPlusB(67, 36, charcterClassAttributeSet.GetInt(nameof(DisarmTrapsAttribute)), characterClass.DisarmBonusPerLevel);
+        Game.DisplayAPlusB(67, 37, charcterClassAttributeSet.GetInt(nameof(UseDeviceAttribute)), charcterClassAttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)));
+        Game.DisplayAPlusB(67, 38, charcterClassAttributeSet.GetInt(nameof(SavingThrowAttribute)), charcterClassAttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)));
+        Game.DisplayAPlusB(67, 39, charcterClassAttributeSet.GetInt(nameof(StealthAttribute)), charcterClassAttributeSet.GetInt(nameof(StealthBonusPerLevelAttribute)));
         Game.DisplayAPlusB(67, 40, characterClass.MeleeToHit, characterClass.MeleeAttackBonusPerLevel);
         Game.DisplayAPlusB(67, 41, characterClass.RangedToHit, characterClass.RangedAttackBonusPerLevel);
         string buf = "+" + characterClass.ExperienceFactor + "%";
@@ -115,9 +116,9 @@ internal class CharacterClassSelectionBirthStage : BirthStage
         buf = "1d" + characterClass.HitDieBonus;
         Game.Screen.Print(ColorEnum.Black, buf, 37, 45);
         Game.Screen.Print(ColorEnum.Black, "-", 38, 45);
-        buf = $"{characterClass.AttributeSet.GetInt(nameof(SearchAttribute)):00}%";
+        buf = $"{charcterClassAttributeSet.GetInt(nameof(SearchAttribute)):0}%";
         Game.Screen.Print(ColorEnum.Black, buf, 39, 45);
-        buf = $"{characterClass.BasePerception:00}%";
+        buf = $"{charcterClassAttributeSet.GetInt(nameof(PerceptionAttribute)):0}%";
         Game.Screen.Print(ColorEnum.Black, buf, 40, 45);
 
         int y = 30;

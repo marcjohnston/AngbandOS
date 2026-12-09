@@ -20,5 +20,6 @@ public class GnomeRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "30"),
         (nameof(BonusStrengthAttribute), "-1"),
         (nameof(UseDeviceAttribute), "12"),
+        (nameof(PerceptionAttribute), "26"),
     };
 }

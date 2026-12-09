@@ -23,7 +23,7 @@ internal class SearchScript : UniversalScript
         Game.EnergyUse = 100;
 
         // The basic chance is equal to our searching skill
-        int chance = Game.SkillSearching;
+        int chance = Game.AttributeSet.GetInt(nameof(SearchAttribute));
         // If we can't see it's hard to search
         if (Game.BlindnessTimer.Value != 0 || Game.NoLight())
         {
