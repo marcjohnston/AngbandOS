@@ -35,7 +35,7 @@ public class ShadowCloakItemFactory : ItemFactoryGameConfiguration
     };
 
     public override string ItemClassBindingKey => nameof(CloaksItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.AboutBodyWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.AboutBodyEquipmentInventoryContainer) };
 
     public override int PackSort => 22;
 

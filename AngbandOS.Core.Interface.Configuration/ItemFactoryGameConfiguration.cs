@@ -505,12 +505,12 @@ public class ItemFactoryGameConfiguration : NonCompositeSingletonGameConfigurati
 
     /// <summary>
     /// Returns the inventory slot where the item is wielded.  Items will be wielded in the first slot that is available.  Rings use multiple wield slots for left and right hands.
-    /// Returns the pack, by default.  This property is used to bind the <see cref="WieldSlots"/>  property during the binding phase.
+    /// Returns null, by default; which means the item cannot be wielded and is stored in the pack.  This property is used to bind the InventoryContainer property during the binding phase.
     /// </summary>
-    [ConfigurationProperty("string[]",
-        Title = "Wield Slot Binding Keys",
+    [ConfigurationProperty("string[]?",
+        Title = "Equipment Inventory Container Binding Keys",
         Description = "The binding keys of the inventory slots where the item can be wielded, in preference order.")]
-    public virtual string[] WieldSlotBindingKeys { get; set; } = new string[] { nameof(WieldSlotsEnum.PackWieldSlot) };
+    public virtual string[]? EquipmentInventoryContainerBindingKeys { get; set; } = null;
 
     /// <summary>
     /// Returns true, if the destroy script should ask the player if known items from this factory should be destroyed by setting the applicable 

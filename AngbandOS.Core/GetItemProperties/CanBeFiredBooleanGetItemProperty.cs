@@ -13,7 +13,7 @@ internal class CanBeFiredBooleanGetItemProperty : GetItemProperty<bool>
     public override string DebugDescription => "CanBeFired";
     public override bool Get(Item item)
     {
-        RangedWeaponWieldSlot rangedWeaponInventorySlot = (RangedWeaponWieldSlot)Game.SingletonRepository.Get<WieldSlot>(nameof(RangedWeaponWieldSlot));
+        RangedWeaponEquipmentInventoryContainer rangedWeaponInventorySlot = (RangedWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(RangedWeaponEquipmentInventoryContainer));
         WeightedRandom<int> weightedRandom = rangedWeaponInventorySlot.WeightedRandom;
         Item? rangedWeapon = Game.GetInventoryItem(weightedRandom.ChooseOrDefault());
         return rangedWeapon != null && item.IsAmmunitionFor(rangedWeapon);

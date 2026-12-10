@@ -6,9 +6,9 @@
 // copies. Other copyrights may also apply.”
 namespace AngbandOS.Core.WieldSlots;
 
-internal class AboutBodyWieldSlot : EquipmentWieldSlot
+internal class AboutBodyEquipmentInventoryContainer : EquipmentInventoryContainer
 {
-    private AboutBodyWieldSlot(Game game) : base(game) { } // This object is a singleton
+    private AboutBodyEquipmentInventoryContainer(Game game) : base(game) { } // This object is a singleton
     public override string Label(Item optr) => "i";
     public override int[] InventorySlots => new int[] { InventorySlotEnum.AboutBody };
     public override string MentionUse(int? index) => "About body";

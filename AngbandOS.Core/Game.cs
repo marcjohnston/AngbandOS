@@ -718,7 +718,7 @@ internal class Game : ISaveGameState
         SuperheroismTimer = SingletonRepository.Get<Timer>(nameof(Timers.SuperheroismTimer));
         TelepathyTimer = SingletonRepository.Get<Timer>(nameof(Timers.TelepathyTimer));
 
-        PackWieldSlot = (PackWieldSlot)SingletonRepository.Get<WieldSlot>(nameof(Core.PackWieldSlot));
+        PackInventoryContainer = (PackInventoryContainer)SingletonRepository.Get<InventoryContainer>(nameof(Core.PackInventoryContainer));
         #endregion
 
         #region Validation Stage - Additional verifications of game state (not configuration [that is done in the SingletonRepository]).
@@ -2421,7 +2421,7 @@ internal class Game : ISaveGameState
         return expression.Compute<DecimalExpression>(new ExpressionTypeConverter[] { IntegerToDecimalExpressionTypeConverter }, expressionProviders);
     }
 
-    public PackWieldSlot PackWieldSlot { get; }
+    public PackInventoryContainer PackInventoryContainer { get; }
     public void RenderView(View view)
     {
         ConsoleView = view;
@@ -3271,16 +3271,16 @@ internal class Game : ISaveGameState
         EffectiveAttributeSet inventoryEffectiveAttributeSet = new EffectiveAttributeSet(this);
 
         // Compute the totals for the players inventory.
-        foreach (WieldSlot wieldSlot in SingletonRepository.Get<WieldSlot>())
+        foreach (InventoryContainer inventoryContainer in SingletonRepository.Get<InventoryContainer>())
         {
-            foreach (int i in wieldSlot.InventorySlots)
+            foreach (int i in inventoryContainer.InventorySlots)
             {
                 Item? oPtr = GetInventoryItem(i);
                 if (oPtr != null)
                 {
                     ReadOnlyAttributeSet readOnlyItemAttributeSet = oPtr.EffectiveAttributeSet.ToReadOnly();
                     inventoryEffectiveAttributeSet.MergeAttributeSet(readOnlyItemAttributeSet);
-                    if (wieldSlot.IsEquipment)
+                    if (inventoryContainer.IsEquipment)
                     {
                         equipmentEffectiveAttributeSet.MergeAttributeSet(readOnlyItemAttributeSet);
                     }
@@ -3398,19 +3398,19 @@ internal class Game : ISaveGameState
             (EtherealnessTimer.Value > 0 ? 100 : 0);
         if (!ArmorIsHeavy())
         {
-            foreach (WieldSlot inventorySlot in SingletonRepository.Get<WieldSlot>())
+            foreach (InventoryContainer inventoryContainer in SingletonRepository.Get<InventoryContainer>())
             {
-                if (inventorySlot.Count == 0)
+                if (inventoryContainer.Count == 0)
                 {
-                    int bareArmorBonus = inventorySlot.BareArmorClassBonus;
+                    int bareArmorBonus = inventoryContainer.BareArmorClassBonus;
                     TotalBonusArmorClass += bareArmorBonus;
                 }
             }
         }
         KnownBonusArmorClass = TotalBonusArmorClass;
-        foreach (EquipmentWieldSlot equipmentWieldSlot in SingletonRepository.Get<EquipmentWieldSlot>())
+        foreach (EquipmentInventoryContainer equipmentInventoryContainer in SingletonRepository.Get<EquipmentInventoryContainer>())
         {
-            foreach (int i in equipmentWieldSlot.InventorySlots)
+            foreach (int i in equipmentInventoryContainer.InventorySlots)
             {
                 Item? oPtr = GetInventoryItem(i);
                 if (oPtr is not null && !oPtr.IsKnown())
@@ -3483,9 +3483,9 @@ internal class Game : ISaveGameState
         Tunnel = 0;
         MeleeAttacksPerRound = 1;
         MissileAttacksPerRound = 1;
-        foreach (EquipmentWieldSlot equipmentWieldSlot in SingletonRepository.Get<EquipmentWieldSlot>())
+        foreach (EquipmentInventoryContainer equipmentInventoryContainer in SingletonRepository.Get<EquipmentInventoryContainer>())
         {
-            foreach (int i in equipmentWieldSlot.InventorySlots)
+            foreach (int i in equipmentInventoryContainer.InventorySlots)
             {
                 Item? oPtr = GetInventoryItem(i);
                 if (oPtr != null)
@@ -3500,7 +3500,7 @@ internal class Game : ISaveGameState
                     {
                         EtherealnessTimer.SetValue(Math.Max(EtherealnessTimer.Value, 20));
                     }
-                    if (equipmentWieldSlot.IsMeleeWeapon || equipmentWieldSlot.IsRangedWeapon)
+                    if (equipmentInventoryContainer.IsMeleeWeapon || equipmentInventoryContainer.IsRangedWeapon)
                     {
                         continue;
                     }
@@ -3560,7 +3560,7 @@ internal class Game : ISaveGameState
         int hold = SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrMaxWeaponWeight;
 
         // Enumerate all of the ranged weapon slots.
-        foreach (WieldSlot rangedWeaponInventorySlot in SingletonRepository.Get<WieldSlot>().Where(_inventorySlot => _inventorySlot.IsRangedWeapon))
+        foreach (InventoryContainer rangedWeaponInventorySlot in SingletonRepository.Get<InventoryContainer>().Where(_inventorySlot => _inventorySlot.IsRangedWeapon))
         {
             // Enumerate all of the items in the slow.
             foreach (int index in rangedWeaponInventorySlot.InventorySlots)
@@ -3602,7 +3602,7 @@ internal class Game : ISaveGameState
 
         // TODO: Legacy code only had 1 possibility for the melee weapon.  Now we are scanning multiple wield slots capable of multiple items.
         bool newMartialArtistAndArmorIsHeavy = false;
-        foreach (WieldSlot meleeWeaponInventorySlot in SingletonRepository.Get<WieldSlot>().Where(_inventorySlot => _inventorySlot.IsMeleeWeapon))
+        foreach (InventoryContainer meleeWeaponInventorySlot in SingletonRepository.Get<InventoryContainer>().Where(_inventorySlot => _inventorySlot.IsMeleeWeapon))
         {
             foreach (int index in meleeWeaponInventorySlot.InventorySlots)
             {
@@ -3768,7 +3768,7 @@ internal class Game : ISaveGameState
             {
                 MsgPrint("You have trouble wielding such a heavy bow.");
             }
-            else if (SingletonRepository.Get<WieldSlot>(nameof(RangedWeaponWieldSlot)).Count > 0)
+            else if (SingletonRepository.Get<InventoryContainer>(nameof(RangedWeaponEquipmentInventoryContainer)).Count > 0)
             {
                 MsgPrint("You have no trouble wielding your bow.");
             }
@@ -3784,7 +3784,7 @@ internal class Game : ISaveGameState
             {
                 MsgPrint("You have trouble wielding such a heavy weapon.");
             }
-            else if (SingletonRepository.Get<WieldSlot>(nameof(MeleeWeaponWieldSlot)).Count > 0)
+            else if (SingletonRepository.Get<InventoryContainer>(nameof(MeleeWeaponEquipmentInventoryContainer)).Count > 0)
             {
                 MsgPrint("You have no trouble wielding your weapon.");
             }
@@ -4490,9 +4490,9 @@ internal class Game : ISaveGameState
         }
         if (canChooseFromEquipment)
         {
-            foreach (EquipmentWieldSlot equipmentWieldSlot in SingletonRepository.Get<EquipmentWieldSlot>())
+            foreach (EquipmentInventoryContainer equipmentInventoryContainer in SingletonRepository.Get<EquipmentInventoryContainer>())
             {
-                foreach (int ii in equipmentWieldSlot.InventorySlots)
+                foreach (int ii in equipmentInventoryContainer.InventorySlots)
                 {
                     Item? oPtr = GetInventoryItem(ii);
                     if (oPtr != null && (itemFilter == null || itemFilter.Matches(oPtr)))
@@ -4553,7 +4553,7 @@ internal class Game : ISaveGameState
                 }
                 else
                 {
-                    ShowInven(new WieldSlot[] { PackWieldSlot }, itemFilter);
+                    ShowInven(new InventoryContainer[] { PackInventoryContainer }, itemFilter);
                 }
             }
             string tmpVal;
@@ -5792,7 +5792,7 @@ internal class Game : ISaveGameState
         bool caveNoRegen = false;
 
         // Allow all wield slots access to the process world.
-        foreach (WieldSlot inventorySlot in SingletonRepository.Get<EquipmentWieldSlot>().Concat(new WieldSlot[] { PackWieldSlot }))
+        foreach (InventoryContainer inventorySlot in SingletonRepository.Get<EquipmentInventoryContainer>().Concat(new InventoryContainer[] { PackInventoryContainer }))
         {
             inventorySlot.TurnCompleted();
         }
@@ -7581,17 +7581,17 @@ internal class Game : ISaveGameState
     private bool MinusAc()
     {
         // Generate a weighted random for armor wield slots.
-        WeightedRandom<WieldSlot> wieldSlotsWeightedRandom = SingletonRepository.ToWeightedRandom<WieldSlot>(_inventorySlot => _inventorySlot.IsArmor);
+        WeightedRandom<InventoryContainer> inventoryContainersWeightedRandom = SingletonRepository.ToWeightedRandom<InventoryContainer>(_inventorySlot => _inventorySlot.IsArmor);
 
         // Choose one of those wield slots.
-        WieldSlot? wieldSlot = wieldSlotsWeightedRandom.ChooseOrDefault();
+        InventoryContainer? inventoryContainer = inventoryContainersWeightedRandom.ChooseOrDefault();
 
-        if (wieldSlot == null)
+        if (inventoryContainer == null)
         {
             // No wield slots are affected by acid or the slot is empty.
             return false;
         }
-        Item? oPtr = GetInventoryItem(wieldSlot.WeightedRandom.ChooseOrDefault());
+        Item? oPtr = GetInventoryItem(inventoryContainer.WeightedRandom.ChooseOrDefault());
         if (oPtr == null)
         {
             return false;
@@ -7640,9 +7640,9 @@ internal class Game : ISaveGameState
     public bool RemoveCurseAux(bool alsoRemoveHeavyCurse)
     {
         bool curseRemoved = false;
-        foreach (EquipmentWieldSlot equipmentWieldSlot in SingletonRepository.Get<EquipmentWieldSlot>())
+        foreach (EquipmentInventoryContainer equipmentInventoryContainer in SingletonRepository.Get<EquipmentInventoryContainer>())
         {
-            foreach (int i in equipmentWieldSlot.InventorySlots)
+            foreach (int i in equipmentInventoryContainer.InventorySlots)
             {
                 Item? oPtr = GetInventoryItem(i);
 
@@ -7967,7 +7967,7 @@ internal class Game : ISaveGameState
     /// </returns>
     public bool CurseArmor()
     {
-        WieldSlot? inventorySlot = SingletonRepository.ToWeightedRandom<WieldSlot>(_inventorySlot => _inventorySlot.CanBeCursed).ChooseOrDefault();
+        InventoryContainer? inventorySlot = SingletonRepository.ToWeightedRandom<InventoryContainer>(_inventorySlot => _inventorySlot.CanBeCursed).ChooseOrDefault();
 
         // Check to see if there are any slots capable of cursing.
         if (inventorySlot == null)
@@ -12033,7 +12033,7 @@ internal class Game : ISaveGameState
             return false;
         }
         int totalArmorWeight = 0;
-        foreach (EquipmentWieldSlot inventorySlot in SingletonRepository.Get<EquipmentWieldSlot>())
+        foreach (EquipmentInventoryContainer inventorySlot in SingletonRepository.Get<EquipmentInventoryContainer>())
         {
             if (inventorySlot.IsArmor)
             {
@@ -12348,9 +12348,9 @@ internal class Game : ISaveGameState
     public void DisplayPlayerEquippy(int screenRow, int screenCol)
     {
         int column = 0;
-        foreach (EquipmentWieldSlot equipmentWieldSlot in SingletonRepository.Get<EquipmentWieldSlot>().OrderBy(_inventorySlot => _inventorySlot.SortOrder))
+        foreach (EquipmentInventoryContainer equipmentInventoryContainer in SingletonRepository.Get<EquipmentInventoryContainer>().OrderBy(_inventorySlot => _inventorySlot.SortOrder))
         {
-            foreach (int index in equipmentWieldSlot.InventorySlots)
+            foreach (int index in equipmentInventoryContainer.InventorySlots)
             {
                 Item? item = GetInventoryItem(index);
                 ColorEnum color = ColorEnum.Background;
@@ -13392,8 +13392,8 @@ internal class Game : ISaveGameState
 
     public void ShowEquipment(IItemFilter? itemFilter)
     {
-        WieldSlot[] wieldSlots = SingletonRepository.Get<EquipmentWieldSlot>().OrderBy(_inventorySlot => _inventorySlot.SortOrder).ToArray();
-        ShowInven(wieldSlots, itemFilter, true, true, true);
+        InventoryContainer[] inventoryContainers = SingletonRepository.Get<EquipmentInventoryContainer>().OrderBy(_inventorySlot => _inventorySlot.SortOrder).ToArray();
+        ShowInven(inventoryContainers, itemFilter, true, true, true);
     }
 
     /// <summary>
@@ -13403,7 +13403,7 @@ internal class Game : ISaveGameState
     /// <param name="itemFilter"></param>
     /// <param name="options"></param>
     /// <returns></returns>
-    public bool ShowInven(WieldSlot[] wieldSlots, IItemFilter? itemFilter, bool ShowEmptySlotsAsNothing = false, bool ShowFlavorColumn = false, bool ShowUsageColumn = false)
+    public bool ShowInven(InventoryContainer[] inventoryContainers, IItemFilter? itemFilter, bool ShowEmptySlotsAsNothing = false, bool ShowFlavorColumn = false, bool ShowUsageColumn = false)
     {
         const string labels = "abcdefghijklmnopqrstuvwxyz";
         ConsoleTable consoleTable = new ConsoleTable("label", "flavor", "usage", "description", "weight");
@@ -13415,7 +13415,7 @@ internal class Game : ISaveGameState
         {
             maximumDescriptionWidth -= 17;
         }
-        foreach (WieldSlot inventorySlot in wieldSlots)
+        foreach (InventoryContainer inventorySlot in inventoryContainers)
         {
             bool slotIsEmpty = true;
             foreach (int index in inventorySlot.InventorySlots)

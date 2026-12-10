@@ -26,7 +26,7 @@ public class LancePolearmWeaponItemFactory : ItemFactoryGameConfiguration
 
     public override string ItemClassBindingKey => nameof(PolearmsItemClass);
     public override int PackSort => 29;
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.MeleeWeaponWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.MeleeWeaponEquipmentInventoryContainer) };
     public override bool GetsDamageMultiplier => true;
 
     public override (int[]? Powers, bool? StoreStock, string[] ScriptNames)[]? EnchantmentBindingTuples => new (int[]? Powers, bool? StoreStock, string[] ScriptNames)[]

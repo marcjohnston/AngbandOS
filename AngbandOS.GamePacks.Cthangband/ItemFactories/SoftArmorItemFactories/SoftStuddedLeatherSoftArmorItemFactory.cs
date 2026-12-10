@@ -27,7 +27,7 @@ public class SoftStuddedLeatherSoftArmorItemFactory : ItemFactoryGameConfigurati
 
 
     public override string ItemClassBindingKey => nameof(SoftArmorsItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.OnBodyWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.OnBodyEquipmentInventoryContainer) };
     public override int PackSort => 21;
 
     public override bool CanProvideSheathOfElectricity => true;

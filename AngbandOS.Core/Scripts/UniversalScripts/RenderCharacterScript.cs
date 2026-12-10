@@ -211,9 +211,9 @@ internal class RenderCharacterScript : UniversalScript
         int col = statCol + 44;
         Game.Screen.Print(ColorEnum.Blue, "abcdefghijklm@", row - 1, col);
         Game.Screen.Print(ColorEnum.Blue, "Modifications", row + 6, col);
-        foreach (EquipmentWieldSlot equipmentWieldSlot in Game.SingletonRepository.Get<EquipmentWieldSlot>())
+        foreach (EquipmentInventoryContainer equipmentInventoryContainer in Game.SingletonRepository.Get<EquipmentInventoryContainer>())
         {
-            foreach (int inventorySlotIndex in equipmentWieldSlot.InventorySlots)
+            foreach (int inventorySlotIndex in equipmentInventoryContainer.InventorySlots)
             {
                 Item? item = Game.GetInventoryItem(inventorySlotIndex);
                 if (item == null)
@@ -288,7 +288,7 @@ internal class RenderCharacterScript : UniversalScript
     {
         int showTohit = Game.Bonuses.DisplayedAttackBonus;
         int showTodam = Game.Bonuses.DisplayedDamageBonus;
-        MeleeWeaponWieldSlot meeleeWeaponInventorySlot = (MeleeWeaponWieldSlot)Game.SingletonRepository.Get<WieldSlot>(nameof(MeleeWeaponWieldSlot));
+        MeleeWeaponEquipmentInventoryContainer meeleeWeaponInventorySlot = (MeleeWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(MeleeWeaponEquipmentInventoryContainer));
         Item? item = Game.GetInventoryItem(meeleeWeaponInventorySlot.WeightedRandom.ChooseOrDefault());
         // Only show bonuses if we know them
         if (item != null && item.IsKnown())
@@ -362,7 +362,7 @@ internal class RenderCharacterScript : UniversalScript
     /// </summary>
     private void DisplayPlayerSkills()
     {
-        MeleeWeaponWieldSlot meeleeWeaponInventorySlot = (MeleeWeaponWieldSlot)Game.SingletonRepository.Get<WieldSlot>(nameof(MeleeWeaponWieldSlot));
+        MeleeWeaponEquipmentInventoryContainer meeleeWeaponInventorySlot = (MeleeWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(MeleeWeaponEquipmentInventoryContainer));
         int index = meeleeWeaponInventorySlot.WeightedRandom.ChooseOrDefault();
         Item? meeleeItem = Game.GetInventoryItem(index);
 
@@ -383,7 +383,7 @@ internal class RenderCharacterScript : UniversalScript
             }
         }
 
-        RangedWeaponWieldSlot rangedWeaponInventorySlot = (RangedWeaponWieldSlot)Game.SingletonRepository.Get<WieldSlot>(nameof(RangedWeaponWieldSlot));
+        RangedWeaponEquipmentInventoryContainer rangedWeaponInventorySlot = (RangedWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(RangedWeaponEquipmentInventoryContainer));
         Item? rangedItem = Game.GetInventoryItem(rangedWeaponInventorySlot.WeightedRandom.ChooseOrDefault());
         int shooting = Game.SkillRanged + (Game.Bonuses.AttackBonus * Constants.BthPlusAdj);
         if (rangedItem != null)

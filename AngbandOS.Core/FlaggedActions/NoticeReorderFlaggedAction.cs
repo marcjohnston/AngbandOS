@@ -19,7 +19,7 @@ internal class NoticeReorderFlaggedAction : FlaggedAction
     }
     private bool SortPack()
     {
-        PackWieldSlot packInventorySlot = (PackWieldSlot)Game.SingletonRepository.Get<WieldSlot>(nameof(PackWieldSlot));
+        PackInventoryContainer packInventorySlot = (PackInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(PackInventoryContainer));
 
         // Create a list for all of the pack items.
         List<Item> packItems = new List<Item>();

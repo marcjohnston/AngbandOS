@@ -38,7 +38,7 @@ internal class SenseInventoryScript : Script, IScript, ICastSpellScript
         bool detailed = Game.CharacterClass.DetailedSenseInventory;
 
         // Enumerate each of the inventory slots.
-        foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+        foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
         {
             // Enumerate each of the items in the inventory slot.
             foreach (int i in inventorySlot)

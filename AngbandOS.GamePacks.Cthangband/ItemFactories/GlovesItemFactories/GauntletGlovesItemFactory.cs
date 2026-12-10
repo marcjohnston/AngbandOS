@@ -28,7 +28,7 @@ public class GauntletGlovesItemFactory : ItemFactoryGameConfiguration
     public override string ItemClassBindingKey => nameof(GlovesItemClass);
 
     public override int PackSort => 26;
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.HandsWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.HandsEquipmentInventoryContainer) };
 
     /// <summary>
     /// Returns true because broken armor should be stomped automatically. 

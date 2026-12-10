@@ -30,7 +30,7 @@ public class SustainWisdomRingItemFactory : ItemFactoryGameConfiguration
 
     public override string ItemClassBindingKey => nameof(RingsItemClass);
 
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.RightHandWieldSlot), nameof(WieldSlotsEnum.LeftHandWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.RightHandEquipmentInventoryContainer), nameof(EquipmentInventoryContainersEnum.LeftHandEquipmentInventoryContainer) };
     public override int PackSort => 16;
     public override int BaseValue => 45;
     public override bool IsGood => true;

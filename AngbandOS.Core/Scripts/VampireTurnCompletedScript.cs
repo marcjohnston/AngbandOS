@@ -27,7 +27,7 @@ internal class VampireTurnCompletedScript : UniversalScript
             }
 
             // Are we also carrying an item that provides sunlight? If so, we take a hit as well.
-            foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+            foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
             {
                 foreach (int index in inventorySlot.InventorySlots)
                 {

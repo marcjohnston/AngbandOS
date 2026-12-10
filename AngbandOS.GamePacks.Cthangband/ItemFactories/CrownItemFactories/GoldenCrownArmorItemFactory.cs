@@ -37,7 +37,7 @@ public class GoldenCrownArmorItemFactory : ItemFactoryGameConfiguration
 
     public override string ItemClassBindingKey => nameof(CrownsItemClass);
 
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.HeadWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.HeadEquipmentInventoryContainer) };
 
     public override int PackSort => 24;
 

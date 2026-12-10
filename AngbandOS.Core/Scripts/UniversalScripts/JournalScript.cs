@@ -105,9 +105,9 @@ internal class JournalScript : UniversalScript
     {
         // Determine if the stat is granted via any equipment.  This allows us to choose the color before rendering any of the inventory slots.
         bool anyHasStat = false;
-        foreach (EquipmentWieldSlot equipmentWieldSlot in Game.SingletonRepository.Get<EquipmentWieldSlot>())
+        foreach (EquipmentInventoryContainer equipmentInventoryContainer in Game.SingletonRepository.Get<EquipmentInventoryContainer>())
         {
-            foreach (int i in equipmentWieldSlot.InventorySlots)
+            foreach (int i in equipmentInventoryContainer.InventorySlots)
             {
                 Item? oPtr = Game.GetInventoryItem(i);
                 if (oPtr != null)
@@ -127,9 +127,9 @@ internal class JournalScript : UniversalScript
 
         // Now render all of the inventory slots.
         int index = 0;
-        foreach (EquipmentWieldSlot equipmentWieldSlot in Game.SingletonRepository.Get<EquipmentWieldSlot>().OrderBy(_inventorySlot => _inventorySlot.SortOrder))
+        foreach (EquipmentInventoryContainer equipmentInventoryContainer in Game.SingletonRepository.Get<EquipmentInventoryContainer>().OrderBy(_inventorySlot => _inventorySlot.SortOrder))
         {
-            foreach (int i in equipmentWieldSlot.InventorySlots)
+            foreach (int i in equipmentInventoryContainer.InventorySlots)
             {
                 bool thisHasStat = false;
                 Item? oPtr = Game.GetInventoryItem(i);

@@ -27,7 +27,7 @@ public class AdamantitePlateMailHardArmorItemFactory : ItemFactoryGameConfigurat
     };
 
     public override string ItemClassBindingKey => nameof(HardArmorsItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.OnBodyWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.OnBodyEquipmentInventoryContainer) };
     public override int PackSort => 20;
 
     public override bool CanProvideSheathOfElectricity => true;

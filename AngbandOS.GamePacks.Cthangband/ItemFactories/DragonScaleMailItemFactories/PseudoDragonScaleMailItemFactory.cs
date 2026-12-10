@@ -25,7 +25,7 @@ public class PseudoDragonScaleMailItemFactory : ItemFactoryGameConfiguration
     };
 
     public override string ItemClassBindingKey => nameof(DragonScaleMailsItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.OnBodyWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.OnBodyEquipmentInventoryContainer) };
     public override int PackSort => 19;
 
     /// <summary>

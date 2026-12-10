@@ -17,7 +17,7 @@ internal class RefillScript : UniversalScript
     public override void ExecuteScript()
     {
         // Make sure we actually have a light source to refuel.           
-        WieldSlot? chosenLightSourceInventorySlot = Game.SingletonRepository.ToWeightedRandom<WieldSlot>(inventorySlot => inventorySlot.ProvidesLight).ChooseOrDefault();
+        InventoryContainer? chosenLightSourceInventorySlot = Game.SingletonRepository.ToWeightedRandom<InventoryContainer>(inventorySlot => inventorySlot.ProvidesLight).ChooseOrDefault();
 
         // Check to ensure there is an inventory slot for light sources.
         if (chosenLightSourceInventorySlot == null)

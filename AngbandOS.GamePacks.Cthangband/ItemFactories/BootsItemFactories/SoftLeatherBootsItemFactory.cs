@@ -35,7 +35,7 @@ public class SoftLeatherBootsItemFactory : ItemFactoryGameConfiguration
 
     public override string? ItemEnhancementBindingKey => nameof(SoftLeatherBootsItemFactoryItemEnhancement);
     public override string ItemClassBindingKey => nameof(BootsItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.FeetWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.FeetEquipmentInventoryContainer) };
     public override int PackSort => 27;
 
     /// <summary>

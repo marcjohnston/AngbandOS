@@ -203,7 +203,7 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
     public bool CapableOfVorpalSlaying => _factory.CapableOfVorpalSlaying;
     public bool CanBeWeaponOfLaw => _factory.CanBeWeaponOfLaw;
 
-    public WieldSlot[] WieldSlots => _factory.WieldSlots;
+    public InventoryContainer[] InventoryContainers => _factory.InventoryContainers;
     public Symbol FlavorSymbol => _factory.AssignedSymbol; // TODO: Rename to represent current or assigned
 
     /// <summary>
@@ -336,7 +336,7 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
     public IItemContainer GetContainer()
     {
         // Check to see if the item is in the players inventory.
-        foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+        foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
         {
             foreach (int slot in inventorySlot.InventorySlots)
             {
@@ -466,17 +466,17 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
     /// <returns></returns>
     public bool Wield()
     {
-        if (WieldSlots.Length == 0)
+        if (InventoryContainers.Length == 0)
         {
             return false;
         }
 
-        foreach (WieldSlot wieldSlot in WieldSlots)
+        foreach (InventoryContainer inventoryContainer in InventoryContainers)
         {
-            if (wieldSlot.Count < wieldSlot.MaximumItemSlots)
+            if (inventoryContainer.Count < inventoryContainer.MaximumItemSlots)
             {
                 // Wield only 1 item from a stack.
-                wieldSlot.AddItem(TakeFromStack(1));
+                inventoryContainer.AddItem(TakeFromStack(1));
                 return true;
             }
         }

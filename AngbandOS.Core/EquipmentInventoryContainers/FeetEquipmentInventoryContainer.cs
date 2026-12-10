@@ -4,11 +4,11 @@
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
 // copies. Other copyrights may also apply.”
-namespace AngbandOS.Core.WieldSlots;
+namespace AngbandOS.Core;
 
-internal class FeetWieldSlot : EquipmentWieldSlot
+internal class FeetEquipmentInventoryContainer : EquipmentInventoryContainer
 {
-    private FeetWieldSlot(Game game) : base(game) { } // This object is a singleton
+    private FeetEquipmentInventoryContainer(Game game) : base(game) { } // This object is a singleton
     public override string Label(Item oPtr) => "m";
     public override int[] InventorySlots => new int[] { InventorySlotEnum.Feet };
     public override string MentionUse(int? index) => "On feet";

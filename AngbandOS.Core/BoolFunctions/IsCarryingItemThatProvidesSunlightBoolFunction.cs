@@ -14,7 +14,7 @@ internal class IsCarryingItemThatProvidesSunlightBoolFunction : BoolFunction
     {
         get
         {
-            foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+            foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
             {
                 foreach (int index in inventorySlot.InventorySlots)
                 {

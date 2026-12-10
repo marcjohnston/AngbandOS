@@ -8,10 +8,10 @@ using System.Collections;
 
 namespace AngbandOS.Core;
 
-internal abstract class WieldSlot : IEnumerable<int>, IItemContainer, IGetKey, ISaveGameState // TODO: Rename to InventorySlot when the enumeration is refactored out of existence
+internal abstract class InventoryContainer : IEnumerable<int>, IItemContainer, IGetKey, ISaveGameState // TODO: Rename to InventorySlot when the enumeration is refactored out of existence
 {
     protected Game Game { get; }
-    protected WieldSlot(Game game)
+    protected InventoryContainer(Game game)
     {
         Game = game;
     }
@@ -95,7 +95,7 @@ internal abstract class WieldSlot : IEnumerable<int>, IItemContainer, IGetKey, I
     [Obsolete("Use InventorySlot.Items WIP")]
     protected int FindInventorySlot(Item oPtr)
     {
-        foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+        foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
         {
             foreach (int slot in inventorySlot.InventorySlots)
             {

@@ -30,9 +30,9 @@ internal class UpdateTorchRadiusFlaggedAction : FlaggedAction
     protected override void Execute()
     {
         Game.LightLevel = 0;
-        foreach (EquipmentWieldSlot equipmentWieldSlot in Game.SingletonRepository.Get<EquipmentWieldSlot>())
+        foreach (EquipmentInventoryContainer equipmentInventoryContainer in Game.SingletonRepository.Get<EquipmentInventoryContainer>())
         {
-            foreach (int i in equipmentWieldSlot.InventorySlots)
+            foreach (int i in equipmentInventoryContainer.InventorySlots)
             {
                 Item? oPtr = Game.GetInventoryItem(i);
                 if (oPtr != null)

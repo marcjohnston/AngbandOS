@@ -16,7 +16,7 @@ internal class EatLightAttackEffect : AttackEffect
         Game.TakeHit(damage, monster.IndefiniteVisibleName);
 
         // Choose a wield slot for lights.
-        WieldSlot? chosenLightSourceInventorySlot = Game.SingletonRepository.ToWeightedRandom<WieldSlot>(inventorySlot => inventorySlot.ProvidesLight).ChooseOrDefault();
+        InventoryContainer? chosenLightSourceInventorySlot = Game.SingletonRepository.ToWeightedRandom<InventoryContainer>(inventorySlot => inventorySlot.ProvidesLight).ChooseOrDefault();
 
         // Check to see if there are no slots.
         if (chosenLightSourceInventorySlot == null)

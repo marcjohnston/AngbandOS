@@ -9,9 +9,9 @@ namespace AngbandOS.Core;
 /// <summary>
 /// Represents a base class for inventory slots that represent equipment inventory slots.
 /// </summary>
-internal abstract class EquipmentWieldSlot : WieldSlot
+internal abstract class EquipmentInventoryContainer : InventoryContainer
 {
-    protected EquipmentWieldSlot(Game game) : base(game) { }
+    protected EquipmentInventoryContainer(Game game) : base(game) { }
 
     public override bool IsEquipment => true;
 

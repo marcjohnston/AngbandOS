@@ -19,7 +19,7 @@ public class StarEssenceGaladrielLightSourceItemFactory : ItemFactoryGameConfigu
     public override bool ProvidesSunlight => true;
  
     public override string ItemClassBindingKey => nameof(LightSourcesItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.LightsourceWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.LightsourceEquipmentInventoryContainer) };
 
     public override (int, string)[]? MassProduceBindingTuples => new (int, string)[]
     {

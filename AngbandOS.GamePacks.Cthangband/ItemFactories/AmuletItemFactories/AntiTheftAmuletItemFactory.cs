@@ -29,7 +29,7 @@ public class AntiTheftAmuletItemFactory : ItemFactoryGameConfiguration
     public override bool IsMagical => true;
 
     public override string ItemClassBindingKey => nameof(AmuletsItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.NeckWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.NeckEquipmentInventoryContainer) };
     public override int PackSort => 17;
     public override int BaseValue => 45;
 

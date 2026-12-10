@@ -1,4 +1,5 @@
 ﻿using AngbandOS.Core.Interface.Configuration.Annotations;
+using System.Xml.Linq;
 
 namespace AngbandOS.Core.Interface.Configuration;
 
@@ -7,6 +8,30 @@ public class RaceGameConfiguration : NonCompositeSingletonGameConfiguration
     [ConfigurationProperty("(int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]?",
         Title = "Racial Power Description Bindings",
         Description = "Defines the racial powers displayed to the player, including their required level, title, activation cost, optional effect, ability dependency, and self-knowledge message.")]
+    [ConfigurationTupleItem("Level",
+        Title = "Required Level",
+        Description = "Specifies the minimum character level required to use the racial power.")]
+    [ConfigurationTupleItem("ShortTitle",
+        Title = "Short Title",
+        Description = "Specifies the short title displayed for the racial power.")]
+    [ConfigurationTupleItem("CostExpressionText",
+        Title = "Activation Cost Expression",
+        Description = "Defines the expression used to calculate the racial power's activation cost.")]
+    [ConfigurationTupleItem("Effect",
+        Title = "Effect",
+        Description = "Defines the optional effect associated with the racial power.")]
+    [ConfigurationTupleItem("Name",
+        Title = "Effect Name",
+        Description = "Specifies the name of the effect.")]
+    [ConfigurationTupleItem("ExpressionText",
+        Title = "Effect Expression",
+        Description = "Defines the expression used to calculate the effect.")]
+    [ConfigurationTupleItem("BasedOnAbilityBindingKey",
+        Title = "Based on Ability",
+        Description = "Identifies the ability binding key on which the racial power is based.")]
+    [ConfigurationTupleItem("SelfKnowledgeMessage",
+        Title = "Self-Knowledge Message",
+        Description = "Specifies the message displayed when the player views their knowledge of the racial power.")]
     public virtual (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings { get; set; } = null;
 
     [ConfigurationProperty("(int, string)[]?",

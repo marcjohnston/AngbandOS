@@ -20,7 +20,7 @@ internal class InventoryScript : UniversalScript
         Game.ViewingEquipment = false;
         ScreenBuffer savedScreen = Game.Screen.Clone();
         // We want to see everything
-        bool inventoryShown = Game.ShowInven(new WieldSlot[] { Game.PackWieldSlot }, null);
+        bool inventoryShown = Game.ShowInven(new InventoryContainer[] { Game.PackInventoryContainer }, null);
         if (!inventoryShown)
         {
             Game.MsgPrint("You have nothing.");

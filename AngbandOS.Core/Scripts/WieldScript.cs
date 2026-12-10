@@ -59,22 +59,22 @@ internal class WieldScript : Script, IScript, ICastSpellScript, IGameCommandScri
         }
 
         // Check to see if there are any wield slots for this item.
-        if (item.WieldSlots.Length == 0)
+        if (item.InventoryContainers.Length == 0)
         {
             Game.MsgPrint("You look around yourself and do not see a way to wield this item.");
             return;
         }
 
         // Find and empty inventory slot where the item is to be wielded.
-        WieldSlot slot;
+        InventoryContainer slot;
         int slotIndex = 0;
         do
         {
             // Get this slot position.
-            slot = item.WieldSlots[slotIndex];
+            slot = item.InventoryContainers[slotIndex];
 
             // Determine if the slot has room for another item or if we ran out of more slots to check.
-            if (slot.Count < slot.InventorySlots.Length || slotIndex + 1 >= item.WieldSlots.Length)
+            if (slot.Count < slot.InventorySlots.Length || slotIndex + 1 >= item.InventoryContainers.Length)
             {
                 break;
             }

@@ -6,31 +6,36 @@
 // copies. Other copyrights may also apply.”
 
 using System;
-namespace AngbandOS.Core.WieldSlots;
+namespace AngbandOS.Core;
 
-internal class RangedWeaponWieldSlot : EquipmentWieldSlot
+internal class MeleeWeaponEquipmentInventoryContainer : EquipmentInventoryContainer
 {
-    private RangedWeaponWieldSlot(Game game) : base(game) { } // This object is a singleton
-    public override string Label(Item oPtr) => "b";
-    public override int[] InventorySlots => new int[] { InventorySlotEnum.RangedWeapon };
-    public override bool IsRangedWeapon => true;
-    public override string WieldPhrase => "You are shooting with";
-    public override int SortOrder => 2;
-    public override string TakeOffMessage(Item oPtr) => "You were holding";
+    private MeleeWeaponEquipmentInventoryContainer(Game game) : base(game) { } // This object is a singleton
+    public override int[] InventorySlots => new int[] { InventorySlotEnum.MeleeWeapon };
+    public override int SortOrder => 1;
+    public override string Label(Item oPtr) => "a";
+    public override bool IsMeleeWeapon => true;
+    public override string WieldPhrase => "You are wielding";
+    public override string TakeOffMessage(Item oPtr) => "You were wielding";
+
+    /// <summary>
+    /// Returns true, because the melee weapon slot is the only slot that get 100% sense chance.
+    /// </summary>
+    public override bool IdentitySenseChanceTest => true;
     public override void AddItem(Item item)
     {
-        Game.SetInventoryItem(InventorySlotEnum.RangedWeapon, item);
+        Game.SetInventoryItem(InventorySlotEnum.MeleeWeapon, item);
         Game.WeightCarried += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
     }
     public override string MentionUse(int? index)
     {
-        string p = "Shooting";
+        string p = "Wielding";
         if (Count > 0 && index.HasValue)
         {
             Item? oPtr = Game.GetInventoryItem(index.Value);
             if (oPtr != null && Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrMaxWeaponWeight < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
             {
-                p = "Just holding";
+                p = "Just lifting";
             }
         }
         return p;
@@ -38,10 +43,12 @@ internal class RangedWeaponWieldSlot : EquipmentWieldSlot
 
     public override string DescribeItemLocation(Item oPtr)
     {
-        string p = "shooting missiles with";
+        string p = "attacking monsters with";
+
+        // Check to see if we have a weapon.
         if (oPtr != null && Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrMaxWeaponWeight < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
         {
-            p = "just holding";
+            p = "just lifting";
         }
         return p;
     }

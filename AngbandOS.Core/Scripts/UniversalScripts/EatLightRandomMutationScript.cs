@@ -14,7 +14,7 @@ internal class EatLightRandomMutationScript : UniversalScript
         {
             Game.RestoreHealth(10);
         }
-        WieldSlot? inventorySlot = Game.SingletonRepository.ToWeightedRandom<WieldSlot>(_inventorySlot => _inventorySlot.ProvidesLight).ChooseOrDefault();
+        InventoryContainer? inventorySlot = Game.SingletonRepository.ToWeightedRandom<InventoryContainer>(_inventorySlot => _inventorySlot.ProvidesLight).ChooseOrDefault();
         if (inventorySlot == null)
         {
             return;

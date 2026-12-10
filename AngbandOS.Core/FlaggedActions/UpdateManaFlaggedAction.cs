@@ -42,7 +42,7 @@ internal class UpdateManaFlaggedAction : FlaggedAction
         msp = (int)(msp * Game.CharacterClass.ManaFactor);
 
         // Allow wield slots to access to the CalcMana process.
-        foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+        foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
         {
             // Update the mana for the wield slot.
             msp = inventorySlot.CalcMana(Game, msp);
@@ -51,7 +51,7 @@ internal class UpdateManaFlaggedAction : FlaggedAction
         if (Game.CharacterClass.WeightEncumbersMovement)
         {
             int curWgt = 0;
-            foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+            foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
             {
                 if (inventorySlot.IsArmor)
                 {

@@ -19,7 +19,6 @@ global using AngbandOS.Core.GridTileEffects;
 global using AngbandOS.Core.Functions;
 global using AngbandOS.Core.GetItemProperties;
 global using AngbandOS.Core.Interfaces;
-global using AngbandOS.Core.WieldSlots;
 global using AngbandOS.Core.ItemActions;
 global using AngbandOS.Core.ItemEffects;
 global using AngbandOS.Core.ItemMatches;

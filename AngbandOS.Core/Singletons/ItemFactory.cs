@@ -99,7 +99,7 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
         ZapBindingTuple = gameConfiguration.ZapBindingTuple;
         ItemClassBindingKey = gameConfiguration.ItemClassBindingKey;
         PackSort = gameConfiguration.PackSort;
-        WieldSlotBindingKeys = gameConfiguration.WieldSlotBindingKeys;
+        EquipmentInventoryContainerBindingKeys = gameConfiguration.EquipmentInventoryContainerBindingKeys;
         AskDestroyAll = gameConfiguration.AskDestroyAll;
         HasQualityRatings = gameConfiguration.HasQualityRatings;
         DepthsFoundAndChances = gameConfiguration.DepthsFoundAndChances;
@@ -286,7 +286,7 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
             ZapBindingTuple = ZapBindingTuple,
             ItemClassBindingKey = ItemClassBindingKey,
             PackSort = PackSort,
-            WieldSlotBindingKeys = WieldSlotBindingKeys,
+            EquipmentInventoryContainerBindingKeys = EquipmentInventoryContainerBindingKeys,
             AskDestroyAll = AskDestroyAll,
             HasQualityRatings = HasQualityRatings,
             DepthsFoundAndChances = DepthsFoundAndChances,
@@ -384,11 +384,18 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
     public void Bind()
     {
         #region Binding
+        if (EquipmentInventoryContainerBindingKeys is null)
+        {
+            InventoryContainers = new InventoryContainer[] { Game.PackInventoryContainer };
+        }
+        else
+        {
+            InventoryContainers = Game.SingletonRepository.Get<InventoryContainer>(EquipmentInventoryContainerBindingKeys);
+        }
         ItemEnhancement = Game.SingletonRepository.Get<ItemEnhancement>(ItemEnhancementBindingKey);
         Symbol = Game.SingletonRepository.Get<Symbol>(SymbolBindingKey);
         ItemClass = Game.SingletonRepository.Get<ItemClass>(ItemClassBindingKey);
         MakeObjectCount = Game.ParseNumericExpression(MakeObjectCountExpression);
-        WieldSlots = Game.SingletonRepository.Get<WieldSlot>(WieldSlotBindingKeys);
         InitialBonusSearch = Game.ParseNumericExpression(InitialBonusSearchExpression);
         InitialBonusStealth = Game.ParseNumericExpression(InitialBonusStealthExpression);
         InitialGoldPiecesRoll = Game.ParseNumericExpression(InitialGoldPiecesRollExpression);
@@ -1661,9 +1668,9 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
 
     /// <summary>
     /// Returns the inventory slots where the item can be wielded.  Items will be placed in the first wield slot that is available. Rings use multiple wield slots for left and right hands. 
-    /// Returns the pack, by default.  This property is bound from the <see cref="WieldSlotBindingKeys"/> property during the binding phase.
+    /// Returns the pack, by default.  This property is bound from the <see cref="EquipmentInventoryContainerBindingKeys"/> property during the binding phase.
     /// </summary>
-    public WieldSlot[] WieldSlots { get; private set; }
+    public InventoryContainer[] InventoryContainers { get; private set; }
 
     /// <summary>
     /// Returns a Roll that is used to determine the number of gold pieces that are given to the player when the item is picked up.  This property is bound from the
@@ -1962,9 +1969,9 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
 
     /// <summary>
     /// Returns the inventory slot where the item is wielded.  Items will be wielded in the first slot that is available.  Rings use multiple wield slots for left and right hands.
-    /// Returns the pack, by default.  This property is used to bind the <see cref="WieldSlots"/>  property during the binding phase.
+    /// Returns null, by default; which means the item cannot be wielded and belongs in the pack.  This property is used to bind the <see cref="InventoryContainers"/>  property during the binding phase.
     /// </summary>
-    private string[] WieldSlotBindingKeys { get; } = new string[] { nameof(PackWieldSlot) };
+    private string[]? EquipmentInventoryContainerBindingKeys { get; } = null;
 
     /// <summary>
     /// Returns true, if the destroy script should ask the player if known items from this factory should be destroyed by setting the applicable 

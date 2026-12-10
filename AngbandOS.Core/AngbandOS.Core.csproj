@@ -63,4 +63,8 @@
     <ProjectReference Include="..\AngbandOS.Interface\AngbandOS.Core.Interface.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Singletons\Abstracts\" />
+  </ItemGroup>
+
 </Project>

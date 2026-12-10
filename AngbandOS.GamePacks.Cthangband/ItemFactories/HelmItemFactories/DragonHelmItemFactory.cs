@@ -27,7 +27,7 @@ public class DragonHelmItemFactory : ItemFactoryGameConfiguration
     };
 
     public override string ItemClassBindingKey => nameof(HelmsItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.HeadWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.HeadEquipmentInventoryContainer) };
     public override int PackSort => 25;
 
     /// <summary>

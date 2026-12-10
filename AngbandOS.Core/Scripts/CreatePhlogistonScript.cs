@@ -21,7 +21,7 @@ internal class CreatePhlogistonScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        LightsourceWieldSlot lightsourceInventorySlot = (LightsourceWieldSlot)Game.SingletonRepository.Get<WieldSlot>(nameof(LightsourceWieldSlot));
+        LightsourceEquipmentInventoryContainer lightsourceInventorySlot = (LightsourceEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(LightsourceEquipmentInventoryContainer));
         Item? item = Game.GetInventoryItem(lightsourceInventorySlot.WeightedRandom.ChooseOrDefault());
         if (item == null)
         {

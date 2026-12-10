@@ -21,9 +21,9 @@ internal class BrandWeaponAsVampiricScript : Script, IScript, ICastSpellScript
     /// <returns></returns>
     public void ExecuteScript()
     {
-        foreach (WieldSlot meleeWeaponWieldSlot in Game.SingletonRepository.Get<WieldSlot>().Where(_wieldSlot => _wieldSlot.IsMeleeWeapon))
+        foreach (InventoryContainer meleeWeaponInventoryContainer in Game.SingletonRepository.Get<InventoryContainer>().Where(_inventoryContainer => _inventoryContainer.IsMeleeWeapon))
         {
-            foreach (int inventorySlot in meleeWeaponWieldSlot.InventorySlots)
+            foreach (int inventorySlot in meleeWeaponInventoryContainer.InventorySlots)
             {
                 Item? item = Game.GetInventoryItem(inventorySlot);
 

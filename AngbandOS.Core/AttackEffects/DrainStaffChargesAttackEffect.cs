@@ -46,7 +46,7 @@ internal class DrainStaffChargesAttackEffect : AttackEffect
         // We will attempt up to 10 selections on items.
         for (int k = 0; k < 10; k++)
         {
-            WieldSlot packInventorySlot = Game.PackWieldSlot;
+            InventoryContainer packInventorySlot = Game.PackInventoryContainer;
             int i = packInventorySlot.WeightedRandom.Choose();
             Item? item = Game.GetInventoryItem(i);
             if (item != null && DrainChargesMonsterAttack(item, monster, ref obvious))

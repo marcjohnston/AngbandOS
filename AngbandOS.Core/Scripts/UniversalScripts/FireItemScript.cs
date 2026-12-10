@@ -17,7 +17,7 @@ internal class FireItemScript : UniversalScript
     public override void ExecuteScript()
     {
         // Check that we're actually wielding a ranged weapon
-        RangedWeaponWieldSlot rangedWeaponInventorySlot = (RangedWeaponWieldSlot)Game.SingletonRepository.Get<WieldSlot>(nameof(RangedWeaponWieldSlot));
+        RangedWeaponEquipmentInventoryContainer rangedWeaponInventorySlot = (RangedWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(RangedWeaponEquipmentInventoryContainer));
         WeightedRandom<int> weightedRandom = rangedWeaponInventorySlot.WeightedRandom;
         Item? missileWeapon = Game.GetInventoryItem(weightedRandom.ChooseOrDefault());
         if (missileWeapon == null)

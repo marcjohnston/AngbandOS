@@ -5,7 +5,7 @@ internal class DetectCursesMutationScript : ActiveMutationScript
     public override string Name => "detect curses";
     public override void ExecuteScript()
     {
-        foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
+        foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
         {
             foreach (int slot in inventorySlot.InventorySlots)
             {

@@ -318,7 +318,7 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<CharacterClass>();
         RegisterIndex<BirthStage>();
         RegisterIndex<DateTimeField>();
-        RegisterIndex<EquipmentWieldSlot>();
+        RegisterIndex<EquipmentInventoryContainer>();
         RegisterIndex<FixedArtifact>();
         RegisterIndex<FlaggedAction>();
         RegisterIndex<GridTileScript>();
@@ -346,7 +346,7 @@ internal sealed class SingletonRepository : ISaveGameState
         RegisterIndex<StringField>();
         RegisterIndex<Timer>();
         RegisterIndex<UniversalScript>();
-        RegisterIndex<WieldSlot>();
+        RegisterIndex<InventoryContainer>();
         RegisterIndex<Widget>(); // View will be loading different types of widgets, so we need them registered to retrieval.
         RegisterIndex<ChangeTracker>();
 

@@ -43,7 +43,7 @@ public class LongBowRangedWeaponItemFactory : ItemFactoryGameConfiguration
         (new int[] {2}, null, new string[] { nameof(SystemScriptsEnum.GreatHit1D5P5BP10BEnchantmentScript), nameof(SystemScriptsEnum.GreatDamage1D5P5BP10BEnchantmentScript), nameof(SystemScriptsEnum.GreatRangedWeaponEnchantmentScript) })
    };
 
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.RangedWeaponWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.RangedWeaponEquipmentInventoryContainer) };
     public override int PackSort => 32;
     public override bool CanProjectArrows => true;
     public override int? RandomArtifactBonusDamageCeiling => 19;

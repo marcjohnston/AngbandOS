@@ -33,7 +33,7 @@ public class OrcishPickDiggingWeaponItemFactory : ItemFactoryGameConfiguration
         (new int[] {1}, null, new string[] { nameof(SystemScriptsEnum.GoodHit1D5P5BEnchantmentScript), nameof(SystemScriptsEnum.GoodDamage1D5P5BEnchantmentScript) }),
         (new int[] {2}, null, new string[] { nameof(SystemScriptsEnum.GreatHit1D5P5BP10BEnchantmentScript), nameof(SystemScriptsEnum.GreatDamage1D5P5BP10BEnchantmentScript), nameof(SystemScriptsEnum.GreatAmmoEnchantmentScript) })
     };
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.DiggerWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.DiggerEquipmentInventoryContainer) };
     public override int PackSort => 31;
     public override bool GetsDamageMultiplier => true;
     public override int? RandomArtifactBonusDamageCeiling => 19;

@@ -27,7 +27,7 @@ public class SmallMetalShieldItemFactory : ItemFactoryGameConfiguration
     };
 
     public override string ItemClassBindingKey => nameof(ShieldsItemClass);
-    public override string[] WieldSlotBindingKeys => new string[] { nameof(WieldSlotsEnum.ArmWieldSlot) };
+    public override string[] EquipmentInventoryContainerBindingKeys => new string[] { nameof(EquipmentInventoryContainersEnum.ArmEquipmentInventoryContainer) };
     public override int PackSort => 23;
 
     /// <summary>
