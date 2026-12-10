@@ -3250,16 +3250,12 @@ internal class Game : ISaveGameState
         EffectiveAttributeSet effectiveAttributeSet = new EffectiveAttributeSet(this);
 
         // Squash, refresh and apply the character class attributes.  The character class selection may not have been performed at 
-        if (CharacterClass is not null)
+        if (CharacterClass is null || Race is null)
         {
-            effectiveAttributeSet.MergeAttributeSet(CharacterClass.GetEffectiveAttributeSet());
+            throw new Exception($"Cannot call {nameof(BuildPlayerEffectiveAttributeSets)} before the player has selected a character class and race.");
         }
-
-        if (Race is not null)
-        {
-            // Squash, refresh and apply the race attributes.
-            effectiveAttributeSet.MergeAttributeSet(Race.GetEffectiveAttributeSet());
-        }
+        effectiveAttributeSet.MergeAttributeSet(CharacterClass.GetEffectiveAttributeSet());
+        effectiveAttributeSet.MergeAttributeSet(Race.GetEffectiveAttributeSet());
 
         // Apply all of the mutations that the player has.        
         ReadOnlyAttributeSet mutationsAttributeSet = GetMutationsAttributeSet();
