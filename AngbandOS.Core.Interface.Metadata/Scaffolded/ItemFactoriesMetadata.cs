@@ -660,9 +660,10 @@ public static class ItemFactoriesMetadata
                 },
                 new PropertyMetadata()
                 {
-                    PropertyName = "WieldSlotBindingKeys",
+                    PropertyName = "EquipmentInventoryContainerBindingKeys",
                     Type = "array",
-                    Title = "Wield Slot Binding Keys",
+                    Title = "Equipment Inventory Container Binding Keys",
+                    LabelIfNullable = "",
                     Description = "The binding keys of the inventory slots where the item can be wielded, in preference order.",
                     AssociatedProperties = new PropertyMetadata[]
                     {
@@ -917,13 +918,6 @@ public static class ItemFactoriesMetadata
                     Title = "Eat Script Binding Key",
                     LabelIfNullable = "",
                     Description = "The binding key of the script run when an item from this factory is eaten, or null when items cannot be eaten.",
-                },
-                new PropertyMetadata()
-                {
-                    PropertyName = "VanishesWhenEatenBySkeletons",
-                    Type = "boolean",
-                    Title = "Vanishes When Eaten by Skeletons",
-                    Description = "Determines whether the item vanishes when eaten by skeletons.",
                 },
                 new PropertyMetadata()
                 {

@@ -506,7 +506,7 @@ static PropertyMetadata[] ScaffoldType(Type type, ref List<Type> reachableTypes)
 
     return associatedProperties.ToArray();
 }
-static void RecursivelyCollapseAndConfigureArrayOfTuples(PropertyInfo property, PropertyMetadata propertyMetadata, string typeName, string targetPropertyName = "")
+static void RecursivelyCollapseAndConfigureArrayOfTuples(PropertyInfo property, PropertyMetadata propertyMetadata, string typeName, string annotationPathPrefix = "")
 {
     // Perform a collapse, if this is an array of tuples.
     if (propertyMetadata.Type == "array" || propertyMetadata.Type == "2d-array")
@@ -539,60 +539,94 @@ static void RecursivelyCollapseAndConfigureArrayOfTuples(PropertyInfo property, 
     if (propertyMetadata.Type == "tuple" || propertyMetadata.Type == "tuples" || propertyMetadata.Type == "tuples?")
     {
         // Retrieve the tuple annotations that were specified.
-        ConfigurationTupleItemAttribute[]? configurationTupleItemAttributes = property.GetCustomAttributes<ConfigurationTupleItemAttribute>().ToArray();
+        ConfigurationTupleItemAttribute[] configurationTupleItemAttributes = property.GetCustomAttributes<ConfigurationTupleItemAttribute>().ToArray();
 
-        // Check the annotation count with the tuple count.
-        if (configurationTupleItemAttributes is null || propertyMetadata.AssociatedProperties is null || configurationTupleItemAttributes.Length != propertyMetadata.AssociatedProperties.Length)
+        // Gather direct tuple-item annotations. Nested tuple annotations remain in the full collection and are matched when the
+        // recursive call supplies their dotted path prefix.
+        string[] directAnnotationNames = configurationTupleItemAttributes
+            .Where(attribute => attribute.Name.StartsWith(annotationPathPrefix, StringComparison.Ordinal))
+            .Where(attribute => !attribute.Name[annotationPathPrefix.Length..].Contains('.'))
+            .Select(attribute => attribute.Name)
+            .ToArray();
+
+        if (propertyMetadata.AssociatedProperties is null)
         {
-            throw new Exception($"The {typeName} tuple does not have a matching number of {nameof(ConfigurationTupleItemAttribute)} annotations.");
+            throw new Exception($"The {typeName} tuple does not have associated properties.");
         }
 
-        // Generate a dictionary for easy lookup.  We will use them to override the associated properties.  This also allows the 
-        // tuple item annotations to be specified out of order.
-        Dictionary<string, ConfigurationTupleItemAttribute> configurationTupleItemAttributeDictionary = configurationTupleItemAttributes.ToDictionary(x => x.Name, x => x);
+        // Every dotted annotation must be rooted at a tuple member at this level. The nested tuple call will validate the remainder
+        // of the path.
+        string[] nestedAnnotationRoots = configurationTupleItemAttributes
+            .Where(attribute => attribute.Name.StartsWith(annotationPathPrefix, StringComparison.Ordinal))
+            .Select(attribute => attribute.Name[annotationPathPrefix.Length..])
+            .Where(name => name.Contains('.'))
+            .Select(name => name[..name.IndexOf('.')])
+            .Distinct(StringComparer.Ordinal)
+            .ToArray();
+        foreach (string nestedAnnotationRoot in nestedAnnotationRoots)
+        {
+            if (!propertyMetadata.AssociatedProperties.Any(associatedProperty => associatedProperty.PropertyName == nestedAnnotationRoot))
+            {
+                throw new Exception($"The tuple item annotation path '{annotationPathPrefix}{nestedAnnotationRoot}' does not match any tuple item in '{typeName}'.");
+            }
+        }
 
         // Enumerate the tuple items.
         int index = 0;
+        HashSet<string> matchedAnnotationNames = new(StringComparer.Ordinal);
         foreach (PropertyMetadata associatedPropertyMetadata in propertyMetadata.AssociatedProperties)
         {
             index++;
 
+            string associatedPropertyName = associatedPropertyMetadata.PropertyName;
+
             // Concatenate the parent/prefix name with the current property name for the lookup.
-            string tuplePropertyName = targetPropertyName == "" ? associatedPropertyMetadata.PropertyName : $"{targetPropertyName}.{associatedPropertyMetadata.PropertyName}";
+            string tuplePropertyName = annotationPathPrefix + associatedPropertyName;
 
             // Retrieve the tuple item attribute for the associated property metadata.
-            ConfigurationTupleItemAttribute? configurationTupleItemAttribute = configurationTupleItemAttributeDictionary.GetValueOrDefault(tuplePropertyName);
-
-            // Ensure the tuple item attribute exists for the associated property metadata.
-            if (configurationTupleItemAttribute is null)
+            ConfigurationTupleItemAttribute[] matchingTupleItemAttributes = configurationTupleItemAttributes
+                .Where(attribute => attribute.Name == tuplePropertyName)
+                .ToArray();
+            if (matchingTupleItemAttributes.Length > 1)
             {
-                throw new Exception($"The tuple item attribute for the property '{targetPropertyName}' was not found.");
+                throw new Exception($"The tuple item attribute for the property '{tuplePropertyName}' was specified more than once.");
             }
 
-            // Remove the tuple item from the dictionary, now that we used it.
-            configurationTupleItemAttributeDictionary.Remove(tuplePropertyName);
+            ConfigurationTupleItemAttribute? configurationTupleItemAttribute = matchingTupleItemAttributes.SingleOrDefault();
+
+            if (configurationTupleItemAttribute is not null)
+            {
+                matchedAnnotationNames.Add(tuplePropertyName);
+            }
 
             // Modify the property name for tuple Item# lookup.
             associatedPropertyMetadata.PropertyName = $"Item{index}";
 
-            // Copy the properties.
-            associatedPropertyMetadata.Title = configurationTupleItemAttribute.Title;
-            associatedPropertyMetadata.Description = configurationTupleItemAttribute.Description ?? "";
-            associatedPropertyMetadata.Inline = configurationTupleItemAttribute.Inline;
-            associatedPropertyMetadata.LabelIfNullable = configurationTupleItemAttribute.LabelIfNullable;
+            if (configurationTupleItemAttribute is not null)
+            {
+                // Copy the properties.
+                associatedPropertyMetadata.Title = configurationTupleItemAttribute.Title;
+                associatedPropertyMetadata.Description = configurationTupleItemAttribute.Description ?? "";
+                associatedPropertyMetadata.Inline = configurationTupleItemAttribute.Inline;
+                associatedPropertyMetadata.LabelIfNullable = configurationTupleItemAttribute.LabelIfNullable;
 
-            // The foreign collection name is being shared with enum name.  Enums can't be strings and foreign-keys can only be strings.
-            // We need to preserve the ForeignCollectionName, when the tuple item attribute is null.
-            associatedPropertyMetadata.ForeignCollectionName = configurationTupleItemAttribute.ForeignCollectionName ?? associatedPropertyMetadata.ForeignCollectionName;
+                // The foreign collection name is being shared with enum name.  Enums can't be strings and foreign-keys can only be strings.
+                // We need to preserve the ForeignCollectionName, when the tuple item attribute is null.
+                associatedPropertyMetadata.ForeignCollectionName = configurationTupleItemAttribute.ForeignCollectionName ?? associatedPropertyMetadata.ForeignCollectionName;
+            }
 
             // Recurively check for nested tuples.  Since the call can do the check and return when not applicable, we can simple make the recursive vall.
-            RecursivelyCollapseAndConfigureArrayOfTuples(property, associatedPropertyMetadata, typeName, tuplePropertyName);
+            RecursivelyCollapseAndConfigureArrayOfTuples(property, associatedPropertyMetadata, typeName, $"{tuplePropertyName}.");
         }
 
-        // Ensure all of the dictionary items were matched.
-        if (configurationTupleItemAttributeDictionary.Count > 0)
+        // Ensure every direct annotation matched a tuple item. Nested annotations are intentionally excluded here and are validated by
+        // the recursive call for their tuple member.
+        string[] unmatchedAnnotationNames = directAnnotationNames
+            .Where(annotationName => !matchedAnnotationNames.Contains(annotationName))
+            .ToArray();
+        if (unmatchedAnnotationNames.Length > 0)
         {
-            throw new Exception($"The property '{typeName}' has tuple items that did not match any tuple item.");
+            throw new Exception($"The property '{typeName}' has tuple items that did not match any tuple item: {String.Join(", ", unmatchedAnnotationNames)}.");
         }
     }
 }

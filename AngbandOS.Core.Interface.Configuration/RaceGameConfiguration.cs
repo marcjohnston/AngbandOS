@@ -20,10 +20,10 @@ public class RaceGameConfiguration : NonCompositeSingletonGameConfiguration
     [ConfigurationTupleItem("Effect",
         Title = "Effect",
         Description = "Defines the optional effect associated with the racial power.")]
-    [ConfigurationTupleItem("Name",
+    [ConfigurationTupleItem("Effect.Name",
         Title = "Effect Name",
         Description = "Specifies the name of the effect.")]
-    [ConfigurationTupleItem("ExpressionText",
+    [ConfigurationTupleItem("Effect.ExpressionText",
         Title = "Effect Expression",
         Description = "Defines the expression used to calculate the effect.")]
     [ConfigurationTupleItem("BasedOnAbilityBindingKey",
@@ -34,10 +34,16 @@ public class RaceGameConfiguration : NonCompositeSingletonGameConfiguration
         Description = "Specifies the message displayed when the player views their knowledge of the racial power.")]
     public virtual (int Level, string ShortTitle, string CostExpressionText, (string Name, string ExpressionText)? Effect, string? BasedOnAbilityBindingKey, string SelfKnowledgeMessage)[]? RacialPowerDescriptionBindings { get; set; } = null;
 
-    [ConfigurationProperty("(int, string)[]?",
+    [ConfigurationProperty("(int ExperienceLevel, string ItemEnhancementBindingKey)[]?",
         Title = "Experience Level and Enhancement Bindings",
-        Description = "Defines the enhancements associated with each experience level, using a level and its corresponding enhancement binding key.")]
-    public virtual (int, string)[]? ExperienceLevelAndEnhancementBindingTuples { get; set; } = null;
+        Description = "Defines the item enhancement binding key associated with each experience level.")]
+    [ConfigurationTupleItem("ExperienceLevel",
+        Title = "Experience Level",
+        Description = "The experience level at which the item enhancement becomes available.")]
+    [ConfigurationTupleItem("ItemEnhancementBindingKey",
+        Title = "Item Enhancement Binding Key",
+        Description = "Identifies the item enhancement binding associated with the experience level.")]
+    public virtual (int ExperienceLevel, string ItemEnhancementBindingKey)[]? ExperienceLevelAndEnhancementBindingTuples { get; set; } = null;
 
     [ConfigurationProperty("int",
         Title = "Age Range",

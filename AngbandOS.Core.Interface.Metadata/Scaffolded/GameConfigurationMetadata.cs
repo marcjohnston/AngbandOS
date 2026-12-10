@@ -800,6 +800,18 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
+                    PropertyName = "Races",
+                    Type = "collection",
+                    Title = "Races",
+                    Description = "Collection of race configurations.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Race",
+                    ForeignCollectionName = "Races",
+                    AssociatedProperties = RacesMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
                     PropertyName = "RaceGenders",
                     Type = "collection",
                     Title = "Race Genders",
@@ -1148,6 +1160,18 @@ public static class GameConfigurationMetadata
                 },
                 new PropertyMetadata()
                 {
+                    PropertyName = "SustenanceScripts",
+                    Type = "collection",
+                    Title = "Consume Scripts",
+                    Description = "Configurations that control food consumption behavior.",
+                    EntityKeyPropertyName = "GetKey",
+                    EntityNamePropertyName = "GetKey",
+                    EntityNounTitle = "Consume Script",
+                    ForeignCollectionName = "ConsumeScripts",
+                    AssociatedProperties = SustenanceScriptsMetadata.Metadata,
+                },
+                new PropertyMetadata()
+                {
                     PropertyName = "ChestTraps",
                     Type = "collection",
                     Title = "Chest Traps",
@@ -1194,6 +1218,13 @@ public static class GameConfigurationMetadata
                     Type = "integer",
                     Title = "Compact Monster Cut Out Target",
                     Description = "Target number of monsters to reduce to when compacting.",
+                },
+                new PropertyMetadata()
+                {
+                    PropertyName = "MinimumPerceptionPercentage",
+                    Type = "integer",
+                    Title = "Minimum Perception Percentage",
+                    Description = "The minimum perception percentage.",
                 },
                 new PropertyMetadata()
                 {
