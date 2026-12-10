@@ -18,6 +18,6 @@ internal class DiggerWieldSlot : EquipmentWieldSlot
     public override void AddItem(Item item)
     {
         Game.SetInventoryItem(InventorySlotEnum.Digger, item);
-        Game.WeightCarried += item.EffectiveAttributeSet.Weight;
+        Game.WeightCarried += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
     }
 }

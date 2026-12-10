@@ -155,11 +155,11 @@ internal class EffectiveAttributeSet : ISaveGameState
         }
         return false;
     }
-    public bool GetBool(string attributeName)
+    public bool GetBitwiseOrValue(string attributeName)
     {
         return Get<BitwiseOrEffectiveAttributeValue>(attributeName).Get();
     }
-    public int GetSum(string attributeName)
+    public int GetSummationValue(string attributeName)
     {
         return Get<SummationEffectiveAttributeValue>(attributeName).Get();
     }
@@ -445,13 +445,6 @@ internal class EffectiveAttributeSet : ISaveGameState
             {
                 Get<BitwiseOrEffectiveAttributeValue>(nameof(ValuelessAttribute)).Set();
             }
-        }
-    }
-    public int Weight
-    {
-        get
-        {
-            return Get<SummationEffectiveAttributeValue>(nameof(WeightAttribute)).Get();
         }
     }
     #endregion

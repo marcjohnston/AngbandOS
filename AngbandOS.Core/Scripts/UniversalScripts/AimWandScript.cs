@@ -86,7 +86,7 @@ internal class AimWandScript : UniversalScript
             {
                 Item splitItem = item.TakeFromStack(1);
                 item.WandChargesRemaining++;
-                Game.WeightCarried -= splitItem.EffectiveAttributeSet.Weight;
+                Game.WeightCarried -= splitItem.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
                 Game.InventoryCarry(splitItem);
                 Game.MsgPrint("You unstack your wand.");
             }

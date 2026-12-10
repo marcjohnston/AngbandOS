@@ -3561,10 +3561,10 @@ internal class Game : ISaveGameState
                 if (oPtr != null)
                 {
                     // Determine if the ranged weapon is too heavy.
-                    if (hold < oPtr.EffectiveAttributeSet.Weight / 10)
+                    if (hold < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
                     {
-                        attackBonus += 2 * (hold - (oPtr.EffectiveAttributeSet.Weight / 10));
-                        displayedAttackBonus += 2 * (hold - (oPtr.EffectiveAttributeSet.Weight / 10));
+                        attackBonus += 2 * (hold - (oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10));
+                        displayedAttackBonus += 2 * (hold - (oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10));
                         hasHeavyBow = true;
                     }
                     else
@@ -3598,10 +3598,10 @@ internal class Game : ISaveGameState
             foreach (int index in meleeWeaponInventorySlot.InventorySlots)
             {
                 Item? oPtr = GetInventoryItem(index);
-                if (oPtr != null && hold < oPtr.EffectiveAttributeSet.Weight / 10)
+                if (oPtr != null && hold < oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10)
                 {
-                    attackBonus += 2 * (hold - (oPtr.EffectiveAttributeSet.Weight / 10));
-                    displayedAttackBonus += 2 * (hold - (oPtr.EffectiveAttributeSet.Weight / 10));
+                    attackBonus += 2 * (hold - (oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10));
+                    displayedAttackBonus += 2 * (hold - (oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10));
                     hasHeavyWeapon = true;
                 }
                 if (oPtr != null && !hasHeavyWeapon)
@@ -3609,7 +3609,7 @@ internal class Game : ISaveGameState
                     int num = CharacterClass.MaximumMeleeAttacksPerRound.Where(_maximumMeleeAttacksPerRound => _maximumMeleeAttacksPerRound.MinLevel == null || ExperienceLevel.Value >= _maximumMeleeAttacksPerRound.MinLevel).MaxBy(_maximumMeleeAttacksPerRound => _maximumMeleeAttacksPerRound.MinLevel ?? int.MinValue).AttackCount;
                     int wgt = CharacterClass.MaximumWeight;
                     int mul = CharacterClass.AttackSpeedMultiplier;
-                    int div = oPtr.EffectiveAttributeSet.Weight < wgt ? wgt : oPtr.EffectiveAttributeSet.Weight;
+                    int div = oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) < wgt ? wgt : oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
                     int strIndex = SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrAttackSpeedComponent * mul / div;
                     if (strIndex > 11)
                     {
@@ -3635,7 +3635,7 @@ internal class Game : ISaveGameState
                     {
                         MeleeAttacksPerRound = 1;
                     }
-                    Tunnel += oPtr.EffectiveAttributeSet.Weight / 10;
+                    Tunnel += oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10;
                 }
                 else if (IsUsingMartialArts())
                 {
@@ -8823,7 +8823,7 @@ internal class Game : ISaveGameState
                         chaosEffect = false;
                     }
                     // Check if we did a critical
-                    totalDamage = PlayerCriticalMelee(meleeItem.EffectiveAttributeSet.Weight, meleeItem.EffectiveAttributeSet.MeleeToHit, totalDamage);
+                    totalDamage = PlayerCriticalMelee(meleeItem.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)), meleeItem.EffectiveAttributeSet.MeleeToHit, totalDamage);
 
                     // Vorpal weapons have a chance of a deep cut.
                     bool vorpalCut = DieRoll(meleeItem.EffectiveAttributeSet.Get<SummationEffectiveAttributeValue>(nameof(Vorpal1InChanceAttribute)).Get()) == 1;
@@ -9190,7 +9190,7 @@ internal class Game : ISaveGameState
         char missileCharacter = missile.FlavorSymbol.Character;
         // Thrown distance is based on the weight of the missile
         int multiplier = 10 + (2 * (damageMultiplier - 1));
-        int divider = missile.EffectiveAttributeSet.Weight > 10 ? missile.EffectiveAttributeSet.Weight : 10;
+        int divider = missile.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) > 10 ? missile.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) : 10;
         Ability strengthAbility = SingletonRepository.Get<Ability>(nameof(StrengthAbility));
         int throwDistance = (strengthAbility.StrAttackSpeedComponent + 20) * multiplier / divider;
         if (throwDistance > 10)
@@ -9290,7 +9290,7 @@ internal class Game : ISaveGameState
                     }
                     // Adjust the damage for the particular monster type
                     damage = missile.AdjustDamageForMonsterType(damage, monster);
-                    damage = PlayerCriticalRanged(missile.EffectiveAttributeSet.Weight, missile.EffectiveAttributeSet.MeleeToHit, damage);
+                    damage = PlayerCriticalRanged(missile.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)), missile.EffectiveAttributeSet.MeleeToHit, damage);
                     if (damage < 0)
                     {
                         damage = 0;
@@ -9442,7 +9442,7 @@ internal class Game : ISaveGameState
         }
         Item item = tile.Items[0]; // TODO: We can only pull the top item?
         // Check the weight of the item
-        if (item != null && item.EffectiveAttributeSet.Weight > maxWeight) // TODO: We are only measuring the weight of the first item?
+        if (item != null && item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) > maxWeight) // TODO: We are only measuring the weight of the first item?
         {
             MsgPrint("The object is too heavy.");
             return;
@@ -12033,7 +12033,7 @@ internal class Game : ISaveGameState
                     Item? item = GetInventoryItem(index);
                     if (item != null)
                     {
-                        totalArmorWeight += item.EffectiveAttributeSet.Weight;
+                        totalArmorWeight += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
                     }
                 }
             }
@@ -13185,7 +13185,7 @@ internal class Game : ISaveGameState
             {
                 // Group it together.
                 jPtr.Absorb(oPtr);
-                WeightCarried += oPtr.StackCount * oPtr.EffectiveAttributeSet.Weight;
+                WeightCarried += oPtr.StackCount * oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
                 SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
                 return jPtr;
             }
@@ -13233,7 +13233,7 @@ internal class Game : ISaveGameState
         oPtr.Y = 0;
         oPtr.X = 0;
         oPtr.HoldingMonster = null;
-        WeightCarried += oPtr.StackCount * oPtr.EffectiveAttributeSet.Weight;
+        WeightCarried += oPtr.StackCount * oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
         _invenCnt++;
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
         SingletonRepository.Get<FlaggedAction>(nameof(NoticeCombineAndReorderGroupSetFlaggedAction)).Set();
@@ -13429,7 +13429,7 @@ internal class Game : ISaveGameState
                     }
                     consoleRow["description"] = new ConsoleString(color, description);
 
-                    int wgt = oPtr.EffectiveAttributeSet.Weight * oPtr.StackCount;
+                    int wgt = oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) * oPtr.StackCount;
                     consoleRow["weight"] = new ConsoleString(ColorEnum.White, $"{wgt / 10}.{wgt % 10} lb");
                     slotIsEmpty = false;
                 }

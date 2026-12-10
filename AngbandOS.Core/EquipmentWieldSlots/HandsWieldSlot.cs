@@ -29,7 +29,7 @@ internal class HandsWieldSlot : EquipmentWieldSlot
     public override void AddItem(Item item)
     {
         Game.SetInventoryItem(InventorySlotEnum.Hands, item);
-        Game.WeightCarried += item.EffectiveAttributeSet.Weight;
+        Game.WeightCarried += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
     }
     public override int CalcMana(Game game, int msp)
     {

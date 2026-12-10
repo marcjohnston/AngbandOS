@@ -60,7 +60,7 @@ internal class UpdateManaFlaggedAction : FlaggedAction
                         Item? item = Game.GetInventoryItem(index);
                         if (item != null)
                         {
-                            curWgt += item.EffectiveAttributeSet.Weight;
+                            curWgt += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
                         }
                     }
                 }

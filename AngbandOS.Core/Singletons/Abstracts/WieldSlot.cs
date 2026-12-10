@@ -59,7 +59,7 @@ internal abstract class WieldSlot : IEnumerable<int>, IItemContainer, IGetKey, I
         oPtr.ModifyStackCount(num);
 
         // Items that are being wielded add or subtract from the players weight being carried.
-        Game.WeightCarried += num * oPtr.EffectiveAttributeSet.Weight;
+        Game.WeightCarried += num * oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
         Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
         Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateManaFlaggedAction)).Set();
         Game.SingletonRepository.Get<FlaggedAction>(nameof(NoticeCombineAndReorderGroupSetFlaggedAction)).Set();

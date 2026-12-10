@@ -14,7 +14,7 @@ internal class IsTooHeavyToWieldBooleanGetItemProperty : GetItemProperty<bool>
     public override bool Get(Item item)
     {
         Ability strengthAbility = Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility));
-        return strengthAbility.StrMaxWeaponWeight < item.EffectiveAttributeSet.Weight / 10;
+        return strengthAbility.StrMaxWeaponWeight < item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)) / 10;
     }
 }
 

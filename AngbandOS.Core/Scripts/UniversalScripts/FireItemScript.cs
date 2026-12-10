@@ -159,7 +159,7 @@ internal class FireItemScript : UniversalScript
                     }
                     // Work out the damage done
                     shotDamage = individualAmmunition.AdjustDamageForMonsterType(shotDamage, monster);
-                    shotDamage = Game.PlayerCriticalRanged(individualAmmunition.EffectiveAttributeSet.Weight, individualAmmunition.EffectiveAttributeSet.MeleeToHit, shotDamage);
+                    shotDamage = Game.PlayerCriticalRanged(individualAmmunition.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute)), individualAmmunition.EffectiveAttributeSet.MeleeToHit, shotDamage);
                     if (shotDamage < 0)
                     {
                         shotDamage = 0;

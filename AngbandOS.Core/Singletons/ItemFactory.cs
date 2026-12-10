@@ -715,7 +715,7 @@ internal sealed class ItemFactory : IGetKey, IToJson, ISaveGameState
             if (commonBonusValue.HasValue && commonBonusValue.Value.bonusValue != 0)
             {
                 s += $" ({StringLibrary.GetSignedValue(commonBonusValue.Value.bonusValue)}";
-                if (!item.EffectiveAttributeSet.GetBool(nameof(HideTypeAttribute)) && commonBonusValue.Value.priorityBonusName != "")
+                if (!item.EffectiveAttributeSet.GetBitwiseOrValue(nameof(HideTypeAttribute)) && commonBonusValue.Value.priorityBonusName != "")
                 {
                     s += $" {commonBonusValue.Value.priorityBonusName}";
                 }

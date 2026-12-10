@@ -146,7 +146,7 @@ internal class WieldScript : Script, IScript, ICastSpellScript, IGameCommandScri
         // Put the item into the wield slot
         Game.SetInventoryItem(inventoryItem, wornItem);
         // Add the weight of the item
-        Game.WeightCarried += wornItem.EffectiveAttributeSet.Weight;
+        Game.WeightCarried += wornItem.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
 
         // Inform us what we did
         string wieldPhrase = slot.WieldPhrase;

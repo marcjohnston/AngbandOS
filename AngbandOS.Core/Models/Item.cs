@@ -1197,7 +1197,7 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
         {
             return true;
         }
-        if (EffectiveAttributeSet.GetBool(nameof(EasyKnowAttribute)) && IsFlavorAware)
+        if (EffectiveAttributeSet.GetBitwiseOrValue(nameof(EasyKnowAttribute)) && IsFlavorAware)
         {
             return true;
         }

@@ -162,7 +162,7 @@ internal class Store : ISaveGameState
             oName = oName.Substring(0, maxwid);
         }
         Game.Screen.Print(oPtr.Color, oName, row, 5);
-        int wgt = oPtr.EffectiveAttributeSet.Weight;
+        int wgt = oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
         outVal = $"{wgt / 10,3}.{wgt % 10}{(StoreFactory.RenderWeightUnitOfMeasurement ? " lb" : "")}";
 
         if (StoreFactory.ShowItemPricing)

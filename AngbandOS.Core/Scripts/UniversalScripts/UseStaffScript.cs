@@ -86,7 +86,7 @@ internal class UseStaffScript : UniversalScript
             {
                 Item singleStaff = item.TakeFromStack(1);
                 singleStaff.StaffChargesRemaining--;
-                Game.WeightCarried -= singleStaff.EffectiveAttributeSet.Weight;
+                Game.WeightCarried -= singleStaff.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
                 Game.InventoryCarry(singleStaff);
                 Game.MsgPrint("You unstack your staff.");
             }
