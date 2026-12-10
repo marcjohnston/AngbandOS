@@ -433,7 +433,6 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
             }
             ExperienceLevelHasHeavyArmorAndEnhancementAttributeSets = tupleList.ToArray();
         }
-        //RefreshAndSquashAttributeSet();
     }
 
     public void Bind()
