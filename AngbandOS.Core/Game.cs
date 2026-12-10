@@ -3245,7 +3245,7 @@ internal class Game : ISaveGameState
     /// Returns an effective attribute set for the player which is built from the player's race, character class, mutations, and wielded equipment.
     /// </summary>
     /// <returns></returns>
-    private EffectiveAttributeSet BuildEffectiveAttributeSetForPlayer()
+    private void BuildPlayerEffectiveAttributeSets()
     {
         EffectiveAttributeSet effectiveAttributeSet = new EffectiveAttributeSet(this);
 
@@ -3281,12 +3281,12 @@ internal class Game : ISaveGameState
 
         EquipmentAttributeSet = equipmentEffectiveAttributeSet.ToReadOnly();
         effectiveAttributeSet.MergeAttributeSet(EquipmentAttributeSet);
-        return effectiveAttributeSet;
+        AttributeSet = effectiveAttributeSet.ToReadOnly();
     }
 
     public void UpdateBonuses()
     {
-        AttributeSet = BuildEffectiveAttributeSetForPlayer().ToReadOnly(); // TODO: This isn't being used yet.
+        BuildPlayerEffectiveAttributeSets();
 
         HasAggravation = AttributeSet.GetBool(nameof(AggravateAttribute));
         HasRegeneration = AttributeSet.GetBool(nameof(RegenAttribute)) && !AttributeSet.GetBool(nameof(SuppressRegenAttribute));
