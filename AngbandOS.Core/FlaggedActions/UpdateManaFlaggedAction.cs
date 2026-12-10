@@ -53,7 +53,7 @@ internal class UpdateManaFlaggedAction : FlaggedAction
             int curWgt = 0;
             foreach (WieldSlot inventorySlot in Game.SingletonRepository.Get<WieldSlot>())
             {
-                if (inventorySlot.IsWeightRestricting)
+                if (inventorySlot.IsArmor)
                 {
                     foreach (int index in inventorySlot)
                     {

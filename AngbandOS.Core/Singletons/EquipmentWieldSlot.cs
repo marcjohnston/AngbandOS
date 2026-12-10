@@ -13,7 +13,7 @@ internal abstract class EquipmentWieldSlot : WieldSlot
 {
     protected EquipmentWieldSlot(Game game) : base(game) { }
 
-    public override bool IsWieldedAsEquipment => true;
+    public override bool IsEquipment => true;
 
     /// Checks the quantity of an item and removes it, when the quanity is zero.
     /// </summary>

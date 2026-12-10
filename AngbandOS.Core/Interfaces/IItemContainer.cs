@@ -33,12 +33,12 @@ internal interface IItemContainer
     /// <summary>
     /// Returns true, if the container is part of the players inventory.  All wield slots (pack & equipment), return true; monsters and grid tiles return false.
     /// </summary>
-    bool IsWielded { get; }
+    bool IsInInventory { get; }
 
     /// <summary>
     /// Returns true, if the container is part of the players wielding/worn equipment.  Equipment wield slots, return true; the pack wield slot, monsters and grid tiles return false.
     /// </summary>
-    bool IsWieldedAsEquipment { get; }
+    bool IsEquipment { get; }
 
     /// <summary>
     /// Returns a description of the location for the item.  An item in the players inventory will return "In your pack", being wielded by the player will return the wield slot wield description,

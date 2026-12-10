@@ -431,7 +431,7 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
         get
         {
             IItemContainer container = GetContainer();
-            return container.IsWielded;
+            return container.IsInInventory;
         }
     }
 
@@ -443,7 +443,7 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
         get
         {
             IItemContainer container = GetContainer();
-            return container.IsWieldedAsEquipment;
+            return container.IsEquipment;
         }
     }
 

@@ -227,7 +227,9 @@ internal class Game : ISaveGameState
             (nameof(SocialClass), saveGameState.CreateGameStateBag(SocialClass)),
             (nameof(replayPreviousKeystrokeDateTime), saveGameState.CreateGameStateBag(replayPreviousKeystrokeDateTime)),
             (nameof(MainSequenceGameStartSeed), saveGameState.CreateGameStateBag(MainSequenceGameStartSeed)),
-            (nameof(AttributeSet), saveGameState.CreateDerivedGameStateBag(AttributeSet, typeof(ReadOnlyAttributeSet))),
+            (nameof(PlayerAttributeSet), saveGameState.CreateDerivedGameStateBag(PlayerAttributeSet, typeof(ReadOnlyAttributeSet))),
+            (nameof(EquipmentAttributeSet), saveGameState.CreateDerivedGameStateBag(EquipmentAttributeSet, typeof(ReadOnlyAttributeSet))),
+            (nameof(InventoryAttributeSet), saveGameState.CreateDerivedGameStateBag(InventoryAttributeSet, typeof(ReadOnlyAttributeSet))),
             (nameof(CurrentRunDirection), saveGameState.CreateGameStateBag(CurrentRunDirection)),
             (nameof(_previousRunDirection), saveGameState.CreateGameStateBag(_previousRunDirection)),
             (nameof(FollowDistance), saveGameState.CreateGameStateBag(FollowDistance)),
@@ -473,7 +475,7 @@ internal class Game : ISaveGameState
             SingletonRepository.LoadAndBind(gameConfiguration, null); // TODO: The null might be resolvable with the "NewGame" or "GenerateNewGame" method that is called after the game is constructed.  This should be moved to a new method that every singleton receives after the binding.
 
             // We need a game/player level attribute set.
-            AttributeSet = new EffectiveAttributeSet(this).ToReadOnly();
+            PlayerAttributeSet = new EffectiveAttributeSet(this).ToReadOnly();
 
             // Now we can initialize the allocation tables.  This step must be performed after the singletons are loaded and bound.
             InitializeAllocationTables(); // This is not performed on a restore. // TODO: This might be the start of the "NewGame" or "GenerateNewGame" method that is called after the game is constructed.  This should be moved to a new method that every singleton receives after the binding.
@@ -501,7 +503,9 @@ internal class Game : ISaveGameState
             SocialClass = restoreGameState.GetByKey(nameof(SocialClass)).GetInt();
             replayPreviousKeystrokeDateTime = restoreGameState.GetByKey(nameof(replayPreviousKeystrokeDateTime)).GetNullableDateTime();
             MainSequenceGameStartSeed = restoreGameState.GetByKey(nameof(MainSequenceGameStartSeed)).GetInt();
-            AttributeSet = restoreGameState.GetByKey(nameof(AttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
+            PlayerAttributeSet = restoreGameState.GetByKey(nameof(PlayerAttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
+            EquipmentAttributeSet = restoreGameState.GetByKey(nameof(EquipmentAttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
+            InventoryAttributeSet = restoreGameState.GetByKey(nameof(InventoryAttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
             CurrentRunDirection = restoreGameState.GetByKey(nameof(CurrentRunDirection)).GetInt();
             _previousRunDirection = restoreGameState.GetByKey(nameof(_previousRunDirection)).GetInt();
             FollowDistance = restoreGameState.GetByKey(nameof(FollowDistance)).GetInt();
@@ -1060,7 +1064,9 @@ internal class Game : ISaveGameState
     /// <remarks>
     /// This is state data.
     /// </remarks>
-    public ReadOnlyAttributeSet AttributeSet;
+    public ReadOnlyAttributeSet PlayerAttributeSet;
+    public ReadOnlyAttributeSet EquipmentAttributeSet;
+    public ReadOnlyAttributeSet InventoryAttributeSet;
     public const string FactoryAttributeKey = "factory";
     public const string RandomAttributeKey = "random";
     public const string RareAttributeKey = "rare";
@@ -1071,7 +1077,7 @@ internal class Game : ISaveGameState
     {
         get
         {
-            int perception = AttributeSet.GetInt(nameof(PerceptionAttribute)) + MinimumPerceptionPercentage;
+            int perception = PlayerAttributeSet.GetInt(nameof(PerceptionAttribute)) + MinimumPerceptionPercentage;
             return (perception >= 100 || RandomLessThan(100) < perception);
         }
     }
@@ -1363,7 +1369,7 @@ internal class Game : ISaveGameState
 
     #region Pre-Load Cached Data - Non-State Properties that are pre-loaded and cached
     /// <summary>
-    /// Once all of the Attributes are preloaded during the singleton load phase, we cache them.  This is a time saving cache because the <see cref="AttributeSet"/> pulls them a lot.
+    /// Once all of the Attributes are preloaded during the singleton load phase, we cache them.  This is a time saving cache because the <see cref="PlayerAttributeSet"/> pulls them a lot.
     /// </summary>
     public Attribute[] CachedAttributes;
     #endregion
@@ -2115,8 +2121,6 @@ internal class Game : ISaveGameState
     /// Represents the character class of the player.  Will be null prior to the character class birth selection.
     /// </summary>
     public CharacterClass CharacterClass;
-
-    public ReadOnlyAttributeSet EquipmentAttributeSet;
 
     /// <summary>
     /// Returns the current race of the character.  Will be null before the player is birthed.
@@ -3247,100 +3251,109 @@ internal class Game : ISaveGameState
     /// <returns></returns>
     private void BuildPlayerEffectiveAttributeSets()
     {
-        EffectiveAttributeSet effectiveAttributeSet = new EffectiveAttributeSet(this);
+        // Compute the totals for the player.
+        EffectiveAttributeSet playerEffectiveAttributeSet = new EffectiveAttributeSet(this);
 
         // Squash, refresh and apply the character class attributes.  The character class selection may not have been performed at 
         if (CharacterClass is null || Race is null)
         {
             throw new Exception($"Cannot call {nameof(BuildPlayerEffectiveAttributeSets)} before the player has selected a character class and race.");
         }
-        effectiveAttributeSet.MergeAttributeSet(CharacterClass.GetEffectiveAttributeSet());
-        effectiveAttributeSet.MergeAttributeSet(Race.GetEffectiveAttributeSet());
+        playerEffectiveAttributeSet.MergeAttributeSet(CharacterClass.GetEffectiveAttributeSet());
+        playerEffectiveAttributeSet.MergeAttributeSet(Race.GetEffectiveAttributeSet());
 
         // Apply all of the mutations that the player has.        
         ReadOnlyAttributeSet mutationsAttributeSet = GetMutationsAttributeSet();
-        effectiveAttributeSet.MergeAttributeSet(mutationsAttributeSet);
+        playerEffectiveAttributeSet.MergeAttributeSet(mutationsAttributeSet);
 
         // Apply all of the items that the player is wielding.
         EffectiveAttributeSet equipmentEffectiveAttributeSet = new EffectiveAttributeSet(this);
-        foreach (EquipmentWieldSlot equipmentWieldSlot in SingletonRepository.Get<EquipmentWieldSlot>())
+        EffectiveAttributeSet inventoryEffectiveAttributeSet = new EffectiveAttributeSet(this);
+
+        // Compute the totals for the players inventory.
+        foreach (WieldSlot wieldSlot in SingletonRepository.Get<WieldSlot>())
         {
-            foreach (int i in equipmentWieldSlot.InventorySlots)
+            foreach (int i in wieldSlot.InventorySlots)
             {
                 Item? oPtr = GetInventoryItem(i);
                 if (oPtr != null)
                 {
-                    equipmentEffectiveAttributeSet.MergeAttributeSet(oPtr.EffectiveAttributeSet.ToReadOnly());
+                    ReadOnlyAttributeSet readOnlyItemAttributeSet = oPtr.EffectiveAttributeSet.ToReadOnly();
+                    inventoryEffectiveAttributeSet.MergeAttributeSet(readOnlyItemAttributeSet);
+                    if (wieldSlot.IsEquipment)
+                    {
+                        equipmentEffectiveAttributeSet.MergeAttributeSet(readOnlyItemAttributeSet);
+                    }
                 }
             }
         }
 
         EquipmentAttributeSet = equipmentEffectiveAttributeSet.ToReadOnly();
-        effectiveAttributeSet.MergeAttributeSet(EquipmentAttributeSet);
-        AttributeSet = effectiveAttributeSet.ToReadOnly();
+        playerEffectiveAttributeSet.MergeAttributeSet(EquipmentAttributeSet);
+        PlayerAttributeSet = playerEffectiveAttributeSet.ToReadOnly();
     }
 
     public void UpdateBonuses()
     {
         BuildPlayerEffectiveAttributeSets();
 
-        HasAggravation = AttributeSet.GetBool(nameof(AggravateAttribute));
-        HasRegeneration = AttributeSet.GetBool(nameof(RegenAttribute)) && !AttributeSet.GetBool(nameof(SuppressRegenAttribute));
-        HasAcidImmunity = AttributeSet.GetBool(nameof(ImAcidAttribute));
-        GlowRadius = AttributeSet.GetInt(nameof(GlowRadiusAttribute)) + (AttributeSet.GetBool(nameof(ShFireAttribute)) ? 1 : 0);
-        HasAcidResistance = AttributeSet.GetBool(nameof(ResAcidAttribute)) || AcidResistanceTimer.Value > 0;
-        HasAntiMagic = AttributeSet.GetBool(nameof(NoMagicAttribute));
-        HasSustainCharisma = AttributeSet.GetBool(nameof(SustChaAttribute));
-        HasSustainConstitution = AttributeSet.GetBool(nameof(SustConAttribute));
-        HasSustainDexterity = AttributeSet.GetBool(nameof(SustDexAttribute));
-        HasSustainIntelligence = AttributeSet.GetBool(nameof(SustIntAttribute));
-        HasSustainStrength = AttributeSet.GetBool(nameof(SustStrAttribute));
-        HasSustainWisdom = AttributeSet.GetBool(nameof(SustWisAttribute));
-        HasAntiTeleport = AttributeSet.GetBool(nameof(NoTeleAttribute));
-        HasAntiTheft = AttributeSet.GetBool(nameof(AntiTheftAttribute));
-        HasBlessedBlade = AttributeSet.GetBool(nameof(BlessedAttribute));
-        HasBlindnessResistance = AttributeSet.GetBool(nameof(ResBlindAttribute));
-        HasChaosResistance = AttributeSet.GetBool(nameof(ResChaosAttribute));
-        HasColdImmunity = AttributeSet.GetBool(nameof(ImColdAttribute));
-        HasColdResistance = AttributeSet.GetBool(nameof(ResColdAttribute));
-        HasConfusionResistance = AttributeSet.GetBool(nameof(ResConfAttribute));
-        HasDarkResistance = AttributeSet.GetBool(nameof(ResDarkAttribute));
-        HasDisenchantResistance = AttributeSet.GetBool(nameof(ResDisenAttribute));
-        HasElementalVulnerability = AttributeSet.GetBool(nameof(ElementalVulnerabilityAttribute));
-        HasExperienceDrain = AttributeSet.GetBool(nameof(DrainExpAttribute));
-        HasExtraMight = AttributeSet.GetBool(nameof(XtraMightAttribute));
-        HasFearResistance = AttributeSet.GetBool(nameof(ResFearAttribute)) || HeroismTimer.Value > 0 || SuperheroismTimer.Value > 0;
-        HasFeatherFall = AttributeSet.GetBool(nameof(FeatherAttribute));
-        HasFireImmunity = AttributeSet.GetBool(nameof(ImFireAttribute));
-        HasFireResistance = AttributeSet.GetBool(nameof(ResFireAttribute)) || FireResistanceTimer.Value > 0 || HasFireImmunity;
-        HasFireSheath = AttributeSet.GetBool(nameof(ShFireAttribute));
-        HasFreeAction = AttributeSet.GetBool(nameof(FreeActAttribute));
-        HasHoldLife = AttributeSet.GetBool(nameof(HoldLifeAttribute));
-        HasLightningImmunity = AttributeSet.GetBool(nameof(ImElecAttribute));
-        HasLightningResistance = AttributeSet.GetBool(nameof(ResElecAttribute)) || LightningResistanceTimer.Value != 0;
-        HasElectricitySheath = AttributeSet.GetBool(nameof(ShElecAttribute));
-        HasLightResistance.SetValue(AttributeSet.GetBool(nameof(ResLightAttribute)));
-        HasNetherResistance = AttributeSet.GetBool(nameof(ResNetherAttribute));
-        HasNexusResistance = AttributeSet.GetBool(nameof(ResNexusAttribute));
-        HasPoisonResistance = AttributeSet.GetBool(nameof(ResPoisAttribute));
-        HasQuakeWeapon = AttributeSet.GetBool(nameof(QuakeAttribute));
-        HasRandomTeleport = AttributeSet.GetBool(nameof(TeleportAttribute));
-        HasReflection = AttributeSet.GetBool(nameof(ReflectAttribute)) || EtherealnessTimer.Value > 0;
-        HasSeeInvisibility = AttributeSet.GetBool(nameof(SeeInvisAttribute));
-        HasShardResistance = AttributeSet.GetBool(nameof(ResShardsAttribute));
-        HasSlowDigestion = AttributeSet.GetBool(nameof(SlowDigestAttribute));
-        HasSoundResistance = AttributeSet.GetBool(nameof(ResSoundAttribute));
-        HasTelepathy = AttributeSet.GetBool(nameof(TelepathyAttribute));
-        HasTimeResistance = AttributeSet.GetBool(nameof(ResTimeAttribute));
-        InfraVisionRange = AttributeSet.GetInt(nameof(InfraVisionAttribute)) + (InfravisionTimer.Value > 0 ? 1 : 0);
-        SkillSavingThrow = AttributeSet.GetInt(nameof(SavingThrowAttribute)) +
+        HasAggravation = PlayerAttributeSet.GetBool(nameof(AggravateAttribute));
+        HasRegeneration = PlayerAttributeSet.GetBool(nameof(RegenAttribute)) && !PlayerAttributeSet.GetBool(nameof(SuppressRegenAttribute));
+        HasAcidImmunity = PlayerAttributeSet.GetBool(nameof(ImAcidAttribute));
+        GlowRadius = PlayerAttributeSet.GetInt(nameof(GlowRadiusAttribute)) + (PlayerAttributeSet.GetBool(nameof(ShFireAttribute)) ? 1 : 0);
+        HasAcidResistance = PlayerAttributeSet.GetBool(nameof(ResAcidAttribute)) || AcidResistanceTimer.Value > 0;
+        HasAntiMagic = PlayerAttributeSet.GetBool(nameof(NoMagicAttribute));
+        HasSustainCharisma = PlayerAttributeSet.GetBool(nameof(SustChaAttribute));
+        HasSustainConstitution = PlayerAttributeSet.GetBool(nameof(SustConAttribute));
+        HasSustainDexterity = PlayerAttributeSet.GetBool(nameof(SustDexAttribute));
+        HasSustainIntelligence = PlayerAttributeSet.GetBool(nameof(SustIntAttribute));
+        HasSustainStrength = PlayerAttributeSet.GetBool(nameof(SustStrAttribute));
+        HasSustainWisdom = PlayerAttributeSet.GetBool(nameof(SustWisAttribute));
+        HasAntiTeleport = PlayerAttributeSet.GetBool(nameof(NoTeleAttribute));
+        HasAntiTheft = PlayerAttributeSet.GetBool(nameof(AntiTheftAttribute));
+        HasBlessedBlade = PlayerAttributeSet.GetBool(nameof(BlessedAttribute));
+        HasBlindnessResistance = PlayerAttributeSet.GetBool(nameof(ResBlindAttribute));
+        HasChaosResistance = PlayerAttributeSet.GetBool(nameof(ResChaosAttribute));
+        HasColdImmunity = PlayerAttributeSet.GetBool(nameof(ImColdAttribute));
+        HasColdResistance = PlayerAttributeSet.GetBool(nameof(ResColdAttribute));
+        HasConfusionResistance = PlayerAttributeSet.GetBool(nameof(ResConfAttribute));
+        HasDarkResistance = PlayerAttributeSet.GetBool(nameof(ResDarkAttribute));
+        HasDisenchantResistance = PlayerAttributeSet.GetBool(nameof(ResDisenAttribute));
+        HasElementalVulnerability = PlayerAttributeSet.GetBool(nameof(ElementalVulnerabilityAttribute));
+        HasExperienceDrain = PlayerAttributeSet.GetBool(nameof(DrainExpAttribute));
+        HasExtraMight = PlayerAttributeSet.GetBool(nameof(XtraMightAttribute));
+        HasFearResistance = PlayerAttributeSet.GetBool(nameof(ResFearAttribute)) || HeroismTimer.Value > 0 || SuperheroismTimer.Value > 0;
+        HasFeatherFall = PlayerAttributeSet.GetBool(nameof(FeatherAttribute));
+        HasFireImmunity = PlayerAttributeSet.GetBool(nameof(ImFireAttribute));
+        HasFireResistance = PlayerAttributeSet.GetBool(nameof(ResFireAttribute)) || FireResistanceTimer.Value > 0 || HasFireImmunity;
+        HasFireSheath = PlayerAttributeSet.GetBool(nameof(ShFireAttribute));
+        HasFreeAction = PlayerAttributeSet.GetBool(nameof(FreeActAttribute));
+        HasHoldLife = PlayerAttributeSet.GetBool(nameof(HoldLifeAttribute));
+        HasLightningImmunity = PlayerAttributeSet.GetBool(nameof(ImElecAttribute));
+        HasLightningResistance = PlayerAttributeSet.GetBool(nameof(ResElecAttribute)) || LightningResistanceTimer.Value != 0;
+        HasElectricitySheath = PlayerAttributeSet.GetBool(nameof(ShElecAttribute));
+        HasLightResistance.SetValue(PlayerAttributeSet.GetBool(nameof(ResLightAttribute)));
+        HasNetherResistance = PlayerAttributeSet.GetBool(nameof(ResNetherAttribute));
+        HasNexusResistance = PlayerAttributeSet.GetBool(nameof(ResNexusAttribute));
+        HasPoisonResistance = PlayerAttributeSet.GetBool(nameof(ResPoisAttribute));
+        HasQuakeWeapon = PlayerAttributeSet.GetBool(nameof(QuakeAttribute));
+        HasRandomTeleport = PlayerAttributeSet.GetBool(nameof(TeleportAttribute));
+        HasReflection = PlayerAttributeSet.GetBool(nameof(ReflectAttribute)) || EtherealnessTimer.Value > 0;
+        HasSeeInvisibility = PlayerAttributeSet.GetBool(nameof(SeeInvisAttribute));
+        HasShardResistance = PlayerAttributeSet.GetBool(nameof(ResShardsAttribute));
+        HasSlowDigestion = PlayerAttributeSet.GetBool(nameof(SlowDigestAttribute));
+        HasSoundResistance = PlayerAttributeSet.GetBool(nameof(ResSoundAttribute));
+        HasTelepathy = PlayerAttributeSet.GetBool(nameof(TelepathyAttribute));
+        HasTimeResistance = PlayerAttributeSet.GetBool(nameof(ResTimeAttribute));
+        InfraVisionRange = PlayerAttributeSet.GetInt(nameof(InfraVisionAttribute)) + (InfravisionTimer.Value > 0 ? 1 : 0);
+        SkillSavingThrow = PlayerAttributeSet.GetInt(nameof(SavingThrowAttribute)) +
             (HasAntiMagic && SkillSavingThrow < 95 ? 95 : 0) +
-            AttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)) * ExperienceLevel.Value +
+            PlayerAttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)) * ExperienceLevel.Value +
             SingletonRepository.Get<Ability>(nameof(WisdomAbility)).WisSavingThrowBonus;
-        UseDevice = AttributeSet.GetInt(nameof(UseDeviceAttribute)) +
-            (AttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)) * ExperienceLevel.Value) / 10 +
+        UseDevice = PlayerAttributeSet.GetInt(nameof(UseDeviceAttribute)) +
+            (PlayerAttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)) * ExperienceLevel.Value) / 10 +
             SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)).IntUseDeviceBonus;
-        SkillStealth = AttributeSet.GetInt(nameof(StealthAttribute));
+        SkillStealth = PlayerAttributeSet.GetInt(nameof(StealthAttribute));
         if (SkillStealth > 30)
         {
             SkillStealth = 30;
@@ -3349,7 +3362,7 @@ internal class Game : ISaveGameState
         {
             SkillStealth = 0;
         }
-        ReceivesLevelRewards = AttributeSet.GetBool(nameof(ReceivesLevelRewardsAttribute));
+        ReceivesLevelRewards = PlayerAttributeSet.GetBool(nameof(ReceivesLevelRewardsAttribute));
 
         #region Speed
         int oldVisibleOnlySpeed = Speed - SpeedHidden; // The speed flag is only for visible speed
@@ -3357,10 +3370,10 @@ internal class Game : ISaveGameState
         // Compute the weight limit.
         int weightCarried = WeightCarried;
         int carryingWeightLimit = SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrCarryingCapacity * 100;
-        SpeedHidden = AttributeSet.GetInt(nameof(SpeedHiddenAttribute)) +
+        SpeedHidden = PlayerAttributeSet.GetInt(nameof(SpeedHiddenAttribute)) +
             (IsSearching ? -10 : 0);
         Speed = 110 + SpeedHidden +
-            AttributeSet.GetInt(nameof(SpeedAttribute)) +
+            PlayerAttributeSet.GetInt(nameof(SpeedAttribute)) +
             (Food.Value >= Constants.PyFoodMax ? -10 : 0) +
             (weightCarried > carryingWeightLimit / 2 ? -(weightCarried - (carryingWeightLimit / 2)) / (carryingWeightLimit / 10) : 0) +
             (HasteTimer.Value > 0 ? 10 : 0) +
@@ -3375,8 +3388,8 @@ internal class Game : ISaveGameState
         #endregion
 
         #region Base, Known Bonus and Total Bonus Armor Class
-        BaseArmorClass = AttributeSet.GetInt(nameof(BaseArmorClassAttribute));
-        TotalBonusArmorClass = AttributeSet.GetInt(nameof(BonusArmorClassAttribute)) +
+        BaseArmorClass = PlayerAttributeSet.GetInt(nameof(BaseArmorClassAttribute));
+        TotalBonusArmorClass = PlayerAttributeSet.GetInt(nameof(BonusArmorClassAttribute)) +
             SingletonRepository.Get<Ability>(nameof(DexterityAbility)).DexArmorClassBonus +
             (SuperheroismTimer.Value > 0 ? -10 : 0) +
             (BlessingTimer.Value > 0 ? 5 : 0) +
@@ -3408,12 +3421,12 @@ internal class Game : ISaveGameState
         }
         #endregion
 
-        SingletonRepository.Get<Ability>(nameof(StrengthAbility)).Bonus = AttributeSet.GetInt(nameof(BonusStrengthAttribute));
-        SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)).Bonus = AttributeSet.GetInt(nameof(BonusIntelligenceAttribute));
-        SingletonRepository.Get<Ability>(nameof(WisdomAbility)).Bonus = AttributeSet.GetInt(nameof(BonusWisdomAttribute));
-        SingletonRepository.Get<Ability>(nameof(DexterityAbility)).Bonus = AttributeSet.GetInt(nameof(BonusDexterityAttribute));
-        SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)).Bonus = AttributeSet.GetInt(nameof(BonusConstitutionAttribute));
-        SingletonRepository.Get<Ability>(nameof(CharismaAbility)).Bonus = AttributeSet.GetInt(nameof(BonusCharismaAttribute));
+        SingletonRepository.Get<Ability>(nameof(StrengthAbility)).Bonus = PlayerAttributeSet.GetInt(nameof(BonusStrengthAttribute));
+        SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)).Bonus = PlayerAttributeSet.GetInt(nameof(BonusIntelligenceAttribute));
+        SingletonRepository.Get<Ability>(nameof(WisdomAbility)).Bonus = PlayerAttributeSet.GetInt(nameof(BonusWisdomAttribute));
+        SingletonRepository.Get<Ability>(nameof(DexterityAbility)).Bonus = PlayerAttributeSet.GetInt(nameof(BonusDexterityAttribute));
+        SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)).Bonus = PlayerAttributeSet.GetInt(nameof(BonusConstitutionAttribute));
+        SingletonRepository.Get<Ability>(nameof(CharismaAbility)).Bonus = PlayerAttributeSet.GetInt(nameof(BonusCharismaAttribute));
 
         foreach (Ability ability in SingletonRepository.Get<Ability>())
         {
@@ -5961,7 +5974,7 @@ internal class Game : ISaveGameState
             }
         }
 
-        UniversalScript[]? processWorldScripts = AttributeSet.GetScripts(nameof(ProcessWorldScriptsAttribute));
+        UniversalScript[]? processWorldScripts = PlayerAttributeSet.GetScripts(nameof(ProcessWorldScriptsAttribute));
         if (processWorldScripts is not null)
         {
             foreach (UniversalScript script in processWorldScripts)

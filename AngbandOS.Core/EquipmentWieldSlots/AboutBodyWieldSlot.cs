@@ -14,7 +14,6 @@ internal class AboutBodyWieldSlot : EquipmentWieldSlot
     public override string MentionUse(int? index) => "About body";
     public override string DescribeItemLocation(Item oPtr) => "wearing on your back";
     public override int BareArmorClassBonus => Game.ExperienceLevel.Value > 15 ? (Game.ExperienceLevel.Value - 13) / 3 : 0;
-    public override bool IsWeightRestricting => true;
     public override bool IsArmor => true;
     public override int SortOrder => 9;
     public override void AddItem(Item item)

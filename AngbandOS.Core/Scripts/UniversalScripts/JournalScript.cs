@@ -154,7 +154,7 @@ internal class JournalScript : UniversalScript
         }
 
         // Now render the player stat, not the item stat.
-        if (getStat(Game.AttributeSet))
+        if (getStat(Game.PlayerAttributeSet))
         {
             Game.Screen.Print(baseColor, "+", row, col + 10 + 26); // col + 10 + InventorySlot.Total - InventorySlot.MeleeWeapon + 1);
         }

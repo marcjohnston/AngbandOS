@@ -50,7 +50,7 @@ internal class PackWieldSlot : WieldSlot
         Game.SetInventoryItem(InventorySlotEnum.PackCount, null);
     }
 
-    public override bool IsWieldedAsEquipment => false;
+    public override bool IsEquipment => false;
 
     /// <summary>
     /// Allows items being carried in a pack to hook into the ProcessWorld event.  By default, this method initiates the hook for all items in the inventory slot to perform processing 

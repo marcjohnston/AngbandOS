@@ -118,9 +118,12 @@ internal abstract class WieldSlot : IEnumerable<int>, IItemContainer, IGetKey, I
     /// <summary>
     /// Returns true, because the item container belongs to the players inventory (pack & equipment).
     /// </summary>
-    public bool IsWielded => true;
+    bool IItemContainer.IsInInventory => true;
 
-    public abstract bool IsWieldedAsEquipment { get; }
+    /// <summary>
+    /// Returns true, for all non-backpack inventory containers.  The backpack inventory slot returns false.
+    /// </summary>
+    public abstract bool IsEquipment { get; }
 
     /// <summary>
     /// Hooks into the ProcessWorld event.  All inventory slots receive this event and can perform additional processing based on the items being carried, either in a pack or by being
@@ -184,15 +187,10 @@ internal abstract class WieldSlot : IEnumerable<int>, IItemContainer, IGetKey, I
 
     /// <summary>
     /// Returns true, if the inventory slot is considered armor that the player is wearing.  Body, head, cloak, arms, hands and feet
-    /// are all return true.
+    /// are all return true.  Rings and amulets are not considered armor.  The heavy armor penalty adds all of the weights for items in wield slots that are armor 
+  /// to determine if the player is encumbered by heavy armor.
     /// </summary>
     public virtual bool IsArmor => false;
-
-    /// <summary>
-    /// Returns true, if items in the slot restrict player movement.  When true, the weight of the item may adversely affect the movement of the
-    /// player.  By default, items denoted as armor (IsArmor = true), return true.
-    /// </summary>
-    public virtual bool IsWeightRestricting => IsArmor;
 
     /// <summary>
     /// Returns true, if an identity sense chance test passes so that the item is identified; false, if the

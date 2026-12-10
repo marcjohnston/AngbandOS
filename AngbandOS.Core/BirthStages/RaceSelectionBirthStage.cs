@@ -95,7 +95,7 @@ internal class RaceSelectionBirthStage : BirthStage
         Game.DisplayAPlusB(67, 36, characterClassAttributeSet.GetInt(nameof(DisarmTrapsAttribute)) + raceAttributeSet.GetInt(nameof(DisarmTrapsAttribute)), Game.CharacterClass.DisarmBonusPerLevel);
         Game.DisplayAPlusB(67, 37, characterClassAttributeSet.GetInt(nameof(UseDeviceAttribute)) + raceAttributeSet.GetInt(nameof(DisarmTrapsAttribute)), characterClassAttributeSet.GetInt(nameof(UseDeviceBonusPerLevelAttribute)));
         Game.DisplayAPlusB(67, 38, characterClassAttributeSet.GetInt(nameof(SavingThrowAttribute)) + raceAttributeSet.GetInt(nameof(SavingThrowAttribute)), characterClassAttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)));
-        Game.DisplayAPlusB(67, 39, characterClassAttributeSet.GetInt(nameof(StealthAttribute)) + raceAttributeSet.GetInt(nameof(StealthAttribute)), Game.AttributeSet.GetInt(nameof(StealthBonusPerLevelAttribute)));
+        Game.DisplayAPlusB(67, 39, characterClassAttributeSet.GetInt(nameof(StealthAttribute)) + raceAttributeSet.GetInt(nameof(StealthAttribute)), Game.PlayerAttributeSet.GetInt(nameof(StealthBonusPerLevelAttribute)));
         Game.DisplayAPlusB(67, 40, Game.CharacterClass.MeleeToHit + race.MeleeToHit, Game.CharacterClass.MeleeAttackBonusPerLevel);
         Game.DisplayAPlusB(67, 41, Game.CharacterClass.RangedToHit + race.RangedToHit, Game.CharacterClass.RangedAttackBonusPerLevel);
         Game.Screen.Print(ColorEnum.Black, race.ExperienceFactor + Game.CharacterClass.ExperienceFactor + "%", 36, 45);

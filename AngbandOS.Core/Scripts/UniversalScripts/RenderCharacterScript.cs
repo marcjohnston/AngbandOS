@@ -300,7 +300,7 @@ internal class RenderCharacterScript : UniversalScript
         PrintBonus("+ To Hit    ", showTohit, 30, 1, ColorEnum.Brown);
         PrintBonus("+ To Damage ", showTodam, 31, 1, ColorEnum.Brown);
         PrintBonus("+ To AC     ", Game.KnownBonusArmorClass, 32, 1, ColorEnum.Brown);
-        PrintShortScore("  Base AC   ", Game.AttributeSet.GetInt(nameof(BaseArmorClassAttribute)), 33, 1, ColorEnum.Brown);
+        PrintShortScore("  Base AC   ", Game.PlayerAttributeSet.GetInt(nameof(BaseArmorClassAttribute)), 33, 1, ColorEnum.Brown);
         PrintShortScore("Level      ", Game.ExperienceLevel.Value, 30, 28, ColorEnum.Green);
         PrintLongScore("Experience ", Game.ExperiencePoints.Value, 31, 28,
             Game.ExperiencePoints.Value >= Game.MaxExperienceGained.Value ? ColorEnum.Green : ColorEnum.Red);
@@ -396,8 +396,8 @@ internal class RenderCharacterScript : UniversalScript
         int savingThrow = Game.SkillSavingThrow;
         int stealth = Game.SkillStealth;
 
-        int perception = Game.AttributeSet.GetInt(nameof(PerceptionAttribute));
-        int search = Game.AttributeSet.GetInt(nameof(SearchAttribute));
+        int perception = Game.PlayerAttributeSet.GetInt(nameof(PerceptionAttribute));
+        int search = Game.PlayerAttributeSet.GetInt(nameof(SearchAttribute));
         Game.Screen.Print(ColorEnum.Blue, "Fighting    :", 36, 1);
         PrintCategorizedNumber(fighting, 12, 36, 15);
         Game.Screen.Print(ColorEnum.Blue, "Shooting    :", 37, 1);

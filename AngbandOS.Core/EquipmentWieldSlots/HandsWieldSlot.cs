@@ -15,7 +15,6 @@ internal class HandsWieldSlot : EquipmentWieldSlot
     public override string MentionUse(int? index) => "On hands";
     public override string DescribeItemLocation(Item oPtr) => "wearing on your hands";
     public override int BareArmorClassBonus => Game.ExperienceLevel.Value > 4 ? Game.ExperienceLevel.Value / 2 : 0;
-    public override bool IsWeightRestricting => true;
     public override bool IsArmor => true;
     public override int SortOrder => 12;
 
