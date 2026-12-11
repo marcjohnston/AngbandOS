@@ -3297,10 +3297,15 @@ internal class Game : ISaveGameState
             }
         }
 
+        // Generate the final equipment attribute set.
         EquipmentAttributeSet = equipmentEffectiveAttributeSet.ToReadOnly();
+
+        // Generate the final inventory attribute set but it also needs the equipment merged.
         inventoryEffectiveAttributeSet.MergeAttributeSet(EquipmentAttributeSet);
         InventoryAttributeSet = inventoryEffectiveAttributeSet.ToReadOnly();
-        playerEffectiveAttributeSet.MergeAttributeSet(InventoryAttributeSet);
+
+        // Generate the final player attribute set but we need to merge the equipment not the inventory.
+        playerEffectiveAttributeSet.MergeAttributeSet(EquipmentAttributeSet);
         PlayerAttributeSet = playerEffectiveAttributeSet.ToReadOnly();
     }
 
