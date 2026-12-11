@@ -5,9 +5,9 @@
 
 ## 1. Core identity
 
-AngbandOS visual identity and branding: **monochrome black and white**.
+The AngbandOS **Wiki** uses an approved warm parchment and sepia palette, inspired by an illustrated medieval fantasy codex. The separate **AngbandOS Game Site** retains its strictly grayscale visual identity; the Wiki palette must not be applied to the game site.
 
-The Wiki should feel like an illustrated medieval fantasy codex or an ancient reference compendium, while retaining the AngbandOS black-and-white identity. The fantasy atmosphere comes from the layout, typography, ornamentation, composition, and illustrations—not from color.
+The Wiki should feel like an illustrated medieval fantasy codex or an ancient reference compendium. Its warm paper surfaces, ink-like typography, engraved borders, ornamentation, and graphite-style illustrations create the atmosphere. This is a deliberate Wiki-only color direction.
 
 All three documentation areas share this identity:
 
@@ -17,32 +17,34 @@ All three documentation areas share this identity:
 
 The areas may have different navigation trees and subject-specific illustrations, but they must look like parts of one publication and one brand.
 
-## 2. Color palette — grayscale only
+## 2. Color palette — warm parchment and sepia
 
-Use neutral grayscale throughout the site.
+Use the warm parchment and sepia color treatment shown in the approved layout mockup. The palette should feel like aged paper, ink, and leather-bound reference books.
 
 | Use | Color |
 |---|---|
-| Black | `#000000` |
-| Charcoal | `#222222` |
-| Dark gray | `#555555` |
-| Mid gray | `#888888` |
-| Light gray | `#CCCCCC` |
-| White | `#FFFFFF` |
+| Deep ink / darkest text | `#291B10` |
+| Dark brown / navigation | `#3C2919` |
+| Ink brown | `#493521` |
+| Engraving / border brown | `#70502E` |
+| Muted linework | `#8B6842` |
+| Parchment shadow | `#E8D0A5` |
+| Parchment surface | `#F5E8CF` |
+| Light parchment highlight | `#F7E8C9` |
 
-### Strict color rules
+### Color rules
 
-- Do not use brown, tan, beige, cream, gold, bronze, sepia, or other warm color casts.
-- Do not tint images or backgrounds with parchment colors.
-- Convert illustrations and photographs to neutral grayscale; preserve their tonal detail.
-- Use white or neutral gray surfaces, black text, and grayscale borders and shading.
-- Avoid introducing colored accents for individual documentation areas.
+- Use warm parchment, antique paper, and restrained sepia tones for the Wiki backgrounds, panels, cards, and decorative surfaces.
+- Use dark brown or ink-like text for headings, body copy, and navigation.
+- Use muted brown linework, borders, and engraved ornamentation.
+- Keep contrast high enough for comfortable reading; decorative textures must remain subtle behind text.
+- Avoid bright, saturated colors, glossy gradients, and modern neon accents.
+- The palette belongs to the **Wiki only**. The AngbandOS Game Site remains strictly grayscale: black, white, and neutral grays only. Do not carry the Wiki's parchment, sepia, or brown tones into the game site.
 
-A paper-like texture is acceptable only if it remains genuinely neutral grayscale and does not reduce text legibility.
 
 ## 3. Illustration style
 
-All custom imagery should use a **Leonardo da Vinci-inspired pencil line-drawing style**.
+All custom imagery should use a **Leonardo da Vinci-inspired pencil line-drawing style**, presented in graphite, ink, and restrained sepia/earth-toned engraving.
 
 Desired characteristics:
 
@@ -61,7 +63,7 @@ Subject matter should support the page:
 
 ### Image restrictions
 
-- Images must be grayscale, not merely low-saturation color.
+- Images should use graphite, ink, and restrained sepia/earth-toned engraving consistent with the approved parchment palette.
 - No colorful fantasy concept art, glossy 3D renders, stock-photo aesthetic, or unrelated decorative imagery.
 - Avoid images that compete with the documentation text.
 - Use illustrations purposefully; not every article needs a large image.
@@ -151,9 +153,9 @@ Keep the article surface clean and spacious. The fantasy styling should frame th
 These are governing requirements for future Wiki design and content work:
 
 - One AngbandOS brand across Game Guide, Game Designer, and Developer.
-- Fantasy manuscript layout, but strict neutral grayscale.
-- Leonardo da Vinci-inspired pencil line drawings for custom illustrations.
-- No brown, sepia, beige, gold, bronze, or colored accents.
+- Fantasy manuscript layout with the approved warm parchment and sepia Wiki palette.
+- Leonardo da Vinci-inspired pencil line drawings and engraved illustrations.
+- Keep the Wiki palette separate from the strictly grayscale AngbandOS Game Site.
 - Persistent contextual left sidebar for article navigation.
 - Clean, spacious article content with restrained decoration.
 - Responsive behavior is required.
@@ -161,10 +163,12 @@ These are governing requirements for future Wiki design and content work:
 
 ## 11. Approved visual direction
 
-The approved visual direction is the three-panel concept showing:
+The approved visual direction is the warm parchment and sepia homepage mockup stored at [angbandos-wiki-approved-layout-mockup.svg](angbandos-wiki-approved-layout-mockup.svg). Use that mockup as the visual reference for the palette, masthead, ornamentation, page framing, navigation, and homepage composition.
+
+The approved visual direction is the concept showing:
 
 - A Wiki homepage with an illustrated dragon/castle masthead, a castle landscape, and three entry cards for Game Guide, Game Designer, and Developer.
 - A Game Designer page with a contextual left sidebar, article content, and monochrome technical pencil illustration.
 - A Developer page using the same structure, with mechanical and engineering pencil illustrations.
 
-Treat that concept as the visual reference for the overall composition and atmosphere. The written rules in this document govern implementation details and resolve ambiguity—especially the requirement that every surface and image remain neutral grayscale.
+Treat the linked mockup as the visual reference for the Wiki's warm parchment and sepia treatment, overall composition, and atmosphere. The written rules in this document govern implementation details and resolve ambiguity. The Game Site is a separate surface and must remain strictly grayscale.
