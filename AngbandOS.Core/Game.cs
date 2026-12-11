@@ -9287,9 +9287,7 @@ internal class Game : ISaveGameState
                 if (PlayerCheckRangedHitOnMonster(chance - curDis, race.ArmorClass, monster.IsVisible))
                 {
                     string noteDies = " dies.";
-                    if (race.Demon || race.Undead ||
-                        race.Cthuloid || race.Stupid ||
-                        "Evg".Contains(race.Symbol.Character.ToString()))
+                    if (race.Demon || race.Undead || race.Cthuloid || race.Stupid || "Evg".Contains(race.Symbol.Character.ToString()))
                     {
                         noteDies = " is destroyed.";
                     }
