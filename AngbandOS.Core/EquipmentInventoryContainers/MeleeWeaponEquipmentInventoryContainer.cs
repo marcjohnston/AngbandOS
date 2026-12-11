@@ -25,7 +25,6 @@ internal class MeleeWeaponEquipmentInventoryContainer : EquipmentInventoryContai
     public override void AddItem(Item item)
     {
         Game.SetInventoryItem(InventorySlotEnum.MeleeWeapon, item);
-        Game.WeightCarried += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
     }
     public override string MentionUse(int? index)
     {

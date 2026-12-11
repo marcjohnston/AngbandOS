@@ -17,6 +17,5 @@ internal class LeftHandEquipmentInventoryContainer : EquipmentInventoryContainer
     public override void AddItem(Item item)
     {
         Game.SetInventoryItem(InventorySlotEnum.LeftHand, item);
-        Game.WeightCarried += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
     }
 }

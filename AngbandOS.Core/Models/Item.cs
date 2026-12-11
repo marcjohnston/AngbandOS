@@ -194,16 +194,32 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
     #region API Methods
     public Item TakeFromStack(int count)
     {
-        Item retrievedItem = new Item(this, count); // This will not take the items from the stack yet.
-        ModifyStackCount(-count);
-        return retrievedItem;
+        if (count > StackCount)
+        {
+            throw new Exception($"Cannot take {count} items from {GetDescription(true)}.");
+        }
+        if (count < StackCount)
+        {
+            Item retrievedItem = new Item(this, count); // This will not take the items from the stack yet.
+            ModifyStackCount(-count);
+            return retrievedItem;
+        }
+        else
+        {
+            // Return the entire stack.
+            return this;
+        }
     }
 
     public bool CanBeWeaponOfSharpness => _factory.CanBeWeaponOfSharpness;
     public bool CapableOfVorpalSlaying => _factory.CapableOfVorpalSlaying;
     public bool CanBeWeaponOfLaw => _factory.CanBeWeaponOfLaw;
 
+    /// <summary>
+    /// Returns the ItemContainers where the item can be wielded.
+    /// </summary>
     public InventoryContainer[] InventoryContainers => _factory.InventoryContainers;
+
     public Symbol FlavorSymbol => _factory.AssignedSymbol; // TODO: Rename to represent current or assigned
 
     /// <summary>
@@ -333,7 +349,7 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
     /// <summary>
     /// Returns the container that is holding the item.
     /// </summary>
-    public IItemContainer GetContainer()
+    public IItemContainer? GetContainer()
     {
         // Check to see if the item is in the players inventory.
         foreach (InventoryContainer inventorySlot in Game.SingletonRepository.Get<InventoryContainer>())
@@ -359,7 +375,7 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
             return Game.Grid[Y][X];
         }
 
-        // Something is wrong.
+        // The item is disconnected.  This can happen during the spawning of items.
         throw new Exception("Missing item container.");
     }
 
@@ -383,19 +399,24 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
     /// </summary>
     /// <param name="oPtr"></param>
     /// <param name="num"></param>
-    public void ModifyStackCount(int num)
+    public void ModifyStackCount(int count)
     {
-        num += StackCount;
-        if (num >= Constants.MaxStackSize)
+        int newStackCount = count + StackCount;
+        if (newStackCount >= Constants.MaxStackSize)
         {
-            num = Constants.MaxStackSize - 1;
+            newStackCount = Constants.MaxStackSize - 1;
         }
-        else if (num < 0)
+        else if (newStackCount < 0)
         {
-            num = 0;
+            newStackCount = 0;
         }
-        num -= StackCount;
-        StackCount += num;
+        StackCount = newStackCount;
+
+        // If the item is in the inventory ... we need to update the bonuses.
+        if (GetContainer().IsInInventory)
+        {
+            Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
+        }
     }
 
     /// <summary>

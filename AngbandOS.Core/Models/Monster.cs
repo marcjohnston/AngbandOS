@@ -305,16 +305,6 @@ internal class Monster : IItemContainer, ISaveGameState
     public string Label(Item oPtr) => ""; // TODO: Items held by a monster cannot be selected.
 
     /// <summary>
-    /// Modifies the quantity of an item.  No player stats are modified.
-    /// </summary>
-    /// <param name="oPtr"></param>
-    /// <param name="num"></param>
-    public void ModifyItemStackCount(Item oPtr, int num)
-    {
-        oPtr.ModifyStackCount(num);
-    }
-
-    /// <summary>
     /// Renders a description of the item.  For a non-inventory slot, the description is rendered as the player viewing the item.
     /// </summary>
     /// <param name="item"></param>

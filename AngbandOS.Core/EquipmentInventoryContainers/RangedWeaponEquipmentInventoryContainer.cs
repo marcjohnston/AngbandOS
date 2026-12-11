@@ -20,7 +20,6 @@ internal class RangedWeaponEquipmentInventoryContainer : EquipmentInventoryConta
     public override void AddItem(Item item)
     {
         Game.SetInventoryItem(InventorySlotEnum.RangedWeapon, item);
-        Game.WeightCarried += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
     }
     public override string MentionUse(int? index)
     {

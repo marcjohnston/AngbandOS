@@ -19,6 +19,5 @@ internal class ArmEquipmentInventoryContainer : EquipmentInventoryContainer
     public override void AddItem(Item item)
     {
         Game.SetInventoryItem(InventorySlotEnum.Arm, item);
-        Game.WeightCarried += item.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
     }
 }

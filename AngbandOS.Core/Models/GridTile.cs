@@ -147,16 +147,6 @@ internal class GridTile : IItemContainer, ISaveGameState
     public string TakeOffMessage(Item oPtr) => ""; // TODO: Grid tiles do not support removal messages yet.
 
     /// <summary>
-    /// Modifies the quantity of an item.  No player stats are modified.
-    /// </summary>
-    /// <param name="oPtr"></param>
-    /// <param name="num"></param>
-    public void ModifyItemStackCount(Item oPtr, int num)
-    {
-        oPtr.ModifyStackCount(num);
-    }
-
-    /// <summary>
     /// Renders a description of the item.  For a non-inventory slot, the description is rendered as the player viewing the item.
     /// </summary>
     /// <param name="item"></param>

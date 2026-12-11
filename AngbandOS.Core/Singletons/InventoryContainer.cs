@@ -18,7 +18,7 @@ internal abstract class InventoryContainer : IEnumerable<int>, IItemContainer, I
     public virtual GameStateBag? SaveGame(SaveGameState saveGameState) => null;
 
     /// <summary>
-    /// Returns the maximum number of items that the inventory slot can hold.  Returns 1, by default.  All inventory slots return 1, except for the pack that returns 26 (a-z).
+    /// Returns the maximum number of items/slots that the inventory container has.  Returns 1, by default.  All inventory slots return 1, except for the pack that returns 26 (a-z).
     /// </summary>
     public virtual int MaximumItemSlots => 1;
 
@@ -48,22 +48,6 @@ internal abstract class InventoryContainer : IEnumerable<int>, IItemContainer, I
     /// Returns a description of an item in the container.
     /// </summary>
     public abstract string DescribeItemLocation(Item oPtr);
-
-    /// <summary>
-    /// Modifies the quantity of an item.  For a wielded slot, the player's weight, bonuses and mana are updated accordingly.
-    /// </summary>
-    /// <param name="oPtr"></param>
-    /// <param name="num"></param>
-    public void ModifyItemStackCount(Item oPtr, int num)
-    {
-        oPtr.ModifyStackCount(num);
-
-        // Items that are being wielded add or subtract from the players weight being carried.
-        Game.WeightCarried += num * oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
-        Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
-        Game.SingletonRepository.Get<FlaggedAction>(nameof(UpdateManaFlaggedAction)).Set();
-        Game.SingletonRepository.Get<FlaggedAction>(nameof(NoticeCombineAndReorderGroupSetFlaggedAction)).Set();
-    }
 
     /// <summary>
     /// Adds an item to this inventory slot.  Since inventory slots participate as item containers, we need to implement the ability to add an item.

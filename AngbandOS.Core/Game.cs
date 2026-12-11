@@ -297,7 +297,6 @@ internal class Game : ISaveGameState
             (nameof(SecondaryRealm), saveGameState.CreateDerivedGameStateBag(SecondaryRealm, typeof(Realm))),
             (nameof(TownWithHouse), saveGameState.CreateDerivedGameStateBag(TownWithHouse, typeof(Town))),
             (nameof(Weight), saveGameState.CreateGameStateBag(Weight)),
-            (nameof(WeightCarried), saveGameState.CreateGameStateBag(WeightCarried)),
             (nameof(WildernessX), saveGameState.CreateGameStateBag(WildernessX)),
             (nameof(WildernessY), saveGameState.CreateGameStateBag(WildernessY)),
             (nameof(Wilderness), saveGameState.CreateDerivedGameStateBag(Wilderness, typeof(WildernessRegion))),
@@ -573,7 +572,6 @@ internal class Game : ISaveGameState
             SecondaryRealm = restoreGameState.GetByKey(nameof(SecondaryRealm)).GetDerivedReferenceOrDefault<Realm>();
             TownWithHouse = restoreGameState.GetByKey(nameof(TownWithHouse)).GetDerivedReferenceOrDefault<Town>();
             Weight = restoreGameState.GetByKey(nameof(Weight)).GetInt();
-            WeightCarried = restoreGameState.GetByKey(nameof(WeightCarried)).GetInt();
             WildernessX = restoreGameState.GetByKey(nameof(WildernessX)).GetInt();
             WildernessY = restoreGameState.GetByKey(nameof(WildernessY)).GetInt();
             Wilderness = restoreGameState.GetByKey(nameof(Wilderness)).GetArrayOfDerivedReferences<WildernessRegion>(_restoreGameState => new WildernessRegion(this, _restoreGameState));
@@ -2169,7 +2167,7 @@ internal class Game : ISaveGameState
     /// 
     /// </summary>
     /// <remarks>borg: player->upkeep->total_weight</remarks>
-    public int WeightCarried;
+    public int WeightCarried => InventoryAttributeSet.GetInt(nameof(WeightAttribute));
 
     public int WildernessX;
     public int WildernessY;
@@ -3273,23 +3271,31 @@ internal class Game : ISaveGameState
         // Compute the totals for the players inventory.
         foreach (InventoryContainer inventoryContainer in SingletonRepository.Get<InventoryContainer>())
         {
-            foreach (int i in inventoryContainer.InventorySlots)
+            foreach (int inventorySlotPosition in inventoryContainer.InventorySlots)
             {
-                Item? oPtr = GetInventoryItem(i);
+                Item? oPtr = GetInventoryItem(inventorySlotPosition);
                 if (oPtr != null)
                 {
                     ReadOnlyAttributeSet readOnlyItemAttributeSet = oPtr.EffectiveAttributeSet.ToReadOnly();
-                    inventoryEffectiveAttributeSet.MergeAttributeSet(readOnlyItemAttributeSet);
                     if (inventoryContainer.IsEquipment)
                     {
                         equipmentEffectiveAttributeSet.MergeAttributeSet(readOnlyItemAttributeSet);
+                    }
+                    else
+                    {
+                        for (int i = 0; i < oPtr.StackCount; i++) // TODO: Would be nice if we didn't have to enumerate this and simply send a multipler.
+                        {
+                            inventoryEffectiveAttributeSet.MergeAttributeSet(readOnlyItemAttributeSet);
+                        }
                     }
                 }
             }
         }
 
         EquipmentAttributeSet = equipmentEffectiveAttributeSet.ToReadOnly();
-        playerEffectiveAttributeSet.MergeAttributeSet(EquipmentAttributeSet);
+        inventoryEffectiveAttributeSet.MergeAttributeSet(EquipmentAttributeSet);
+        InventoryAttributeSet = inventoryEffectiveAttributeSet.ToReadOnly();
+        playerEffectiveAttributeSet.MergeAttributeSet(InventoryAttributeSet);
         PlayerAttributeSet = playerEffectiveAttributeSet.ToReadOnly();
     }
 
@@ -3370,14 +3376,12 @@ internal class Game : ISaveGameState
         // Compute the weight limit.
         int weightCarried = WeightCarried;
         int carryingWeightLimit = SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrCarryingCapacity * 100;
-        SpeedHidden = PlayerAttributeSet.GetInt(nameof(SpeedHiddenAttribute)) +
-            (IsSearching ? -10 : 0);
-        Speed = 110 + SpeedHidden +
-            PlayerAttributeSet.GetInt(nameof(SpeedAttribute)) +
-            (Food.Value >= Constants.PyFoodMax ? -10 : 0) +
-            (weightCarried > carryingWeightLimit / 2 ? -(weightCarried - (carryingWeightLimit / 2)) / (carryingWeightLimit / 10) : 0) +
-            (HasteTimer.Value > 0 ? 10 : 0) +
-            (SlowTimer.Value > 0 ? -10 : 0) +
+        SpeedHidden = PlayerAttributeSet.GetInt(nameof(SpeedHiddenAttribute)) + (IsSearching ? -10 : 0);
+        Speed = 110 + SpeedHidden + PlayerAttributeSet.GetInt(nameof(SpeedAttribute)) + 
+            (Food.Value >= Constants.PyFoodMax ? -10 : 0) + 
+            (weightCarried > carryingWeightLimit / 2 ? -(weightCarried - (carryingWeightLimit / 2)) / (carryingWeightLimit / 10) : 0) + 
+            (HasteTimer.Value > 0 ? 10 : 0) + 
+            (SlowTimer.Value > 0 ? -10 : 0) + 
             (!ArmorIsHeavy() ? ExperienceLevel.Value / 10 : 0);
 
         int newVisibleOnlySpeed = Speed - SpeedHidden;
@@ -4058,8 +4062,6 @@ internal class Game : ISaveGameState
         {
             History[i] = "";
         }
-
-        WeightCarried = 0;
 
         foreach (FixedArtifact aPtr in SingletonRepository.Get<FixedArtifact>())
         {
@@ -13194,7 +13196,6 @@ internal class Game : ISaveGameState
             {
                 // Group it together.
                 jPtr.Absorb(oPtr);
-                WeightCarried += oPtr.StackCount * oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
                 SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
                 return jPtr;
             }
@@ -13242,7 +13243,6 @@ internal class Game : ISaveGameState
         oPtr.Y = 0;
         oPtr.X = 0;
         oPtr.HoldingMonster = null;
-        WeightCarried += oPtr.StackCount * oPtr.EffectiveAttributeSet.GetSummationValue(nameof(WeightAttribute));
         _invenCnt++;
         SingletonRepository.Get<FlaggedAction>(nameof(UpdateBonusesFlaggedAction)).Set();
         SingletonRepository.Get<FlaggedAction>(nameof(NoticeCombineAndReorderGroupSetFlaggedAction)).Set();

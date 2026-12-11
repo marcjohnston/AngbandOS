@@ -12,13 +12,6 @@ namespace AngbandOS.Core.Interfaces;
 internal interface IItemContainer
 {
     /// <summary>
-    /// Modifies the quantity of an item.  The modification process differs depending on the type of container containing the item (e.g. wield slots will update the player stats, monster and grid tile containers do not).
-    /// </summary>
-    /// <param name="oPtr"></param>
-    /// <param name="num"></param>
-    void ModifyItemStackCount(Item oPtr, int num);
-
-    /// <summary>
     /// Returns a description of the item as it is in the container.  For a wield slot, the description is rendered as possessive; non-wield slots, render as the player is viewing the item.
     /// </summary>
     /// <param name="item"></param>
