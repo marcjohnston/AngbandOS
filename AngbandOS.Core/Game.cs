@@ -647,6 +647,7 @@ internal class Game : ISaveGameState
         DecayRate = gameConfiguration.DecayRate;
         PatronRestingFavor = gameConfiguration.PatronRestingFavour;
         MaxMonsterCount = gameConfiguration.MaxMonsterCount;
+        ToHitMultipler = gameConfiguration.ToHitMultipler;
         CompactMonsterCutIn = gameConfiguration.CompactMonsterCutIn;
         CompactMonsterCutOutTarget = gameConfiguration.CompactMonsterCutOutTarget;
         MinimumPerceptionPercentage = gameConfiguration.MinimumPerceptionPercentage;
@@ -1721,7 +1722,14 @@ internal class Game : ISaveGameState
     #endregion
 
     #region Declarations for Configuration Settings
+    
     public int MinimumPerceptionPercentage { get; } = 2;
+
+    /// <summary>
+    /// Returns a multipler for ToHit calculations.  This multipler can be used to scale the difficulty.
+    /// </summary>
+    public int ToHitMultipler { get; } = 3;
+
     /// <summary>
     /// Returns the maximum number of monsters.  The game will keep the monster list count below this value.
     /// </summary>
@@ -8626,7 +8634,7 @@ internal class Game : ISaveGameState
             string monsterName = monster.Name;
             // See if the player hit the monster
             int bonus = Bonuses.AttackBonus;
-            int chance = SkillMelee + (bonus * Constants.BthPlusAdj);
+            int chance = SkillMelee + (bonus * ToHitMultipler);
             if (PlayerCheckHitOnMonster(chance, race.ArmorClass, monster.IsVisible))
             {
                 // It was a hit, so let the player know
@@ -8713,7 +8721,7 @@ internal class Game : ISaveGameState
         {
             bonus += meleeItem.EffectiveAttributeSet.MeleeToHit;
         }
-        int chance = SkillMelee + (bonus * Constants.BthPlusAdj);
+        int chance = SkillMelee + (bonus * ToHitMultipler);
         // Attacking uses a full turn
         EnergyUse = 100;
         int num = 0;
@@ -9211,7 +9219,7 @@ internal class Game : ISaveGameState
         // Work out the damage done
         int damage = DiceRoll(missile.EffectiveAttributeSet.DamageDice, missile.EffectiveAttributeSet.DiceSides) + missile.EffectiveAttributeSet.ToDamage;
         damage *= damageMultiplier;
-        int chance = SkillThrowing + (Bonuses.AttackBonus * Constants.BthPlusAdj);
+        int chance = SkillThrowing + (Bonuses.AttackBonus * ToHitMultipler);
         // Throwing something always uses a full turn, even if you can make multiple missile attacks
         EnergyUse = 100;
         int y = MapY.Value;

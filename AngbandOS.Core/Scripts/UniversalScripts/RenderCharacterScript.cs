@@ -370,10 +370,10 @@ internal class RenderCharacterScript : UniversalScript
         // Only include weapon damage if the player knows what it is
         int damdice = 0;
         int damsides = 0;
-        int fighting = Game.SkillMelee + (Game.Bonuses.AttackBonus * Constants.BthPlusAdj);
+        int fighting = Game.SkillMelee + (Game.Bonuses.AttackBonus * Game.ToHitMultipler);
         if (meeleeItem != null)
         {
-            fighting += meeleeItem.EffectiveAttributeSet.MeleeToHit * Constants.BthPlusAdj;
+            fighting += meeleeItem.EffectiveAttributeSet.MeleeToHit * Game.ToHitMultipler;
             damdice += meeleeItem.EffectiveAttributeSet.DamageDice;
             damsides += meeleeItem.EffectiveAttributeSet.DiceSides;
 
@@ -385,10 +385,10 @@ internal class RenderCharacterScript : UniversalScript
 
         RangedWeaponEquipmentInventoryContainer rangedWeaponInventorySlot = (RangedWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(RangedWeaponEquipmentInventoryContainer));
         Item? rangedItem = Game.GetInventoryItem(rangedWeaponInventorySlot.WeightedRandom.ChooseOrDefault());
-        int shooting = Game.SkillRanged + (Game.Bonuses.AttackBonus * Constants.BthPlusAdj);
+        int shooting = Game.SkillRanged + (Game.Bonuses.AttackBonus * Game.ToHitMultipler);
         if (rangedItem != null)
         {
-            shooting += rangedItem.EffectiveAttributeSet.MeleeToHit * Constants.BthPlusAdj;
+            shooting += rangedItem.EffectiveAttributeSet.MeleeToHit * Game.ToHitMultipler;
         }
 
         int attacksPerRound = Game.MeleeAttacksPerRound;
