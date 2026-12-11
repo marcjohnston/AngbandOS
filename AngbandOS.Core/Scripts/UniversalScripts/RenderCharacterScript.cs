@@ -370,10 +370,10 @@ internal class RenderCharacterScript : UniversalScript
         // Only include weapon damage if the player knows what it is
         int damdice = 0;
         int damsides = 0;
-        int fighting = Game.SkillMelee + (Game.Bonuses.AttackBonus * Game.ToHitMultipler);
+        int fighting = Game.SkillMelee + (Game.Bonuses.AttackBonus * Game.ToHitBonusMultipler);
         if (meeleeItem != null)
         {
-            fighting += meeleeItem.EffectiveAttributeSet.MeleeToHit * Game.ToHitMultipler;
+            fighting += meeleeItem.EffectiveAttributeSet.MeleeToHit * Game.ToHitBonusMultipler;
             damdice += meeleeItem.EffectiveAttributeSet.DamageDice;
             damsides += meeleeItem.EffectiveAttributeSet.DiceSides;
 

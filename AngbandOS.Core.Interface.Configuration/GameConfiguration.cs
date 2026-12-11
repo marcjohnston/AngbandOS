@@ -860,9 +860,9 @@ public class GameConfiguration
     public virtual int MaxMonsterCount { get; set; } = 512;
 
     [ConfigurationProperty("int",
-           Title = "To-Hit Multiplier",
-           Description = "The multiplier applied to the character's chance to hit.")]
-    public virtual int ToHitMultipler { get; set; } = 3;
+           Title = "To-Hit Bonus Multiplier",
+           Description = "The multiplier applied to the character's bonus to-hit.")]
+    public virtual int ToHitBonusMultipler { get; set; } = 3;
 
     [ConfigurationProperty("int",
         Title = "Compact Monster Cut In",

@@ -639,7 +639,7 @@ internal class Game : ISaveGameState
         DecayRate = gameConfiguration.DecayRate;
         PatronRestingFavor = gameConfiguration.PatronRestingFavour;
         MaxMonsterCount = gameConfiguration.MaxMonsterCount;
-        ToHitMultipler = gameConfiguration.ToHitMultipler;
+        ToHitBonusMultipler = gameConfiguration.ToHitBonusMultipler;
         CompactMonsterCutIn = gameConfiguration.CompactMonsterCutIn;
         CompactMonsterCutOutTarget = gameConfiguration.CompactMonsterCutOutTarget;
         MinimumPerceptionPercentage = gameConfiguration.MinimumPerceptionPercentage;
@@ -1719,16 +1719,16 @@ internal class Game : ISaveGameState
     #endregion
 
     #region Declarations for Configuration Settings
-    public int RangedAttackMinimumHitChancePercentage { get; }
-    public int RangedAttackMaximumMissChancePercentage { get; }
-    public int RangedAttackInvisibleMonsterHitChancePercentage { get; }
-    public int RangedAttackMonsterArmorClassPiercingPercentage { get; }
+    public int RangedAttackMinimumHitChancePercentage { get; } = 5;
+    public int RangedAttackMaximumMissChancePercentage { get; } = 5;
+    public int RangedAttackInvisibleMonsterHitChancePercentage { get; } = 75;
+    public int RangedAttackMonsterArmorClassPiercingPercentage { get; } = 75;
     public int MinimumPerceptionPercentage { get; } = 2;
 
     /// <summary>
     /// Returns a multipler for ToHit calculations.  This multipler can be used to scale the difficulty.
     /// </summary>
-    public int ToHitMultipler { get; } = 3;
+    public int ToHitBonusMultipler { get; } = 3;
 
     /// <summary>
     /// Returns the maximum number of monsters.  The game will keep the monster list count below this value.
@@ -3318,7 +3318,9 @@ internal class Game : ISaveGameState
     /// <returns></returns>
     public int GetRangedToHit(Item? rangedWeaponItem = null, Item? ammunitionItem = null)
     {
-        int rangedToHit = PlayerAttributeSet.GetInt(nameof(RangedToHitAttribute)) + Bonuses.AttackBonus * ToHitMultipler;
+        int rangedToHit = PlayerAttributeSet.GetInt(nameof(RangedToHitAttribute));
+        rangedToHit += (PlayerAttributeSet.GetInt(nameof(RangedToHitBonusPerLevelAttribute)) * ExperienceLevel.Value) / 10; // Needs to be in tenths.
+        rangedToHit += Bonuses.AttackBonus * ToHitBonusMultipler;
         if (rangedWeaponItem is not null)
         {
             rangedToHit += rangedWeaponItem.EffectiveAttributeSet.MeleeToHit;
@@ -8653,7 +8655,7 @@ internal class Game : ISaveGameState
             string monsterName = monster.Name;
             // See if the player hit the monster
             int bonus = Bonuses.AttackBonus;
-            int chance = SkillMelee + (bonus * ToHitMultipler);
+            int chance = SkillMelee + (bonus * ToHitBonusMultipler);
             if (PlayerCheckHitOnMonster(chance, race.ArmorClass, monster.IsVisible))
             {
                 // It was a hit, so let the player know
@@ -8740,7 +8742,7 @@ internal class Game : ISaveGameState
         {
             bonus += meleeItem.EffectiveAttributeSet.MeleeToHit;
         }
-        int chance = SkillMelee + (bonus * ToHitMultipler);
+        int chance = SkillMelee + (bonus * ToHitBonusMultipler);
         // Attacking uses a full turn
         EnergyUse = 100;
         int num = 0;
