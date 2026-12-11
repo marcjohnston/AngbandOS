@@ -17,10 +17,8 @@ internal class MonkCharacterClass : CharacterClass
     };
     public override string Title => "Monk";
     public override int MeleeToHit => 64;
-    public override int RangedToHit => 50;
     public override int DisarmBonusPerLevel => 15;
     public override int MeleeAttackBonusPerLevel => 40;
-    public override int RangedAttackBonusPerLevel => 30;
     public override int HitDieBonus => 6;
     public override int ExperienceFactor => 40;
 

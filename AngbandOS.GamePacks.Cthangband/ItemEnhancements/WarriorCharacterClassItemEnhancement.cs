@@ -20,5 +20,7 @@ public class WarriorCharacterClassItemEnhancement : ItemEnhancementGameConfigura
         (nameof(SearchAttribute), "14"),
         (nameof(StealthAttribute), "2"),
         (nameof(PerceptionAttribute), "4"),
+        (nameof(RangedToHitAttribute), "60"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "45"),
     };
 }

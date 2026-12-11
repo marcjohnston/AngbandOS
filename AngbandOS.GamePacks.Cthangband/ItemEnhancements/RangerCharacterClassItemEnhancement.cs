@@ -20,5 +20,7 @@ public class RangerCharacterClassItemEnhancement : ItemEnhancementGameConfigurat
         (nameof(SearchAttribute), "24"),
         (nameof(StealthAttribute), "4"),
         (nameof(PerceptionAttribute), "32"),
+        (nameof(RangedToHitAttribute), "72"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "45"),
     };
 }

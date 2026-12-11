@@ -875,6 +875,30 @@ public class GameConfiguration
     public virtual int CompactMonsterCutOutTarget { get; set; } = 64;
 
     [ConfigurationProperty("int",
+        Title = "Throwing Minimum Hit Chance Percentage",
+        Description = "When throwing, always ensure a chance to hit.  Use zero to remove this chance.",
+        DefaultValue = new string[] { "5" })]
+    public int RangedAttackMinimumHitChancePercentage { get; } = 5;
+
+    [ConfigurationProperty("int",
+        Title = "Throwing Maximum Miss Chance Percentage",
+        Description = "When throwing, always ensure a chance to miss.  Use zero to remove this chance.",
+        DefaultValue = new string[] { "5" })]
+    public int ThrowingMaximumMissChancePercentage { get; } = 5;
+
+    [ConfigurationProperty("int",
+        Title = "Throwing Invisible Monster Hit Chance Percentage",
+        Description = "Determines the percentage of the normal distance-based hit chance retained when throwing at an invisible monster. A value of 50 reduces the hit chance by half, while 100 applies no penalty and 0 eliminates the normal hit chance.",
+        DefaultValue = new string[] { "75" })]
+    public int RangedAttackInvisibleMonsterHitChancePercentage { get; } = 75;
+
+    [ConfigurationProperty("int", 
+        Title = "Monster Armor Class Percentage", 
+        Description = "Determines the percentage of a monster's armor class used when calculating whether a thrown attack hits. A value of 75 uses three-quarters of the monster's armor class, while 100 uses its full armor class and 0 ignores armor class.", 
+        DefaultValue = new string[] { "75" })]
+    public int RangedAttackMonsterArmorClassPiercingPercentage { get; } = 75;
+
+    [ConfigurationProperty("int",
         Title = "Minimum Perception Percentage",
         Description = "The minimum perception percentage.",
         DefaultValue = new string[] { "2" })]

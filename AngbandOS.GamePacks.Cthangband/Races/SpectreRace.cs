@@ -14,7 +14,6 @@ public class SpectreRace : RaceGameConfiguration
     };
     public override string Title => "Spectre";
     public override int MeleeToHit => -15;
-    public override int RangedToHit => -5;
     public override int HitDieBonus => 7;
     public override int ExperienceFactor => 180;
     public override int BaseAge => 100;

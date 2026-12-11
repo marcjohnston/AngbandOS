@@ -22,5 +22,6 @@ public class CyclopsRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "4"),
         (nameof(UseDeviceAttribute), "-5"),
         (nameof(PerceptionAttribute), "102"),
+        (nameof(RangedToHitAttribute), "12"),
     };
 }

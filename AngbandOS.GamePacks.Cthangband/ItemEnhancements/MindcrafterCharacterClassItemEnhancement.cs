@@ -20,5 +20,7 @@ public class MindcrafterCharacterClassItemEnhancement : ItemEnhancementGameConfi
         (nameof(SearchAttribute), "22"),
         (nameof(StealthAttribute), "4"),
         (nameof(PerceptionAttribute), "32"),
-    };
+        (nameof(RangedToHitAttribute), "40"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "30"),
+   };
 }

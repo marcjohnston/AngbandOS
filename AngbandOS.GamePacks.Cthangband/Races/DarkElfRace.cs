@@ -14,7 +14,6 @@ public class DarkElfRace : RaceGameConfiguration
     };
     public override string Title => "Dark Elf";
     public override int MeleeToHit => -5;
-    public override int RangedToHit => 10;
     public override int HitDieBonus => 9;
     public override int ExperienceFactor => 150;
     public override int BaseAge => 75;

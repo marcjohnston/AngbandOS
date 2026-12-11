@@ -10,7 +10,6 @@ internal class Game : ISaveGameState
 {
     #region WIP State Data
     public int SkillMelee;
-    public int SkillRanged;
     public int SocialClass;
     #endregion
 
@@ -219,7 +218,6 @@ internal class Game : ISaveGameState
             (nameof(Tunnel), saveGameState.CreateGameStateBag(Tunnel)),
             (nameof(ComputedDisarmTraps), saveGameState.CreateGameStateBag(ComputedDisarmTraps)),
             (nameof(SkillMelee), saveGameState.CreateGameStateBag(SkillMelee)),
-            (nameof(SkillRanged), saveGameState.CreateGameStateBag(SkillRanged)),
             (nameof(SocialClass), saveGameState.CreateGameStateBag(SocialClass)),
             (nameof(replayPreviousKeystrokeDateTime), saveGameState.CreateGameStateBag(replayPreviousKeystrokeDateTime)),
             (nameof(MainSequenceGameStartSeed), saveGameState.CreateGameStateBag(MainSequenceGameStartSeed)),
@@ -493,7 +491,6 @@ internal class Game : ISaveGameState
             Tunnel = restoreGameState.GetByKey(nameof(Tunnel)).GetInt();
             ComputedDisarmTraps = restoreGameState.GetByKey(nameof(ComputedDisarmTraps)).GetInt();
             SkillMelee = restoreGameState.GetByKey(nameof(SkillMelee)).GetInt();
-            SkillRanged = restoreGameState.GetByKey(nameof(SkillRanged)).GetInt();
             SocialClass = restoreGameState.GetByKey(nameof(SocialClass)).GetInt();
             replayPreviousKeystrokeDateTime = restoreGameState.GetByKey(nameof(replayPreviousKeystrokeDateTime)).GetNullableDateTime();
             MainSequenceGameStartSeed = restoreGameState.GetByKey(nameof(MainSequenceGameStartSeed)).GetInt();
@@ -646,6 +643,11 @@ internal class Game : ISaveGameState
         CompactMonsterCutIn = gameConfiguration.CompactMonsterCutIn;
         CompactMonsterCutOutTarget = gameConfiguration.CompactMonsterCutOutTarget;
         MinimumPerceptionPercentage = gameConfiguration.MinimumPerceptionPercentage;
+        RangedAttackMinimumHitChancePercentage = gameConfiguration.RangedAttackMinimumHitChancePercentage;
+        RangedAttackMaximumMissChancePercentage = gameConfiguration.ThrowingMaximumMissChancePercentage;
+        RangedAttackInvisibleMonsterHitChancePercentage = gameConfiguration.RangedAttackInvisibleMonsterHitChancePercentage;
+        RangedAttackMonsterArmorClassPiercingPercentage = gameConfiguration.RangedAttackMonsterArmorClassPiercingPercentage;
+
         SunriseAndSunsetLatitude = gameConfiguration.SunriseAndSunsetLatitude;
         ElvishTexts = gameConfiguration.ElvishTexts ?? new string[] { };
         HorrificDescriptions = gameConfiguration.HorrificDescriptions ?? new string[] { };
@@ -1717,7 +1719,10 @@ internal class Game : ISaveGameState
     #endregion
 
     #region Declarations for Configuration Settings
-    
+    public int RangedAttackMinimumHitChancePercentage { get; }
+    public int RangedAttackMaximumMissChancePercentage { get; }
+    public int RangedAttackInvisibleMonsterHitChancePercentage { get; }
+    public int RangedAttackMonsterArmorClassPiercingPercentage { get; }
     public int MinimumPerceptionPercentage { get; } = 2;
 
     /// <summary>
@@ -3307,6 +3312,24 @@ internal class Game : ISaveGameState
         PlayerAttributeSet = playerEffectiveAttributeSet.ToReadOnly();
     }
 
+    /// <summary>
+    /// Returns the ToHit value for ranged attacks with an optional missile weapon and/or ammunition.
+    /// </summary>
+    /// <returns></returns>
+    public int GetRangedToHit(Item? rangedWeaponItem = null, Item? ammunitionItem = null)
+    {
+        int rangedToHit = PlayerAttributeSet.GetInt(nameof(RangedToHitAttribute)) + Bonuses.AttackBonus * ToHitMultipler;
+        if (rangedWeaponItem is not null)
+        {
+            rangedToHit += rangedWeaponItem.EffectiveAttributeSet.MeleeToHit;
+        }
+        if (ammunitionItem is not null)
+        {
+            rangedToHit += ammunitionItem.EffectiveAttributeSet.MeleeToHit;
+        }
+        return rangedToHit;
+    }
+
     public void UpdateBonuses()
     {
         BuildPlayerEffectiveAttributeSets();
@@ -3489,7 +3512,6 @@ internal class Game : ISaveGameState
         {
             ComputedDisarmTraps = Race.GetEffectiveAttributeSet().GetInt(nameof(DisarmTrapsAttribute)) + CharacterClass.GetEffectiveAttributeSet().GetInt(nameof(DisarmTrapsAttribute)); // done
             SkillMelee = Race.MeleeToHit + CharacterClass.MeleeToHit; // this appears to be tohit
-            SkillRanged = Race.RangedToHit + CharacterClass.RangedToHit; // added rangedtohit
         }
         Tunnel = 0;
         MeleeAttacksPerRound = 1;
@@ -3738,7 +3760,6 @@ internal class Game : ISaveGameState
         Tunnel += SingletonRepository.Get<Ability>(nameof(StrengthAbility)).StrDiggingBonus;
         ComputedDisarmTraps += (CharacterClass.DisarmBonusPerLevel * ExperienceLevel.Value) / 10;
         SkillMelee += (CharacterClass.MeleeAttackBonusPerLevel * ExperienceLevel.Value) / 10;
-        SkillRanged += (CharacterClass.RangedAttackBonusPerLevel * ExperienceLevel.Value) / 10;
         if (Tunnel < 1)
         {
             Tunnel = 1;
@@ -9002,30 +9023,34 @@ internal class Game : ISaveGameState
     /// <summary>
     /// Check whether a ranged attack by the player hits a monster
     /// </summary>
-    /// <param name="attackBonus"> The player's attack bonus </param>
-    /// <param name="armorClass"> The monster's armor class </param>
+    /// <param name="chanceBasedOnDistance"> The player's attack bonus </param>
+    /// <param name="monsterArmorClass"> The monster's armor class </param>
     /// <param name="monsterIsVisible"> Whether or not the monster is visible </param>
     /// <returns> True if the player hit the monster, false otherwise </returns>
-    public bool PlayerCheckRangedHitOnMonster(int attackBonus, int armorClass, bool monsterIsVisible)
+    public bool PlayerCheckRangedHitOnMonster(int chanceBasedOnDistance, int monsterArmorClass, bool monsterIsVisible)
     {
-        int k = RandomLessThan(100);
-        // Always a 5% chance to hit and a 5% chance to miss
-        if (k < 10)
+        int alwaysChance = RandomLessThan(100);
+
+        // Compute the always a chance to hit and a chance to miss.
+        if (alwaysChance < RangedAttackMinimumHitChancePercentage + RangedAttackMaximumMissChancePercentage)
         {
-            return k < 5;
+            return alwaysChance < RangedAttackMinimumHitChancePercentage;
         }
-        // If we have no chance of hitting don't bother checking
-        if (attackBonus <= 0)
+
+        // If we have no chance of hitting don't bother checking.
+        if (chanceBasedOnDistance <= 0)
         {
             return false;
         }
-        // Invisible monsters are hard to hit
+
+        // Invisible monsters are hard to hit.
         if (!monsterIsVisible)
         {
-            attackBonus = (attackBonus + 1) / 2;
+            chanceBasedOnDistance = chanceBasedOnDistance * RangedAttackInvisibleMonsterHitChancePercentage / 100;
         }
-        // Return the hit or miss
-        return RandomLessThan(attackBonus) >= armorClass * 3 / 4;
+
+        // Return the hit or miss.
+        return RandomLessThan(chanceBasedOnDistance) >= monsterArmorClass * RangedAttackMonsterArmorClassPiercingPercentage / 100;
     }
 
     /// <summary>
@@ -9217,7 +9242,6 @@ internal class Game : ISaveGameState
         // Work out the damage done
         int damage = DiceRoll(missile.EffectiveAttributeSet.DamageDice, missile.EffectiveAttributeSet.DiceSides) + missile.EffectiveAttributeSet.ToDamage;
         damage *= damageMultiplier;
-        int chance = SkillRanged + (Bonuses.AttackBonus * ToHitMultipler);
         // Throwing something always uses a full turn, even if you can make multiple missile attacks
         EnergyUse = 100;
         int y = MapY.Value;
@@ -9281,7 +9305,9 @@ internal class Game : ISaveGameState
                 MonsterRace race = monster.Race;
                 bool visible = monster.IsVisible;
                 hitBody = true;
-                // See if it actually hit the monster
+
+                // See if it actually hit the monster.  We are not using a ranged weapon.
+                int chance = GetRangedToHit();
                 if (PlayerCheckRangedHitOnMonster(chance - curDis, race.ArmorClass, monster.IsVisible))
                 {
                     string noteDies = " dies.";

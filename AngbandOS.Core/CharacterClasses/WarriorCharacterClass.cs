@@ -18,11 +18,8 @@ internal class WarriorCharacterClass : CharacterClass
     public override string Title => "Warrior";
     public override int? AttackAndDamageBonusPerExperienceLevelDivisor => 5;
     public override int MeleeToHit => 70;
-    public override int RangedToHit => 60;
     public override int DisarmBonusPerLevel => 12;
-    public override int NonMagicRandomArtifact1InChance => 0;
     public override int MeleeAttackBonusPerLevel => 45;
-    public override int RangedAttackBonusPerLevel => 45;
     public override int HitDieBonus => 9;
     public override int ExperienceFactor => 0;
     protected override string PrimaryStateAbilityBindingKey => nameof(StrengthAbility);

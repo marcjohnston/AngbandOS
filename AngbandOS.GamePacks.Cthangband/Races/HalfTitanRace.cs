@@ -13,7 +13,6 @@ public class HalfTitanRace : RaceGameConfiguration
     };
     public override string Title => "Half Titan";
     public override int MeleeToHit => 25;
-    public override int RangedToHit => 0;
     public override int HitDieBonus => 14;
     public override int ExperienceFactor => 255;
     public override int BaseAge => 100;

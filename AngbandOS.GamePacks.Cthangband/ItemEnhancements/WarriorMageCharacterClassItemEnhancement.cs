@@ -20,5 +20,7 @@ public class WarriorMageCharacterClassItemEnhancement : ItemEnhancementGameConfi
         (nameof(SearchAttribute), "18"),
         (nameof(StealthAttribute), "3"),
         (nameof(PerceptionAttribute), "32"),
+        (nameof(RangedToHitAttribute), "26"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "20"),
     };
 }

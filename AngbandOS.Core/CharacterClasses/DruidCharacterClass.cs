@@ -18,10 +18,8 @@ internal class DruidCharacterClass : CharacterClass
 
     public override int? SpellMinFailChance => 5;
     public override int MeleeToHit => 48;
-    public override int RangedToHit => 36;
     public override int DisarmBonusPerLevel => 8;
     public override int MeleeAttackBonusPerLevel => 20;
-    public override int RangedAttackBonusPerLevel => 20;
     public override int HitDieBonus => 3;
     public override int ExperienceFactor => 20;
     protected override string PrimaryStateAbilityBindingKey => nameof(WisdomAbility);

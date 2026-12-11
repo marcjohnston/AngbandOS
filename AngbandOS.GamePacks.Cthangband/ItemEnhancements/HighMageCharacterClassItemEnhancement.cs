@@ -20,5 +20,7 @@ public class HighMageCharacterClassItemEnhancement : ItemEnhancementGameConfigur
         (nameof(SearchAttribute), "16"),
         (nameof(StealthAttribute), "3"),
         (nameof(PerceptionAttribute), "40"),
+        (nameof(RangedToHitAttribute), "20"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "15"),
     };
 }

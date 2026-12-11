@@ -14,7 +14,6 @@ public class YeekRace : RaceGameConfiguration
     };
     public override string Title => "Yeek";
     public override int MeleeToHit => -5;
-    public override int RangedToHit => -5;
     public override int HitDieBonus => 7;
     public override int ExperienceFactor => 100;
     public override int BaseAge => 14;

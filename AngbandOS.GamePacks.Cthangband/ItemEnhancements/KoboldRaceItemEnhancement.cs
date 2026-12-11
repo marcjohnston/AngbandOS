@@ -19,5 +19,6 @@ public class KoboldRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "1"),
         (nameof(UseDeviceAttribute), "-3"),
         (nameof(PerceptionAttribute), "16"),
+        (nameof(RangedToHitAttribute), "-8"),
     };
 }

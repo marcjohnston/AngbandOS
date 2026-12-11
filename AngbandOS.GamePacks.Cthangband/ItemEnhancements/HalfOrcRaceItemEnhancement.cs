@@ -20,5 +20,6 @@ public class HalfOrcRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "2"),
         (nameof(UseDeviceAttribute), "-3"),
         (nameof(PerceptionAttribute), "14"),
+        (nameof(RangedToHitAttribute), "-5"),
     };
 }

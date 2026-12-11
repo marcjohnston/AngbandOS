@@ -40,10 +40,8 @@ internal class ChosenOneCharacterClass : CharacterClass
     };
     public override string Title => "Chosen One";
     public override int MeleeToHit => 50;
-    public override int RangedToHit => 32;
     public override int DisarmBonusPerLevel => 12;
     public override int MeleeAttackBonusPerLevel => 20;
-    public override int RangedAttackBonusPerLevel => 20;
     public override int HitDieBonus => 4;
     public override int ExperienceFactor => 20;
     protected override string PrimaryStateAbilityBindingKey => nameof(StrengthAbility);

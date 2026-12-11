@@ -18,7 +18,6 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
         AgeRange = gameConfiguration.AgeRange;
         BaseAge = gameConfiguration.BaseAge;
         MeleeToHit = gameConfiguration.MeleeToHit;
-        RangedToHit = gameConfiguration.RangedToHit;
         RandomSelectionAvailableCharacterClassesBindingKeys = gameConfiguration.RandomSelectionAvailableCharacterClassesBindingKeys;
         ExperienceFactor = gameConfiguration.ExperienceFactor;
         HitDieBonus = gameConfiguration.HitDieBonus;
@@ -191,7 +190,6 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
     public int AgeRange { get; set; }
     public int BaseAge { get; set; }
     public int MeleeToHit { get; set; } // THIS HAS BEEN COPIED TO ENHANCEMENT
-    public int RangedToHit { get; set; }
     public string[] RandomSelectionAvailableCharacterClassesBindingKeys { get; } // Character classes permitted for this race.
     public CharacterClass[] RandomSelectionAvailableCharacterClasses { get; private set; }
     
@@ -314,7 +312,6 @@ internal sealed class Race : IGetKey, ISaveGameState, IToJson
             AgeRange = AgeRange,
             BaseAge = BaseAge,
             MeleeToHit = MeleeToHit,
-            RangedToHit = RangedToHit,
             RandomSelectionAvailableCharacterClassesBindingKeys = RandomSelectionAvailableCharacterClassesBindingKeys,
             ExperienceFactor = ExperienceFactor,
             HitDieBonus = HitDieBonus,

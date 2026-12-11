@@ -20,5 +20,7 @@ public class PriestCharacterClassItemEnhancement : ItemEnhancementGameConfigurat
         (nameof(SearchAttribute), "16"),
         (nameof(StealthAttribute), "3"),
         (nameof(PerceptionAttribute), "16"),
+        (nameof(RangedToHitAttribute), "36"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "20"),
     };
 }

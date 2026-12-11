@@ -20,5 +20,7 @@ public class ChannelerCharacterClassItemEnhancement : ItemEnhancementGameConfigu
         (nameof(SearchAttribute), "16"),
         (nameof(StealthAttribute), "3"),
         (nameof(PerceptionAttribute), "40"),
+        (nameof(RangedToHitAttribute), "30"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "15"),
     };
 }

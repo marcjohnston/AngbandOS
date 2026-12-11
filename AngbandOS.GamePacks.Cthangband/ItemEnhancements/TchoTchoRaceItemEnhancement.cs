@@ -20,5 +20,6 @@ public class TchoTchoRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "5"),
         (nameof(UseDeviceAttribute), "-10"),
         (nameof(PerceptionAttribute), "14"),
+        (nameof(RangedToHitAttribute), "10"),
     };
 }

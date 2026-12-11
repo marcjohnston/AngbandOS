@@ -496,8 +496,6 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
 
     public abstract int MeleeToHit { get; }
 
-    public abstract int RangedToHit { get; }
-
     public abstract int DisarmBonusPerLevel { get; }
 
     public abstract int ExperienceFactor { get; }
@@ -505,8 +503,6 @@ internal abstract class CharacterClass : IGetKey, ISaveGameState
     public abstract int HitDieBonus { get; }
 
     public abstract int MeleeAttackBonusPerLevel { get; }
-
-    public abstract int RangedAttackBonusPerLevel { get; }
 
     public abstract string Title { get; }
 

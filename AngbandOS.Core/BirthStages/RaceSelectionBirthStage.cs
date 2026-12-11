@@ -97,7 +97,7 @@ internal class RaceSelectionBirthStage : BirthStage
         Game.DisplayAPlusB(67, 38, characterClassAttributeSet.GetInt(nameof(SavingThrowAttribute)) + raceAttributeSet.GetInt(nameof(SavingThrowAttribute)), characterClassAttributeSet.GetInt(nameof(SavingThrowBonusPerLevelAttribute)));
         Game.DisplayAPlusB(67, 39, characterClassAttributeSet.GetInt(nameof(StealthAttribute)) + raceAttributeSet.GetInt(nameof(StealthAttribute)), Game.PlayerAttributeSet.GetInt(nameof(StealthBonusPerLevelAttribute)));
         Game.DisplayAPlusB(67, 40, Game.CharacterClass.MeleeToHit + race.MeleeToHit, Game.CharacterClass.MeleeAttackBonusPerLevel);
-        Game.DisplayAPlusB(67, 41, Game.CharacterClass.RangedToHit + race.RangedToHit, Game.CharacterClass.RangedAttackBonusPerLevel);
+        Game.DisplayAPlusB(67, 41, characterClassAttributeSet.GetInt(nameof(RangedToHitAttribute)) + characterClassAttributeSet.GetInt(nameof(RangedToHitAttribute)), characterClassAttributeSet.GetInt(nameof(RangedToHitBonusPerLevelAttribute)) + raceAttributeSet.GetInt(nameof(RangedToHitBonusPerLevelAttribute)));
         Game.Screen.Print(ColorEnum.Black, race.ExperienceFactor + Game.CharacterClass.ExperienceFactor + "%", 36, 45);
         Game.Screen.Print(ColorEnum.Black, "1d" + (race.HitDieBonus + Game.CharacterClass.HitDieBonus), 37, 45);
         int bonusInfravision = raceAttributeSet.GetInt(nameof(InfraVisionAttribute));

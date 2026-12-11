@@ -20,5 +20,7 @@ public class DruidCharacterClassItemEnhancement : ItemEnhancementGameConfigurati
         (nameof(SearchAttribute), "20"),
         (nameof(StealthAttribute), "4"),
         (nameof(PerceptionAttribute), "18"),
+        (nameof(RangedToHitAttribute), "36"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "20"),
     };
 }

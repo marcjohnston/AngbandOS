@@ -21,10 +21,8 @@ internal class MindcrafterCharacterClass : CharacterClass
     public override string Title => "Mindcrafter";
     public override bool RenderSpellsPerLevel => false;
     public override int MeleeToHit => 50;
-    public override int RangedToHit => 40;
     public override int DisarmBonusPerLevel => 10;
     public override int MeleeAttackBonusPerLevel => 20;
-    public override int RangedAttackBonusPerLevel => 30;
     public override int HitDieBonus => 2;
     public override int ExperienceFactor => 25;
     protected override string PrimaryStateAbilityBindingKey => nameof(WisdomAbility);

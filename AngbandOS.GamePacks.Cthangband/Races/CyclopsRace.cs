@@ -13,7 +13,6 @@ public class CyclopsRace : RaceGameConfiguration
     };
     public override string Title => "Cyclops";
     public override int MeleeToHit => 20;
-    public override int RangedToHit => 12;
     public override int HitDieBonus => 13;
     public override int ExperienceFactor => 130;
     public override int BaseAge => 50;

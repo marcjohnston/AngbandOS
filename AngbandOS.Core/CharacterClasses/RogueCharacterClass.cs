@@ -17,10 +17,8 @@ internal class RogueCharacterClass : CharacterClass
     public override string Title => "Rogue";
     public override string TarotDrawRollExpression => "1d110+X/5";
     public override int MeleeToHit => 60;
-    public override int RangedToHit => 66;
     public override int DisarmBonusPerLevel => 15;
     public override int MeleeAttackBonusPerLevel => 40;
-    public override int RangedAttackBonusPerLevel => 10;
     public override int HitDieBonus => 6;
     public override int ExperienceFactor => 25;
     protected override string PrimaryStateAbilityBindingKey => nameof(DexterityAbility);

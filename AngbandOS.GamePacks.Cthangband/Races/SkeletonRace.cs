@@ -14,7 +14,6 @@ public class SkeletonRace : RaceGameConfiguration
     };
     public override string Title => "Skeleton";
     public override int MeleeToHit => 10;
-    public override int RangedToHit => 0;
     public override int HitDieBonus => 10;
     public override int ExperienceFactor => 145;
     public override int BaseAge => 100;

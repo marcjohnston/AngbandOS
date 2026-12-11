@@ -24,5 +24,7 @@ public class FanaticCharacterClassItemEnhancement : ItemEnhancementGameConfigura
         (nameof(SearchAttribute), "14"),
         (nameof(StealthAttribute), "2"),
         (nameof(PerceptionAttribute), "24"),
+        (nameof(RangedToHitAttribute), "40"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "30"),
     };
 }

@@ -13,7 +13,6 @@ public class MiriNigriRace : RaceGameConfiguration
     };
     public override string Title => "Miri Nigri";
     public override int MeleeToHit => 12;
-    public override int RangedToHit => 5;
     public override int HitDieBonus => 11;
     public override int ExperienceFactor => 140;
     public override int BaseAge => 14;

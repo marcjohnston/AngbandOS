@@ -14,7 +14,6 @@ public class GolemRace : RaceGameConfiguration
     };
     public override string Title => "Golem";
     public override int MeleeToHit => 20;
-    public override int RangedToHit => 0;
     public override int HitDieBonus => 12;
     public override int ExperienceFactor => 200;
     public override int BaseAge => 1;

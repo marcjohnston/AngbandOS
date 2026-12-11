@@ -13,7 +13,6 @@ public class HobbitRace : RaceGameConfiguration
     };
     public override string Title => "Hobbit";
     public override int MeleeToHit => -10;
-    public override int RangedToHit => 20;
     public override int HitDieBonus => 7;
     public override int ExperienceFactor => 110;
     public override int BaseAge => 21;

@@ -13,7 +13,6 @@ public class HalfOrcRace : RaceGameConfiguration
     };
     public override string Title => "Half Orc";
     public override int MeleeToHit => 12;
-    public override int RangedToHit => -5;
     public override int HitDieBonus => 10;
     public override int ExperienceFactor => 110;
     public override int BaseAge => 11;

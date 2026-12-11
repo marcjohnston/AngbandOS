@@ -21,5 +21,6 @@ public class HalfElfRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "-1"),
         (nameof(UseDeviceAttribute), "3"),
         (nameof(PerceptionAttribute), "22"),
+        (nameof(RangedToHitAttribute), "5"),
     };
 }

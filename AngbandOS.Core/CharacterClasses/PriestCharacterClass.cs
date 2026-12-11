@@ -16,10 +16,8 @@ internal class PriestCharacterClass : CharacterClass
     public override int UnpriestlyWeaponAdditionalFailureChance => 25;
     public override int? AttackAndDamageBonusForUnpriestlyWeapon => -2;
     public override int MeleeToHit => 48;
-    public override int RangedToHit => 36;
     public override int DisarmBonusPerLevel => 7;
     public override int MeleeAttackBonusPerLevel => 20;
-    public override int RangedAttackBonusPerLevel => 20;
     public override int HitDieBonus => 2;
     public override int ExperienceFactor => 20;
     protected override string PrimaryStateAbilityBindingKey => nameof(WisdomAbility);

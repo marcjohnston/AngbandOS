@@ -13,7 +13,6 @@ public class KlackonRace : RaceGameConfiguration
     };
     public override string Title => "Klackon";
     public override int MeleeToHit => 5;
-    public override int RangedToHit => 5;
     public override int HitDieBonus => 12;
     public override int ExperienceFactor => 135;
     public override int BaseAge => 20;

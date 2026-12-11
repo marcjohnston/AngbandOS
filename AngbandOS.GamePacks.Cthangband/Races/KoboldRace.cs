@@ -13,7 +13,6 @@ public class KoboldRace : RaceGameConfiguration
     };
     public override string Title => "Kobold";
     public override int MeleeToHit => 10;
-    public override int RangedToHit => -8;
     public override int HitDieBonus => 9;
     public override int ExperienceFactor => 125;
     public override int BaseAge => 11;

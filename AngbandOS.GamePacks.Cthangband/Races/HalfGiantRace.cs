@@ -13,7 +13,6 @@ public class HalfGiantRace : RaceGameConfiguration
     };
     public override string Title => "Half Giant";
     public override int MeleeToHit => 25;
-    public override int RangedToHit => 5;
     public override int HitDieBonus => 13;
     public override int ExperienceFactor => 150;
     public override int BaseAge => 40;

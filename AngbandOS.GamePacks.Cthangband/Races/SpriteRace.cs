@@ -13,7 +13,6 @@ public class SpriteRace : RaceGameConfiguration
     };
     public override string Title => "Sprite";
     public override int MeleeToHit => -12;
-    public override int RangedToHit => 0;
     public override int HitDieBonus => 7;
     public override int ExperienceFactor => 175;
     public override int BaseAge => 50;

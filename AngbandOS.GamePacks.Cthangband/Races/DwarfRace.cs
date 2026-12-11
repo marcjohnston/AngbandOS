@@ -13,7 +13,6 @@ public class DwarfRace : RaceGameConfiguration
     };
     public override string Title => "Dwarf";
     public override int MeleeToHit => 15;
-    public override int RangedToHit => 0;
     public override int HitDieBonus => 11;
     public override int ExperienceFactor => 125;
     public override int BaseAge => 35;

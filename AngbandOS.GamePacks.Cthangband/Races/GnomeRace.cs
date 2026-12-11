@@ -13,7 +13,6 @@ public class GnomeRace : RaceGameConfiguration
     };
     public override string Title => "Gnome";
     public override int MeleeToHit => -8;
-    public override int RangedToHit => 12;
     public override int HitDieBonus => 8;
     public override int ExperienceFactor => 135;
     public override int BaseAge => 50;

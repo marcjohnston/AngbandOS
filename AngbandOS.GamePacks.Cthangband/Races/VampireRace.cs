@@ -13,7 +13,6 @@ public class VampireRace : RaceGameConfiguration
     };
     public override string Title => "Vampire";
     public override int MeleeToHit => 5;
-    public override int RangedToHit => 0;
     public override int HitDieBonus => 11;
     public override int ExperienceFactor => 200;
     public override int BaseAge => 100;

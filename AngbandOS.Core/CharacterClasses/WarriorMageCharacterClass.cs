@@ -14,10 +14,8 @@ internal class WarriorMageCharacterClass : CharacterClass
     };
     public override string Title => "Warrior-Mage";
     public override int MeleeToHit => 50;
-    public override int RangedToHit => 26;
     public override int DisarmBonusPerLevel => 7;
     public override int MeleeAttackBonusPerLevel => 20;
-    public override int RangedAttackBonusPerLevel => 20;
     public override int HitDieBonus => 4;
     public override int ExperienceFactor => 50;
     protected override string PrimaryStateAbilityBindingKey => nameof(IntelligenceAbility);

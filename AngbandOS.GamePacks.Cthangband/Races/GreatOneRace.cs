@@ -13,7 +13,6 @@ public class GreatOneRace : RaceGameConfiguration
     };
     public override string Title => "Great One";
     public override int MeleeToHit => 15;
-    public override int RangedToHit => 10;
     public override int HitDieBonus => 10;
     public override int ExperienceFactor => 225;
     public override int BaseAge => 50;

@@ -16,10 +16,8 @@ internal class PaladinCharacterClass : CharacterClass
     };
     public override string Title => "Paladin";
     public override int MeleeToHit => 68;
-    public override int RangedToHit => 40;
     public override int DisarmBonusPerLevel => 7;
     public override int MeleeAttackBonusPerLevel => 35;
-    public override int RangedAttackBonusPerLevel => 30;
     public override int HitDieBonus => 6;
     public override int ExperienceFactor => 35;
 

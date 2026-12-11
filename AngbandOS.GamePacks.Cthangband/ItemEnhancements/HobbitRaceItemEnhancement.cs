@@ -21,5 +21,6 @@ public class HobbitRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "-2"),
         (nameof(UseDeviceAttribute), "18"),
         (nameof(PerceptionAttribute), "30"),
+        (nameof(RangedToHitAttribute), "20"),
     };
 }

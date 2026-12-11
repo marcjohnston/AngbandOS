@@ -20,5 +20,7 @@ public class ChosenOneCharacterClassItemEnhancement : ItemEnhancementGameConfigu
         (nameof(SearchAttribute), "16"),
         (nameof(StealthAttribute), "2"),
         (nameof(PerceptionAttribute), "8"),
+        (nameof(RangedToHitAttribute), "32"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "20"),
     };
 }

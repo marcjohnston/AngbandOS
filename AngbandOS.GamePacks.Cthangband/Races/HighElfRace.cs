@@ -13,7 +13,6 @@ public class HighElfRace : RaceGameConfiguration
     };
     public override string Title => "High Elf";
     public override int MeleeToHit => 10;
-    public override int RangedToHit => 25;
     public override int HitDieBonus => 10;
     public override int ExperienceFactor => 200;
     public override int BaseAge => 100;

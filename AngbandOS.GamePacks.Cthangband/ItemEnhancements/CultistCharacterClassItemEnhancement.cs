@@ -25,5 +25,7 @@ public class CultistCharacterClassItemEnhancement : ItemEnhancementGameConfigura
         (nameof(SearchAttribute), "16"),
         (nameof(StealthAttribute), "2"),
         (nameof(PerceptionAttribute), "36"),
+        (nameof(RangedToHitAttribute), "20"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "15"),
     };
 }

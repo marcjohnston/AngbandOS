@@ -21,5 +21,6 @@ public class MindFlayerRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "25"),
         (nameof(UseDeviceAttribute), "25"),
         (nameof(PerceptionAttribute), "24"),
+        (nameof(RangedToHitAttribute), "-5"),
     };
 }

@@ -385,12 +385,7 @@ internal class RenderCharacterScript : UniversalScript
 
         RangedWeaponEquipmentInventoryContainer rangedWeaponInventorySlot = (RangedWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(RangedWeaponEquipmentInventoryContainer));
         Item? rangedItem = Game.GetInventoryItem(rangedWeaponInventorySlot.WeightedRandom.ChooseOrDefault());
-        int shooting = Game.SkillRanged + (Game.Bonuses.AttackBonus * Game.ToHitMultipler);
-        if (rangedItem != null)
-        {
-            shooting += rangedItem.EffectiveAttributeSet.MeleeToHit * Game.ToHitMultipler;
-        }
-
+        int rangedToHit = Game.GetRangedToHit(rangedItem);
         int attacksPerRound = Game.MeleeAttacksPerRound;
         int disarmTraps = Game.ComputedDisarmTraps;
         int savingThrow = Game.SkillSavingThrow;
@@ -401,7 +396,7 @@ internal class RenderCharacterScript : UniversalScript
         Game.Screen.Print(ColorEnum.Blue, "Fighting    :", 36, 1);
         PrintCategorizedNumber(fighting, 12, 36, 15);
         Game.Screen.Print(ColorEnum.Blue, "Shooting    :", 37, 1);
-        PrintCategorizedNumber(shooting, 12, 37, 15);
+        PrintCategorizedNumber(rangedToHit, 12, 37, 15);
         Game.Screen.Print(ColorEnum.Blue, "Saving Throw:", 38, 1);
         PrintCategorizedNumber(savingThrow, 6, 38, 15);
         Game.Screen.Print(ColorEnum.Blue, "Stealth     :", 39, 1);

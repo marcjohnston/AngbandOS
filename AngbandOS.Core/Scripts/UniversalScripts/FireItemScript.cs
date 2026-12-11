@@ -55,8 +55,9 @@ internal class FireItemScript : UniversalScript
         char missileCharacter = individualAmmunition.FlavorSymbol.Character;
         int shotSpeed = Game.MissileAttacksPerRound;
         int shotDamage = Game.DiceRoll(individualAmmunition.EffectiveAttributeSet.DamageDice, individualAmmunition.EffectiveAttributeSet.DiceSides) + individualAmmunition.EffectiveAttributeSet.ToDamage + missileWeapon.EffectiveAttributeSet.ToDamage;
-        int attackBonus = Game.Bonuses.AttackBonus + individualAmmunition.EffectiveAttributeSet.MeleeToHit + missileWeapon.EffectiveAttributeSet.MeleeToHit;
-        int chanceToHit = Game.SkillRanged + (attackBonus * Game.ToHitMultipler);
+
+        // Firing with a missile weapon grants additional ammunition and missile weapon bonuses.
+        int chanceToHit = Game.GetRangedToHit(missileWeapon, individualAmmunition);
 
         // Damage multiplier depends on weapon
         int damageMultiplier = missileWeapon.MissileDamageMultiplier;

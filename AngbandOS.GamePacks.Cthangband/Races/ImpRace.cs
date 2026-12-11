@@ -15,7 +15,6 @@ public class ImpRace : RaceGameConfiguration
     };
     public override string Title => "Imp";
     public override int MeleeToHit => 5;
-    public override int RangedToHit => -5;
     public override int HitDieBonus => 10;
     public override int ExperienceFactor => 110;
     public override int BaseAge => 13;

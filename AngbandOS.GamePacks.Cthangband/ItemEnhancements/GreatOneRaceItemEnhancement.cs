@@ -21,5 +21,6 @@ public class GreatOneRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "1"),
         (nameof(UseDeviceAttribute), "5"),
         (nameof(PerceptionAttribute), "26"),
+        (nameof(RangedToHitAttribute), "10"),
     };
 }

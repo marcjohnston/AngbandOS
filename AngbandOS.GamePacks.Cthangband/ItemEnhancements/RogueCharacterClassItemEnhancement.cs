@@ -20,5 +20,7 @@ public class RogueCharacterClassItemEnhancement : ItemEnhancementGameConfigurati
         (nameof(SearchAttribute), "32"),
         (nameof(StealthAttribute), "6"),
         (nameof(PerceptionAttribute), "48"),
+        (nameof(RangedToHitAttribute), "66"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "10"),
     };
 }

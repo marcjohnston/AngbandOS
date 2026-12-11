@@ -14,7 +14,6 @@ public class ZombieRace : RaceGameConfiguration
     };
     public override string Title => "Zombie";
     public override int MeleeToHit => 15;
-    public override int RangedToHit => 0;
     public override int HitDieBonus => 13;
     public override int ExperienceFactor => 135;
     public override int BaseAge => 100;

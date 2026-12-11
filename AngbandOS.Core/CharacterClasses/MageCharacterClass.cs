@@ -18,10 +18,8 @@ internal class MageCharacterClass : CharacterClass
     public override string InvokeSpiritsBeamProbabilityRollExpression => "X";
     public override string SpellOfWonderBeamProbabilityRollExpression => "X";
     public override int MeleeToHit => 34;
-    public override int RangedToHit => 20;
     public override int DisarmBonusPerLevel => 7;
     public override int MeleeAttackBonusPerLevel => 15;
-    public override int RangedAttackBonusPerLevel => 15;
     public override int HitDieBonus => 0;
     public override int ExperienceFactor => 30;
     protected override string PrimaryStateAbilityBindingKey => nameof(IntelligenceAbility);

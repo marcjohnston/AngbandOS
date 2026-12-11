@@ -18,7 +18,6 @@ public class DraconianRace : RaceGameConfiguration
     };
     public override string Title => "Draconian";
     public override int MeleeToHit => 5;
-    public override int RangedToHit => 5;
     public override int HitDieBonus => 11;
     public override int ExperienceFactor => 250;
     public override int BaseAge => 75;

@@ -21,5 +21,6 @@ public class ImpRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "-1"),
         (nameof(UseDeviceAttribute), "2"),
         (nameof(PerceptionAttribute), "20"),
+        (nameof(RangedToHitAttribute), "-5"),
     };
 }

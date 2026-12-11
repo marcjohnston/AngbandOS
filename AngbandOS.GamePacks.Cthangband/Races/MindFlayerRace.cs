@@ -15,7 +15,6 @@ public class MindFlayerRace : RaceGameConfiguration
     };
     public override string Title => "Mind Flayer";
     public override int MeleeToHit => -10;
-    public override int RangedToHit => -5;
     public override int HitDieBonus => 9;
     public override int ExperienceFactor => 140;
     public override int BaseAge => 100;

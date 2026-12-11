@@ -13,7 +13,6 @@ public class TchoTchoRace : RaceGameConfiguration
     };
     public override string Title => "Tcho-Tcho";
     public override int MeleeToHit => 12;
-    public override int RangedToHit => 10;
     public override int HitDieBonus => 11;
     public override int ExperienceFactor => 120;
     public override int BaseAge => 14;

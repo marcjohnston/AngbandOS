@@ -20,5 +20,7 @@ public class PaladinCharacterClassItemEnhancement : ItemEnhancementGameConfigura
         (nameof(SearchAttribute), "12"),
         (nameof(StealthAttribute), "2"),
         (nameof(PerceptionAttribute), "4"),
-    };
+        (nameof(RangedToHitAttribute), "40"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "30"),
+   };
 }

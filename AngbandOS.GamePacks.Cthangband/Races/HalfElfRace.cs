@@ -13,7 +13,6 @@ public class HalfElfRace : RaceGameConfiguration
     };
     public override string Title => "Half Elf";
     public override int MeleeToHit => -1;
-    public override int RangedToHit => 5;
     public override int HitDieBonus => 9;
     public override int ExperienceFactor => 110;
     public override int BaseAge => 24;

@@ -21,10 +21,8 @@ internal class MysticCharacterClass : CharacterClass
     public override string Title => "Mystic";
     public override bool RenderSpellsPerLevel => false;
     public override int MeleeToHit => 64;
-    public override int RangedToHit => 50;
     public override int DisarmBonusPerLevel => 14;
     public override int MeleeAttackBonusPerLevel => 40;
-    public override int RangedAttackBonusPerLevel => 30;
     public override int HitDieBonus => 6;
     public override int ExperienceFactor => 40;
     protected override string PrimaryStateAbilityBindingKey => nameof(WisdomAbility);

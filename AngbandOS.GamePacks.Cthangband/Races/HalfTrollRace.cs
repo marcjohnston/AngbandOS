@@ -14,7 +14,6 @@ public class HalfTrollRace : RaceGameConfiguration
     };
     public override string Title => "Half Troll";
     public override int MeleeToHit => 20;
-    public override int RangedToHit => -10;
     public override int HitDieBonus => 12;
     public override int ExperienceFactor => 137;
     public override int BaseAge => 20;

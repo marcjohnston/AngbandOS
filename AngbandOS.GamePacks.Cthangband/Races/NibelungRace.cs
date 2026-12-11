@@ -13,7 +13,6 @@ public class NibelungRace : RaceGameConfiguration
     };
     public override string Title => "Nibelung";
     public override int MeleeToHit => 9;
-    public override int RangedToHit => 0;
     public override int HitDieBonus => 11;
     public override int ExperienceFactor => 135;
     public override int BaseAge => 40;

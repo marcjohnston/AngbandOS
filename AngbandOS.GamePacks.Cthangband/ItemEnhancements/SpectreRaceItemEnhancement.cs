@@ -27,5 +27,6 @@ public class SpectreRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(SearchAttribute), "25"),
         (nameof(UseDeviceAttribute), "25"),
         (nameof(PerceptionAttribute), "28"),
+        (nameof(RangedToHitAttribute), "-5"),
     };
 }

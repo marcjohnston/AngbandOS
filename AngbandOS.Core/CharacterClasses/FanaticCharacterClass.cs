@@ -19,10 +19,8 @@ internal class FanaticCharacterClass : CharacterClass
     public override string Title => "Fanatic";
     public override bool HasPatron => true;
     public override int MeleeToHit => 66;
-    public override int RangedToHit => 40;
     public override int DisarmBonusPerLevel => 7;
     public override int MeleeAttackBonusPerLevel => 35;
-    public override int RangedAttackBonusPerLevel => 30;
     public override int HitDieBonus => 6;
     public override int ExperienceFactor => 35;
     protected override string PrimaryStateAbilityBindingKey => nameof(IntelligenceAbility);

@@ -22,5 +22,6 @@ public class KlackonRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "2"),
         (nameof(UseDeviceAttribute), "5"),
         (nameof(PerceptionAttribute), "20"),
+        (nameof(RangedToHitAttribute), "5"),
     };
 }

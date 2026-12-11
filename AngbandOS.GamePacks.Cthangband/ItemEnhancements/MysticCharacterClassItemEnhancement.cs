@@ -20,5 +20,7 @@ public class MysticCharacterClassItemEnhancement : ItemEnhancementGameConfigurat
         (nameof(SearchAttribute), "32"),
         (nameof(StealthAttribute), "6"),
         (nameof(PerceptionAttribute), "48"),
+        (nameof(RangedToHitAttribute), "50"),
+        (nameof(RangedToHitBonusPerLevelAttribute), "30"),
     };
 }

@@ -22,5 +22,6 @@ public class HighElfRaceItemEnhancement : ItemEnhancementGameConfiguration
         (nameof(BonusStrengthAttribute), "1"),
         (nameof(UseDeviceAttribute), "20"),
         (nameof(PerceptionAttribute), "28"),
+        (nameof(RangedToHitAttribute), "25"),
     };
 }

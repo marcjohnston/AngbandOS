@@ -16,10 +16,8 @@ internal class ChannelerCharacterClass : CharacterClass
     public override bool RenderMinFail => false;
     public override bool RenderSpellsPerLevel => false;
     public override int MeleeToHit => 40;
-    public override int RangedToHit => 30;
     public override int DisarmBonusPerLevel => 12;
     public override int MeleeAttackBonusPerLevel => 15;
-    public override int RangedAttackBonusPerLevel => 15;
     public override int HitDieBonus => 1;
     public override int ExperienceFactor => 30;
     protected override string PrimaryStateAbilityBindingKey => nameof(CharismaAbility);
