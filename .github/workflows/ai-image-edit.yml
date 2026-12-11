@@ -1,0 +1,109 @@
+name: AI Image Edit
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_path:
+        description: Repository-relative path to the image to edit
+        required: true
+        default: Markdowns/Wiki Mock.png
+        type: string
+      instruction:
+        description: Describe the requested image changes
+        required: true
+        type: string
+      base_branch:
+        description: Branch containing the source image and receiving the pull request
+        required: true
+        default: dev
+        type: string
+      image_model:
+        description: OpenAI image-editing model
+        required: true
+        default: gpt-image-2.6-sunburst
+        type: choice
+        options:
+          - gpt-image-2.6-sunburst
+          - gpt-image-2.6-flare
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ai-image-edit-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  edit:
+    name: Edit image and open review PR
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out source branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.base_branch }}
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install image editing dependencies
+        run: python -m pip install --upgrade "openai>=2.0,<3" "Pillow>=10,<13"
+
+      - name: Edit image
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_IMAGE_MODEL: ${{ inputs.image_model }}
+          IMAGE_EDIT_PATH: ${{ inputs.image_path }}
+          IMAGE_EDIT_INSTRUCTION: ${{ inputs.instruction }}
+        run: |
+          if [ -z "$OPENAI_API_KEY" ]; then
+            echo "::error::Repository secret OPENAI_API_KEY is not configured."
+            exit 1
+          fi
+          python scripts/image_edit.py
+
+      - name: Create pull request for review
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: ${{ inputs.base_branch }}
+          branch: image-edits/run-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "Apply AI image edit"
+          title: "AI image edit: ${{ inputs.image_path }}"
+          body: |
+            ## AI image edit
+
+            **Image:** ` ${{ inputs.image_path }} `
+
+            **Instruction:**
+            ${{ inputs.instruction }}
+
+            This pull request contains the edited image for review. Inspect the rendered image carefully before merging. The source image on the base branch remains unchanged until this pull request is merged.
+
+            Generated with `${{ inputs.image_model }}`.
+          add-paths: ${{ inputs.image_path }}
+
+      - name: Publish run summary
+        if: always()
+        env:
+          PR_URL: ${{ steps.cpr.outputs.pull-request-url }}
+          IMAGE_PATH: ${{ inputs.image_path }}
+        run: |
+          {
+            echo "## AI image edit"
+            echo ""
+            echo "- Image: `$IMAGE_PATH`"
+            if [ -n "$PR_URL" ]; then
+              echo "- Review pull request: $PR_URL"
+            else
+              echo "- No pull request was created. Check the job log for details."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
