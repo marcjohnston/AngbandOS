@@ -25,7 +25,7 @@ Governing principles:
 - Generated documentation is an editorial input, not automatically authoritative finished content.
 - Existing content and valuable information must be preserved during redesign and migration.
 
-All visual presentation must follow the grayscale-only, fantasy manuscript, Leonardo da Vinci-inspired pencil illustration requirements in the related visual design standard. No brown, sepia, beige, gold, bronze, or colored accents.
+All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with Leonardo da Vinci-inspired pencil illustrations, as specified in the related visual design standard. This color palette applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
 
 ## 2. Primary site areas and destinations
 
@@ -317,9 +317,10 @@ This document defines the content architecture, publishing workflows, and integr
 
 The related `angbandos-wiki-design-standard.md` remains authoritative for the visual identity and presentation rules, including:
 
-- Neutral grayscale only.
+- Warm parchment and sepia palette for the Wiki only.
 - Fantasy manuscript / illustrated codex atmosphere.
-- Leonardo da Vinci-inspired pencil line illustrations.
+- Leonardo da Vinci-inspired pencil line illustrations with graphite, ink, and restrained sepia tones.
+- The separate AngbandOS Game Site remains strictly grayscale.
 - Shared AngbandOS identity across Game Guide, Game Designer, and Developer.
 - Persistent contextual left navigation.
 - Spacious, readable article layouts.
