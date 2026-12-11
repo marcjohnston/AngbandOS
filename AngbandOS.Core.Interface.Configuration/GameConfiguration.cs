@@ -841,6 +841,7 @@ public class GameConfiguration
         Summary = "Configurations that control food consumption behavior.",
         EntityNounTitle = "Consume Script")]
     public virtual SustenanceScriptGameConfiguration[]? SustenanceScripts { get; set; } = null;
+
     [ConfigurationCollection(
         "ChestTraps",
         Title = "Chest Traps",
