@@ -14,7 +14,6 @@ internal class Game : ISaveGameState
     public int SkillMelee;
     public int SkillRanged;
     public int SocialClass;
-    public int SkillThrowing;
     #endregion
 
     #region Confirmed State Data
@@ -223,7 +222,6 @@ internal class Game : ISaveGameState
             (nameof(ComputedDisarmTraps), saveGameState.CreateGameStateBag(ComputedDisarmTraps)),
             (nameof(SkillMelee), saveGameState.CreateGameStateBag(SkillMelee)),
             (nameof(SkillRanged), saveGameState.CreateGameStateBag(SkillRanged)),
-            (nameof(SkillThrowing), saveGameState.CreateGameStateBag(SkillThrowing)),
             (nameof(SocialClass), saveGameState.CreateGameStateBag(SocialClass)),
             (nameof(replayPreviousKeystrokeDateTime), saveGameState.CreateGameStateBag(replayPreviousKeystrokeDateTime)),
             (nameof(MainSequenceGameStartSeed), saveGameState.CreateGameStateBag(MainSequenceGameStartSeed)),
@@ -498,7 +496,6 @@ internal class Game : ISaveGameState
             ComputedDisarmTraps = restoreGameState.GetByKey(nameof(ComputedDisarmTraps)).GetInt();
             SkillMelee = restoreGameState.GetByKey(nameof(SkillMelee)).GetInt();
             SkillRanged = restoreGameState.GetByKey(nameof(SkillRanged)).GetInt();
-            SkillThrowing = restoreGameState.GetByKey(nameof(SkillThrowing)).GetInt();
             SocialClass = restoreGameState.GetByKey(nameof(SocialClass)).GetInt();
             replayPreviousKeystrokeDateTime = restoreGameState.GetByKey(nameof(replayPreviousKeystrokeDateTime)).GetNullableDateTime();
             MainSequenceGameStartSeed = restoreGameState.GetByKey(nameof(MainSequenceGameStartSeed)).GetInt();
@@ -3490,7 +3487,6 @@ internal class Game : ISaveGameState
             ComputedDisarmTraps = Race.GetEffectiveAttributeSet().GetInt(nameof(DisarmTrapsAttribute)) + CharacterClass.GetEffectiveAttributeSet().GetInt(nameof(DisarmTrapsAttribute)); // done
             SkillMelee = Race.MeleeToHit + CharacterClass.MeleeToHit; // this appears to be tohit
             SkillRanged = Race.RangedToHit + CharacterClass.RangedToHit; // added rangedtohit
-            SkillThrowing = Race.RangedToHit + CharacterClass.RangedToHit; // added throwingtohit
         }
         Tunnel = 0;
         MeleeAttacksPerRound = 1;
@@ -3740,7 +3736,6 @@ internal class Game : ISaveGameState
         ComputedDisarmTraps += (CharacterClass.DisarmBonusPerLevel * ExperienceLevel.Value) / 10;
         SkillMelee += (CharacterClass.MeleeAttackBonusPerLevel * ExperienceLevel.Value) / 10;
         SkillRanged += (CharacterClass.RangedAttackBonusPerLevel * ExperienceLevel.Value) / 10;
-        SkillThrowing += (CharacterClass.RangedAttackBonusPerLevel * ExperienceLevel.Value) / 10;
         if (Tunnel < 1)
         {
             Tunnel = 1;
@@ -9219,7 +9214,7 @@ internal class Game : ISaveGameState
         // Work out the damage done
         int damage = DiceRoll(missile.EffectiveAttributeSet.DamageDice, missile.EffectiveAttributeSet.DiceSides) + missile.EffectiveAttributeSet.ToDamage;
         damage *= damageMultiplier;
-        int chance = SkillThrowing + (Bonuses.AttackBonus * ToHitMultipler);
+        int chance = SkillRanged + (Bonuses.AttackBonus * ToHitMultipler);
         // Throwing something always uses a full turn, even if you can make multiple missile attacks
         EnergyUse = 100;
         int y = MapY.Value;
