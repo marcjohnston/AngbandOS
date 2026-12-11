@@ -74,6 +74,7 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Markdowns", "Markdowns", "{B2854B77-A599-41B4-B671-1AA54A215562}"
 	ProjectSection(SolutionItems) = preProject
 		Markdowns\angbandos-github-and-source-control-strategy.md = Markdowns\angbandos-github-and-source-control-strategy.md
+		Markdowns\angbandos-wiki-content-and-publishing-architecture.md = Markdowns\angbandos-wiki-content-and-publishing-architecture.md
 		Markdowns\angbandos-wiki-design-standard.md = Markdowns\angbandos-wiki-design-standard.md
 	EndProjectSection
 EndProject
