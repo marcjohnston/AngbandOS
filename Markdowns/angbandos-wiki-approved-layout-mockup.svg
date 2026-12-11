@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+<title id="title">AngbandOS Wiki approved parchment fantasy layout</title>
+<desc id="desc">A warm parchment and sepia fantasy documentation website mockup with an illustrated castle masthead, navigation, left documentation tree, central welcome article and feature cards, and a right quick-links panel.</desc>
+<defs>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f7e8c9"/><stop offset="1" stop-color="#e8d0a5"/></linearGradient>
+  <linearGradient id="dark" x2="0" y2="1"><stop stop-color="#70502e"/><stop offset="1" stop-color="#3c2919"/></linearGradient>
+  <pattern id="grain" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M2 8l7-2m9 18l8-3M5 30l4-1" stroke="#8b6b45" stroke-width="1" opacity=".16"/><circle cx="25" cy="7" r="1" fill="#765637" opacity=".15"/></pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#3b2817" flood-opacity=".28"/></filter>
+</defs>
+<rect width="1600" height="1040" fill="#2c2118"/>
+<rect x="18" y="18" width="1564" height="1004" rx="8" fill="url(#paper)" stroke="#5b4027" stroke-width="5"/>
+<rect x="28" y="28" width="1544" height="984" fill="url(#grain)" stroke="#a17a4d" stroke-width="1.5"/>
+<!-- Masthead -->
+<rect x="42" y="42" width="1516" height="188" rx="5" fill="#e4c99c" stroke="#70502e" stroke-width="3"/>
+<path d="M55 205 Q220 130 360 176 T680 160 T1010 170 T1545 150" fill="none" stroke="#8a6842" stroke-width="2"/>
+<g fill="none" stroke="#57432e" stroke-width="2.2" opacity=".85">
+  <path d="M60 187l45-50 34 30 35-65 38 53 42-27 46 53M1040 190l40-55 32 20 36-75 34 70 42-30 44 67 56-53 48 57 48-34 57 40"/>
+  <path d="M760 175l30-42 20 15 26-63 22 65 26-28 30 53M810 88v-33h12v33m-20 0h29M845 111V65h10v46m-17 0h25"/>
+  <path d="M90 115q18-34 35 0m-20 0v-27m-18 28h38M1360 111q18-34 35 0m-20 0V84m-18 28h38"/>
+  <path d="M250 183q50-30 95 0M1170 180q60-34 110 0"/>
+</g>
+<text x="800" y="111" text-anchor="middle" font-family="Georgia,serif" font-size="64" letter-spacing="5" fill="#291b10">ANGBANDOS</text>
+<text x="800" y="151" text-anchor="middle" font-family="Georgia,serif" font-size="23" letter-spacing="4" fill="#503923">THE GAME COMPENDIUM</text>
+<text x="800" y="194" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#634b32">An illustrated guide to the world, its design, and its making</text>
+<!-- Primary nav -->
+<rect x="42" y="242" width="1516" height="54" fill="url(#dark)" stroke="#3b2817" stroke-width="2"/>
+<g font-family="Georgia,serif" font-size="19" fill="#f5e6c8" text-anchor="middle">
+  <text x="130" y="276">Home</text><text x="310" y="276">Game Guide</text><text x="510" y="276">Game Designer</text><text x="710" y="276">Developer</text><text x="900" y="276">Downloads</text><text x="1065" y="276">Forums</text>
+</g>
+<path d="M220 254v30M410 254v30M610 254v30M805 254v30M985 254v30M1145 254v30" stroke="#c4a77b" opacity=".65"/>
+<rect x="1190" y="251" width="345" height="36" rx="4" fill="#f5e8cf" stroke="#9a7952"/>
+<text x="1210" y="275" font-family="Georgia,serif" font-size="15" fill="#7b684f">Search the Wiki…</text>
+<circle cx="1508" cy="269" r="10" fill="none" stroke="#493522" stroke-width="2"/><path d="M1515 276l9 8" stroke="#493522" stroke-width="2"/>
+<!-- left sidebar -->
+<rect x="42" y="310" width="300" height="650" rx="5" fill="#ead7b5" stroke="#8b6842" stroke-width="2" filter="url(#shadow)"/>
+<text x="68" y="352" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#382617">Navigation</text>
+<path d="M65 365h250" stroke="#8b6842" stroke-width="1.5"/>
+<g font-family="Georgia,serif" font-size="18" fill="#493521">
+  <text x="72" y="405" font-weight="bold">▸ Home</text>
+  <text x="72" y="450" font-weight="bold">▾ Game Guide</text>
+  <text x="104" y="486">› Gameplay Basics</text><text x="104" y="520">› Items &amp; Equipment</text><text x="104" y="554">› Monsters &amp; Creatures</text><text x="104" y="588">› Spells &amp; Magic</text>
+  <text x="72" y="636" font-weight="bold">▸ Game Designer</text><text x="104" y="672">› Configuration</text><text x="104" y="706">› Data Objects</text><text x="104" y="740">› Examples</text>
+  <text x="72" y="788" font-weight="bold">▸ Developer</text><text x="104" y="824">› Architecture</text><text x="104" y="858">› API Reference</text><text x="104" y="892">› Design Notes</text>
+  <text x="72" y="930" font-weight="bold">▸ Downloads</text>
+</g>
+<!-- main article -->
+<rect x="362" y="310" width="850" height="650" rx="5" fill="#f5e8cf" stroke="#9a7952" stroke-width="2" filter="url(#shadow)"/>
+<text x="398" y="371" font-family="Georgia,serif" font-size="43" font-weight="bold" fill="#2f2115">Welcome to AngbandOS</text>
+<path d="M400 389h775" stroke="#a17a4d" stroke-width="1.5"/>
+<text x="400" y="431" font-family="Georgia,serif" font-size="19" fill="#493521">A modern, extensible roguelike inspired by the classic Angband game.</text>
+<text x="400" y="463" font-family="Georgia,serif" font-size="19" fill="#493521">Explore a vast world, discover ancient treasures, and test your skills</text>
+<text x="400" y="495" font-family="Georgia,serif" font-size="19" fill="#493521">against formidable foes. Find resources for players, designers, and developers.</text>
+<!-- small engraved landscape -->
+<g transform="translate(850 515)" fill="none" stroke="#715638" stroke-width="2" opacity=".8">
+  <path d="M0 90l60-65 45 39 62-86 55 90 49-40 80 62H0z"/>
+  <path d="M185 23v-55h22v55m-34 0h46M193-32v-28h7v28m-19 0h31M210 23v-37h15v37m-23 0h31"/>
+  <path d="M0 91q65-25 120 0t125 0 126 0M45 73l20-20 18 20m170 0l22-24 22 24"/>
+  <path d="M70 90q35-42 65-2m120 0q25-38 48-3"/>
+</g>
+<text x="400" y="578" font-family="Georgia,serif" font-size="27" font-style="italic" fill="#64482b">Enter the world of AngbandOS…</text>
+<path d="M400 596h775" stroke="#a17a4d" stroke-width="1.5"/>
+<!-- four feature cards -->
+<g filter="url(#shadow)">
+  <rect x="395" y="620" width="185" height="270" rx="4" fill="#ead7b5" stroke="#98744a" stroke-width="2"/>
+  <rect x="595" y="620" width="185" height="270" rx="4" fill="#ead7b5" stroke="#98744a" stroke-width="2"/>
+  <rect x="795" y="620" width="185" height="270" rx="4" fill="#ead7b5" stroke="#98744a" stroke-width="2"/>
+  <rect x="995" y="620" width="185" height="270" rx="4" fill="#ead7b5" stroke="#98744a" stroke-width="2"/>
+</g>
+<g font-family="Georgia,serif" text-anchor="middle" fill="#382617">
+  <text x="487" y="660" font-size="22" font-weight="bold">Game Guide</text>
+  <text x="687" y="660" font-size="22" font-weight="bold">Game Designer</text>
+  <text x="887" y="660" font-size="22" font-weight="bold">Developer</text>
+  <text x="1087" y="660" font-size="22" font-weight="bold">Downloads</text>
+  <g fill="none" stroke="#715638" stroke-width="2">
+    <path d="M447 755l40-68 40 68m-70-18h60m-49-14h38m-26-14h14"/>
+    <path d="M632 700q55-25 110 0v70q-55-25-110 0zM687 700v70m-39-51h28m-28 16h28m23-16h28m-28 16h28"/>
+    <circle cx="887" cy="733" r="44"/><circle cx="887" cy="733" r="16"/><path d="M887 680v18m0 70v18m-53-53h18m70 0h18m-90-37l13 13m48 48l13 13m0-74l-13 13m-48 48l-13 13"/>
+    <path d="M1045 719h84l27 22v45h-111zM1045 719l26-20h84l-26 20m-84 0l27 22h111m-69-42v42"/>
+  </g>
+  <text x="487" y="817" font-size="16">Learn the game mechanics,</text><text x="487" y="840" font-size="16">items, monsters, and more.</text>
+  <text x="687" y="817" font-size="16">Configure your world with</text><text x="687" y="840" font-size="16">powerful tools.</text>
+  <text x="887" y="817" font-size="16">Learn about code, architecture,</text><text x="887" y="840" font-size="16">and APIs.</text>
+  <text x="1087" y="817" font-size="16">Get the latest releases</text><text x="1087" y="840" font-size="16">and resources.</text>
+</g>
+<!-- right panel -->
+<rect x="1232" y="310" width="326" height="390" rx="5" fill="#ead7b5" stroke="#8b6842" stroke-width="2" filter="url(#shadow)"/>
+<text x="1260" y="352" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#382617">Quick Links</text>
+<path d="M1258 365h274" stroke="#8b6842" stroke-width="1.5"/>
+<g font-family="Georgia,serif" font-size="19" fill="#493521">
+  <text x="1260" y="410">▶  Play Now</text><text x="1260" y="455">⬇  Downloads</text><text x="1260" y="500">✥  Forums</text><text x="1260" y="545">▤  Search the Wiki</text>
+</g>
+<rect x="1232" y="720" width="326" height="240" rx="5" fill="#ead7b5" stroke="#8b6842" stroke-width="2" filter="url(#shadow)"/>
+<text x="1260" y="762" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#382617">Latest Updates</text>
+<path d="M1258 775h274" stroke="#8b6842" stroke-width="1.5"/>
+<g font-family="Georgia,serif" font-size="17" fill="#493521">
+  <text x="1260" y="818">› New Developer Documentation</text><text x="1280" y="844" font-size="14">(recent update)</text>
+  <text x="1260" y="884">› Updated Game Designer Guide</text>
+  <text x="1260" y="920">› Expanded Spell Reference</text>
+</g>
+<!-- footer -->
+<path d="M42 978h1516" stroke="#8b6842" stroke-width="2"/>
+<text x="800" y="1003" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#60472d">AngbandOS — The Game Compendium  •  Explore  •  Learn  •  Create</text>
+</svg>
