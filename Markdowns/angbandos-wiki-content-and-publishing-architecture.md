@@ -245,7 +245,7 @@ The implementation should evaluate indexing titles, article content, headings, a
 
 The three documentation areas must be part of one coherent WordPress-managed publication.
 
-- Use shared global branding, header, footer, typography, grayscale palette, and article components.
+- Use shared global branding, header, footer, typography, warm parchment/sepia Wiki palette, and article components.
 - Use consistent article templates while allowing each area to have its own navigation hierarchy and content organization.
 - Make it practical for ChatGPT to maintain articles and pages directly in WordPress.
 - Avoid separate themes or disconnected visual systems for Developer and Game Designer.
@@ -293,7 +293,8 @@ The Wiki redesign and content architecture are not complete until the following 
 - [ ] Downloads continues to resolve at https://angbandos.skarstech.com/wiki/downloads/.
 - [ ] Play Now continues to point to and open the existing AngbandOS game site.
 - [ ] Forums have been rebuilt and are accessible from site navigation.
-- [ ] All areas use the approved grayscale fantasy visual identity.
+- [ ] All Wiki areas use the approved warm parchment and sepia fantasy visual identity.
+- [ ] The separate AngbandOS Game Site remains strictly grayscale and is not restyled by the Wiki changes.
 - [ ] Existing valuable content is preserved or deliberately migrated.
 - [ ] Desktop, tablet, and mobile experiences are tested.
 
