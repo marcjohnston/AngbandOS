@@ -1,0 +1,328 @@
+# AngbandOS Wiki — Content Architecture and Publishing Requirements
+
+**Status:** Approved requirements and implementation direction  
+**Repository:** [marcjohnston/AngbandOS](https://github.com/marcjohnston/AngbandOS)  
+**Wiki:** https://angbandos.skarstech.com/wiki/  
+**Branch:** `dev`  
+**Related standard:** [angbandos-wiki-design-standard.md](angbandos-wiki-design-standard.md)
+
+This document extends the AngbandOS Wiki visual design standard with the approved content architecture, publishing workflows, documentation integration, and navigation requirements. It is a separate implementation specification; it does not replace the visual design standard.
+
+## 1. Purpose and governing principles
+
+The AngbandOS Wiki is a unified, WordPress-managed documentation and publishing platform. It must support player documentation, game configuration/design documentation, and software development documentation while maintaining one consistent AngbandOS visual identity.
+
+The Wiki is not merely a place to display generated API reference pages. It is an actively maintained publication. ChatGPT is expected to help create, edit, organize, and maintain official content in WordPress using the same editorial standards and page components as the rest of the site.
+
+Governing principles:
+
+- One WordPress site and one consistent visual identity.
+- Three substantial documentation areas: **Game Guide**, **Game Designer**, and **Developer**.
+- A dedicated **Downloads** destination with its existing URL preserved exactly.
+- A rebuilt **Forums** destination.
+- Site-wide search that can find content across the documentation areas.
+- Stable, explicit links from AngbandOS configuration metadata to the relevant Game Designer Wiki articles.
+- Generated documentation is an editorial input, not automatically authoritative finished content.
+- Existing content and valuable information must be preserved during redesign and migration.
+
+All visual presentation must follow the grayscale-only, fantasy manuscript, Leonardo da Vinci-inspired pencil illustration requirements in the related visual design standard. No brown, sepia, beige, gold, bronze, or colored accents.
+
+## 2. Primary site areas and destinations
+
+The site should present these destinations as prominent, first-class navigation items.
+
+### 2.1 Game Guide
+
+Audience: players.
+
+Purpose: explain how to play AngbandOS and understand its game world and mechanics.
+
+Expected subject areas include:
+
+- Getting started and gameplay fundamentals.
+- Character creation and development.
+- Skills, attributes, and progression.
+- Items, equipment, and inventory.
+- Monsters, spells, combat, and other game systems.
+- Game-world concepts and practical player guidance.
+
+The Game Guide should be maintained as editorial documentation, not as a raw dump of technical configuration.
+
+### 2.2 Game Designer
+
+Audience: people designing, configuring, extending, and balancing AngbandOS game content.
+
+**The Game Designer area must be a prominent part of the Wiki and a first-class publishing destination.** It must not be treated as a minor subsection of the Developer area.
+
+ChatGPT is expected to create, publish, revise, and maintain official Game Designer articles in WordPress. Content should be written for the intended designer audience and consistently formatted using the site's approved article templates.
+
+Expected subject areas include:
+
+- Game configuration concepts and organization.
+- Configuration objects and their purposes.
+- Configuration properties, data types, defaults, and semantics.
+- Configuration collections, categories, tuples, and foreign-key relationships.
+- Dependencies and relationships between configuration objects.
+- Practical configuration examples and usage guidance.
+- Design implications, constraints, and cross-references.
+- Links between related configuration articles.
+
+Articles should explain what a configuration object or property means, how it is used, and how it relates to other parts of the game. They should not simply reproduce C# declarations or attribute text.
+
+#### Official content ownership and maintenance
+
+- WordPress is the publication destination for official Game Designer articles.
+- ChatGPT may draft and maintain article content directly in WordPress using the site's consistent templates and editorial conventions.
+- New and revised articles should preserve technical accuracy and align with the current AngbandOS source and configuration metadata.
+- Content should be reviewed against the actual source definitions when necessary; do not invent property behavior or configuration semantics.
+- Article organization and terminology should remain consistent across the Game Designer area.
+- Changes to an article should preserve its stable permalink unless a deliberate migration is required.
+
+### 2.3 Developer
+
+Audience: software developers working on AngbandOS.
+
+**The Developer area must be a complete, WordPress-oriented documentation area, not merely a location for GhostDoc output.** It must be designed and maintained as part of the same Wiki publication as Game Guide and Game Designer.
+
+ChatGPT must be able to create, read, edit, reorganize, format, and maintain Developer pages in WordPress using the same shared visual system, navigation conventions, article templates, and editorial quality as the other areas.
+
+Expected subject areas include:
+
+- Developer overview and project orientation.
+- Getting started and development environment setup.
+- Architecture and major design concepts.
+- Source-code organization and important subsystems.
+- Development workflow, conventions, and standards.
+- API reference and GhostDoc-derived documentation.
+- Developer design notes.
+- Technical explanations, implementation guidance, and cross-references.
+
+#### Developer design notes
+
+Developer design notes are part of the Developer area. They should be integrated into its navigation and article structure rather than maintained as a disconnected site or unrelated document collection.
+
+Design notes may explain architectural decisions, implementation approaches, tradeoffs, constraints, and future technical direction. They should be presented as maintained documentation and linked to relevant architecture or API pages.
+
+#### WordPress as the maintained publication
+
+- Developer pages should be WordPress-managed content.
+- Use reusable page/article templates and consistent WordPress content structures.
+- ChatGPT must be able to maintain the pages without introducing a separate visual system.
+- The Developer area must support both manually authored editorial content and generated technical reference material.
+- Organize navigation so readers can distinguish conceptual developer guidance, design notes, and API reference material.
+
+### 2.4 Downloads
+
+Downloads is a required top-level destination.
+
+**The existing URL must remain exactly:**
+
+https://angbandos.skarstech.com/wiki/downloads/
+
+Do not change the slug, move the page to a different path, or replace it with a redirect to a different URL. The existing destination must continue resolving after the redesign.
+
+The Downloads area may be redesigned and its content reorganized. It should support game releases, downloadable files, supporting resources, and version information as appropriate.
+
+### 2.5 Forums
+
+The existing forums may be rebuilt. They should be integrated visually and navigationally with the Wiki while retaining a clear distinction between discussion/community content and official documentation.
+
+The implementation may replace the existing forum presentation and organization. Preserve useful existing discussions or user information when feasible and appropriate; do not assume that rebuilding the interface requires discarding all forum data.
+
+### 2.6 Play Now
+
+The prominent **Play Now** action must remain available and functional.
+
+- Inspect the existing Play Now destination before changing the site.
+- Preserve its actual AngbandOS game-site destination.
+- Do not guess or substitute a URL.
+- Test the link from the redesigned header or landing page and verify that it reaches the game site.
+
+## 3. GhostDoc publishing and editorial workflow
+
+GhostDoc is intended to provide generated technical documentation for the Developer area. Its output should be publishable into WordPress as a **draft**, not automatically treated as finished official Wiki content.
+
+The desired workflow is:
+
+1. GhostDoc generates documentation from the source code.
+2. A publishing or import integration sends the generated content to the WordPress Developer area as draft content.
+3. The draft remains unpublished and available for editorial review.
+4. ChatGPT reads the generated WordPress draft and its technical content.
+5. ChatGPT converts or reformats the material into the official AngbandOS Wiki presentation and editorial structure.
+6. ChatGPT checks terminology, headings, navigation, links, and consistency with related Developer documentation.
+7. The resulting content is reviewed and published as appropriate.
+
+### Integration requirements
+
+- Investigate a direct GhostDoc-to-WordPress publishing integration.
+- Prefer a workflow that creates or updates WordPress drafts.
+- Do not publish raw generated output automatically.
+- Preserve the technical meaning of generated API documentation during editorial conversion.
+- Keep generated source material distinguishable from the final, editorially maintained article until the conversion is complete.
+- Avoid creating duplicate articles on repeated publishing runs; investigate a stable source identifier or mapping between generated API entities and WordPress drafts.
+- Where feasible, update the matching draft when GhostDoc republishes the same API entity rather than creating another copy.
+- Provide a clear review path for content that has already been converted into an official article.
+
+The specific transport mechanism—such as a WordPress REST API integration, a GhostDoc publishing extension, or an intermediate publishing process—remains an implementation decision to be investigated. Do not assume that a particular GhostDoc version or plugin supports a capability until verified.
+
+## 4. Game Designer permalink and source-metadata integration
+
+A critical requirement is that AngbandOS configuration metadata must be able to direct users to the corresponding official Game Designer Wiki article.
+
+A person using the Game Designer or a tool that displays AngbandOS configuration metadata should be able to click a documentation link and open the applicable Game Designer article.
+
+### Required behavior
+
+- Each documented configuration object or other applicable metadata target must be able to identify its corresponding Game Designer article.
+- The metadata-to-documentation relationship must resolve to a stable, canonical WordPress permalink.
+- The link must open the specific relevant article, not merely the Game Designer landing page or a generic search page.
+- Links should remain valid when article text, titles, or surrounding navigation are revised.
+- The destination article should be maintained as official Game Designer content.
+- Where a configuration object has no dedicated article, the metadata should not point to an unrelated or guessed page.
+
+### Recommended design direction
+
+Use an explicit documentation reference in the AngbandOS metadata model rather than relying exclusively on a URL inferred from a C# class name or article title.
+
+The implementation should evaluate a metadata property or attribute capable of carrying a stable documentation URL or documentation key. The final name and exact shape of that C# metadata contract must be decided after examining the existing metadata model and its serialization/consumption paths.
+
+Two viable patterns should be evaluated:
+
+1. **Explicit canonical URL:** metadata contains the full canonical Game Designer article URL.
+2. **Stable documentation key:** metadata contains a stable article identifier or key, and the consuming application resolves that key to the canonical WordPress URL through a maintained mapping or published index.
+
+Whichever pattern is selected must be deterministic, testable, and straightforward for the application consuming the metadata. Avoid fragile URL construction based only on display titles or class names.
+
+### Permalink management rules
+
+- Assign a stable WordPress slug/permalink to each official Game Designer article.
+- Treat the permalink or documentation key as an integration contract with AngbandOS metadata.
+- Do not casually change slugs after metadata begins referencing them.
+- If a URL must change, provide a permanent redirect and update the corresponding metadata reference or mapping.
+- Keep the canonical URL discoverable during development and publication.
+- Validate that every metadata documentation link resolves to the intended article.
+- Where possible, add automated validation for missing, malformed, or unresolved documentation references.
+
+### Publication coordination
+
+The Game Designer article should be created and assigned its stable permalink before, or as part of, adding that permalink to the corresponding AngbandOS metadata. The two sides must be coordinated so a metadata link is not shipped pointing to a nonexistent or unpublished article.
+
+The metadata contract and WordPress content model should be designed together. Do not implement a new metadata property name or serialization behavior until the current AngbandOS metadata architecture has been inspected.
+
+## 5. Integrated site search
+
+Search is a first-class Wiki feature, not merely a small default WordPress search widget.
+
+### Search placement and experience
+
+- Provide a prominent search entry point in the global header.
+- Provide a dedicated search results page.
+- Make search available from all Wiki areas.
+- Present results in a readable, consistent style.
+- Where useful, show which area contains each result.
+- Support filtering or grouping results by Game Guide, Game Designer, Developer, and Downloads.
+
+### Search coverage
+
+Search should cover published, visitor-accessible content across:
+
+- Game Guide.
+- Game Designer.
+- Developer, including official API reference pages and Developer design notes.
+- Downloads.
+
+Drafts and unpublished GhostDoc imports must not appear in public search results.
+
+### Technical search needs
+
+Search should be useful for both ordinary readers and technical users. It should support exact searches for identifiers and technical terms, including C# class names, configuration object names, property names, and other code identifiers.
+
+For example, searching for `ProjectileScriptGameConfiguration` should find the relevant published article even if the user does not know which documentation area contains it.
+
+The implementation should evaluate indexing titles, article content, headings, and other useful metadata. Search results should link directly to the canonical article permalink.
+
+## 6. Unified WordPress content and design architecture
+
+The three documentation areas must be part of one coherent WordPress-managed publication.
+
+- Use shared global branding, header, footer, typography, grayscale palette, and article components.
+- Use consistent article templates while allowing each area to have its own navigation hierarchy and content organization.
+- Make it practical for ChatGPT to maintain articles and pages directly in WordPress.
+- Avoid separate themes or disconnected visual systems for Developer and Game Designer.
+- Support long technical articles, code blocks, tables, diagrams, and cross-references.
+- Keep the site responsive and accessible.
+- Maintain a clear distinction between public published content and editorial drafts.
+
+The implementation may change the existing theme, menus, page templates, plugins, and site organization as needed. The Downloads permalink and Play Now destination are explicit functional constraints and must be preserved.
+
+## 7. Implementation and migration requirements
+
+Before redesigning or migrating content:
+
+1. Inspect the current WordPress installation, theme, plugins, content, navigation, forum implementation, and Play Now destination.
+2. Back up the WordPress database and relevant files.
+3. Inventory existing pages, posts, media, URLs, and useful forum data.
+4. Identify content that belongs in each of the three documentation areas.
+5. Establish the new shared templates and navigation.
+6. Preserve the exact Downloads URL.
+7. Preserve and verify the Play Now destination.
+8. Implement and validate search.
+9. Establish the Developer draft/import workflow.
+10. Establish the Game Designer permalink/metadata contract.
+11. Migrate or reformat existing content without silently discarding valuable information.
+12. Test navigation, search, links, publishing, drafts, permalinks, and responsive layouts.
+
+Do not claim that GhostDoc publishing, metadata linking, search indexing, or other integrations work until they have been implemented and tested.
+
+## 8. Acceptance criteria
+
+The Wiki redesign and content architecture are not complete until the following requirements are satisfied:
+
+- [ ] Game Guide is a prominent, maintained player documentation area.
+- [ ] Game Designer is a prominent, maintained publishing area for official configuration/design documentation.
+- [ ] Developer is a complete WordPress-oriented documentation area, not just a GhostDoc output repository.
+- [ ] Developer design notes are integrated into Developer navigation and content.
+- [ ] GhostDoc output can be brought into WordPress as drafts, subject to verification of the selected integration.
+- [ ] ChatGPT can read and convert GhostDoc drafts into consistent official Developer content.
+- [ ] Official Developer content uses the same site-wide design and editorial standards as the other areas.
+- [ ] Game Designer articles have stable canonical permalinks.
+- [ ] AngbandOS metadata can reference the applicable Game Designer article through an explicit, maintainable contract.
+- [ ] A user can click a metadata documentation link and reach the correct published Game Designer article.
+- [ ] Search is prominent, available throughout the site, and searches all four documentation destinations.
+- [ ] Draft and unpublished content is excluded from public search.
+- [ ] Downloads continues to resolve at https://angbandos.skarstech.com/wiki/downloads/.
+- [ ] Play Now continues to point to and open the existing AngbandOS game site.
+- [ ] Forums have been rebuilt and are accessible from site navigation.
+- [ ] All areas use the approved grayscale fantasy visual identity.
+- [ ] Existing valuable content is preserved or deliberately migrated.
+- [ ] Desktop, tablet, and mobile experiences are tested.
+
+## 9. Decisions still requiring technical investigation
+
+The requirements above are approved; the following implementation details are intentionally not assumed:
+
+- Which GhostDoc version and publishing capabilities are available.
+- Whether GhostDoc can publish directly to WordPress or requires an intermediate integration.
+- The exact WordPress content type and draft-update strategy for imported API documentation.
+- The exact C# metadata property/attribute or stable-key contract for Game Designer article links.
+- Whether the metadata consumer receives a full URL or resolves a stable documentation key.
+- Which WordPress search implementation best supports exact technical identifier searches and area filtering.
+- Which forum platform/plugin will be used for the rebuilt forums.
+
+Investigate these against the actual AngbandOS source, current WordPress installation, and available tool versions before choosing an implementation.
+
+## 10. Relationship to the visual design standard
+
+This document defines the content architecture, publishing workflows, and integration requirements.
+
+The related `angbandos-wiki-design-standard.md` remains authoritative for the visual identity and presentation rules, including:
+
+- Neutral grayscale only.
+- Fantasy manuscript / illustrated codex atmosphere.
+- Leonardo da Vinci-inspired pencil line illustrations.
+- Shared AngbandOS identity across Game Guide, Game Designer, and Developer.
+- Persistent contextual left navigation.
+- Spacious, readable article layouts.
+- Responsive and accessible presentation.
+
+Both documents should be followed together when designing, implementing, and maintaining the AngbandOS Wiki.
