@@ -50,7 +50,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
 
       - name: Install image editing dependencies
         run: python -m pip install --upgrade "openai>=2.0,<3" "Pillow>=10,<13"
