@@ -76,6 +76,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Markdowns", "Markdowns", "{
 		Markdowns\angbandos-github-and-source-control-strategy.md = Markdowns\angbandos-github-and-source-control-strategy.md
 		Markdowns\angbandos-wiki-content-and-publishing-architecture.md = Markdowns\angbandos-wiki-content-and-publishing-architecture.md
 		Markdowns\angbandos-wiki-design-standard.md = Markdowns\angbandos-wiki-design-standard.md
+		Markdowns\Wiki Mock.png = Markdowns\Wiki Mock.png
 	EndProjectSection
 EndProject
 Global
