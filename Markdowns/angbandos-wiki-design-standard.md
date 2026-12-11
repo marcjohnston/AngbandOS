@@ -163,9 +163,9 @@ These are governing requirements for future Wiki design and content work:
 
 ## 11. Approved visual direction
 
-The approved visual direction is the warm parchment and sepia homepage mockup stored at [angbandos-wiki-approved-layout-mockup.svg](angbandos-wiki-approved-layout-mockup.svg). Use that mockup as the visual reference for the palette, masthead, ornamentation, page framing, navigation, and homepage composition.
+The approved visual direction is the original homepage mockup image, [Wiki Mock.png](Wiki%20Mock.png), stored alongside this document. Use this image as the authoritative visual reference for the palette, masthead, ornamentation, page framing, navigation, and homepage composition.
 
-![Approved AngbandOS Wiki parchment and sepia layout mockup](angbandos-wiki-approved-layout-mockup.svg)
+![Approved AngbandOS Wiki layout mockup](Wiki%20Mock.png)
 
 The approved visual direction is the concept showing:
 
