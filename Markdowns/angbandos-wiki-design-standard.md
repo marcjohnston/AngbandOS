@@ -80,7 +80,7 @@ Visual elements may include:
 - Serif display typography for major headings.
 - Highly readable body typography for articles.
 - Monospace typography for code, identifiers, and technical examples.
-- Subtle grayscale engraving or line-art details.
+- Subtle graphite and sepia engraving or line-art details.
 - Clearly separated navigation, article content, and supporting information.
 
 The design should feel crafted and atmospheric, not cluttered or difficult to use. Decorative elements must never interfere with reading, navigation, accessibility, or mobile layouts.
@@ -164,6 +164,8 @@ These are governing requirements for future Wiki design and content work:
 ## 11. Approved visual direction
 
 The approved visual direction is the warm parchment and sepia homepage mockup stored at [angbandos-wiki-approved-layout-mockup.svg](angbandos-wiki-approved-layout-mockup.svg). Use that mockup as the visual reference for the palette, masthead, ornamentation, page framing, navigation, and homepage composition.
+
+![Approved AngbandOS Wiki parchment and sepia layout mockup](angbandos-wiki-approved-layout-mockup.svg)
 
 The approved visual direction is the concept showing:
 
