@@ -71,6 +71,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AngbandOS.Core.Interface.Co
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AngbandOS.Core.Interface.Metadata.Scaffolding.UnitTests", "AngbandOS.Core.Interface.Metadata.Scaffolding.UnitTests\AngbandOS.Core.Interface.Metadata.Scaffolding.UnitTests.csproj", "{92E219AD-EE51-4F14-A9A9-E69474ABC8B4}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{B2854B77-A599-41B4-B671-1AA54A215562}"
+	ProjectSection(SolutionItems) = preProject
+		Markdowns\angbandos-wiki-design-standard.md = Markdowns\angbandos-wiki-design-standard.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug (Separate Folders)|Any CPU = Debug (Separate Folders)|Any CPU

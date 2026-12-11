@@ -1,0 +1,170 @@
+# AngbandOS Wiki — Visual Design Standard
+
+**Status:** Approved design direction  
+**Scope:** AngbandOS Wiki homepage, Game Guide, Game Designer, Developer, article pages, navigation, diagrams, and supporting illustrations.
+
+## 1. Core identity
+
+AngbandOS visual identity and branding: **monochrome black and white**.
+
+The Wiki should feel like an illustrated medieval fantasy codex or an ancient reference compendium, while retaining the AngbandOS black-and-white identity. The fantasy atmosphere comes from the layout, typography, ornamentation, composition, and illustrations—not from color.
+
+All three documentation areas share this identity:
+
+- **Game Guide** — documentation for players.
+- **Game Designer** — documentation for people configuring and designing game content.
+- **Developer** — documentation for people working with the source code, architecture, and development tools.
+
+The areas may have different navigation trees and subject-specific illustrations, but they must look like parts of one publication and one brand.
+
+## 2. Color palette — grayscale only
+
+Use neutral grayscale throughout the site.
+
+| Use | Color |
+|---|---|
+| Black | `#000000` |
+| Charcoal | `#222222` |
+| Dark gray | `#555555` |
+| Mid gray | `#888888` |
+| Light gray | `#CCCCCC` |
+| White | `#FFFFFF` |
+
+### Strict color rules
+
+- Do not use brown, tan, beige, cream, gold, bronze, sepia, or other warm color casts.
+- Do not tint images or backgrounds with parchment colors.
+- Convert illustrations and photographs to neutral grayscale; preserve their tonal detail.
+- Use white or neutral gray surfaces, black text, and grayscale borders and shading.
+- Avoid introducing colored accents for individual documentation areas.
+
+A paper-like texture is acceptable only if it remains genuinely neutral grayscale and does not reduce text legibility.
+
+## 3. Illustration style
+
+All custom imagery should use a **Leonardo da Vinci-inspired pencil line-drawing style**.
+
+Desired characteristics:
+
+- Fine graphite-like pencil lines.
+- Detailed linework and crosshatching.
+- Monochrome shading and tonal depth.
+- Hand-drawn architectural, mechanical, anatomical, creature, and landscape studies.
+- The character of a Renaissance technical notebook or illustrated fantasy field journal.
+
+Subject matter should support the page:
+
+- **Wiki homepage:** castles, mountain strongholds, landscapes, dragons, and an illustrated codex.
+- **Game Guide:** adventurers, creatures, equipment, environments, and other game-world subjects.
+- **Game Designer:** maps, scrolls, diagrams, instruments, objects, and studies of game elements.
+- **Developer:** gears, mechanisms, architectural studies, technical diagrams, and engineering sketches.
+
+### Image restrictions
+
+- Images must be grayscale, not merely low-saturation color.
+- No colorful fantasy concept art, glossy 3D renders, stock-photo aesthetic, or unrelated decorative imagery.
+- Avoid images that compete with the documentation text.
+- Use illustrations purposefully; not every article needs a large image.
+- Technical diagrams and code-related visuals should prioritize clarity over decoration.
+
+## 4. Layout and atmosphere
+
+Use a fantasy manuscript / medieval codex layout, adapted for a modern, readable documentation website.
+
+Visual elements may include:
+
+- An illustrated masthead with the AngbandOS identity.
+- Fine ornamental rules and restrained engraved corner details.
+- Serif display typography for major headings.
+- Highly readable body typography for articles.
+- Monospace typography for code, identifiers, and technical examples.
+- Subtle grayscale engraving or line-art details.
+- Clearly separated navigation, article content, and supporting information.
+
+The design should feel crafted and atmospheric, not cluttered or difficult to use. Decorative elements must never interfere with reading, navigation, accessibility, or mobile layouts.
+
+## 5. Global site navigation
+
+Use a consistent site header across all Wiki areas.
+
+The header should provide:
+
+- AngbandOS / Wiki identity.
+- Primary area navigation: **Game Guide**, **Game Designer**, and **Developer**.
+- A prominent, consistent search entry point.
+
+Users should be able to move between the three areas without feeling that they have entered a different website.
+
+## 6. Sidebar article navigation
+
+Use persistent, contextual **left-side article navigation** on documentation landing pages and article pages.
+
+Sidebar behavior and presentation:
+
+- Show the current documentation area clearly.
+- Organize articles hierarchically into understandable groups.
+- Indicate the current page and its parent section.
+- Support nested entries where the documentation hierarchy requires them.
+- Remain usable on smaller screens, where it may collapse into an accessible navigation control.
+
+The sidebar should resemble the table of contents of an illustrated reference work, while remaining compact and practical.
+
+## 7. Homepage
+
+The Wiki homepage should introduce AngbandOS documentation and provide three clear entry points:
+
+1. **Game Guide** — Learn to play.
+2. **Game Designer** — Shape and configure the game.
+3. **Developer** — Understand and build the software.
+
+Use a strong monochrome fantasy illustration, such as a castle or mountain stronghold, as the main visual. Each area should have a distinct supporting pencil illustration, all in the same drawing style.
+
+The homepage should make it immediately obvious where each type of reader should begin.
+
+## 8. Documentation article template
+
+Article pages should share a consistent template:
+
+1. Global AngbandOS Wiki header and area navigation.
+2. Contextual left sidebar.
+3. Breadcrumb navigation.
+4. Clear article title and concise introduction.
+5. Main article content with a readable heading hierarchy.
+6. Optional table of contents for long articles.
+7. Code blocks, tables, diagrams, and illustrations where they improve understanding.
+8. Related articles and useful cross-references.
+9. Previous / next navigation where appropriate.
+
+Keep the article surface clean and spacious. The fantasy styling should frame the content rather than compete with it. Technical reference pages should favor precision, scanability, and useful examples.
+
+## 9. Responsive and accessibility requirements
+
+- The design must work on desktop, tablet, and mobile.
+- Sidebar navigation must adapt to narrow screens without hiding the article.
+- Maintain strong text/background contrast.
+- Do not communicate meaning through grayscale shade alone; use labels, structure, and icons as appropriate.
+- Ensure links, navigation, and interactive controls are clearly identifiable.
+- Keep body text comfortably readable and code blocks usable on small screens.
+
+## 10. Consistency rules
+
+These are governing requirements for future Wiki design and content work:
+
+- One AngbandOS brand across Game Guide, Game Designer, and Developer.
+- Fantasy manuscript layout, but strict neutral grayscale.
+- Leonardo da Vinci-inspired pencil line drawings for custom illustrations.
+- No brown, sepia, beige, gold, bronze, or colored accents.
+- Persistent contextual left sidebar for article navigation.
+- Clean, spacious article content with restrained decoration.
+- Responsive behavior is required.
+- Do not replace or substantially restructure existing documentation content without preserving it and validating the replacement.
+
+## 11. Approved visual direction
+
+The approved visual direction is the three-panel concept showing:
+
+- A Wiki homepage with an illustrated dragon/castle masthead, a castle landscape, and three entry cards for Game Guide, Game Designer, and Developer.
+- A Game Designer page with a contextual left sidebar, article content, and monochrome technical pencil illustration.
+- A Developer page using the same structure, with mechanical and engineering pencil illustrations.
+
+Treat that concept as the visual reference for the overall composition and atmosphere. The written rules in this document govern implementation details and resolve ambiguity—especially the requirement that every surface and image remain neutral grayscale.
