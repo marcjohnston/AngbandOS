@@ -8,7 +8,7 @@ namespace AngbandOS.Core;
 
 internal class BitwiseOrAttribute : Attribute, IToJson
 {
-    public BitwiseOrAttribute(Game game, BitwiseOrAttributeGameConfiguration gameConfiguration) : base(game) // This object is a singleton
+    public BitwiseOrAttribute(Game game, BitwiseOrAttributeGameConfiguration gameConfiguration) : base(game, true) // This object is a singleton
     {
         Key = gameConfiguration.GetKey;
     }

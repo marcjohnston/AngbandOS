@@ -8,7 +8,7 @@ namespace AngbandOS.Core;
 
 internal class ScriptsAttribute : Attribute, IToJson
 {
-    public ScriptsAttribute(Game game, ScriptsAttributeGameConfiguration gameConfiguration) : base(game) // This object is a singleton
+    public ScriptsAttribute(Game game, ScriptsAttributeGameConfiguration gameConfiguration) : base(game, true) // This object is a singleton
     {
         Key = gameConfiguration.GetKey;
     }

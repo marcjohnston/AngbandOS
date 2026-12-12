@@ -8,7 +8,7 @@ namespace AngbandOS.Core;
 
 internal class FriendlyNameAttribute : Attribute
 {
-    private FriendlyNameAttribute(Game game) : base(game) { }
+    private FriendlyNameAttribute(Game game) : base(game, true) { }
     public override string Key => GetType().Name;
     public override EffectiveAttributeValue CreateEffectiveAttributeValue() => new FriendlyNameEffectiveAttributeValue(Game, this);
     public override string ToString()

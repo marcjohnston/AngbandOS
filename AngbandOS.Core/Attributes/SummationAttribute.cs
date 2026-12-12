@@ -8,18 +8,12 @@ namespace AngbandOS.Core;
 
 internal class SummationAttribute : Attribute, IToJson
 {
-    public SummationAttribute(Game game, SummationAttributeGameConfiguration gameConfiguration) : base(game) // This object is a singleton
+    public SummationAttribute(Game game, SummationAttributeGameConfiguration gameConfiguration) : base(game, gameConfiguration.IncludeWhenItemUnknown) // This object is a singleton
     {
         Key = gameConfiguration.GetKey;
-        IncludeWhenItemUnknown = gameConfiguration.IncludeWhenItemUnknown;
     }
     public override EffectiveAttributeValue CreateEffectiveAttributeValue() => new SummationEffectiveAttributeValue(Game, this);
     public override string Key { get; }
-
-    /// <summary>
-    /// Returns true when this attribute is included in the known equipment attribute set even if its item is unknown.
-    /// </summary>
-    public bool IncludeWhenItemUnknown { get; set; } = true;
 
     public string ToJson()
     {

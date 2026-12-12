@@ -8,7 +8,7 @@ namespace AngbandOS.Core;
 
 internal class ActivationAttribute : Attribute
 {
-    private ActivationAttribute(Game game) : base(game) { }
+    private ActivationAttribute(Game game) : base(game, true) { }
     public override string Key => GetType().Name;
     public override EffectiveAttributeValue CreateEffectiveAttributeValue() => new ActivationEffectiveAttributeValue(Game, this);
     public override string ToString()

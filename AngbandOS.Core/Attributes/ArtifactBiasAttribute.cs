@@ -8,7 +8,7 @@ namespace AngbandOS.Core;
 
 internal class ArtifactBiasAttribute : Attribute
 {
-    private ArtifactBiasAttribute(Game game) : base(game) { }
+    private ArtifactBiasAttribute(Game game) : base(game, true) { }
     public override string Key => GetType().Name;
     public override EffectiveAttributeValue CreateEffectiveAttributeValue() => new ArtifactBiasEffectiveAttributeValue(Game, this);
     public override string ToString()
