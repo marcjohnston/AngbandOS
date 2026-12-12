@@ -8,10 +8,10 @@ namespace AngbandOS.Core;
 
 internal abstract class Attribute : IGetKey, IUniqueSequentialIndex, ISaveGameState
 {
-    protected Attribute(Game game, bool includeWhenItemUnknown) // This object is a singleton
+    protected Attribute(Game game, bool mergeWhenItemUnknown) // This object is a singleton
     {
         Game = game;
-        IncludeWhenItemUnknown = includeWhenItemUnknown;
+        MergeWhenItemUnknown = mergeWhenItemUnknown;
     }
 
     /// <summary>
@@ -24,7 +24,7 @@ internal abstract class Attribute : IGetKey, IUniqueSequentialIndex, ISaveGameSt
     /// <summary>
     /// Returns true when this attribute is included in the known equipment attribute set even if its item is unknown.
     /// </summary>
-    public bool IncludeWhenItemUnknown { get; private set; } = true;
+    public bool MergeWhenItemUnknown { get; private set; } = true;
 
     public string GetKey => Key;
 

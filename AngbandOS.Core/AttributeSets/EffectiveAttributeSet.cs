@@ -118,7 +118,7 @@ internal class EffectiveAttributeSet : ISaveGameState
     {
         foreach (Attribute attribute in Game.CachedAttributes)
         {
-            if (itemIsKnown || attribute.IncludeWhenItemUnknown)
+            if (itemIsKnown || attribute.MergeWhenItemUnknown)
             {
                 _effectiveAttributeValues[attribute.Index].Merge(readOnlyPropertySet[attribute.Index]);
             }

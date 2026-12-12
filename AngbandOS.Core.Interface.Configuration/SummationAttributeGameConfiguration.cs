@@ -5,5 +5,5 @@ public class SummationAttributeGameConfiguration : NonCompositeSingletonGameConf
     /// <summary>
     /// Returns true when this attribute is included in the known equipment attribute set even if its item is unknown.
     /// </summary>
-    public virtual bool IncludeWhenItemUnknown { get; set; } = true;
+    public virtual bool MergeWhenItemUnknown { get; set; } = true;
 }

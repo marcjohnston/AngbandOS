@@ -8,7 +8,7 @@ namespace AngbandOS.Core;
 
 internal class SummationAttribute : Attribute, IToJson
 {
-    public SummationAttribute(Game game, SummationAttributeGameConfiguration gameConfiguration) : base(game, gameConfiguration.IncludeWhenItemUnknown) // This object is a singleton
+    public SummationAttribute(Game game, SummationAttributeGameConfiguration gameConfiguration) : base(game, gameConfiguration.MergeWhenItemUnknown) // This object is a singleton
     {
         Key = gameConfiguration.GetKey;
     }
