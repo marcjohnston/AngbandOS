@@ -110,9 +110,9 @@ internal class JournalScript : UniversalScript
             foreach (int i in equipmentInventoryContainer.InventorySlots)
             {
                 Item? oPtr = Game.GetInventoryItem(i);
-                if (oPtr != null)
+                if (oPtr != null && oPtr.IsKnown())
                 {
-                    ReadOnlyAttributeSet attributeSet = oPtr.ObjectFlagsKnown();
+                    ReadOnlyAttributeSet attributeSet = oPtr.EffectiveAttributeSet.ToReadOnly();
                     if (getStat(attributeSet))
                     {
                         anyHasStat = true;
@@ -133,9 +133,9 @@ internal class JournalScript : UniversalScript
             {
                 bool thisHasStat = false;
                 Item? oPtr = Game.GetInventoryItem(i);
-                if (oPtr != null)
+                if (oPtr != null && oPtr.IsKnown())
                 {
-                    ReadOnlyAttributeSet attributeSet = oPtr.ObjectFlagsKnown();
+                    ReadOnlyAttributeSet attributeSet = oPtr.EffectiveAttributeSet.ToReadOnly();
                     if (getStat(attributeSet))
                     {
                         thisHasStat = true;

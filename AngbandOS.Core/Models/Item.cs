@@ -1,9 +1,9 @@
 // AngbandOS: 2022 Marc Johnston
 //
-// This game is released under the ìAngband Licenseî, defined as: ì© 1997 Ben Harrison, James E.
+// This game is released under the ‚ÄúAngband License‚Äù, defined as: ‚Äú¬© 1997 Ben Harrison, James E.
 // Wilson, Robert A. Koeneke This software may be copied and distributed for educational, research,
 // and not for profit purposes provided that this copyright and statement are included in all such
-// copies. Other copyrights may also apply.î
+// copies. Other copyrights may also apply.‚Äù
 namespace AngbandOS.Core;
 
 /// <summary>
@@ -1226,15 +1226,6 @@ internal sealed class Item : IComparable<Item>, ISaveGameState
     }
 
     public bool IsRare => EffectiveAttributeSet.HasKeyedItemEnhancements(Game.RareAttributeKey);
-
-    public ReadOnlyAttributeSet ObjectFlagsKnown()
-    {
-        if (!IsKnown())
-        {
-            return new EffectiveAttributeSet(Game).ToReadOnly();
-        }
-        return EffectiveAttributeSet.ToReadOnly();
-    }
 
     /// <summary>
     /// Indicate that the item has been tried.
