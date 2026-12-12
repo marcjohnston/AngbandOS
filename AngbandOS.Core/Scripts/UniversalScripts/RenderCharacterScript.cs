@@ -174,37 +174,37 @@ internal class RenderCharacterScript : UniversalScript
             Game.SingletonRepository.Get<Ability>(nameof(CharismaAbility)), 
             raceAttributeSet.GetInt(nameof(BonusCharismaAttribute)),
             characterClassAttributeSet.GetInt(nameof(BonusCharismaAttribute)),
-            Game.KnownEquipmentAttributeSet.GetInt(nameof(BonusCharismaAttribute)),
+            Game.EquipmentAttributeSet.GetInt(nameof(BonusCharismaAttribute)),
             row + 0, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(ConstitutionAbility)),
             raceAttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
             characterClassAttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
-            Game.KnownEquipmentAttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
+            Game.EquipmentAttributeSet.GetInt(nameof(BonusConstitutionAttribute)),
             row + 1, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(DexterityAbility)),
             raceAttributeSet.GetInt(nameof(BonusDexterityAttribute)),
             characterClassAttributeSet.GetInt(nameof(BonusDexterityAttribute)),
-            Game.KnownEquipmentAttributeSet.GetInt(nameof(BonusDexterityAttribute)),
+            Game.EquipmentAttributeSet.GetInt(nameof(BonusDexterityAttribute)),
             row + 2, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(IntelligenceAbility)),
             raceAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
             characterClassAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
-            Game.KnownEquipmentAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
+            Game.EquipmentAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)),
             row + 3, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(StrengthAbility)),
             raceAttributeSet.GetInt(nameof(BonusStrengthAttribute)),
             characterClassAttributeSet.GetInt(nameof(BonusStrengthAttribute)),
-            Game.KnownEquipmentAttributeSet.GetInt(nameof(BonusStrengthAttribute)),
+            Game.EquipmentAttributeSet.GetInt(nameof(BonusStrengthAttribute)),
             row + 4, statCol);
         RenderAbilityInnateAndBonus(
             Game.SingletonRepository.Get<Ability>(nameof(WisdomAbility)),
             raceAttributeSet.GetInt(nameof(BonusWisdomAttribute)),
             characterClassAttributeSet.GetInt(nameof(BonusWisdomAttribute)),
-            Game.KnownEquipmentAttributeSet.GetInt(nameof(BonusWisdomAttribute)),
+            Game.EquipmentAttributeSet.GetInt(nameof(BonusWisdomAttribute)),
             row + 5, statCol);
 
         // Print the bonuses for each score and each item we have
@@ -225,24 +225,16 @@ internal class RenderCharacterScript : UniversalScript
                     ShowBonus(false, false, 0, row + 4, col);
                     ShowBonus(false, false, 0, row + 5, col);
                 }
-                else if (item.IsKnown())
+                else
                 {
-                    ReadOnlyAttributeSet itemAttributeSet = item.EffectiveAttributeSet.ToReadOnly();
+                    // Only extract known bonuses, not full bonuses
+                    ReadOnlyAttributeSet itemAttributeSet = item.ObjectFlagsKnown();
                     ShowBonus(itemAttributeSet.GetBool(nameof(SustChaAttribute)), itemAttributeSet.GetInt(nameof(BonusCharismaAttribute)) > 0, item.EffectiveAttributeSet.Charisma, row + 0, col);
                     ShowBonus(itemAttributeSet.GetBool(nameof(SustConAttribute)), itemAttributeSet.GetInt(nameof(BonusConstitutionAttribute)) > 0, item.EffectiveAttributeSet.Constitution, row + 1, col);
                     ShowBonus(itemAttributeSet.GetBool(nameof(SustDexAttribute)), itemAttributeSet.GetInt(nameof(BonusDexterityAttribute)) > 0, item.EffectiveAttributeSet.Dexterity, row + 2, col);
                     ShowBonus(itemAttributeSet.GetBool(nameof(SustIntAttribute)), itemAttributeSet.GetInt(nameof(BonusIntelligenceAttribute)) > 0, item.EffectiveAttributeSet.Intelligence, row + 3, col);
                     ShowBonus(itemAttributeSet.GetBool(nameof(SustStrAttribute)), itemAttributeSet.GetInt(nameof(BonusStrengthAttribute)) > 0, item.EffectiveAttributeSet.Strength, row + 4, col);
                     ShowBonus(itemAttributeSet.GetBool(nameof(SustWisAttribute)), itemAttributeSet.GetInt(nameof(BonusWisdomAttribute)) > 0, item.EffectiveAttributeSet.Wisdom, row + 5, col);
-                }
-                else
-                {
-                    ShowBonus(false, false, 0, row + 0, col);
-                    ShowBonus(false, false, 0, row + 1, col);
-                    ShowBonus(false, false, 0, row + 2, col);
-                    ShowBonus(false, false, 0, row + 3, col);
-                    ShowBonus(false, false, 0, row + 4, col);
-                    ShowBonus(false, false, 0, row + 5, col);
                 }
                 col++;
             }
@@ -294,8 +286,16 @@ internal class RenderCharacterScript : UniversalScript
     /// </summary>
     private void DisplayPlayerEssentials()
     {
-        int showTohit = Game.Bonuses.DisplayedAttackBonus + Game.KnownEquipmentAttributeSet.MeleeToHit;
-        int showTodam = Game.Bonuses.DisplayedDamageBonus + Game.KnownEquipmentAttributeSet.ToDamage;
+        int showTohit = Game.Bonuses.DisplayedAttackBonus;
+        int showTodam = Game.Bonuses.DisplayedDamageBonus;
+        MeleeWeaponEquipmentInventoryContainer meeleeWeaponInventorySlot = (MeleeWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(MeleeWeaponEquipmentInventoryContainer));
+        Item? item = Game.GetInventoryItem(meeleeWeaponInventorySlot.WeightedRandom.ChooseOrDefault());
+        // Only show bonuses if we know them
+        if (item != null && item.IsKnown())
+        {
+            showTohit += item.EffectiveAttributeSet.MeleeToHit;
+            showTodam += item.EffectiveAttributeSet.ToDamage;
+        }
         // Print some basics
         PrintBonus("+ To Hit    ", showTohit, 30, 1, ColorEnum.Brown);
         PrintBonus("+ To Damage ", showTodam, 31, 1, ColorEnum.Brown);
@@ -366,7 +366,8 @@ internal class RenderCharacterScript : UniversalScript
         int index = meeleeWeaponInventorySlot.WeightedRandom.ChooseOrDefault();
         Item? meeleeItem = Game.GetInventoryItem(index);
 
-        int dambonus = Game.Bonuses.DisplayedDamageBonus + Game.KnownEquipmentAttributeSet.ToDamage;
+        int dambonus = Game.Bonuses.DisplayedDamageBonus;
+        // Only include weapon damage if the player knows what it is
         int damdice = 0;
         int damsides = 0;
         int fighting = Game.SkillMelee + (Game.Bonuses.AttackBonus * Game.ToHitBonusMultipler);
@@ -375,6 +376,11 @@ internal class RenderCharacterScript : UniversalScript
             fighting += meeleeItem.EffectiveAttributeSet.MeleeToHit * Game.ToHitBonusMultipler;
             damdice += meeleeItem.EffectiveAttributeSet.DamageDice;
             damsides += meeleeItem.EffectiveAttributeSet.DiceSides;
+
+            if (meeleeItem.IsKnown())
+            {
+                dambonus += meeleeItem.EffectiveAttributeSet.ToDamage;
+            }
         }
 
         RangedWeaponEquipmentInventoryContainer rangedWeaponInventorySlot = (RangedWeaponEquipmentInventoryContainer)Game.SingletonRepository.Get<InventoryContainer>(nameof(RangedWeaponEquipmentInventoryContainer));
