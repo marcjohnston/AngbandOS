@@ -112,6 +112,20 @@ internal class EffectiveAttributeSet : ISaveGameState
     }
 
     /// <summary>
+    /// Merges an item's attributes, omitting attributes that are not included when the item is unknown.
+    /// </summary>
+    public void MergeItemAttributeSet(ReadOnlyAttributeSet readOnlyPropertySet, bool itemIsKnown)
+    {
+        foreach (Attribute attribute in Game.CachedAttributes)
+        {
+            if (itemIsKnown || attribute.IncludeWhenItemUnknown)
+            {
+                _effectiveAttributeValues[attribute.Index].Merge(readOnlyPropertySet[attribute.Index]);
+            }
+        }
+    }
+
+    /// <summary>
     /// Merge a set of read-only attribute values with a specific key.
     /// </summary>
     /// <param name="key"></param>

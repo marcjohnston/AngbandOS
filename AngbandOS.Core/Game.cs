@@ -224,6 +224,7 @@ internal class Game : ISaveGameState
             (nameof(PlayerAttributeSet), saveGameState.CreateDerivedGameStateBag(PlayerAttributeSet, typeof(ReadOnlyAttributeSet))),
             (nameof(EquipmentAttributeSet), saveGameState.CreateDerivedGameStateBag(EquipmentAttributeSet, typeof(ReadOnlyAttributeSet))),
             (nameof(KnownEquipmentAttributeSet), saveGameState.CreateDerivedGameStateBag(KnownEquipmentAttributeSet, typeof(ReadOnlyAttributeSet))),
+            (nameof(KnownAttributeSet), saveGameState.CreateDerivedGameStateBag(KnownAttributeSet, typeof(ReadOnlyAttributeSet))),
             (nameof(InventoryAttributeSet), saveGameState.CreateDerivedGameStateBag(InventoryAttributeSet, typeof(ReadOnlyAttributeSet))),
             (nameof(CurrentRunDirection), saveGameState.CreateGameStateBag(CurrentRunDirection)),
             (nameof(_previousRunDirection), saveGameState.CreateGameStateBag(_previousRunDirection)),
@@ -471,6 +472,7 @@ internal class Game : ISaveGameState
             // We need a game/player level attribute set.
             PlayerAttributeSet = new EffectiveAttributeSet(this).ToReadOnly();
             KnownEquipmentAttributeSet = new EffectiveAttributeSet(this).ToReadOnly();
+            KnownAttributeSet = new EffectiveAttributeSet(this).ToReadOnly();
 
             // Now we can initialize the allocation tables.  This step must be performed after the singletons are loaded and bound.
             InitializeAllocationTables(); // This is not performed on a restore. // TODO: This might be the start of the "NewGame" or "GenerateNewGame" method that is called after the game is constructed.  This should be moved to a new method that every singleton receives after the binding.
@@ -499,6 +501,7 @@ internal class Game : ISaveGameState
             PlayerAttributeSet = restoreGameState.GetByKey(nameof(PlayerAttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
             EquipmentAttributeSet = restoreGameState.GetByKey(nameof(EquipmentAttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
             KnownEquipmentAttributeSet = restoreGameState.GetByKey(nameof(KnownEquipmentAttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
+            KnownAttributeSet = restoreGameState.GetByKey(nameof(KnownAttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
             InventoryAttributeSet = restoreGameState.GetByKey(nameof(InventoryAttributeSet)).GetDerivedReference<ReadOnlyAttributeSet>(_restoreGameState => new ReadOnlyAttributeSet(this, _restoreGameState));
             CurrentRunDirection = restoreGameState.GetByKey(nameof(CurrentRunDirection)).GetInt();
             _previousRunDirection = restoreGameState.GetByKey(nameof(_previousRunDirection)).GetInt();
@@ -1066,6 +1069,7 @@ internal class Game : ISaveGameState
     public ReadOnlyAttributeSet PlayerAttributeSet;
     public ReadOnlyAttributeSet EquipmentAttributeSet;
     public ReadOnlyAttributeSet KnownEquipmentAttributeSet;
+    public ReadOnlyAttributeSet KnownAttributeSet;
     public ReadOnlyAttributeSet InventoryAttributeSet;
     public const string FactoryAttributeKey = "factory";
     public const string RandomAttributeKey = "random";
@@ -3279,6 +3283,7 @@ internal class Game : ISaveGameState
         // Apply all of the items that the player is wielding.
         EffectiveAttributeSet equipmentEffectiveAttributeSet = new EffectiveAttributeSet(this);
         EffectiveAttributeSet knownEquipmentEffectiveAttributeSet = new EffectiveAttributeSet(this);
+        EffectiveAttributeSet knownAttributeEffectiveAttributeSet = new EffectiveAttributeSet(this);
         EffectiveAttributeSet inventoryEffectiveAttributeSet = new EffectiveAttributeSet(this);
 
         // Compute the totals for the players inventory.
@@ -3297,6 +3302,7 @@ internal class Game : ISaveGameState
                         {
                             knownEquipmentEffectiveAttributeSet.MergeAttributeSet(readOnlyItemAttributeSet);
                         }
+                        knownAttributeEffectiveAttributeSet.MergeItemAttributeSet(readOnlyItemAttributeSet, oPtr.IsKnown());
                     }
                     else
                     {
@@ -3312,6 +3318,18 @@ internal class Game : ISaveGameState
         // Generate the final equipment attribute sets.
         EquipmentAttributeSet = equipmentEffectiveAttributeSet.ToReadOnly();
         KnownEquipmentAttributeSet = knownEquipmentEffectiveAttributeSet.ToReadOnly();
+        KnownAttributeSet = knownAttributeEffectiveAttributeSet.ToReadOnly();
+
+        // These attributes must retain the existing known-item behavior.
+        foreach (string attributeName in new[] { nameof(MeleeToHitAttribute), nameof(ToDamageAttribute), nameof(BonusArmorClassAttribute) })
+        {
+            int existingValue = KnownEquipmentAttributeSet.GetInt(attributeName);
+            int newValue = KnownAttributeSet.GetInt(attributeName);
+            if (existingValue != newValue)
+            {
+                throw new InvalidOperationException($"{nameof(KnownAttributeSet)} mismatch for {attributeName}: expected {existingValue}, actual {newValue}.");
+            }
+        }
 
         // Generate the final inventory attribute set but it also needs the equipment merged.
         inventoryEffectiveAttributeSet.MergeAttributeSet(EquipmentAttributeSet);
