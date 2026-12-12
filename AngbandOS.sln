@@ -79,6 +79,11 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Markdowns", "Markdowns", "{
 		Markdowns\Wiki Mock.png = Markdowns\Wiki Mock.png
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Images", "Images", "{ED2DCD04-B872-4D3C-90C6-F89C9902B367}"
+	ProjectSection(SolutionItems) = preProject
+		Images\background texture.png = Images\background texture.png
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug (Separate Folders)|Any CPU = Debug (Separate Folders)|Any CPU
