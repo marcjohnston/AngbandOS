@@ -2,120 +2,98 @@
 
 **Status:** Established workflow and source-control reference  
 **Repository:** [marcjohnston/AngbandOS](https://github.com/marcjohnston/AngbandOS)  
-**Default branch:** `dev`  
-**Last reviewed:** 2026-12-11
+**Assistant working branch:** `dev`  
+**Last reviewed:** 2026-12-12
 
-This document records the source-control workflow established for AngbandOS. It distinguishes confirmed project decisions from implementation details that have not yet been formally specified.
+This document records the source-control workflow established for AngbandOS. It distinguishes the branch used for active development from the user's separate, manual promotion process.
 
 ## 1. Repository
 
 - The canonical source repository is `marcjohnston/AngbandOS`.
 - The repository is public.
-- The default branch is `dev`.
-- The repository contains the ongoing AngbandOS refactor, which is nearly 4,000 commits into the refactor from Cthangband.
+- `dev` is the only branch ChatGPT and the assistant-assisted workflow may use.
 - GitHub is the authoritative shared history for source changes, branches, commits, and pull requests.
+- The user maintains the local development environment and may have local commits that must be pushed before assistant changes can safely be applied.
 
-## 2. Long-lived branches
+## 2. Branch responsibilities
 
-The established promotion path is:
+The project has long-lived branches named `dev`, `qa`, and `main`, but they do not all fall within the assistant's working scope.
 
-`dev → qa → main`
-
-| Branch | Role in the workflow |
+| Branch | Responsibility |
 |---|---|
-| `dev` | Default development and integration branch. Completed development work is brought here first. |
-| `qa` | Intermediate branch for quality assurance and validation before production promotion. |
-| `main` | Production/stable branch. Changes reach this branch only through the established pull-request process. |
+| `dev` | The only branch ChatGPT may inspect for active work, modify, commit to, and use as the basis for subsequent changes. The user and assistant collaborate against this branch. |
+| `qa` | A downstream validation branch. Promotion from `dev` to `qa` is a manual process performed by the user. ChatGPT must not create a pull request to `qa`, modify `qa`, or otherwise perform this promotion. |
+| `main` | A downstream stable/production branch outside the assistant's working scope. ChatGPT must not modify `main` or initiate promotion to it. |
 
-The branch names and promotion order are established. The descriptions above express their workflow roles; detailed deployment, release, and environment configuration is maintained separately if and when it is formally defined.
+## 3. Mandatory assistant workflow
 
-## 3. Pull-request policy
+- Perform all assistant-led source changes directly on the existing `dev` branch.
+- Do not create or switch to feature, task, fix, or other working branches.
+- Before committing, inspect the current remote `dev` tip and ensure the work is based on the latest pushed state.
+- The user may have local commits that are not yet pushed. If the remote branch appears behind the user's local work, stop and ask the user to push before proceeding; never overwrite or work around unpushed user commits.
+- Preserve unrelated user changes and existing project conventions.
+- Commit completed assistant changes to `dev` with a descriptive commit message.
+- Do not force-push, rewrite shared history, reset the branch, or discard commits.
+- If the branch advances while work is being prepared, reconcile against the new `dev` history before writing. Do not assume an earlier branch tip is still current.
 
-- Use pull requests to move changes through the established branch workflow.
-- The expected promotion sequence is `dev` to `qa`, followed by `qa` to `main`.
-- Do not bypass the pull-request process by directly changing `main`.
-- The user is the sole approver of AngbandOS pull requests.
-- ChatGPT or other contributors may prepare changes, inspect diffs, provide review feedback, and create or update pull requests, but must not approve a pull request on the user's behalf.
-- A pull request is not authorization to merge it. The user's approval remains required.
+## 4. Promotion is user-controlled
 
-## 4. Feature and working branches
+The assistant's work ends on `dev`.
 
-Feature work may be performed on a separate working branch and then proposed for integration through a pull request.
+- The user manually promotes `dev` to `qa`.
+- ChatGPT must never create a pull request from `dev` to `qa`.
+- ChatGPT must never merge, update, or otherwise modify `qa`.
+- ChatGPT must never promote `qa` to `main`, create a pull request for that promotion, or modify `main`.
+- Do not initiate any downstream promotion unless the user explicitly changes this policy.
+- A request to implement or commit code is not authorization to promote it.
 
-Existing repository history demonstrates this pattern: branches have been created for focused changes and merged through pull requests targeting `dev` or, in earlier workflow history, `main`.
+The user owns all decisions and actions after changes have been committed to `dev`, including QA promotion, validation, and any later production promotion.
 
-For current work, use the established `dev → qa → main` promotion path. Do not infer that an older pull request targeting `main` overrides the current policy.
+## 5. Pull-request policy
 
-Branch naming conventions beyond the existing descriptive branch names have not been formally standardized in this document.
+ChatGPT must not create pull requests for the assistant's normal development workflow. In particular, a `dev`-to-`qa` pull request is incorrect and must not be created.
 
-## 5. Change and review expectations
+If the user explicitly asks for help reviewing an existing pull request, ChatGPT may inspect it and provide analysis. This does not authorize ChatGPT to approve or merge it, or to modify the target branch.
 
-- Keep changes focused on the intended work.
-- Inspect the diff before proposing or approving integration.
+The user is the sole approver of AngbandOS pull requests. ChatGPT must never approve a pull request on the user's behalf or treat its own review as user approval.
+
+## 6. Change and verification expectations
+
+- Keep changes focused on the requested work.
+- Inspect the diff before committing.
 - Preserve unrelated user changes; do not overwrite or discard work outside the requested scope.
-- Describe what changed and identify relevant files in the pull request.
+- Describe what changed and identify relevant files when reporting completion.
 - Call out known limitations and any validation that has not been performed.
 - Do not claim that a change builds, passes tests, or works at runtime unless that validation was actually performed.
 - Build and runtime verification may require the user's development environment. When it has not been performed, state that clearly.
 
-## 6. Responsibilities when ChatGPT assists
-
-ChatGPT may assist with repository work within the permissions available, including:
-
-- Inspecting repository files, branches, commits, and pull requests.
-- Searching and analyzing source code.
-- Preparing focused changes on an appropriate working branch.
-- Creating or updating pull requests.
-- Reviewing diffs and explaining potential impacts.
-- Preparing documentation and other repository content.
-
-ChatGPT must:
-
-- Follow the `dev → qa → main` promotion path.
-- Never approve a pull request on the user's behalf.
-- Never treat its own review as the user's approval.
-- Avoid direct changes to `main`.
-- Preserve unrelated changes and existing project conventions.
-- Distinguish verified test results from analysis or assumptions.
-- Ask before taking an action that would bypass or materially alter the established workflow.
-
 ## 7. Commit history and traceability
 
-Git commits and pull requests are the project record of source changes.
+Git commits on `dev` are the assistant-assisted source-change record.
 
 - Use commit messages that clearly describe the change.
-- Keep commits and pull requests understandable and traceable to the work being performed.
-- Use pull requests to make proposed changes reviewable before promotion.
-- Do not rewrite shared branch history or force-push as a routine workflow.
+- Keep commits understandable and traceable to the requested work.
+- Do not rewrite shared branch history or force-push.
+- Do not amend or replace existing user commits unless the user explicitly requests it.
 
-No mandatory commit-message format, squash-versus-merge policy, or release-tagging convention has been formally specified here.
+## 8. Policies not specified here
 
-## 8. Policies not yet formally specified
+The following downstream details remain under the user's control and are not instructions for ChatGPT to implement:
 
-The following details should not be treated as established AngbandOS policy unless the user explicitly decides them:
+- The exact manual procedure for promoting `dev` to `qa`.
+- QA validation and deployment procedures.
+- The procedure for promoting `qa` to `main`.
+- Required automated checks, merge strategy, release numbering, and Git tag conventions.
+- Branch-protection configuration and enforcement settings.
 
-- Mandatory branch naming format.
-- Required number or type of automated checks before merge.
-- Exact build and test matrix for each promotion.
-- Whether pull requests must be squash-merged, merge-committed, or rebased.
-- Commit-message syntax.
-- Branch deletion and retention rules after merging.
-- Release numbering and Git tag conventions.
-- GitHub branch-protection configuration and enforcement settings.
-- Deployment automation associated with `qa` or `main`.
-
-When one of these decisions becomes necessary, confirm the intended policy rather than inventing a convention.
+Do not invent or perform these procedures. Ask the user if a decision is needed.
 
 ## 9. Governing workflow summary
 
-The current source-control strategy is:
+1. Work only on the existing `dev` branch.
+2. Check that the remote `dev` branch includes the user's latest pushed commits before making changes.
+3. Implement and verify the requested work without creating another working branch.
+4. Commit the work to `dev`.
+5. Stop. The user manually handles promotion from `dev` to `qa` and all subsequent downstream steps.
 
-1. Develop changes on `dev` or an appropriate working branch.
-2. Use a pull request to integrate working-branch changes into `dev`.
-3. Promote `dev` to `qa` through a pull request.
-4. Validate the changes in the QA stage.
-5. Promote `qa` to `main` through a pull request.
-6. The user alone approves pull requests.
-7. Do not bypass the pull-request process or directly change `main`.
-
-This document records the workflow and decisions currently established for AngbandOS. Update it when the user explicitly changes or extends those decisions.
+This document records the current AngbandOS source-control policy. The assistant must follow it unless the user explicitly changes it.
