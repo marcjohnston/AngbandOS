@@ -19,6 +19,11 @@ internal abstract class Attribute : IGetKey, IUniqueSequentialIndex, ISaveGameSt
     public int Index { get; set; } = -1; // Preset for overwrite detection.
 
     public abstract string Key { get; }
+
+    /// <summary>
+    /// Returns true when this attribute is included in the known equipment attribute set even if its item is unknown.
+    /// </summary>
+    public virtual bool IncludeWhenItemUnknown => true;
     public string GetKey => Key;
 
     protected Game Game { get; }
