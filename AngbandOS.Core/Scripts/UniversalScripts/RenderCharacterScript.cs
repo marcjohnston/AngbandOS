@@ -16,6 +16,7 @@ internal class RenderCharacterScript : UniversalScript
     public override void ExecuteScript()
     {
         Game.Screen.Clear(0);
+        VerifyKnownAttributeSet();
         DisplayPlayerTop();
         DisplayPlayerHistory();
         DisplayPlayerAbilityScoresWithEffects();
@@ -68,6 +69,36 @@ internal class RenderCharacterScript : UniversalScript
         }
         // String together the bonuses and return the string
         return $"{bonus1}{bonus2}{bonus3}{bonus4}{bonus5}";
+    }
+
+    /// <summary>
+    /// Verifies that KnownAttributeSet preserves the existing equipment values for attributes
+    /// whose unknown-item merge policy matches the current character-screen behavior.
+    /// </summary>
+    private void VerifyKnownAttributeSet()
+    {
+        // These attributes remain visible from unknown equipment, so the new set must match all equipment.
+        VerifyKnownAttribute(nameof(BonusCharismaAttribute), Game.EquipmentAttributeSet, Game.KnownAttributeSet);
+        VerifyKnownAttribute(nameof(BonusConstitutionAttribute), Game.EquipmentAttributeSet, Game.KnownAttributeSet);
+        VerifyKnownAttribute(nameof(BonusDexterityAttribute), Game.EquipmentAttributeSet, Game.KnownAttributeSet);
+        VerifyKnownAttribute(nameof(BonusIntelligenceAttribute), Game.EquipmentAttributeSet, Game.KnownAttributeSet);
+        VerifyKnownAttribute(nameof(BonusStrengthAttribute), Game.EquipmentAttributeSet, Game.KnownAttributeSet);
+        VerifyKnownAttribute(nameof(BonusWisdomAttribute), Game.EquipmentAttributeSet, Game.KnownAttributeSet);
+
+        // These attributes are hidden on unknown equipment, so the new set must match known equipment only.
+        VerifyKnownAttribute(nameof(MeleeToHitAttribute), Game.KnownEquipmentAttributeSet, Game.KnownAttributeSet);
+        VerifyKnownAttribute(nameof(ToDamageAttribute), Game.KnownEquipmentAttributeSet, Game.KnownAttributeSet);
+        VerifyKnownAttribute(nameof(BonusArmorClassAttribute), Game.KnownEquipmentAttributeSet, Game.KnownAttributeSet);
+    }
+
+    private void VerifyKnownAttribute(string attributeName, ReadOnlyAttributeSet existingAttributeSet, ReadOnlyAttributeSet knownAttributeSet)
+    {
+        int existingValue = existingAttributeSet.GetInt(attributeName);
+        int knownValue = knownAttributeSet.GetInt(attributeName);
+        if (existingValue != knownValue)
+        {
+            throw new InvalidOperationException($"Known attribute verification failed for {attributeName}. Existing value: {existingValue}; KnownAttributeSet value: {knownValue}.");
+        }
     }
 
     /// <summary>
