@@ -15,6 +15,11 @@ internal class SummationAttribute : Attribute, IToJson
     public override EffectiveAttributeValue CreateEffectiveAttributeValue() => new SummationEffectiveAttributeValue(Game, this);
     public override string Key { get; }
 
+    public override bool IncludeWhenItemUnknown =>
+        Key != nameof(MeleeToHitAttribute) &&
+        Key != nameof(ToDamageAttribute) &&
+        Key != nameof(BonusArmorClassAttribute);
+
     public string ToJson()
     {
         SummationAttributeGameConfiguration gameConfiguration = new()
