@@ -254,33 +254,32 @@ These posts are included in the 135-post Game Guide category inventory because t
 
 The legacy posts contain some useful pointers to generic mechanics, but their titles and descriptions often mix framework behavior with specific game content. The following are **candidate mechanics only**, not confirmed features or approved articles. The rows are separate article candidates where the subject warrants independent treatment; each must be traced through the current `AngbandOS.Core` implementation before entering the active catalog. In particular, perception, map knowledge, armor, economy, death, and save/restore are separate candidates rather than subsections of broader topics.
 
-| Candidate framework mechanic | Legacy posts that may help identify questions |
-|---|---|
-| Character creation workflow and initialization | Creating a Character; Character Name |
-| Attribute/derived-value mechanics (generic rules only) | Ability Scores; Stats; Skills; Stat rollers |
-| Character progression and advancement mechanics | Character Classes; Skills; Getting Started |
-| Turn scheduling, energy, speed, and action timing | A note on speed; command and movement posts |
-| Movement and action resolution | Movement Commands; Alter Commands |
-| Visibility and line of sight | Features that block/do not block line of sight; The dungeon is dark |
-| Perception mechanics | Looking Commands; visibility-related posts (questions to validate against the framework) |
-| Map knowledge and mapping | Symbols On Your Map; Looking Commands |
-| Dungeon/level generation and transitions | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
-| Terrain interaction, doors, mining, and traps | Mining; Traps; Alter Commands |
-| Combat resolution and attack delivery | Attacking monsters; A Fighting Chance; Missile Damage; Throwing and Missile Weapons |
-| Damage, defense, and mitigation calculations | Non-melee attacks and resistances |
-| Armor and armor-class mechanics | Your Armor Class; armor-related legacy posts (generic mechanics only) |
-| Generic actor/monster turn and action mechanics | Attacking monsters; Monster status effects; Monster Memories |
-| Status effects, resistance, and effect application | Monster status effects; Non-melee attacks and resistances |
-| Generic spellcasting and ability activation mechanics | Spells; Prayers; Spell Commands; Magical Object Commands |
-| Item creation, placement, pickup, carrying, and use mechanics | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
-| Identification and player knowledge mechanics | Identifying your items; Items; Game Status Commands |
-| Shops and transaction mechanics | The Town Level; Town Buildings; Black Market Deals |
-| Economy and resource-value mechanics | Black Market Deals; On Depth and Item Value (generic economy questions only) |
-| Death mechanics | Upon Death and Dying |
-| Save and restore mechanics | Saving and Exiting Commands |
-| Game-state transitions | Upon Death and Dying; Saving and Exiting Commands (transition behavior only) |
-| Input, command dispatch, and player interaction | Playing the Game; Command Descriptions; command-specific posts |
-
+| Candidate framework mechanic | Description / summary | Legacy posts that may help identify questions |
+|---|---|---|
+| Character creation workflow and initialization | Explains the framework's generic process for creating a new character and establishing its initial playable state, without describing selectable races, classes, or starting content. | Creating a Character; Character Name |
+| Attribute/derived-value mechanics (generic rules only) | Explains how framework attributes and other underlying values contribute to derived character capabilities and gameplay calculations, without reproducing game-specific stats or bonus tables. | Ability Scores; Stats; Skills; Stat rollers |
+| Character progression and advancement mechanics | Explains how a character develops during play, including framework-managed advancement, level changes, and progression-related state updates. | Character Classes; Skills; Getting Started |
+| Turn scheduling, energy, speed, and action timing | Explains how the framework schedules actors' turns and determines when actions occur, including the relationship between speed, energy, and elapsed game time. | A note on speed; command and movement posts |
+| Movement and action resolution | Explains how movement and other player- or actor-initiated actions are requested, validated, resolved, and reflected in the game state. | Movement Commands; Alter Commands |
+| Visibility and line of sight | Explains the rules that determine whether locations and actors can be seen, including obstruction and line-of-sight evaluation. | Features that block/do not block line of sight; The dungeon is dark |
+| Perception mechanics | Explains how the framework detects or reveals information about the surrounding environment and entities, distinct from the basic rules governing whether something is visible. | Looking Commands; visibility-related posts (questions to validate against the framework) |
+| Map knowledge and mapping | Explains how explored areas and discovered information become represented in the player's map, including what is remembered and how map knowledge changes. | Symbols On Your Map; Looking Commands |
+| Dungeon/level generation and transitions | Explains the framework mechanics for creating dungeon levels and moving between levels or other locations, without cataloging specific level layouts or content. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
+| Terrain interaction, doors, mining, and traps | Explains how actors interact with terrain features and how actions such as opening, altering, mining, or triggering environmental features are resolved. | Mining; Traps; Alter Commands |
+| Combat resolution and attack delivery | Explains how attacks are initiated and resolved across supported attack modes, including attack eligibility, hit resolution, and delivery of an attack. | Attacking monsters; A Fighting Chance; Missile Damage; Throwing and Missile Weapons |
+| Damage, defense, and mitigation calculations | Explains how damage is calculated and modified by defensive rules, resistances, and other mitigation mechanics, without duplicating the separate armor-system explanation. | Non-melee attacks and resistances |
+| Armor and armor-class mechanics | Explains the role of armor and armor class in the framework's defensive rules, including how armor-related values affect incoming attacks or damage. | Your Armor Class; armor-related legacy posts (generic mechanics only) |
+| Generic actor/monster turn and action mechanics | Explains how non-player actors take turns, select or perform actions, and participate in the shared action-resolution model, without documenting individual monsters or AI content. | Attacking monsters; Monster status effects; Monster Memories |
+| Status effects, resistance, and effect application | Explains how temporary or persistent effects are applied, maintained, resisted, changed, and removed for actors. | Monster status effects; Non-melee attacks and resistances |
+| Generic spellcasting and ability activation mechanics | Explains the framework process for selecting, validating, and resolving spell-like actions or activated abilities, without documenting specific spells, prayers, or lists. | Spells; Prayers; Spell Commands; Magical Object Commands |
+| Item creation, placement, pickup, carrying, and use mechanics | Explains how items are created or placed in the world, acquired, carried, equipped or otherwise managed, and used through framework behavior. | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
+| Identification and player knowledge mechanics | Explains how the player learns information about items and other game elements, how knowledge is represented, and how identification changes what is known. | Identifying your items; Items; Game Status Commands |
+| Shops and transaction mechanics | Explains how shop interactions and transactions work, including the framework rules for buying, selling, and completing exchanges. | The Town Level; Town Buildings; Black Market Deals |
+| Economy and resource-value mechanics | Explains the broader rules governing value, costs, rewards, and the use or accumulation of gameplay resources, distinct from the procedures used to complete shop transactions. | Black Market Deals; On Depth and Item Value (generic economy questions only) |
+| Death mechanics | Explains what happens when a character dies, including the framework's death handling and the resulting character or game-state consequences. | Upon Death and Dying |
+| Save and restore mechanics | Explains how game state is persisted and later restored, including the scope and lifecycle of saved-game data. | Saving and Exiting Commands |
+| Game-state transitions | Explains how the framework moves between major gameplay states or modes, and what state changes accompany those transitions, excluding the detailed rules of death and save/restore. | Upon Death and Dying; Saving and Exiting Commands (transition behavior only) |
+| Input, command dispatch, and player interaction | Explains how player input is interpreted, mapped to commands, dispatched, and translated into gameplay requests or interface interactions. | Playing the Game; Command Descriptions; command-specific posts |
 ### Explicitly excluded from the current framework catalog
 
 Do not create active framework topics from the following legacy content, and do not carry its tables or values into current documentation:
