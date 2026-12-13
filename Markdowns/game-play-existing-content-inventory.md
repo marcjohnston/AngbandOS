@@ -296,7 +296,6 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Economy | Explains value, costs, rewards, and other resources. | Black Market Deals; On Depth and Item Value |
 | Death | Explains what happens when a character dies. | Upon Death and Dying |
 | Save and Restore | Explains how a game is saved and later resumed. | Saving and Exiting Commands |
-| Game State | Explains major changes in game state as play progresses. | Upon Death and Dying; Saving and Exiting Commands |
 | Help | Explains how players access and use in-game help and reference information. | Help Commands; Frequently Asked Questions |
 | Input | Explains how player input is received and interpreted. | Playing the Game; Command Descriptions; command-specific posts |
 | Scent | Explains how scent information is produced and used to track or locate creatures. | Monster Memories; perception-related implementation |
