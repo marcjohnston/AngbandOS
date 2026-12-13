@@ -7,7 +7,7 @@
 
 ## 1. Conclusion
 
-**No — the 42 current topics do not provide a clean destination for every legacy Game Guide article.** They cover most reusable gameplay mechanics, but the old guide also contains player strategy, onboarding, interface customization, creature/item reference material, lore, and support/developer content. Forcing those subjects into mechanics articles would make the new documentation confusing.
+**No — the current Game Guide topics do not provide a clean destination for every legacy Game Guide article.** They cover reusable gameplay mechanics and now include a consolidated player guide and a general article about the god system. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
 
 The best approach is to distinguish three outcomes:
 
@@ -48,7 +48,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 
 | ID | Legacy article | Best destination / disposition |
 |---:|---|---|
-| 106 | Great Ones | **Game Catalog — Gods.** Defer as game-specific content until the Game Catalog phase. |
+| 106 | Great Ones | **Game Guide — Gods** for the general god system; individual god descriptions and listings belong in **Game Catalog — Specific Gods**. |
 | 181 | Monsters (dynamic product listing) | Not a framework-mechanics article; defer as a game-specific creature catalog. |
 | 183 | Potions | Items can explain generic item behavior; potion catalog/details are game-specific and deferred. |
 | 509 | Monsters (symbol legend) | Not a framework-mechanics article; defer as a game-specific symbol/reference catalog. |
@@ -110,11 +110,11 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 523 | Traps | Traps. |
 | 525 | Staircases, Secret Doors, Passages, and Rooms | Doors and the recommended Exploration and Level Navigation topic. |
 | 527 | Level and object feelings | Perception may explain how information is sensed; recommend treating level/object assessments as **Environmental and Item Awareness** only if they are distinct current mechanics. |
-| 529 | Winning The Game | **Game Catalog — Winning the Game.** Defer until the Game Catalog phase; verify the actual vanilla Angband victory conditions then. |
+| 529 | Winning The Game | **Game Guide — Getting Started, Exploration, Strategy, and Winning the Game.** Explain the player's objectives and route to victory in the consolidated guide; specific vanilla Angband content details may be cross-referenced from the Game Catalog where relevant. |
 | 531 | Upon Death and Dying | Death. |
 | 772 | The dungeon is dark | **New topic recommended: Light and Darkness.** Visibility and Line of Sight do not fully explain light sources, darkness, and their gameplay effects. |
 | 778 | Level 1 is still there | Exploration and Level Navigation; the legacy depth/level model must be verified. |
-| 811 | Start from the Beginning | Player Strategy and Survival / Getting Started; this is advice, not a mechanic. |
+| 811 | Start from the Beginning | Getting Started, Exploration, Strategy, and Winning the Game. |
 
 ### 2.6 Commands, controls, and interface behavior
 
@@ -152,12 +152,12 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 
 | ID | Legacy article | Best destination / disposition |
 |---:|---|---|
-| 329 | A quick demonstration | Getting Started; retain only if a current, accurate walkthrough is useful. |
-| 347 | A Players’ Guide to Angband | **New topic recommended: Player Strategy and Survival** as a curated guide or collection, not a framework mechanic. |
-| 434 | The Basics | Getting Started; distinguish from post 709. |
-| 436 | The Aim of the Game | **Game Catalog — Winning the Game.** Use as a source for the game-specific objectives and victory explanation. |
-| 438 | Getting Started | Getting Started; consolidate with post 434 and other onboarding material. |
-| 440 | Some Basic Game Hints | Player Strategy and Survival. |
+| 329 | A quick demonstration | Getting Started, Exploration, Strategy, and Winning the Game; retain only if a current, accurate walkthrough is useful. |
+| 347 | A Players’ Guide to Angband | Getting Started, Exploration, Strategy, and Winning the Game; use as a source for the consolidated player guide. |
+| 434 | The Basics | Getting Started, Exploration, Strategy, and Winning the Game; distinguish from post 709. |
+| 436 | The Aim of the Game | **Game Guide — Getting Started, Exploration, Strategy, and Winning the Game.** Use as a source for the guide's explanation of the game's objectives and victory. |
+| 438 | Getting Started | Getting Started, Exploration, Strategy, and Winning the Game; consolidate with post 434 and other onboarding material. |
+| 440 | Some Basic Game Hints | Getting Started, Exploration, Strategy, and Winning the Game. |
 | 709 | The basics | Player Strategy and Survival; distinct from post 434 and focused on strategic advice. |
 | 718 | Fighting Power | Combat and Player Strategy and Survival. |
 | 720 | Plan to be deep | Character Progression and Player Strategy and Survival; verify depth/progression assumptions. |
@@ -207,8 +207,6 @@ These are the gaps revealed by the cross-reference. They should be considered ad
 | Resting and Recovery | Turn Scheduling and Energy explain action timing, not the player action of resting, waiting, or recovering. | Resting Commands (620); player advice in Take a Break (815), though that post is not itself a mechanic description. |
 | Targeting and Inspection | Perception and Input do not clearly explain selecting a target, inspecting a creature/location, and obtaining detailed information. Avoid merging all of this into generic perception. | Looking Commands (632); Information Awareness (809); Playing the Game (337). |
 | Monster Knowledge | Perception is about noticing what is currently present; Monster Memories is about retained information learned about creatures. These are different player-facing concepts. | Monster Memories (552); Information Awareness (809); Help Commands (640). |
-| Player Strategy and Survival | A large portion of the legacy guide is advice, tactics, and decision-making rather than descriptions of mechanics. A curated guide is a better destination than forcing every tip into a mechanic article. | A Players’ Guide (347); Some Basic Game Hints (440); Face-palm Tips (724); Surviving to Dungeon Level 31 / 36 (726); and the other strategy posts in §2.7. |
-| Getting Started | The current candidate list starts at Character Creation but has no article that introduces the first play session, basic goals, and the path into normal play. Could be an introductory article rather than a mechanic. | A quick demonstration (329); The Basics (434); Getting Started (438); Start simple (758). |
 | Messages and Notifications | Input describes how player actions enter the game; it does not describe how the game communicates results, warnings, and events back to the player. | Message Commands (634). |
 | Character Status and Information | Attributes and Map Knowledge do not explain how current character condition and game status are presented to the player. Add only if this is a distinct current UI concept. | Game Status Commands (636); Character Characteristics (451); Information Awareness (809). |
 | Transformations | Abilities may describe activation, but a transformation can change an actor's form and available behavior over time. Add only if this is a reusable framework mechanic. | Shape Changes (606). |
@@ -216,12 +214,17 @@ These are the gaps revealed by the cross-reference. They should be considered ad
 
 ### Game Catalog topics — deferred game-specific content
 
-These are approved subject areas for the future **Game Catalog**, not additions to the framework-mechanics topic list.
+These are approved subject areas for the future **Game Catalog**. The Game Guide explains the general god system and the player's objectives; the Game Catalog supplies detailed reference listings of the specific content.
 
 | Topic | Scope | Legacy source |
 |---|---|---|
-| Gods | Game-specific gods, their identities, lore, roles, relationships, and interactions. | Great Ones (106) |
-| Winning the Game | Game-specific objectives, victory conditions, and the progression or events required to complete the game. | Winning The Game (529); The Aim of the Game (436) |
+| Specific Gods | Individual gods, their identities, lore, roles, relationships, and game-specific details. | Great Ones (106) |
+| Items | Game-specific item listings and descriptions. | Items and item-reference material |
+| Rods | Specific rod listings and descriptions. | Future vanilla Angband content inventory |
+| Staffs | Specific staff listings and descriptions. | Future vanilla Angband content inventory |
+| Weapons | Specific weapon listings and descriptions. | Future vanilla Angband content inventory |
+| Fixed Artifacts | Specific fixed artifact listings, properties, and lore. | Regarding Artifacts (788); future vanilla Angband content inventory |
+| Armor | Specific armor listings and descriptions. | Ego armor posts; future vanilla Angband content inventory |
 
 ### Topics not recommended as new framework mechanics
 
@@ -249,9 +252,8 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 
 To keep the Game Play section coherent, I recommend three kinds of content:
 
-1. **Framework-mechanics articles:** The 49 current candidate topics, subject to implementation review and validation.
-2. **Player guides:** Getting Started and a curated Player Strategy and Survival guide. These explain how to approach the game rather than how an individual system works.
-3. **Game Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including Gods and Winning the Game, as well as creature, item, spell, race, class, and lore reference material. Work remains deferred until the framework refactor is complete.
+1. **Game Guide articles:** Framework mechanics plus the consolidated Getting Started, Exploration, Strategy, and Winning the Game guide and the general Gods article.
+2. **Game Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
 4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support.
 
 This avoids treating all 135 historical posts as 135 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
