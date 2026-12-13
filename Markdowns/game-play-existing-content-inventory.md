@@ -325,6 +325,7 @@ These topics belong to the future **Game Catalog** documentation area, not the c
 | Flasks and Fuel | Lists and describes flasks of oil and other fuel items. | Flask and fuel entries discovered during the future vanilla Angband content inventory |
 | Gold and Treasure | Describes the game's gold, gems, and other treasure objects. | Gold and treasure entries discovered during the future vanilla Angband content inventory |
 | Light Sources | Lists and describes torches, lanterns, and other light sources. | Light-source entries discovered during the future vanilla Angband content inventory |
+| Miscellaneous Objects | Lists and describes other general object types that do not fit the main item families. | Miscellaneous object entries discovered during the future vanilla Angband content inventory |
 | Potions | Lists and describes the potions available in the game. | Potions (183); potion entries discovered during the future vanilla Angband content inventory |
 | Rings | Lists and describes the game's rings and their properties. | Ring entries discovered during the future vanilla Angband content inventory |
 | Rods | Lists and describes the rods available in the game. | Rod entries discovered during the future vanilla Angband content inventory |
