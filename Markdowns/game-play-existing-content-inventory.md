@@ -252,7 +252,7 @@ These posts are included in the 135-post Game Guide category inventory because t
 
 ## 4. Framework-mechanics candidates extracted from the legacy inventory
 
-The legacy posts contain some useful pointers to generic mechanics, but their titles and descriptions often mix framework behavior with specific game content. The following are **candidate mechanics only**, not confirmed features or approved articles. Each must be traced through the current `AngbandOS.Core` implementation before entering the active catalog.
+The legacy posts contain some useful pointers to generic mechanics, but their titles and descriptions often mix framework behavior with specific game content. The following are **candidate mechanics only**, not confirmed features or approved articles. The rows are separate article candidates where the subject warrants independent treatment; each must be traced through the current `AngbandOS.Core` implementation before entering the active catalog. In particular, perception, map knowledge, armor, economy, death, and save/restore are separate candidates rather than subsections of broader topics.
 
 | Candidate framework mechanic | Legacy posts that may help identify questions |
 |---|---|
@@ -261,18 +261,24 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Character progression and advancement mechanics | Character Classes; Skills; Getting Started |
 | Turn scheduling, energy, speed, and action timing | A note on speed; command and movement posts |
 | Movement and action resolution | Movement Commands; Alter Commands |
-| Visibility, line of sight, perception, and map knowledge | Symbols On Your Map; Features that block/do not block line of sight; The dungeon is dark; Looking Commands |
+| Visibility and line of sight | Features that block/do not block line of sight; The dungeon is dark |
+| Perception mechanics | Looking Commands; visibility-related posts (questions to validate against the framework) |
+| Map knowledge and mapping | Symbols On Your Map; Looking Commands |
 | Dungeon/level generation and transitions | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
 | Terrain interaction, doors, mining, and traps | Mining; Traps; Alter Commands |
 | Combat resolution and attack delivery | Attacking monsters; A Fighting Chance; Missile Damage; Throwing and Missile Weapons |
-| Damage, defense, armor, and mitigation calculations | Your Armor Class; Non-melee attacks and resistances |
+| Damage, defense, and mitigation calculations | Non-melee attacks and resistances |
+| Armor and armor-class mechanics | Your Armor Class; armor-related legacy posts (generic mechanics only) |
 | Generic actor/monster turn and action mechanics | Attacking monsters; Monster status effects; Monster Memories |
 | Status effects, resistance, and effect application | Monster status effects; Non-melee attacks and resistances |
 | Generic spellcasting and ability activation mechanics | Spells; Prayers; Spell Commands; Magical Object Commands |
 | Item creation, placement, pickup, carrying, and use mechanics | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
 | Identification and player knowledge mechanics | Identifying your items; Items; Game Status Commands |
-| Shops, transactions, and generic economy mechanics | The Town Level; Town Buildings; Black Market Deals |
-| Death, save/restore, and game-state transitions | Upon Death and Dying; Saving and Exiting Commands |
+| Shops and transaction mechanics | The Town Level; Town Buildings; Black Market Deals |
+| Economy and resource-value mechanics | Black Market Deals; On Depth and Item Value (generic economy questions only) |
+| Death mechanics | Upon Death and Dying |
+| Save and restore mechanics | Saving and Exiting Commands |
+| Game-state transitions | Upon Death and Dying; Saving and Exiting Commands (transition behavior only) |
 | Input, command dispatch, and player interaction | Playing the Game; Command Descriptions; command-specific posts |
 
 ### Explicitly excluded from the current framework catalog
