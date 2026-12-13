@@ -265,6 +265,8 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Energy | Explains how actions consume and accumulate energy and how energy affects action timing. | A note on speed; command and movement posts |
 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. | A note on speed |
 | Movement | Explains how characters move through the world and how movement attempts are handled. | Movement Commands; Alter Commands |
+| Running | Explains how characters move quickly across explored areas and how running responds to obstacles and interruptions. | Running commands; You can RUN AWAY; RUN AWAY! |
+| Searching | Explains how characters search nearby areas for hidden features and other discoveries. | Exploring the Dungeon; Looking Commands; Searching-related commands |
 | Visibility | Explains when locations and creatures are visible to the player. | The dungeon is dark; visibility-related posts |
 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. | Exploring the Dungeon; legacy world and level-transition descriptions |
 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. | Features that block/do not block line of sight |
@@ -275,7 +277,9 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. | Staircases, Secret Doors, Passages, and Rooms; Alter Commands |
 | Mining | Explains how characters alter or remove terrain through mining. | Mining |
 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. | Traps |
-| Combat | Explains how attacks are made and resolved, including how attacks connect with targets. | Attacking monsters; A Fighting Chance; Missile Damage; Throwing and Missile Weapons |
+| Combat | Explains how attacks are made and resolved, including how attacks connect with targets. | Attacking monsters; A Fighting Chance |
+| Melee | Explains how characters make close-range attacks against adjacent creatures and how those attacks are resolved. | Attacking monsters; Your Weapon; A Fighting Chance |
+| Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. | Missile Damage; Throwing and Missile Weapons; Ranged Attacks |
 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. | Non-melee attacks and resistances |
 | Armor | Explains how armor and armor class protect characters. | Your Armor Class; armor-related legacy posts |
 | Turn-Based System | Explains how actors participate in the turn-based game, receive turns, and take actions. | Attacking monsters; Monster status effects; Monster Memories |
