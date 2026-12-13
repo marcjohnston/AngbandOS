@@ -261,7 +261,7 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Races | Explains how a character's race influences its starting traits and gameplay. | Races Bonus Tables; Character Characteristics |
 | Attributes | Explains character attributes and how they influence abilities and gameplay. | Ability Scores; Stats; Skills; Stat rollers |
 | Character Progression | Explains experience, levels, advancement, and character development. | Character Classes; Skills; Getting Started |
-| Turn Scheduling and Energy | Explains how the game schedules turns, how actions consume and accumulate energy, and how energy determines when actors may act. | A note on speed; command and movement posts |
+| Turn Scheduling and Energy | Explains the turn-based system, how the game schedules actor turns, how actions consume and accumulate energy, and how energy and speed determine when actors may act. | A note on speed; command and movement posts; Attacking monsters; Monster status effects; Monster Memories |
 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. | A note on speed |
 | Movement | Explains how characters move through the world and how movement attempts are handled. | Movement Commands; Alter Commands |
 | Running | Explains how characters move quickly across explored areas and how running responds to obstacles and interruptions. | Running commands; You can RUN AWAY; RUN AWAY! |
@@ -282,7 +282,6 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. | Missile Damage; Throwing and Missile Weapons; Ranged Attacks |
 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. | Non-melee attacks and resistances |
 | Armor | Explains how armor and armor class protect characters. | Your Armor Class; armor-related legacy posts |
-| Turn-Based System | Explains how actors participate in the turn-based game, receive turns, and take actions. | Attacking monsters; Monster status effects; Monster Memories |
 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. | Monster status effects |
 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. | Non-melee attacks and resistances |
 | Casting | Explains how characters cast spells and how casting is performed and resolved. | Spells; Prayers; Spell Commands |
