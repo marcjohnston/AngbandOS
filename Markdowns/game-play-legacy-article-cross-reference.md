@@ -61,7 +61,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 335 | Attacking monsters | Combat and Melee; separate general resolution from close-range attack behavior. |
 | 361 | Spells | Casting; individual spells and spell lists are deferred game-specific content. |
 | 363 | Prayers | Casting or Abilities, depending on the current implementation; individual prayers are deferred. |
-| 552 | Monster Memories | **New topic recommended: Creature Knowledge.** Covers what the player learns and remembers about creatures; do not mix this with perception of currently visible creatures. |
+| 552 | Monster Memories | **New topic recommended: Monster Knowledge.** Covers what the player learns and remembers about creatures; do not mix this with perception of currently visible creatures. |
 | 554 | Your Weapon | Items and Melee; listed once here although it appeared in two source-inventory subsections. |
 | 557 | Your Armor Class | Armor. |
 | 559 | Monster status effects | Timed Effects; verify which effects are temporary and how they apply to actors. |
@@ -178,7 +178,7 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 | 776 | Get away NOW! | Running and Player Strategy and Survival. |
 | 782 | Try a Different Strategy | Player Strategy and Survival. |
 | 807 | RUN AWAY! | Running and Player Strategy and Survival; overlaps with posts 774 and 776. |
-| 809 | Information Awareness | Perception, Map Knowledge, Creature Knowledge, and Player Strategy and Survival. |
+| 809 | Information Awareness | Perception, Map Knowledge, Monster Knowledge, and Player Strategy and Survival. |
 | 815 | Take a Break | Player Strategy and Survival; this is advice, not a game mechanic. |
 
 ### 2.8 FAQ, support, and developer-facing posts
@@ -206,7 +206,7 @@ These are the gaps revealed by the cross-reference. They should be considered ad
 | Light and Darkness | Visibility and Line of Sight explain whether something can be seen and what blocks sight, but not light sources, darkness, and effects of illumination. | Within The Dungeon (515); The dungeon is dark (772); Dark monsters are hard to see (828). |
 | Resting and Recovery | Turn Scheduling and Energy explain action timing, not the player action of resting, waiting, or recovering. | Resting Commands (620); player advice in Take a Break (815), though that post is not itself a mechanic description. |
 | Targeting and Inspection | Perception and Input do not clearly explain selecting a target, inspecting a creature/location, and obtaining detailed information. Avoid merging all of this into generic perception. | Looking Commands (632); Information Awareness (809); Playing the Game (337). |
-| Creature Knowledge | Perception is about noticing what is currently present; Monster Memories is about retained information learned about creatures. These are different player-facing concepts. | Monster Memories (552); Information Awareness (809); Help Commands (640). |
+| Monster Knowledge | Perception is about noticing what is currently present; Monster Memories is about retained information learned about creatures. These are different player-facing concepts. | Monster Memories (552); Information Awareness (809); Help Commands (640). |
 | Player Strategy and Survival | A large portion of the legacy guide is advice, tactics, and decision-making rather than descriptions of mechanics. A curated guide is a better destination than forcing every tip into a mechanic article. | A Players’ Guide (347); Some Basic Game Hints (440); Face-palm Tips (724); Surviving to Dungeon Level 31 / 36 (726); and the other strategy posts in §2.7. |
 | Getting Started | The current candidate list starts at Character Creation but has no article that introduces the first play session, basic goals, and the path into normal play. Could be an introductory article rather than a mechanic. | A quick demonstration (329); The Basics (434); Getting Started (438); Start simple (758). |
 | Messages and Notifications | Input describes how player actions enter the game; it does not describe how the game communicates results, warnings, and events back to the player. | Message Commands (634). |
@@ -240,7 +240,7 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 
 To keep the Game Play section coherent, I recommend three kinds of content:
 
-1. **Mechanics articles:** The existing 42 topics, plus only the additional mechanics that survive implementation review (for example, Light and Darkness, Resting and Recovery, Targeting and Inspection, and Creature Knowledge).
+1. **Mechanics articles:** The existing 42 topics, plus only the additional mechanics that survive implementation review (for example, Light and Darkness, Resting and Recovery, Targeting and Inspection, and Monster Knowledge).
 2. **Player guides:** Getting Started and a curated Player Strategy and Survival guide. These explain how to approach the game rather than how an individual system works.
 3. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support, and separate game-specific reference material deferred until the content phase.
 
