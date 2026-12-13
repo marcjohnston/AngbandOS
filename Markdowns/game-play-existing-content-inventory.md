@@ -331,7 +331,7 @@ Generic mechanics that support these content types remain eligible. For example,
 
 ### Disposition rule
 
-The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the new catalog. For the current phase, mine it only for generic mechanics questions; mark specific content as **Deferred — game-specific** or **Out of scope — Cthangband-specific**. The future **Game Catalog** phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
+The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the framework-mechanics catalog. For the current phase, mine it only for generic mechanics questions; mark game-specific subjects as **Deferred — Game Catalog** or **Out of scope — Cthangband-specific**. The Game Catalog phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
 
 ## 5. Intake limitations and next steps
 
