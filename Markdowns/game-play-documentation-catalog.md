@@ -9,13 +9,14 @@
 
 ## 1. Purpose
 
-The purpose of this initiative is to create a comprehensive, accurate, player-facing explanation of AngbandOS: its gameplay systems, mechanics, rules, content, and observable behaviors.
+The purpose of this initiative is to document the gameplay framework implemented by `AngbandOS.Core` at the level of player-observable systems, rules, and mechanics. The documentation must explain how the framework works without depending on any particular game's races, classes, monsters, spells, items, numerical balance tables, lore, or other setting/content definitions.
 
-The result should become the authoritative player reference for understanding how the game works and how to play it. It is not a collection of disconnected tips, a source-code reference, or a reproduction of configuration definitions.
+Game Play documentation is therefore divided into two distinct stages and subject areas:
 
-Documentation must describe the game AngbandOS actually implements today. Original Angband is an important source of historical and conceptual context, but the current AngbandOS implementation is authoritative whenever behavior differs.
+1. **Framework mechanics (current scope):** explain the reusable gameplay systems and mechanics that `AngbandOS.Core` implements. This is the only Game Play content to be inventoried and documented now.
+2. **Game-specific content (future scope):** document the content of a particular game built on the framework. This work is explicitly deferred until the AngbandOS framework refactor is complete, expected in approximately another year. At that point, the target will be **vanilla Angband content only**. Cthangband-specific content is excluded; AngbandOS's historical origin as a Cthangband refactor does not make Cthangband the documentation target.
 
-This document establishes the goals, boundaries, discovery approach, and working conventions for building the Game Play documentation catalog. It is the starting point for that work, not a completed inventory. No topic inventory or implementation research is implied to have been completed.
+The immediate goal is a player-oriented explanation of the mechanics of everything in the framework, not a catalog of the content currently configured in the game. This document establishes the goals, boundaries, discovery approach, and working conventions for that framework-only effort.
 
 ## 2. Relationship to the three Wiki documentation areas
 
@@ -77,7 +78,7 @@ Potential subject areas to investigate include, but are not limited to:
 - Death, recovery, escape, recall, and other major game-state transitions.
 - Other systems or behaviors discovered in the current implementation or original Angband.
 
-These are discovery prompts, not an approved final taxonomy or a claim that each bullet requires exactly one article. The catalog will establish the actual hierarchy after the source and gameplay inventories have been examined.
+These are discovery prompts, not an approved final taxonomy or a claim that each bullet requires exactly one article. Under the current scope, include a subject only when it describes reusable framework behavior. A mechanic must not be included merely because the current game happens to configure or expose a particular content type.
 
 ## 5. Scope boundaries and article granularity
 
@@ -93,11 +94,21 @@ Do not create one article for every C# class, method, or configuration property.
 
 Avoid both extremes: a handful of broad articles that leave important behavior unexplained, and an enormous set of shallow articles that fragment related information without helping players.
 
-### Scope decision to resolve during discovery
+### Explicit exclusions from the current scope
 
-The exact treatment of individual game-content entries remains to be decided. Discovery must determine whether the Game Guide should include individual reference articles for every applicable race, class, monster, spell, item, artifact, and similar entry, or whether some subjects should be covered through system articles, grouped references, or in-game data.
+Do not create or retain framework-catalog topics that document specific game content or its balance/data. This includes, but is not limited to:
 
-Do not assume that every individual content instance automatically requires a separate article. Record candidates and make this decision deliberately as the catalog takes shape.
+- Character races, classes, backgrounds, professions, or other selectable identities.
+- Specific character/stat/ability bonus tables, starting values, progression tables, and balance formulas tied to game content.
+- Individual monsters, monster groups, monster lore, and monster-specific abilities.
+- Individual spells, prayers, magical realms, and spell lists.
+- Specific items, weapons, armor, artifacts, ego-item families, potions, devices, and their data tables.
+- Specific gods, factions, setting lore, named opponents, quests, and win-condition lore.
+- Game-specific dungeon populations, fixed content lists, and numerical content/balance tables.
+
+The framework may still need articles explaining the generic mechanics that make these things work. For example, document how attributes influence actions only if that is a reusable framework rule; do not document the Angband stat table or the specific stats/races/classes that use it. Document the generic monster-turn/AI/combat mechanisms, not individual monsters. Document the spellcasting system, not Angband's spell list or realms.
+
+The deferred content phase will be planned separately after the framework is complete. Its source baseline will be vanilla Angband. Cthangband-specific material is not a target and must not be used to define the future content catalog.
 
 ## 6. Sources for discovering the catalog
 
@@ -109,9 +120,9 @@ The current source code is the authority for what AngbandOS does now. Inspect it
 
 ### 6.2 Original Angband
 
-Original Angband provides a baseline for inherited gameplay concepts and mechanics. It helps identify subjects that may otherwise be overlooked and provides context for understanding how AngbandOS evolved.
+Original Angband is **not a current discovery or content source** for this framework-only phase. The future game-specific content phase will use vanilla Angband as its content target, after the framework refactor is complete.
 
-The specific original Angband source/version used as the comparison baseline should be recorded when selected. Original behavior is not proof of current AngbandOS behavior.
+Do not use Cthangband as the target content baseline. AngbandOS's refactoring history from Cthangband is historical context only; it does not establish Cthangband content as in-scope.
 
 ### 6.3 AngbandOS Git history
 
@@ -123,17 +134,18 @@ History should be analyzed for feature and behavior changes, not treated as a on
 
 Compare discoveries from the current implementation, original Angband, and AngbandOS history. Reconcile overlapping names and concepts, identify gaps, and determine whether a candidate is a distinct topic, a subtopic, a content entry, or an implementation detail that belongs elsewhere.
 
-## 7. Original Angband relationship
+## 7. Framework/content separation
 
-For applicable topics, record how AngbandOS relates to original Angband. Use these classifications as research findings, not assumptions:
+Every candidate topic must be classified before it enters the active catalog:
 
-- **Retained:** The relevant behavior is substantially carried forward.
-- **Modified:** The behavior exists in both, but AngbandOS changes how it works.
-- **New in AngbandOS:** The gameplay behavior has no identified counterpart in the selected original Angband baseline.
-- **Removed or replaced:** Original behavior is absent or has been superseded in AngbandOS.
-- **Not applicable / undetermined:** A comparison is not relevant or has not yet been established.
+- **Framework mechanic:** reusable behavior implemented by `AngbandOS.Core`; eligible for the current catalog.
+- **Game-specific content:** data, definitions, balance, lore, or named instances belonging to a particular game; excluded from the current catalog and deferred.
+- **Framework implementation detail:** internal code/API behavior that has no player-facing mechanical meaning; belongs in Developer documentation.
+- **Designer configuration reference:** configuration classes/properties and their authoring semantics; belongs in Game Designer documentation.
 
-An article should explain differences when they matter to a player's understanding. Historical details should not overwhelm the explanation of current gameplay.
+A framework mechanic does not become game-specific merely because the current AngbandOS game uses it. Conversely, a content definition does not become a framework mechanic merely because it is represented by a Core configuration class.
+
+During the current phase, do not add original-Angband-versus-AngbandOS content comparison fields to framework topic records. That comparison belongs to the future vanilla Angband content phase. Historical code lineage may be noted only when it helps explain a framework design decision.
 
 ## 8. Catalog organization and topic records
 
@@ -148,7 +160,6 @@ A topic record should ultimately capture:
 - Concise description and scope.
 - Discovery and documentation status.
 - Priority, when useful.
-- Original Angband relationship, when applicable.
 - Related gameplay topics.
 - Relevant AngbandOS source files, types, and methods once investigated.
 - Related Game Designer or Developer documentation, where useful.
@@ -159,8 +170,8 @@ The initial catalog should favor readable Markdown and clear topic records. If i
 
 ## 9. Discovery and documentation workflow
 
-1. **Establish the discovery baseline.** Identify the AngbandOS source revision and original Angband baseline to be examined.
-2. **Discover candidate topics.** Inventory gameplay concepts from original Angband, current AngbandOS source, and AngbandOS history.
+1. **Establish the framework baseline.** Identify the AngbandOS source revision and confirm the boundaries of `AngbandOS.Core` for this phase.
+2. **Discover candidate mechanics.** Inventory reusable player-observable mechanics from the current AngbandOS framework source and relevant AngbandOS history. Do not use Cthangband or vanilla Angband content inventories to seed the current catalog.
 3. **Build the proposed hierarchy.** Group candidates into systems, mechanics, concepts, and any agreed content-reference categories.
 4. **Reconcile and review.** Remove duplicates, resolve boundaries, identify missing subjects, and review the proposed catalog before treating it as the working inventory.
 5. **Investigate each topic.** Trace current behavior through the implementation. Record calculations, influencing factors, conditions, interactions, exceptions, and relevant configuration or UI behavior where these affect the player-facing explanation.
@@ -171,9 +182,9 @@ The initial catalog should favor readable Markdown and clear topic records. If i
 
 ### Initial milestone
 
-The first milestone is **catalog discovery and review only**. It should produce a proposed, source-informed topic hierarchy with stable topic IDs, scope descriptions, and recorded uncertainties. It should not begin bulk article drafting or Wiki publishing. Review the catalog and agree on its boundaries before detailed topic investigations and article production.
+The first milestone is **framework-mechanics catalog discovery and review only**. It should produce a proposed, source-informed hierarchy of reusable mechanics with stable topic IDs, scope descriptions, and recorded uncertainties. It should not begin bulk article drafting or Wiki publishing until the hierarchy is reviewed.
 
-The first source-intake pass has now been completed for the existing published WordPress Game Guide posts. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md) for the 135-post inventory, preliminary subject map, duplicates, and legacy-content cautions. This is only one discovery input; current AngbandOS implementation analysis, Git-history analysis, and original Angband comparison remain outstanding.
+The existing WordPress Game Guide intake is retained as a historical source inventory only. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md). Its legacy content-reference subjects, stat tables, races, classes, monsters, spells, items, and lore are not active candidates for the current framework catalog. Extract only generic mechanic subjects from that inventory, and validate each against the current framework implementation. The inventory must not be treated as a source of in-scope game content.
 
 ## 10. Status conventions
 
@@ -220,8 +231,8 @@ The published Wiki area is named **Game Guide** in the existing Wiki architectur
 
 Record decisions that must be made during catalog discovery. Resolve them explicitly rather than silently embedding assumptions in the topic hierarchy.
 
-- [ ] Select and record the original Angband source/version used as the comparison baseline.
-- [ ] Decide how individual content entries (races, classes, monsters, spells, items, artifacts, and similar content) are represented.
+- [ ] Define the exact framework boundary and source revision for the current `AngbandOS.Core` mechanics inventory.
+- [ ] Define how to flag and exclude game-specific content encountered during framework discovery.
 - [ ] Define the practical boundary between a standalone article, a section within a system article, and a grouped reference.
 - [ ] Establish the final topic ID convention after the initial hierarchy is understood.
 - [ ] Establish the preferred source-reference format for implementation findings.
@@ -229,4 +240,4 @@ Record decisions that must be made during catalog discovery. Resolve them explic
 
 ---
 
-**Current state:** The purpose, goals, boundaries, discovery sources, and process are established. The existing WordPress Game Guide posts have been inventoried in a companion document. The consolidated gameplay topic catalog has not yet been compiled or validated against current AngbandOS source.
+**Current state:** The current phase is limited to reusable framework mechanics implemented by `AngbandOS.Core`. Game-specific content is deferred until the framework refactor is complete; the future content target is vanilla Angband only, not Cthangband. The existing WordPress Game Guide posts have been inventoried as historical input, but the framework mechanics catalog has not yet been compiled or validated against current source.
