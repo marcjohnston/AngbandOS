@@ -297,14 +297,14 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Help | Explains how players access and use in-game help and reference information. | Help Commands; Frequently Asked Questions |
 | Input | Explains how player input is received and interpreted. | Playing the Game; Command Descriptions; command-specific posts |
 | Scent | Explains how scent information is produced and used to track or locate creatures. | Monster Memories; perception-related implementation |
-| Getting Started, Exploration, and Level Navigation | Introduces players to exploring the game world, navigating areas and passages, using stairs, and traveling between levels. | A quick demonstration; The Basics; Getting Started; Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
+| Getting Started, Exploration, Strategy, and Winning the Game | Guides players from their first steps through exploration and level navigation, explains the game's objectives and path to victory, and brings together practical strategy and survival advice. It is a player-facing guide rather than a description of one framework mechanic. | A quick demonstration; The Basics; Getting Started; Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms; The Aim of the Game; Winning The Game; A Players’ Guide to Angband; Some Basic Game Hints; survival and tactics posts |
+| Gods | Explains the role of gods in the game and how players encounter or interact with the god system, without listing or detailing individual gods. | Great Ones; god-related mechanics and player-facing interactions |
 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. | The dungeon is dark; Dark monsters are hard to see |
 | Resting and Recovery | Explains how characters rest, wait, and recover during play. | Resting Commands |
 | Targeting and Inspection | Explains how players select targets and inspect creatures, locations, and other visible details. | Looking Commands; Information Awareness |
 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. | Monster Memories; Information Awareness |
 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. | Message Commands |
 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. | Game Status Commands; Character Characteristics |
-| Player Strategy and Survival | Collects practical guidance for making decisions, managing risks, and surviving during play. | A Players’ Guide to Angband; Some Basic Game Hints; survival and tactics posts |
 
 ### Game Catalog topics — deferred game-specific content
 
@@ -312,8 +312,13 @@ These topics belong to the future **Game Catalog** documentation area, not the c
 
 | Topic | Description / summary | Legacy posts that may help identify questions |
 |---|---|---|
-| Gods | Documents the gods associated with the game, including their identities, roles, relationships, lore, and any game-specific interactions. | Great Ones (106); other god- or deity-related content discovered during the future vanilla Angband content inventory |
-| Winning the Game | Explains the game's objectives, victory conditions, and the game-specific progression or events required to complete the game. | Winning The Game (529); The Aim of the Game (436) |
+| Specific Gods | Provides the reference listing of individual gods, including their identities, descriptions, lore, relationships, and game-specific details. The general role of the god system belongs in the Game Guide. | Great Ones (106); individual god entries discovered during the future vanilla Angband content inventory |
+| Items | Provides the game-specific item catalog and item listings. | Items and item-reference material discovered during the future vanilla Angband content inventory |
+| Rods | Lists and describes the specific rods available in the game. | Rod entries discovered during the future vanilla Angband content inventory |
+| Staffs | Lists and describes the specific staffs available in the game. | Staff entries discovered during the future vanilla Angband content inventory |
+| Weapons | Lists and describes the specific weapons available in the game. | Weapon entries discovered during the future vanilla Angband content inventory |
+| Fixed Artifacts | Lists and describes the game's fixed artifacts and their specific properties and lore. | Fixed artifact entries discovered during the future vanilla Angband content inventory |
+| Armor | Lists and describes the specific armor available in the game. | Armor entries discovered during the future vanilla Angband content inventory |
 
 ### Explicitly excluded from the current framework catalog
 
@@ -324,7 +329,7 @@ Do not create active framework topics from the following legacy content, and do 
 - Named monsters, monster lists, monster symbols, lore, and individual monster abilities.
 - Specific spells, prayers, spell realms, spell lists, and class-specific magic.
 - Specific items, weapons, armor, ego items, artifacts, potions, devices, item lists, and item-generation tables.
-- Gods, factions, named characters/opponents, setting lore, quests, and game-specific victory objectives are excluded from the framework catalog and belong in the deferred **Game Catalog**.
+- Individual gods, factions, named characters/opponents, setting lore, quests, and specific game-content listings are excluded from framework articles and belong in the deferred **Game Catalog**. The Game Guide may explain the general god system without cataloging individual gods.
 - Any Cthangband-specific content or assumptions.
 
 Generic mechanics that support these content types remain eligible. For example, the catalog may cover how a generic actor attacks, how an effect is resisted, how an item is identified, or how a spell action is resolved, provided the behavior is genuinely implemented as reusable framework functionality.
