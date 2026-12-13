@@ -272,7 +272,8 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. | Features that block/do not block line of sight |
 | Perception | Explains how characters notice or discover information about their surroundings and other creatures. | Looking Commands; visibility-related posts |
 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. | Symbols On Your Map; Looking Commands |
-| Dungeons and Levels | Explains how dungeon levels are created and how characters travel between levels and locations. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
+| Experience Levels | Explains how characters gain experience, advance in level, and what reaching a new level means during play. | Character Classes; Skills; Getting Started |
+| Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters during play. | player survival and food-related legacy content |
 | Terrain | Explains how characters interact with terrain and environmental features. | Alter Commands; Exploring the Dungeon |
 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. | Staircases, Secret Doors, Passages, and Rooms; Alter Commands |
 | Mining | Explains how characters alter or remove terrain through mining. | Mining |
