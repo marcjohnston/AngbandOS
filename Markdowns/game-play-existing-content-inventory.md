@@ -257,6 +257,8 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Article | Description / summary | Legacy posts that may help identify questions |
 |---|---|---|
 | Character Creation | Explains how a new character is created and enters the game. | Creating a Character; Character Name |
+| Character Classes | Explains how a character's class shapes its starting abilities and the options available during play. | Character Classes; Classes; Character Characteristics |
+| Races | Explains how a character's race influences its starting traits and gameplay. | Races Bonus Tables; Character Characteristics |
 | Attributes | Explains character attributes and how they influence abilities and gameplay. | Ability Scores; Stats; Skills; Stat rollers |
 | Character Progression | Explains experience, levels, advancement, and character development. | Character Classes; Skills; Getting Started |
 | Turn Scheduling | Explains how the game schedules turns and determines when actors may act. | A note on speed; command and movement posts |
@@ -264,6 +266,7 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. | A note on speed |
 | Movement | Explains how characters move through the world and how movement attempts are handled. | Movement Commands; Alter Commands |
 | Visibility | Explains when locations and creatures are visible to the player. | The dungeon is dark; visibility-related posts |
+| Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. | Exploring the Dungeon; legacy world and level-transition descriptions |
 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. | Features that block/do not block line of sight |
 | Perception | Explains how characters notice or discover information about their surroundings and other creatures. | Looking Commands; visibility-related posts |
 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. | Symbols On Your Map; Looking Commands |
@@ -283,11 +286,14 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Mutations | Explains how mutations are acquired, affect characters, and influence gameplay. | Character Characteristics; mutation-related implementation |
 | Items | Explains how items appear, are collected, carried, equipped, and used. | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
 | Shops | Explains buying, selling, prices, and shop interactions. | The Town Level; Town Buildings; Black Market Deals |
+| Town Level | Explains the town as a place to visit shops, interact with townspeople, and prepare for adventures. | The Town Level; Townspeople; Town Buildings |
 | Economy | Explains value, costs, rewards, and other resources. | Black Market Deals; On Depth and Item Value |
 | Death | Explains what happens when a character dies. | Upon Death and Dying |
 | Save and Restore | Explains how a game is saved and later resumed. | Saving and Exiting Commands |
 | Game State | Explains major changes in game state as play progresses. | Upon Death and Dying; Saving and Exiting Commands |
+| Help | Explains how players access and use in-game help and reference information. | Help Commands; Frequently Asked Questions |
 | Input | Explains how player input is received and interpreted. | Playing the Game; Command Descriptions; command-specific posts |
+| Scent | Explains how scent information is produced and used to track or locate creatures. | Monster Memories; perception-related implementation |
 ### Explicitly excluded from the current framework catalog
 
 Do not create active framework topics from the following legacy content, and do not carry its tables or values into current documentation:
