@@ -257,28 +257,28 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Article | Description / summary | Legacy posts that may help identify questions |
 |---|---|---|
 | Character creation | Explains how a new character is created and enters the game, including the initial conditions that shape the start of play. | Creating a Character; Character Name |
-| Attributes and derived values | Explains character attributes and how they influence abilities, actions, and other gameplay calculations, without listing specific stat values or bonus tables. | Ability Scores; Stats; Skills; Stat rollers |
-| Character progression and advancement | Explains how characters develop during play, including experience, levels, advancement, and changes to their capabilities. | Character Classes; Skills; Getting Started |
-| Turn scheduling, energy, speed, and action timing | Explains how turns and actions are timed, how speed affects the pace of play, and when characters and other actors get to act. | A note on speed; command and movement posts |
-| Movement and action resolution | Explains how movement and other actions are performed, what determines whether an action succeeds, and how the game responds. | Movement Commands; Alter Commands |
+| Attributes | Explains character attributes and how they influence abilities, actions, and other gameplay calculations, without listing specific stat values or bonus tables. | Ability Scores; Stats; Skills; Stat rollers |
+| Character Progression | Explains how characters develop during play, including experience, levels, advancement, and changes to their capabilities. | Character Classes; Skills; Getting Started |
+| Turn Scheduling, Energy, and Speed | Explains how turns and actions are timed, how speed affects the pace of play, and when characters and other actors get to act. | A note on speed; command and movement posts |
+| Movement | Explains how movement and other actions are performed, what determines whether an action succeeds, and how the game responds. | Movement Commands; Alter Commands |
 | Visibility and line of sight | Explains when locations and creatures can be seen, including how walls, terrain, and other obstructions affect sight. | Features that block/do not block line of sight; The dungeon is dark |
 | Perception | Explains how characters notice or discover information about their surroundings and other creatures, beyond simply whether something is visible. | Looking Commands; visibility-related posts |
 | Map knowledge | Explains how explored areas and discovered information appear on the player's map, including what the map remembers and how that knowledge changes. | Symbols On Your Map; Looking Commands |
-| Dungeon and level generation and transitions | Explains how dungeon levels are created and how characters travel between levels and locations. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
+| Dungeons and Levels | Explains how dungeon levels are created and how characters travel between levels and locations. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
 | Terrain interaction, doors, mining, and traps | Explains how characters interact with terrain, open or alter features, mine, and encounter or trigger traps. | Mining; Traps; Alter Commands |
-| Combat resolution and attack delivery | Explains how attacks are made and resolved, including the different ways characters can attack and how attacks connect with their targets. | Attacking monsters; A Fighting Chance; Missile Damage; Throwing and Missile Weapons |
-| Damage and mitigation calculations | Explains how damage is determined and how defenses, resistances, and other effects reduce or change the damage taken. | Non-melee attacks and resistances |
-| Armor and armor class | Explains how armor and armor class protect characters and affect the outcome of incoming attacks. | Your Armor Class; armor-related legacy posts |
-| Actor turns and action mechanics | Explains how creatures take turns, choose actions, and interact with the player and the surrounding world. | Attacking monsters; Monster status effects; Monster Memories |
-| Status effects, resistance, and effect application | Explains how temporary and lasting effects influence characters and creatures, how they can be resisted, and how they end. | Monster status effects; Non-melee attacks and resistances |
+| Combat | Explains how attacks are made and resolved, including the different ways characters can attack and how attacks connect with their targets. | Attacking monsters; A Fighting Chance; Missile Damage; Throwing and Missile Weapons |
+| Damage | Explains how damage is determined and how defenses, resistances, and other effects reduce or change the damage taken. | Non-melee attacks and resistances |
+| Armor | Explains how armor and armor class protect characters and affect the outcome of incoming attacks. | Your Armor Class; armor-related legacy posts |
+| Actor Turns | Explains how creatures take turns, choose actions, and interact with the player and the surrounding world. | Attacking monsters; Monster status effects; Monster Memories |
+| Status Effects and Resistance | Explains how temporary and lasting effects influence characters and creatures, how they can be resisted, and how they end. | Monster status effects; Non-melee attacks and resistances |
 | Spellcasting and ability activation | Explains how spells and activated abilities are selected and used, what can prevent their use, and how their effects take place. | Spells; Prayers; Spell Commands; Magical Object Commands |
 | Item creation, placement, pickup, carrying, and use | Explains how items appear in the world, how characters find and carry them, how equipment and inventory work, and how items are used. | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
 | Identification and player knowledge | Explains how characters learn what items and other things are, what information becomes known, and how identification changes what the player can see. | Identifying your items; Items; Game Status Commands |
-| Shops and transaction mechanics | Explains how shops work, including buying, selling, prices, and completing transactions. | The Town Level; Town Buildings; Black Market Deals |
+| Shops | Explains how shops work, including buying, selling, prices, and completing transactions. | The Town Level; Town Buildings; Black Market Deals |
 | Economy | Explains how value, costs, rewards, and other resources work, and how they affect a player's choices during the game. | Black Market Deals; On Depth and Item Value |
 | Death | Explains what happens when a character dies and the consequences for the character and the ongoing game. | Upon Death and Dying |
 | Save and restore | Explains how a game is saved and later resumed, including what progress and game state are preserved. | Saving and Exiting Commands |
-| Game-state transitions | Explains the major changes in game state that occur as play progresses or the player moves between different modes and situations. | Upon Death and Dying; Saving and Exiting Commands |
+| Game State | Explains the major changes in game state that occur as play progresses or the player moves between different modes and situations. | Upon Death and Dying; Saving and Exiting Commands |
 | Input, command dispatch, and player interaction | Explains how player input and commands work, how players request actions, and how the game responds through its controls and interface. | Playing the Game; Command Descriptions; command-specific posts |
 ### Explicitly excluded from the current framework catalog
 
