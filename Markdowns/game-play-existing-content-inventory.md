@@ -305,6 +305,16 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. | Message Commands |
 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. | Game Status Commands; Character Characteristics |
 | Player Strategy and Survival | Collects practical guidance for making decisions, managing risks, and surviving during play. | A Players’ Guide to Angband; Some Basic Game Hints; survival and tactics posts |
+
+### Game Catalog topics — deferred game-specific content
+
+These topics belong to the future **Game Catalog** documentation area, not the current framework-mechanics catalog. They are included here so the legacy source material has an explicit future destination.
+
+| Topic | Description / summary | Legacy posts that may help identify questions |
+|---|---|---|
+| Gods | Documents the gods associated with the game, including their identities, roles, relationships, lore, and any game-specific interactions. | Great Ones (106); other god- or deity-related content discovered during the future vanilla Angband content inventory |
+| Winning the Game | Explains the game's objectives, victory conditions, and the game-specific progression or events required to complete the game. | Winning The Game (529); The Aim of the Game (436) |
+
 ### Explicitly excluded from the current framework catalog
 
 Do not create active framework topics from the following legacy content, and do not carry its tables or values into current documentation:
@@ -314,14 +324,14 @@ Do not create active framework topics from the following legacy content, and do 
 - Named monsters, monster lists, monster symbols, lore, and individual monster abilities.
 - Specific spells, prayers, spell realms, spell lists, and class-specific magic.
 - Specific items, weapons, armor, ego items, artifacts, potions, devices, item lists, and item-generation tables.
-- Gods, factions, named characters/opponents, setting lore, quests, and game-specific victory objectives.
+- Gods, factions, named characters/opponents, setting lore, quests, and game-specific victory objectives are excluded from the framework catalog and belong in the deferred **Game Catalog**.
 - Any Cthangband-specific content or assumptions.
 
 Generic mechanics that support these content types remain eligible. For example, the catalog may cover how a generic actor attacks, how an effect is resisted, how an item is identified, or how a spell action is resolved, provided the behavior is genuinely implemented as reusable framework functionality.
 
 ### Disposition rule
 
-The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the new catalog. For the current phase, mine it only for generic mechanics questions; mark specific content as **Deferred — game-specific** or **Out of scope — Cthangband-specific**. The future content phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
+The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the new catalog. For the current phase, mine it only for generic mechanics questions; mark specific content as **Deferred — game-specific** or **Out of scope — Cthangband-specific**. The future **Game Catalog** phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
 
 ## 5. Intake limitations and next steps
 
@@ -333,6 +343,6 @@ Next steps:
 2. Reconcile the candidate mechanics above against the actual framework implementation; remove content-specific assumptions.
 3. Add stable topic IDs to the framework-mechanics catalog only after the hierarchy has been reviewed.
 4. Record source files and implementation paths for each confirmed mechanic.
-5. Keep game-specific content deferred until the framework refactor is complete; then plan a separate vanilla Angband content inventory.
+5. Keep Game Catalog topics deferred until the framework refactor is complete; then plan a separate vanilla Angband content inventory.
 
 Do not copy old factual claims or tables into new Game Guide articles without implementation verification.
