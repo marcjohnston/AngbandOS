@@ -218,13 +218,27 @@ These are approved subject areas for the future **Game Catalog**. The Game Guide
 
 | Topic | Scope | Legacy source |
 |---|---|---|
-| Specific Gods | Individual gods, their identities, lore, roles, relationships, and game-specific details. | Great Ones (106) |
-| Items | Game-specific item listings and descriptions. | Items and item-reference material |
-| Rods | Specific rod listings and descriptions. | Future vanilla Angband content inventory |
-| Staffs | Specific staff listings and descriptions. | Future vanilla Angband content inventory |
-| Weapons | Specific weapon listings and descriptions. | Future vanilla Angband content inventory |
-| Fixed Artifacts | Specific fixed artifact listings, properties, and lore. | Regarding Artifacts (788); future vanilla Angband content inventory |
-| Armor | Specific armor listings and descriptions. | Ego armor posts; future vanilla Angband content inventory |
+| Gods | Provides the reference listing of the individual gods, including their identities, descriptions, lore, relationships, and game-specific details. | Great Ones (106); individual god entries discovered during the future vanilla Angband content inventory |
+| Items | Introduces the game's item families and provides navigation to the item-class catalog entries. | Items and item-reference material discovered during the future vanilla Angband content inventory |
+| Amulets | Lists and describes the game's amulets and their properties. | Amulet entries discovered during the future vanilla Angband content inventory |
+| Ammunition | Lists and describes shots, arrows, and bolts. | Ammunition entries discovered during the future vanilla Angband content inventory |
+| Armor | Lists and describes protective equipment, including body armor, cloaks, shields, helmets and crowns, gloves, and boots. | Armor and equipment entries discovered during the future vanilla Angband content inventory |
+| Bows and Launchers | Lists and describes bows, slings, and crossbows used to fire ammunition. | Launcher entries discovered during the future vanilla Angband content inventory |
+| Books | Lists and describes the game's spellbooks and prayer books. | Book entries discovered during the future vanilla Angband content inventory |
+| Chests | Lists and describes chests and their game-specific properties. | Chest entries discovered during the future vanilla Angband content inventory |
+| Digging Tools | Lists and describes picks, shovels, and other tools used for digging. | Digging-tool entries discovered during the future vanilla Angband content inventory |
+| Food and Mushrooms | Lists and describes food items and mushrooms. | Food and mushroom entries discovered during the future vanilla Angband content inventory |
+| Flasks and Fuel | Lists and describes flasks of oil and other fuel items. | Flask and fuel entries discovered during the future vanilla Angband content inventory |
+| Gold and Treasure | Describes the game's gold, gems, and other treasure objects. | Gold and treasure entries discovered during the future vanilla Angband content inventory |
+| Light Sources | Lists and describes torches, lanterns, and other light sources. | Light-source entries discovered during the future vanilla Angband content inventory |
+| Potions | Lists and describes the potions available in the game. | Potions (183); potion entries discovered during the future vanilla Angband content inventory |
+| Rings | Lists and describes the game's rings and their properties. | Ring entries discovered during the future vanilla Angband content inventory |
+| Rods | Lists and describes the rods available in the game. | Rod entries discovered during the future vanilla Angband content inventory |
+| Scrolls | Lists and describes the scrolls available in the game. | Scroll entries discovered during the future vanilla Angband content inventory |
+| Staffs | Lists and describes the staffs available in the game. | Staff entries discovered during the future vanilla Angband content inventory |
+| Wands | Lists and describes the wands available in the game. | Wand entries discovered during the future vanilla Angband content inventory |
+| Weapons | Lists and describes melee weapons, including hafted weapons, polearms, and swords. | Weapon entries discovered during the future vanilla Angband content inventory |
+| Fixed Artifacts | Lists and describes the game's fixed artifacts, including their properties and lore. | Fixed artifact entries discovered during the future vanilla Angband content inventory |
 
 ### Topics not recommended as new framework mechanics
 
