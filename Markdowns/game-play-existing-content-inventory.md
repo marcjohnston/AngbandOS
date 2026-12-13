@@ -261,8 +261,7 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Races | Explains how a character's race influences its starting traits and gameplay. | Races Bonus Tables; Character Characteristics |
 | Attributes | Explains character attributes and how they influence abilities and gameplay. | Ability Scores; Stats; Skills; Stat rollers |
 | Character Progression | Explains experience, levels, advancement, and character development. | Character Classes; Skills; Getting Started |
-| Turn Scheduling | Explains how the game schedules turns and determines when actors may act. | A note on speed; command and movement posts |
-| Energy | Explains how actions consume and accumulate energy and how energy affects action timing. | A note on speed; command and movement posts |
+| Turn Scheduling and Energy | Explains how the game schedules turns, how actions consume and accumulate energy, and how energy determines when actors may act. | A note on speed; command and movement posts |
 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. | A note on speed |
 | Movement | Explains how characters move through the world and how movement attempts are handled. | Movement Commands; Alter Commands |
 | Running | Explains how characters move quickly across explored areas and how running responds to obstacles and interruptions. | Running commands; You can RUN AWAY; RUN AWAY! |
