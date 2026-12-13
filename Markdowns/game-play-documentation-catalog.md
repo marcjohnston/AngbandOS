@@ -52,7 +52,7 @@ Developer is a separate effort. The Game Play catalog may reference implementati
 
 **Purpose:** Document the game-specific content configured for the game. The Game Catalog is distinct from the framework-mechanics Game Guide: it describes what exists in the game rather than how reusable framework systems work.
 
-The Game Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. Planned subjects include gods, monsters, items, spells, races, classes, lore, and **Winning the Game**. These are catalog subjects, not framework-mechanics articles.
+The Game Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Guide will explain the general god system and include the player's objectives and route to victory in its consolidated introductory guide. The Game Catalog will provide the specific content listings, including individual gods, items, rods, staffs, weapons, fixed artifacts, armor, monsters, spells, races, classes, and lore.
 
 ## 3. Goals
 
@@ -79,7 +79,7 @@ Potential subject areas to investigate include, but are not limited to:
 - Dungeon structure, level generation, terrain, doors, traps, and environmental behavior.
 - Combat, including melee, ranged attacks, hit calculations, damage calculations, and special attack behavior.
 - Items, equipment, inventory, item generation, identification, knowledge, and item use.
-- Weapons, armor, artifacts, consumables, and other item behaviors.
+- Generic item, equipment, and weapon behaviors. Specific listings of items, rods, staffs, weapons, fixed artifacts, and armor belong in the deferred Game Catalog.
 - Monsters, monster abilities, AI, spells, movement, attacks, and interactions.
 - Player spells, effects, status conditions, resistances, and other magical systems.
 - Treasure, rewards, shops, economy, and resource management.
@@ -97,7 +97,7 @@ For example:
 - A mechanic article might explain how melee hit chance is determined.
 - A concept article might explain what a generic attribute or status means to a player, provided it is part of the reusable framework.
 
-Specific content entries are not an article type in the current framework catalog. They belong to the deferred **Game Catalog**.
+Specific content entries are not an article type in the current framework catalog. They belong to the deferred **Game Catalog**. The Game Guide can still explain general systems such as how gods fit into play and how the player approaches the game's objectives; individual god entries and item listings remain catalog material.
 
 Do not create one article for every C# class, method, or configuration property. Those structures belong to Developer and Game Designer unless there is a distinct player-facing concept that needs explanation.
 
@@ -114,7 +114,7 @@ Do not create or retain framework-catalog topics that document specific game con
 - Individual monsters, monster groups, monster lore, and monster-specific abilities.
 - Individual spells, prayers, magical realms, and spell lists.
 - Specific items, weapons, armor, artifacts, ego-item families, potions, devices, and their data tables.
-- Specific gods, factions, setting lore, named opponents, quests, and win-condition lore. These subjects belong in the deferred **Game Catalog**, not the framework-mechanics catalog.
+- Individual gods and their specific lore, factions, named opponents, quests, and detailed game-content listings. These belong in the deferred **Game Catalog**. The Game Guide may explain the general god system and the player's objectives without cataloging specific gods or other game content.
 - Game-specific dungeon populations, fixed content lists, and numerical content/balance tables.
 
 The framework may still need articles explaining the generic mechanics that make these things work. For example, document how attributes influence actions only if that is a reusable framework rule; do not document the Angband stat table or the specific stats/races/classes that use it. Document the generic monster-turn/AI/combat mechanisms, not individual monsters. Document the spellcasting system, not Angband's spell list or realms.
@@ -236,7 +236,7 @@ The catalog and authored Markdown are version-controlled source materials. WordP
 
 Update the catalog as topics are discovered, clarified, researched, drafted, reviewed, published, or identified as needing revision. Changes should be reviewable alongside the code and documentation changes they describe.
 
-The published Wiki areas include **Game Guide**, **Game Designer**, **Developer**, and the future **Game Catalog**. **Game Play** in this document refers to the framework-mechanics and player-guidance subject within Game Guide. **Game Catalog** is the separate destination for deferred vanilla Angband content.
+The published Wiki areas include **Game Guide**, **Game Designer**, **Developer**, and the future **Game Catalog**. **Game Play** in this document refers to framework mechanics and player guidance within Game Guide. The consolidated player guide covers getting started, exploration, strategy, and winning the game; a separate Game Guide article explains the general god system. **Game Catalog** is the separate destination for deferred vanilla Angband content listings, including specific gods and item categories.
 
 ## 13. Open questions and discovery notes
 
