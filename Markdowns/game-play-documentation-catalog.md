@@ -173,6 +173,8 @@ The initial catalog should favor readable Markdown and clear topic records. If i
 
 The first milestone is **catalog discovery and review only**. It should produce a proposed, source-informed topic hierarchy with stable topic IDs, scope descriptions, and recorded uncertainties. It should not begin bulk article drafting or Wiki publishing. Review the catalog and agree on its boundaries before detailed topic investigations and article production.
 
+The first source-intake pass has now been completed for the existing published WordPress Game Guide posts. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md) for the 135-post inventory, preliminary subject map, duplicates, and legacy-content cautions. This is only one discovery input; current AngbandOS implementation analysis, Git-history analysis, and original Angband comparison remain outstanding.
+
 ## 10. Status conventions
 
 Use status to communicate the stage of work. Status is separate from priority and confidence.
@@ -227,4 +229,4 @@ Record decisions that must be made during catalog discovery. Resolve them explic
 
 ---
 
-**Current state:** This document establishes the purpose, goals, boundaries, discovery sources, and process. The actual gameplay topic catalog has not yet been compiled.
+**Current state:** The purpose, goals, boundaries, discovery sources, and process are established. The existing WordPress Game Guide posts have been inventoried in a companion document. The consolidated gameplay topic catalog has not yet been compiled or validated against current AngbandOS source.
