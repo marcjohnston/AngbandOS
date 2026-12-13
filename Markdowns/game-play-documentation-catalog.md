@@ -52,7 +52,7 @@ Developer is a separate effort. The Game Play catalog may reference implementati
 
 **Purpose:** Document the game-specific content configured for the game. The Game Catalog is distinct from the framework-mechanics Game Guide: it describes what exists in the game rather than how reusable framework systems work.
 
-The Game Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Guide will explain the general god system and include the player's objectives and route to victory in its consolidated introductory guide. The Game Catalog will provide the specific content listings, including individual gods, items, rods, staffs, weapons, fixed artifacts, armor, monsters, spells, races, classes, and lore.
+The Game Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Guide will explain the general god system and include the player's objectives and route to victory in its consolidated introductory guide. The Game Catalog will provide the specific content listings, including gods; amulets; ammunition; armor; bows and launchers; books; chests; digging tools; food and mushrooms; flasks and fuel; gold and treasure; light sources; potions; rings; rods; scrolls; staffs; wands; weapons; fixed artifacts; monsters; spells; races; classes; and lore.
 
 ## 3. Goals
 
@@ -97,7 +97,7 @@ For example:
 - A mechanic article might explain how melee hit chance is determined.
 - A concept article might explain what a generic attribute or status means to a player, provided it is part of the reusable framework.
 
-Specific content entries are not an article type in the current framework catalog. They belong to the deferred **Game Catalog**. The Game Guide can still explain general systems such as how gods fit into play and how the player approaches the game's objectives; individual god entries and item listings remain catalog material.
+Specific content entries are not an article type in the current framework catalog. They belong to the deferred **Game Catalog**. The Game Guide can still explain general systems such as how gods fit into play and how the player approaches the game's objectives; individual god entries and item-class listings remain catalog material.
 
 Do not create one article for every C# class, method, or configuration property. Those structures belong to Developer and Game Designer unless there is a distinct player-facing concept that needs explanation.
 
@@ -236,7 +236,7 @@ The catalog and authored Markdown are version-controlled source materials. WordP
 
 Update the catalog as topics are discovered, clarified, researched, drafted, reviewed, published, or identified as needing revision. Changes should be reviewable alongside the code and documentation changes they describe.
 
-The published Wiki areas include **Game Guide**, **Game Designer**, **Developer**, and the future **Game Catalog**. **Game Play** in this document refers to framework mechanics and player guidance within Game Guide. The consolidated player guide covers getting started, exploration, strategy, and winning the game; a separate Game Guide article explains the general god system. **Game Catalog** is the separate destination for deferred vanilla Angband content listings, including specific gods and item categories.
+The published Wiki areas include **Game Guide**, **Game Designer**, **Developer**, and the future **Game Catalog**. **Game Play** in this document refers to framework mechanics and player guidance within Game Guide. The consolidated player guide covers getting started, exploration, strategy, and winning the game; a separate Game Guide article explains the general god system. **Game Catalog** is the separate destination for deferred vanilla Angband content listings, including gods and the full range of item classes.
 
 ## 13. Open questions and discovery notes
 
