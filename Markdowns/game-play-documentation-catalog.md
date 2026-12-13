@@ -51,7 +51,7 @@ Developer is a separate effort. The Game Play catalog may reference implementati
 1. **Comprehensive coverage:** Identify and document every meaningful gameplay system and mechanic implemented by AngbandOS, including inherited Angband behavior and features added or substantially changed by AngbandOS.
 2. **Implementation accuracy:** Explain current behavior based on the actual AngbandOS implementation rather than assumptions, historical descriptions, or configuration names alone.
 3. **Player-oriented explanations:** Explain concepts in terms of what players experience, what affects outcomes, and how the game behaves.
-4. **Historical awareness:** Identify where AngbandOS retains, modifies, replaces, or removes behavior associated with original Angband, and identify gameplay that is new to AngbandOS.
+4. **Framework/content separation:** Keep reusable mechanics separate from game-specific definitions, balance, and lore. The latter is deferred to a separate future phase.
 5. **Understandable organization:** Arrange topics into a navigable hierarchy of systems, mechanics, concepts, and reference material.
 6. **Useful cross-references:** Connect related topics and, where appropriate, link to Game Designer and Developer documentation without duplicating those areas.
 7. **Maintainability:** Keep the catalog and authored Markdown in GitHub under version control so documentation can evolve alongside the game.
@@ -64,9 +64,9 @@ The catalog represents the player's conceptual view of the game. It identifies s
 
 Potential subject areas to investigate include, but are not limited to:
 
-- Character creation, identity, races, and classes.
-- Character attributes, skills, abilities, and progression.
-- Experience, levels, advancement, and character development.
+- Generic actor/character initialization and creation mechanics, without documenting selectable game identities.
+- Generic attribute, skill, ability, and derived-value mechanics, without game-specific stat definitions or tables.
+- Experience, levels, advancement, and progression mechanics, where implemented as reusable framework behavior.
 - Movement, exploration, visibility, and interaction with the dungeon.
 - Dungeon structure, level generation, terrain, doors, traps, and environmental behavior.
 - Combat, including melee, ranged attacks, hit calculations, damage calculations, and special attack behavior.
@@ -76,19 +76,20 @@ Potential subject areas to investigate include, but are not limited to:
 - Player spells, effects, status conditions, resistances, and other magical systems.
 - Treasure, rewards, shops, economy, and resource management.
 - Death, recovery, escape, recall, and other major game-state transitions.
-- Other systems or behaviors discovered in the current implementation or original Angband.
+- Other reusable systems or behaviors discovered in the current framework implementation.
 
 These are discovery prompts, not an approved final taxonomy or a claim that each bullet requires exactly one article. Under the current scope, include a subject only when it describes reusable framework behavior. A mechanic must not be included merely because the current game happens to configure or expose a particular content type.
 
 ## 5. Scope boundaries and article granularity
 
-The catalog should distinguish between a **gameplay system**, an individual **mechanic**, a **concept**, and a **content reference**.
+The framework catalog should distinguish between a **gameplay system**, an individual **mechanic**, and a **player-facing concept**. It should not contain game-content reference entries.
 
 For example:
 - A system article might explain how melee combat works as a whole.
 - A mechanic article might explain how melee hit chance is determined.
-- A concept article might explain what a character attribute means to a player.
-- A content reference might describe a particular spell, monster, item, artifact, race, or class, if individual entries are included in the agreed scope.
+- A concept article might explain what a generic attribute or status means to a player, provided it is part of the reusable framework.
+
+Specific content entries are not an article type in the current framework catalog. They belong to the deferred game-specific content phase.
 
 Do not create one article for every C# class, method, or configuration property. Those structures belong to Developer and Game Designer unless there is a distinct player-facing concept that needs explanation.
 
@@ -132,7 +133,7 @@ History should be analyzed for feature and behavior changes, not treated as a on
 
 ### 6.4 Reconciliation
 
-Compare discoveries from the current implementation, original Angband, and AngbandOS history. Reconcile overlapping names and concepts, identify gaps, and determine whether a candidate is a distinct topic, a subtopic, a content entry, or an implementation detail that belongs elsewhere.
+Compare discoveries from the current framework implementation and AngbandOS history. Reconcile overlapping names and concepts, identify gaps, and determine whether a candidate is a distinct mechanic, a subtopic, or an implementation detail that belongs elsewhere. Do not use original Angband or Cthangband content inventories as inputs to this phase.
 
 ## 7. Framework/content separation
 
