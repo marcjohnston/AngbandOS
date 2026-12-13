@@ -298,6 +298,17 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Help | Explains how players access and use in-game help and reference information. | Help Commands; Frequently Asked Questions |
 | Input | Explains how player input is received and interpreted. | Playing the Game; Command Descriptions; command-specific posts |
 | Scent | Explains how scent information is produced and used to track or locate creatures. | Monster Memories; perception-related implementation |
+| Exploration and Level Navigation | Explains how characters explore areas, navigate passages and stairs, and travel between levels. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
+| Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. | The dungeon is dark; Dark monsters are hard to see |
+| Resting and Recovery | Explains how characters rest, wait, and recover during play. | Resting Commands |
+| Targeting and Inspection | Explains how players select targets and inspect creatures, locations, and other visible details. | Looking Commands; Information Awareness |
+| Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. | Monster Memories; Information Awareness |
+| Transformations | Explains how characters change form and how transformations affect their capabilities and behavior. | Shape Changes |
+| Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. | Message Commands |
+| Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. | Game Status Commands; Character Characteristics |
+| Getting Started | Introduces the game and guides new players from character creation into their first experiences. | A quick demonstration; The Basics; Getting Started |
+| Player Strategy and Survival | Collects practical guidance for making decisions, managing risks, and surviving during play. | A Players’ Guide to Angband; Some Basic Game Hints; survival and tactics posts |
+| Interface Customization | Explains how players configure controls, preferences, and other interface behavior, if supported by the current game. | User Pref File Commands; Special Keys; FAQ interface questions |
 ### Explicitly excluded from the current framework catalog
 
 Do not create active framework topics from the following legacy content, and do not carry its tables or values into current documentation:
