@@ -287,7 +287,7 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. | Non-melee attacks and resistances |
 | Casting | Explains how characters cast spells and how casting is performed and resolved. | Spells; Prayers; Spell Commands |
 | Abilities | Explains how characters use activated abilities and how those abilities affect gameplay. | Magical Object Commands; ability-related implementation |
-| Mutations | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. | Character Characteristics; mutation-related implementation |
+| Mutations and Racial Powers | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. | Character Characteristics; mutation-related implementation |
 | Items | Explains how items appear, are collected, carried, equipped, and used. | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
 | Cursed Items | Explains how curses affect items, characters, and the use or removal of cursed equipment. | Cursed Objects; item and curse-related implementation |
 | Shops | Explains buying, selling, prices, and shop interactions. | The Town Level; Town Buildings; Black Market Deals |
