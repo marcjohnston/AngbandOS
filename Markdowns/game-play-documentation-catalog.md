@@ -95,6 +95,8 @@ Do not create one article for every C# class, method, or configuration property.
 
 Avoid both extremes: a handful of broad articles that leave important behavior unexplained, and an enormous set of shallow articles that fragment related information without helping players.
 
+The following subjects are to be treated as separate article candidates, not collapsed into broader catch-all articles: **Economy**, **Death**, **Save and Restore**, **Armor**, **Perception**, and **Map Knowledge**. Related mechanics may be cross-referenced, but each article should explain its own player-facing system and boundaries. In particular, perception is distinct from visibility/line of sight, map knowledge is distinct from perception, armor is distinct from general damage/mitigation calculations, economy is distinct from shop/transaction procedures, and death is distinct from saving/restoring or other game-state transitions. These are article-organization decisions; implementation research must still establish what behavior actually exists in AngbandOS.Core.
+
 ### Explicit exclusions from the current scope
 
 Do not create or retain framework-catalog topics that document specific game content or its balance/data. This includes, but is not limited to:
