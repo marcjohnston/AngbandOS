@@ -302,7 +302,6 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Resting and Recovery | Explains how characters rest, wait, and recover during play. | Resting Commands |
 | Targeting and Inspection | Explains how players select targets and inspect creatures, locations, and other visible details. | Looking Commands; Information Awareness |
 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. | Monster Memories; Information Awareness |
-| Transformations | Explains how characters change form and how transformations affect their capabilities and behavior. | Shape Changes |
 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. | Message Commands |
 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. | Game Status Commands; Character Characteristics |
 | Player Strategy and Survival | Collects practical guidance for making decisions, managing risks, and surviving during play. | A Players’ Guide to Angband; Some Basic Game Hints; survival and tactics posts |
