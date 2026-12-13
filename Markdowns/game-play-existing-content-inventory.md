@@ -256,30 +256,37 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 
 | Article | Description / summary | Legacy posts that may help identify questions |
 |---|---|---|
-| Character creation | Explains how a new character is created and enters the game, including the initial conditions that shape the start of play. | Creating a Character; Character Name |
+| Character Creation | Explains how a new character is created and enters the game, including the initial conditions that shape the start of play. | Creating a Character; Character Name |
 | Attributes | Explains character attributes and how they influence abilities, actions, and other gameplay calculations, without listing specific stat values or bonus tables. | Ability Scores; Stats; Skills; Stat rollers |
 | Character Progression | Explains how characters develop during play, including experience, levels, advancement, and changes to their capabilities. | Character Classes; Skills; Getting Started |
-| Turn Scheduling, Energy, and Speed | Explains how turns and actions are timed, how speed affects the pace of play, and when characters and other actors get to act. | A note on speed; command and movement posts |
-| Movement | Explains how movement and other actions are performed, what determines whether an action succeeds, and how the game responds. | Movement Commands; Alter Commands |
-| Visibility and line of sight | Explains when locations and creatures can be seen, including how walls, terrain, and other obstructions affect sight. | Features that block/do not block line of sight; The dungeon is dark |
+| Turn Scheduling | Explains how the game schedules turns and determines when the player and other actors may act. | A note on speed; command and movement posts |
+| Energy | Explains how actions consume and accumulate energy and how energy affects when actions can be taken. | A note on speed; command and movement posts |
+| Speed | Explains how speed affects the rate at which actors receive opportunities to act. | A note on speed |
+| Movement | Explains how characters move through the world and how movement attempts are handled. | Movement Commands; Alter Commands |
+| Visibility | Explains when locations and creatures are visible to the player. | The dungeon is dark; visibility-related posts |
+| Line of Sight | Explains how walls, terrain, and other obstructions affect whether locations and creatures can be seen. | Features that block/do not block line of sight |
 | Perception | Explains how characters notice or discover information about their surroundings and other creatures, beyond simply whether something is visible. | Looking Commands; visibility-related posts |
-| Map knowledge | Explains how explored areas and discovered information appear on the player's map, including what the map remembers and how that knowledge changes. | Symbols On Your Map; Looking Commands |
+| Map Knowledge | Explains how explored areas and discovered information appear on the player's map, including what the map remembers and how that knowledge changes. | Symbols On Your Map; Looking Commands |
 | Dungeons and Levels | Explains how dungeon levels are created and how characters travel between levels and locations. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
-| Terrain interaction, doors, mining, and traps | Explains how characters interact with terrain, open or alter features, mine, and encounter or trigger traps. | Mining; Traps; Alter Commands |
+| Terrain | Explains how characters interact with the terrain and environmental features in the game world. | Alter Commands; Exploring the Dungeon |
+| Doors | Explains how doors are encountered, opened, closed, discovered, and otherwise interacted with. | Staircases, Secret Doors, Passages, and Rooms; Alter Commands |
+| Mining | Explains how characters alter or remove terrain through mining. | Mining |
+| Traps | Explains how traps are encountered, detected, triggered, and affect characters. | Traps |
 | Combat | Explains how attacks are made and resolved, including the different ways characters can attack and how attacks connect with their targets. | Attacking monsters; A Fighting Chance; Missile Damage; Throwing and Missile Weapons |
-| Damage | Explains how damage is determined and how defenses, resistances, and other effects reduce or change the damage taken. | Non-melee attacks and resistances |
+| Damage | Explains how damage is determined and how defenses and other effects change the damage taken. | Non-melee attacks and resistances |
 | Armor | Explains how armor and armor class protect characters and affect the outcome of incoming attacks. | Your Armor Class; armor-related legacy posts |
-| Actor Turns | Explains how creatures take turns, choose actions, and interact with the player and the surrounding world. | Attacking monsters; Monster status effects; Monster Memories |
-| Status Effects and Resistance | Explains how temporary and lasting effects influence characters and creatures, how they can be resisted, and how they end. | Monster status effects; Non-melee attacks and resistances |
-| Spellcasting and ability activation | Explains how spells and activated abilities are selected and used, what can prevent their use, and how their effects take place. | Spells; Prayers; Spell Commands; Magical Object Commands |
-| Item creation, placement, pickup, carrying, and use | Explains how items appear in the world, how characters find and carry them, how equipment and inventory work, and how items are used. | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
-| Identification and player knowledge | Explains how characters learn what items and other things are, what information becomes known, and how identification changes what the player can see. | Identifying your items; Items; Game Status Commands |
+| Turn-Based System | Explains how actors participate in the turn-based game, including how they receive turns and take actions in response to the player and the surrounding world. | Attacking monsters; Monster status effects; Monster Memories |
+| Timed Effects | Explains how temporary effects begin, persist over time, change gameplay, and expire. | Monster status effects |
+| Resistance | Explains how characters and creatures resist or reduce the effects of attacks and other harmful effects. | Non-melee attacks and resistances |
+| Spellcasting and Ability Activation | Explains how spells and activated abilities are selected and used, what can prevent their use, and how their effects take place. | Spells; Prayers; Spell Commands; Magical Object Commands |
+| Item Creation, Placement, Pickup, Carrying, and Use | Explains how items appear in the world, how characters find and carry them, how equipment and inventory work, and how items are used. | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
+| Identification and Player Knowledge | Explains how characters learn what items and other things are, what information becomes known, and how identification changes what the player can see. | Identifying your items; Items; Game Status Commands |
 | Shops | Explains how shops work, including buying, selling, prices, and completing transactions. | The Town Level; Town Buildings; Black Market Deals |
 | Economy | Explains how value, costs, rewards, and other resources work, and how they affect a player's choices during the game. | Black Market Deals; On Depth and Item Value |
 | Death | Explains what happens when a character dies and the consequences for the character and the ongoing game. | Upon Death and Dying |
-| Save and restore | Explains how a game is saved and later resumed, including what progress and game state are preserved. | Saving and Exiting Commands |
+| Save and Restore | Explains how a game is saved and later resumed, including what progress and game state are preserved. | Saving and Exiting Commands |
 | Game State | Explains the major changes in game state that occur as play progresses or the player moves between different modes and situations. | Upon Death and Dying; Saving and Exiting Commands |
-| Input, command dispatch, and player interaction | Explains how player input and commands work, how players request actions, and how the game responds through its controls and interface. | Playing the Game; Command Descriptions; command-specific posts |
+| Input | Explains how player input is received and interpreted to request actions and interact with the game. | Playing the Game; Command Descriptions; command-specific posts |
 ### Explicitly excluded from the current framework catalog
 
 Do not create active framework topics from the following legacy content, and do not carry its tables or values into current documentation:
