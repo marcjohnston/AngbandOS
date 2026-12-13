@@ -3,7 +3,7 @@
 **Branch:** `dev`  
 **Source inventory:** [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md)  
 **Scope:** All 135 Game Guide-category inventory entries, with duplicate placement of post 554 consolidated to one record.  
-**Purpose:** Determine whether each legacy Game Guide article has a sensible destination in the current 42-topic candidate list, and identify gaps.
+**Purpose:** Determine whether each legacy Game Guide article has a sensible destination in the current framework-mechanics candidate list, and identify gaps.
 
 ## 1. Conclusion
 
@@ -48,7 +48,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 
 | ID | Legacy article | Best destination / disposition |
 |---:|---|---|
-| 106 | Great Ones | Not a framework-mechanics article; defer as game-specific lore/content. |
+| 106 | Great Ones | **Game Catalog — Gods.** Defer as game-specific content until the Game Catalog phase. |
 | 181 | Monsters (dynamic product listing) | Not a framework-mechanics article; defer as a game-specific creature catalog. |
 | 183 | Potions | Items can explain generic item behavior; potion catalog/details are game-specific and deferred. |
 | 509 | Monsters (symbol legend) | Not a framework-mechanics article; defer as a game-specific symbol/reference catalog. |
@@ -110,7 +110,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 523 | Traps | Traps. |
 | 525 | Staircases, Secret Doors, Passages, and Rooms | Doors and the recommended Exploration and Level Navigation topic. |
 | 527 | Level and object feelings | Perception may explain how information is sensed; recommend treating level/object assessments as **Environmental and Item Awareness** only if they are distinct current mechanics. |
-| 529 | Winning The Game | Not a framework-mechanics article in the current phase; victory conditions and named opponents are game-specific content. |
+| 529 | Winning The Game | **Game Catalog — Winning the Game.** Defer until the Game Catalog phase; verify the actual vanilla Angband victory conditions then. |
 | 531 | Upon Death and Dying | Death. |
 | 772 | The dungeon is dark | **New topic recommended: Light and Darkness.** Visibility and Line of Sight do not fully explain light sources, darkness, and their gameplay effects. |
 | 778 | Level 1 is still there | Exploration and Level Navigation; the legacy depth/level model must be verified. |
@@ -155,7 +155,7 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 | 329 | A quick demonstration | Getting Started; retain only if a current, accurate walkthrough is useful. |
 | 347 | A Players’ Guide to Angband | **New topic recommended: Player Strategy and Survival** as a curated guide or collection, not a framework mechanic. |
 | 434 | The Basics | Getting Started; distinguish from post 709. |
-| 436 | The Aim of the Game | A short Game Objective introduction, but victory details are deferred until game-specific content is in scope. |
+| 436 | The Aim of the Game | **Game Catalog — Winning the Game.** Use as a source for the game-specific objectives and victory explanation. |
 | 438 | Getting Started | Getting Started; consolidate with post 434 and other onboarding material. |
 | 440 | Some Basic Game Hints | Player Strategy and Survival. |
 | 709 | The basics | Player Strategy and Survival; distinct from post 434 and focused on strategic advice. |
@@ -200,7 +200,7 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 
 These are the gaps revealed by the cross-reference. They should be considered additions to the **candidate** list, not automatically approved articles. Confirm each against the current player experience and implementation before adding it to the active catalog.
 
-| Recommended topic | Why the current 42 topics are insufficient | Legacy articles that reveal the gap |
+| Recommended topic | Why the current framework-mechanics topics are insufficient | Legacy articles that reveal the gap |
 |---|---|---|
 | Exploration and Level Navigation | Movement and Wilderness explain travel, but not the broader process of exploring an area, navigating levels, using stairs, and transitioning between areas. This is not a return to a broad “Dungeons and Levels” article; it is specifically the player-facing navigation mechanic. | Exploring the Dungeon (333); Within The Dungeon (515); Staircases, Secret Doors, Passages, and Rooms (525); Level 1 is still there (778). |
 | Light and Darkness | Visibility and Line of Sight explain whether something can be seen and what blocks sight, but not light sources, darkness, and effects of illumination. | Within The Dungeon (515); The dungeon is dark (772); Dark monsters are hard to see (828). |
@@ -214,15 +214,24 @@ These are the gaps revealed by the cross-reference. They should be considered ad
 | Transformations | Abilities may describe activation, but a transformation can change an actor's form and available behavior over time. Add only if this is a reusable framework mechanic. | Shape Changes (606). |
 | Interface Customization | Input may describe interpreting controls, but not configuring key mappings, preferences, or interface behavior. Add only if these facilities remain part of the current product. | User Pref File Commands (645); Special Keys (600, 647); FAQ item 830. |
 
+### Game Catalog topics — deferred game-specific content
+
+These are approved subject areas for the future **Game Catalog**, not additions to the framework-mechanics topic list.
+
+| Topic | Scope | Legacy source |
+|---|---|---|
+| Gods | Game-specific gods, their identities, lore, roles, relationships, and interactions. | Great Ones (106) |
+| Winning the Game | Game-specific objectives, victory conditions, and the progression or events required to complete the game. | Winning The Game (529); The Aim of the Game (436) |
+
 ### Topics not recommended as new framework mechanics
 
 - **Identification:** Do not restore a standalone Identification topic; the previous decision was to drop it. If still present, item identification can be a subsection of Items.
-- **Victory / Winning:** Keep named opponents, objectives, and win conditions out of the current framework-mechanics phase. Revisit in the future game-specific content phase.
+- **Victory / Winning as a framework mechanic:** Do not add it to the framework-mechanics list. Its player-facing game-specific explanation belongs in the Game Catalog, as listed above.
 - **Separate ego-item, potion, artifact, monster, race, class, or spell catalog articles:** These are game-content reference articles, not reusable framework mechanics.
 - **One article per command:** The legacy command pages are fragmented. Prefer mechanics articles for behavior and a single current control/help reference for how players invoke those behaviors.
 - **A broad Dungeons and Levels article:** Do not reintroduce the broad topic that was previously removed. The narrower Exploration and Level Navigation proposal addresses the actual uncovered player-facing subject.
 
-## 4. What fits well in the current 42 topics
+## 4. What fits well in the current framework-mechanics topics
 
 The following existing candidates are well supported by the legacy material and do not need a new topic merely to accommodate old page titles:
 
@@ -240,9 +249,10 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 
 To keep the Game Play section coherent, I recommend three kinds of content:
 
-1. **Mechanics articles:** The existing 42 topics, plus only the additional mechanics that survive implementation review (for example, Light and Darkness, Resting and Recovery, Targeting and Inspection, and Monster Knowledge).
+1. **Framework-mechanics articles:** The 49 current candidate topics, subject to implementation review and validation.
 2. **Player guides:** Getting Started and a curated Player Strategy and Survival guide. These explain how to approach the game rather than how an individual system works.
-3. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support, and separate game-specific reference material deferred until the content phase.
+3. **Game Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including Gods and Winning the Game, as well as creature, item, spell, race, class, and lore reference material. Work remains deferred until the framework refactor is complete.
+4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support.
 
 This avoids treating all 135 historical posts as 135 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
 
@@ -250,6 +260,6 @@ This avoids treating all 135 historical posts as 135 required articles. Many sho
 
 - The source inventory contains 135 category entries. Post 554 (Your Weapon) was listed in two topical subsections of that inventory; it is cross-referenced once here.
 - Legacy duplicates and near-duplicates should be consolidated: posts 600/647 (Special Keys), 602/649 (Command Counts), and overlapping RUN AWAY advice (774/776/807).
-- The class/race tables and specific creature, item, spell, artifact, and lore references are deferred content, not framework mechanics.
+- The class/race tables and specific creature, item, spell, artifact, gods, winning conditions, and lore references are deferred Game Catalog content, not framework mechanics.
 - This mapping uses titles and the source inventory's initial screening. Before migration, inspect the full body of each candidate legacy post and verify every retained claim against current AngbandOS.
 - The current candidate inventory and this cross-reference remain planning documents; neither establishes that all listed systems are implemented in the current framework.
