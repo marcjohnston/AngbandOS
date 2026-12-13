@@ -9,7 +9,7 @@
 
 ## 1. Purpose and interpretation
 
-This document records the existing published Game Guide posts that were reviewed as the first source for building the AngbandOS Game Play topic inventory.
+This document records the existing published Game Guide posts as a historical source inventory. It is not an approved list of articles for the current framework-mechanics documentation phase.
 
 The WordPress site contains **146 published posts** in total. Of those, **135 published posts** are assigned to the Game Guide category (category ID `1`). All 135 were retrieved for this intake and screened for their subject matter. The remaining 11 published posts belong to other documentation areas and are outside this Game Play intake: three Developer posts (category ID `70`) and eight Game Designer posts (category ID `69`).
 
@@ -250,42 +250,48 @@ These posts are included in the 135-post Game Guide category inventory because t
 | 838 | [How do I compile the game?](https://angbandos.skarstech.com/wiki/how-do-i-compile-the-game/) | Developer onboarding. |
 | 840 | [How do I contribute to the game?](https://angbandos.skarstech.com/wiki/how-do-i-contribute-to-the-game/) | Developer/community contribution guidance. |
 
-## 4. Preliminary candidate subject map
+## 4. Framework-mechanics candidates extracted from the legacy inventory
 
-The following is a first-pass mapping from the existing posts to broader gameplay subjects. It is deliberately provisional. It does not yet assign final topic IDs or assert that a new article is required for every old post.
+The legacy posts contain some useful pointers to generic mechanics, but their titles and descriptions often mix framework behavior with specific game content. The following are **candidate mechanics only**, not confirmed features or approved articles. Each must be traced through the current `AngbandOS.Core` implementation before entering the active catalog.
 
-| Candidate subject | Existing material that informs discovery |
+| Candidate framework mechanic | Legacy posts that may help identify questions |
 |---|---|
-| Character creation and birth options | Creating a Character; Character Classes; Character Characteristics; Character Name; Stat rollers |
-| Races and racial characteristics | Races Bonus Tables; Character Characteristics; Stat Bonus Tables; Ability Tables |
-| Classes and class abilities | Classes; Character Classes; Attacks; Spells; Prayers; Stat Bonus Tables; Ability Tables |
-| Attributes and derived statistics | Ability Scores; Strength; Intelligence; Wisdom; Dexterity; Constitution; Charisma; Stats |
-| Skills and proficiency | Skills; Ability Tables; Stat Bonus Tables |
-| Character resources and progression | Character Classes; Constitution; Wisdom; Intelligence; Charisma; Stats; Getting Started |
-| Gods, worship, and favour | Great Ones; Prayers; Classes |
-| Spellcasting and prayers | Spells; Prayers; Spell Commands; Ability Scores; Intelligence; Wisdom; Charisma |
-| Magical devices and item activations | Items; Magical Object Commands; Ability Scores; Intelligence |
-| Melee combat | Attacking monsters; Your Weapon; Attacks; Strength; Dexterity; A Fighting Chance |
-| Ranged combat and throwing | Attacking monsters; Throwing and Missile Weapons; Missile Damage; Rangers have a bow; Don’t forget your Ranged Attacks |
-| Armor, defense, and damage mitigation | Your Armor Class; Ego Armors and Shields; Constitution; Non-melee attacks and resistances |
-| Monster attacks and special effects | Attacking monsters; Monster status effects; Non-melee attacks and resistances; Monster Memories |
-| Speed, energy, and turn timing | A note on speed; Strength; inventory/encumbrance advice |
-| Monsters and monster knowledge | Monsters (both posts); Monster Memories; Monster status effects; player tactics |
-| Dungeon structure and level travel | Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms; The Aim of the Game; Winning The Game |
-| Dungeon visibility and mapping | Symbols On Your Map; Features that block/do not block line of sight; The dungeon is dark; Looking Commands |
-| Terrain, doors, and mining | Mining; Traps; Alter Commands; Staircases, Secret Doors, Passages, and Rooms |
-| Traps and disarming | Traps; Skills; Ability Tables; Alter Commands |
-| Town, shops, and economy | The Town Level; Town Buildings; Townspeople; Charisma; Black Market Deals |
-| Item generation, drops, and value | Objects Found In The Dungeon; On Depth and Item Value; The monster barely matters; Regarding Artifacts |
-| Item identification and knowledge | Identifying your items; Items; Game Status Commands |
-| Inventory, equipment, and encumbrance | Inventory Commands; Your Weapon; Strength; Items; Item Collecting |
-| Curses, ego items, and artifacts | Cursed Objects; Ego weapons and armor; all ego equipment subarticles; Regarding Artifacts |
-| Food, light, and survival resources | Object Manipulation Commands; Some Basic Game Hints; The dungeon is dark; Stockpile! |
-| Commands and player interaction | Playing the Game; Command Descriptions; all command-specific articles; keyset summaries |
-| Death, victory, and campaign goals | The Aim of the Game; Winning The Game; Upon Death and Dying; escape and survival advice |
-| Player strategy and risk management | A Players’ Guide to Angband; Some Basic Game Hints; the player-contributed survival/tactics posts |
+| Character creation workflow and initialization | Creating a Character; Character Name |
+| Attribute/derived-value mechanics (generic rules only) | Ability Scores; Stats; Skills; Stat rollers |
+| Character progression and advancement mechanics | Character Classes; Skills; Getting Started |
+| Turn scheduling, energy, speed, and action timing | A note on speed; command and movement posts |
+| Movement and action resolution | Movement Commands; Alter Commands |
+| Visibility, line of sight, perception, and map knowledge | Symbols On Your Map; Features that block/do not block line of sight; The dungeon is dark; Looking Commands |
+| Dungeon/level generation and transitions | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms |
+| Terrain interaction, doors, mining, and traps | Mining; Traps; Alter Commands |
+| Combat resolution and attack delivery | Attacking monsters; A Fighting Chance; Missile Damage; Throwing and Missile Weapons |
+| Damage, defense, armor, and mitigation calculations | Your Armor Class; Non-melee attacks and resistances |
+| Generic actor/monster turn and action mechanics | Attacking monsters; Monster status effects; Monster Memories |
+| Status effects, resistance, and effect application | Monster status effects; Non-melee attacks and resistances |
+| Generic spellcasting and ability activation mechanics | Spells; Prayers; Spell Commands; Magical Object Commands |
+| Item creation, placement, pickup, carrying, and use mechanics | Objects Found In The Dungeon; Inventory Commands; Object Manipulation Commands |
+| Identification and player knowledge mechanics | Identifying your items; Items; Game Status Commands |
+| Shops, transactions, and generic economy mechanics | The Town Level; Town Buildings; Black Market Deals |
+| Death, save/restore, and game-state transitions | Upon Death and Dying; Saving and Exiting Commands |
+| Input, command dispatch, and player interaction | Playing the Game; Command Descriptions; command-specific posts |
 
-This map is a discovery aid. It must be reconciled with the actual AngbandOS implementation and the original Angband baseline before becoming the final catalog.
+### Explicitly excluded from the current framework catalog
+
+Do not create active framework topics from the following legacy content, and do not carry its tables or values into current documentation:
+
+- Specific races, classes, character builds, starting packages, and their bonuses.
+- Stat/ability bonus tables, specific stat values, race/class modifiers, and game-specific progression tables.
+- Named monsters, monster lists, monster symbols, lore, and individual monster abilities.
+- Specific spells, prayers, spell realms, spell lists, and class-specific magic.
+- Specific items, weapons, armor, ego items, artifacts, potions, devices, item lists, and item-generation tables.
+- Gods, factions, named characters/opponents, setting lore, quests, and game-specific victory objectives.
+- Any Cthangband-specific content or assumptions.
+
+Generic mechanics that support these content types remain eligible. For example, the catalog may cover how a generic actor attacks, how an effect is resisted, how an item is identified, or how a spell action is resolved, provided the behavior is genuinely implemented as reusable framework functionality.
+
+### Disposition rule
+
+The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the new catalog. For the current phase, mine it only for generic mechanics questions; mark specific content as **Deferred — game-specific** or **Out of scope — Cthangband-specific**. The future content phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
 
 ## 5. Intake limitations and next steps
 
@@ -293,10 +299,10 @@ The existing posts have been inventoried and screened, but this does **not** mea
 
 Next steps:
 
-1. Compare this legacy subject map with the current AngbandOS implementation to identify which subjects still exist and discover gameplay systems missing from the old guide.
-2. Select and record the original Angband version/source baseline for historical comparison.
-3. Resolve duplicates and decide which legacy material should be consolidated, rewritten, retained as reference data, moved to another Wiki area, or retired.
-4. Add stable Game Play topic IDs to the master catalog only after the candidate hierarchy has been reconciled.
-5. For each topic, record the current source files and implementation paths during the subsequent research phase.
+1. Inventory reusable mechanics from the current `AngbandOS.Core` source and identify mechanics missing from the legacy guide.
+2. Reconcile the candidate mechanics above against the actual framework implementation; remove content-specific assumptions.
+3. Add stable topic IDs to the framework-mechanics catalog only after the hierarchy has been reviewed.
+4. Record source files and implementation paths for each confirmed mechanic.
+5. Keep game-specific content deferred until the framework refactor is complete; then plan a separate vanilla Angband content inventory.
 
 Do not copy old factual claims or tables into new Game Guide articles without implementation verification.
