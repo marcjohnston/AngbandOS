@@ -67,10 +67,10 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 559 | Monster status effects | Timed Effects; verify which effects are temporary and how they apply to actors. |
 | 561 | Non-melee attacks and resistances | Distance Attacks, Damage, and Resistance; split concepts into their respective articles. |
 | 563 | A note on speed | Speed. |
-| 735 | A Fighting Chance | Combat; strategic advice may be moved to Player Strategy and Survival. |
+| 735 | A Fighting Chance | Combat; strategic advice may be moved to Getting Started, Exploration, Strategy, and Winning the Game. |
 | 737 | Missile Damage | Distance Attacks and Damage. |
 | 764 | Rangers have a bow | Distance Attacks as a mechanic example; ranger-specific assumptions and class advice are deferred. |
-| 817 | Don’t forget your Ranged Attacks! | Distance Attacks; strategic advice may also be reused in Player Strategy and Survival. |
+| 817 | Don’t forget your Ranged Attacks! | Distance Attacks; strategic advice may also be reused in Getting Started, Exploration, Strategy, and Winning the Game. |
 
 ### 2.4 Items, equipment, inventory, identification, and treasure
 
@@ -90,9 +90,9 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 770 | Identifying your items | Fold into Items only if identification remains a current item mechanic. **Do not create a separate Identification topic** (previously explicitly dropped). |
 | 780 | Black Market Deals | Shops and Economy; specific shop/content details deferred. |
 | 784 | On Depth and Item Value | Economy and Items; legacy depth/value claims require verification. |
-| 786 | The monster barely matters | **New topic recommended: Player Strategy and Survival.** This is advice, not a discrete mechanic. |
+| 786 | The monster barely matters | Getting Started, Exploration, Strategy, and Winning the Game; use as strategic guidance, not as a discrete mechanic. |
 | 788 | Regarding Artifacts | Items; artifact catalog and specific artifact rules are deferred game-specific content. |
-| 813 | Item Collecting | Items; general collection advice may also be used in Player Strategy and Survival. |
+| 813 | Item Collecting | Items; general collection advice may also be used in Getting Started, Exploration, Strategy, and Winning the Game. |
 
 ### 2.5 Dungeon, exploration, environment, and progression
 
@@ -158,28 +158,28 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 | 436 | The Aim of the Game | **Game Guide — Getting Started, Exploration, Strategy, and Winning the Game.** Use as a source for the guide's explanation of the game's objectives and victory. |
 | 438 | Getting Started | Getting Started, Exploration, Strategy, and Winning the Game; consolidate with post 434 and other onboarding material. |
 | 440 | Some Basic Game Hints | Getting Started, Exploration, Strategy, and Winning the Game. |
-| 709 | The basics | Player Strategy and Survival; distinct from post 434 and focused on strategic advice. |
-| 718 | Fighting Power | Combat and Player Strategy and Survival. |
-| 720 | Plan to be deep | Character Progression and Player Strategy and Survival; verify depth/progression assumptions. |
-| 722 | On Bad Luck | Player Strategy and Survival; retain only useful, current advice. |
-| 724 | Face-palm Tips | Player Strategy and Survival; curate rather than reproduce as a standalone legacy page. |
-| 726 | Surviving to Dungeon Level 31 / 36 | Player Strategy and Survival; specific depth/class assumptions are obsolete or deferred. |
-| 739 | Summary | Player Strategy and Survival; likely merge into the guide it summarizes. |
-| 745 | The first trip | Getting Started and Exploration and Level Navigation. |
-| 747 | What to kill | Player Strategy and Survival; combat examples are game-specific. |
-| 749 | What to ignore | Player Strategy and Survival; creature/item examples are game-specific. |
-| 751 | What to avoid | Player Strategy and Survival; examples require current-game validation. |
-| 758 | Start simple | Getting Started / Player Strategy and Survival. |
-| 760 | Focus! | Player Strategy and Survival. |
-| 762 | Use that stuff | Items and Player Strategy and Survival. |
-| 766 | Stockpile! | Items and Player Strategy and Survival; avoid assuming current inventory limits. |
-| 768 | An item you don’t use is useless | Items and Player Strategy and Survival. |
-| 774 | You can RUN AWAY | Running and Player Strategy and Survival. |
-| 776 | Get away NOW! | Running and Player Strategy and Survival. |
-| 782 | Try a Different Strategy | Player Strategy and Survival. |
-| 807 | RUN AWAY! | Running and Player Strategy and Survival; overlaps with posts 774 and 776. |
-| 809 | Information Awareness | Perception, Map Knowledge, Monster Knowledge, and Player Strategy and Survival. |
-| 815 | Take a Break | Player Strategy and Survival; this is advice, not a game mechanic. |
+| 709 | The basics | Getting Started, Exploration, Strategy, and Winning the Game; distinct from post 434 and focused on strategic advice. |
+| 718 | Fighting Power | Combat and Getting Started, Exploration, Strategy, and Winning the Game. |
+| 720 | Plan to be deep | Character Progression and Getting Started, Exploration, Strategy, and Winning the Game; verify depth/progression assumptions. |
+| 722 | On Bad Luck | Getting Started, Exploration, Strategy, and Winning the Game; retain only useful, current advice. |
+| 724 | Face-palm Tips | Getting Started, Exploration, Strategy, and Winning the Game; curate rather than reproduce as a standalone legacy page. |
+| 726 | Surviving to Dungeon Level 31 / 36 | Getting Started, Exploration, Strategy, and Winning the Game; specific depth/class assumptions are obsolete or deferred. |
+| 739 | Summary | Getting Started, Exploration, Strategy, and Winning the Game; likely merge into the guide it summarizes. |
+| 745 | The first trip | Getting Started, Exploration, Strategy, and Winning the Game. |
+| 747 | What to kill | Getting Started, Exploration, Strategy, and Winning the Game; combat examples are game-specific. |
+| 749 | What to ignore | Getting Started, Exploration, Strategy, and Winning the Game; creature/item examples are game-specific. |
+| 751 | What to avoid | Getting Started, Exploration, Strategy, and Winning the Game; examples require current-game validation. |
+| 758 | Start simple | Getting Started / Getting Started, Exploration, Strategy, and Winning the Game. |
+| 760 | Focus! | Getting Started, Exploration, Strategy, and Winning the Game. |
+| 762 | Use that stuff | Items and Getting Started, Exploration, Strategy, and Winning the Game. |
+| 766 | Stockpile! | Items and Getting Started, Exploration, Strategy, and Winning the Game; avoid assuming current inventory limits. |
+| 768 | An item you don’t use is useless | Items and Getting Started, Exploration, Strategy, and Winning the Game. |
+| 774 | You can RUN AWAY | Running and Getting Started, Exploration, Strategy, and Winning the Game. |
+| 776 | Get away NOW! | Running and Getting Started, Exploration, Strategy, and Winning the Game. |
+| 782 | Try a Different Strategy | Getting Started, Exploration, Strategy, and Winning the Game. |
+| 807 | RUN AWAY! | Running and Getting Started, Exploration, Strategy, and Winning the Game; overlaps with posts 774 and 776. |
+| 809 | Information Awareness | Perception, Map Knowledge, Monster Knowledge, and Getting Started, Exploration, Strategy, and Winning the Game. |
+| 815 | Take a Break | Getting Started, Exploration, Strategy, and Winning the Game; this is advice, not a game mechanic. |
 
 ### 2.8 FAQ, support, and developer-facing posts
 
