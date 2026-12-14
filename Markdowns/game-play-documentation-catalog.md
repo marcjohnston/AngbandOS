@@ -18,7 +18,7 @@ Game Play documentation is therefore divided into two distinct stages and subjec
 
 The immediate goal is a player-oriented explanation of the mechanics of everything in the framework, not a catalog of the content currently configured in the game. This document establishes the goals, boundaries, discovery approach, and working conventions for that framework-only effort.
 
-## 2. Relationship to the five top-level Wiki documentation areas
+## 2. Relationship to the six top-level Wiki documentation areas
 
 The AngbandOS Wiki has six distinct documentation areas and player-facing content categories. They serve different purposes and should complement one another without duplicating their primary content.
 
