@@ -22,9 +22,9 @@ The sections may have different navigation trees and subject-specific illustrati
 
 ## 2. Color standard
 
-The [AngbandOS Wiki Master Color Standard](angbandos-wiki-color-standard.md) is the sole authority for palette values, tonal mapping and mandatory image color validation. It supersedes all earlier palettes. Use the original `Wiki Mock.webp` as the color reference, not previously approved assets.
+The [AngbandOS Wiki Master Color Standard](angbandos-wiki-color-standard.md) is the sole authority for the nine exclusive RGB colors and mandatory image color validation. It supersedes all earlier palettes. No gradients, continuous tonal ranges, interpolation or additional colors are permitted. The original `Wiki Mock.webp` is a layout reference only.
 
-Maintain readable contrast and subtle decorative textures. Use raster PNG for decorative frames and nine-slice components; do not use SVG assets. Preserve intended opacity and alpha, and thin asymmetrical linework where specified.
+Maintain readable contrast and subtle decorative textures. Use raster PNG for decorative frames and nine-slice components; do not use SVG assets. Use binary transparency where needed and preserve thin asymmetrical linework where specified.
 
 ## 3. Illustration style
 
@@ -34,7 +34,7 @@ Desired characteristics:
 
 - Fine graphite-like pencil lines.
 - Detailed linework and crosshatching.
-- Monochrome shading and tonal depth.
+- Discrete palette shading through pencil strokes and crosshatching.
 - Hand-drawn architectural, mechanical, anatomical, creature, and landscape studies.
 - The character of a Renaissance technical notebook or illustrated fantasy field journal.
 
@@ -171,7 +171,7 @@ These are governing requirements for future Wiki design and content work:
 
 ## 11. Approved visual direction
 
-The approved visual direction is the original homepage mockup image, [Wiki Mock.png](Wiki%20Mock.png), stored alongside this document. Use this image as a layout reference for masthead, ornamentation, page framing, navigation, and homepage composition. For color, the original WebP and the separate [master color standard](angbandos-wiki-color-standard.md) take precedence.
+The approved visual direction is the original homepage mockup image, [Wiki Mock.png](Wiki%20Mock.png), stored alongside this document. Use this image as a layout reference for masthead, ornamentation, page framing, navigation, and homepage composition. For color, only the separate [master color standard](angbandos-wiki-color-standard.md) take precedence.
 
 ![Approved AngbandOS Wiki layout mockup](Wiki%20Mock.png)
 
