@@ -100,7 +100,8 @@ Use a consistent site header across all Wiki areas.
 The header should provide:
 
 - AngbandOS / Wiki identity.
-- Primary Wiki-section navigation: **Getting Started**, **User Interface**, **Game Reference**, **Angband Catalog**, **Game Designer**, and **AngbandOS Developer**.
+- Header navigation buttons, in order: **Home** (home icon as shown in the mock), **Downloads**, **Forums**, **Play Now** (link to the separate AngbandOS Game Site), **About Us**, and **Contact Us**.
+- Wiki-section navigation belongs in the left table of contents, not the header buttons.
 - A prominent, consistent search entry point.
 
 Users should be able to move between all six Wiki sections without feeling that they have entered a different website.
@@ -108,6 +109,8 @@ Users should be able to move between all six Wiki sections without feeling that 
 ## 6. Sidebar article navigation
 
 Use persistent, contextual **left-side article navigation** on documentation landing pages and article pages.
+
+On the homepage, the left pane is the full Wiki table of contents (TOC), covering all six Wiki sections and their article hierarchies in the approved order.
 
 Sidebar behavior and presentation:
 
@@ -121,13 +124,20 @@ The sidebar should resemble the table of contents of an illustrated reference wo
 
 ## 7. Homepage
 
-The Wiki homepage should introduce AngbandOS documentation and provide three clear entry points, grouping the six Wiki sections into player, designer, and developer destinations:
+The homepage follows the approved mock's three-column composition, with these implementation requirements overriding the mock's original labels and card count:
 
-1. **Player Documentation** — Start playing, customize the interface, consult Game Reference, and browse the Angband Catalog.
-2. **Game Designer** — Shape and configure the game.
-3. **AngbandOS Developer** — Understand and build the software.
+- **Left pane:** the full Wiki table of contents.
+- **Center pane:** welcome text and fantasy illustration, followed by six illustrated blocks, one for each Wiki section, in TOC order:
+  1. Getting Started
+  2. User Interface
+  3. Game Reference
+  4. Angband Catalog
+  5. Game Designer
+  6. AngbandOS Developer
+- **Right pane:** replace Quick Links with **Leaderboard**; retain **Latest News** and the decorative Adventure Awaits panel shown in the mock.
+- **Header:** use the six navigation buttons specified in section 5 and retain Wiki search.
 
-Use a strong monochrome fantasy illustration, such as a castle or mountain stronghold, as the main visual. Each area should have a distinct supporting pencil illustration, all in the same drawing style.
+Each section block links to its corresponding Wiki section and uses a distinct supporting pencil illustration in the approved muted sepia palette. Downloads is a header destination, not a Wiki-section block. The leaderboard data source and presentation details remain to be specified.
 
 The homepage should make it immediately obvious where each type of reader should begin.
 
@@ -177,7 +187,7 @@ The approved visual direction is the original homepage mockup image, [Wiki Mock.
 
 The approved visual direction is the concept showing:
 
-- A Wiki homepage with an illustrated dragon/castle masthead, a castle landscape, and three entry cards for Player Documentation, Game Designer, and AngbandOS Developer.
+- A Wiki homepage with an illustrated dragon/castle masthead, a castle landscape, and six Wiki-section entry blocks as specified in section 7, replacing the mock's original card grouping.
 - A Game Designer page with a contextual left sidebar, article content, and monochrome technical pencil illustration.
 - A Developer page using the same structure, with mechanical and engineering pencil illustrations.
 
