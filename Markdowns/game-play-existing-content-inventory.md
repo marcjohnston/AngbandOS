@@ -423,99 +423,99 @@ The current source inventory is taken from the `AngbandOS.Core.Interface.Configu
 
 | Article title | Source class | Documentation scope |
 |---|---|---|
-| Ability Score Script | `AbilityScoreScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Activation | `ActivationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Animation | `AnimationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Artifact Bias Nullable Reference Attribute | `ArtifactBiasNullableReferenceAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Artifact Bias Weighted Random | `ArtifactBiasWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Attack | `AttackGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Attribute Filter | `AttributeFilterGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Bitwise Or Attribute | `BitwiseOrAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Cause Wounds Monster Spell | `CauseWoundsMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Character Class Ability | `CharacterClassAbilityGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Character Class Spell | `CharacterClassSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Chest Trap | `ChestTrapGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Chest Trap Combination | `ChestTrapCombinationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Color Enum Attribute | `ColorEnumAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Conditional | `ConditionalGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Conditional Script | `ConditionalScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Conditional Widget | `ConditionalWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Ability Score Scripts | `AbilityScoreScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Activations | `ActivationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Animations | `AnimationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Artifact Bias Nullable Reference Attributes | `ArtifactBiasNullableReferenceAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Artifact Bias Weighted Randoms | `ArtifactBiasWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Attacks | `AttackGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Attribute Filters | `AttributeFilterGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Bitwise Or Attributes | `BitwiseOrAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Cause Wounds Monster Spells | `CauseWoundsMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Character Class Abilities | `CharacterClassAbilityGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Character Class Spells | `CharacterClassSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Chest Traps | `ChestTrapGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Chest Trap Combinations | `ChestTrapCombinationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Color Enum Attributes | `ColorEnumAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Conditionals | `ConditionalGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Conditional Scripts | `ConditionalScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Conditional Widgets | `ConditionalWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Damage Learned Knowledge | `DamageLearnedKnowledgeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Date Widget | `DateWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Dungeon | `DungeonGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Dungeon Guardian | `DungeonGuardianGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Date Widgets | `DateWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Dungeons | `DungeonGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Dungeon Guardians | `DungeonGuardianGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Duration Learned Knowledge | `DurationLearnedKnowledgeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Experience Learned Knowledge | `ExperienceLearnedKnowledgeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Game | `GameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Game Command | `GameCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Game Message Widget | `GameMessageWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Gender | `GenderGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| God | `GodGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Help Group | `HelpGroupGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Games | `GameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Game Commands | `GameCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Game Message Widgets | `GameMessageWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Genders | `GenderGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Gods | `GodGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Help Groups | `HelpGroupGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Innate Totals | `InnateTotalsGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Int Widget | `IntWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Item Class | `ItemClassGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Item Enhancement | `ItemEnhancementGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Item Enhancement Weighted Random | `ItemEnhancementWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Item Factory | `ItemFactoryGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Item Factory Weighted Random | `ItemFactoryWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Item Filter | `ItemFilterGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Item Flavor | `ItemFlavorGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Item Identification | `ItemIdentificationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Label Widget | `LabelWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Map Widget | `MapWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Mapped Item Enhancement | `MappedItemEnhancementGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Mapped Spell Script | `MappedSpellScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Martial Arts Attack | `MartialArtsAttackGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Max Ranged Widget | `MaxRangedWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Monster Race | `MonsterRaceGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Monster Race Filter | `MonsterRaceFilterGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Outfit Manifest | `OutfitManifestGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Patron | `PatronGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Physical Attribute Set | `PhysicalAttributeSetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Plural | `PluralGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Projectile | `ProjectileGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Projectile Graphic | `ProjectileGraphicGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Projectile Monster Spell | `ProjectileMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Projectile Script | `ProjectileScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Projectile Script Weighted Random | `ProjectileScriptWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Race | `RaceGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Race Ability | `RaceAbilityGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Race Gender | `RaceGenderGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Race Power | `RacePowerGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Racial Power Test | `RacialPowerTestGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Int Widgets | `IntWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Item Classes | `ItemClassGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Item Enhancements | `ItemEnhancementGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Item Enhancement Weighted Randoms | `ItemEnhancementWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Item Factories | `ItemFactoryGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Item Factory Weighted Randoms | `ItemFactoryWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Item Filters | `ItemFilterGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Item Flavors | `ItemFlavorGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Item Identifications | `ItemIdentificationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Label Widgets | `LabelWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Map Widgets | `MapWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Mapped Item Enhancements | `MappedItemEnhancementGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Mapped Spell Scripts | `MappedSpellScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Martial Arts Attacks | `MartialArtsAttackGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Max Ranged Widgets | `MaxRangedWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Monster Races | `MonsterRaceGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Monster Race Filters | `MonsterRaceFilterGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Outfit Manifests | `OutfitManifestGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Patrons | `PatronGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Physical Attribute Sets | `PhysicalAttributeSetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Plurals | `PluralGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Projectiles | `ProjectileGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Projectile Graphics | `ProjectileGraphicGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Projectile Monster Spells | `ProjectileMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Projectile Scripts | `ProjectileScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Projectile Script Weighted Randoms | `ProjectileScriptWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Races | `RaceGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Race Abilities | `RaceAbilityGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Race Genders | `RaceGenderGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Race Powers | `RacePowerGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Racial Power Tests | `RacialPowerTestGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Range Learned Knowledge | `RangeLearnedKnowledgeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Ranged Weapon Bonus | `RangedWeaponBonusGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Ranged Widget | `RangedWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Realm | `RealmGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Realm Character Class | `RealmCharacterClassGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Recharge Item Script | `RechargeItemScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Render Message Script | `RenderMessageScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Script Monster Spell | `ScriptMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Scripts Attribute | `ScriptsAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Shopkeeper | `ShopkeeperGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Spell | `SpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Store Command | `StoreCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Store Factory | `StoreFactoryGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| String Nullable Reference Attribute | `StringNullableReferenceAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| String Widget | `StringWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Summation Attribute | `SummationAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Summon Monster Spell | `SummonMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Summon Script | `SummonScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Summon Weighted Random | `SummonWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Sustenance Script | `SustenanceScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Syllable Set | `SyllableSetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Symbol | `SymbolGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Talent | `TalentGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Teleport Self Script | `TeleportSelfScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Text Widget | `TextWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Tile | `TileGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Time Widget | `TimeWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Timer Script | `TimerScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Town | `TownGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Vault | `VaultGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| View | `ViewGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Wizard Command | `WizardCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Ranged Weapon Bonuses | `RangedWeaponBonusGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Ranged Widgets | `RangedWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Realms | `RealmGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Realm Character Classes | `RealmCharacterClassGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Recharge Item Scripts | `RechargeItemScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Render Message Scripts | `RenderMessageScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Script Monster Spells | `ScriptMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Scripts Attributes | `ScriptsAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Shopkeepers | `ShopkeeperGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Spells | `SpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Store Commands | `StoreCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Store Factories | `StoreFactoryGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| String Nullable Reference Attributes | `StringNullableReferenceAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| String Widgets | `StringWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Summation Attributes | `SummationAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Summon Monster Spells | `SummonMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Summon Scripts | `SummonScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Summon Weighted Randoms | `SummonWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Sustenance Scripts | `SustenanceScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Syllable Sets | `SyllableSetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Symbols | `SymbolGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Talents | `TalentGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Teleport Self Scripts | `TeleportSelfScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Text Widgets | `TextWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Tiles | `TileGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Time Widgets | `TimeWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Timer Scripts | `TimerScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Towns | `TownGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Vaults | `VaultGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Views | `ViewGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Wizard Commands | `WizardCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 
 ### 6. AngbandOS Developer
 
