@@ -60,7 +60,7 @@ The Angband Catalog is deferred until the AngbandOS framework refactor is comple
 
 **Purpose:** Document the GameConfiguration model, including configuration classes and every property, their meanings, defaults, relationships, constraints, and usage.
 
-Game Designer is a separate documentation effort. Its inventory is driven by GameConfiguration classes and properties. The Game Play catalog may link to relevant Game Designer material, but must not become a duplicate catalog of configuration objects.
+Game Designer is a separate documentation effort. Its inventory is driven by GameConfiguration classes and properties. The Game Reference catalog may link to relevant Game Designer material, but must not become a duplicate catalog of configuration objects.
 
 ### 6. AngbandOS Developer
 
@@ -68,7 +68,7 @@ Game Designer is a separate documentation effort. Its inventory is driven by Gam
 
 **Purpose:** Explain source code, architecture, implementation decisions, development workflows, and technical details. This area includes manually authored Markdown articles and GhostDoc-generated API documentation.
 
-AngbandOS Developer is a separate effort. The Game Play catalog may reference implementation sources during research, but should not become a code or API reference.
+AngbandOS Developer is a separate effort. The Game Reference catalog may reference implementation sources during research, but should not become a code or API reference.
 
 ## 3. Goals
 
@@ -209,9 +209,9 @@ The initial catalog should favor readable Markdown and clear topic records. If i
 
 ### Initial milestone
 
-The first milestone is **framework-mechanics catalog discovery and review only**. It should produce a proposed, source-informed hierarchy of reusable mechanics with stable topic IDs, scope descriptions, and recorded uncertainties. It should not begin bulk article drafting or Wiki publishing until the hierarchy is reviewed.
+The first milestone is **Game Reference catalog discovery and review only**. It should produce a proposed, source-informed hierarchy of reusable mechanics with stable topic IDs, scope descriptions, and recorded uncertainties. It should not begin bulk article drafting or Wiki publishing until the hierarchy is reviewed.
 
-The existing WordPress Game Guide intake is retained as a historical source inventory only. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md). Its legacy content-reference subjects, stat tables, races, classes, monsters, spells, items, gods, victory conditions, and lore are not active candidates for the current framework catalog. Extract only generic mechanic subjects from that inventory, and validate each against the current framework implementation. Record game-specific subjects as candidates for the future Angband Catalog, but do not begin that content work until the framework refactor is complete.
+The existing WordPress Game Reference intake is retained as a historical source inventory only. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md). Its legacy content-reference subjects, stat tables, races, classes, monsters, spells, items, gods, victory conditions, and lore are not active candidates for the current framework catalog. Extract only generic mechanic subjects from that inventory, and validate each against the current framework implementation. Record game-specific subjects as candidates for the future Angband Catalog, but do not begin that content work until the framework refactor is complete.
 
 ## 10. Status conventions
 
