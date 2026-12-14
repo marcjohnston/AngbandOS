@@ -186,4 +186,4 @@ Treat the linked mockup as the visual reference for overall composition and atmo
 
 ## 12. Wiki media asset namespace
 
-All Wiki design image filenames must begin with the approved, case-sensitive prefix `Wiki-`. This prefix establishes a logical namespace in the WordPress Media Library, separating Wiki design assets from other media. Use PNG exclusively for these assets. The recommended filename pattern is `Wiki-{Category}-{Description}.png`, for example `Wiki-Masthead-Title-Approved.png`, `Wiki-Frame-Master.png`, and `Wiki-Parchment-Texture.png`.
+The [AngbandOS Wiki Asset Namespace Standard](angbandos-wiki-asset-namespace-standard.md) is the authoritative reference for Wiki asset filenames, lowercase `wiki-` namespace, versioning, and nine-slice suffixes. It supersedes the previous uppercase `Wiki-` prefix and PNG-only rule for all assets. Nine-slice components must remain lossless PNG; SVG is prohibited.
