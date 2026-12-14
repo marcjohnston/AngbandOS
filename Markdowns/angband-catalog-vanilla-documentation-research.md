@@ -67,7 +67,7 @@ The official manual and its content reference exposed game-specific subject fami
 | Spells | Casting explains the generic casting mechanic; Books lists spellbooks and prayer books. Neither lists the individual spells available in vanilla Angband. | Add **Angband Catalog — Spells** for individual spell entries and their game-specific details. Link from Books and Casting. |
 | Races | Game Guide — Races explains the general role of race, but does not catalog the actual vanilla races. | Add **Angband Catalog — Races** for individual race entries and their vanilla-specific traits. |
 | Character Classes | Game Guide — Character Classes explains the general role of class, but does not catalog the actual vanilla classes. | Add **Angband Catalog — Character Classes** for individual class entries, their abilities, and game-specific details. |
-| Skills / skill definitions | The vanilla manual documents skills as character data, but the current 22-topic catalog has no skills reference. | Defer this until the AngbandOS implementation and vanilla data model are compared. If vanilla has a meaningful distinct skill catalog, add **Angband Catalog — Skills**; otherwise include skill details under the relevant Races, Character Classes, or Attributes entries. |
+| Skills / skill definitions | The vanilla manual documents skills as character data, but the current 26-topic Angband Catalog does not include a separate skills reference. | Defer this until the AngbandOS implementation and vanilla data model are compared. If vanilla has a meaningful distinct skill catalog, add **Angband Catalog — Skills**; otherwise include skill details under the relevant Races, Character Classes, or Attributes entries. |
 
 ### 4.3 Subjects that should not become new articles
 
@@ -83,7 +83,7 @@ The official manual and its content reference exposed game-specific subject fami
 
 ## 5. Research conclusions and next steps
 
-1. The official vanilla manual provides strong coverage for most of the existing 48 Game Guide topics. The current Table of Contents is broadly sound; the largest potential player-facing gaps are interface customization, monster behavior, and possibly dungeon generation/layout.
+1. The official vanilla manual provides useful coverage for the 51 alphabetized Game Guide topics. The major gaps identified in this review have been addressed through the new User Interface section and the approved Game Guide articles for Monster Behavior and Dungeon Generation and Layout. Skills remains the principal open question pending implementation validation.
 2. The vanilla manual's character-creation material reinforces the need to distinguish generic mechanics from specific race/class/skill data.
 3. The future Angband Catalog should consider explicit articles for Creatures and Monsters, Spells, Races, and Character Classes. These are distinct from the already-approved Game Guide mechanics articles.
 4. Do not add a separate Identification article. Keep identification within Items, consistent with the earlier Table of Contents decision.
