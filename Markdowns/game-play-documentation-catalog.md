@@ -18,7 +18,7 @@ Game Play documentation is therefore divided into two distinct stages and subjec
 
 The immediate goal is a player-oriented explanation of the mechanics of everything in the framework, not a catalog of the content currently configured in the game. This document establishes the goals, boundaries, discovery approach, and working conventions for that framework-only effort.
 
-## 2. Relationship to the Wiki documentation areas
+## 2. Relationship to the five top-level Wiki documentation areas
 
 The AngbandOS Wiki has distinct documentation areas and player-facing content categories. They serve different purposes and should complement one another without duplicating their primary content.
 
@@ -38,7 +38,7 @@ The Getting Started category is the first player-facing category in the Table of
 
 The Game Play initiative described here supplies the subject inventory and editorial foundation for the player-facing **Game Guide** area of the Wiki.
 
-### 2.3 Game Designer
+### 2.4 Game Designer
 
 **Audience:** People designing, configuring, extending, and balancing game content.
 
@@ -46,15 +46,15 @@ The Game Play initiative described here supplies the subject inventory and edito
 
 Game Designer is a separate documentation effort. Its inventory is driven by GameConfiguration classes and properties. The Game Play catalog may link to relevant Game Designer material, but must not become a duplicate catalog of configuration objects.
 
-### 2.4 Developer
+### 2.5 AngbandOS Developer
 
 **Audience:** People developing and maintaining AngbandOS.
 
 **Purpose:** Explain source code, architecture, implementation decisions, development workflows, and technical details. This area includes manually authored Markdown articles and GhostDoc-generated API documentation.
 
-Developer is a separate effort. The Game Play catalog may reference implementation sources during research, but should not become a code or API reference.
+AngbandOS Developer is a separate effort. The Game Play catalog may reference implementation sources during research, but should not become a code or API reference.
 
-### 2.5 Angband Catalog
+### 2.3 Angband Catalog
 
 **Audience:** Players seeking reference information about the specific game, including its content, setting, and objectives.
 
@@ -244,7 +244,7 @@ The catalog and authored Markdown are version-controlled source materials. WordP
 
 Update the catalog as topics are discovered, clarified, researched, drafted, reviewed, published, or identified as needing revision. Changes should be reviewable alongside the code and documentation changes they describe.
 
-The published Wiki areas include **Game Guide**, **Game Designer**, **Developer**, and the future **Angband Catalog**. Within player documentation, **Game Guide** is the reference for framework mechanics, while **Getting Started** is a separate five-article player-guidance category. A separate Game Guide article explains the general god system. **Angband Catalog** is the separate destination for deferred vanilla Angband content listings, including gods and the full range of item classes.
+The published Wiki areas include **Game Guide**, **Game Designer**, **AngbandOS Developer**, and the future **Angband Catalog**. Within player documentation, **Game Guide** is the reference for framework mechanics, while **Getting Started** is a separate five-article player-guidance category. A separate Game Guide article explains the general god system. **Angband Catalog** is the separate destination for deferred vanilla Angband content listings, including gods and the full range of item classes.
 
 ## 13. Open questions and discovery notes
 
