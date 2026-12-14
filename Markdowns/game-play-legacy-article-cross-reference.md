@@ -242,28 +242,33 @@ These are approved subject areas for the future **Angband Catalog**. The Game Re
 
 | Topic | Scope | Legacy source |
 |---|---|---|
-| Gods | Provides the reference listing of the individual gods, including their identities, descriptions, lore, relationships, and game-specific details. | Great Ones (106); individual god entries discovered during the future vanilla Angband content inventory |
-| Items | Introduces the game's item families and provides navigation to the item-class catalog entries. | Items and item-reference material discovered during the future vanilla Angband content inventory |
-| Amulets | Lists and describes the game's amulets and their properties. | Amulet entries discovered during the future vanilla Angband content inventory |
 | Ammunition | Lists and describes shots, arrows, and bolts. | Ammunition entries discovered during the future vanilla Angband content inventory |
+| Amulets | Lists and describes the game's amulets and their properties. | Amulet entries discovered during the future vanilla Angband content inventory |
 | Armor | Lists and describes protective equipment, including body armor, cloaks, shields, helmets and crowns, gloves, and boots. | Armor and equipment entries discovered during the future vanilla Angband content inventory |
-| Bows and Launchers | Lists and describes bows, slings, and crossbows used to fire ammunition. | Launcher entries discovered during the future vanilla Angband content inventory |
 | Books | Lists and describes the game's spellbooks and prayer books. | Book entries discovered during the future vanilla Angband content inventory |
+| Bows and Launchers | Lists and describes bows, slings, and crossbows used to fire ammunition. | Launcher entries discovered during the future vanilla Angband content inventory |
+| Character Classes | Lists vanilla Angband character classes and describes their defining characteristics and game-specific abilities. | Classes (455) |
 | Chests | Lists and describes chests and their game-specific properties. | Chest entries discovered during the future vanilla Angband content inventory |
 | Digging Tools | Lists and describes picks, shovels, and other tools used for digging. | Digging-tool entries discovered during the future vanilla Angband content inventory |
-| Food and Mushrooms | Lists and describes food items and mushrooms. | Food and mushroom entries discovered during the future vanilla Angband content inventory |
+| Fixed Artifacts | Lists and describes the game's fixed artifacts, including their properties and lore. | Fixed artifact entries discovered during the future vanilla Angband content inventory |
 | Flasks and Fuel | Lists and describes flasks of oil and other fuel items. | Flask and fuel entries discovered during the future vanilla Angband content inventory |
+| Food and Mushrooms | Lists and describes food items and mushrooms. | Food and mushroom entries discovered during the future vanilla Angband content inventory |
+| Gods | Provides the reference listing of the individual gods, including their identities, descriptions, lore, relationships, and game-specific details. | Great Ones (106); individual god entries discovered during the future vanilla Angband content inventory |
 | Gold and Treasure | Describes the game's gold, gems, and other treasure objects. | Gold and treasure entries discovered during the future vanilla Angband content inventory |
+| Items | Introduces the game's item families and provides navigation to the item-class catalog entries. | Items and item-reference material discovered during the future vanilla Angband content inventory |
 | Light Sources | Lists and describes torches, lanterns, and other light sources. | Light-source entries discovered during the future vanilla Angband content inventory |
 | Miscellaneous Objects | Lists and describes other general object types that do not fit the main item families. | Miscellaneous object entries discovered during the future vanilla Angband content inventory |
+| Monster Lore | Catalogs vanilla Angband monsters and their descriptions, lore, characteristics, and distinctive abilities. | Monsters (181) |
 | Potions | Lists and describes the potions available in the game. | Potions (183); potion entries discovered during the future vanilla Angband content inventory |
+| Races | Lists vanilla Angband races and describes their defining characteristics and game-specific traits. | Races Bonus Tables (355), for topic discovery only |
+| Rare Enhancements | Lists and describes rare enhancements that can appear on items, including their distinctive properties and effects. | Rare enhancement entries to identify during the vanilla Angband content inventory |
 | Rings | Lists and describes the game's rings and their properties. | Ring entries discovered during the future vanilla Angband content inventory |
 | Rods | Lists and describes the rods available in the game. | Rod entries discovered during the future vanilla Angband content inventory |
 | Scrolls | Lists and describes the scrolls available in the game. | Scroll entries discovered during the future vanilla Angband content inventory |
+| Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. | Spells (361) |
 | Staffs | Lists and describes the staffs available in the game. | Staff entries discovered during the future vanilla Angband content inventory |
 | Wands | Lists and describes the wands available in the game. | Wand entries discovered during the future vanilla Angband content inventory |
 | Weapons | Lists and describes melee weapons, including hafted weapons, polearms, and swords. | Weapon entries discovered during the future vanilla Angband content inventory |
-| Fixed Artifacts | Lists and describes the game's fixed artifacts, including their properties and lore. | Fixed artifact entries discovered during the future vanilla Angband content inventory |
 
 ### Topics not recommended as new framework mechanics
 
@@ -460,7 +465,7 @@ A destination can identify multiple articles when a legacy post spans several su
 | 937 | Dungeons | Game Designer | Game Designer — Dungeons. |
 | 939 | Activations | Game Designer | Game Designer — Activations. |
 | 941 | Animations | Game Designer | Game Designer — Animations. |
-| 943 | Artifact-Bias Weighted Randoms | Game Designer | Game Designer — Artifact-Bias Weighted Randoms. |
+| 943 | Artifact-Bias Weighted Randoms | Game Designer | Game Designer — Artifact Bias Weighted Choices. |
 | 945 | Attacks | Game Designer | Game Designer — Attacks. |
 | 947 | Attribute Filters | Game Designer | Game Designer — Attribute Filters. |
 | 950 | Attributes | Game Designer | Game Designer — Attributes. |
