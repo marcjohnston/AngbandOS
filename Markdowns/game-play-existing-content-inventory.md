@@ -252,7 +252,7 @@ These posts are included in the 135-post Game Guide category inventory because t
 
 ### Getting Started — player onboarding and progression
 
-This category provides a guided path from a new character's first steps through exploration, survival, and completing the game. Unlike Game Guide mechanics articles, these articles focus on what players should do, how to approach decisions, and how the different mechanics fit together during play.
+This category provides a guided path from a new character's first steps through exploration, survival, and completing the game. Unlike Game Reference mechanics articles, these articles focus on what players should do, how to approach decisions, and how the different mechanics fit together during play.
 
 | Article | Description / summary | Legacy posts that may help identify questions |
 |---|---|---|
