@@ -83,7 +83,7 @@ The official manual and its content reference exposed game-specific subject fami
 
 ## 5. Research conclusions and next steps
 
-1. The official vanilla manual provides useful coverage for the 51 alphabetized Game Guide topics. The major gaps identified in this review have been addressed through the new User Interface section and the approved Game Guide articles for Monster Behavior and Dungeon Generation and Layout. Skills remains the principal open question pending implementation validation.
+1. The official vanilla manual provides useful coverage for the 51 alphabetized Game Guide topics. The major gaps identified in this review have been addressed through the new User Interface section, the approved Game Guide articles for Monster Behavior and Dungeon Generation and Layout, and eight separate Skill articles. The skill articles' implementation details remain subject to source validation.
 2. The vanilla manual's character-creation material reinforces the need to distinguish generic mechanics from specific race/class/skill data.
 3. The future Angband Catalog should consider explicit articles for Creatures and Monsters, Spells, Races, and Character Classes. These are distinct from the already-approved Game Guide mechanics articles.
 4. Do not add a separate Identification article. Keep identification within Items, consistent with the earlier Table of Contents decision.
@@ -110,13 +110,13 @@ The official vanilla manual's [Customising the game](https://angband.readthedocs
 
 ### Game Guide — approved additions
 
-The Game Guide now includes three additional articles:
+The Game Guide now includes three previously approved articles plus eight dedicated skill articles:
 
 - **Dungeon Generation and Layout** — level structure, generation, and layout.
 - **Inscriptions** — item inscriptions and how they affect item selection and interaction.
 - **Monster Behavior** — monster perception, decision-making, movement, attacks, abilities, and responses.
 
-The Game Guide topics are alphabetized for reference lookup. **Getting Started** remains the guided, sequential player path.
+The Game Guide topics are alphabetized for reference lookup and now total 59 articles. **Getting Started** remains the guided, sequential player path.
 
 ### Angband Catalog — approved additions
 
@@ -129,11 +129,22 @@ The Angband Catalog now includes:
 
 These are content-reference articles, distinct from the Game Guide mechanics articles **Monster Behavior**, **Casting**, **Races**, and **Character Classes**. Catalog work remains deferred until the framework refactor is complete and must use vanilla Angband content only.
 
-### Skills — not yet added
+### Skills — eight dedicated Game Guide articles
 
-The vanilla Angband manual has a dedicated **Skills** section under character creation. In Angband 4.2.6, "skills" are character capabilities such as fighting, shooting, disarming, device use, saving throws, stealth, searching, and digging. They are not the same thing as the five core attributes. The manual describes them as values influenced by race, class, level, attributes, and equipment; some are used for specific tasks (for example, disarming or using magical devices), while others affect combat or survival.
+The vanilla Angband v4.2.6 manual identifies eight primary skills: disarming, magical devices, saving throws, stealth, searching, fighting, shooting, and digging. These are separate from the five core attributes. The manual describes the skills as character capabilities influenced by race, class, level, attributes, and equipment; their effects range from trap handling and device use to combat, detection, and survival. This is a subject-discovery reference only; AngbandOS terminology and mechanics must be established from its own implementation. citeturn616478search0turn616478search16
 
-Recommendation: keep **Skills** as a candidate Game Guide article, but do not add it to the approved Table of Contents until the AngbandOS implementation is inspected. If AngbandOS has a distinct reusable skill model with player-observable rules, add a Game Guide article explaining how skills work generically. If "skills" are merely derived calculations or labels already fully explained by Attributes, Character Progression, Combat, and other existing topics, cover them there and avoid a redundant article. Do not import vanilla skill names, formulas, or tables into framework documentation without implementation verification.
+The Table of Contents now provides a separate article for each capability, using the **Skill** suffix consistently:
+
+- **Digging Skill**
+- **Disarming Skill**
+- **Fighting Skill**
+- **Magical Devices Skill**
+- **Saving Throws Skill**
+- **Searching Skill**
+- **Shooting Skill**
+- **Stealth Skill**
+
+Keep each article narrowly focused on its own skill. Cross-reference related topics such as Attributes, Character Progression, Mining, Traps, Combat, Distance Attacks, Perception, and Items rather than combining the eight skills into a single overview. Do not import vanilla formulas, labels, or numerical tables without verifying AngbandOS behavior.
 
 ## 6. Version and accuracy cautions
 
