@@ -422,7 +422,6 @@ The current source inventory is taken from the `AngbandOS.Core.Interface.Configu
 
 | Article title | Source class | Documentation scope |
 |---|---|---|
-| Game | `GameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Ability Score Script | `AbilityScoreScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Activation | `ActivationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Animation | `AnimationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
@@ -446,6 +445,7 @@ The current source inventory is taken from the `AngbandOS.Core.Interface.Configu
 | Dungeon Guardian | `DungeonGuardianGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Duration Learned Knowledge | `DurationLearnedKnowledgeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Experience Learned Knowledge | `ExperienceLearnedKnowledgeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Game | `GameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Game Command | `GameCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Game Message Widget | `GameMessageWidgetGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Gender | `GenderGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
