@@ -422,7 +422,7 @@ The current source inventory is taken from the `AngbandOS.Core.Interface.Configu
 
 | Article title | Source class | Documentation scope |
 |---|---|---|
-|  | `GameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Game | `GameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Ability Score Script | `AbilityScoreScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Activation | `ActivationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Animation | `AnimationGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
