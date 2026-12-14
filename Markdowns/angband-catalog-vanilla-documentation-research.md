@@ -59,7 +59,7 @@ This section preserves the original gap analysis. The approved decisions in sect
 
 ### 4.2 Angband Catalog recommendations
 
-The official manual and its content reference exposed game-specific subject families that have since been added to the 26-article Angband Catalog. The existing cross-reference already marks several as deferred. They should remain deferred until the framework refactor is complete, but should be considered when the Catalog is expanded.
+The official manual and its content reference exposed game-specific subject families that have since been added to the 27-article Angband Catalog. The existing cross-reference already marks several as deferred. They should remain deferred until the framework refactor is complete, but should be considered when the Catalog is expanded.
 
 | Recommended catalog topic | Why no current approved topic exists | Recommendation |
 |---|---|---|
