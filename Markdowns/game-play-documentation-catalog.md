@@ -211,7 +211,7 @@ The initial catalog should favor readable Markdown and clear topic records. If i
 
 The first milestone is **framework-mechanics catalog discovery and review only**. It should produce a proposed, source-informed hierarchy of reusable mechanics with stable topic IDs, scope descriptions, and recorded uncertainties. It should not begin bulk article drafting or Wiki publishing until the hierarchy is reviewed.
 
-The existing WordPress Game Reference intake is retained as a historical source inventory only. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md). Its legacy content-reference subjects, stat tables, races, classes, monsters, spells, items, gods, victory conditions, and lore are not active candidates for the current framework catalog. Extract only generic mechanic subjects from that inventory, and validate each against the current framework implementation. Record game-specific subjects as candidates for the future Angband Catalog, but do not begin that content work until the framework refactor is complete.
+The existing WordPress Game Guide intake is retained as a historical source inventory only. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md). Its legacy content-reference subjects, stat tables, races, classes, monsters, spells, items, gods, victory conditions, and lore are not active candidates for the current framework catalog. Extract only generic mechanic subjects from that inventory, and validate each against the current framework implementation. Record game-specific subjects as candidates for the future Angband Catalog, but do not begin that content work until the framework refactor is complete.
 
 ## 10. Status conventions
 
