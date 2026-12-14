@@ -62,6 +62,8 @@ The Angband Catalog is deferred until the AngbandOS framework refactor is comple
 
 Game Designer is a separate documentation effort. Its inventory is driven by GameConfiguration classes and properties. The Game Reference catalog may link to relevant Game Designer material, but must not become a duplicate catalog of configuration objects.
 
+The initial source inventory has been extracted from `AngbandOS.Core.Interface.Configuration` on the `dev` branch. It contains **95 configuration classes** (including the two abstract singleton base classes); the supporting `IGetKeyGameConfiguration` interface is excluded from the class count. The complete class-by-class article inventory is maintained in [the Table of Contents and existing content inventory](game-play-existing-content-inventory.md#5-game-designer). Each class entry is intended to document its role and all applicable properties, defaults, relationships, constraints, and usage. This inventory is a source-derived baseline and should be refreshed when the project changes.
+
 ### 6. AngbandOS Developer
 
 **Audience:** People developing and maintaining AngbandOS.
