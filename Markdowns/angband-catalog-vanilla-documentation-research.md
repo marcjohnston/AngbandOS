@@ -1,6 +1,6 @@
 # Vanilla Angband Documentation Research
 
-**Status:** Initial external-documentation review completed; proposed topic changes require review.  
+**Status:** External-documentation review completed; approved Table of Contents changes recorded below.  
 **Research date:** 2026-12-13  
 **Target:** Vanilla Angband, using the current official manual (v4.2.6) as the primary reference.  
 **Repository:** [marcjohnston/AngbandOS](https://github.com/marcjohnston/AngbandOS)  
@@ -89,6 +89,51 @@ The official manual and its content reference expose game-specific subject famil
 4. Do not add a separate Identification article. Keep identification within Items, consistent with the earlier Table of Contents decision.
 5. Before changing the Table of Contents, inspect the AngbandOS implementation to determine whether each proposed Game Guide subject is a distinct player-facing system. A vanilla manual heading alone is not proof that AngbandOS implements the same feature.
 6. Use the official manual primarily as a subject-discovery and editorial-coverage checklist. Validate any reused information against the intended vanilla Angband version and the AngbandOS implementation; do not transfer old mechanics, key bindings, values, or content lists uncritically.
+
+## 7. Approved Table of Contents decisions (2026-12-13)
+
+The following decisions supersede the earlier proposed-gap status in section 4 and are reflected in the canonical Table of Contents in [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md#table-of-contents).
+
+### User Interface — new top-level section #2
+
+The Wiki now has six top-level areas. **User Interface** is section #2, between Getting Started and Game Guide. It contains seven separate articles:
+
+- **Colors**
+- **Customization**
+- **Keymaps**
+- **Macros**
+- **Subwindows**
+- **User Preferences**
+- **Visuals**
+
+The official vanilla manual's [Customising the game](https://angband.readthedocs.io/en/stable/customize.html) chapter directly supports separate coverage for colors, keymaps, subwindows, visuals, and user preference files. It also discusses inscriptions, which remain a separate Game Guide article by editorial decision. The manual describes keymaps as a key trigger mapped to a sequence of keypresses; it does not present a separate player-facing "Macros" chapter. Keep **Macros** as a distinct planned article per the approved TOC, but verify whether AngbandOS has a separate macro feature. If it is only another name for keymaps, explain the distinction or consolidate during implementation validation rather than publishing duplicate explanations.
+
+### Game Guide — approved additions
+
+The Game Guide now includes three additional articles:
+
+- **Dungeon Generation and Layout** — level structure, generation, and layout.
+- **Inscriptions** — item inscriptions and how they affect item selection and interaction.
+- **Monster Behavior** — monster perception, decision-making, movement, attacks, abilities, and responses.
+
+The Game Guide topics are alphabetized for reference lookup. **Getting Started** remains the guided, sequential player path.
+
+### Angband Catalog — approved additions
+
+The Angband Catalog now includes:
+
+- **Monster Lore** — a catalog of vanilla monsters, their descriptions, lore, characteristics, and distinctive abilities.
+- **Spells** — individual vanilla spells and their game-specific effects and properties.
+- **Races** — individual vanilla races and their defining characteristics.
+- **Character Classes** — individual vanilla classes and their defining characteristics and abilities.
+
+These are content-reference articles, distinct from the Game Guide mechanics articles **Monster Behavior**, **Casting**, **Races**, and **Character Classes**. Catalog work remains deferred until the framework refactor is complete and must use vanilla Angband content only.
+
+### Skills — not yet added
+
+The vanilla Angband manual has a dedicated **Skills** section under character creation. In Angband 4.2.6, "skills" are character capabilities such as fighting, shooting, disarming, device use, saving throws, stealth, searching, and digging. They are not the same thing as the five core attributes. The manual describes them as values influenced by race, class, level, attributes, and equipment; some are used for specific tasks (for example, disarming or using magical devices), while others affect combat or survival.
+
+Recommendation: keep **Skills** as a candidate Game Guide article, but do not add it to the approved Table of Contents until the AngbandOS implementation is inspected. If AngbandOS has a distinct reusable skill model with player-observable rules, add a Game Guide article explaining how skills work generically. If "skills" are merely derived calculations or labels already fully explained by Attributes, Character Progression, Combat, and other existing topics, cover them there and avoid a redundant article. Do not import vanilla skill names, formulas, or tables into framework documentation without implementation verification.
 
 ## 6. Version and accuracy cautions
 
