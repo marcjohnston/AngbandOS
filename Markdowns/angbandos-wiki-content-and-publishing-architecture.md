@@ -27,7 +27,11 @@ Governing principles:
 
 All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with Leonardo da Vinci-inspired pencil illustrations, as specified in the related visual design standard. This color palette applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
 
-## 2. Primary site areas and destinations
+## 2. Wiki sections and other site destinations
+
+The six major documentation areas are called **Wiki sections**. Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
+
+## 2.1 Primary site areas and destinations
 
 The site should present these destinations as prominent, first-class navigation items.
 
