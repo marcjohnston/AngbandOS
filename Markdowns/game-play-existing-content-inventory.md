@@ -320,56 +320,58 @@ A dedicated player-facing section for understanding and tailoring the game's int
 The player-facing reference for reusable game systems and mechanics. It explains how the game works without becoming a listing of one particular game's content. Topics are alphabetized to make this reference section easier to scan; guided player progression remains the purpose of Getting Started.
 
 | # | Article | Summary |
+|---:|---|---|
 | 1 | Abilities | Explains how characters use activated abilities and how those abilities affect gameplay. |
-| 1 | Armor | Explains how armor and armor class protect characters. |
-| 2 | Attributes | Explains character attributes and how they influence abilities and gameplay. |
-| 3 | Casting | Explains how characters cast spells and how casting is performed and resolved. |
-| 4 | Character Classes | Explains how a character's class shapes starting abilities and gameplay options. |
-| 5 | Character Creation | Explains how a new character is created and enters the game. |
-| 6 | Character Progression | Explains experience, levels, advancement, and character development. |
-| 7 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. |
-| 8 | Combat | Explains how attacks are made and resolved, including how attacks connect with targets. |
-| 9 | Cursed Items | Explains how curses affect items, characters, and the use or removal of cursed equipment. |
-| 10 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. |
-| 11 | Death | Explains what happens when a character dies. |
-| 12 | Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. |
-| 13 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. |
-| 14 | Dungeon Generation and Layout | Explains how dungeon levels are structured and generated, including their layouts and the features that shape exploration. |
-| 15 | Economy | Explains value, costs, rewards, and other resources. |
-| 16 | Experience Levels | Explains how characters gain experience, advance in level, and what reaching a new level means. |
-| 17 | Gods | Explains the general role of gods and how players interact with the god system. |
-| 18 | Help | Explains how players access and use in-game help and reference information. |
-| 19 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
-| 20 | Input | Explains how player input is received and interpreted. |
-| 21 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
-| 22 | Items | Explains how items appear, are collected, carried, equipped, identified, and used. |
-| 23 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
-| 24 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. |
-| 25 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
-| 26 | Melee | Explains how characters make close-range attacks against adjacent creatures. |
-| 27 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
-| 28 | Mining | Explains how characters alter or remove terrain through mining. |
-| 29 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
-| 30 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
-| 31 | Movement | Explains how characters move through the world and how movement attempts are handled. |
-| 32 | Mutations and Racial Powers | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. |
-| 33 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
-| 34 | Races | Explains how a character's race influences starting traits and gameplay. |
-| 35 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
-| 36 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
-| 37 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
-| 38 | Save and Restore | Explains how a game is saved and later resumed. |
-| 39 | Scent | Explains how scent information is produced and used to track or locate creatures. |
-| 40 | Searching | Explains how characters search nearby areas for hidden features and discoveries. |
-| 41 | Shops | Explains buying, selling, prices, and shop interactions. |
-| 42 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
-| 43 | Terrain | Explains how characters interact with terrain and environmental features. |
-| 44 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
-| 45 | Town Level | Explains the town as a place to visit shops, interact with townspeople, and prepare for adventures. |
-| 46 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
-| 47 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
-| 48 | Visibility | Explains when locations and creatures are visible to the player. |
-| 49 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
+| 2 | Armor | Explains how armor and armor class protect characters. |
+| 3 | Attributes | Explains character attributes and how they influence abilities and gameplay. |
+| 4 | Casting | Explains how characters cast spells and how casting is performed and resolved. |
+| 5 | Character Classes | Explains how a character's class shapes starting abilities and gameplay options. |
+| 6 | Character Creation | Explains how a new character is created and enters the game. |
+| 7 | Character Progression | Explains experience, levels, advancement, and character development. |
+| 8 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. |
+| 9 | Combat | Explains how attacks are made and resolved, including how attacks connect with targets. |
+| 10 | Cursed Items | Explains how curses affect items, characters, and the use or removal of cursed equipment. |
+| 11 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. |
+| 12 | Death | Explains what happens when a character dies. |
+| 13 | Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. |
+| 14 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. |
+| 15 | Dungeon Generation and Layout | Explains how dungeon levels are structured and generated, including their layouts and the features that shape exploration. |
+| 16 | Economy | Explains value, costs, rewards, and other resources. |
+| 17 | Experience Levels | Explains how characters gain experience, advance in level, and what reaching a new level means. |
+| 18 | Gods | Explains the general role of gods and how players interact with the god system. |
+| 19 | Help | Explains how players access and use in-game help and reference information. |
+| 20 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
+| 21 | Input | Explains how player input is received and interpreted. |
+| 22 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
+| 23 | Items | Explains how items appear, are collected, carried, equipped, identified, and used. |
+| 24 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
+| 25 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. |
+| 26 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
+| 27 | Melee | Explains how characters make close-range attacks against adjacent creatures. |
+| 28 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
+| 29 | Mining | Explains how characters alter or remove terrain through mining. |
+| 30 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
+| 31 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
+| 32 | Movement | Explains how characters move through the world and how movement attempts are handled. |
+| 33 | Mutations and Racial Powers | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. |
+| 34 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
+| 35 | Races | Explains how a character's race influences starting traits and gameplay. |
+| 36 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
+| 37 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
+| 38 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
+| 39 | Save and Restore | Explains how a game is saved and later resumed. |
+| 40 | Scent | Explains how scent information is produced and used to track or locate creatures. |
+| 41 | Searching | Explains how characters search nearby areas for hidden features and discoveries. |
+| 42 | Shops | Explains buying, selling, prices, and shop interactions. |
+| 43 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
+| 44 | Targeting and Inspection | Explains how players select targets and inspect creatures, locations, and other visible details. |
+| 45 | Terrain | Explains how characters interact with terrain and environmental features. |
+| 46 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 47 | Town Level | Explains the town as a place to visit shops, interact with townspeople, and prepare for adventures. |
+| 48 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
+| 49 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
+| 50 | Visibility | Explains when locations and creatures are visible to the player. |
+| 51 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
 
 ### 4. Angband Catalog
 
