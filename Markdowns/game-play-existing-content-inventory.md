@@ -250,7 +250,7 @@ These posts are included in the 135-post Game Guide category inventory because t
 | 838 | [How do I compile the game?](https://angbandos.skarstech.com/wiki/how-do-i-compile-the-game/) | Developer onboarding. |
 | 840 | [How do I contribute to the game?](https://angbandos.skarstech.com/wiki/how-do-i-contribute-to-the-game/) | Developer/community contribution guidance. |
 
-## 4. Framework-mechanics candidates extracted from the legacy inventory
+## 4. Game Guide framework-mechanics candidates extracted from the legacy inventory
 
 The legacy posts contain some useful pointers to generic mechanics, but their titles and descriptions often mix framework behavior with specific game content. The following are **candidate mechanics only**, not confirmed features or approved articles. The rows are separate article candidates where the subject warrants independent treatment; each must be traced through the current `AngbandOS.Core` implementation before entering the active catalog. In particular, perception, map knowledge, armor, economy, death, and save/restore are separate candidates rather than subsections of broader topics.
 
@@ -297,7 +297,7 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Help | Explains how players access and use in-game help and reference information. | Help Commands; Frequently Asked Questions |
 | Input | Explains how player input is received and interpreted. | Playing the Game; Command Descriptions; command-specific posts |
 | Scent | Explains how scent information is produced and used to track or locate creatures. | Monster Memories; perception-related implementation |
-| Getting Started, Exploration, Strategy, and Winning the Game | Guides players from their first steps through exploration and level navigation, explains the game's objectives and path to victory, and brings together practical strategy and survival advice. It is a player-facing guide rather than a description of one framework mechanic. | A quick demonstration; The Basics; Getting Started; Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms; The Aim of the Game; Winning The Game; A Players’ Guide to Angband; Some Basic Game Hints; survival and tactics posts |
+
 | Gods | Explains the role of gods in the game and how players encounter or interact with the god system, without listing or detailing individual gods. | Great Ones; god-related mechanics and player-facing interactions |
 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. | The dungeon is dark; Dark monsters are hard to see |
 | Resting and Recovery | Explains how characters rest, wait, and recover during play. | Resting Commands |
@@ -305,6 +305,18 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. | Monster Memories; Information Awareness |
 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. | Message Commands |
 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. | Game Status Commands; Character Characteristics |
+
+### Getting Started — player onboarding and progression
+
+This category provides a guided path from a new character's first steps through exploration, survival, and completing the game. Unlike Game Guide mechanics articles, these articles focus on what players should do, how to approach decisions, and how the different mechanics fit together during play.
+
+| Article | Description / summary | Legacy posts that may help identify questions |
+|---|---|---|
+| Quick Start | Gives a new player a concise, practical introduction to starting a character, understanding the interface, and taking the first meaningful actions in the game. It should get the player playing without attempting to explain every system. | A quick demonstration; The Basics; Getting Started; Start from the Beginning |
+| Preparing for Your Adventure | Guides players through character creation, initial preparation, understanding their starting resources, using the town, and setting out on the first adventure. | Creating a Character; The first trip; Town-related guidance; Some Basic Game Hints |
+| Exploration and Progression | Guides players through exploring areas and levels, finding and using routes, managing exploration, gaining experience, and making decisions about when and where to progress. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms; Plan to be deep; Level 1 is still there |
+| Survival and Strategy | Brings together practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. It should teach decision-making without duplicating the mechanics explanations in Game Guide. | A Players’ Guide to Angband; Fighting Power; On Bad Luck; Face-palm Tips; What to kill; What to ignore; What to avoid; RUN AWAY advice; Try a Different Strategy |
+| Winning the Game | Explains the overall objective, major milestones, and the player's path to completing the game. Keep game-specific names, encounters, and content details in the deferred Game Catalog. | The Aim of the Game; Winning The Game; summary and end-goal guidance |
 
 ### Game Catalog topics — deferred game-specific content
 
