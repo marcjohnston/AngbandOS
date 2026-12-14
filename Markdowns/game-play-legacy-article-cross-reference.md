@@ -289,13 +289,16 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 
 ## 5. Recommended documentation architecture — Table of Contents order
 
-To keep the Game Play section coherent, organize player documentation into distinct categories and keep support destinations separate:
+The canonical Wiki Table of Contents has six top-level areas:
 
-1. **Getting Started category:** Five player-guidance articles: Quick Start, Preparing for Your Adventure, Exploration and Progression, Survival and Strategy, and Winning the Game.
-2. **User Interface articles:** Colors, Customization, Keymaps, Macros, Subwindows, User Preferences, and Visuals.
-3. **Game Guide articles:** Framework mechanics and the general Gods article, including eight separate Skill articles.
-4. **Angband Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
-5. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support. Game Designer and AngbandOS Developer remain separate documentation areas.
+1. **Getting Started:** Five player-guidance articles: Quick Start, Preparing for Your Adventure, Exploration and Progression, Survival and Strategy, and Winning the Game.
+2. **User Interface:** Seven articles covering Colors, Customization, Keymaps, Macros, Subwindows, User Preferences, and Visuals.
+3. **Game Guide:** Alphabetized framework-mechanics reference articles, including the eight separate Skill articles and the general Gods article.
+4. **Angband Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including gods, items, rods, staffs, weapons, fixed artifacts, armor, monsters, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
+5. **Game Designer:** Configuration documentation driven by GameConfiguration classes and properties.
+6. **AngbandOS Developer:** Source-code, architecture, implementation, and development-workflow documentation.
+
+Support, community, and project information may have their own destinations, but they are not additional entries in this six-area Table of Contents.
 
 This avoids treating all 146 published posts as 146 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
 
