@@ -5,7 +5,7 @@
 
 ## 1. Core identity
 
-The AngbandOS **Wiki** uses an approved warm parchment and sepia palette, inspired by an illustrated medieval fantasy codex. The separate **AngbandOS Game Site** retains its strictly grayscale visual identity; the Wiki palette must not be applied to the game site.
+The AngbandOS **Wiki** uses an approved muted parchment and sepia palette, inspired by an illustrated medieval fantasy codex. The separate **AngbandOS Game Site** retains its strictly grayscale visual identity; the Wiki palette must not be applied to the game site.
 
 The Wiki should feel like an illustrated medieval fantasy codex or an ancient reference compendium. Its warm paper surfaces, ink-like typography, engraved borders, ornamentation, and graphite-style illustrations create the atmosphere. This is a deliberate Wiki-only color direction.
 
@@ -20,46 +20,11 @@ All six top-level Wiki sections share this identity:
 
 The sections may have different navigation trees and subject-specific illustrations, but they must look like parts of one publication and one brand.
 
-## 2. Color palette — warm parchment and sepia
+## 2. Color standard
 
-Use the warm parchment and sepia color treatment shown in the approved layout mockup. The palette should feel like aged paper, ink, and leather-bound reference books.
+The [AngbandOS Wiki Master Color Standard](angbandos-wiki-color-standard.md) is the sole authority for palette values, tonal mapping and mandatory image color validation. It supersedes all earlier palettes. Use the original `Wiki Mock.webp` as the color reference, not previously approved assets.
 
-| Use | Color |
-|---|---|
-| Deep ink / darkest text | `#0C0807` |
-| Dark brown / navigation | `#37302A` |
-| Ink brown | `#585149` |
-| Engraving / border brown | `#585149` |
-| Muted linework | `#817A71` |
-| Parchment shadow | `#D6CBBE` |
-| Parchment surface | `#F2E5D7` |
-| Light parchment highlight | `#F7ECDE` |
-
-The palette above is sampled from the approved 1536 × 1024 Wiki Mock PNG (median RGB values in luminance bands of the central article area). The intended sepia is muted, near-neutral graphite brown on pale beige parchment, not golden, orange, or saturated brown. Frame assets must use this same tonal range. Use transparent PNG for decorative frames and nine-slice components; do not use SVG assets. Preserve thin, asymmetrical linework and transparent centers.
-
-### Color rules
-
-- Use warm parchment, antique paper, and restrained sepia tones for the Wiki backgrounds, panels, cards, and decorative surfaces.
-- Use dark brown or ink-like text for headings, body copy, and navigation.
-- Use muted brown linework, borders, and engraved ornamentation.
-- Keep contrast high enough for comfortable reading; decorative textures must remain subtle behind text.
-- Avoid bright, saturated colors, glossy gradients, and modern neon accents.
-- The palette belongs to the **Wiki only**. The AngbandOS Game Site remains strictly grayscale: black, white, and neutral grays only. Do not carry the Wiki's parchment, sepia, or brown tones into the game site.
-
-
-### Mandatory image color validation workflow
-
-Apply this workflow to every new or revised Wiki image, including illustrations, textures, mastheads, frames, and nine-slice PNG components. Image generation and palette enforcement are separate steps; the word "sepia" alone is not a sufficient color specification.
-
-1. Reference an approved AngbandOS image, preferably the authoritative Wiki Mock or an approved asset of the same category.
-2. Supply the exact palette in section 2, including parchment `#F2E5D7` and dark ink `#37302A`, as generation targets.
-3. Explicitly exclude golden, yellow, orange, amber, and reddish-brown casts; preserve the muted, near-neutral graphite-brown character.
-4. Generate the artwork in the established fantasy style.
-5. Programmatically inspect actual RGB pixel values and compare color distributions within comparable luminance bands against the approved reference. Exclude transparent pixels from color statistics where applicable.
-6. If the tone deviates, apply deterministic hue, saturation, and luminance correction to the raster artwork rather than repeatedly regenerating it. Preserve detail, texture, contrast, and the intended opacity or alpha channel.
-7. Repeat numerical validation and visual comparison before presenting the final candidate for approval. Validate the corrected master before slicing or uploading assets; check derived slices for consistency.
-
-Do not present an unvalidated candidate as palette-compliant. If validation cannot be performed, disclose that limitation. The objective is first-pass approval accuracy, not a guarantee that raw generative output will match the palette.
+Maintain readable contrast and subtle decorative textures. Use raster PNG for decorative frames and nine-slice components; do not use SVG assets. Preserve intended opacity and alpha, and thin asymmetrical linework where specified.
 
 ## 3. Illustration style
 
@@ -206,7 +171,7 @@ These are governing requirements for future Wiki design and content work:
 
 ## 11. Approved visual direction
 
-The approved visual direction is the original homepage mockup image, [Wiki Mock.png](Wiki%20Mock.png), stored alongside this document. Use this image as the authoritative visual reference for the palette, masthead, ornamentation, page framing, navigation, and homepage composition.
+The approved visual direction is the original homepage mockup image, [Wiki Mock.png](Wiki%20Mock.png), stored alongside this document. Use this image as a layout reference for masthead, ornamentation, page framing, navigation, and homepage composition. For color, the original WebP and the separate [master color standard](angbandos-wiki-color-standard.md) take precedence.
 
 ![Approved AngbandOS Wiki layout mockup](Wiki%20Mock.png)
 
@@ -216,7 +181,7 @@ The approved visual direction is the concept showing:
 - A Game Designer page with a contextual left sidebar, article content, and monochrome technical pencil illustration.
 - A Developer page using the same structure, with mechanical and engineering pencil illustrations.
 
-Treat the linked mockup as the visual reference for the Wiki's warm parchment and sepia treatment, overall composition, and atmosphere. The written rules in this document govern implementation details and resolve ambiguity. The Game Site is a separate surface and must remain strictly grayscale.
+Treat the linked mockup as the visual reference for overall composition and atmosphere; use the master color standard for all color decisions. The written rules in this document govern implementation details and resolve ambiguity. The Game Site is a separate surface and must remain strictly grayscale.
 
 
 ## 12. Wiki media asset namespace
