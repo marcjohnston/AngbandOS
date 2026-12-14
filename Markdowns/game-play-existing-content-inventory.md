@@ -287,7 +287,7 @@ The WordPress site has 146 published posts in total. The 135 Game Guide-category
 
 ## Table of Contents
 
-The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The six top-level documentation areas are listed below in their approved order. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
+The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The six top-level **Wiki sections** are listed below in their approved order. Use *Wiki section* for these six major areas and *article* for the individual entries within them. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
 
 ### 1. Getting Started
 
@@ -315,7 +315,7 @@ A dedicated player-facing section for understanding and tailoring the game's int
 | 6 | User Preferences | Explains how interface and gameplay preferences are saved, loaded, and applied between sessions. |
 | 7 | Visuals | Explains how the visual appearance of monsters, objects, terrain, and other game elements can be changed. |
 
-### 3. Game Guide
+### 3. Game Reference
 
 The player-facing reference for reusable game systems and mechanics. It explains how the game works without becoming a listing of one particular game's content. Topics are alphabetized to make this reference section easier to scan; guided player progression remains the purpose of Getting Started.
 
@@ -550,4 +550,4 @@ The Table of Contents in section 3 is the canonical naming authority. The cross-
 
 ## 7. Supplemental vanilla Angband documentation research
 
-External vanilla Angband documentation was reviewed to identify coverage gaps. The source URLs, article-to-topic mappings, and decisions are recorded in [Vanilla Angband Documentation Research](angband-catalog-vanilla-documentation-research.md). The resulting approved changes are incorporated in this Table of Contents: User Interface is section #2; Game Guide now has 59 alphabetized articles; and the deferred vanilla-only Angband Catalog now has 26 articles. Eight individual Skill articles have been added; their exact behavior and scope must be validated against the current AngbandOS implementation.
+External vanilla Angband documentation was reviewed to identify coverage gaps. The source URLs, article-to-topic mappings, and decisions are recorded in [Vanilla Angband Documentation Research](angband-catalog-vanilla-documentation-research.md). The resulting approved changes are incorporated in this Table of Contents: User Interface is section #2; Game Reference now has 59 alphabetized articles; and the deferred vanilla-only Angband Catalog now has 26 articles. Eight individual Skill articles have been added; their exact behavior and scope must be validated against the current AngbandOS implementation.
