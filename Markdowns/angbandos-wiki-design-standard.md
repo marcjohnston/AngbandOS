@@ -93,6 +93,17 @@ Visual elements may include:
 
 The design should feel crafted and atmospheric, not cluttered or difficult to use. Decorative elements must never interfere with reading, navigation, accessibility, or mobile layouts.
 
+### Enlarged initial capital standard
+
+Use Almendra Bold for fantasy-styled bold display typography, with enlarged initial capitals (raised initials, not drop caps).
+
+- Apply the treatment to the initial capital of every capitalized word in titles, headings, navigation buttons, section labels, and card titles throughout the Wiki, not merely the first word.
+- Set each initial to 165% of the surrounding font size and compress its horizontal scale to 75% of its natural enlarged width.
+- Keep initials baseline-aligned with the remaining letters. Compensate for the horizontal compression with appropriate letter-specific spacing to avoid excessive gaps or overlap.
+- Preserve title capitalization and leave lowercase connecting words (such as of, the, and and) unchanged. Do not enlarge internal capitals within a word.
+- Preserve the approved non-bold typography, ordinary body text, code, and icon-only navigation. Do not apply the treatment to the separate Game Site.
+- Verify multiword headings, wrapping, spacing, and readability at desktop and mobile widths. This is a site-wide design requirement for the homepage and all six Wiki sections, including article templates.
+
 ## 5. Global site navigation
 
 Use a consistent site header across all Wiki areas.
