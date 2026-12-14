@@ -1,0 +1,214 @@
+{
+  "sourceSize": [
+    640,
+    400
+  ],
+  "sliceInsets": {
+    "top": 110,
+    "right": 110,
+    "bottom": 110,
+    "left": 110
+  },
+  "frames": [
+    {
+      "name": "Frame-01",
+      "components": [
+        {
+          "name": "top-left",
+          "svgSymbol": "frame-01-top-left",
+          "viewBox": "0 0 110 110"
+        },
+        {
+          "name": "top",
+          "svgSymbol": "frame-01-top",
+          "viewBox": "110 0 420 110"
+        },
+        {
+          "name": "top-right",
+          "svgSymbol": "frame-01-top-right",
+          "viewBox": "530 0 110 110"
+        },
+        {
+          "name": "left",
+          "svgSymbol": "frame-01-left",
+          "viewBox": "0 110 110 180"
+        },
+        {
+          "name": "center",
+          "svgSymbol": "frame-01-center",
+          "viewBox": "110 110 420 180"
+        },
+        {
+          "name": "right",
+          "svgSymbol": "frame-01-right",
+          "viewBox": "530 110 110 180"
+        },
+        {
+          "name": "bottom-left",
+          "svgSymbol": "frame-01-bottom-left",
+          "viewBox": "0 290 110 110"
+        },
+        {
+          "name": "bottom",
+          "svgSymbol": "frame-01-bottom",
+          "viewBox": "110 290 420 110"
+        },
+        {
+          "name": "bottom-right",
+          "svgSymbol": "frame-01-bottom-right",
+          "viewBox": "530 290 110 110"
+        }
+      ]
+    },
+    {
+      "name": "Frame-02",
+      "components": [
+        {
+          "name": "top-left",
+          "svgSymbol": "frame-02-top-left",
+          "viewBox": "0 0 110 110"
+        },
+        {
+          "name": "top",
+          "svgSymbol": "frame-02-top",
+          "viewBox": "110 0 420 110"
+        },
+        {
+          "name": "top-right",
+          "svgSymbol": "frame-02-top-right",
+          "viewBox": "530 0 110 110"
+        },
+        {
+          "name": "left",
+          "svgSymbol": "frame-02-left",
+          "viewBox": "0 110 110 180"
+        },
+        {
+          "name": "center",
+          "svgSymbol": "frame-02-center",
+          "viewBox": "110 110 420 180"
+        },
+        {
+          "name": "right",
+          "svgSymbol": "frame-02-right",
+          "viewBox": "530 110 110 180"
+        },
+        {
+          "name": "bottom-left",
+          "svgSymbol": "frame-02-bottom-left",
+          "viewBox": "0 290 110 110"
+        },
+        {
+          "name": "bottom",
+          "svgSymbol": "frame-02-bottom",
+          "viewBox": "110 290 420 110"
+        },
+        {
+          "name": "bottom-right",
+          "svgSymbol": "frame-02-bottom-right",
+          "viewBox": "530 290 110 110"
+        }
+      ]
+    },
+    {
+      "name": "Frame-03",
+      "components": [
+        {
+          "name": "top-left",
+          "svgSymbol": "frame-03-top-left",
+          "viewBox": "0 0 110 110"
+        },
+        {
+          "name": "top",
+          "svgSymbol": "frame-03-top",
+          "viewBox": "110 0 420 110"
+        },
+        {
+          "name": "top-right",
+          "svgSymbol": "frame-03-top-right",
+          "viewBox": "530 0 110 110"
+        },
+        {
+          "name": "left",
+          "svgSymbol": "frame-03-left",
+          "viewBox": "0 110 110 180"
+        },
+        {
+          "name": "center",
+          "svgSymbol": "frame-03-center",
+          "viewBox": "110 110 420 180"
+        },
+        {
+          "name": "right",
+          "svgSymbol": "frame-03-right",
+          "viewBox": "530 110 110 180"
+        },
+        {
+          "name": "bottom-left",
+          "svgSymbol": "frame-03-bottom-left",
+          "viewBox": "0 290 110 110"
+        },
+        {
+          "name": "bottom",
+          "svgSymbol": "frame-03-bottom",
+          "viewBox": "110 290 420 110"
+        },
+        {
+          "name": "bottom-right",
+          "svgSymbol": "frame-03-bottom-right",
+          "viewBox": "530 290 110 110"
+        }
+      ]
+    },
+    {
+      "name": "Frame-04",
+      "components": [
+        {
+          "name": "top-left",
+          "svgSymbol": "frame-04-top-left",
+          "viewBox": "0 0 110 110"
+        },
+        {
+          "name": "top",
+          "svgSymbol": "frame-04-top",
+          "viewBox": "110 0 420 110"
+        },
+        {
+          "name": "top-right",
+          "svgSymbol": "frame-04-top-right",
+          "viewBox": "530 0 110 110"
+        },
+        {
+          "name": "left",
+          "svgSymbol": "frame-04-left",
+          "viewBox": "0 110 110 180"
+        },
+        {
+          "name": "center",
+          "svgSymbol": "frame-04-center",
+          "viewBox": "110 110 420 180"
+        },
+        {
+          "name": "right",
+          "svgSymbol": "frame-04-right",
+          "viewBox": "530 110 110 180"
+        },
+        {
+          "name": "bottom-left",
+          "svgSymbol": "frame-04-bottom-left",
+          "viewBox": "0 290 110 110"
+        },
+        {
+          "name": "bottom",
+          "svgSymbol": "frame-04-bottom",
+          "viewBox": "110 290 420 110"
+        },
+        {
+          "name": "bottom-right",
+          "svgSymbol": "frame-04-bottom-right",
+          "viewBox": "530 290 110 110"
+        }
+      ]
+    }
+  ]
+}
