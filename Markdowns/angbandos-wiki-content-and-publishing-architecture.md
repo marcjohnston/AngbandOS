@@ -31,6 +31,10 @@ All visual presentation on the Wiki must follow the warm parchment and sepia fan
 
 The six major documentation areas are called **Wiki sections**. Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
 
+### WordPress content structure
+
+Use a WordPress Page for the homepage and a parent Page for each of the six Wiki sections. Articles are child Pages under their section, including individual Angband Catalog entries. Generate the table of contents from the Page hierarchy in the approved section and article order. Use Posts for Latest News, development announcements and release announcements.
+
 ## 2.1 Primary site areas and destinations
 
 The site should present these destinations as prominent, first-class navigation items.
@@ -184,34 +188,28 @@ A person using the Game Designer or a tool that displays AngbandOS configuration
 - The destination article should be maintained as official Game Designer content.
 - Where a configuration object has no dedicated article, the metadata should not point to an unrelated or guessed page.
 
-### Recommended design direction
+### Automatic Game Designer help links
 
-Use an explicit documentation reference in the AngbandOS metadata model rather than relying exclusively on a URL inferred from a C# class name or article title.
+WordPress publishing and Game Designer help must use the same naming rules. Derive links from the configuration type and optional property name without manually maintained URLs, documentation keys or per-article lookup tables.
 
-The implementation should evaluate a metadata property or attribute capable of carrying a stable documentation URL or documentation key. The final name and exact shape of that C# metadata contract must be decided after examining the existing metadata model and its serialization/consumption paths.
+1. Start with `https://angbandos.skarstech.com/wiki/game-designer/`.
+2. Remove the terminal `GameConfiguration` suffix from the type name. Split PascalCase into words and apply the [Game Designer title conventions](game-play-existing-content-inventory.md#5-game-designer). Use the approved natural plural and terminology, including **Weighted Choices** for the WeightedRandom families.
+3. Lowercase the title and join words with single hyphens to form the article slug.
+4. For property help, split the property identifier into words, lowercase them and join them with hyphens. Preserve the property's singular or plural form. Append one hyphen and the property slug to the article slug in the same path segment.
 
-Two viable patterns should be evaluated:
+| Source | Result |
+| --- | --- |
+| `CharacterClassGameConfiguration` | Character Class → Character Classes → `character-classes` |
+| Article help | `https://angbandos.skarstech.com/wiki/game-designer/character-classes` |
+| `CharacterClassGameConfiguration.Name` | `https://angbandos.skarstech.com/wiki/game-designer/character-classes-name` |
 
-1. **Explicit canonical URL:** metadata contains the full canonical Game Designer article URL.
-2. **Stable documentation key:** metadata contains a stable article identifier or key, and the consuming application resolves that key to the canonical WordPress URL through a maintained mapping or published index.
+The property URL must open the documentation for **Name** within **Character Classes**. The generated URL uses neither a slash nor a fragment before the property name.
 
-Whichever pattern is selected must be deterministic, testable, and straightforward for the application consuming the metadata. Avoid fragile URL construction based only on display titles or class names.
+### Publication and validation
 
-### Permalink management rules
-
-- Assign a stable WordPress slug/permalink to each official Game Designer article.
-- Treat the permalink or documentation key as an integration contract with AngbandOS metadata.
-- Do not casually change slugs after metadata begins referencing them.
-- If a URL must change, provide a permanent redirect and update the corresponding metadata reference or mapping.
-- Keep the canonical URL discoverable during development and publication.
-- Validate that every metadata documentation link resolves to the intended article.
-- Where possible, add automated validation for missing, malformed, or unresolved documentation references.
-
-### Publication coordination
-
-The Game Designer article should be created and assigned its stable permalink before, or as part of, adding that permalink to the corresponding AngbandOS metadata. The two sides must be coordinated so a metadata link is not shipped pointing to a nonexistent or unpublished article.
-
-The metadata contract and WordPress content model should be designed together. Do not implement a new metadata property name or serialization behavior until the current AngbandOS metadata architecture has been inspected.
+- Generate and check article and property paths together. Flag duplicate paths, mismatches with published titles and missing targets before exposing help links.
+- Verify each link reaches the intended published article or property. Suppress links for unpublished targets.
+- When a title or identifier changes the generated path, preserve the previous URL with a permanent redirect.
 
 ## 5. Integrated site search
 
@@ -293,7 +291,7 @@ The Wiki redesign and content architecture are not complete until the following 
 - [ ] ChatGPT can read and convert GhostDoc drafts into consistent official Developer content.
 - [ ] Official Developer content uses the same site-wide design and editorial standards as the other areas.
 - [ ] Game Designer articles have stable canonical permalinks.
-- [ ] AngbandOS metadata can reference the applicable Game Designer article through an explicit, maintainable contract.
+- [ ] AngbandOS metadata can reference the applicable Game Designer article using the shared title and slug rules.
 - [ ] A user can click a metadata documentation link and reach the correct published Game Designer article.
 - [ ] Search is prominent, available throughout the site, and searches all four documentation destinations.
 - [ ] Draft and unpublished content is excluded from public search.
@@ -312,8 +310,7 @@ The requirements above are approved; the following implementation details are in
 - Which GhostDoc version and publishing capabilities are available.
 - Whether GhostDoc can publish directly to WordPress or requires an intermediate integration.
 - The exact WordPress content type and draft-update strategy for imported API documentation.
-- The exact C# metadata property/attribute or stable-key contract for Game Designer article links.
-- Whether the metadata consumer receives a full URL or resolves a stable documentation key.
+- How WordPress will resolve generated property paths to the relevant article sections.
 - Which WordPress search implementation best supports exact technical identifier searches and area filtering.
 - Which forum platform/plugin will be used for the rebuilt forums.
 
