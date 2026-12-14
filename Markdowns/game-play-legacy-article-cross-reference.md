@@ -7,7 +7,7 @@
 
 ## 1. Conclusion
 
-**No — the current Game Guide topics do not provide a clean destination for every legacy Game Guide article.** They cover reusable gameplay mechanics and now include a consolidated player guide and a general article about the god system. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
+**No — the current Game Guide topics do not provide a clean destination for every legacy Game Guide article.** They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** category. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
 
 The best approach is to distinguish three outcomes:
 
@@ -48,7 +48,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 
 | ID | Legacy article | Best destination / disposition |
 |---:|---|---|
-| 106 | Great Ones | **Game Guide — Gods** for the general god system; individual god descriptions and listings belong in **Game Catalog — Specific Gods**. |
+| 106 | Great Ones | **Game Guide — Gods** for the general god system; individual god descriptions and listings belong in **Game Catalog — Gods**. |
 | 181 | Monsters (dynamic product listing) | Not a framework-mechanics article; defer as a game-specific creature catalog. |
 | 183 | Potions | Items can explain generic item behavior; potion catalog/details are game-specific and deferred. |
 | 509 | Monsters (symbol legend) | Not a framework-mechanics article; defer as a game-specific symbol/reference catalog. |
@@ -67,7 +67,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 559 | Monster status effects | Timed Effects; verify which effects are temporary and how they apply to actors. |
 | 561 | Non-melee attacks and resistances | Distance Attacks, Damage, and Resistance; split concepts into their respective articles. |
 | 563 | A note on speed | Speed. |
-| 735 | A Fighting Chance | Combat; strategic advice may be moved to Getting Started, Exploration, Strategy, and Winning the Game. |
+| 735 | A Fighting Chance | Combat; strategic advice may be moved to Getting Started category. |
 | 737 | Missile Damage | Distance Attacks and Damage. |
 | 764 | Rangers have a bow | Distance Attacks as a mechanic example; ranger-specific assumptions and class advice are deferred. |
 | 817 | Don’t forget your Ranged Attacks! | Distance Attacks; strategic advice may also be reused in Getting Started, Exploration, Strategy, and Winning the Game. |
@@ -148,6 +148,8 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 
 ### 2.7 Player guides, tactics, and survival advice
 
+These legacy articles map to the five articles in the separate **Getting Started** category: **Quick Start**, **Preparing for Your Adventure**, **Exploration and Progression**, **Survival and Strategy**, and **Winning the Game**. The mappings below identify likely source material; they do not imply that legacy advice should be copied without validation.
+
 These articles are not mechanics descriptions. Most should be consolidated into a small number of practical player-guidance articles rather than forced into the 42 mechanics topics.
 
 | ID | Legacy article | Best destination / disposition |
@@ -214,7 +216,7 @@ These are the gaps revealed by the cross-reference. They should be considered ad
 
 ### Game Catalog topics — deferred game-specific content
 
-These are approved subject areas for the future **Game Catalog**. The Game Guide explains the general god system and the player's objectives; the Game Catalog supplies detailed reference listings of the specific content.
+These are approved subject areas for the future **Game Catalog**. The Game Guide explains the general god system; the Getting Started category guides players through the game and its objectives; the Game Catalog supplies detailed reference listings of game-specific content.
 
 | Topic | Scope | Legacy source |
 |---|---|---|
@@ -268,7 +270,7 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 To keep the Game Play section coherent, I recommend three kinds of content:
 
 1. **Game Guide articles:** Framework mechanics plus the consolidated Getting Started, Exploration, Strategy, and Winning the Game guide and the general Gods article.
-2. **Game Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
+3. **Game Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
 4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support.
 
 This avoids treating all 135 historical posts as 135 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
