@@ -20,13 +20,13 @@ The immediate goal is a player-oriented explanation of the mechanics of everythi
 
 ## 2. Relationship to the six top-level Wiki documentation areas
 
-The AngbandOS Wiki has six distinct documentation areas and player-facing content categories. They serve different purposes and should complement one another without duplicating their primary content.
+The AngbandOS Wiki has six top-level **Wiki sections**. Use *Wiki section* for these major areas and *article* for the individual entries within them. They serve different purposes and should complement one another without duplicating their primary content.
 
 ### 2.1 Getting Started
 
 **Audience:** New and returning players.
 
-**Purpose:** Provide a guided, practical progression through starting the game, preparing for an adventure, exploring and progressing, surviving through good decisions, and ultimately winning. These articles focus on what players should do and how to apply the mechanics, while Game Guide remains the reference for how individual systems work.
+**Purpose:** Provide a guided, practical progression through starting the game, preparing for an adventure, exploring and progressing, surviving through good decisions, and ultimately winning. These articles focus on what players should do and how to apply the mechanics, while Game Reference remains the reference for how individual systems work.
 
 The Getting Started category is the first player-facing category in the Table of Contents. It contains five articles: **Quick Start**, **Preparing for Your Adventure**, **Exploration and Progression**, **Survival and Strategy**, and **Winning the Game**.
 
@@ -36,23 +36,23 @@ The Getting Started category is the first player-facing category in the Table of
 
 **Purpose:** Provide focused reference articles for understanding and customizing the game's interface and input experience. The section includes **Colors**, **Customization**, **Keymaps**, **Macros**, **Subwindows**, **User Preferences**, and **Visuals**. Each is a separate article; document only facilities actually supported by AngbandOS. The Macro article must distinguish any genuine macro facility from keymaps rather than duplicating the same feature under two names.
 
-### 3. Game Guide — Game Play documentation
+### 3. Game Reference — Game Play documentation
 
 **Audience:** Players.
 
 **Purpose:** Explain what happens in the game, how its systems and mechanics work, and what players need to understand to make decisions.
 
-The Game Play initiative described here supplies the subject inventory and editorial foundation for the player-facing **Game Guide** area of the Wiki.
+The Game Play initiative described here supplies the subject inventory and editorial foundation for the player-facing **Game Reference** area of the Wiki.
 
-The Game Guide's current Table of Contents contains **59 alphabetized articles**. Eight are dedicated skill references, each named with the **Skill** suffix: Digging Skill, Disarming Skill, Fighting Skill, Magical Devices Skill, Saving Throws Skill, Searching Skill, Shooting Skill, and Stealth Skill. These article boundaries are provisional descriptions of player-facing capabilities; confirm the corresponding mechanics and terminology against AngbandOS before drafting.
+The Game Reference's current Table of Contents contains **59 alphabetized articles**. Eight are dedicated skill references, each named with the **Skill** suffix: Digging Skill, Disarming Skill, Fighting Skill, Magical Devices Skill, Saving Throws Skill, Searching Skill, Shooting Skill, and Stealth Skill. These article boundaries are provisional descriptions of player-facing capabilities; confirm the corresponding mechanics and terminology against AngbandOS before drafting.
 
 ### 4. Angband Catalog
 
 **Audience:** Players seeking reference information about the specific game, including its content, setting, and objectives.
 
-**Purpose:** Document the game-specific content configured for the game. The Angband Catalog is distinct from the framework-mechanics Game Guide: it describes what exists in the game rather than how reusable framework systems work.
+**Purpose:** Document the game-specific content configured for the game. The Angband Catalog is distinct from the framework-mechanics Game Reference: it describes what exists in the game rather than how reusable framework systems work.
 
-The Angband Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Guide will explain the general god system. The separate Getting Started category will guide players through the game and explain the player's objectives and route to victory. The Angband Catalog will provide the specific content listings, including gods; amulets; ammunition; armor; bows and launchers; books; chests; digging tools; food and mushrooms; flasks and fuel; gold and treasure; light sources; miscellaneous objects; potions; rings; rods; scrolls; staffs; wands; weapons; fixed artifacts; monsters; spells; races; classes; and lore.
+The Angband Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Reference will explain the general god system. The separate Getting Started category will guide players through the game and explain the player's objectives and route to victory. The Angband Catalog will provide the specific content listings, including gods; amulets; ammunition; armor; bows and launchers; books; chests; digging tools; food and mushrooms; flasks and fuel; gold and treasure; light sources; miscellaneous objects; potions; rings; rods; scrolls; staffs; wands; weapons; fixed artifacts; monsters; spells; races; classes; and lore.
 
 ### 5. Game Designer
 
@@ -113,7 +113,7 @@ For example:
 - A mechanic article might explain how melee hit chance is determined.
 - A concept article might explain what a generic attribute or status means to a player, provided it is part of the reusable framework.
 
-Specific content entries are not an article type in the current framework catalog. They belong to the deferred **Angband Catalog**. The Game Guide can still explain general systems such as how gods fit into play. Practical player guidance and the route to victory belong in the separate Getting Started category; individual god entries and item-class listings remain Angband Catalog material.
+Specific content entries are not an article type in the current framework catalog. They belong to the deferred **Angband Catalog**. The Game Reference can still explain general systems such as how gods fit into play. Practical player guidance and the route to victory belong in the separate Getting Started category; individual god entries and item-class listings remain Angband Catalog material.
 
 Do not create one article for every C# class, method, or configuration property. Those structures belong to Developer and Game Designer unless there is a distinct player-facing concept that needs explanation.
 
@@ -130,7 +130,7 @@ Do not create or retain framework-catalog topics that document specific game con
 - Individual monsters, monster groups, monster lore, and monster-specific abilities.
 - Individual spells, prayers, magical realms, and spell lists.
 - Specific items, weapons, armor, artifacts, ego-item families, potions, devices, and their data tables.
-- Individual gods and their specific lore, factions, named opponents, quests, and detailed game-content listings. These belong in the deferred **Angband Catalog**. The Game Guide may explain the general god system and the player's objectives without cataloging specific gods or other game content.
+- Individual gods and their specific lore, factions, named opponents, quests, and detailed game-content listings. These belong in the deferred **Angband Catalog**. The Game Reference may explain the general god system and the player's objectives without cataloging specific gods or other game content.
 - Game-specific dungeon populations, fixed content lists, and numerical content/balance tables.
 
 The framework may still need articles explaining the generic mechanics that make these things work. For example, document how attributes influence actions only if that is a reusable framework rule; do not document the Angband stat table or the specific stats/races/classes that use it. Document the generic monster-turn/AI/combat mechanisms, not individual monsters. Document the spellcasting system, not Angband's spell list or realms.
@@ -191,7 +191,7 @@ A topic record should ultimately capture:
 - Relevant AngbandOS source files, types, and methods once investigated.
 - Related Game Designer or Developer documentation, where useful.
 - Research questions, findings, and unresolved issues.
-- Corresponding Game Guide article path or published page once created.
+- Corresponding Game Reference article path or published page once created.
 
 The initial catalog should favor readable Markdown and clear topic records. If it becomes too large to maintain effectively as one document, it may be split into linked Markdown files while retaining one obvious master index and consistent record conventions.
 
@@ -204,14 +204,14 @@ The initial catalog should favor readable Markdown and clear topic records. If i
 5. **Investigate each topic.** Trace current behavior through the implementation. Record calculations, influencing factors, conditions, interactions, exceptions, and relevant configuration or UI behavior where these affect the player-facing explanation.
 6. **Prepare the article.** Write from verified findings, clearly distinguishing confirmed behavior from unresolved questions.
 7. **Review for accuracy and completeness.** Check the article against the current implementation and related topics.
-8. **Publish and cross-link.** Publish the approved Game Guide article in the Wiki and connect it to related documentation.
+8. **Publish and cross-link.** Publish the approved Game Reference article in the Wiki and connect it to related documentation.
 9. **Maintain it.** Revisit affected topics when gameplay implementation changes.
 
 ### Initial milestone
 
 The first milestone is **framework-mechanics catalog discovery and review only**. It should produce a proposed, source-informed hierarchy of reusable mechanics with stable topic IDs, scope descriptions, and recorded uncertainties. It should not begin bulk article drafting or Wiki publishing until the hierarchy is reviewed.
 
-The existing WordPress Game Guide intake is retained as a historical source inventory only. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md). Its legacy content-reference subjects, stat tables, races, classes, monsters, spells, items, gods, victory conditions, and lore are not active candidates for the current framework catalog. Extract only generic mechanic subjects from that inventory, and validate each against the current framework implementation. Record game-specific subjects as candidates for the future Angband Catalog, but do not begin that content work until the framework refactor is complete.
+The existing WordPress Game Reference intake is retained as a historical source inventory only. See [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md). Its legacy content-reference subjects, stat tables, races, classes, monsters, spells, items, gods, victory conditions, and lore are not active candidates for the current framework catalog. Extract only generic mechanic subjects from that inventory, and validate each against the current framework implementation. Record game-specific subjects as candidates for the future Angband Catalog, but do not begin that content work until the framework refactor is complete.
 
 ## 10. Status conventions
 
@@ -225,7 +225,7 @@ Use status to communicate the stage of work. Status is separate from priority an
 | Ready | Research is sufficiently complete to support article drafting. |
 | Drafting | Player-facing article is being written. |
 | Review | Article is undergoing technical and editorial review. |
-| Published | Article has been published in the Game Guide. |
+| Published | Article has been published in the Game Reference. |
 | Needs Update | A change or review has identified that the article may no longer match current behavior. |
 
 Where useful, record priority and confidence separately. An unverified candidate must not be presented as a confirmed gameplay feature.
@@ -240,7 +240,7 @@ Where useful, record priority and confidence separately. An unverified candidate
 - Do not invent mechanics to fill gaps in an explanation. Record uncertainty and investigate it.
 - Explain terminology consistently and link to the article that defines a concept rather than repeatedly introducing conflicting definitions.
 - Keep the writing player-oriented. Include implementation details only when they help explain gameplay; otherwise link to Developer documentation.
-- Link to Game Designer documentation when configuration concepts are relevant, but explain the gameplay effect in the Game Guide itself.
+- Link to Game Designer documentation when configuration concepts are relevant, but explain the gameplay effect in the Game Reference itself.
 - Use examples where they make a rule, calculation, or player decision easier to understand.
 - Prefer complete explanations of related behavior over multiple thin articles that merely repeat one another.
 
@@ -248,11 +248,11 @@ Where useful, record priority and confidence separately. An unverified candidate
 
 This Markdown document is maintained in the AngbandOS GitHub repository and serves as the planning entry point for the Game Play documentation effort.
 
-The catalog and authored Markdown are version-controlled source materials. WordPress is the publishing destination for approved Game Guide content; it is not the sole authoring or planning location.
+The catalog and authored Markdown are version-controlled source materials. WordPress is the publishing destination for approved Game Reference content; it is not the sole authoring or planning location.
 
 Update the catalog as topics are discovered, clarified, researched, drafted, reviewed, published, or identified as needing revision. Changes should be reviewable alongside the code and documentation changes they describe.
 
-The published Wiki areas include **Getting Started**, **User Interface**, **Game Guide**, **Game Designer**, **AngbandOS Developer**, and the future **Angband Catalog**. **User Interface** is a separate seven-article reference area. Within player documentation, **Game Guide** is the reference for framework mechanics, while **Getting Started** is a separate five-article player-guidance category. A separate Game Guide article explains the general god system. **Angband Catalog** is the separate destination for deferred vanilla Angband content listings, including gods and the full range of item classes.
+The published Wiki areas include **Getting Started**, **User Interface**, **Game Reference**, **Game Designer**, **AngbandOS Developer**, and the future **Angband Catalog**. **User Interface** is a separate seven-article reference area. Within player documentation, **Game Reference** is the reference for framework mechanics, while **Getting Started** is a separate five-article player-guidance category. A separate Game Reference article explains the general god system. **Angband Catalog** is the separate destination for deferred vanilla Angband content listings, including gods and the full range of item classes.
 
 ## 13. Open questions and discovery notes
 
@@ -267,4 +267,4 @@ Record decisions that must be made during catalog discovery. Resolve them explic
 
 ---
 
-**Current state:** The current phase is limited to reusable framework mechanics implemented by `AngbandOS.Core`, documented within Game Guide. The five-article **Getting Started** category is a separate player-guidance collection. Game-specific content is deferred to the separate **Angband Catalog** until the framework refactor is complete; the future content target is vanilla Angband only, not Cthangband. The existing WordPress Game Guide posts have been inventoried as historical input, but the framework mechanics catalog has not yet been compiled or validated against current source.
+**Current state:** The current phase is limited to reusable framework mechanics implemented by `AngbandOS.Core`, documented within Game Reference. The five-article **Getting Started** category is a separate player-guidance collection. Game-specific content is deferred to the separate **Angband Catalog** until the framework refactor is complete; the future content target is vanilla Angband only, not Cthangband. The existing WordPress Game Reference posts have been inventoried as historical input, but the framework mechanics catalog has not yet been compiled or validated against current source.
