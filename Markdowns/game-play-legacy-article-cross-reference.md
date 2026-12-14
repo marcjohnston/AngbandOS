@@ -1,13 +1,13 @@
-# AngbandOS Game Guide — Legacy Article Cross-Reference
+# AngbandOS Wiki — Complete Published Article Cross-Reference
 
 **Branch:** `dev`  
 **Source inventory:** [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md)  
-**Scope:** All 135 Game Guide-category inventory entries, with duplicate placement of post 554 consolidated to one record.  
+**Scope:** All 146 published Wiki posts across Game Guide, Game Designer, and AngbandOS Developer. Each published post ID and title is checked against the live WordPress inventory; duplicate topical placement is consolidated to one row in the complete register.  
 **Purpose:** Determine whether each legacy Game Guide article has a sensible destination in the current framework-mechanics candidate list, and identify gaps.
 
 ## 1. Conclusion
 
-**No — not every published Wiki article belongs in Game Guide or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 Game Guide posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** category. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
+**No — not every published Wiki article belongs in Game Guide or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 Game Guide posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9 and the unified register in section 7. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** category. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
 
 The best approach is to distinguish three outcomes:
 
@@ -188,7 +188,7 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 | ID | Legacy article | Best destination / disposition |
 |---:|---|---|
 | 350 | Frequently Asked Questions | Help / FAQ landing page; split individual questions into the relevant article or support destination. |
-| 353 | Debug Command Descriptions | Developer documentation; remove from player-facing Game Play. |
+| 353 | Debug Command Descriptions | AngbandOS Developer documentation; remove from player-facing Game Play. |
 | 826 | How do I report a bug? | Support / community information; not a Game Play mechanic. |
 | 828 | Dark monsters are hard to see | Visibility and Light and Darkness; verify current rendering/UI behavior. |
 | 830 | Is there a way to disable that thing that pops up when you hit the enter key? | Interface Customization if still applicable; otherwise obsolete support content. |
@@ -196,7 +196,7 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 | 834 | How do I suggest an idea/feature? | Community / feedback page; not Game Play. |
 | 836 | How do I get a copy of the source code? | Developer documentation. |
 | 838 | How do I compile the game? | Developer documentation. |
-| 840 | How do I contribute to the game? | Developer / community contribution documentation. |
+| 840 | How do I contribute to the game? | AngbandOS Developer / community contribution documentation. |
 
 
 
@@ -214,9 +214,9 @@ The WordPress site contains 11 additional published articles outside the 135-pos
 | 950 | Attributes | Game Designer | Configuration reference; distinct from Game Guide — Attributes. |
 | 952 | Character Class Abilities | Game Designer | Class-ability configuration reference; not a player-facing listing. |
 | 937 | Dungeons | Game Designer | Dungeon configuration and design reference. |
-| 888 | Artwork | Developer | Technical/art pipeline documentation. |
-| 931 | Developer Design Notes and Insights | Developer | Development and architecture notes. |
-| 929 | Random Number Generation | Developer | Technical implementation documentation. |
+| 888 | Artwork | AngbandOS Developer | Technical/art pipeline documentation. |
+| 931 | Developer Design Notes and Insights | AngbandOS Developer | Development and architecture notes. |
+| 929 | Random Number Generation | AngbandOS Developer | Technical implementation documentation. |
 
 These 11 articles are part of the complete Wiki cross-check but are not Game Guide or Angband Catalog material. Their existing destinations should be retained.
 
@@ -287,14 +287,14 @@ The following existing candidates are well supported by the legacy material and 
 
 The fact that a legacy page maps to a candidate does not mean the old page should be copied. Many are examples, tactical advice, class-specific content, numerical tables, or obsolete command instructions.
 
-## 5. Recommended documentation architecture
+## 5. Recommended documentation architecture — Table of Contents order
 
 To keep the Game Play section coherent, organize player documentation into distinct categories and keep support destinations separate:
 
 1. **Getting Started category:** Five player-guidance articles: Quick Start, Preparing for Your Adventure, Exploration and Progression, Survival and Strategy, and Winning the Game.
 2. **Game Guide articles:** Framework mechanics and the general Gods article.
 3. **Angband Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
-4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support. Game Designer and Developer remain separate documentation areas.
+4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support. Game Designer and AngbandOS Developer remain separate documentation areas.
 
 This avoids treating all 146 published posts as 146 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
 
@@ -305,3 +305,161 @@ This avoids treating all 146 published posts as 146 required articles. Many shou
 - The class/race tables and specific creature, item, spell, artifact, gods, winning conditions, and lore references are deferred Angband Catalog content, not framework mechanics.
 - This mapping uses titles and the source inventory's initial screening. Before migration, inspect the full body of each candidate legacy post and verify every retained claim against current AngbandOS.
 - The current candidate inventory and this cross-reference remain planning documents; neither establishes that all listed systems are implemented in the current framework.
+
+
+## 7. Verified complete register — all 146 published Wiki posts
+
+The following register is the authoritative one-row-per-post cross-reference. Post IDs and titles were retrieved from the live WordPress published inventory on 2026-12-13. It includes all 135 Game Guide-category posts, all eight Game Designer posts, and all three AngbandOS Developer posts. The intended destination is aligned with the canonical five-part **Table of Contents** in [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md#3-table-of-contents).
+
+A destination can identify multiple articles when a legacy post spans several subjects. "Deferred" means a future Angband Catalog subject not yet approved as a Table of Contents article; "Out of scope" means the post does not belong in the five-part Table of Contents. These are explicit dispositions, not missing cross-reference entries.
+
+| WordPress ID | Published article title | Existing category | Intended article or disposition |
+|---:|---|---|---|
+| 57 | Character Classes | Game Guide | Character Classes; replace legacy class descriptions with current verified mechanics. |
+| 61 | Ability Scores | Game Guide | Attributes. |
+| 67 | Charisma | Game Guide | Attributes; specific stat details deferred until verified. |
+| 69 | Constitution | Game Guide | Attributes; specific stat details deferred until verified. |
+| 71 | Dexterity | Game Guide | Attributes; specific stat details deferred until verified. |
+| 73 | Intelligence | Game Guide | Attributes; specific stat details deferred until verified. |
+| 75 | Strength | Game Guide | Attributes; specific stat details deferred until verified. |
+| 77 | Wisdom | Game Guide | Attributes; specific stat details deferred until verified. |
+| 106 | Great Ones | Game Guide | **Game Guide — Gods** for the general god system; individual god descriptions and listings belong in **Angband Catalog — Gods**. |
+| 181 | Monsters | Game Guide | Deferred — Angband Catalog. Intended future article: Creatures/Monsters; not yet an approved article in the current 22-topic Angband Catalog. |
+| 183 | Potions | Game Guide | Angband Catalog — Potions. |
+| 329 | A quick demonstration | Game Guide | Getting Started — Quick Start; retain only if a current, accurate introductory demonstration is useful. |
+| 331 | Creating a Character | Game Guide | Character Creation. |
+| 333 | Exploring the Dungeon | Game Guide | Getting Started — Exploration and Progression; supporting Game Guide articles: Wilderness, Movement, Map Knowledge, Terrain, and Doors. No separate Exploration and Level Navigation article. |
+| 335 | Attacking monsters | Game Guide | Combat and Melee; separate general resolution from close-range attack behavior. |
+| 337 | Playing the Game | Game Guide | Input; likely useful as a starting point for a current control/input guide, but legacy keyset details should not be copied. |
+| 339 | Command Descriptions | Game Guide | Input; consolidate command explanations rather than recreate the fragmented legacy structure. |
+| 347 | A Players’ Guide to Angband | Game Guide | Getting Started — Survival and Strategy; use as a source for practical player guidance. |
+| 350 | Frequently Asked Questions | Game Guide | Help / FAQ landing page; split individual questions into the relevant article or support destination. |
+| 353 | Debug Command Descriptions | Game Guide | AngbandOS Developer — development/debugging documentation; not a player-facing Game Guide article. |
+| 355 | Races Bonus Tables | Game Guide | Game Guide — Races for generic mechanics; specific race listings are deferred to a future Angband Catalog race reference. Discard legacy bonus tables. |
+| 357 | Classes | Game Guide | Game Guide — Character Classes for generic mechanics; specific class listings are deferred to a future Angband Catalog class reference. The post body appears to duplicate race bonus tables despite its title. |
+| 359 | Attacks | Game Guide | Combat, Melee, and Distance Attacks; split by attack type rather than retain a broad legacy page. |
+| 361 | Spells | Game Guide | Game Guide — Casting for generic casting mechanics; individual spells and spell lists are deferred to a future Angband Catalog spell reference. |
+| 363 | Prayers | Game Guide | Game Guide — Casting for generic casting mechanics; individual prayers and prayer lists are deferred to a future Angband Catalog spell/prayer reference. |
+| 434 | The Basics | Game Guide | Getting Started — Quick Start; distinguish from post 709. |
+| 436 | The Aim of the Game | Game Guide | **Getting Started — Winning the Game.** Use as a source for the article's explanation of the game's objectives and victory. |
+| 438 | Getting Started | Game Guide | Getting Started — Quick Start and Preparing for Your Adventure; consolidate with post 434 and other onboarding material. |
+| 440 | Some Basic Game Hints | Game Guide | Getting Started category. |
+| 451 | Character Characteristics | Game Guide | Character Creation, Character Classes, Races, Attributes, and Character Progression; use only as a broad discovery source. |
+| 455 | Classes | Game Guide | Character Classes; specific class content deferred. |
+| 457 | Stats | Game Guide | Attributes. |
+| 459 | Skills | Game Guide | Character Progression, or a future Skills topic if current implementation exposes a distinct player-facing skill system. |
+| 461 | Stat Bonus Tables | Game Guide | Attributes; omit old numerical tables. |
+| 463 | Ability Tables | Game Guide | Attributes / Character Progression; omit specific content tables. |
+| 465 | Stat rollers | Game Guide | Character Creation; verify whether the current character creation flow has an equivalent mechanic. |
+| 467 | Character Name | Game Guide | Character Creation. |
+| 482 | Items | Game Guide | Items; use as a broad source, not as authority for current item categories. |
+| 492 | Symbols On Your Map | Game Guide | Map Knowledge. |
+| 500 | The Town Level | Game Guide | Town Level. |
+| 503 | Features that do not block line of sight | Game Guide | Line of Sight; examples must be checked against current terrain. |
+| 505 | Features that block line of sight | Game Guide | Line of Sight; examples must be checked against current terrain. |
+| 507 | Objects | Game Guide | Game Guide — Map Knowledge for generic map-symbol behavior; specific object symbols/content are deferred to Angband Catalog. |
+| 509 | Monsters | Game Guide | Game Guide — Map Knowledge for the role of map symbols; individual monster symbols and creature details are deferred to a future Angband Catalog creature/monster reference. |
+| 511 | Townspeople | Game Guide | Town Level; specific townspeople and interactions deferred as game-specific content. |
+| 513 | Town Buildings | Game Guide | Town Level and Shops. |
+| 515 | Within The Dungeon | Game Guide | Getting Started — Exploration and Progression; supporting Game Guide articles: Wilderness, Visibility, Light and Darkness, and Map Knowledge. |
+| 517 | Objects Found In The Dungeon | Game Guide | Items; generic discovery/collection behavior belongs here, while item catalog content is deferred. |
+| 519 | Cursed Objects | Game Guide | Cursed Items. |
+| 521 | Mining | Game Guide | Mining. |
+| 523 | Traps | Game Guide | Traps. |
+| 525 | Staircases, Secret Doors, Passages, and Rooms | Game Guide | Game Guide — Doors; Getting Started — Exploration and Progression for navigating and exploring levels. |
+| 527 | Level and object feelings | Game Guide | Game Guide — Perception and Monster Knowledge. No separate Environmental and Item Awareness article unless a distinct current mechanic is verified. |
+| 529 | Winning The Game | Game Guide | Getting Started — Winning the Game. Specific victory requirements and game-content details are deferred to the future vanilla Angband Catalog. |
+| 531 | Upon Death and Dying | Game Guide | Death. |
+| 552 | Monster Memories | Game Guide | **New topic recommended: Monster Knowledge.** Covers what the player learns and remembers about creatures; do not mix this with perception of currently visible creatures. |
+| 554 | Your Weapon | Game Guide | Items and Melee; listed once here although it appeared in two source-inventory subsections. |
+| 557 | Your Armor Class | Game Guide | Armor. |
+| 559 | Monster status effects | Game Guide | Timed Effects; verify which effects are temporary and how they apply to actors. |
+| 561 | Non-melee attacks and resistances | Game Guide | Distance Attacks, Damage, and Resistance; split concepts into their respective articles. |
+| 563 | A note on speed | Game Guide | Speed. |
+| 565 | Ego weapons and armor | Game Guide | Items; individual ego-item properties and lists are deferred game-specific content. |
+| 567 | Ego Melee Weapons: | Game Guide | Items and Melee; specific ego weapons deferred. |
+| 569 | Ego Missile Launchers and Ammo: | Game Guide | Items and Distance Attacks; specific equipment/ammunition deferred. |
+| 571 | Ego Armors and Shields: | Game Guide | Items and Armor; specific ego items deferred. |
+| 573 | Ego Helms: | Game Guide | Items and Armor; specific item catalog deferred. |
+| 575 | Ego Cloaks: | Game Guide | Items and Armor; specific item catalog deferred. |
+| 577 | Ego Gloves: | Game Guide | Items and Armor; specific item catalog deferred. |
+| 579 | Ego Boots: | Game Guide | Items and Armor; specific item catalog deferred. |
+| 596 | Original Keyset Command Summary | Game Guide | Input only if the current interface uses a comparable key mapping; otherwise obsolete interface material. |
+| 598 | Roguelike Keyset Command Summary | Game Guide | Input only if the current interface uses a comparable key mapping; otherwise obsolete interface material. |
+| 600 | Special Keys | Game Guide | Input or Interface Customization; verify current UI behavior. |
+| 602 | Command Counts | Game Guide | Input only if repeat/count input remains a current player-facing feature; duplicate/near-duplicate legacy page. |
+| 604 | Selection of Objects | Game Guide | Items and Input; explain selection as part of item interaction, not as a separate mechanic unless the current UI warrants it. |
+| 606 | Shape Changes | Game Guide | Game Guide — Abilities and Mutations and Racial Powers only if current implementation supports the described transformations; no separate Transformations article in the approved Table of Contents. |
+| 616 | Inventory Commands | Game Guide | Items; command-specific instructions belong in a control reference, while inventory behavior belongs in Items. |
+| 618 | Movement Commands | Game Guide | Movement and Input. |
+| 620 | Resting Commands | Game Guide | Game Guide — Resting and Recovery. |
+| 622 | Alter Commands | Game Guide | Doors, Terrain, Traps, and Mining; the legacy command combines several context-sensitive interactions. |
+| 624 | Spell Commands | Game Guide | Casting and Input. |
+| 626 | Object Manipulation Commands | Game Guide | Items and Input. |
+| 628 | Magical Object Commands | Game Guide | Items and Abilities; individual devices/effects are game-specific content. |
+| 630 | Throwing and Missile Weapons | Game Guide | Distance Attacks and Items. |
+| 632 | Looking Commands | Game Guide | Perception, Visibility, Map Knowledge, and the recommended Targeting and Inspection topic. |
+| 634 | Message Commands | Game Guide | Game Guide — Messages and Notifications. |
+| 636 | Game Status Commands | Game Guide | Game Guide — Character Status and Information. |
+| 638 | Saving and Exiting Commands | Game Guide | Save and Restore; exit/control details belong in Input or Help. |
+| 640 | Help Commands | Game Guide | Help. |
+| 642 | Extra Commands | Game Guide | Distribute each command by its actual behavior among Input, Items, Help, and other applicable articles; do not preserve a miscellaneous article without reviewing its contents. |
+| 645 | User Pref File Commands | Game Guide | Game Guide — Input or Help only if current player-configurable preferences are supported; no separate Interface Customization article is approved. |
+| 647 | Special Keys | Game Guide | Same destination as post 600; duplicate/near-duplicate legacy article. |
+| 649 | Command Counts | Game Guide | Same destination as post 602; duplicate/near-duplicate legacy article. |
+| 709 | The basics | Game Guide | Getting Started — Survival and Strategy; distinct from post 434 and focused on strategic advice. |
+| 718 | Fighting Power | Game Guide | Combat and Getting Started category. |
+| 720 | Plan to be deep | Game Guide | Character Progression and Getting Started category; verify depth/progression assumptions. |
+| 722 | On Bad Luck | Game Guide | Getting Started category; retain only useful, current advice. |
+| 724 | Face-palm Tips | Game Guide | Getting Started category; curate rather than reproduce as a standalone legacy page. |
+| 726 | Surviving to Dungeon Level 31 / 36 | Game Guide | Getting Started category; specific depth/class assumptions are obsolete or deferred. |
+| 735 | A Fighting Chance | Game Guide | Combat; strategic advice may be moved to Getting Started category. |
+| 737 | Missile Damage | Game Guide | Distance Attacks and Damage. |
+| 739 | Summary | Game Guide | Getting Started category; likely merge into the guide it summarizes. |
+| 745 | The first trip | Game Guide | Getting Started category. |
+| 747 | What to kill | Game Guide | Getting Started category; combat examples are game-specific. |
+| 749 | What to ignore | Game Guide | Getting Started category; creature/item examples are game-specific. |
+| 751 | What to avoid | Game Guide | Getting Started category; examples require current-game validation. |
+| 758 | Start simple | Game Guide | Getting Started / Getting Started category. |
+| 760 | Focus! | Game Guide | Getting Started category. |
+| 762 | Use that stuff | Game Guide | Items and Getting Started category. |
+| 764 | Rangers have a bow | Game Guide | Distance Attacks as a mechanic example; ranger-specific assumptions and class advice are deferred. |
+| 766 | Stockpile! | Game Guide | Items and Getting Started category; avoid assuming current inventory limits. |
+| 768 | An item you don’t use is useless | Game Guide | Items and Getting Started category. |
+| 770 | Identifying your items | Game Guide | Fold into Items only if identification remains a current item mechanic. **Do not create a separate Identification topic** (previously explicitly dropped). |
+| 772 | The dungeon is dark | Game Guide | **New topic recommended: Light and Darkness.** Visibility and Line of Sight do not fully explain light sources, darkness, and their gameplay effects. |
+| 774 | You can RUN AWAY | Game Guide | Running and Getting Started category. |
+| 776 | Get away NOW! | Game Guide | Running and Getting Started category. |
+| 778 | Level 1 is still there | Game Guide | Exploration and Level Navigation; the legacy depth/level model must be verified. |
+| 780 | Black Market Deals | Game Guide | Shops and Economy; specific shop/content details deferred. |
+| 782 | Try a Different Strategy | Game Guide | Getting Started category. |
+| 784 | On Depth and Item Value | Game Guide | Economy and Items; legacy depth/value claims require verification. |
+| 786 | The monster barely matters | Game Guide | Getting Started — Survival and Strategy; use as strategic guidance, not as a discrete mechanic. |
+| 788 | Regarding Artifacts | Game Guide | Items; artifact catalog and specific artifact rules are deferred game-specific content. |
+| 807 | RUN AWAY! | Game Guide | Running and Getting Started category; overlaps with posts 774 and 776. |
+| 809 | Information Awareness | Game Guide | Perception, Map Knowledge, Monster Knowledge, and Getting Started category. |
+| 811 | Start from the Beginning | Game Guide | Getting Started — Quick Start and Preparing for Your Adventure. |
+| 813 | Item Collecting | Game Guide | Items; general collection advice may also be used in Getting Started category. |
+| 815 | Take a Break | Game Guide | Getting Started category; this is advice, not a game mechanic. |
+| 817 | Don’t forget your Ranged Attacks! | Game Guide | Distance Attacks; strategic advice may also be reused in Getting Started category. |
+| 826 | How do I report a bug? | Game Guide | Out of scope for the five-part Table of Contents — Support / bug-reporting information. |
+| 828 | Dark monsters are hard to see | Game Guide | Visibility and Light and Darkness; verify current rendering/UI behavior. |
+| 830 | Is there a way to disable that thing that pops up when you hit the enter key? | Game Guide | Game Guide — Input or Help only if the described prompt remains a current player-facing setting; otherwise obsolete support content. |
+| 832 | What are the current plans for the game? | Game Guide | Out of scope for the five-part Table of Contents — project news/about information. |
+| 834 | How do I suggest an idea/feature? | Game Guide | Out of scope for the five-part Table of Contents — community feedback information. |
+| 836 | How do I get a copy of the source code? | Game Guide | AngbandOS Developer — source code and repository access guidance. |
+| 838 | How do I compile the game? | Game Guide | AngbandOS Developer — build and compile guidance. |
+| 840 | How do I contribute to the game? | Game Guide | AngbandOS Developer — contribution guidance. |
+| 888 | Artwork | AngbandOS Developer | AngbandOS Developer — Artwork. |
+| 929 | Random Number Generation | AngbandOS Developer | AngbandOS Developer — Random Number Generation. |
+| 931 | Developer Design Notes and Insights | AngbandOS Developer | AngbandOS Developer — Developer Design Notes and Insights. |
+| 937 | Dungeons | Game Designer | Game Designer — Dungeons. |
+| 939 | Activations | Game Designer | Game Designer — Activations. |
+| 941 | Animations | Game Designer | Game Designer — Animations. |
+| 943 | Artifact-Bias Weighted Randoms | Game Designer | Game Designer — Artifact-Bias Weighted Randoms. |
+| 945 | Attacks | Game Designer | Game Designer — Attacks. |
+| 947 | Attribute Filters | Game Designer | Game Designer — Attribute Filters. |
+| 950 | Attributes | Game Designer | Game Designer — Attributes. |
+| 952 | Character Class Abilities | Game Designer | Game Designer — Character Class Abilities. |
+
+**Coverage verification:** 146 unique published post IDs; 135 Game Guide, 8 Game Designer, and 3 AngbandOS Developer. Every published post is represented exactly once in this register. The 135 Game Guide posts have existing subject mappings, reconciled to the approved Table of Contents; the 11 other posts are matched to their current category and title. This verifies inventory coverage and intended editorial routing, not the factual accuracy of legacy article content or the implementation status of mechanics.
