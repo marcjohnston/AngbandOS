@@ -287,7 +287,7 @@ The WordPress site has 146 published posts in total. The 135 Game Guide-category
 
 ## Table of Contents
 
-The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The five top-level documentation areas are listed below in their approved order. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
+The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The six top-level documentation areas are listed below in their approved order. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
 
 ### 1. Getting Started
 
@@ -301,62 +301,77 @@ Practical, guided advice for players, from starting a character through completi
 | 4 | Survival and Strategy | Provides practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. |
 | 5 | Winning the Game | Explains the overall objective, major milestones, and the player's path to completing the game. |
 
-### 2. Game Guide
+### 2. User Interface
 
-The player-facing reference for reusable game systems and mechanics. It explains how the game works without becoming a listing of one particular game's content.
+A dedicated player-facing section for understanding and tailoring the game's interface and input experience. Each article covers a distinct customization or interaction facility; actual features and instructions must be verified against the AngbandOS implementation.
 
 | # | Article | Summary |
 |---:|---|---|
-| 1 | Character Creation | Explains how a new character is created and enters the game. |
-| 2 | Character Classes | Explains how a character's class shapes starting abilities and gameplay options. |
-| 3 | Races | Explains how a character's race influences starting traits and gameplay. |
-| 4 | Attributes | Explains character attributes and how they influence abilities and gameplay. |
-| 5 | Character Progression | Explains experience, levels, advancement, and character development. |
-| 6 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
-| 7 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
-| 8 | Movement | Explains how characters move through the world and how movement attempts are handled. |
-| 9 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
-| 10 | Searching | Explains how characters search nearby areas for hidden features and discoveries. |
-| 11 | Visibility | Explains when locations and creatures are visible to the player. |
-| 12 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
-| 13 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. |
-| 14 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
-| 15 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
-| 16 | Experience Levels | Explains how characters gain experience, advance in level, and what reaching a new level means. |
-| 17 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
-| 18 | Terrain | Explains how characters interact with terrain and environmental features. |
-| 19 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. |
-| 20 | Mining | Explains how characters alter or remove terrain through mining. |
-| 21 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
-| 22 | Combat | Explains how attacks are made and resolved, including how attacks connect with targets. |
-| 23 | Melee | Explains how characters make close-range attacks against adjacent creatures. |
-| 24 | Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. |
-| 25 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. |
-| 26 | Armor | Explains how armor and armor class protect characters. |
-| 27 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
-| 28 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
-| 29 | Casting | Explains how characters cast spells and how casting is performed and resolved. |
-| 30 | Abilities | Explains how characters use activated abilities and how those abilities affect gameplay. |
-| 31 | Mutations and Racial Powers | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. |
-| 32 | Items | Explains how items appear, are collected, carried, equipped, and used. |
-| 33 | Cursed Items | Explains how curses affect items, characters, and the use or removal of cursed equipment. |
-| 34 | Shops | Explains buying, selling, prices, and shop interactions. |
-| 35 | Town Level | Explains the town as a place to visit shops, interact with townspeople, and prepare for adventures. |
-| 36 | Economy | Explains value, costs, rewards, and other resources. |
-| 37 | Death | Explains what happens when a character dies. |
-| 38 | Save and Restore | Explains how a game is saved and later resumed. |
-| 39 | Help | Explains how players access and use in-game help and reference information. |
-| 40 | Input | Explains how player input is received and interpreted. |
-| 41 | Scent | Explains how scent information is produced and used to track or locate creatures. |
-| 42 | Gods | Explains the general role of gods and how players interact with the god system. |
-| 43 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
-| 44 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
-| 45 | Targeting and Inspection | Explains how players select targets and inspect creatures, locations, and other visible details. |
-| 46 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
-| 47 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
-| 48 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. |
+| 1 | Colors | Explains how players can change the colors used to display game elements and messages, where supported. |
+| 2 | Customization | Explains the overall options and configuration available to tailor gameplay and the user interface. |
+| 3 | Keymaps | Explains how players map a key or key combination to a sequence of game commands. |
+| 4 | Macros | Explains reusable command sequences or input automation, if AngbandOS supports a macro facility distinct from keymaps. |
+| 5 | Subwindows | Explains how secondary information panels or windows can be displayed and configured. |
+| 6 | User Preferences | Explains how interface and gameplay preferences are saved, loaded, and applied between sessions. |
+| 7 | Visuals | Explains how the visual appearance of monsters, objects, terrain, and other game elements can be changed. |
 
-### 3. Angband Catalog
+### 3. Game Guide
+
+The player-facing reference for reusable game systems and mechanics. It explains how the game works without becoming a listing of one particular game's content. Topics are alphabetized to make this reference section easier to scan; guided player progression remains the purpose of Getting Started.
+
+| # | Article | Summary |
+|---:|---|---|
+| 1 | Abilities | Explains how characters use activated abilities and how those abilities affect gameplay. |
+| 2 | Armor | Explains how armor and armor class protect characters. |
+| 3 | Attributes | Explains character attributes and how they influence abilities and gameplay. |
+| 4 | Casting | Explains how characters cast spells and how casting is performed and resolved. |
+| 5 | Character Classes | Explains how a character's class shapes starting abilities and gameplay options. |
+| 6 | Character Creation | Explains how a new character is created and enters the game. |
+| 7 | Character Progression | Explains experience, levels, advancement, and character development. |
+| 8 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. |
+| 9 | Combat | Explains how attacks are made and resolved, including how attacks connect with targets. |
+| 10 | Cursed Items | Explains how curses affect items, characters, and the use or removal of cursed equipment. |
+| 11 | Damage | Explains how damage is determined and how defenses and other effects change damage taken. |
+| 12 | Death | Explains what happens when a character dies. |
+| 13 | Distance Attacks | Explains how characters attack creatures at a distance and how ranged attacks are resolved. |
+| 14 | Doors | Explains how doors are encountered, opened, closed, discovered, and interacted with. |
+| 15 | Dungeon Generation and Layout | Explains how dungeon levels are structured and generated, including their layouts and the features that shape exploration. |
+| 16 | Economy | Explains value, costs, rewards, and other resources. |
+| 17 | Experience Levels | Explains how characters gain experience, advance in level, and what reaching a new level means. |
+| 18 | Gods | Explains the general role of gods and how players interact with the god system. |
+| 19 | Help | Explains how players access and use in-game help and reference information. |
+| 20 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
+| 21 | Input | Explains how player input is received and interpreted. |
+| 22 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
+| 23 | Items | Explains how items appear, are collected, carried, equipped, identified, and used. |
+| 24 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
+| 25 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. |
+| 26 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
+| 27 | Melee | Explains how characters make close-range attacks against adjacent creatures. |
+| 28 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
+| 29 | Mining | Explains how characters alter or remove terrain through mining. |
+| 30 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
+| 31 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
+| 32 | Movement | Explains how characters move through the world and how movement attempts are handled. |
+| 33 | Mutations and Racial Powers | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. |
+| 34 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
+| 35 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
+| 36 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
+| 37 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
+| 38 | Save and Restore | Explains how a game is saved and later resumed. |
+| 39 | Scent | Explains how scent information is produced and used to track or locate creatures. |
+| 40 | Searching | Explains how characters search nearby areas for hidden features and discoveries. |
+| 41 | Shops | Explains buying, selling, prices, and shop interactions. |
+| 42 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
+| 43 | Terrain | Explains how characters interact with terrain and environmental features. |
+| 44 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 45 | Town Level | Explains the town as a place to visit shops, interact with townspeople, and prepare for adventures. |
+| 46 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
+| 47 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
+| 48 | Visibility | Explains when locations and creatures are visible to the player. |
+| 49 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
+
+### 4. Angband Catalog
 
 A deferred, game-specific reference for **vanilla Angband only**. This area documents what exists in the game, rather than how reusable framework mechanics work. Work is deferred until the framework refactor is complete. Cthangband-specific content is excluded.
 
@@ -369,29 +384,34 @@ A deferred, game-specific reference for **vanilla Angband only**. This area docu
 | 5 | Armor | Lists protective equipment, including body armor, cloaks, shields, helmets, crowns, gloves, and boots. |
 | 6 | Bows and Launchers | Lists bows, slings, and crossbows used to fire ammunition. |
 | 7 | Books | Lists the game's spellbooks and prayer books. |
-| 8 | Chests | Lists chests and their game-specific properties. |
-| 9 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
-| 10 | Food and Mushrooms | Lists food items and mushrooms. |
-| 11 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
-| 12 | Gold and Treasure | Describes gold, gems, and other treasure objects. |
-| 13 | Light Sources | Lists torches, lanterns, and other light sources. |
-| 14 | Miscellaneous Objects | Lists other general object types that do not fit the main item families. |
-| 15 | Potions | Lists and describes the potions available in the game. |
-| 16 | Rings | Lists the game's rings and their properties. |
-| 17 | Rods | Lists and describes the rods available in the game. |
-| 18 | Scrolls | Lists and describes the scrolls available in the game. |
-| 19 | Staffs | Lists and describes the staffs available in the game. |
-| 20 | Wands | Lists and describes the wands available in the game. |
-| 21 | Weapons | Lists melee weapons, including hafted weapons, polearms, and swords. |
-| 22 | Fixed Artifacts | Lists the game's fixed artifacts, including their properties and lore. |
+| 8 | Character Classes | Lists vanilla Angband character classes and describes their defining characteristics and game-specific abilities. |
+| 9 | Chests | Lists chests and their game-specific properties. |
+| 10 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
+| 11 | Food and Mushrooms | Lists food items and mushrooms. |
+| 12 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
+| 13 | Gold and Treasure | Describes gold, gems, and other treasure objects. |
+| 14 | Light Sources | Lists torches, lanterns, and other light sources. |
+| 15 | Miscellaneous Objects | Lists other general object types that do not fit the main item families. |
+| 16 | Monster Lore | Catalogs vanilla Angband monsters and their descriptions, lore, characteristics, and distinctive abilities. |
+| 17 | Potions | Lists and describes the potions available in the game. |
+| 18 | Races | Lists vanilla Angband races and describes their defining characteristics and game-specific traits. |
+| 19 | Rings | Lists the game's rings and their properties. |
+| 20 | Rods | Lists and describes the rods available in the game. |
+| 21 | Scrolls | Lists and describes the scrolls available in the game. |
+| 22 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
+| 23 | Staffs | Lists and describes the staffs available in the game. |
+| 24 | Wands | Lists and describes the wands available in the game. |
+| 25 | Weapons | Lists melee weapons, including hafted weapons, polearms, and swords. |
+| 26 | Fixed Artifacts | Lists the game's fixed artifacts, including their properties and lore. |
 
-### 4. Game Designer
+### 5. Game Designer
 
 Documents the GameConfiguration model for people designing, configuring, extending, and balancing game content. Coverage includes configuration classes and every property, their meanings, defaults, relationships, constraints, and usage. Its inventory is driven by configuration metadata.
 
-### 5. AngbandOS Developer
+### 6. AngbandOS Developer
 
 Documents AngbandOS source code, architecture, implementation decisions, development environment, build and contribution workflows, and technical details. This area includes manually authored Markdown articles and GhostDoc-generated API documentation.
+
 
 ## 4. Game Guide framework-mechanics candidates extracted from the legacy inventory
 
