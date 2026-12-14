@@ -1,7 +1,7 @@
 # AngbandOS Wiki — Visual Design Standard
 
 **Status:** Approved design direction  
-**Scope:** AngbandOS Wiki homepage, Game Guide, Game Designer, Developer, article pages, navigation, diagrams, and supporting illustrations.
+**Scope:** AngbandOS Wiki homepage, six Wiki sections, article pages, navigation, diagrams, and supporting illustrations.
 
 ## 1. Core identity
 
@@ -9,13 +9,16 @@ The AngbandOS **Wiki** uses an approved warm parchment and sepia palette, inspir
 
 The Wiki should feel like an illustrated medieval fantasy codex or an ancient reference compendium. Its warm paper surfaces, ink-like typography, engraved borders, ornamentation, and graphite-style illustrations create the atmosphere. This is a deliberate Wiki-only color direction.
 
-All three documentation areas share this identity:
+All six top-level Wiki sections share this identity:
 
-- **Game Guide** — documentation for players.
+- **Getting Started** — guided player onboarding and progression.
+- **User Interface** — player-facing interface and input customization.
+- **Game Reference** — reference articles explaining reusable game systems and mechanics.
+- **Angband Catalog** — reference listings of the game's specific content.
 - **Game Designer** — documentation for people configuring and designing game content.
-- **Developer** — documentation for people working with the source code, architecture, and development tools.
+- **AngbandOS Developer** — documentation for people working with the source code, architecture, and development tools.
 
-The areas may have different navigation trees and subject-specific illustrations, but they must look like parts of one publication and one brand.
+The sections may have different navigation trees and subject-specific illustrations, but they must look like parts of one publication and one brand.
 
 ## 2. Color palette — warm parchment and sepia
 
@@ -57,7 +60,10 @@ Desired characteristics:
 Subject matter should support the page:
 
 - **Wiki homepage:** castles, mountain strongholds, landscapes, dragons, and an illustrated codex.
-- **Game Guide:** adventurers, creatures, equipment, environments, and other game-world subjects.
+- **Getting Started:** adventurers preparing for and undertaking their journeys.
+- **User Interface:** interface panels, controls, and visual customization.
+- **Game Reference:** game systems, mechanics, and rules.
+- **Angband Catalog:** creatures, equipment, gods, spells, and other game-specific subjects.
 - **Game Designer:** maps, scrolls, diagrams, instruments, objects, and studies of game elements.
 - **Developer:** gears, mechanisms, architectural studies, technical diagrams, and engineering sketches.
 
@@ -92,10 +98,10 @@ Use a consistent site header across all Wiki areas.
 The header should provide:
 
 - AngbandOS / Wiki identity.
-- Primary area navigation: **Game Guide**, **Game Designer**, and **Developer**.
+- Primary Wiki-section navigation: **Getting Started**, **User Interface**, **Game Reference**, **Angband Catalog**, **Game Designer**, and **AngbandOS Developer**.
 - A prominent, consistent search entry point.
 
-Users should be able to move between the three areas without feeling that they have entered a different website.
+Users should be able to move between all six Wiki sections without feeling that they have entered a different website.
 
 ## 6. Sidebar article navigation
 
@@ -113,11 +119,11 @@ The sidebar should resemble the table of contents of an illustrated reference wo
 
 ## 7. Homepage
 
-The Wiki homepage should introduce AngbandOS documentation and provide three clear entry points:
+The Wiki homepage should introduce AngbandOS documentation and provide three clear entry points, grouping the six Wiki sections into player, designer, and developer destinations:
 
-1. **Game Guide** — Learn to play.
+1. **Player Documentation** — Start playing, customize the interface, consult Game Reference, and browse the Angband Catalog.
 2. **Game Designer** — Shape and configure the game.
-3. **Developer** — Understand and build the software.
+3. **AngbandOS Developer** — Understand and build the software.
 
 Use a strong monochrome fantasy illustration, such as a castle or mountain stronghold, as the main visual. Each area should have a distinct supporting pencil illustration, all in the same drawing style.
 
@@ -152,7 +158,7 @@ Keep the article surface clean and spacious. The fantasy styling should frame th
 
 These are governing requirements for future Wiki design and content work:
 
-- One AngbandOS brand across Game Guide, Game Designer, and Developer.
+- One AngbandOS brand across all six Wiki sections.
 - Fantasy manuscript layout with the approved warm parchment and sepia Wiki palette.
 - Leonardo da Vinci-inspired pencil line drawings and engraved illustrations.
 - Keep the Wiki palette separate from the strictly grayscale AngbandOS Game Site.
@@ -169,7 +175,7 @@ The approved visual direction is the original homepage mockup image, [Wiki Mock.
 
 The approved visual direction is the concept showing:
 
-- A Wiki homepage with an illustrated dragon/castle masthead, a castle landscape, and three entry cards for Game Guide, Game Designer, and Developer.
+- A Wiki homepage with an illustrated dragon/castle masthead, a castle landscape, and three entry cards for Player Documentation, Game Designer, and AngbandOS Developer.
 - A Game Designer page with a contextual left sidebar, article content, and monochrome technical pencil illustration.
 - A Developer page using the same structure, with mechanical and engineering pencil illustrations.
 
