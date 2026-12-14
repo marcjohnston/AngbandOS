@@ -250,6 +250,41 @@ These posts are included in the 135-post Game Guide category inventory because t
 | 838 | [How do I compile the game?](https://angbandos.skarstech.com/wiki/how-do-i-compile-the-game/) | Developer onboarding. |
 | 840 | [How do I contribute to the game?](https://angbandos.skarstech.com/wiki/how-do-i-contribute-to-the-game/) | Developer/community contribution guidance. |
 
+### Getting Started — player onboarding and progression
+
+This category provides a guided path from a new character's first steps through exploration, survival, and completing the game. Unlike Game Guide mechanics articles, these articles focus on what players should do, how to approach decisions, and how the different mechanics fit together during play.
+
+| Article | Description / summary | Legacy posts that may help identify questions |
+|---|---|---|
+| Quick Start | Gives a new player a concise, practical introduction to starting a character, understanding the interface, and taking the first meaningful actions in the game. It should get the player playing without attempting to explain every system. | A quick demonstration; The Basics; Getting Started; Start from the Beginning |
+| Preparing for Your Adventure | Guides players through character creation, initial preparation, understanding their starting resources, using the town, and setting out on the first adventure. | Creating a Character; The first trip; Town-related guidance; Some Basic Game Hints |
+| Exploration and Progression | Guides players through exploring areas and levels, finding and using routes, managing exploration, gaining experience, and making decisions about when and where to progress. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms; Plan to be deep; Level 1 is still there |
+| Survival and Strategy | Brings together practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. It should teach decision-making without duplicating the mechanics explanations in Game Guide. | A Players’ Guide to Angband; Fighting Power; On Bad Luck; Face-palm Tips; What to kill; What to ignore; What to avoid; RUN AWAY advice; Try a Different Strategy |
+| Winning the Game | Explains the overall objective, major milestones, and the player's path to completing the game. Keep game-specific names, encounters, and content details in the deferred Angband Catalog. | The Aim of the Game; Winning The Game; summary and end-goal guidance |
+
+
+
+
+### 3.9 Other published Wiki articles — Game Designer and Developer
+
+The WordPress site has 146 published posts in total. The 135 Game Guide-category posts are covered in sections 3.1–3.8. The remaining 11 published posts already belong to the separate Game Designer and Developer areas; they are not candidates for Game Guide or Angband Catalog.
+
+| ID | Published article | Existing Wiki destination | Disposition |
+|---:|---|---|---|
+| 939 | Activations | Game Designer | Keep in Game Designer; configuration reference, not player-facing mechanics or game-content catalog. |
+| 941 | Animations | Game Designer | Keep in Game Designer; document configuration and authoring concepts. |
+| 943 | Artifact-Bias Weighted Randoms | Game Designer | Keep in Game Designer; configuration/generation design reference. |
+| 945 | Attacks | Game Designer | Keep in Game Designer; document attack configuration and design properties. |
+| 947 | Attribute Filters | Game Designer | Keep in Game Designer; configuration/filter reference. |
+| 950 | Attributes | Game Designer | Keep in Game Designer; configuration reference, distinct from the player-facing Game Guide — Attributes article. |
+| 952 | Character Class Abilities | Game Designer | Keep in Game Designer; configuration reference, not the Game Catalog listing of classes or abilities. |
+| 937 | Dungeons | Game Designer | Keep in Game Designer; document dungeon configuration and design. |
+| 888 | Artwork | Developer | Keep in Developer; technical/art pipeline documentation. |
+| 931 | Developer Design Notes and Insights | Developer | Keep in Developer; development notes and architecture/design discussion. |
+| 929 | Random Number Generation | Developer | Keep in Developer; technical implementation documentation. |
+
+**Result:** The full published Wiki inventory is 146 posts: 135 Game Guide-category posts plus 8 Game Designer posts and 3 Developer posts. The 11 Game Designer/Developer articles fit neither Game Guide nor Angband Catalog because those are separate documentation areas by design.
+
 ## 4. Game Guide framework-mechanics candidates extracted from the legacy inventory
 
 The legacy posts contain some useful pointers to generic mechanics, but their titles and descriptions often mix framework behavior with specific game content. The following are **candidate mechanics only**, not confirmed features or approved articles. The rows are separate article candidates where the subject warrants independent treatment; each must be traced through the current `AngbandOS.Core` implementation before entering the active catalog. In particular, perception, map knowledge, armor, economy, death, and save/restore are separate candidates rather than subsections of broader topics.
@@ -306,21 +341,9 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. | Message Commands |
 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. | Game Status Commands; Character Characteristics |
 
-### Getting Started — player onboarding and progression
+### Angband Catalog topics — deferred game-specific content
 
-This category provides a guided path from a new character's first steps through exploration, survival, and completing the game. Unlike Game Guide mechanics articles, these articles focus on what players should do, how to approach decisions, and how the different mechanics fit together during play.
-
-| Article | Description / summary | Legacy posts that may help identify questions |
-|---|---|---|
-| Quick Start | Gives a new player a concise, practical introduction to starting a character, understanding the interface, and taking the first meaningful actions in the game. It should get the player playing without attempting to explain every system. | A quick demonstration; The Basics; Getting Started; Start from the Beginning |
-| Preparing for Your Adventure | Guides players through character creation, initial preparation, understanding their starting resources, using the town, and setting out on the first adventure. | Creating a Character; The first trip; Town-related guidance; Some Basic Game Hints |
-| Exploration and Progression | Guides players through exploring areas and levels, finding and using routes, managing exploration, gaining experience, and making decisions about when and where to progress. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms; Plan to be deep; Level 1 is still there |
-| Survival and Strategy | Brings together practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. It should teach decision-making without duplicating the mechanics explanations in Game Guide. | A Players’ Guide to Angband; Fighting Power; On Bad Luck; Face-palm Tips; What to kill; What to ignore; What to avoid; RUN AWAY advice; Try a Different Strategy |
-| Winning the Game | Explains the overall objective, major milestones, and the player's path to completing the game. Keep game-specific names, encounters, and content details in the deferred Game Catalog. | The Aim of the Game; Winning The Game; summary and end-goal guidance |
-
-### Game Catalog topics — deferred game-specific content
-
-These topics belong to the future **Game Catalog** documentation area, not the current framework-mechanics catalog. They are included here so the legacy source material has an explicit future destination.
+These topics belong to the future **Angband Catalog** documentation area, not the current framework-mechanics catalog. They are included here so the legacy source material has an explicit future destination.
 
 | Topic | Description / summary | Legacy posts that may help identify questions |
 |---|---|---|
@@ -356,14 +379,14 @@ Do not create active framework topics from the following legacy content, and do 
 - Named monsters, monster lists, monster symbols, lore, and individual monster abilities.
 - Specific spells, prayers, spell realms, spell lists, and class-specific magic.
 - Specific items, weapons, armor, ego items, artifacts, potions, devices, item lists, and item-generation tables.
-- Individual gods, factions, named characters/opponents, setting lore, quests, and specific game-content listings are excluded from framework articles and belong in the deferred **Game Catalog**. The Game Guide may explain the general god system without cataloging individual gods.
+- Individual gods, factions, named characters/opponents, setting lore, quests, and specific game-content listings are excluded from framework articles and belong in the deferred **Angband Catalog**. The Game Guide may explain the general god system without cataloging individual gods.
 - Any Cthangband-specific content or assumptions.
 
 Generic mechanics that support these content types remain eligible. For example, the catalog may cover how a generic actor attacks, how an effect is resisted, how an item is identified, or how a spell action is resolved, provided the behavior is genuinely implemented as reusable framework functionality.
 
 ### Disposition rule
 
-The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the framework-mechanics catalog. For the current phase, mine it only for generic mechanics questions; mark game-specific subjects as **Deferred — Game Catalog** or **Out of scope — Cthangband-specific**. The Game Catalog phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
+The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the framework-mechanics catalog. For the current phase, mine it only for generic mechanics questions; mark game-specific subjects as **Deferred — Angband Catalog** or **Out of scope — Cthangband-specific**. The Angband Catalog phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
 
 ## 5. Intake limitations and next steps
 
@@ -375,6 +398,6 @@ Next steps:
 2. Reconcile the candidate mechanics above against the actual framework implementation; remove content-specific assumptions.
 3. Add stable topic IDs to the framework-mechanics catalog only after the hierarchy has been reviewed.
 4. Record source files and implementation paths for each confirmed mechanic.
-5. Keep Game Catalog topics deferred until the framework refactor is complete; then plan a separate vanilla Angband content inventory.
+5. Keep Angband Catalog topics deferred until the framework refactor is complete; then plan a separate vanilla Angband content inventory.
 
 Do not copy old factual claims or tables into new Game Guide articles without implementation verification.
