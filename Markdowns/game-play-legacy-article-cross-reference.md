@@ -7,7 +7,7 @@
 
 ## 1. Conclusion
 
-**No — the current Game Guide topics do not provide a clean destination for every legacy Game Guide article.** They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** category. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
+**No — not every published Wiki article belongs in Game Guide or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 Game Guide posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** category. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
 
 The best approach is to distinguish three outcomes:
 
@@ -17,7 +17,7 @@ The best approach is to distinguish three outcomes:
 
 The mapping below is based on legacy titles and the existing inventory's screening. It is a content-architecture assessment, **not validation that the legacy claims still describe AngbandOS**.
 
-## 2. Cross-reference of every legacy Game Guide article
+## 2. Cross-reference of every published Wiki article
 
 ### 2.1 Character creation, attributes, races, classes, and progression
 
@@ -48,7 +48,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 
 | ID | Legacy article | Best destination / disposition |
 |---:|---|---|
-| 106 | Great Ones | **Game Guide — Gods** for the general god system; individual god descriptions and listings belong in **Game Catalog — Gods**. |
+| 106 | Great Ones | **Game Guide — Gods** for the general god system; individual god descriptions and listings belong in **Angband Catalog — Gods**. |
 | 181 | Monsters (dynamic product listing) | Not a framework-mechanics article; defer as a game-specific creature catalog. |
 | 183 | Potions | Items can explain generic item behavior; potion catalog/details are game-specific and deferred. |
 | 509 | Monsters (symbol legend) | Not a framework-mechanics article; defer as a game-specific symbol/reference catalog. |
@@ -110,7 +110,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 523 | Traps | Traps. |
 | 525 | Staircases, Secret Doors, Passages, and Rooms | Doors and the recommended Exploration and Level Navigation topic. |
 | 527 | Level and object feelings | Perception may explain how information is sensed; recommend treating level/object assessments as **Environmental and Item Awareness** only if they are distinct current mechanics. |
-| 529 | Winning The Game | **Getting Started — Winning the Game.** Explain the player's objectives and route to victory; specific vanilla Angband content details may be cross-referenced from the Game Catalog where relevant. |
+| 529 | Winning The Game | **Getting Started — Winning the Game.** Explain the player's objectives and route to victory; specific vanilla Angband content details may be cross-referenced from the Angband Catalog where relevant. |
 | 531 | Upon Death and Dying | Death. |
 | 772 | The dungeon is dark | **New topic recommended: Light and Darkness.** Visibility and Line of Sight do not fully explain light sources, darkness, and their gameplay effects. |
 | 778 | Level 1 is still there | Exploration and Level Navigation; the legacy depth/level model must be verified. |
@@ -198,6 +198,28 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 | 838 | How do I compile the game? | Developer documentation. |
 | 840 | How do I contribute to the game? | Developer / community contribution documentation. |
 
+
+
+### 2.9 Other published Wiki articles — separate documentation areas
+
+The WordPress site contains 11 additional published articles outside the 135-post Game Guide category. These are already assigned to the correct documentation areas and should remain there rather than being forced into Game Guide or Angband Catalog.
+
+| ID | Existing article | Destination | Reason |
+|---:|---|---|---|
+| 939 | Activations | Game Designer | Configuration and content-design reference. |
+| 941 | Animations | Game Designer | Configuration and content-design reference. |
+| 943 | Artifact-Bias Weighted Randoms | Game Designer | Configuration and generation-design reference. |
+| 945 | Attacks | Game Designer | Attack configuration reference; distinct from player-facing combat mechanics. |
+| 947 | Attribute Filters | Game Designer | Configuration/filter reference. |
+| 950 | Attributes | Game Designer | Configuration reference; distinct from Game Guide — Attributes. |
+| 952 | Character Class Abilities | Game Designer | Class-ability configuration reference; not a player-facing listing. |
+| 937 | Dungeons | Game Designer | Dungeon configuration and design reference. |
+| 888 | Artwork | Developer | Technical/art pipeline documentation. |
+| 931 | Developer Design Notes and Insights | Developer | Development and architecture notes. |
+| 929 | Random Number Generation | Developer | Technical implementation documentation. |
+
+These 11 articles are part of the complete Wiki cross-check but are not Game Guide or Angband Catalog material. Their existing destinations should be retained.
+
 ## 3. Recommended additions to the candidate list
 
 These are the gaps revealed by the cross-reference. They should be considered additions to the **candidate** list, not automatically approved articles. Confirm each against the current player experience and implementation before adding it to the active catalog.
@@ -214,9 +236,9 @@ These are the gaps revealed by the cross-reference. They should be considered ad
 | Transformations | Abilities may describe activation, but a transformation can change an actor's form and available behavior over time. Add only if this is a reusable framework mechanic. | Shape Changes (606). |
 | Interface Customization | Input may describe interpreting controls, but not configuring key mappings, preferences, or interface behavior. Add only if these facilities remain part of the current product. | User Pref File Commands (645); Special Keys (600, 647); FAQ item 830. |
 
-### Game Catalog topics — deferred game-specific content
+### Angband Catalog topics — deferred game-specific content
 
-These are approved subject areas for the future **Game Catalog**. The Game Guide explains the general god system; the Getting Started category guides players through the game and its objectives; the Game Catalog supplies detailed reference listings of game-specific content.
+These are approved subject areas for the future **Angband Catalog**. The Game Guide explains the general god system; the Getting Started category guides players through the game and its objectives; the Angband Catalog supplies detailed reference listings of game-specific content.
 
 | Topic | Scope | Legacy source |
 |---|---|---|
@@ -246,7 +268,7 @@ These are approved subject areas for the future **Game Catalog**. The Game Guide
 ### Topics not recommended as new framework mechanics
 
 - **Identification:** Do not restore a standalone Identification topic; the previous decision was to drop it. If still present, item identification can be a subsection of Items.
-- **Victory / Winning as a framework mechanic:** Do not add it to the framework-mechanics list. Its player-facing game-specific explanation belongs in the Game Catalog, as listed above.
+- **Victory / Winning as a framework mechanic:** Do not add it to the framework-mechanics list. Its player-facing game-specific explanation belongs in the Angband Catalog, as listed above.
 - **Separate ego-item, potion, artifact, monster, race, class, or spell catalog articles:** These are game-content reference articles, not reusable framework mechanics.
 - **One article per command:** The legacy command pages are fragmented. Prefer mechanics articles for behavior and a single current control/help reference for how players invoke those behaviors.
 - **A broad Dungeons and Levels article:** Do not reintroduce the broad topic that was previously removed. The narrower Exploration and Level Navigation proposal addresses the actual uncovered player-facing subject.
@@ -269,17 +291,17 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 
 To keep the Game Play section coherent, organize player documentation into distinct categories and keep support destinations separate:
 
-1. **Game Guide articles:** Framework mechanics and the general Gods article.
-2. **Getting Started category:** Five player-guidance articles: Quick Start, Preparing for Your Adventure, Exploration and Progression, Survival and Strategy, and Winning the Game.
-3. **Game Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
-4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support.
+1. **Getting Started category:** Five player-guidance articles: Quick Start, Preparing for Your Adventure, Exploration and Progression, Survival and Strategy, and Winning the Game.
+2. **Game Guide articles:** Framework mechanics and the general Gods article.
+3. **Angband Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
+4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support. Game Designer and Developer remain separate documentation areas.
 
-This avoids treating all 135 historical posts as 135 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
+This avoids treating all 146 published posts as 146 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
 
 ## 6. Coverage and validation notes
 
-- The source inventory contains 135 category entries. Post 554 (Your Weapon) was listed in two topical subsections of that inventory; it is cross-referenced once here.
+- The source inventory contains 146 published posts: 135 Game Guide-category entries, eight Game Designer posts, and three Developer posts. Post 554 (Your Weapon) was listed in two topical subsections of that inventory; it is cross-referenced once here.
 - Legacy duplicates and near-duplicates should be consolidated: posts 600/647 (Special Keys), 602/649 (Command Counts), and overlapping RUN AWAY advice (774/776/807).
-- The class/race tables and specific creature, item, spell, artifact, gods, winning conditions, and lore references are deferred Game Catalog content, not framework mechanics.
+- The class/race tables and specific creature, item, spell, artifact, gods, winning conditions, and lore references are deferred Angband Catalog content, not framework mechanics.
 - This mapping uses titles and the source inventory's initial screening. Before migration, inspect the full body of each candidate legacy post and verify every retained claim against current AngbandOS.
 - The current candidate inventory and this cross-reference remain planning documents; neither establishes that all listed systems are implemented in the current framework.
