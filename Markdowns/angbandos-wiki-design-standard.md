@@ -26,14 +26,16 @@ Use the warm parchment and sepia color treatment shown in the approved layout mo
 
 | Use | Color |
 |---|---|
-| Deep ink / darkest text | `#291B10` |
-| Dark brown / navigation | `#3C2919` |
-| Ink brown | `#493521` |
-| Engraving / border brown | `#70502E` |
-| Muted linework | `#8B6842` |
-| Parchment shadow | `#E8D0A5` |
-| Parchment surface | `#F5E8CF` |
-| Light parchment highlight | `#F7E8C9` |
+| Deep ink / darkest text | `#0C0807` |
+| Dark brown / navigation | `#37302A` |
+| Ink brown | `#585149` |
+| Engraving / border brown | `#585149` |
+| Muted linework | `#817A71` |
+| Parchment shadow | `#D6CBBE` |
+| Parchment surface | `#F2E5D7` |
+| Light parchment highlight | `#F7ECDE` |
+
+The palette above is sampled from the approved 1536 × 1024 Wiki Mock PNG (median RGB values in luminance bands of the central article area). The intended sepia is muted, near-neutral graphite brown on pale beige parchment, not golden, orange, or saturated brown. Frame assets must use this same tonal range. Use transparent PNG for decorative frames and nine-slice components; do not use SVG assets. Preserve thin, asymmetrical linework and transparent centers.
 
 ### Color rules
 
