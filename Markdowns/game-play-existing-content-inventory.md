@@ -387,32 +387,33 @@ A deferred, game-specific reference for **vanilla Angband only**. This area docu
 
 | # | Article | Summary |
 |---:|---|---|
-| 1 | Gods | Lists individual gods, their identities, descriptions, lore, relationships, and game-specific details. |
-| 2 | Items | Introduces the game's item families and provides navigation to the item-class catalog. |
-| 3 | Amulets | Lists and describes the game's amulets and their properties. |
-| 4 | Ammunition | Lists and describes shots, arrows, and bolts. |
-| 5 | Armor | Lists protective equipment, including body armor, cloaks, shields, helmets, crowns, gloves, and boots. |
-| 6 | Bows and Launchers | Lists bows, slings, and crossbows used to fire ammunition. |
-| 7 | Books | Lists the game's spellbooks and prayer books. |
-| 8 | Character Classes | Lists vanilla Angband character classes and describes their defining characteristics and game-specific abilities. |
-| 9 | Chests | Lists chests and their game-specific properties. |
-| 10 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
+| 1 | Ammunition | Lists and describes shots, arrows, and bolts. |
+| 2 | Amulets | Lists and describes the game's amulets and their properties. |
+| 3 | Armor | Lists protective equipment, including body armor, cloaks, shields, helmets, crowns, gloves, and boots. |
+| 4 | Books | Lists the game's spellbooks and prayer books. |
+| 5 | Bows and Launchers | Lists bows, slings, and crossbows used to fire ammunition. |
+| 6 | Character Classes | Lists vanilla Angband character classes and describes their defining characteristics and game-specific abilities. |
+| 7 | Chests | Lists chests and their game-specific properties. |
+| 8 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
+| 9 | Fixed Artifacts | Lists the game's fixed artifacts, including their properties and lore. |
+| 10 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
 | 11 | Food and Mushrooms | Lists food items and mushrooms. |
-| 12 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
+| 12 | Gods | Lists individual gods, their identities, descriptions, lore, relationships, and game-specific details. |
 | 13 | Gold and Treasure | Describes gold, gems, and other treasure objects. |
-| 14 | Light Sources | Lists torches, lanterns, and other light sources. |
-| 15 | Miscellaneous Objects | Lists other general object types that do not fit the main item families. |
-| 16 | Monster Lore | Catalogs vanilla Angband monsters and their descriptions, lore, characteristics, and distinctive abilities. |
-| 17 | Potions | Lists and describes the potions available in the game. |
-| 18 | Races | Lists vanilla Angband races and describes their defining characteristics and game-specific traits. |
-| 19 | Rings | Lists the game's rings and their properties. |
-| 20 | Rods | Lists and describes the rods available in the game. |
-| 21 | Scrolls | Lists and describes the scrolls available in the game. |
-| 22 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
-| 23 | Staffs | Lists and describes the staffs available in the game. |
-| 24 | Wands | Lists and describes the wands available in the game. |
-| 25 | Weapons | Lists melee weapons, including hafted weapons, polearms, and swords. |
-| 26 | Fixed Artifacts | Lists the game's fixed artifacts, including their properties and lore. |
+| 14 | Items | Introduces the game's item families and provides navigation to the item-class catalog. |
+| 15 | Light Sources | Lists torches, lanterns, and other light sources. |
+| 16 | Miscellaneous Objects | Lists other general object types that do not fit the main item families. |
+| 17 | Monster Lore | Catalogs vanilla Angband monsters and their descriptions, lore, characteristics, and distinctive abilities. |
+| 18 | Potions | Lists and describes the potions available in the game. |
+| 19 | Races | Lists vanilla Angband races and describes their defining characteristics and game-specific traits. |
+| 20 | Rare Enhancements | Lists and describes rare enhancements that can appear on items, including their distinctive properties and effects. |
+| 21 | Rings | Lists the game's rings and their properties. |
+| 22 | Rods | Lists and describes the rods available in the game. |
+| 23 | Scrolls | Lists and describes the scrolls available in the game. |
+| 24 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
+| 25 | Staffs | Lists and describes the staffs available in the game. |
+| 26 | Wands | Lists and describes the wands available in the game. |
+| 27 | Weapons | Lists melee weapons, including hafted weapons, polearms, and swords. |
 
 ### 5. Game Designer
 
