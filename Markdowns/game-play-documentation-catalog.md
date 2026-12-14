@@ -44,6 +44,8 @@ The Getting Started category is the first player-facing category in the Table of
 
 The Game Play initiative described here supplies the subject inventory and editorial foundation for the player-facing **Game Guide** area of the Wiki.
 
+The Game Guide's current Table of Contents contains **59 alphabetized articles**. Eight are dedicated skill references, each named with the **Skill** suffix: Digging Skill, Disarming Skill, Fighting Skill, Magical Devices Skill, Saving Throws Skill, Searching Skill, Shooting Skill, and Stealth Skill. These article boundaries are provisional descriptions of player-facing capabilities; confirm the corresponding mechanics and terminology against AngbandOS before drafting.
+
 ### 4. Angband Catalog
 
 **Audience:** Players seeking reference information about the specific game, including its content, setting, and objectives.
