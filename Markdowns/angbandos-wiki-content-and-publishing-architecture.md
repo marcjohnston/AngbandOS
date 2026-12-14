@@ -17,7 +17,7 @@ The Wiki is not merely a place to display generated API reference pages. It is a
 Governing principles:
 
 - One WordPress site and one consistent visual identity.
-- Three substantial documentation areas: **Game Guide**, **Game Designer**, and **Developer**.
+- Three broad documentation destinations: **Player Documentation**, **Game Designer**, and **AngbandOS Developer**. Player Documentation contains the four player-facing Wiki sections: Getting Started, User Interface, Game Reference, and Angband Catalog.
 - A dedicated **Downloads** destination with its existing URL preserved exactly.
 - A rebuilt **Forums** destination.
 - Site-wide search that can find content across the documentation areas.
@@ -31,11 +31,11 @@ All visual presentation on the Wiki must follow the warm parchment and sepia fan
 
 The site should present these destinations as prominent, first-class navigation items.
 
-### 2.1 Game Guide
+### 2.1 Player Documentation
 
 Audience: players.
 
-Purpose: explain how to play AngbandOS and understand its game world and mechanics.
+Purpose: provide the four player-facing Wiki sections—Getting Started, User Interface, Game Reference, and Angband Catalog. These are separate top-level Wiki sections under the Player Documentation destination.
 
 Expected subject areas include:
 
@@ -46,7 +46,7 @@ Expected subject areas include:
 - Monsters, spells, combat, and other game systems.
 - Game-world concepts and practical player guidance.
 
-The Game Guide should be maintained as editorial documentation, not as a raw dump of technical configuration.
+The four player-facing sections should be maintained as editorial documentation, not as a raw dump of technical configuration.
 
 ### 2.2 Game Designer
 
@@ -82,7 +82,7 @@ Articles should explain what a configuration object or property means, how it is
 
 Audience: software developers working on AngbandOS.
 
-**The Developer area must be a complete, WordPress-oriented documentation area, not merely a location for GhostDoc output.** It must be designed and maintained as part of the same Wiki publication as Game Guide and Game Designer.
+**The AngbandOS Developer area must be a complete, WordPress-oriented documentation area, not merely a location for GhostDoc output.** It must be designed and maintained as part of the same Wiki publication as Player Documentation and Game Designer.
 
 ChatGPT must be able to create, read, edit, reorganize, format, and maintain Developer pages in WordPress using the same shared visual system, navigation conventions, article templates, and editorial quality as the other areas.
 
@@ -220,15 +220,18 @@ Search is a first-class Wiki feature, not merely a small default WordPress searc
 - Make search available from all Wiki areas.
 - Present results in a readable, consistent style.
 - Where useful, show which area contains each result.
-- Support filtering or grouping results by Game Guide, Game Designer, Developer, and Downloads.
+- Support filtering or grouping results by Getting Started, User Interface, Game Reference, Angband Catalog, Game Designer, AngbandOS Developer, and Downloads.
 
 ### Search coverage
 
 Search should cover published, visitor-accessible content across:
 
-- Game Guide.
+- Getting Started.
+- User Interface.
+- Game Reference.
+- Angband Catalog.
 - Game Designer.
-- Developer, including official API reference pages and Developer design notes.
+- AngbandOS Developer, including official API reference pages and Developer design notes.
 - Downloads.
 
 Drafts and unpublished GhostDoc imports must not appear in public search results.
@@ -243,7 +246,7 @@ The implementation should evaluate indexing titles, article content, headings, a
 
 ## 6. Unified WordPress content and design architecture
 
-The three documentation areas must be part of one coherent WordPress-managed publication.
+All six Wiki sections must be part of one coherent WordPress-managed publication.
 
 - Use shared global branding, header, footer, typography, warm parchment/sepia Wiki palette, and article components.
 - Use consistent article templates while allowing each area to have its own navigation hierarchy and content organization.
@@ -262,7 +265,7 @@ Before redesigning or migrating content:
 1. Inspect the current WordPress installation, theme, plugins, content, navigation, forum implementation, and Play Now destination.
 2. Back up the WordPress database and relevant files.
 3. Inventory existing pages, posts, media, URLs, and useful forum data.
-4. Identify content that belongs in each of the three documentation areas.
+4. Identify content that belongs in each of the six Wiki sections.
 5. Establish the new shared templates and navigation.
 6. Preserve the exact Downloads URL.
 7. Preserve and verify the Play Now destination.
@@ -278,7 +281,7 @@ Do not claim that GhostDoc publishing, metadata linking, search indexing, or oth
 
 The Wiki redesign and content architecture are not complete until the following requirements are satisfied:
 
-- [ ] Game Guide is a prominent, maintained player documentation area.
+- [ ] Game Reference is a prominent, maintained player-facing Wiki section.
 - [ ] Game Designer is a prominent, maintained publishing area for official configuration/design documentation.
 - [ ] Developer is a complete WordPress-oriented documentation area, not just a GhostDoc output repository.
 - [ ] Developer design notes are integrated into Developer navigation and content.
@@ -322,7 +325,7 @@ The related `angbandos-wiki-design-standard.md` remains authoritative for the vi
 - Fantasy manuscript / illustrated codex atmosphere.
 - Leonardo da Vinci-inspired pencil line illustrations with graphite, ink, and restrained sepia tones.
 - The separate AngbandOS Game Site remains strictly grayscale.
-- Shared AngbandOS identity across Game Guide, Game Designer, and Developer.
+- Shared AngbandOS identity across all six Wiki sections.
 - Persistent contextual left navigation.
 - Spacious, readable article layouts.
 - Responsive and accessible presentation.
