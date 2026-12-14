@@ -1,7 +1,7 @@
 # AngbandOS Game Play — Existing WordPress Content Inventory
 
 **Status:** Initial source intake completed; implementation validation not started  
-**Source site:** [AngbandOS Wiki — Game Guide](https://angbandos.skarstech.com/wiki/)  
+**Source site:** [AngbandOS Wiki — Game Reference](https://angbandos.skarstech.com/wiki/)  
 **WordPress site:** `259717578` (`https://angbandos.skarstech.com/wiki`)  
 **WordPress category:** Game Guide (category ID `1`)  
 **Inventory date:** 2026-12-13  
@@ -9,9 +9,9 @@
 
 ## 1. Purpose and interpretation
 
-This document records the existing published Game Guide posts as a historical source inventory. It is not an approved list of articles for the current framework-mechanics documentation phase.
+This document records the existing published Game Reference posts as a historical source inventory. It is not an approved list of articles for the current Game Reference documentation phase.
 
-The WordPress site contains **146 published posts** in total. Of those, **135 published posts** are assigned to the Game Guide category (category ID `1`). All 135 were retrieved for this intake and screened for their subject matter. The remaining 11 published posts belong to other documentation areas and are outside this Game Play intake: three AngbandOS Developer posts (category ID `70`) and eight Game Designer posts (category ID `69`).
+The WordPress site contains **146 published posts** in total. Of those, **135 published posts** are assigned to the Game Reference category (category ID `1`). All 135 were retrieved for this intake and screened for their subject matter. The remaining 11 published posts belong to other documentation areas and are outside this Game Play intake: three AngbandOS Developer posts (category ID `70`) and eight Game Designer posts (category ID `69`).
 
 This is an inventory of legacy source material, not an endorsement of its accuracy or a declaration that each post should become a new article.
 
@@ -21,11 +21,11 @@ The source posts are useful in three ways:
 
 1. They identify gameplay subjects that the previous documentation considered important.
 2. They contain terminology, explanations, tables, examples, and player advice that may be worth preserving after verification.
-3. They provide a coverage checklist against which the eventual Game Play catalog can be compared.
+3. They provide a coverage checklist against which the eventual Game Reference catalog can be compared.
 
 ## 2. Initial findings
 
-The existing Game Guide already touches a broad range of subjects:
+The existing Game Reference already touches a broad range of subjects:
 
 - Character creation, races, classes, attributes, skills, character progression, and character identity.
 - Spellcasting, prayers, spellbooks, magical devices, and special powers.
@@ -36,7 +36,7 @@ The existing Game Guide already touches a broad range of subjects:
 - Commands, keysets, selection prompts, resting, saving, messages, and user options.
 - Winning, death, survival strategy, tactical advice, and frequently asked questions.
 
-This confirms that the previous Game Guide is a useful discovery source, but it is not a complete inventory of AngbandOS gameplay systems. Its organization is uneven: some posts are broad chapters, some are narrow mechanics, some are raw reference tables, some are advice fragments, and some are legacy interface documentation.
+This confirms that the previous Game Reference is a useful discovery source, but it is not a complete inventory of AngbandOS gameplay systems. Its organization is uneven: some posts are broad chapters, some are narrow mechanics, some are raw reference tables, some are advice fragments, and some are legacy interface documentation.
 
 ### 2.1 Notable duplication and content-quality issues
 
@@ -49,7 +49,7 @@ The following items should be treated carefully during reconciliation:
 - The two **Monsters** posts are not equivalent: post 181 is a dynamically rendered product-catalog listing, while post 509 is a monster-symbol legend.
 - **Items**, **Objects**, **Objects Found In The Dungeon**, and the individual ego-item posts overlap but serve different reference purposes.
 - Several command articles are fragmented into many small pages. The new catalog should decide whether these belong in one command reference, task-oriented articles, or a combination.
-- **Debug Command Descriptions** (post 353) documents debug/developer facilities and may not belong in player-facing Game Guide content.
+- **Debug Command Descriptions** (post 353) documents debug/developer facilities and may not belong in player-facing Game Reference content.
 - Several FAQ entries concern contributing, compiling, source code, or project plans rather than gameplay.
 
 ### 2.2 Legacy assumptions requiring explicit verification
@@ -68,9 +68,9 @@ Examples of claims or terminology in the old material that must not be carried f
 
 These are examples of validation targets, not claims that the current game differs in every case.
 
-## 3. Existing Game Guide posts
+## 3. Existing Game Reference posts
 
-The following list accounts for all 135 published posts assigned to the Game Guide category at the time of intake. WordPress post IDs are included to make each source record unambiguous. Links point to the original published posts.
+The following list accounts for all 135 published posts assigned to the Game Reference category at the time of intake. WordPress post IDs are included to make each source record unambiguous. Links point to the original published posts.
 
 ### 3.1 Character creation, attributes, races, classes, and progression
 
@@ -235,7 +235,7 @@ The following list accounts for all 135 published posts assigned to the Game Gui
 
 ### 3.8 Frequently asked questions, support, and developer-facing legacy posts
 
-These posts are included in the 135-post Game Guide category inventory because they are currently published there. Their eventual placement in the new documentation architecture is not assumed.
+These posts are included in the 135-post Game Reference category inventory because they are currently published there. Their eventual placement in the new documentation architecture is not assumed.
 
 | WordPress ID | Existing post | Initial disposition |
 |---:|---|---|
@@ -481,7 +481,7 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 
 ### Angband Catalog topics — deferred game-specific content
 
-These topics belong to the future **Angband Catalog** documentation area, not the current framework-mechanics catalog. They are included here so the legacy source material has an explicit future destination.
+These topics belong to the future **Angband Catalog** documentation area, not the current Game Reference catalog. They are included here so the legacy source material has an explicit future destination.
 
 | Topic | Description / summary | Legacy posts that may help identify questions |
 |---|---|---|
@@ -524,7 +524,7 @@ Generic mechanics that support these content types remain eligible. For example,
 
 ### Disposition rule
 
-The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the framework-mechanics catalog. For the current phase, mine it only for generic mechanics questions; mark game-specific subjects as **Deferred — Angband Catalog** or **Out of scope — Cthangband-specific**. The Angband Catalog phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
+The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the Game Reference catalog. For the current phase, mine it only for generic mechanics questions; mark game-specific subjects as **Deferred — Angband Catalog** or **Out of scope — Cthangband-specific**. The Angband Catalog phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
 
 ## 5. Intake limitations and next steps
 
@@ -534,7 +534,7 @@ Next steps:
 
 1. Inventory reusable mechanics from the current `AngbandOS.Core` source and identify mechanics missing from the legacy guide.
 2. Reconcile the candidate mechanics above against the actual framework implementation; remove content-specific assumptions.
-3. Add stable topic IDs to the framework-mechanics catalog only after the hierarchy has been reviewed.
+3. Add stable topic IDs to the Game Reference catalog only after the hierarchy has been reviewed.
 4. Record source files and implementation paths for each confirmed mechanic.
 5. Keep Angband Catalog topics deferred until the framework refactor is complete; then plan a separate vanilla Angband content inventory.
 
