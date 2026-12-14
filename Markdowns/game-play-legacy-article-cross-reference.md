@@ -37,7 +37,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 451 | Character Characteristics | Character Creation, Character Classes, Races, Attributes, and Character Progression; use only as a broad discovery source. |
 | 455 | Classes | Game Guide — Character Classes; individual class entries belong in Angband Catalog — Character Classes. |
 | 457 | Stats | Attributes. |
-| 459 | Skills | Attributes and Character Progression for now; Skills remains a candidate pending validation of a distinct reusable skill system in AngbandOS. |
+| 459 | Skills | The eight separate Skill articles: Digging Skill, Disarming Skill, Fighting Skill, Magical Devices Skill, Saving Throws Skill, Searching Skill, Shooting Skill, and Stealth Skill. Split source material by the capability it describes; do not create one catch-all Skills article. |
 | 461 | Stat Bonus Tables | Attributes; omit old numerical tables. |
 | 463 | Ability Tables | Attributes / Character Progression; omit specific content tables. |
 | 465 | Stat rollers | Character Creation; verify whether the current character creation flow has an equivalent mechanic. |
@@ -443,7 +443,7 @@ A destination can identify multiple articles when a legacy post spans several su
 | 813 | Item Collecting | Game Guide | Items; general collection advice may also be used in Getting Started category. |
 | 815 | Take a Break | Game Guide | Getting Started category; this is advice, not a game mechanic. |
 | 817 | Don’t forget your Ranged Attacks! | Game Guide | Distance Attacks; strategic advice may also be reused in Getting Started category. |
-| 826 | How do I report a bug? | Game Guide | Out of scope for the five-part Table of Contents — Support / bug-reporting information. |
+| 826 | How do I report a bug? | Game Guide | Out of scope for the six-area Table of Contents — Support / bug-reporting information. |
 | 828 | Dark monsters are hard to see | Game Guide | Visibility and Light and Darkness; verify current rendering/UI behavior. |
 | 830 | Is there a way to disable that thing that pops up when you hit the enter key? | Game Guide | Game Guide — Input or Help only if the described prompt remains a current player-facing setting; otherwise obsolete support content. |
 | 832 | What are the current plans for the game? | Game Guide | Out of scope for the five-part Table of Contents — project news/about information. |
