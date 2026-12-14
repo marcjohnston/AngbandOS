@@ -7,13 +7,13 @@
 
 ## 1. Conclusion
 
-**No — not every published Wiki article belongs in Game Reference or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 legacy Game Guide posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9 and the unified register in section 7. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** section. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
+**No — not every published Wiki article belongs in Game Reference or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 legacy Game Reference posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9 and the unified register in section 7. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** section. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
 
 The best approach is to distinguish three outcomes:
 
 - **Mechanics fit:** The legacy article contributes questions or explanations to an existing candidate topic.
 - **New topic recommended:** The subject is useful to players but does not fit cleanly into an existing candidate.
-- **Not a current Game Play article:** It is game-specific content, lore, obsolete interface detail, support, or developer material. Preserve it in the source inventory, but do not force it into the framework-mechanics catalog.
+- **Not a current Game Play article:** It is game-specific content, lore, obsolete interface detail, support, or developer material. Preserve it in the source inventory, but do not force it into the Game Reference catalog.
 
 The mapping below is based on legacy titles and the existing inventory's screening. It is a content-architecture assessment, **not validation that the legacy claims still describe AngbandOS**.
 
