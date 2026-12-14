@@ -182,3 +182,8 @@ The approved visual direction is the concept showing:
 - A Developer page using the same structure, with mechanical and engineering pencil illustrations.
 
 Treat the linked mockup as the visual reference for the Wiki's warm parchment and sepia treatment, overall composition, and atmosphere. The written rules in this document govern implementation details and resolve ambiguity. The Game Site is a separate surface and must remain strictly grayscale.
+
+
+## 12. Wiki media asset namespace
+
+All Wiki design image filenames must begin with the approved, case-sensitive prefix `Wiki-`. This prefix establishes a logical namespace in the WordPress Media Library, separating Wiki design assets from other media. Use PNG exclusively for these assets. The recommended filename pattern is `Wiki-{Category}-{Description}.png`, for example `Wiki-Masthead-Title-Approved.png`, `Wiki-Frame-Master.png`, and `Wiki-Parchment-Texture.png`.
