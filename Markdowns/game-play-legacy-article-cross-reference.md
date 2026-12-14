@@ -31,13 +31,13 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 73 | Intelligence | Attributes; specific stat details deferred until verified. |
 | 75 | Strength | Attributes; specific stat details deferred until verified. |
 | 77 | Wisdom | Attributes; specific stat details deferred until verified. |
-| 355 | Races Bonus Tables | Races; discard legacy tables and defer specific race data. |
-| 357 | Classes | Races / Character Classes; inventory flags that its body appears to duplicate race bonus tables despite its title. |
+| 355 | Races Bonus Tables | Game Guide — Races for the generic mechanic; individual race entries belong in Angband Catalog — Races. Discard legacy tables. |
+| 357 | Classes | Game Guide — Races / Character Classes as applicable; individual entries belong in Angband Catalog — Races / Character Classes. Inventory flags that its body appears to duplicate race bonus tables despite its title. |
 | 359 | Attacks | Combat, Melee, and Distance Attacks; split by attack type rather than retain a broad legacy page. |
 | 451 | Character Characteristics | Character Creation, Character Classes, Races, Attributes, and Character Progression; use only as a broad discovery source. |
-| 455 | Classes | Character Classes; specific class content deferred. |
+| 455 | Classes | Game Guide — Character Classes; individual class entries belong in Angband Catalog — Character Classes. |
 | 457 | Stats | Attributes. |
-| 459 | Skills | Character Progression, or a future Skills topic if current implementation exposes a distinct player-facing skill system. |
+| 459 | Skills | Attributes and Character Progression for now; Skills remains a candidate pending validation of a distinct reusable skill system in AngbandOS. |
 | 461 | Stat Bonus Tables | Attributes; omit old numerical tables. |
 | 463 | Ability Tables | Attributes / Character Progression; omit specific content tables. |
 | 465 | Stat rollers | Character Creation; verify whether the current character creation flow has an equivalent mechanic. |
@@ -59,9 +59,9 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | ID | Legacy article | Best destination / disposition |
 |---:|---|---|
 | 335 | Attacking monsters | Combat and Melee; separate general resolution from close-range attack behavior. |
-| 361 | Spells | Casting; individual spells and spell lists are deferred game-specific content. |
+| 361 | Spells | Casting for the generic casting mechanic; individual spells belong in Angband Catalog — Spells. |
 | 363 | Prayers | Casting or Abilities, depending on the current implementation; individual prayers are deferred. |
-| 552 | Monster Memories | **New topic recommended: Monster Knowledge.** Covers what the player learns and remembers about creatures; do not mix this with perception of currently visible creatures. |
+| 552 | Monster Memories | **Game Guide — Monster Knowledge.** Covers what the player learns and remembers about creatures; do not mix this with perception of currently visible creatures. |
 | 554 | Your Weapon | Items and Melee; listed once here although it appeared in two source-inventory subsections. |
 | 557 | Your Armor Class | Armor. |
 | 559 | Monster status effects | Timed Effects; verify which effects are temporary and how they apply to actors. |
@@ -142,7 +142,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 638 | Saving and Exiting Commands | Save and Restore; exit/control details belong in Input or Help. |
 | 640 | Help Commands | Help. |
 | 642 | Extra Commands | Distribute each command by its actual behavior among Input, Items, Help, and other applicable articles; do not preserve a miscellaneous article without reviewing its contents. |
-| 645 | User Pref File Commands | **New topic recommended: Interface Customization** only if the current game supports player-configurable controls/preferences; otherwise obsolete/out of scope. |
+| 645 | User Pref File Commands | **User Interface — User Preferences**, with specific settings routed to Keymaps, Macros, Colors, Visuals, and Subwindows as applicable; verify current support. |
 | 647 | Special Keys | Same destination as post 600; duplicate/near-duplicate legacy article. |
 | 649 | Command Counts | Same destination as post 602; duplicate/near-duplicate legacy article. |
 
@@ -324,7 +324,7 @@ A destination can identify multiple articles when a legacy post spans several su
 | 75 | Strength | Game Guide | Attributes; specific stat details deferred until verified. |
 | 77 | Wisdom | Game Guide | Attributes; specific stat details deferred until verified. |
 | 106 | Great Ones | Game Guide | **Game Guide — Gods** for the general god system; individual god descriptions and listings belong in **Angband Catalog — Gods**. |
-| 181 | Monsters | Game Guide | Deferred — Angband Catalog. Intended future article: Creatures/Monsters; not yet an approved article in the current 22-topic Angband Catalog. |
+| 181 | Monsters | Game Guide | Deferred — Angband Catalog. Angband Catalog — Monster Lore; individual monster entries and lore are deferred until the catalog phase. |
 | 183 | Potions | Game Guide | Angband Catalog — Potions. |
 | 329 | A quick demonstration | Game Guide | Getting Started — Quick Start; retain only if a current, accurate introductory demonstration is useful. |
 | 331 | Creating a Character | Game Guide | Character Creation. |
