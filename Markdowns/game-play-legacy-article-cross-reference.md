@@ -446,8 +446,8 @@ A destination can identify multiple articles when a legacy post spans several su
 | 826 | How do I report a bug? | Game Guide | Out of scope for the six-area Table of Contents — Support / bug-reporting information. |
 | 828 | Dark monsters are hard to see | Game Guide | Visibility and Light and Darkness; verify current rendering/UI behavior. |
 | 830 | Is there a way to disable that thing that pops up when you hit the enter key? | Game Guide | Game Guide — Input or Help only if the described prompt remains a current player-facing setting; otherwise obsolete support content. |
-| 832 | What are the current plans for the game? | Game Guide | Out of scope for the five-part Table of Contents — project news/about information. |
-| 834 | How do I suggest an idea/feature? | Game Guide | Out of scope for the five-part Table of Contents — community feedback information. |
+| 832 | What are the current plans for the game? | Game Guide | Out of scope for the six-area Table of Contents — project news/about information. |
+| 834 | How do I suggest an idea/feature? | Game Guide | Out of scope for the six-area Table of Contents — community feedback information. |
 | 836 | How do I get a copy of the source code? | Game Guide | AngbandOS Developer — source code and repository access guidance. |
 | 838 | How do I compile the game? | Game Guide | AngbandOS Developer — build and compile guidance. |
 | 840 | How do I contribute to the game? | Game Guide | AngbandOS Developer — contribution guidance. |
