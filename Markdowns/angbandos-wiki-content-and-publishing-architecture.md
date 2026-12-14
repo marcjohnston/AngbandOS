@@ -35,7 +35,7 @@ The site should present these destinations as prominent, first-class navigation 
 
 Audience: players.
 
-Purpose: provide the four player-facing Wiki sections—Getting Started, User Interface, Game Reference, and Angband Catalog. These are separate top-level Wiki sections under the Player Documentation destination.
+Purpose: provide the four player-facing Wiki sections—Getting Started, User Interface, Game Reference, and Angband Catalog. These are separate top-level Wiki sections. **Player Documentation** is an umbrella label for the homepage entry point and audience grouping, not a parent section in the Table of Contents.
 
 Expected subject areas include:
 
