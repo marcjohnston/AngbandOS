@@ -20,7 +20,7 @@ The immediate goal is a player-oriented explanation of the mechanics of everythi
 
 ## 2. Relationship to the five top-level Wiki documentation areas
 
-The AngbandOS Wiki has distinct documentation areas and player-facing content categories. They serve different purposes and should complement one another without duplicating their primary content.
+The AngbandOS Wiki has six distinct documentation areas and player-facing content categories. They serve different purposes and should complement one another without duplicating their primary content.
 
 ### 2.1 Getting Started
 
@@ -30,7 +30,13 @@ The AngbandOS Wiki has distinct documentation areas and player-facing content ca
 
 The Getting Started category is the first player-facing category in the Table of Contents. It contains five articles: **Quick Start**, **Preparing for Your Adventure**, **Exploration and Progression**, **Survival and Strategy**, and **Winning the Game**.
 
-### 2.2 Game Guide — Game Play documentation
+### 2.2 User Interface
+
+**Audience:** Players.
+
+**Purpose:** Provide focused reference articles for understanding and customizing the game's interface and input experience. The section includes **Colors**, **Customization**, **Keymaps**, **Macros**, **Subwindows**, **User Preferences**, and **Visuals**. Each is a separate article; document only facilities actually supported by AngbandOS. The Macro article must distinguish any genuine macro facility from keymaps rather than duplicating the same feature under two names.
+
+### 3. Game Guide — Game Play documentation
 
 **Audience:** Players.
 
@@ -38,7 +44,7 @@ The Getting Started category is the first player-facing category in the Table of
 
 The Game Play initiative described here supplies the subject inventory and editorial foundation for the player-facing **Game Guide** area of the Wiki.
 
-### 2.3 Angband Catalog
+### 4. Angband Catalog
 
 **Audience:** Players seeking reference information about the specific game, including its content, setting, and objectives.
 
@@ -46,7 +52,7 @@ The Game Play initiative described here supplies the subject inventory and edito
 
 The Angband Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Guide will explain the general god system. The separate Getting Started category will guide players through the game and explain the player's objectives and route to victory. The Angband Catalog will provide the specific content listings, including gods; amulets; ammunition; armor; bows and launchers; books; chests; digging tools; food and mushrooms; flasks and fuel; gold and treasure; light sources; miscellaneous objects; potions; rings; rods; scrolls; staffs; wands; weapons; fixed artifacts; monsters; spells; races; classes; and lore.
 
-### 2.4 Game Designer
+### 5. Game Designer
 
 **Audience:** People designing, configuring, extending, and balancing game content.
 
@@ -54,7 +60,7 @@ The Angband Catalog is deferred until the AngbandOS framework refactor is comple
 
 Game Designer is a separate documentation effort. Its inventory is driven by GameConfiguration classes and properties. The Game Play catalog may link to relevant Game Designer material, but must not become a duplicate catalog of configuration objects.
 
-### 2.5 AngbandOS Developer
+### 6. AngbandOS Developer
 
 **Audience:** People developing and maintaining AngbandOS.
 
@@ -244,7 +250,7 @@ The catalog and authored Markdown are version-controlled source materials. WordP
 
 Update the catalog as topics are discovered, clarified, researched, drafted, reviewed, published, or identified as needing revision. Changes should be reviewable alongside the code and documentation changes they describe.
 
-The published Wiki areas include **Game Guide**, **Game Designer**, **AngbandOS Developer**, and the future **Angband Catalog**. Within player documentation, **Game Guide** is the reference for framework mechanics, while **Getting Started** is a separate five-article player-guidance category. A separate Game Guide article explains the general god system. **Angband Catalog** is the separate destination for deferred vanilla Angband content listings, including gods and the full range of item classes.
+The published Wiki areas include **Getting Started**, **User Interface**, **Game Guide**, **Game Designer**, **AngbandOS Developer**, and the future **Angband Catalog**. **User Interface** is a separate seven-article reference area. Within player documentation, **Game Guide** is the reference for framework mechanics, while **Getting Started** is a separate five-article player-guidance category. A separate Game Guide article explains the general god system. **Angband Catalog** is the separate destination for deferred vanilla Angband content listings, including gods and the full range of item classes.
 
 ## 13. Open questions and discovery notes
 
