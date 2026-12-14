@@ -2,12 +2,12 @@
 
 **Branch:** `dev`  
 **Source inventory:** [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md)  
-**Scope:** All 146 published Wiki posts across Game Reference, Game Designer, and AngbandOS Developer. Each published post ID and title is checked against the live WordPress inventory; duplicate topical placement is consolidated to one row in the complete register.  
+**Scope:** All 146 published Wiki posts across the legacy Game Guide category, Game Designer, and AngbandOS Developer. Each published post ID and title is checked against the live WordPress inventory; duplicate topical placement is consolidated to one row in the complete register.  
 **Purpose:** Determine whether each legacy Game Reference article has a sensible destination in the current framework-mechanics candidate list, and identify gaps.
 
 ## 1. Conclusion
 
-**No — not every published Wiki article belongs in Game Reference or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 Game Reference posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9 and the unified register in section 7. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** category. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
+**No — not every published Wiki article belongs in Game Reference or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 legacy Game Guide posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9 and the unified register in section 7. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** category. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
 
 The best approach is to distinguish three outcomes:
 
@@ -202,7 +202,7 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 
 ### 2.9 Other published Wiki articles — separate documentation areas
 
-The WordPress site contains 11 additional published articles outside the 135-post Game Reference category. These are already assigned to the correct documentation areas and should remain there rather than being forced into Game Reference or Angband Catalog.
+The WordPress site contains 11 additional published articles outside the 135-post legacy Game Guide category. These are already assigned to the correct documentation areas and should remain there rather than being forced into Game Reference or Angband Catalog.
 
 | ID | Existing article | Destination | Reason |
 |---:|---|---|---|
