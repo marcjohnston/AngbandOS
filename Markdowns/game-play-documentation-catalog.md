@@ -38,6 +38,14 @@ The Getting Started category is the first player-facing category in the Table of
 
 The Game Play initiative described here supplies the subject inventory and editorial foundation for the player-facing **Game Guide** area of the Wiki.
 
+### 2.3 Angband Catalog
+
+**Audience:** Players seeking reference information about the specific game, including its content, setting, and objectives.
+
+**Purpose:** Document the game-specific content configured for the game. The Angband Catalog is distinct from the framework-mechanics Game Guide: it describes what exists in the game rather than how reusable framework systems work.
+
+The Angband Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Guide will explain the general god system. The separate Getting Started category will guide players through the game and explain the player's objectives and route to victory. The Angband Catalog will provide the specific content listings, including gods; amulets; ammunition; armor; bows and launchers; books; chests; digging tools; food and mushrooms; flasks and fuel; gold and treasure; light sources; miscellaneous objects; potions; rings; rods; scrolls; staffs; wands; weapons; fixed artifacts; monsters; spells; races; classes; and lore.
+
 ### 2.4 Game Designer
 
 **Audience:** People designing, configuring, extending, and balancing game content.
@@ -53,14 +61,6 @@ Game Designer is a separate documentation effort. Its inventory is driven by Gam
 **Purpose:** Explain source code, architecture, implementation decisions, development workflows, and technical details. This area includes manually authored Markdown articles and GhostDoc-generated API documentation.
 
 AngbandOS Developer is a separate effort. The Game Play catalog may reference implementation sources during research, but should not become a code or API reference.
-
-### 2.3 Angband Catalog
-
-**Audience:** Players seeking reference information about the specific game, including its content, setting, and objectives.
-
-**Purpose:** Document the game-specific content configured for the game. The Angband Catalog is distinct from the framework-mechanics Game Guide: it describes what exists in the game rather than how reusable framework systems work.
-
-The Angband Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Guide will explain the general god system. The separate Getting Started category will guide players through the game and explain the player's objectives and route to victory. The Angband Catalog will provide the specific content listings, including gods; amulets; ammunition; armor; bows and launchers; books; chests; digging tools; food and mushrooms; flasks and fuel; gold and treasure; light sources; miscellaneous objects; potions; rings; rods; scrolls; staffs; wands; weapons; fixed artifacts; monsters; spells; races; classes; and lore.
 
 ## 3. Goals
 
