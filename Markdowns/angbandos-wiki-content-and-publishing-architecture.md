@@ -260,6 +260,49 @@ All six Wiki sections must be part of one coherent WordPress-managed publication
 
 The implementation may change the existing theme, menus, page templates, plugins, and site organization as needed. The Downloads permalink and Play Now destination are explicit functional constraints and must be preserved.
 
+## 6.1 Getting Started article template
+
+**Approved for Getting Started.** Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Almendra headings and readable homepage body type. Omit bylines, publication dates and comments.
+
+### Article sequence
+
+1. Show the breadcrumb trail and article title. Open with a short introduction explaining what the reader will be able to do.
+2. Optionally set the scene with a featured pencil illustration.
+3. Let the author choose headings, length and sequence. Interleave prose, examples, screenshots and illustrations as often as useful. A first adventure might move from creating a character to exploring town and entering the dungeon.
+4. Close with **What's Next**. Explain how the reader can use what they learned and link to the next lesson. In the last lesson, point to a useful follow-up elsewhere in the Wiki.
+5. Generate **Previous** and **Next** links from the approved reading order. Omit unavailable directions at either end.
+
+Write directly to the reader in a friendly, encouraging voice. Assume no prior Angband experience. Introduce terminology when the player first needs it and teach through practical examples.
+
+### Illustrations and screenshots
+
+Plan for image-rich articles throughout the section. Authors can repeat both kinds of media anywhere in the body, with or without a featured image.
+
+- Use borderless sepia pencil illustrations to introduce a scene or mark a transition.
+- Place actual gameplay screenshots beside the instructions they illustrate. Preserve interface colors and legibility. Use a thin ornamental PNG frame and a caption that tells the reader what to look for.
+- Fit images to the reading column without distortion. Allow readers to open detailed screenshots at full size. Provide meaningful alternative text for informative images and empty alt text for purely decorative artwork.
+
+### Reusable Gutenberg blocks
+
+Use the shared Wiki palette and PNG artwork. Make these blocks available across Wiki sections. Authors can omit or repeat them as needed.
+
+| Block | Treatment |
+| --- | --- |
+| Adventurer's Tip | Pencil-drawn lantern beside practical advice |
+| Warning | Pencil-drawn skull beside a common mistake or danger |
+| Note | Quill and parchment for supporting context |
+| Example | Open book for a worked example |
+| Keyboard Command | Individually framed keycaps |
+| Screenshot | Framed gameplay image with caption |
+| Illustration | Borderless sepia pencil drawing |
+| What's Next | Short transition and a link with a decorative arrow |
+
+### Right pane
+
+- **On This Page** links to headings generated from the article body.
+- **Getting Started** lists all five lessons in reading order and highlights the current Page.
+- **Related Articles** optionally links to relevant articles in other Wiki sections. Hide the panel when empty.
+
 ## 7. Implementation and migration requirements
 
 Before redesigning or migrating content:
