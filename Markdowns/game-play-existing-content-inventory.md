@@ -277,7 +277,7 @@ The WordPress site has 146 published posts in total. The 135 Game Guide-category
 | 945 | Attacks | Game Designer | Keep in Game Designer; document attack configuration and design properties. |
 | 947 | Attribute Filters | Game Designer | Keep in Game Designer; configuration/filter reference. |
 | 950 | Attributes | Game Designer | Keep in Game Designer; configuration reference, distinct from the player-facing Game Guide — Attributes article. |
-| 952 | Character Class Abilities | Game Designer | Keep in Game Designer; configuration reference, not the Game Catalog listing of classes or abilities. |
+| 952 | Character Class Abilities | Game Designer | Keep in Game Designer; configuration reference, not the Angband Catalog listing of classes or abilities. |
 | 937 | Dungeons | Game Designer | Keep in Game Designer; document dungeon configuration and design. |
 | 888 | Artwork | Developer | Keep in Developer; technical/art pipeline documentation. |
 | 931 | Developer Design Notes and Insights | Developer | Keep in Developer; development notes and architecture/design discussion. |
