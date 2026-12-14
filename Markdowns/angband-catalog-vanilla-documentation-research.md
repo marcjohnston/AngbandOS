@@ -83,7 +83,7 @@ The official manual and its content reference exposed game-specific subject fami
 
 ## 5. Research conclusions and next steps
 
-1. The official vanilla manual provides useful coverage for the 51 alphabetized Game Guide topics. The major gaps identified in this review have been addressed through the new User Interface section, the approved Game Guide articles for Monster Behavior and Dungeon Generation and Layout, and eight separate Skill articles. The skill articles' implementation details remain subject to source validation.
+1. The official vanilla manual provides useful coverage for the 59 alphabetized Game Guide topics. The major gaps identified in this review have been addressed through the new User Interface section, the approved Game Guide articles for Monster Behavior and Dungeon Generation and Layout, and eight separate Skill articles. The skill articles' implementation details remain subject to source validation.
 2. The vanilla manual's character-creation material reinforces the need to distinguish generic mechanics from specific race/class/skill data.
 3. The future Angband Catalog should consider explicit articles for Creatures and Monsters, Spells, Races, and Character Classes. These are distinct from the already-approved Game Guide mechanics articles.
 4. Do not add a separate Identification article. Keep identification within Items, consistent with the earlier Table of Contents decision.
@@ -131,7 +131,7 @@ These are content-reference articles, distinct from the Game Guide mechanics art
 
 ### Skills — eight dedicated Game Guide articles
 
-The vanilla Angband v4.2.6 manual identifies eight primary skills: disarming, magical devices, saving throws, stealth, searching, fighting, shooting, and digging. These are separate from the five core attributes. The manual describes the skills as character capabilities influenced by race, class, level, attributes, and equipment; their effects range from trap handling and device use to combat, detection, and survival. This is a subject-discovery reference only; AngbandOS terminology and mechanics must be established from its own implementation. citeturn616478search0turn616478search16
+The vanilla Angband v4.2.6 manual identifies eight primary skills: disarming, magical devices, saving throws, stealth, searching, fighting, shooting, and digging. These are separate from the five core attributes. The manual describes the skills as character capabilities influenced by race, class, level, attributes, and equipment; their effects range from trap handling and device use to combat, detection, and survival. This is a subject-discovery reference only; AngbandOS terminology and mechanics must be established from its own implementation. [Creating a Character — Skills](https://angband.readthedocs.io/en/stable/birth.html#skills) and the [Angband manual PDF](https://angband.readthedocs.io/_/downloads/en/stable/pdf/).
 
 The Table of Contents now provides a separate article for each capability, using the **Skill** suffix consistently:
 
