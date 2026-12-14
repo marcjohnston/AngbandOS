@@ -28,7 +28,7 @@ The AngbandOS Wiki has six top-level **Wiki sections**. Use *Wiki section* for t
 
 **Purpose:** Provide a guided, practical progression through starting the game, preparing for an adventure, exploring and progressing, surviving through good decisions, and ultimately winning. These articles focus on what players should do and how to apply the mechanics, while Game Reference remains the reference for how individual systems work.
 
-The Getting Started category is the first player-facing category in the Table of Contents. It contains five articles: **Quick Start**, **Preparing for Your Adventure**, **Exploration and Progression**, **Survival and Strategy**, and **Winning the Game**.
+The Getting Started section is the first player-facing category in the Table of Contents. It contains five articles: **Quick Start**, **Preparing for Your Adventure**, **Exploration and Progression**, **Survival and Strategy**, and **Winning the Game**.
 
 ### 2.2 User Interface
 
@@ -52,7 +52,7 @@ The Game Reference's current Table of Contents contains **59 alphabetized articl
 
 **Purpose:** Document the game-specific content configured for the game. The Angband Catalog is distinct from the framework-mechanics Game Reference: it describes what exists in the game rather than how reusable framework systems work.
 
-The Angband Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Reference will explain the general god system. The separate Getting Started category will guide players through the game and explain the player's objectives and route to victory. The Angband Catalog will provide the specific content listings, including gods; amulets; ammunition; armor; bows and launchers; books; chests; digging tools; food and mushrooms; flasks and fuel; gold and treasure; light sources; miscellaneous objects; potions; rings; rods; scrolls; staffs; wands; weapons; fixed artifacts; monsters; spells; races; classes; and lore.
+The Angband Catalog is deferred until the AngbandOS framework refactor is complete. Its content baseline will be **vanilla Angband only**. Cthangband-specific content is excluded. The Game Reference will explain the general god system. The separate Getting Started section will guide players through the game and explain the player's objectives and route to victory. The Angband Catalog will provide the specific content listings, including gods; amulets; ammunition; armor; bows and launchers; books; chests; digging tools; food and mushrooms; flasks and fuel; gold and treasure; light sources; miscellaneous objects; potions; rings; rods; scrolls; staffs; wands; weapons; fixed artifacts; monsters; spells; races; classes; and lore.
 
 ### 5. Game Designer
 
@@ -113,7 +113,7 @@ For example:
 - A mechanic article might explain how melee hit chance is determined.
 - A concept article might explain what a generic attribute or status means to a player, provided it is part of the reusable framework.
 
-Specific content entries are not an article type in the current framework catalog. They belong to the deferred **Angband Catalog**. The Game Reference can still explain general systems such as how gods fit into play. Practical player guidance and the route to victory belong in the separate Getting Started category; individual god entries and item-class listings remain Angband Catalog material.
+Specific content entries are not an article type in the current framework catalog. They belong to the deferred **Angband Catalog**. The Game Reference can still explain general systems such as how gods fit into play. Practical player guidance and the route to victory belong in the separate Getting Started section; individual god entries and item-class listings remain Angband Catalog material.
 
 Do not create one article for every C# class, method, or configuration property. Those structures belong to Developer and Game Designer unless there is a distinct player-facing concept that needs explanation.
 
