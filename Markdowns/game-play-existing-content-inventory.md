@@ -421,6 +421,12 @@ Documents the GameConfiguration model for people designing, configuring, extendi
 
 The current source inventory is taken from the `AngbandOS.Core.Interface.Configuration` project on the `dev` branch. It contains **93 concrete configuration classes**. The two abstract singleton base classes, `CompositeSingletonGameConfiguration` and `NonCompositeSingletonGameConfiguration`, are excluded because they are not standalone configuration articles. The supporting `IGetKeyGameConfiguration` interface is also excluded. Each listed class is a planned Game Designer reference entry; documentation must cover the class role and every applicable property.
 
+#### Game Designer article naming convention
+
+Article titles name the **family or type of configuration objects** documented by the article, rather than mechanically reproducing the singular C# class name. Use natural, readable English and plural nouns when the article covers a family of configuration objects. Preserve meaningful technical terms from the source type, but do not add a plural ending if it makes the title awkward or changes the term's meaning. The displayed title should communicate the subject clearly; the original C# class name remains unchanged in the inventory for traceability. Alphabetize entries by their displayed article titles.
+
+The five configuration families containing `WeightedRandom` are under naming review. Their final article titles will be chosen to describe the weighted-choice collection represented by each configuration, rather than mechanically pluralizing the class name.
+
 | Article title | Source class | Documentation scope |
 |---|---|---|
 | Ability Score Scripts | `AbilityScoreScriptGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
