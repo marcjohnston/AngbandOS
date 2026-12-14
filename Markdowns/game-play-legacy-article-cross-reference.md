@@ -267,9 +267,10 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 
 ## 5. Recommended documentation architecture
 
-To keep the Game Play section coherent, I recommend three kinds of content:
+To keep the Game Play section coherent, organize player documentation into distinct categories and keep support destinations separate:
 
-1. **Game Guide articles:** Framework mechanics plus the consolidated Getting Started category guide and the general Gods article.
+1. **Game Guide articles:** Framework mechanics and the general Gods article.
+2. **Getting Started category:** Five player-guidance articles: Quick Start, Preparing for Your Adventure, Exploration and Progression, Survival and Strategy, and Winning the Game.
 3. **Game Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
 4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support.
 
