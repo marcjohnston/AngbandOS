@@ -7,7 +7,7 @@
 
 ## 1. Conclusion
 
-**No — not every published Wiki article belongs in Game Reference or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 legacy Game Guide posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9 and the unified register in section 7. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** category. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
+**No — not every published Wiki article belongs in Game Reference or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 legacy Game Guide posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9 and the unified register in section 7. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** section. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
 
 The best approach is to distinguish three outcomes:
 
@@ -67,10 +67,10 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 559 | Monster status effects | Timed Effects; verify which effects are temporary and how they apply to actors. |
 | 561 | Non-melee attacks and resistances | Distance Attacks, Damage, and Resistance; split concepts into their respective articles. |
 | 563 | A note on speed | Speed. |
-| 735 | A Fighting Chance | Combat; strategic advice may be moved to Getting Started category. |
+| 735 | A Fighting Chance | Combat; strategic advice may be moved to Getting Started section. |
 | 737 | Missile Damage | Distance Attacks and Damage. |
 | 764 | Rangers have a bow | Distance Attacks as a mechanic example; ranger-specific assumptions and class advice are deferred. |
-| 817 | Don’t forget your Ranged Attacks! | Distance Attacks; strategic advice may also be reused in Getting Started category. |
+| 817 | Don’t forget your Ranged Attacks! | Distance Attacks; strategic advice may also be reused in Getting Started section. |
 
 ### 2.4 Items, equipment, inventory, identification, and treasure
 
@@ -92,7 +92,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 784 | On Depth and Item Value | Economy and Items; legacy depth/value claims require verification. |
 | 786 | The monster barely matters | Getting Started — Survival and Strategy; use as strategic guidance, not as a discrete mechanic. |
 | 788 | Regarding Artifacts | Items; artifact catalog and specific artifact rules are deferred game-specific content. |
-| 813 | Item Collecting | Items; general collection advice may also be used in Getting Started category. |
+| 813 | Item Collecting | Items; general collection advice may also be used in Getting Started section. |
 
 ### 2.5 Dungeon, exploration, environment, and progression
 
@@ -114,7 +114,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 531 | Upon Death and Dying | Death. |
 | 772 | The dungeon is dark | **New topic recommended: Light and Darkness.** Visibility and Line of Sight do not fully explain light sources, darkness, and their gameplay effects. |
 | 778 | Level 1 is still there | Exploration and Level Navigation; the legacy depth/level model must be verified. |
-| 811 | Start from the Beginning | Getting Started category. |
+| 811 | Start from the Beginning | Getting Started section. |
 
 ### 2.6 Commands, controls, and interface behavior
 
@@ -159,29 +159,29 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 | 434 | The Basics | Getting Started — Quick Start; distinguish from post 709. |
 | 436 | The Aim of the Game | **Getting Started — Winning the Game.** Use as a source for the article's explanation of the game's objectives and victory. |
 | 438 | Getting Started | Getting Started — Quick Start and Preparing for Your Adventure; consolidate with post 434 and other onboarding material. |
-| 440 | Some Basic Game Hints | Getting Started category. |
+| 440 | Some Basic Game Hints | Getting Started section. |
 | 709 | The basics | Getting Started — Survival and Strategy; distinct from post 434 and focused on strategic advice. |
-| 718 | Fighting Power | Combat and Getting Started category. |
-| 720 | Plan to be deep | Character Progression and Getting Started category; verify depth/progression assumptions. |
-| 722 | On Bad Luck | Getting Started category; retain only useful, current advice. |
-| 724 | Face-palm Tips | Getting Started category; curate rather than reproduce as a standalone legacy page. |
-| 726 | Surviving to Dungeon Level 31 / 36 | Getting Started category; specific depth/class assumptions are obsolete or deferred. |
-| 739 | Summary | Getting Started category; likely merge into the guide it summarizes. |
-| 745 | The first trip | Getting Started category. |
-| 747 | What to kill | Getting Started category; combat examples are game-specific. |
-| 749 | What to ignore | Getting Started category; creature/item examples are game-specific. |
-| 751 | What to avoid | Getting Started category; examples require current-game validation. |
-| 758 | Start simple | Getting Started / Getting Started category. |
-| 760 | Focus! | Getting Started category. |
-| 762 | Use that stuff | Items and Getting Started category. |
-| 766 | Stockpile! | Items and Getting Started category; avoid assuming current inventory limits. |
-| 768 | An item you don’t use is useless | Items and Getting Started category. |
-| 774 | You can RUN AWAY | Running and Getting Started category. |
-| 776 | Get away NOW! | Running and Getting Started category. |
-| 782 | Try a Different Strategy | Getting Started category. |
-| 807 | RUN AWAY! | Running and Getting Started category; overlaps with posts 774 and 776. |
-| 809 | Information Awareness | Perception, Map Knowledge, Monster Knowledge, and Getting Started category. |
-| 815 | Take a Break | Getting Started category; this is advice, not a game mechanic. |
+| 718 | Fighting Power | Combat and Getting Started section. |
+| 720 | Plan to be deep | Character Progression and Getting Started section; verify depth/progression assumptions. |
+| 722 | On Bad Luck | Getting Started section; retain only useful, current advice. |
+| 724 | Face-palm Tips | Getting Started section; curate rather than reproduce as a standalone legacy page. |
+| 726 | Surviving to Dungeon Level 31 / 36 | Getting Started section; specific depth/class assumptions are obsolete or deferred. |
+| 739 | Summary | Getting Started section; likely merge into the guide it summarizes. |
+| 745 | The first trip | Getting Started section. |
+| 747 | What to kill | Getting Started section; combat examples are game-specific. |
+| 749 | What to ignore | Getting Started section; creature/item examples are game-specific. |
+| 751 | What to avoid | Getting Started section; examples require current-game validation. |
+| 758 | Start simple | Getting Started / Getting Started section. |
+| 760 | Focus! | Getting Started section. |
+| 762 | Use that stuff | Items and Getting Started section. |
+| 766 | Stockpile! | Items and Getting Started section; avoid assuming current inventory limits. |
+| 768 | An item you don’t use is useless | Items and Getting Started section. |
+| 774 | You can RUN AWAY | Running and Getting Started section. |
+| 776 | Get away NOW! | Running and Getting Started section. |
+| 782 | Try a Different Strategy | Getting Started section. |
+| 807 | RUN AWAY! | Running and Getting Started section; overlaps with posts 774 and 776. |
+| 809 | Information Awareness | Perception, Map Knowledge, Monster Knowledge, and Getting Started section. |
+| 815 | Take a Break | Getting Started section; this is advice, not a game mechanic. |
 
 ### 2.8 FAQ, support, and developer-facing posts
 
@@ -238,7 +238,7 @@ These are the gaps revealed by the cross-reference. They should be considered ad
 
 ### Angband Catalog topics — deferred game-specific content
 
-These are approved subject areas for the future **Angband Catalog**. The Game Reference explains the general god system; the Getting Started category guides players through the game and its objectives; the Angband Catalog supplies detailed reference listings of game-specific content.
+These are approved subject areas for the future **Angband Catalog**. The Game Reference explains the general god system; the Getting Started section guides players through the game and its objectives; the Angband Catalog supplies detailed reference listings of game-specific content.
 
 | Topic | Scope | Legacy source |
 |---|---|---|
@@ -347,7 +347,7 @@ A destination can identify multiple articles when a legacy post spans several su
 | 434 | The Basics | Game Guide | Getting Started — Quick Start; distinguish from post 709. |
 | 436 | The Aim of the Game | Game Guide | **Getting Started — Winning the Game.** Use as a source for the article's explanation of the game's objectives and victory. |
 | 438 | Getting Started | Game Guide | Getting Started — Quick Start and Preparing for Your Adventure; consolidate with post 434 and other onboarding material. |
-| 440 | Some Basic Game Hints | Game Guide | Getting Started category. |
+| 440 | Some Basic Game Hints | Game Guide | Getting Started section. |
 | 451 | Character Characteristics | Game Guide | Character Creation, Character Classes, Races, Attributes, and Character Progression; use only as a broad discovery source. |
 | 455 | Classes | Game Guide | Character Classes; specific class content deferred. |
 | 457 | Stats | Game Guide | Attributes. |
@@ -412,40 +412,40 @@ A destination can identify multiple articles when a legacy post spans several su
 | 647 | Special Keys | Game Guide | Same destination as post 600; duplicate/near-duplicate legacy article. |
 | 649 | Command Counts | Game Guide | Same destination as post 602; duplicate/near-duplicate legacy article. |
 | 709 | The basics | Game Guide | Getting Started — Survival and Strategy; distinct from post 434 and focused on strategic advice. |
-| 718 | Fighting Power | Game Guide | Combat and Getting Started category. |
-| 720 | Plan to be deep | Game Guide | Character Progression and Getting Started category; verify depth/progression assumptions. |
-| 722 | On Bad Luck | Game Guide | Getting Started category; retain only useful, current advice. |
-| 724 | Face-palm Tips | Game Guide | Getting Started category; curate rather than reproduce as a standalone legacy page. |
-| 726 | Surviving to Dungeon Level 31 / 36 | Game Guide | Getting Started category; specific depth/class assumptions are obsolete or deferred. |
-| 735 | A Fighting Chance | Game Guide | Combat; strategic advice may be moved to Getting Started category. |
+| 718 | Fighting Power | Game Guide | Combat and Getting Started section. |
+| 720 | Plan to be deep | Game Guide | Character Progression and Getting Started section; verify depth/progression assumptions. |
+| 722 | On Bad Luck | Game Guide | Getting Started section; retain only useful, current advice. |
+| 724 | Face-palm Tips | Game Guide | Getting Started section; curate rather than reproduce as a standalone legacy page. |
+| 726 | Surviving to Dungeon Level 31 / 36 | Game Guide | Getting Started section; specific depth/class assumptions are obsolete or deferred. |
+| 735 | A Fighting Chance | Game Guide | Combat; strategic advice may be moved to Getting Started section. |
 | 737 | Missile Damage | Game Guide | Distance Attacks and Damage. |
-| 739 | Summary | Game Guide | Getting Started category; likely merge into the guide it summarizes. |
-| 745 | The first trip | Game Guide | Getting Started category. |
-| 747 | What to kill | Game Guide | Getting Started category; combat examples are game-specific. |
-| 749 | What to ignore | Game Guide | Getting Started category; creature/item examples are game-specific. |
-| 751 | What to avoid | Game Guide | Getting Started category; examples require current-game validation. |
-| 758 | Start simple | Game Guide | Getting Started / Getting Started category. |
-| 760 | Focus! | Game Guide | Getting Started category. |
-| 762 | Use that stuff | Game Guide | Items and Getting Started category. |
+| 739 | Summary | Game Guide | Getting Started section; likely merge into the guide it summarizes. |
+| 745 | The first trip | Game Guide | Getting Started section. |
+| 747 | What to kill | Game Guide | Getting Started section; combat examples are game-specific. |
+| 749 | What to ignore | Game Guide | Getting Started section; creature/item examples are game-specific. |
+| 751 | What to avoid | Game Guide | Getting Started section; examples require current-game validation. |
+| 758 | Start simple | Game Guide | Getting Started / Getting Started section. |
+| 760 | Focus! | Game Guide | Getting Started section. |
+| 762 | Use that stuff | Game Guide | Items and Getting Started section. |
 | 764 | Rangers have a bow | Game Guide | Distance Attacks as a mechanic example; ranger-specific assumptions and class advice are deferred. |
-| 766 | Stockpile! | Game Guide | Items and Getting Started category; avoid assuming current inventory limits. |
-| 768 | An item you don’t use is useless | Game Guide | Items and Getting Started category. |
+| 766 | Stockpile! | Game Guide | Items and Getting Started section; avoid assuming current inventory limits. |
+| 768 | An item you don’t use is useless | Game Guide | Items and Getting Started section. |
 | 770 | Identifying your items | Game Guide | Fold into Items only if identification remains a current item mechanic. **Do not create a separate Identification topic** (previously explicitly dropped). |
 | 772 | The dungeon is dark | Game Guide | **New topic recommended: Light and Darkness.** Visibility and Line of Sight do not fully explain light sources, darkness, and their gameplay effects. |
-| 774 | You can RUN AWAY | Game Guide | Running and Getting Started category. |
-| 776 | Get away NOW! | Game Guide | Running and Getting Started category. |
+| 774 | You can RUN AWAY | Game Guide | Running and Getting Started section. |
+| 776 | Get away NOW! | Game Guide | Running and Getting Started section. |
 | 778 | Level 1 is still there | Game Guide | Exploration and Level Navigation; the legacy depth/level model must be verified. |
 | 780 | Black Market Deals | Game Guide | Shops and Economy; specific shop/content details deferred. |
-| 782 | Try a Different Strategy | Game Guide | Getting Started category. |
+| 782 | Try a Different Strategy | Game Guide | Getting Started section. |
 | 784 | On Depth and Item Value | Game Guide | Economy and Items; legacy depth/value claims require verification. |
 | 786 | The monster barely matters | Game Guide | Getting Started — Survival and Strategy; use as strategic guidance, not as a discrete mechanic. |
 | 788 | Regarding Artifacts | Game Guide | Items; artifact catalog and specific artifact rules are deferred game-specific content. |
-| 807 | RUN AWAY! | Game Guide | Running and Getting Started category; overlaps with posts 774 and 776. |
-| 809 | Information Awareness | Game Guide | Perception, Map Knowledge, Monster Knowledge, and Getting Started category. |
+| 807 | RUN AWAY! | Game Guide | Running and Getting Started section; overlaps with posts 774 and 776. |
+| 809 | Information Awareness | Game Guide | Perception, Map Knowledge, Monster Knowledge, and Getting Started section. |
 | 811 | Start from the Beginning | Game Guide | Getting Started — Quick Start and Preparing for Your Adventure. |
-| 813 | Item Collecting | Game Guide | Items; general collection advice may also be used in Getting Started category. |
-| 815 | Take a Break | Game Guide | Getting Started category; this is advice, not a game mechanic. |
-| 817 | Don’t forget your Ranged Attacks! | Game Guide | Distance Attacks; strategic advice may also be reused in Getting Started category. |
+| 813 | Item Collecting | Game Guide | Items; general collection advice may also be used in Getting Started section. |
+| 815 | Take a Break | Game Guide | Getting Started section; this is advice, not a game mechanic. |
+| 817 | Don’t forget your Ranged Attacks! | Game Guide | Distance Attacks; strategic advice may also be reused in Getting Started section. |
 | 826 | How do I report a bug? | Game Guide | Out of scope for the six-area Table of Contents — Support / bug-reporting information. |
 | 828 | Dark monsters are hard to see | Game Guide | Visibility and Light and Darkness; verify current rendering/UI behavior. |
 | 830 | Is there a way to disable that thing that pops up when you hit the enter key? | Game Guide | Game Reference — Input or Help only if the described prompt remains a current player-facing setting; otherwise obsolete support content. |
