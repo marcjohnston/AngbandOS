@@ -70,7 +70,7 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 735 | A Fighting Chance | Combat; strategic advice may be moved to Getting Started category. |
 | 737 | Missile Damage | Distance Attacks and Damage. |
 | 764 | Rangers have a bow | Distance Attacks as a mechanic example; ranger-specific assumptions and class advice are deferred. |
-| 817 | Don’t forget your Ranged Attacks! | Distance Attacks; strategic advice may also be reused in Getting Started, Exploration, Strategy, and Winning the Game. |
+| 817 | Don’t forget your Ranged Attacks! | Distance Attacks; strategic advice may also be reused in Getting Started category. |
 
 ### 2.4 Items, equipment, inventory, identification, and treasure
 
@@ -90,9 +90,9 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 770 | Identifying your items | Fold into Items only if identification remains a current item mechanic. **Do not create a separate Identification topic** (previously explicitly dropped). |
 | 780 | Black Market Deals | Shops and Economy; specific shop/content details deferred. |
 | 784 | On Depth and Item Value | Economy and Items; legacy depth/value claims require verification. |
-| 786 | The monster barely matters | Getting Started, Exploration, Strategy, and Winning the Game; use as strategic guidance, not as a discrete mechanic. |
+| 786 | The monster barely matters | Getting Started — Survival and Strategy; use as strategic guidance, not as a discrete mechanic. |
 | 788 | Regarding Artifacts | Items; artifact catalog and specific artifact rules are deferred game-specific content. |
-| 813 | Item Collecting | Items; general collection advice may also be used in Getting Started, Exploration, Strategy, and Winning the Game. |
+| 813 | Item Collecting | Items; general collection advice may also be used in Getting Started category. |
 
 ### 2.5 Dungeon, exploration, environment, and progression
 
@@ -110,11 +110,11 @@ The mapping below is based on legacy titles and the existing inventory's screeni
 | 523 | Traps | Traps. |
 | 525 | Staircases, Secret Doors, Passages, and Rooms | Doors and the recommended Exploration and Level Navigation topic. |
 | 527 | Level and object feelings | Perception may explain how information is sensed; recommend treating level/object assessments as **Environmental and Item Awareness** only if they are distinct current mechanics. |
-| 529 | Winning The Game | **Game Guide — Getting Started, Exploration, Strategy, and Winning the Game.** Explain the player's objectives and route to victory in the consolidated guide; specific vanilla Angband content details may be cross-referenced from the Game Catalog where relevant. |
+| 529 | Winning The Game | **Getting Started — Winning the Game.** Explain the player's objectives and route to victory; specific vanilla Angband content details may be cross-referenced from the Game Catalog where relevant. |
 | 531 | Upon Death and Dying | Death. |
 | 772 | The dungeon is dark | **New topic recommended: Light and Darkness.** Visibility and Line of Sight do not fully explain light sources, darkness, and their gameplay effects. |
 | 778 | Level 1 is still there | Exploration and Level Navigation; the legacy depth/level model must be verified. |
-| 811 | Start from the Beginning | Getting Started, Exploration, Strategy, and Winning the Game. |
+| 811 | Start from the Beginning | Getting Started category. |
 
 ### 2.6 Commands, controls, and interface behavior
 
@@ -154,34 +154,34 @@ These articles are not mechanics descriptions. Most should be consolidated into 
 
 | ID | Legacy article | Best destination / disposition |
 |---:|---|---|
-| 329 | A quick demonstration | Getting Started, Exploration, Strategy, and Winning the Game; retain only if a current, accurate walkthrough is useful. |
-| 347 | A Players’ Guide to Angband | Getting Started, Exploration, Strategy, and Winning the Game; use as a source for the consolidated player guide. |
-| 434 | The Basics | Getting Started, Exploration, Strategy, and Winning the Game; distinguish from post 709. |
-| 436 | The Aim of the Game | **Game Guide — Getting Started, Exploration, Strategy, and Winning the Game.** Use as a source for the guide's explanation of the game's objectives and victory. |
-| 438 | Getting Started | Getting Started, Exploration, Strategy, and Winning the Game; consolidate with post 434 and other onboarding material. |
-| 440 | Some Basic Game Hints | Getting Started, Exploration, Strategy, and Winning the Game. |
-| 709 | The basics | Getting Started, Exploration, Strategy, and Winning the Game; distinct from post 434 and focused on strategic advice. |
-| 718 | Fighting Power | Combat and Getting Started, Exploration, Strategy, and Winning the Game. |
-| 720 | Plan to be deep | Character Progression and Getting Started, Exploration, Strategy, and Winning the Game; verify depth/progression assumptions. |
-| 722 | On Bad Luck | Getting Started, Exploration, Strategy, and Winning the Game; retain only useful, current advice. |
-| 724 | Face-palm Tips | Getting Started, Exploration, Strategy, and Winning the Game; curate rather than reproduce as a standalone legacy page. |
-| 726 | Surviving to Dungeon Level 31 / 36 | Getting Started, Exploration, Strategy, and Winning the Game; specific depth/class assumptions are obsolete or deferred. |
-| 739 | Summary | Getting Started, Exploration, Strategy, and Winning the Game; likely merge into the guide it summarizes. |
-| 745 | The first trip | Getting Started, Exploration, Strategy, and Winning the Game. |
-| 747 | What to kill | Getting Started, Exploration, Strategy, and Winning the Game; combat examples are game-specific. |
-| 749 | What to ignore | Getting Started, Exploration, Strategy, and Winning the Game; creature/item examples are game-specific. |
-| 751 | What to avoid | Getting Started, Exploration, Strategy, and Winning the Game; examples require current-game validation. |
-| 758 | Start simple | Getting Started / Getting Started, Exploration, Strategy, and Winning the Game. |
-| 760 | Focus! | Getting Started, Exploration, Strategy, and Winning the Game. |
-| 762 | Use that stuff | Items and Getting Started, Exploration, Strategy, and Winning the Game. |
-| 766 | Stockpile! | Items and Getting Started, Exploration, Strategy, and Winning the Game; avoid assuming current inventory limits. |
-| 768 | An item you don’t use is useless | Items and Getting Started, Exploration, Strategy, and Winning the Game. |
-| 774 | You can RUN AWAY | Running and Getting Started, Exploration, Strategy, and Winning the Game. |
-| 776 | Get away NOW! | Running and Getting Started, Exploration, Strategy, and Winning the Game. |
-| 782 | Try a Different Strategy | Getting Started, Exploration, Strategy, and Winning the Game. |
-| 807 | RUN AWAY! | Running and Getting Started, Exploration, Strategy, and Winning the Game; overlaps with posts 774 and 776. |
-| 809 | Information Awareness | Perception, Map Knowledge, Monster Knowledge, and Getting Started, Exploration, Strategy, and Winning the Game. |
-| 815 | Take a Break | Getting Started, Exploration, Strategy, and Winning the Game; this is advice, not a game mechanic. |
+| 329 | A quick demonstration | Getting Started — Quick Start; retain only if a current, accurate introductory demonstration is useful. |
+| 347 | A Players’ Guide to Angband | Getting Started — Survival and Strategy; use as a source for practical player guidance. |
+| 434 | The Basics | Getting Started — Quick Start; distinguish from post 709. |
+| 436 | The Aim of the Game | **Getting Started — Winning the Game.** Use as a source for the article's explanation of the game's objectives and victory. |
+| 438 | Getting Started | Getting Started — Quick Start and Preparing for Your Adventure; consolidate with post 434 and other onboarding material. |
+| 440 | Some Basic Game Hints | Getting Started category. |
+| 709 | The basics | Getting Started — Survival and Strategy; distinct from post 434 and focused on strategic advice. |
+| 718 | Fighting Power | Combat and Getting Started category. |
+| 720 | Plan to be deep | Character Progression and Getting Started category; verify depth/progression assumptions. |
+| 722 | On Bad Luck | Getting Started category; retain only useful, current advice. |
+| 724 | Face-palm Tips | Getting Started category; curate rather than reproduce as a standalone legacy page. |
+| 726 | Surviving to Dungeon Level 31 / 36 | Getting Started category; specific depth/class assumptions are obsolete or deferred. |
+| 739 | Summary | Getting Started category; likely merge into the guide it summarizes. |
+| 745 | The first trip | Getting Started category. |
+| 747 | What to kill | Getting Started category; combat examples are game-specific. |
+| 749 | What to ignore | Getting Started category; creature/item examples are game-specific. |
+| 751 | What to avoid | Getting Started category; examples require current-game validation. |
+| 758 | Start simple | Getting Started / Getting Started category. |
+| 760 | Focus! | Getting Started category. |
+| 762 | Use that stuff | Items and Getting Started category. |
+| 766 | Stockpile! | Items and Getting Started category; avoid assuming current inventory limits. |
+| 768 | An item you don’t use is useless | Items and Getting Started category. |
+| 774 | You can RUN AWAY | Running and Getting Started category. |
+| 776 | Get away NOW! | Running and Getting Started category. |
+| 782 | Try a Different Strategy | Getting Started category. |
+| 807 | RUN AWAY! | Running and Getting Started category; overlaps with posts 774 and 776. |
+| 809 | Information Awareness | Perception, Map Knowledge, Monster Knowledge, and Getting Started category. |
+| 815 | Take a Break | Getting Started category; this is advice, not a game mechanic. |
 
 ### 2.8 FAQ, support, and developer-facing posts
 
@@ -269,7 +269,7 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 
 To keep the Game Play section coherent, I recommend three kinds of content:
 
-1. **Game Guide articles:** Framework mechanics plus the consolidated Getting Started, Exploration, Strategy, and Winning the Game guide and the general Gods article.
+1. **Game Guide articles:** Framework mechanics plus the consolidated Getting Started category guide and the general Gods article.
 3. **Game Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
 4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support.
 
