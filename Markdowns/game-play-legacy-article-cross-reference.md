@@ -292,9 +292,10 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 To keep the Game Play section coherent, organize player documentation into distinct categories and keep support destinations separate:
 
 1. **Getting Started category:** Five player-guidance articles: Quick Start, Preparing for Your Adventure, Exploration and Progression, Survival and Strategy, and Winning the Game.
-2. **Game Guide articles:** Framework mechanics and the general Gods article.
-3. **Angband Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
-4. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support. Game Designer and AngbandOS Developer remain separate documentation areas.
+2. **User Interface articles:** Colors, Customization, Keymaps, Macros, Subwindows, User Preferences, and Visuals.
+3. **Game Guide articles:** Framework mechanics and the general Gods article, including eight separate Skill articles.
+4. **Angband Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including listings of specific gods, items, rods, staffs, weapons, fixed artifacts, armor, creatures, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
+5. **Reference and support destinations:** Help / FAQ, current controls and interface customization (if applicable), project/community support. Game Designer and AngbandOS Developer remain separate documentation areas.
 
 This avoids treating all 146 published posts as 146 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
 
@@ -309,9 +310,9 @@ This avoids treating all 146 published posts as 146 required articles. Many shou
 
 ## 7. Verified complete register — all 146 published Wiki posts
 
-The following register is the authoritative one-row-per-post cross-reference. Post IDs and titles were retrieved from the live WordPress published inventory on 2026-12-13. It includes all 135 Game Guide-category posts, all eight Game Designer posts, and all three AngbandOS Developer posts. The intended destination is aligned with the canonical five-part **Table of Contents** in [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md#3-table-of-contents).
+The following register is the authoritative one-row-per-post cross-reference. Post IDs and titles were retrieved from the live WordPress published inventory on 2026-12-13. It includes all 135 Game Guide-category posts, all eight Game Designer posts, and all three AngbandOS Developer posts. The intended destination is aligned with the canonical six-area **Table of Contents** in [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md#3-table-of-contents).
 
-A destination can identify multiple articles when a legacy post spans several subjects. "Deferred" means a future Angband Catalog subject not yet approved as a Table of Contents article; "Out of scope" means the post does not belong in the five-part Table of Contents. These are explicit dispositions, not missing cross-reference entries.
+A destination can identify multiple articles when a legacy post spans several subjects. "Deferred" means a future Angband Catalog subject not yet approved as a Table of Contents article; "Out of scope" means the post does not belong in the six-area Table of Contents. These are explicit dispositions, not missing cross-reference entries.
 
 | WordPress ID | Published article title | Existing category | Intended article or disposition |
 |---:|---|---|---|
@@ -347,7 +348,7 @@ A destination can identify multiple articles when a legacy post spans several su
 | 451 | Character Characteristics | Game Guide | Character Creation, Character Classes, Races, Attributes, and Character Progression; use only as a broad discovery source. |
 | 455 | Classes | Game Guide | Character Classes; specific class content deferred. |
 | 457 | Stats | Game Guide | Attributes. |
-| 459 | Skills | Game Guide | Character Progression, or a future Skills topic if current implementation exposes a distinct player-facing skill system. |
+| 459 | Skills | Game Guide | The eight separate Skill articles: Digging Skill, Disarming Skill, Fighting Skill, Magical Devices Skill, Saving Throws Skill, Searching Skill, Shooting Skill, and Stealth Skill. Split source material by the actual capability it describes; do not create one catch-all Skills article. |
 | 461 | Stat Bonus Tables | Game Guide | Attributes; omit old numerical tables. |
 | 463 | Ability Tables | Game Guide | Attributes / Character Progression; omit specific content tables. |
 | 465 | Stat rollers | Game Guide | Character Creation; verify whether the current character creation flow has an equivalent mechanic. |
