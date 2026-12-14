@@ -47,6 +47,20 @@ The palette above is sampled from the approved 1536 × 1024 Wiki Mock PNG (media
 - The palette belongs to the **Wiki only**. The AngbandOS Game Site remains strictly grayscale: black, white, and neutral grays only. Do not carry the Wiki's parchment, sepia, or brown tones into the game site.
 
 
+### Mandatory image color validation workflow
+
+Apply this workflow to every new or revised Wiki image, including illustrations, textures, mastheads, frames, and nine-slice PNG components. Image generation and palette enforcement are separate steps; the word "sepia" alone is not a sufficient color specification.
+
+1. Reference an approved AngbandOS image, preferably the authoritative Wiki Mock or an approved asset of the same category.
+2. Supply the exact palette in section 2, including parchment `#F2E5D7` and dark ink `#37302A`, as generation targets.
+3. Explicitly exclude golden, yellow, orange, amber, and reddish-brown casts; preserve the muted, near-neutral graphite-brown character.
+4. Generate the artwork in the established fantasy style.
+5. Programmatically inspect actual RGB pixel values and compare color distributions within comparable luminance bands against the approved reference. Exclude transparent pixels from color statistics where applicable.
+6. If the tone deviates, apply deterministic hue, saturation, and luminance correction to the raster artwork rather than repeatedly regenerating it. Preserve detail, texture, contrast, and the intended opacity or alpha channel.
+7. Repeat numerical validation and visual comparison before presenting the final candidate for approval. Validate the corrected master before slicing or uploading assets; check derived slices for consistency.
+
+Do not present an unvalidated candidate as palette-compliant. If validation cannot be performed, disclose that limitation. The objective is first-pass approval accuracy, not a guarantee that raw generative output will match the palette.
+
 ## 3. Illustration style
 
 All custom imagery should use a **Leonardo da Vinci-inspired pencil line-drawing style**, presented in graphite, ink, and restrained sepia/earth-toned engraving.
