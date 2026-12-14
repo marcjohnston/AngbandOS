@@ -265,7 +265,7 @@ This category provides a guided path from a new character's first steps through 
 
 
 
-### 3.9 Other published Wiki articles — Game Designer and Developer
+### 3.9 Other published Wiki articles — Game Designer and AngbandOS Developer
 
 The WordPress site has 146 published posts in total. The 135 Game Guide-category posts are covered in sections 3.1–3.8. The remaining 11 published posts already belong to the separate Game Designer and Developer areas; they are not candidates for Game Guide or Angband Catalog.
 
@@ -285,7 +285,7 @@ The WordPress site has 146 published posts in total. The 135 Game Guide-category
 
 **Result:** The full published Wiki inventory is 146 posts: 135 Game Guide-category posts plus 8 Game Designer posts and 3 Developer posts. The 11 Game Designer/Developer articles fit neither Game Guide nor Angband Catalog because those are separate documentation areas by design.
 
-## 3. Table of Contents
+## Table of Contents
 
 The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The five top-level documentation areas are listed below in their approved order. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
 
