@@ -516,3 +516,8 @@ Do not copy old factual claims or tables into new Game Guide articles without im
 The live WordPress published-post inventory was checked on 2026-12-13. It contains exactly 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in AngbandOS Developer. Every post ID and title is matched to one row in the complete register in [game-play-legacy-article-cross-reference.md](game-play-legacy-article-cross-reference.md#7-verified-complete-register--all-146-published-wiki-posts).
 
 The Table of Contents in section 3 is the canonical naming authority. The cross-reference register is the record of where each historical post's material belongs. This verifies inventory coverage and editorial routing; it does not validate legacy factual claims against the current AngbandOS implementation.
+
+
+## 7. Supplemental vanilla Angband documentation research
+
+External vanilla Angband documentation was reviewed to identify subjects not represented in the current Table of Contents. The source URLs, article-to-topic mappings, coverage gaps, and recommendations are recorded in [Vanilla Angband Documentation Research](angband-catalog-vanilla-documentation-research.md). This is supplemental discovery material for the future vanilla-only Angband Catalog and for possible Game Guide topic review. It does not change the approved Table of Contents; proposed additions require review and, for framework topics, validation against the current AngbandOS implementation.
