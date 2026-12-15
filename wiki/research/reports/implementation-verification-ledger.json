@@ -18,7 +18,8 @@
     "implementation-verification-07.md",
     "implementation-verification-08.md",
     "implementation-verification-09.md",
-    "implementation-verification-10.md"
+    "implementation-verification-10.md",
+    "implementation-verification-11.md"
   ],
   "articles": [
     {
@@ -1777,10 +1778,48 @@
       "article_id": "gr/economy",
       "section": "Game Reference",
       "title": "Economy",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-150",
+          "claim": "Economy implementation",
+          "result": "Picking up gold credits the player balance. Buying debits affordable negotiated prices; selling credits gold only in the configured buying path. Do not import the native no-selling economy.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8609,
+                8618
+              ],
+              "symbol": "gold pickup"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs",
+              "lines": [
+                89,
+                119
+              ],
+              "symbol": "purchase"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/SellScript.cs",
+              "lines": [
+                93,
+                110
+              ],
+              "symbol": "sale"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace valuation, home storage and non-shop exchanges."
       ]
     },
     {
@@ -2083,10 +2122,48 @@
       "article_id": "gr/inscriptions",
       "section": "Game Reference",
       "title": "Inscriptions",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-151",
+          "claim": "Inscriptions implementation",
+          "result": "Inscription is persisted, can appear in descriptions, and can prevent stacking when notes differ. The code does not establish an editable-note command or native command prevention syntax.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                20,
+                29
+              ],
+              "symbol": "persistence"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                976,
+                987
+              ],
+              "symbol": "stack comparison"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                1032,
+                1063
+              ],
+              "symbol": "display"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Find any user entry point and prove which syntax, if any, affects inputs."
       ]
     },
     {
@@ -2131,20 +2208,76 @@
       "article_id": "gr/item-enhancements",
       "section": "Game Reference",
       "title": "Item Enhancements",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-152",
+          "claim": "Item Enhancements implementation",
+          "result": "Configured enhancements generate attribute sets and may bind extra enhancement choices. Item generation can enchant the base item; named rare items are not the whole enhancement system.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+              "lines": [
+                53,
+                127
+              ],
+              "symbol": "attribute generation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3109,
+                3121
+              ],
+              "symbol": "enchantment call"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify precedence, eligibility and repeated effects on one attribute."
       ]
     },
     {
       "article_id": "gr/item-generation",
       "section": "Game Reference",
       "title": "Item Generation",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-153",
+          "claim": "Item Generation implementation",
+          "result": "Factory depth and chance records build allocation tables. Making an object can attempt a fixed artifact, otherwise a suitable factory is chosen and the item enchanted and assigned stack size.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5482,
+                5518
+              ],
+              "symbol": "allocation table"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3055,
+                3121
+              ],
+              "symbol": "MakeObject"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace floor, rewards, chests and shops separately; examine the fixed-artifact retry TODO."
       ]
     },
     {
@@ -2257,20 +2390,106 @@
       "article_id": "gr/item-rarity",
       "section": "Game Reference",
       "title": "Item Rarity",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-154",
+          "claim": "Item Rarity implementation",
+          "result": "Availability is shaped by depth, chance and special branches. Fixed artifacts have separate rarity and created-instance checks. The rare label is a keyed enhancement property, not necessarily a drop probability.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5482,
+                5499
+              ],
+              "symbol": "depth allocation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3057,
+                3095
+              ],
+              "symbol": "fixed artifact selection"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                1228,
+                1228
+              ],
+              "symbol": "rare label"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify alternate generation and each flag's meaning."
       ]
     },
     {
       "article_id": "gr/items",
       "section": "Game Reference",
       "title": "Items",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-155",
+          "claim": "Items implementation",
+          "result": "An item instance has its own state and factory-configured behavior; actual item mechanics depend on context, including pack, ground and equipment. Item family is not an equipped slot.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                15,
+                56
+              ],
+              "symbol": "item state"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                236,
+                269
+              ],
+              "symbol": "factory bindings"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                332,
+                344
+              ],
+              "symbol": "context-specific updates"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3290,
+                3330
+              ],
+              "symbol": "equipment and inventory totals"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify player-facing examples, especially items with multiple use methods."
       ]
     },
     {
@@ -2363,10 +2582,68 @@
       "article_id": "gr/magical-devices",
       "section": "Game Reference",
       "title": "Magical Devices",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-156",
+          "claim": "Magical Devices implementation",
+          "result": "Device capability derives from attributes, level and Intelligence and feeds a device test. Wands, staffs and rods have separate paths; capability does not replace charge or cooldown checks.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3410,
+                3412
+              ],
+              "symbol": "capability"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                1820,
+                1841
+              ],
+              "symbol": "device test"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/AimWandScript.cs",
+              "lines": [
+                17,
+                103
+              ],
+              "symbol": "wand"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/UseStaffScript.cs",
+              "lines": [
+                17,
+                108
+              ],
+              "symbol": "staff"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/ZapRodScript.cs",
+              "lines": [
+                68,
+                105
+              ],
+              "symbol": "rod"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check charges, mana substitution and cooldown behavior in each path."
       ]
     },
     {
@@ -2469,40 +2746,182 @@
       "article_id": "gr/messages-and-notifications",
       "section": "Game Reference",
       "title": "Messages and Notifications",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-157",
+          "claim": "Messages and Notifications implementation",
+          "result": "The game log combines identical consecutive nonblank messages into repeat counts, batches recent messages to notify the client, and bounds log length when configured. An overlay reads stored history.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                2565,
+                2621
+              ],
+              "symbol": "logging and repeats"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                2628,
+                2667
+              ],
+              "symbol": "batches and limits"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/MessagesScript.cs",
+              "lines": [
+                17,
+                48
+              ],
+              "symbol": "recall"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify exact displayed warnings, persistence and Web rendering."
       ]
     },
     {
       "article_id": "gr/monster-behavior",
       "section": "Game Reference",
       "title": "Monster Behavior",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-158",
+          "claim": "Monster Behavior implementation",
+          "result": "Monster processing checks readiness and awareness. Noise and aggravation affect sleeping monsters; those that remain asleep do not act further in that turn. Choosing movement and attacks is a later decision.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9919,
+                9987
+              ],
+              "symbol": "actor processing"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Monster.cs",
+              "lines": [
+                633,
+                691
+              ],
+              "symbol": "sleep processing"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Monster.cs",
+              "lines": [
+                3210,
+                3238
+              ],
+              "symbol": "spell decisions"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Reproduce pursuit, retreat and special movement, including the scent caveat."
       ]
     },
     {
       "article_id": "gr/monster-drops",
       "section": "Game Reference",
       "title": "Monster Drops",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-159",
+          "claim": "Monster Drops implementation",
+          "result": "Monster death releases carried objects and stolen gold before using configured generation flags. Observed drops can update lore. No listed flag proves a creature will always drop treasure.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                4834,
+                4908
+              ],
+              "symbol": "carry release and loot flags"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                4914,
+                4964
+              ],
+              "symbol": "drop generation and lore"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify clones, summons and guardian exceptions and check each relevant probability separately."
       ]
     },
     {
       "article_id": "gr/monster-knowledge",
       "section": "Game Reference",
       "title": "Monster Knowledge",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-160",
+          "claim": "Monster Knowledge implementation",
+          "result": "Core saves per-race observations such as blows, spells, deaths and drops. Waking a visible monster and seeing treasure can feed this knowledge. It is separate from the actual monster definition.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/MonsterKnowledge.cs",
+              "lines": [
+                32,
+                64
+              ],
+              "symbol": "saved lore"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Monster.cs",
+              "lines": [
+                659,
+                682
+              ],
+              "symbol": "waking observations"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                4836,
+                4854
+              ],
+              "symbol": "drop lore"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify how knowledge is displayed and persists between characters."
       ]
     },
     {
@@ -2633,30 +3052,134 @@
       "article_id": "gr/quests",
       "section": "Game Reference",
       "title": "Quests",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-161",
+          "claim": "Quests implementation",
+          "result": "The current engine initializes fixed dungeon-guardian quests and random quests. The active check matches dungeon and depth. In the examined guardian death path, meeting the kill target can place stairs or invoke victory. Not the vanilla fixed two-quest sequence.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12185,
+                12199
+              ],
+              "symbol": "active quest check"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12207,
+                12252
+              ],
+              "symbol": "initialization"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                4914,
+                4922
+              ],
+              "symbol": "kill check"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                4965,
+                4996
+              ],
+              "symbol": "completion branch"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check acceptance, progress UI, failure and any edge conditions."
       ]
     },
     {
       "article_id": "gr/races",
       "section": "Game Reference",
       "title": "Races",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-162",
+          "claim": "Races implementation",
+          "result": "Birth selects from registered AngbandOS races. Configured level-eligible race enhancements are generated for birth and can contain game-long random choices. Do not import this roster into the native Catalog.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+              "lines": [
+                126,
+                145
+              ],
+              "symbol": "race selection"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Singletons/Race.cs",
+              "lines": [
+                51,
+                85
+              ],
+              "symbol": "race enhancement selection"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify traits, race changes and interactions with class and mutations."
       ]
     },
     {
       "article_id": "gr/resistance",
       "section": "Game Reference",
       "title": "Resistance",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-163",
+          "claim": "Resistance implementation",
+          "result": "The fire path treats immunity, vulnerability, permanent resistance and timed resistance separately. Inventory damage has its own checks. Do not generalize a single fire calculation to all damage types.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7098,
+                7125
+              ],
+              "symbol": "fire damage"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/AttackEffects/FireAttackEffect.cs",
+              "lines": [
+                15,
+                22
+              ],
+              "symbol": "attack dispatch"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace other elements individually and verify exceptions."
       ]
     },
     {
@@ -2759,20 +3282,86 @@
       "article_id": "gr/save-and-restore",
       "section": "Game Reference",
       "title": "Save and Restore",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-164",
+          "claim": "Save and Restore implementation",
+          "result": "Game creation can use saved state or replay data in separate paths. Saved state is structured and keyed; replay queues recorded steps with a starting seed. This does not establish how a Web user triggers save or recovery.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                205,
+                240
+              ],
+              "symbol": "saved state"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                391,
+                438
+              ],
+              "symbol": "construction paths"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/GameStateBag/RestoreGameState.cs",
+              "lines": [
+                41,
+                67
+              ],
+              "symbol": "restore initialization"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify Web persistence, version compatibility and live reload/recovery."
       ]
     },
     {
       "article_id": "gr/saving-throws",
       "section": "Game Reference",
       "title": "Saving Throws",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-165",
+          "claim": "Saving Throws implementation",
+          "result": "Saving-throw skill receives attribute, level and Wisdom contributions, with an anti-magic conditional in this path. Some nexus effects check saving throws; that does not establish that all status attacks do.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3406,
+                3409
+              ],
+              "symbol": "skill derivation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                6337,
+                6373
+              ],
+              "symbol": "nexus checks"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace eligible and ineligible effects and review each formula individually."
       ]
     },
     {
@@ -2951,20 +3540,96 @@
       "article_id": "gr/stealth",
       "section": "Game Reference",
       "title": "Stealth",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-166",
+          "claim": "Stealth implementation",
+          "result": "Stealth contributes to noise passed into monster processing. Sleep/wake checks use that noise plus separate distance and aggravation effects. Stealth is not invisibility.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3413,
+                3421
+              ],
+              "symbol": "stealth bounds"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9919,
+                9926
+              ],
+              "symbol": "noise"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Monster.cs",
+              "lines": [
+                633,
+                689
+              ],
+              "symbol": "sleep and wake"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify what changes stealth and how noise interacts with perception and movement."
       ]
     },
     {
       "article_id": "gr/stores",
       "section": "Game Reference",
       "title": "Stores",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-167",
+          "claim": "Stores implementation",
+          "result": "Store commands are matched by configured keys and gated by store factory permissions. A store that buys items can pay and may identify them; these are conditional properties, not guarantees for every location.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Models/Store.cs",
+              "lines": [
+                324,
+                361
+              ],
+              "symbol": "dispatch and gating"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/SellScript.cs",
+              "lines": [
+                93,
+                110
+              ],
+              "symbol": "buy and identify controls"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs",
+              "lines": [
+                89,
+                119
+              ],
+              "symbol": "transfer"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check stock lifecycle, home/storage distinctions and Web transaction prompts."
       ]
     },
     {
