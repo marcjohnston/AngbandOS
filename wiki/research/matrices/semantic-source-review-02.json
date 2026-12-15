@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "scope": "Source-level candidate routing based on reviewed excerpts, not exhaustive passage reconciliation. All gameplay and client claims require verification.",
+  "section_abbreviations": {
+    "GS": "Getting Started",
+    "GR": "Game Reference",
+    "UI": "User Interface",
+    "CAT": "Angband Catalog"
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0774",
+      "routing": "GS Survival and Strategy"
+    },
+    {
+      "source_id": "AOS-0772",
+      "routing": "GS Preparing for Your Adventure; GR Light and Darkness"
+    },
+    {
+      "source_id": "AOS-0770",
+      "routing": "GR Item Identification; Item Knowledge; GS Survival and Strategy"
+    },
+    {
+      "source_id": "AOS-0768",
+      "routing": "GS Survival and Strategy"
+    },
+    {
+      "source_id": "AOS-0766",
+      "routing": "GS Preparing for Your Adventure; Survival and Strategy; GR Inventory; Resistance"
+    },
+    {
+      "source_id": "AOS-0764",
+      "routing": "GS Survival and Strategy; GR Character Classes; Shooting; Casting"
+    },
+    {
+      "source_id": "AOS-0762",
+      "routing": "GS Survival and Strategy; GR Magical Devices; duplicate candidate AOS-0482"
+    },
+    {
+      "source_id": "AOS-0760",
+      "routing": "GS Survival and Strategy; GR Perception; Monster Knowledge"
+    },
+    {
+      "source_id": "AOS-0758",
+      "routing": "GS Quick Start; Preparing for Your Adventure"
+    },
+    {
+      "source_id": "AOS-0751",
+      "routing": "GS Survival and Strategy"
+    },
+    {
+      "source_id": "AOS-0749",
+      "routing": "GS Survival and Strategy; GR Monster Drops; Monster Behavior; CAT Monster Lore; numerical claims deferred"
+    },
+    {
+      "source_id": "AOS-0747",
+      "routing": "GS Survival and Strategy; GR Experience; Monster Drops; CAT Monster Lore"
+    },
+    {
+      "source_id": "AOS-0745",
+      "routing": "GS Preparing for Your Adventure; Exploration and Progression; CAT numerical depth and supply claims deferred"
+    },
+    {
+      "source_id": "AOS-0739",
+      "routing": "GS Survival and Strategy; Exploration and Progression; GR Damage; Timed Effects; Item Enhancements"
+    },
+    {
+      "source_id": "AOS-0737",
+      "routing": "GR Distance Attacks; Shooting; Damage; CAT Ammunition; Bows and Launchers; Flasks and Fuel; Monster Lore; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0735",
+      "routing": "GR Melee; Fighting; Damage; Experience; Timed Effects; CAT Weapons; Monster Lore; cross-system calculations deferred"
+    },
+    {
+      "source_id": "AOS-0726",
+      "routing": "Structural introduction; GS Survival and Strategy"
+    },
+    {
+      "source_id": "AOS-0724",
+      "routing": "Structural introduction; GS Survival and Strategy; anecdotal provenance"
+    },
+    {
+      "source_id": "AOS-0722",
+      "routing": "GS Survival and Strategy; Exploration and Progression"
+    },
+    {
+      "source_id": "AOS-0720",
+      "routing": "GS Preparing for Your Adventure; Exploration and Progression; GR Resistance; Distance Attacks; Armor; UI Commands; CAT numerical claims deferred"
+    },
+    {
+      "source_id": "AOS-0718",
+      "routing": "GS Preparing for Your Adventure; GR Melee; CAT Weapons"
+    },
+    {
+      "source_id": "AOS-0709",
+      "routing": "GS Winning the Game; Survival and Strategy; GR Quests; conflict C001 victory"
+    },
+    {
+      "source_id": "AOS-0649",
+      "routing": "UI Commands; GR Input; conflict C005 repeats"
+    },
+    {
+      "source_id": "AOS-0647",
+      "routing": "UI Commands; Keymaps; upstream OS-specific behavior requires verification"
+    },
+    {
+      "source_id": "AOS-0645",
+      "routing": "UI User Preferences; Customization; Keymaps; Macros; Visuals; Colors; Subwindows"
+    },
+    {
+      "source_id": "AOS-0642",
+      "routing": "UI Commands; Subwindows; Visuals"
+    },
+    {
+      "source_id": "AOS-0640",
+      "routing": "UI Commands; GR Help; Monster Knowledge; CAT Monster Lore"
+    },
+    {
+      "source_id": "AOS-0638",
+      "routing": "UI Commands; GR Save and Restore; Death"
+    },
+    {
+      "source_id": "AOS-0636",
+      "routing": "UI Commands; Visuals; GR Character Status and Information; Item Knowledge; Item Identification; Item Enhancements; Inscriptions; Monster Knowledge; Map Knowledge; Stores; Equipment; CAT Fixed Artifacts; leaderboard routing review"
+    },
+    {
+      "source_id": "AOS-0634",
+      "routing": "UI Commands; GR Dungeon Feelings; Messages and Notifications"
+    },
+    {
+      "source_id": "AOS-0632",
+      "routing": "UI Commands; Targeting; GR Map Knowledge; Monster Knowledge; Item Knowledge; Visibility"
+    },
+    {
+      "source_id": "AOS-0630",
+      "routing": "UI Commands; Targeting; GR Distance Attacks; Shooting; Targeting; Damage; CAT Ammunition; numerical verification deferred; quiver conflict"
+    },
+    {
+      "source_id": "AOS-0628",
+      "routing": "UI Commands; GR Magical Devices; Abilities; Targeting; CAT Rods; Staffs; Wands"
+    },
+    {
+      "source_id": "AOS-0626",
+      "routing": "UI Commands; GR Hunger and Food; Light and Darkness; Items; CAT Food and Mushrooms; Potions; Scrolls; Flasks and Fuel"
+    },
+    {
+      "source_id": "AOS-0624",
+      "routing": "UI Commands; GR Casting; Character Classes; CAT Books; Spells; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0622",
+      "routing": "UI Commands; GR Digging and Mining; Doors; Disarming; Traps; Terrain; CAT Digging Tools; Chests"
+    },
+    {
+      "source_id": "AOS-0620",
+      "routing": "UI Commands; GR Resting and Recovery; Inventory; Turn Scheduling and Energy; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0618",
+      "routing": "UI Commands; GR Movement; Running; Doors; Traps; Turn Scheduling and Energy"
+    },
+    {
+      "source_id": "AOS-0616",
+      "routing": "UI Commands; GR Inventory; Equipment; Speed; CAT numerical limits deferred; quiver conflict"
+    },
+    {
+      "source_id": "AOS-0606",
+      "routing": "GR Mutations and Racial Powers; Equipment; Casting; coverage gap candidate shape changes; verify support"
+    },
+    {
+      "source_id": "AOS-0604",
+      "routing": "UI Commands; GR Input; Inventory; Equipment; quiver conflict"
+    },
+    {
+      "source_id": "AOS-0602",
+      "routing": "UI Commands; GR Input; duplicate candidate AOS-0649; conflict C005"
+    },
+    {
+      "source_id": "AOS-0600",
+      "routing": "UI Commands; Keymaps; duplicate candidate AOS-0647; upstream OS behavior"
+    },
+    {
+      "source_id": "AOS-0598",
+      "routing": "UI Commands; Keymaps; structural command table"
+    },
+    {
+      "source_id": "AOS-0596",
+      "routing": "UI Commands; Keymaps; structural command table"
+    },
+    {
+      "source_id": "AOS-0579",
+      "routing": "GR Item Enhancements; Resistance; CAT Armor; Rare Enhancements; Fixed Artifacts"
+    },
+    {
+      "source_id": "AOS-0577",
+      "routing": "GR Item Enhancements; Casting; Resistance; CAT Armor; Rare Enhancements"
+    },
+    {
+      "source_id": "AOS-0575",
+      "routing": "GR Item Enhancements; Stealth; Resistance; CAT Armor; Rare Enhancements"
+    }
+  ]
+}
