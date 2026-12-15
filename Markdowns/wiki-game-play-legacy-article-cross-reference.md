@@ -5,6 +5,8 @@
 **Scope:** All 146 published Wiki posts across the legacy Game Guide category, Game Designer, and AngbandOS Developer. Each published post ID and title is checked against the live WordPress inventory; duplicate topical placement is consolidated to one row in the complete register.  
 **Purpose:** Determine whether each legacy Game Reference article has a sensible destination in the current framework-mechanics candidate list, and identify gaps.
 
+**Status note (2026-12-15):** This register preserves the original published-post audit. Its old labels and “deferred” dispositions describe that pass, not current scheduling. The Angband Catalog is active and native-only; the [latest TOC](wiki-game-play-existing-content-inventory.md#table-of-contents) and [verification ledger](../wiki/research/reports/implementation-verification-ledger.json) control current scope. Historical and variant evidence is routed in a [separate cross-reference](../wiki/research/reports/history-variants-cross-reference.md).
+
 ## 1. Conclusion
 
 **No — not every published Wiki article belongs in Game Reference or Angband Catalog.** The complete published inventory has 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in Developer. The 135 legacy Game Reference posts are cross-referenced below; the other 11 are explicitly mapped to their existing separate documentation areas in section 2.9 and the unified register in section 7. They cover reusable gameplay mechanics and a general article about the god system. Player onboarding, practical progression, strategy, and victory guidance are organized separately in the five-article **Getting Started** section. The old guide also contains interface customization, creature/item reference material, lore, and support/developer content. Those subjects need distinct destinations rather than being forced into mechanics articles.
@@ -292,18 +294,9 @@ The following existing candidates are well supported by the legacy material and 
 
 The fact that a legacy page maps to a candidate does not mean the old page should be copied. Many are examples, tactical advice, class-specific content, numerical tables, or obsolete command instructions.
 
-## 5. Recommended documentation architecture — Table of Contents order
+## 5. Documentation architecture
 
-The canonical Wiki Table of Contents has six top-level areas:
-
-1. **Getting Started:** Five player-guidance articles: Quick Start, Preparing for Your Adventure, Exploration and Progression, Survival and Strategy, and Winning the Game.
-2. **User Interface:** Seven articles covering Colors, Customization, Keymaps, Macros, Subwindows, User Preferences, and Visuals.
-3. **Game Reference:** Alphabetized framework-mechanics reference articles, including the eight separate Skill articles and the general Gods article.
-4. **Angband Catalog:** A separate future documentation area for vanilla Angband's game-specific content, including gods, items, rods, staffs, weapons, fixed artifacts, armor, monsters, spells, races, classes, and lore. Work remains deferred until the framework refactor is complete.
-5. **Game Designer:** Configuration documentation driven by GameConfiguration classes and properties.
-6. **AngbandOS Developer:** Source-code, architecture, implementation, and development-workflow documentation.
-
-Support, community, and project information may have their own destinations, but they are not additional entries in this six-area Table of Contents.
+See the [canonical eight-section TOC](wiki-game-play-existing-content-inventory.md#table-of-contents). This register retains the historical scope of the 146-post audit.
 
 This avoids treating all 146 published posts as 146 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
 
@@ -320,7 +313,7 @@ This avoids treating all 146 published posts as 146 required articles. Many shou
 
 The following register is the authoritative one-row-per-post cross-reference. Post IDs and titles were retrieved from the live WordPress published inventory on 2026-12-13. It includes all 135 Game Reference-category posts, all eight Game Designer posts, and all three AngbandOS Developer posts. The intended destination is aligned with the canonical six-area **Table of Contents** in [wiki-game-play-existing-content-inventory.md](wiki-game-play-existing-content-inventory.md#3-table-of-contents).
 
-A destination can identify multiple articles when a legacy post spans several subjects. "Deferred" means a future Angband Catalog subject not yet approved as a Table of Contents article; "Out of scope" means the post does not belong in the six-area Table of Contents. These are explicit dispositions, not missing cross-reference entries.
+A destination can identify multiple articles when a legacy post spans several subjects. In the historical rows below, “Deferred” means that a gameplay-content subject was held out of the old framework mapping, not that present-day Catalog research is paused. “Out of scope” is the original audit’s classification, not evidence for the newer History or Variants sections. These are explicit dispositions, not missing cross-reference entries.
 
 | WordPress ID | Published article title | Existing category | Intended article or disposition |
 |---:|---|---|---|

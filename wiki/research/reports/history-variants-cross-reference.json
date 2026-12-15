@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "status": "initial-cross-reference-not-publication-ready",
+  "date": "2026-12-15",
+  "scope": {
+    "destinations": [
+      "history-of-angband",
+      "angband-variants-encyclopedia"
+    ],
+    "history_children": "Undecided; no new child articles assigned.",
+    "variant_shape": "One landing article with introduction, listing and tree; one child per verified variant represented in both, ordered by original release, oldest first.",
+    "gameplay_baseline": "Separate from scoring and counts for the original 112 research destinations.",
+    "catalog": "Active native Angband only; lineage sources do not authorize importing variant entries."
+  },
+  "rows": [
+    {
+      "id": "HV-001",
+      "source": {
+        "source_id": "ANG-0012",
+        "passages": [
+          "ANG-0012:9",
+          "ANG-0012:10",
+          "ANG-0012:12",
+          "ANG-0012:37",
+          "ANG-0012:41"
+        ],
+        "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/version.rst"
+      },
+      "destinations": [
+        "history-of-angband",
+        "angband-variants-encyclopedia"
+      ],
+      "contribution": "Native manual and original creator’s recollection support the distinction between Rogue’s influence and source ancestry via Moria and Umoria; document the Warwick origins in History and use the ancestors as context nodes in the tree.",
+      "limit": "Reconcile differing dates and milestones in the retrospective. Do not classify Rogue, Moria or Umoria as Angband variants."
+    },
+    {
+      "id": "HV-002",
+      "source": {
+        "source_id": "ANG-0012",
+        "passages": [
+          "ANG-0012:13",
+          "ANG-0012:15",
+          "ANG-0012:18",
+          "ANG-0012:20",
+          "ANG-0012:21",
+          "ANG-0012:24",
+          "ANG-0012:34"
+        ],
+        "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/version.rst"
+      },
+      "destinations": [
+        "history-of-angband",
+        "angband-variants-encyclopedia"
+      ],
+      "contribution": "Ports, maintainer transitions and cross-project code changes seed the historical chronology and potential variant relationships.",
+      "limit": "A contribution or a port does not automatically constitute a distinct variant, a fork, or a parent relationship."
+    },
+    {
+      "id": "HV-003",
+      "source": {
+        "source_id": "ANG-0014",
+        "passages": [
+          "ANG-0014:8",
+          "ANG-0014:9",
+          "ANG-0014:10",
+          "ANG-0014:11",
+          "ANG-0014:12",
+          "ANG-0014:13",
+          "ANG-0014:38"
+        ],
+        "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/thanks.rst"
+      },
+      "destinations": [
+        "history-of-angband"
+      ],
+      "contribution": "Upstream credits support attribution and the names of prior maintainers; add evidence to the chronology.",
+      "limit": "Do not republish contact details or treat credits as a complete date record."
+    },
+    {
+      "id": "HV-004",
+      "source": {
+        "url": "https://rephial.org/release/2.4.fk",
+        "locator": "Background"
+      },
+      "destinations": [
+        "history-of-angband"
+      ],
+      "contribution": "The project release archive distinguishes development at Warwick from the April 11, 1993 public Unix release of 2.4.frog-knows outside Warwick.",
+      "limit": "Do not use the public-release date as Angband’s development start or as a variant release."
+    },
+    {
+      "id": "HV-005",
+      "source": {
+        "source_id": "AOS-0931",
+        "passages": [
+          "AOS-0931:1",
+          "AOS-0931:2",
+          "AOS-0931:3",
+          "AOS-0931:4"
+        ]
+      },
+      "destinations": [
+        "history-of-angband"
+      ],
+      "contribution": "Legacy developer hub documents the stated intent to explain refactoring and preserve the technical evolution of the game.",
+      "limit": "Context for the purpose of the work only; not dated evidence for an implemented milestone."
+    },
+    {
+      "id": "HV-006",
+      "source": {
+        "source_id": "AOS-0425",
+        "passages": [
+          "AOS-0425:1",
+          "AOS-0425:2",
+          "AOS-0425:3",
+          "AOS-0425:4",
+          "AOS-0425:5"
+        ]
+      },
+      "destinations": [
+        "history-of-angband"
+      ],
+      "contribution": "Historic welcome copy is a comparison showing how the older site introduced the project.",
+      "limit": "Most gameplay language parallels native Angband. Do not use it for architecture, release dates or the AngbandOS victory rules."
+    },
+    {
+      "id": "HV-007",
+      "source": {
+        "url": "https://github.com/marcjohnston/AngbandOS/blob/418db7cf4ced1221c24df4909615aebafd102837/README.md",
+        "locator": "Project introduction and extensibility goals"
+      },
+      "destinations": [
+        "history-of-angband",
+        "angband-variants-encyclopedia"
+      ],
+      "contribution": "The AngbandOS project describes its refactoring lineage, separation of core and clients, and the goal of letting non-developers configure games. Use a single linked AngbandOS variant record and place the wider refactor narrative in History.",
+      "limit": "Treat technology versions as descriptions at the source revision; distinguish stated vision from implemented and released behavior."
+    },
+    {
+      "id": "HV-008",
+      "source": {
+        "url": "https://github.com/marcjohnston/AngbandOS/commit/c8d36183b3c9dad1ee2eab5c109bb6544d95a9a1",
+        "locator": "June 22, 2026: Web-based Replay WIP"
+      },
+      "destinations": [
+        "history-of-angband"
+      ],
+      "contribution": "A dated implementation checkpoint for Web replay work, corroborating that development of the feature was underway.",
+      "limit": "A work-in-progress commit is not a public feature release. Establish milestones with commits and release announcements separately."
+    },
+    {
+      "id": "HV-009",
+      "source": {
+        "url": "https://angband.live/forums/forum/angband/development/258099-angbandos",
+        "locator": "June 8, 2026 project update and replay follow-up"
+      },
+      "destinations": [
+        "history-of-angband",
+        "angband-variants-encyclopedia"
+      ],
+      "contribution": "Contemporary project statement provides contextual evidence about the configurable framework and replay, and distinguishes plans from demonstrated work.",
+      "limit": "Not a first release announcement. Verify implementation milestones independently against code and release records."
+    },
+    {
+      "id": "HV-010",
+      "source": {
+        "url": "https://nickmcconnell.github.io/AngbandPlus/",
+        "locator": "The Angband Variant Repository"
+      },
+      "destinations": [
+        "angband-variants-encyclopedia"
+      ],
+      "contribution": "Maintained collection can seed candidate variant identities and archive source locations. Reconcile with the candidate names already listed in the flavors plan.",
+      "limit": "Archive branches and commits do not prove original release dates, parentage, current maintenance, or unique project identity."
+    },
+    {
+      "id": "HV-011",
+      "source": {
+        "url": "https://github.com/hengband/hengband",
+        "locator": "Project README"
+      },
+      "destinations": [
+        "angband-variants-encyclopedia"
+      ],
+      "contribution": "Hengband’s project identifies descent from Zangband; this supports one graph edge.",
+      "limit": "Confirm parent version and earliest public release separately before ordering it."
+    },
+    {
+      "id": "HV-012",
+      "source": {
+        "url": "https://github.com/sil-quirk/sil-q/releases",
+        "locator": "Official release notes identifying Sil-Q as a fork of Sil"
+      },
+      "destinations": [
+        "angband-variants-encyclopedia"
+      ],
+      "contribution": "The Sil-Q project identifies the direct Sil-to-Sil-Q relationship.",
+      "limit": "Verify earliest public release separately; stable and beta release dates are distinct from first publication."
+    }
+  ]
+}

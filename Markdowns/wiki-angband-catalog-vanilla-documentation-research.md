@@ -59,7 +59,7 @@ This section preserves the original gap analysis. The approved decisions in sect
 
 ### 4.2 Angband Catalog recommendations
 
-The official manual and its content reference exposed game-specific subject families that have since been added to the 27-article Angband Catalog. The existing cross-reference already marks several as deferred. They should remain deferred until the framework refactor is complete, but should be considered when the Catalog is expanded.
+The official manual and its references identify game-specific families in the active 30-article Angband Catalog. Earlier mapping notes that call this work deferred are historical. Research the approved destinations now and finalize against native Angband upstream code and data.
 
 | Recommended catalog topic | Why no current approved topic exists | Recommendation |
 |---|---|---|
@@ -67,7 +67,7 @@ The official manual and its content reference exposed game-specific subject fami
 | Spells | Casting explains the generic casting mechanic; Books lists spellbooks and prayer books. Neither lists the individual spells available in vanilla Angband. | Add **Angband Catalog — Spells** for individual spell entries and their game-specific details. Link from Books and Casting. |
 | Races | Game Reference — Races explains the general role of race, but does not catalog the actual vanilla races. | Add **Angband Catalog — Races** for individual race entries and their vanilla-specific traits. |
 | Character Classes | Game Reference — Character Classes explains the general role of class, but does not catalog the actual vanilla classes. | Add **Angband Catalog — Character Classes** for individual class entries, their abilities, and game-specific details. |
-| Skills / skill definitions | The vanilla manual documents skills as character data, but the current 26-topic Angband Catalog does not include a separate skills reference. | Defer this until the AngbandOS implementation and vanilla data model are compared. If vanilla has a meaningful distinct skill catalog, add **Angband Catalog — Skills**; otherwise include skill details under the relevant Races, Character Classes, or Attributes entries. |
+| Skills / skill definitions | The vanilla manual documents skills as character data, but the approved Angband Catalog does not include a separate skills reference. | Defer this until the AngbandOS implementation and vanilla data model are compared. If vanilla has a meaningful distinct skill catalog, add **Angband Catalog — Skills**; otherwise include skill details under the relevant Races, Character Classes, or Attributes entries. |
 
 ### 4.3 Subjects that should not become new articles
 
@@ -127,7 +127,7 @@ The Angband Catalog now includes:
 - **Races** — individual vanilla races and their defining characteristics.
 - **Character Classes** — individual vanilla classes and their defining characteristics and abilities.
 
-These are content-reference articles, distinct from the Game Reference mechanics articles **Monster Behavior**, **Casting**, **Races**, and **Character Classes**. Catalog work remains deferred until the framework refactor is complete and must use vanilla Angband content only.
+These are content-reference articles, distinct from the Game Reference mechanics articles **Monster Behavior**, **Casting**, **Races**, and **Character Classes**. Catalog work is active and uses vanilla Angband only.
 
 ### Skills — eight dedicated Game Reference articles
 

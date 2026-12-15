@@ -6,12 +6,7 @@ Create a comprehensive, evidence-based historical family tree and reference tabl
 
 ## Wiki placement
 
-- History of Angband
-  - Origins of Roguelike Games
-  - History of Vanilla Angband
-    - Angband Variants — comprehensive reference table
-    - Angband Family Tree — transparent tree image
-  - History of AngbandOS — Cthangband, AngbandOS refactoring history, architectural milestones and long-term vision
+The [current Encyclopedia standard](wiki-angband-flavors.md) supersedes the original placement plan. History is a separate unified section covering Angband and AngbandOS, with no child titles set yet. The Encyclopedia has one main article with the introduction, listing and tree, plus one child article per verified variant, oldest first by original public release.
 
 ## Deliverables
 
@@ -83,7 +78,7 @@ Seed branches for investigation include Rogue, Hack, NetHack, Moria, UMoria, Ang
 4. Verify every parent relationship and fork version.  Expand source discovery until all identified candidates are accounted for.
 5. Research the AngbandOS lineage separately using the original Cthangband foundation, Git history, commits and architectural refactors.  Separate implemented milestones from planned capabilities and the long-term vision.
 6. Review the canonical dataset, unresolved questions, exclusions and relationship graph with the user before publication.
-7. Generate the variants table and deterministic transparent tree from the approved dataset.  Sort the table alphabetically by canonical name, with lineage classification available in the dataset.
+7. Generate the variants table and deterministic transparent tree from the approved dataset.  Order the canonical listing and child articles by original public release date, oldest first. Unknown dates follow dated entries.
 8. Validate that all in-scope projects appear in both outputs, that each relationship has evidence, and that all required fields are populated or explicitly marked unknown.  Check links and image rendering.
 9. Publish to Wiki QA only after approval.  Preserve existing navigation and asset conventions.  Production promotion remains manual.
 10. Maintain the canonical dataset as new evidence arrives; regenerate both outputs together and record changes.
@@ -101,4 +96,4 @@ Seed branches for investigation include Rogue, Hack, NetHack, Moria, UMoria, Ang
 
 ## Status
 
-Planning specification only.  No source inventory has yet been audited for this effort, no final dataset or tree image has been generated, and no repository or WordPress changes have been made.
+Planning specification and seed inventory. The [initial cross-reference](../wiki/research/reports/history-variants-cross-reference.md) maps existing research and first-party sources to History and Variants, but the complete canonical dataset and tree are still pending. No WordPress changes.
