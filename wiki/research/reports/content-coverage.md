@@ -140,3 +140,7 @@ Research leads are not verified facts. Example mentions and repeated upstream/le
 | Angband Catalog | Weapons | 10 | 27 | candidate; verify scope |
 
 No article is marked ready to publish. The Angband Catalog is active and finalizes entities against native Angband source and data only. AngbandOS Web requires Web implementation evidence; desktop and native interface material are not player instructions for this section.
+
+## Supplemental scope: History and Variants
+
+All five approved History articles have initial source mappings; see the [History and Variants cross-reference](history-variants-cross-reference.md#approved-history-article-coverage). The Encyclopedia’s principal article has discovery and lineage evidence, not a complete verified roster. These mappings are separate from the original 112 gameplay verification rows and do not change their counts.

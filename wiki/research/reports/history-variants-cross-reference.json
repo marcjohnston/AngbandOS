@@ -7,7 +7,7 @@
       "history-of-angband",
       "angband-variants-encyclopedia"
     ],
-    "history_children": "Undecided; no new child articles assigned.",
+    "history_children": "Five approved article destinations, ordered as in the current TOC.",
     "variant_shape": "One landing article with introduction, listing and tree; one child per verified variant represented in both, ordered by original release, oldest first.",
     "gameplay_baseline": "Separate from scoring and counts for the original 112 research destinations.",
     "catalog": "Active native Angband only; lineage sources do not authorize importing variant entries."
@@ -196,6 +196,81 @@
       ],
       "contribution": "The Sil-Q project identifies the direct Sil-to-Sil-Q relationship.",
       "limit": "Verify earliest public release separately; stable and beta release dates are distinct from first publication."
+    },
+    {
+      "id": "HV-013",
+      "source": {
+        "url": "https://rephial.org/",
+        "related_urls": [
+          "https://angband.live/forums/",
+          "https://angband.live/"
+        ],
+        "checked": "2026-12-15"
+      },
+      "destinations": [
+        "history/the-angband-community"
+      ],
+      "contribution": "The upstream homepage directs players to the Angband forums and live browser platform. The platform displayed current forum activity and a recent first-party maintainer discussion was independently retrieved.",
+      "limit": "A working site and recent public discussions do not establish activity for every listed subgroup. Treat historic newsgroups and archives separately."
+    }
+  ],
+  "history_article_map": [
+    {
+      "article_id": "history/origins-of-angband",
+      "title": "Origins of Angband",
+      "evidence": [
+        "HV-001",
+        "HV-002",
+        "HV-004"
+      ],
+      "status": "initial-mapping",
+      "next": "Verify additional release dates and port-vs-fork claims; distinguish the Warwick project from its first public release."
+    },
+    {
+      "article_id": "history/angbandos-chronology",
+      "title": "AngbandOS Chronology",
+      "evidence": [
+        "HV-005",
+        "HV-006",
+        "HV-007",
+        "HV-008",
+        "HV-009"
+      ],
+      "status": "initial-mapping",
+      "next": "Read early commits and actual release records. Label work in progress separately from publicly released features."
+    },
+    {
+      "article_id": "history/the-vision-for-angbandos",
+      "title": "The Vision for AngbandOS",
+      "evidence": [
+        "HV-007",
+        "HV-009"
+      ],
+      "status": "initial-mapping",
+      "next": "Validate current project direction and label capabilities, goals, and proposals distinctly."
+    },
+    {
+      "article_id": "history/the-angband-community",
+      "title": "The Angband Community",
+      "evidence": [
+        "HV-009",
+        "HV-010",
+        "HV-013"
+      ],
+      "status": "initial-mapping",
+      "next": "Expand historical community evidence and recheck active links before publishing."
+    },
+    {
+      "article_id": "history/credits",
+      "title": "Credits",
+      "evidence": [
+        "HV-001",
+        "HV-003",
+        "HV-007",
+        "HV-009"
+      ],
+      "status": "initial-mapping",
+      "next": "Verify names and roles in primary credits and repo history; omit obsolete contact details."
     }
   ]
 }

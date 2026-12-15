@@ -12,6 +12,18 @@ First pass against the collected archive and selected first-party project source
 
 ## What remains
 
-- Keep the Angband and AngbandOS narratives together under History. Do not invent History child article titles. Verify the release chronology and expand the AngbandOS commit timeline before drafting.
+- Keep the Angband and AngbandOS narratives within the five approved History articles. Verify release chronology and expand the AngbandOS commit timeline before drafting.
 - For Variants, fill a canonical record per verified project with source-backed author, earliest public release, last meaningful maintenance, source links, relationship type and two or three notable differences. Unknowns stay unknown. Generate the listing and tree from the same records, with one release-ordered child per listed and illustrated variant.
 - The Angband Catalog is active, not deferred. Its game data comes from native Angband, not variant materials. This cross-reference does not change the original 112 gameplay verification counts or any WordPress content.
+
+## Approved History article coverage
+
+| Article | Mapped evidence IDs | Next check |
+|---|---|---|
+| Origins of Angband | HV-001, HV-002, HV-004 | Verify additional release dates and port-vs-fork claims; distinguish the Warwick project from its first public release. |
+| AngbandOS Chronology | HV-005, HV-006, HV-007, HV-008, HV-009 | Read early commits and actual release records. Label work in progress separately from publicly released features. |
+| The Vision for AngbandOS | HV-007, HV-009 | Validate current project direction and label capabilities, goals, and proposals distinctly. |
+| The Angband Community | HV-009, HV-010, HV-013 | Expand historical community evidence and recheck active links before publishing. |
+| Credits | HV-001, HV-003, HV-007, HV-009 | Verify names and roles in primary credits and repo history; omit obsolete contact details. |
+
+For **The Angband Community**, the [official Angband site](https://rephial.org/) links to the [forums](https://angband.live/forums/) and [Angband Live](https://angband.live/). The community sites were checked on December 15, 2026. The preservation archive is evidence of preservation, not a measure of current participation.
