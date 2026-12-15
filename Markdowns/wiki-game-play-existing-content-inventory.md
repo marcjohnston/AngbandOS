@@ -5,7 +5,7 @@
 **WordPress site:** `259717578` (`https://angbandos.skarstech.com/wiki`)  
 **WordPress category:** Game Guide (category ID `1`)  
 **Inventory date:** 2026-12-13  
-**Related master document:** [Game Play Documentation Catalog](game-play-documentation-catalog.md)
+**Related master document:** [Game Play Documentation Catalog](wiki-game-play-documentation-catalog.md)
 
 ## 1. Purpose and interpretation
 
@@ -667,14 +667,14 @@ Do not copy old factual claims or tables into new Game Reference articles withou
 
 ## 6. Verified cross-reference coverage
 
-The live WordPress published-post inventory was checked on 2026-12-13. It contains exactly 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in AngbandOS Developer. Every post ID and title is matched to one row in the complete register in [game-play-legacy-article-cross-reference.md](game-play-legacy-article-cross-reference.md#7-verified-complete-register--all-146-published-wiki-posts).
+The live WordPress published-post inventory was checked on 2026-12-13. It contains exactly 146 posts: 135 in the legacy Game Guide category, eight in Game Designer, and three in AngbandOS Developer. Every post ID and title is matched to one row in the complete register in [wiki-game-play-legacy-article-cross-reference.md](wiki-game-play-legacy-article-cross-reference.md#7-verified-complete-register--all-146-published-wiki-posts).
 
 The Table of Contents in section 3 is the canonical naming authority. The cross-reference register is the record of where each historical post's material belongs. This verifies inventory coverage and editorial routing; it does not validate legacy factual claims against the current AngbandOS implementation.
 
 
 ## 7. Supplemental vanilla Angband documentation research
 
-External vanilla Angband documentation was reviewed to identify coverage gaps. The source URLs, article-to-topic mappings, and decisions are recorded in [Vanilla Angband Documentation Research](angband-catalog-vanilla-documentation-research.md). The resulting approved changes are incorporated in this Table of Contents: User Interface is section #2; the original baseline contained 59 Game Reference articles and 27 Angband Catalog articles; the canonical TOC above supersedes those historical counts. Eight individual Skill articles have been added; their exact behavior and scope must be validated against the current AngbandOS implementation.
+External vanilla Angband documentation was reviewed to identify coverage gaps. The source URLs, article-to-topic mappings, and decisions are recorded in [Vanilla Angband Documentation Research](wiki-angband-catalog-vanilla-documentation-research.md). The resulting approved changes are incorporated in this Table of Contents: User Interface is section #2; the original baseline contained 59 Game Reference articles and 27 Angband Catalog articles; the canonical TOC above supersedes those historical counts. Eight individual Skill articles have been added; their exact behavior and scope must be validated against the current AngbandOS implementation.
 
 ## 8. Approved editorial reconciliation (2026-12-14)
 

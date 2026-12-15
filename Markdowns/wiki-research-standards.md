@@ -2,7 +2,7 @@
 
 Status: Approved research plan; collection and implementation pending.
 Branch: dev. Production promotion is manual.
-Related: [Content and publishing architecture](angbandos-wiki-content-and-publishing-architecture.md).
+Related: [Content and publishing architecture](wiki-content-and-publishing-architecture.md).
 
 ## Scope and editorial policy
 Populate Getting Started, Game Reference (formerly Game Guide), Angband Catalog, and User Interface as needed using the approved TOC. Getting Started teaches practical progression; Game Reference explains mechanics; Angband Catalog identifies actual game entities. The original WordPress articles will be replaced with newly authored content, not migrated as finished articles. Preserve Downloads and Play Now destinations. Work on wiki-qa drafts; do not change production until approved. Preserve relevant legacy URLs with redirects.

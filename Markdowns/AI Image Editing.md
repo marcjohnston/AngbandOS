@@ -30,3 +30,7 @@ The workflow rejects edits that change the image's canvas dimensions. Supported 
 ## Important limitation
 
 Instruction-driven image generation is not a pixel-preserving graphics editor. The prompt asks the model to make only the requested change, but the model may still alter details outside the target area. Always inspect the pull-request image before merging. For edits requiring guaranteed pixel-level preservation, use a separately supplied mask or a deterministic graphics operation.
+
+## Wiki asset restriction
+
+For Wiki work, all creation, editing and masters use lossless PNG; WebP is final publishing only. The generic generative workflow is not appropriate for surgical button assembly. Follow [Wiki button image generation](wiki-button-image-generation-standard.md) and [Wiki colors](wiki-color-standard.md).

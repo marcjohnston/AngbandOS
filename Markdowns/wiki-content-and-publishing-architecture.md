@@ -4,7 +4,7 @@
 **Repository:** [marcjohnston/AngbandOS](https://github.com/marcjohnston/AngbandOS)  
 **Wiki:** https://angbandos.skarstech.com/wiki/  
 **Branch:** `dev`  
-**Related standard:** [angbandos-wiki-design-standard.md](angbandos-wiki-design-standard.md)
+**Related standard:** [wiki-design-standard.md](wiki-design-standard.md)
 
 This document extends the AngbandOS Wiki visual design standard with the approved content architecture, publishing workflows, documentation integration, and navigation requirements. It is a separate implementation specification; it does not replace the visual design standard.
 
@@ -25,7 +25,7 @@ Governing principles:
 - Generated documentation is an editorial input, not automatically authoritative finished content.
 - Existing content and valuable information must be preserved during redesign and migration.
 
-All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with Leonardo da Vinci-inspired pencil illustrations, as specified in the related visual design standard. This color palette applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
+All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with Leonardo da Vinci-inspired pencil illustrations, as specified in the related visual design standard. The [Wiki color standard](wiki-color-standard.md) is the sole palette authority and applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
 
 ## 2. Wiki sections and other site destinations
 
@@ -193,7 +193,7 @@ A person using the Game Designer or a tool that displays AngbandOS configuration
 WordPress publishing and Game Designer help must use the same naming rules. Derive links from the configuration type and optional property name without manually maintained URLs, documentation keys or per-article lookup tables.
 
 1. Start with `https://angbandos.skarstech.com/wiki/game-designer/`.
-2. Remove the terminal `GameConfiguration` suffix from the type name. Split PascalCase into words and apply the [Game Designer title conventions](game-play-existing-content-inventory.md#5-game-designer). Use the approved natural plural and terminology, including **Weighted Choices** for the WeightedRandom families.
+2. Remove the terminal `GameConfiguration` suffix from the type name. Split PascalCase into words and apply the [Game Designer title conventions](wiki-game-play-existing-content-inventory.md#5-game-designer). Use the approved natural plural and terminology, including **Weighted Choices** for the WeightedRandom families.
 3. Lowercase the title and join words with single hyphens to form the article slug.
 4. For property help, split the property identifier into words, lowercase them and join them with hyphens. Preserve the property's singular or plural form. Append one hyphen and the property slug to the article slug in the same path segment.
 
@@ -262,7 +262,7 @@ The implementation may change the existing theme, menus, page templates, plugins
 
 ## 6.1 Getting Started article template
 
-**Approved for Getting Started.** Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Almendra headings and readable homepage body type. Omit bylines, publication dates and comments.
+**Approved for Getting Started.** Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Palatino Linotype headings and readable homepage body type. Omit bylines, publication dates and comments.
 
 ### Article sequence
 
@@ -365,7 +365,7 @@ Investigate these against the actual AngbandOS source, current WordPress install
 
 This document defines the content architecture, publishing workflows, and integration requirements.
 
-The related `angbandos-wiki-design-standard.md` remains authoritative for the visual identity and presentation rules, including:
+The related `wiki-design-standard.md` remains authoritative for the visual identity and presentation rules, including:
 
 - Warm parchment and sepia palette for the Wiki only.
 - Fantasy manuscript / illustrated codex atmosphere.

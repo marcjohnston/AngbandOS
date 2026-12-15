@@ -22,7 +22,7 @@ The sections may have different navigation trees and subject-specific illustrati
 
 ## 2. Color standard
 
-The [AngbandOS Wiki Master Color Standard](angbandos-wiki-color-standard.md) is the sole authority for the nine exclusive RGB colors and mandatory image color validation. It supersedes all earlier palettes. No gradients, continuous tonal ranges, interpolation or additional colors are permitted. The original `Wiki Mock.webp` is a layout reference only.
+The [AngbandOS Wiki Master Color Standard](wiki-color-standard.md) is the sole authority for the approved RGB colors and mandatory image color validation. It supersedes all earlier palettes. No gradients, continuous tonal ranges, interpolation or additional colors are permitted. The original `Wiki Mock.webp` is a layout reference only.
 
 Maintain readable contrast and subtle decorative textures. Use raster PNG for decorative frames and nine-slice components; do not use SVG assets. Use binary transparency where needed and preserve thin asymmetrical linework where specified.
 
@@ -72,16 +72,9 @@ Visual elements may include:
 
 The design should feel crafted and atmospheric, not cluttered or difficult to use. Decorative elements must never interfere with reading, navigation, accessibility, or mobile layouts.
 
-### Enlarged initial capital standard
+### Typography
 
-Use Almendra Bold for fantasy-styled bold display typography, with enlarged initial capitals (raised initials, not drop caps).
-
-- Apply the treatment to the initial capital of every capitalized word in titles, headings, navigation buttons, section labels, and card titles throughout the Wiki, not merely the first word.
-- Set each initial to 165% of the surrounding font size and compress its horizontal scale to 75% of its natural enlarged width.
-- Keep initials baseline-aligned with the remaining letters. Compensate for the horizontal compression with appropriate letter-specific spacing to avoid excessive gaps or overlap.
-- Preserve title capitalization and leave lowercase connecting words (such as of, the, and and) unchanged. Do not enlarge internal capitals within a word.
-- Preserve the approved non-bold typography, ordinary body text, code, and icon-only navigation. Do not apply the treatment to the separate Game Site.
-- Verify multiword headings, wrapping, spacing, and readability at desktop and mobile widths. This is a site-wide design requirement for the homepage and all six Wiki sections, including article templates.
+Use Palatino Linotype for bold display typography and fixed-label button lettering. Preserve approved ordinary body and code typography. Follow the [button image generation standard](wiki-button-image-generation-standard.md) for button-specific settings.
 
 ## 5. Global site navigation
 
@@ -171,7 +164,7 @@ These are governing requirements for future Wiki design and content work:
 
 ## 11. Approved visual direction
 
-The approved visual direction is the original homepage mockup image, [Wiki Mock.png](Wiki%20Mock.png), stored alongside this document. Use this image as a layout reference for masthead, ornamentation, page framing, navigation, and homepage composition. For color, only the separate [master color standard](angbandos-wiki-color-standard.md) take precedence.
+The approved visual direction is the original homepage mockup image, [Wiki Mock.png](Wiki%20Mock.png), stored alongside this document. Use this image as a layout reference for masthead, ornamentation, page framing, navigation, and homepage composition. For color, only the separate [master color standard](wiki-color-standard.md) take precedence.
 
 ![Approved AngbandOS Wiki layout mockup](Wiki%20Mock.png)
 
@@ -186,4 +179,4 @@ Treat the linked mockup as the visual reference for overall composition and atmo
 
 ## 12. Wiki media asset namespace
 
-The [AngbandOS Wiki Asset Namespace Standard](angbandos-wiki-asset-namespace-standard.md) is the authoritative reference for Wiki asset filenames, lowercase `wiki-` namespace, versioning, and nine-slice suffixes. It supersedes the previous uppercase `Wiki-` prefix and PNG-only rule for all assets. Nine-slice components must remain lossless PNG; SVG is prohibited.
+The [AngbandOS Wiki Asset Namespace Standard](wiki-asset-namespace-standard.md) is the authoritative reference for Wiki asset filenames, lowercase `wiki-` namespace, versioning, and nine-slice suffixes. It supersedes the previous uppercase `Wiki-` prefix. All image work and masters use lossless PNG; WebP is reserved for final publishing derivatives. SVG is prohibited.

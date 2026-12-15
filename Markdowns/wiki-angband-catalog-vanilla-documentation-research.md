@@ -5,7 +5,7 @@
 **Target:** Vanilla Angband, using the current official manual (v4.2.6) as the primary reference.  
 **Repository:** [marcjohnston/AngbandOS](https://github.com/marcjohnston/AngbandOS)  
 **Working branch:** `dev`  
-**Related Table of Contents:** [Game Play — Existing WordPress Content Inventory](game-play-existing-content-inventory.md#table-of-contents)
+**Related Table of Contents:** [Game Play — Existing WordPress Content Inventory](wiki-game-play-existing-content-inventory.md#table-of-contents)
 
 ## 1. Purpose and scope
 
@@ -46,7 +46,7 @@ The following source pages contain useful material that maps to articles already
 
 ## 4. Gap analysis that informed the Table of Contents
 
-This section preserves the original gap analysis. The approved decisions in section 7 supersede its earlier proposed status. The canonical Table of Contents in [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md#table-of-contents) is authoritative.
+This section preserves the original gap analysis. The approved decisions in section 7 supersede its earlier proposed status. The canonical Table of Contents in [wiki-game-play-existing-content-inventory.md](wiki-game-play-existing-content-inventory.md#table-of-contents) is authoritative.
 
 ### 4.1 Game Reference recommendations
 
@@ -92,7 +92,7 @@ The official manual and its content reference exposed game-specific subject fami
 
 ## 7. Approved Table of Contents decisions (2026-12-13)
 
-The following decisions supersede the earlier proposed-gap status in section 4 and are reflected in the canonical Table of Contents in [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md#table-of-contents).
+The following decisions supersede the earlier proposed-gap status in section 4 and are reflected in the canonical Table of Contents in [wiki-game-play-existing-content-inventory.md](wiki-game-play-existing-content-inventory.md#table-of-contents).
 
 ### User Interface — new top-level section #2
 

@@ -1,7 +1,7 @@
 # AngbandOS Wiki — Complete Published Article Cross-Reference
 
 **Branch:** `dev`  
-**Source inventory:** [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md)  
+**Source inventory:** [wiki-game-play-existing-content-inventory.md](wiki-game-play-existing-content-inventory.md)  
 **Scope:** All 146 published Wiki posts across the legacy Game Guide category, Game Designer, and AngbandOS Developer. Each published post ID and title is checked against the live WordPress inventory; duplicate topical placement is consolidated to one row in the complete register.  
 **Purpose:** Determine whether each legacy Game Reference article has a sensible destination in the current framework-mechanics candidate list, and identify gaps.
 
@@ -318,7 +318,7 @@ This avoids treating all 146 published posts as 146 required articles. Many shou
 
 ## 7. Verified complete register — all 146 published Wiki posts
 
-The following register is the authoritative one-row-per-post cross-reference. Post IDs and titles were retrieved from the live WordPress published inventory on 2026-12-13. It includes all 135 Game Reference-category posts, all eight Game Designer posts, and all three AngbandOS Developer posts. The intended destination is aligned with the canonical six-area **Table of Contents** in [game-play-existing-content-inventory.md](game-play-existing-content-inventory.md#3-table-of-contents).
+The following register is the authoritative one-row-per-post cross-reference. Post IDs and titles were retrieved from the live WordPress published inventory on 2026-12-13. It includes all 135 Game Reference-category posts, all eight Game Designer posts, and all three AngbandOS Developer posts. The intended destination is aligned with the canonical six-area **Table of Contents** in [wiki-game-play-existing-content-inventory.md](wiki-game-play-existing-content-inventory.md#3-table-of-contents).
 
 A destination can identify multiple articles when a legacy post spans several subjects. "Deferred" means a future Angband Catalog subject not yet approved as a Table of Contents article; "Out of scope" means the post does not belong in the six-area Table of Contents. These are explicit dispositions, not missing cross-reference entries.
 
