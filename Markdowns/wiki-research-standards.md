@@ -75,3 +75,12 @@ Approved 2026-12-14: Whenever official Angband documentation conflicts with the 
 
 ## Expanded research scope and calculation ownership
 Approved 2026-12-14: User Interface is now in scope for topic extraction, source mapping and article population as needed. Keyboard assignments, keysets, command input and interface customization belong to User Interface. Gameplay calculations and numerical formulas belong to Angband Catalog and will be updated later against the implementation and configurations; retain their source references and mark numerical verification deferred. Game Reference explains mechanics conceptually and may link to Catalog calculations. Existing TOC approval requirements remain in force; propose new articles where needed rather than silently changing the TOC. Game Designer and AngbandOS Developer remain deferred.
+
+
+## American English and game-message accuracy
+
+Approved 2026-12-14. American English is mandatory throughout AngbandOS Wiki documentation, including drafts, headings, captions, metadata and source-derived prose. Americanize material adapted from documentation sources; do not reproduce British spelling in published source-derived prose or present an altered passage as a verbatim quotation. Preserve immutable original research archives unchanged.
+
+Messages rendered by AngbandOS must be quoted exactly as displayed, including spelling and punctuation. Any British spelling produced by AngbandOS is a software defect, not an acceptable language convention. Mark such occurrences in article research and verification records with a spelling-defect annotation, including the exact rendered message, expected American spelling, source location or symbol when known, and verification commit. Do not silently correct a quoted game message or imply that the defect has been fixed. Remove the defect annotation only after verifying the correction. Exact technical identifiers must not be silently renamed in documentation; flag British-spelled identifiers for review and avoid them in ordinary prose.
+
+Validate authored documentation for British spelling before publication. The exact rendered-message exception must be explicitly identified; historical archives are exempt solely for archival integrity. Defect markup and automated validation implementation remain pending.
