@@ -24,7 +24,8 @@
     "implementation-verification-13.md",
     "implementation-verification-14.md",
     "implementation-verification-15.md",
-    "implementation-verification-16.md"
+    "implementation-verification-16.md",
+    "implementation-verification-17.md"
   ],
   "articles": [
     {
@@ -4303,7 +4304,7 @@
       "article_id": "cat/ammunition",
       "section": "Angband Catalog",
       "title": "Ammunition",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-036",
@@ -4361,10 +4362,59 @@
               "symbol": "launcher ammo type"
             }
           ]
+        },
+        {
+          "check_id": "I-220",
+          "claim": "Per-kind names, dice, compatible egos and breakage.",
+          "result": "Reconciled all nine base kinds. Shots, arrows and bolts use different base breakage; fixed-artifact exemption is separate. Holy Might applies to only five named base kinds, not the whole category. Kind level is not the drop allocation floor.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1249,
+                1360
+              ],
+              "symbol": "ammunition kinds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object_base.txt",
+              "lines": [
+                24,
+                41
+              ],
+              "symbol": "base breakage"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/ego_item.txt",
+              "lines": [
+                565,
+                685
+              ],
+              "symbol": "ego eligibility"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-attack.c",
+              "lines": [
+                55,
+                77
+              ],
+              "symbol": "breakage"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-ammunition-launchers-diggers-verification.json"
         }
       ],
       "remaining": [
-        "Inspect base damage, breakage and ego eligibility per type; review numbers separately."
+        "Catalog names, base values and compatibility were verified against the pinned standard build and source; no claim is made about real-time combat, individual drops, procedural store inventory, or interactive outcomes."
       ]
     },
     {
@@ -4748,7 +4798,7 @@
       "article_id": "cat/bows-and-launchers",
       "section": "Angband Catalog",
       "title": "Bows and Launchers",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-037",
@@ -4786,10 +4836,59 @@
               "symbol": "launcher attributes"
             }
           ]
+        },
+        {
+          "check_id": "I-221",
+          "claim": "Per-kind launcher ammo, multipliers, fixed artifacts and ego scope.",
+          "result": "Five base launchers and six fixed variants reconcile. Four basic launchers have explicit normal vendor stock records; absence of a record for Heavy Crossbow is not proof it can never be sold. Base and fixed multipliers are recorded separately.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1187,
+                1242
+              ],
+              "symbol": "launcher pval and ammo flags"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                1280,
+                1362
+              ],
+              "symbol": "fixed launchers"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/ego_item.txt",
+              "lines": [
+                492,
+                562
+              ],
+              "symbol": "launcher egos"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-calcs.c",
+              "lines": [
+                2254,
+                2275
+              ],
+              "symbol": "applied multiplier and ammo type"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-ammunition-launchers-diggers-verification.json"
         }
       ],
       "remaining": [
-        "Verify per-kind parameters and artifact/ego availability."
+        "Catalog names, base values and compatibility were verified against the pinned standard build and source; no claim is made about real-time combat, individual drops, procedural store inventory, or interactive outcomes."
       ]
     },
     {
@@ -4892,7 +4991,7 @@
       "article_id": "cat/digging-tools",
       "section": "Angband Catalog",
       "title": "Digging Tools",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-094",
@@ -4920,10 +5019,69 @@
               "symbol": "digger base flags"
             }
           ]
+        },
+        {
+          "check_id": "I-222",
+          "claim": "Per-kind tool values, fixed artifacts and how tunneling selects tools.",
+          "result": "Three base kinds, two fixed digging artifacts, two digging ego templates. Tunneling can compare carried melee weapons and temporarily use a better digger if the equipped weapon is removable. Melee dice do not determine digging effectiveness.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1369,
+                1404
+              ],
+              "symbol": "digger kinds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                1364,
+                1398
+              ],
+              "symbol": "fixed diggers"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/ego_item.txt",
+              "lines": [
+                691,
+                711
+              ],
+              "symbol": "digging ego eligibility"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-util.c",
+              "lines": [
+                740,
+                790
+              ],
+              "symbol": "find best digger"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-cave.c",
+              "lines": [
+                523,
+                568
+              ],
+              "symbol": "temporary tunneling swap"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-ammunition-launchers-diggers-verification.json"
         }
       ],
       "remaining": [
-        "Trace tunneling and tool selection, plus per-tool and ego effects."
+        "Catalog names, base values and compatibility were verified against the pinned standard build and source; no claim is made about real-time combat, individual drops, procedural store inventory, or interactive outcomes."
       ]
     },
     {
