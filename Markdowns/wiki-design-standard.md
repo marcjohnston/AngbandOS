@@ -101,7 +101,7 @@ Sidebar behavior and presentation:
 
 - Show the current documentation area clearly.
 - Organize articles hierarchically into understandable groups.
-- Indicate the current page and its parent section.
+- Preserve the current page and parent section semantically and through expansion state; do not add persistent selection decoration to TOC section headings.
 - Support nested entries where the documentation hierarchy requires them.
 - Remain usable on smaller screens, where it may collapse into an accessible navigation control.
 
@@ -183,3 +183,30 @@ Treat the linked mockup as the visual reference for overall composition and atmo
 ## 12. Wiki media asset namespace
 
 The [AngbandOS Wiki Asset Namespace Standard](wiki-asset-namespace-standard.md) is the authoritative reference for Wiki asset filenames, lowercase `wiki-` namespace, versioning, and nine-slice suffixes. It supersedes the previous uppercase `Wiki-` prefix. All image work and masters use lossless PNG; WebP is reserved for final publishing derivatives. SVG is prohibited.
+
+## 13. Approved WordPress TOC and frame rendering requirements (December 15, 2026)
+
+These requirements supersede earlier conflicting interaction or frame styling guidance. Preserve them during content-only changes, template revisions and stylesheet refactoring.
+
+### TOC interaction and geometry
+
+- Section headings use background highlighting only on hover. No hover underline, persistent selection box, selection background or mouse-focus outline. Expanded and collapsed headings use identical styling except for the disclosure arrow. Preserve keyboard-visible focus indicators and semantic navigation state.
+- Article links retain hover highlighting without underlining.
+- Preserve existing horizontal section dividers exactly, including their color, thickness, length and positioning. Do not introduce vertical borders. The approved QA implementation retains the existing divider declaration `1px solid #817A71` and hover background `#D6CBBE`. These are existing implementation values to preserve, not additions to the master artwork palette; do not silently recolor them.
+- Use 5px top and bottom padding on each TOC summary and 5px top and bottom padding on its enclosing details element. This provides equal internal highlight padding and equal unhighlighted spacing above and below collapsed headings, without changing the original total vertical spacing. Scope these rules to the TOC.
+- The TOC grows naturally when sections expand: height auto, no maximum height, visible overflow, no internal scrollbar. The enclosing decorative frame must grow with its content; text must never extend across the bottom frame.
+
+### Heavy and light frame rendering
+
+- All decorative frame containers must have transparent backgrounds so the underlying page parchment texture shows through exterior transparent pixels. Do not add solid or translucent parchment fills to the container. Preserve intentional artwork backgrounds and interactive hover fills.
+- The heavy nine-slice frame uses a 1px overlap at each adjoining edge to eliminate visible seams caused by independent browser scaling/positioning. Keep corner dimensions and positions fixed; extend horizontal and vertical edge spans by 2px total, centered, and extend the center slice by 2px in both dimensions. Preserve the existing corner-first background layer order and nonrepeating slices.
+- QA CSS reference: `--w:calc(100% - 2 * var(--c) + 2px)` and `--h:calc(100% - 2 * var(--c) + 2px)`. Preserve asset-specific corner sizes (42px for the main heavy frame, 28px for the TOC and narrow-screen heavy frames) and existing content padding.
+- The overlap is a rendering correction only; do not change, regenerate, or overlap the source PNG slices themselves. See the [asset namespace standard](wiki-asset-namespace-standard.md).
+
+### Regression checks before publishing
+
+- On QA, hover, click, expand and collapse TOC headings; check keyboard focus separately. Verify balanced spacing, unchanged dividers and no persistent mouse selection decoration or underline.
+- Expand a long TOC section and confirm the frame follows the content without clipping or internal scrolling.
+- Inspect all four corners and edges of each heavy frame at multiple viewport widths and browser zoom levels for white seams or dark overlap artifacts.
+- Inspect the exterior of heavy and light frames for uninterrupted underlying parchment texture; confirm that no container background masks transparent asset pixels.
+- Verify existing images, links, masthead, buttons, cards, colors and layout remain unchanged outside the authorized scope. Read back saved CSS and distinguish that check from actual browser visual verification. Do not promote QA changes to production without user authorization.
