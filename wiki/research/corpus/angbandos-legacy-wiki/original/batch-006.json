@@ -1,0 +1,246 @@
+{
+  "source": "production public rendered article HTML",
+  "retrieved": "2026-12-14",
+  "documents": [
+    {
+      "id": 628,
+      "status": "publish",
+      "date": "2023-05-23T03:42:12",
+      "modified": "2023-05-23T03:42:14",
+      "link": "https://angbandos.skarstech.com/wiki/magical-object-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Magical Object Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Activate an object</strong> (<code>A</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">You have heard rumors of special weapons and armor deep in the Pits, items that can let you breathe fire like a dragon or light rooms with just a thought. Should you ever be lucky enough to find such an item, this command will let you activate its special ability. Special abilities can only be used if you are wearing or wielding the item. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Aim a wand </strong>(<code>a</code>) or <strong>Zap a wand</strong> (<code>z</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Wands must be aimed in a direction to be used. Wands are magical devices, and therefore there is a chance you will not be able to figure out how to use them if you aren’t good with magical devices. They will fire a shot that affects the first object or creature encountered or fire a beam that affects anything in a given direction, depending on the wand. An obstruction such as a door or wall will generally stop the effects from traveling any farther. This command requires a direction and can use a target. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Use a staff </strong>(<code>u</code>) or <strong>Zap a staff </strong>(<code>Z</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command will use a staff. A staff is normally very similar to a scroll, in that they normally either have an area effect or affect a specific object. Staves are magical devices, and there is a chance you will not be able to figure out how to use them. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Zap a rod</strong> (<code>z</code>) or <strong>Activate a rod</strong> (<code>a</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Rods are extremely powerful magical items, which cannot be burnt or shattered, and which can have either staff-like or wand-like effects, but unlike staves and wands, they don’t have charges. Instead, they draw on the ambient magical energy to recharge themselves, and therefore can only be activated once every few turns. The recharging time varies depending on the type of rod. This command may require a direction (depending on the type of rod, and whether you are aware of its type) and can use a target. This command takes some energy.</p>\n"
+    },
+    {
+      "id": 626,
+      "status": "publish",
+      "date": "2023-05-23T03:41:31",
+      "modified": "2023-05-23T03:41:33",
+      "link": "https://angbandos.skarstech.com/wiki/object-manipulation-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Object Manipulation Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Eat some food</strong> (<code>E</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">You must eat regularly to prevent starvation. There is a hunger meter at the bottom of the screen, which says “Fed” and gives a percentage in most circumstances. If you go hungry long enough, you will become weak, then start fainting, and eventually, you may well die of starvation (accompanied by increasingly alarming messages on your hunger meter). It is also possible to be “Full”, which will make you move slowly; more slowly the fuller you get. You may use this command to eat food in your inventory. Note that you can sometimes find food in the dungeon, but it is not always wise to eat strange food. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Fuel your lantern/torch </strong>(<code>F</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you are using a lantern and have flasks of oil in your pack, then you can “refuel” them with this command. Torches and Lanterns are limited in their maximal fuel. In general, two flasks will fully fuel a lantern. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Quaff a potion </strong>(<code>q</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Use this command to drink a potion. Potions affect the player in various ways, but the effects are not always immediately obvious. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Read a scroll </strong>(<code>r</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Use this command to read a scroll. Scroll spells usually have an area effect, except for a few cases where they act on other objects. Reading a scroll causes the parchment to disintegrate as the scroll takes effect. Most scrolls which prompt for more information can be aborted (by pressing escape), which will stop reading the scroll before it disintegrates. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Inscribe an object </strong>(<code>{</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command inscribes a string on an object. The inscription is displayed inside curly braces after the object description. The inscription is limited to the particular object (or pile) and is not automatically transferred to all similar objects. Under certain circumstances, Angband will display “fake” inscriptions on certain objects (‘tried’, ‘empty’) when appropriate. These “fake” inscriptions remain all the time, even if the player chooses to add a “real” inscription on top of it later.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In addition, Angband will place the inscription ‘??’ on an object for you if the object has a property (or “rune”) that you have not learned yet. This inscription will remain until you know all the runes on the object.</p>\n\n\n\n<p class=\"wp-block-paragraph\">An item labeled as ‘{empty}’ was found to be out of charges, and an item labeled as ‘{tried}’ is a “flavored” item which the character has used, but whose effects are unknown. Certain inscriptions have a meaning to the game, see ‘@#’, ‘@x#’, ‘!*’, and ‘!x’, in the section on inventory object selection.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Uninscribe an object </strong>(<code>}</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command removes the inscription on an object. This command will have no effect on “fake” inscriptions added by the game itself.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Toggle ignore </strong>(<code>K</code>) or <strong>Toggle ignore </strong>(<code>O</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command will toggle ignore settings. If on, all ignored items will be hidden from view. If off, all items will be shown regardless of their ignore setting. See the customize section for more info.</p>\n"
+    },
+    {
+      "id": 624,
+      "status": "publish",
+      "date": "2023-05-23T03:40:29",
+      "modified": "2023-05-23T03:40:31",
+      "link": "https://angbandos.skarstech.com/wiki/spell-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Spell Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Browse a book</strong> (<code>b</code>) or <strong>Peruse a book</strong> (<code>P</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Each class has books it can read and books it cannot; except for warriors, who cannot read any books. When this command is used, all of the spells contained in the selected book are displayed, along with information such as their level, the amount of mana required to cast them, and whether or not you know the spell.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Gain new spells</strong> (<code>G</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Use this command to actually learn new spells. When you are able to learn new spells, the word “Study” will appear on the status line at the bottom of the screen. If you have a book in your possession, containing spells which you may learn, then you may choose to study that book. Most classes may actually choose which spell to study, but if you are a priest or paladin, your gods will choose a prayer for you. There are five books of each realm, but hybrid classes &#8211; paladins, rogues, rangers and blackguards &#8211; can only cast from two or three of these. Higher level books are normally found only in the dungeon. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Cast a spell</strong> (<code>m</code> in both keysets)</p>\n\n\n\n<p class=\"wp-block-paragraph\">To cast a spell, you must have previously learned the spell and must have in your inventory a book from which the spell can be read. Each spell has a chance of failure which starts out fairly large but decreases as you gain levels. If you don’t have enough mana to cast a spell, you will be prompted for confirmation. If you decide to go ahead, the chance of failure is greatly increased, and you may wind up paralyzed for several turns. Since you must read the spell from a book, you cannot be blind or confused while casting, and there must be some light present. This command takes some energy: the higher your level, the less it takes, but the higher the spell level, the more it takes.</p>\n"
+    },
+    {
+      "id": 622,
+      "status": "publish",
+      "date": "2023-05-23T03:39:55",
+      "modified": "2023-05-23T03:39:57",
+      "link": "https://angbandos.skarstech.com/wiki/alter-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Alter Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Tunnel </strong>(<code>T</code>) or <strong>Tunnel </strong>(‘^t’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Tunnelling or mining is a very useful art. There are many kinds of rock, with varying hardness, including permanent rock (permanent), granite (very hard), quartz veins (hard), magma veins (soft), and rubble (very soft). Quartz and Magma veins may be displayed in a special way, and may sometimes contain treasure, in which case they will be displayed in a different way. Rubble sometimes covers an object but is easy to tunnel through, even with your bare hands. Tunnelling ability increases with strength and weapon weight. If you have a digging tool in your pack, the game will automatically use this to dig. This command may take a count, requires a direction, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Open a door or chest</strong> (<code>o</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">To open an object such as a door or chest, you must use this command. If the object is locked, you will attempt to pick the lock based on your disarming ability. If you open a trapped chest without disarming the traps first, the trap will be set off. Opening will automatically attempt to pick any door locks. You may need several tries to open a door or chest. This command may take a count, requires a direction, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Close a door</strong> (<code>c</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Non-intelligent and some other creatures cannot open doors, so shutting doors can be quite valuable. Furthermore, monsters cannot see you behind closed doors, so closing doors may allow you to buy some time without being attacked. Broken doors cannot be closed. This command may take a count, requires a direction, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Disarm a trap or chest, or lock a door</strong> (<code>D</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">You can attempt to disarm traps on the floor or on chests. If you fail, there is a chance that you will blunder and set it off. You can only disarm a trap after you have found it. The command can also be used to lock a closed door, which will create a hindrance for monsters. Even if many monsters will be able to pick the lock or bash the door down, it will often take them some time. This command may take a count, requires a direction, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Alter </strong>(<code>+</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This special command allows the use of a single keypress to select any of the “obvious” commands above (attack, tunnel, bash, open, disarm), and, by using keymaps, to combine this keypress with directions. In general, this allows the use of the “control” key plus the appropriate “direction” key (including the roguelike direction keys in roguelike mode) as a kind of generic “alter the terrain feature of an adjacent grid” command. This command may take a count, requires a direction, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Steal </strong>(<code>s</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command is only available to rogues, and allows them to try and steal from a monster. Stealing works better when the player is stealthy and faster than the target monster, and best of all when the victim is asleep. A failed theft will wake the monster; if you really bungle the attempt, the monster may shout out in anger. This command requires a direction and takes some energy.</p>\n"
+    },
+    {
+      "id": 620,
+      "status": "publish",
+      "date": "2023-05-23T03:39:04",
+      "modified": "2023-05-23T03:39:06",
+      "link": "https://angbandos.skarstech.com/wiki/resting-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Resting Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Stay still (with pickup)</strong> (<code>,</code>) or <strong>Stay still (with pickup)</strong> (<code>.</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Stays in the same square for one move. If you normally pick up objects you encounter, you will pick up whatever you are standing on. You may also use the <code>5</code> key (both keysets). This command may take a count, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Get objects</strong> (<code>g</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Pick up objects and gold on the floor beneath you. Picking up gold takes no time, and objects take 1/10th of a normal turn each (maximum time cost is a full turn). You may pick up objects until the floor is empty or your backpack is full.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Rest </strong>(<code>R</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Resting is better for you than repeatedly staying still, and can be told to automatically stop after a certain amount of time, or when various conditions are met. In any case, you always wake up when anything disturbing happens, or when you press any key. To rest, enter the Rest command, followed by the number of turns you want to rest, or&nbsp;<code>*</code>&nbsp;to rest until your hitpoints and mana are restored, or&nbsp;<code>&amp;</code>&nbsp;to rest until you are fully “healed”. This command may take an argument (used for the number of turns to rest), and takes some energy.</p>\n"
+    },
+    {
+      "id": 618,
+      "status": "publish",
+      "date": "2023-05-23T03:38:26",
+      "modified": "2023-05-23T03:38:28",
+      "link": "https://angbandos.skarstech.com/wiki/movement-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Movement Commands",
+      "content": "\n<p class=\"wp-block-paragraph\">Moving (arrow keys, number keys) or (arrow keys, number keys, ‘yuhjklbn’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This causes you to move one step in a given direction. If the square you wish to move into is occupied by a monster, you will attack it. If the square is occupied by a door or a trap you may attempt to open or disarm it if the appropriate option is set. Preceding this command with CTRL will cause you to attack in the appropriate direction, but will not move your character if no monster is there. These commands take some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Walk </strong>(<code>W</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">The walk command lets you willingly walk into a trap or a closed door, without trying to open or disarm it. This command may take a count, requires a direction, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Run </strong>(<code>.</code>) or <strong>Run </strong>(<code>,</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command will move in the given direction, following any bends in the corridor, until you either have to make a “choice” between two directions or you are disturbed. You can configure what will disturb you by setting the disturbance options. You may also use shift plus the “roguelike” direction keys (roguelike keyset), or shift plus the “original” direction keys on the keypad (both keysets, some machines) to run in a direction. This command may take an argument, requires a direction, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Go up staircase </strong>(<code>&lt;</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Climbs up an up staircase you are standing on. There is always at least one staircase going up on every level except for the town level (this doesn’t mean it’s easy to find). Going up a staircase will take you to a new dungeon level unless you are at 50 feet (dungeon level 1), in which case you will return to the town level. Note that whenever you leave a level (not the town), you will never find it again. This means that for all intents and purposes, any objects on that level are destroyed. This includes artifacts unless the “Lose artifacts when leaving level” option was turned off when your character was created, in which case the artifacts may show up again later. The option to lose artifacts is off in the default configuration. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Go down staircase</strong> (<code>></code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Descends a down staircase you are standing on. There are always at least one staircase going down on each level, except for the town which has only one, and “quest” levels, which have none until the quest monster is killed. Going down a staircase will take you to a new dungeon level. See “Go Up Staircase” for more info. This command takes some energy.</p>\n"
+    },
+    {
+      "id": 616,
+      "status": "publish",
+      "date": "2023-05-23T03:37:45",
+      "modified": "2023-05-23T03:37:48",
+      "link": "https://angbandos.skarstech.com/wiki/inventory-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Inventory Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Inventory list</strong> (<code>i</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Displays a list of objects being carried but not equipped. You can carry up to 23 different items, not counting those in your equipment. Often, many identical objects can be “stacked” into a “pile” which will count as a single item. Each object has a weight, and if you carry more objects than your strength permits, you will begin to slow down. The amount of weight you can still carry without being overencumbered, or the amount of extra weight you are currently carrying is displayed at the top of the screen.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Equipment list</strong> (<code>e</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Use this command to display a list of the objects currently being used by your character. The standard body (which all races currently have) has 12 slots for equipment. Every equipment slot corresponds to a different location on the body, and each of which may contain only one object at a time, and each of which may only contain objects of the proper “type”. For the standard body these are WEAPON (weapon), BOW (missile launcher), RING (ring) (two of these), AMULET (amulet), LIGHT (light source), BODY_ARMOR (armor), CLOAK (cloak), SHIELD (shield), HAT (helmet), GLOVES (gloves), BOOTS (boots). You must be wielding/wearing certain objects to take advantage of their special powers.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Quiver list</strong> (<code>|</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Missiles that you carry will automatically be put in your quiver. The quiver has 10 slots; it also takes up inventory space, so every 40 missiles will reduce your number of inventory slots by 1.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Drop an item</strong> (<code>d</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This drops an item from your inventory or equipment onto the dungeon floor. If the floor spot you are standing on already has an object in it, Angband will attempt to drop the item onto an adjacent space. Doors and traps are considered objects for the purpose of determining if the space is occupied. This command may take a quantity, and takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Ignore an item </strong>(<code>k</code>) or <strong>Ignore an item </strong>(‘^d’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This ignores an item in your inventory or on the dungeon floor. If the selected pile contains multiple objects, you may specify a quantity. When ignored, the game will sometimes prompt you whether to ignore only this item or all others like it. If the second option is chosen, all similar items on the floor and in your inventory will be ignored. To view all items regardless of whether they are ignored, you can use <code>K</code> to toggle the ignore setting on and off.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Wear/Wield equipment</strong> (<code>w</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">To wear or wield an object in your inventory, use this command. Since only one object can be in each slot at a time, if you wear or wield an item into a slot which is already occupied, the old item will be first be taken off, and may in fact be dropped if there is no room for it in your inventory. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Take off equipment</strong> (<code>t</code>) or <strong>Take off equipment</strong> (<code>T</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Use this command to take off a piece of equipment and return it to your inventory. Occasionally, you will run into a cursed item which cannot be removed. These items normally penalize you in some way and cannot be taken off until the curse is removed. If there is no room in your inventory for the item, your pack will overflow and you will drop the item after taking it off. You may also remove ammunition from your quiver with this command. This command takes some energy.</p>\n"
+    },
+    {
+      "id": 606,
+      "status": "publish",
+      "date": "2023-05-23T03:33:11",
+      "modified": "2023-05-23T03:33:13",
+      "link": "https://angbandos.skarstech.com/wiki/shape-changes/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Shape Changes",
+      "content": "\n<p class=\"wp-block-paragraph\">Some classes, objects, or races may allow your character to change shape: becoming, for instance, a fox or a wolf. While in the alternate shape, your character will not have access to items in the pack or quiver and will not be able to access items on the floor except for eating or pickup. The items your character was wearing upon changing shape will remain equipped and continue to affect the character’s statistics, resistances, number of blows, and damage. Your character will not be able to activate any equipped items while in the alternate shape. To have your character change back to normal, cast a spell or use one of the commands, like drop, that uses an item.</p>\n"
+    },
+    {
+      "id": 604,
+      "status": "publish",
+      "date": "2023-05-23T03:32:52",
+      "modified": "2023-05-23T03:32:54",
+      "link": "https://angbandos.skarstech.com/wiki/selection-of-objects/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Selection of Objects",
+      "content": "\n<p class=\"wp-block-paragraph\">Many commands will also prompt for a particular object to be used. For example, the command to read a scroll will ask you which of the scrolls that you are carrying that you wish to read. In such cases, the selection is made by typing a letter of the alphabet (or a number if choosing from the quiver). The prompt will indicate the possible letters/numbers, and you will also be shown a list of the appropriate items. Often you will be able to press&nbsp;<code>/</code>&nbsp;to switch between inventory and equipment, or&nbsp;<code>|</code>&nbsp;to select the quiver, or&nbsp;<code>-</code>&nbsp;to select the floor. Using the right arrow also rotates selection between equipment, inventory, quiver, floor and back to equipment; the left arrow rotates in the opposite direction.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The particular object may be selected by an upper case or a lower case letter. If lower case is used, the selection takes place immediately. If upper case is used, then the particular option is described, and you are given the option of confirming or retracting that choice. Upper case selection is thus safer, but requires an extra key stroke.</p>\n"
+    },
+    {
+      "id": 602,
+      "status": "publish",
+      "date": "2023-05-23T03:32:38",
+      "modified": "2023-05-23T03:32:40",
+      "link": "https://angbandos.skarstech.com/wiki/command-counts/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Command Counts",
+      "content": "\n<p class=\"wp-block-paragraph\">Some commands can be executed a fixed number of times by preceding them with a count. Counted commands will execute until the count expires, until you type any character, or until something significant happens, such as being attacked. Thus, a counted command doesn’t work to attack another creature. While the command is being repeated, the number of times left to be repeated will flash by on the line at the bottom of the screen.</p>\n\n\n\n<p class=\"wp-block-paragraph\">To give a count to a command, type 0, the repeat count, and then the command. If you want to give a movement command and you are using the original command set (where the movement commands are digits), press space after the count and you will be prompted for the command. The open, tunnel, disarm, alter, and close commands default to having a repeat count of 99; all other commands default to not repeating at all.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Counted commands are very useful for time consuming commands, as they automatically terminate on success, or if you are attacked. You may also terminate any counted command (or resting or running), by typing any character. This character is ignored, but it is safest to use a ‘SPACE’ or ‘ESCAPE’ which are always ignored as commands in case you type the command just after the count expires.</p>\n"
+    },
+    {
+      "id": 600,
+      "status": "publish",
+      "date": "2023-05-23T03:32:22",
+      "modified": "2023-05-23T03:32:24",
+      "link": "https://angbandos.skarstech.com/wiki/special-keys/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Special Keys",
+      "content": "\n<p class=\"wp-block-paragraph\">Certain special keys may be intercepted by the operating system or the host machine, causing unexpected results. In general, these special keys are control keys, and often, you can disable their special effects.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you are playing on a UNIX or similar system, then ‘Ctrl-c’ will interrupt Angband. The second and third interrupt will induce a warning bell, and the fourth will induce both a warning bell and a special message, since the fifth will either quit without saving (if Angband was compiled without the SETGID option which puts the save files in a shared location for all users) or kill your character (if Angband was compiled with the SETGID option). Also, ‘Ctrl-z’ will suspend the game, and return you to the original command shell, until you resume the game with the ‘fg’ command. The ‘Ctrl-\\’ and ‘Ctrl-d’ and ‘Ctrl-s’ keys should not be intercepted.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It is often possible to specify “control-keys” without actually pressing the control key, by typing a caret (<code>^</code>) followed by the key. This is useful for specifying control-key commands which might be caught by the operating system as explained above.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Pressing backslash (<code>\\</code>) before a command will bypass all keymaps, and the next keypress will be interpreted as an “underlying command” key, unless it is a caret (<code>^</code>), in which case the keypress after that will be turned into a control-key and interpreted as a command in the underlying Angband keyset. The backslash key is useful for creating actions which are not affected by any keymap definitions that may be in force, for example, the sequence&nbsp;<code>\\</code>&nbsp;+&nbsp;<code>.</code>&nbsp;+&nbsp;<code>6</code>&nbsp;will always mean “run east”, even if the&nbsp;<code>.</code>&nbsp;key has been mapped to a different underlying command.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The&nbsp;<code>0</code>&nbsp;and&nbsp;<code>^</code>&nbsp;and&nbsp;<code>\\</code>&nbsp;keys all have special meaning when entered at the command prompt, and there is no “useful” way to specify any of them as an “underlying command”, which is okay, since they would have no effect.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For many input requests or queries, the special character ‘ESCAPE’ will abort the command. The ‘[y/n]’ prompts may be answered with&nbsp;<code>y</code>&nbsp;or&nbsp;<code>n</code>, or ‘escape’. The ‘-more-’ message prompts may be cleared (after reading the displayed message) by pressing ‘ESCAPE’, ‘SPACE’, ‘RETURN’, ‘LINEFEED’, or by any keypress, if the ‘quick_messages’ option is turned on.</p>\n"
+    },
+    {
+      "id": 598,
+      "status": "publish",
+      "date": "2023-05-23T03:32:01",
+      "modified": "2023-05-23T03:32:03",
+      "link": "https://angbandos.skarstech.com/wiki/roguelike-keyset-command-summary/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Roguelike Keyset Command Summary",
+      "content": "\n<figure class=\"wp-block-table\"><table><tbody><tr><td><code>a</code></td><td>Zap a rod (Activate)</td><td><code>A</code></td><td>Activate an object</td></tr><tr><td><code>b</code></td><td>(walk &#8211; south west)</td><td><code>B</code></td><td>(run &#8211; south west)</td></tr><tr><td><code>c</code></td><td>Close a door</td><td><code>C</code></td><td>Display character sheet</td></tr><tr><td><code>d</code></td><td>Drop an item</td><td><code>D</code></td><td>Disarm a trap or lock a door</td></tr><tr><td><code>e</code></td><td>List equipped items</td><td><code>E</code></td><td>Eat some food</td></tr><tr><td><code>f</code></td><td>(unused)</td><td><code>F</code></td><td>Fuel your lantern/torch</td></tr><tr><td><code>g</code></td><td>Get objects on floor</td><td><code>G</code></td><td>Gain new spells/prayers</td></tr><tr><td><code>h</code></td><td>(walk &#8211; west)</td><td><code>H</code></td><td>(run &#8211; west)</td></tr><tr><td><code>i</code></td><td>List contents of pack</td><td><code>I</code></td><td>Inspect an item</td></tr><tr><td><code>j</code></td><td>(walk &#8211; south)</td><td><code>J</code></td><td>(run &#8211; south)</td></tr><tr><td><code>k</code></td><td>(walk &#8211; north)</td><td><code>K</code></td><td>(run &#8211; north)</td></tr><tr><td><code>l</code></td><td>(walk &#8211; east)</td><td><code>L</code></td><td>(run &#8211; east)</td></tr><tr><td><code>m</code></td><td>Cast a spell</td><td><code>M</code></td><td>Display map of entire level</td></tr><tr><td><code>n</code></td><td>(walk &#8211; south east)</td><td><code>N</code></td><td>(run &#8211; south east)</td></tr><tr><td><code>o</code></td><td>Open a door or chest</td><td><code>O</code></td><td>Toggle ignore</td></tr><tr><td><code>p</code></td><td>(unused)</td><td><code>P</code></td><td>Browse a book</td></tr><tr><td><code>q</code></td><td>Quaff a potion</td><td><code>Q</code></td><td>Kill character &amp; quit</td></tr><tr><td><code>r</code></td><td>Read a scroll</td><td><code>R</code></td><td>Rest for a period</td></tr><tr><td><code>s</code></td><td>Steal (rogues only)</td><td><code>S</code></td><td>See abilities</td></tr><tr><td><code>t</code></td><td>Fire an item</td><td><code>T</code></td><td>Take off equipment</td></tr><tr><td><code>u</code></td><td>(walk &#8211; north east)</td><td><code>U</code></td><td>(run &#8211; north east)</td></tr><tr><td><code>v</code></td><td>Throw an item</td><td><code>V</code></td><td>Display version info</td></tr><tr><td><code>w</code></td><td>Wear/wield equipment</td><td><code>W</code></td><td>Locate player on map (Where)</td></tr><tr><td><code>x</code></td><td>Look around</td><td><code>X</code></td><td>Use an item</td></tr><tr><td><code>y</code></td><td>(walk &#8211; north west)</td><td><code>Y</code></td><td>(run &#8211; north west)</td></tr><tr><td><code>z</code></td><td>Aim a wand (Zap)</td><td><code>Z</code></td><td>Use a staff (Zap)</td></tr><tr><td><code>!</code></td><td>(unused)</td><td><code>^a</code></td><td>(special &#8211; debug command)</td></tr><tr><td><code>@</code></td><td>Center map</td><td><code>^b</code></td><td>(alter &#8211; south west)</td></tr><tr><td><code>#</code></td><td>(unused)</td><td><code>^c</code></td><td>(special &#8211; break)</td></tr><tr><td><code>$</code></td><td>(unused)</td><td><code>^d</code></td><td>Ignore an item</td></tr><tr><td><code>%</code></td><td>(unused)</td><td><code>^e</code></td><td>Toggle inven/equip window</td></tr><tr><td><code>^</code></td><td>(special &#8211; control key)</td><td><code>^f</code></td><td>Repeat level feeling</td></tr><tr><td><code>&amp;</code></td><td>(unused)</td><td><code>^g</code></td><td>Do autopickup</td></tr><tr><td><code>*</code></td><td>Target monster or location</td><td><code>^h</code></td><td>(alter &#8211; west)</td></tr><tr><td><code>(</code></td><td>(unused)</td><td><code>^i</code></td><td>(special &#8211; tab)</td></tr><tr><td><code>)</code></td><td>Dump screen to a file</td><td><code>^j</code></td><td>(alter &#8211; south)</td></tr><tr><td><code>{</code></td><td>Inscribe an object</td><td><code>^k</code></td><td>(alter &#8211; north)</td></tr><tr><td><code>}</code></td><td>Uninscribe an object</td><td><code>^l</code></td><td>(alter &#8211; east)</td></tr><tr><td><code>[</code></td><td>Display visible monster list</td><td><code>^m</code></td><td>(special &#8211; return)</td></tr><tr><td><code>]</code></td><td>Display visible object list</td><td><code>^n</code></td><td>(alter &#8211; south east)</td></tr><tr><td><code>-</code></td><td>Walk into a trap</td><td><code>^o</code></td><td>Show previous message</td></tr><tr><td><code>_</code></td><td>Enter store</td><td><code>^p</code></td><td>Show previous messages</td></tr><tr><td><code>+</code></td><td>Alter grid</td><td><code>^q</code></td><td>(unused)</td></tr><tr><td><code>=</code></td><td>Set options</td><td><code>^r</code></td><td>Redraw the screen</td></tr><tr><td><code>;</code></td><td>Walk (with pickup)</td><td><code>^s</code></td><td>Save and don’t quit</td></tr><tr><td><code>:</code></td><td>Take notes</td><td><code>^t</code></td><td>Dig a tunnel</td></tr><tr><td><code>'</code></td><td>Target closest monster</td><td><code>^u</code></td><td>(alter &#8211; north east)</td></tr><tr><td><code>\"</code></td><td>Enter a user pref command</td><td><code>^v</code></td><td>Repeat previous command</td></tr><tr><td><code>,</code></td><td>Run</td><td><code>^w</code></td><td>(special &#8211; wizard mode)</td></tr><tr><td><code>&lt;</code></td><td>Go up staircase</td><td><code>^x</code></td><td>Save and quit</td></tr><tr><td><code>.</code></td><td>Stay still (with pickup)</td><td><code>^y</code></td><td>(alter &#8211; north west)</td></tr><tr><td><code>&gt;</code></td><td>Go down staircase</td><td><code>^z</code></td><td>(unused)</td></tr><tr><td><code>\\</code></td><td>(special &#8211; bypass keymap)</td><td><code>~</code></td><td>Check knowledge</td></tr><tr><td>`</td><td>(special &#8211; escape)</td><td><code>?</code></td><td>Display help</td></tr><tr><td><code>/</code></td><td>Identify symbol</td><td></td><td></td></tr><tr><td><code>TAB</code></td><td>Fire default ammo at target</td><td></td><td></td></tr><tr><td><code>|</code></td><td>List contents of quiver</td><td></td><td></td></tr></tbody></table></figure>\n"
+    },
+    {
+      "id": 596,
+      "status": "publish",
+      "date": "2023-05-23T03:31:42",
+      "modified": "2023-05-23T03:31:44",
+      "link": "https://angbandos.skarstech.com/wiki/original-keyset-command-summary/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Original Keyset Command Summary",
+      "content": "\n<figure class=\"wp-block-table\"><table><tbody><tr><td><code>a</code></td><td>Aim a wand</td><td><code>A</code></td><td>Activate an object</td></tr><tr><td><code>b</code></td><td>Browse a book</td><td><code>B</code></td><td>(unused)</td></tr><tr><td><code>c</code></td><td>Close a door</td><td><code>C</code></td><td>Display character sheet</td></tr><tr><td><code>d</code></td><td>Drop an item</td><td><code>D</code></td><td>Disarm a trap or lock a door</td></tr><tr><td><code>e</code></td><td>List equipped items</td><td><code>E</code></td><td>Eat some food</td></tr><tr><td><code>f</code></td><td>Fire an item</td><td><code>F</code></td><td>Fuel your lantern/torch</td></tr><tr><td><code>g</code></td><td>Get objects on floor</td><td><code>G</code></td><td>Gain new spells/prayers</td></tr><tr><td><code>h</code></td><td>Fire default ammo at target</td><td><code>H</code></td><td>(unused)</td></tr><tr><td><code>i</code></td><td>List contents of pack</td><td><code>I</code></td><td>Inspect an item</td></tr><tr><td><code>j</code></td><td>(unused)</td><td><code>J</code></td><td>(unused)</td></tr><tr><td><code>k</code></td><td>Ignore an item</td><td><code>K</code></td><td>Toggle ignore</td></tr><tr><td><code>l</code></td><td>Look around</td><td><code>L</code></td><td>Locate player on map</td></tr><tr><td><code>m</code></td><td>Cast a spell</td><td><code>M</code></td><td>Display map of entire level</td></tr><tr><td><code>n</code></td><td>Repeat previous command</td><td><code>N</code></td><td>(unused)</td></tr><tr><td><code>o</code></td><td>Open a door or chest</td><td><code>O</code></td><td>(unused)</td></tr><tr><td><code>p</code></td><td>(unused)</td><td><code>P</code></td><td>(unused)</td></tr><tr><td><code>q</code></td><td>Quaff a potion</td><td><code>Q</code></td><td>Kill character &amp; quit</td></tr><tr><td><code>r</code></td><td>Read a scroll</td><td><code>R</code></td><td>Rest for a period</td></tr><tr><td><code>s</code></td><td>Steal (rogues only)</td><td><code>S</code></td><td>See abilities</td></tr><tr><td><code>t</code></td><td>Take off equipment</td><td><code>T</code></td><td>Dig a tunnel</td></tr><tr><td><code>u</code></td><td>Use a staff</td><td><code>U</code></td><td>Use an item</td></tr><tr><td><code>v</code></td><td>Throw an item</td><td><code>V</code></td><td>Display version info</td></tr><tr><td><code>w</code></td><td>Wear/wield equipment</td><td><code>W</code></td><td>Walk into a trap</td></tr><tr><td><code>x</code></td><td>(unused)</td><td><code>X</code></td><td>(unused)</td></tr><tr><td><code>y</code></td><td>(unused)</td><td><code>Y</code></td><td>(unused)</td></tr><tr><td><code>z</code></td><td>Zap a rod</td><td><code>Z</code></td><td>(unused)</td></tr><tr><td><code>!</code></td><td>(unused)</td><td><code>^a</code></td><td>(special &#8211; debug command)</td></tr><tr><td><code>@</code></td><td>(unused)</td><td><code>^b</code></td><td>(unused)</td></tr><tr><td><code>#</code></td><td>(unused)</td><td><code>^c</code></td><td>(special &#8211; break)</td></tr><tr><td><code>$</code></td><td>(unused)</td><td><code>^d</code></td><td>(unused)</td></tr><tr><td><code>%</code></td><td>(unused)</td><td><code>^e</code></td><td>Toggle inven/equip window</td></tr><tr><td><code>^</code></td><td>(special &#8211; control key)</td><td><code>^f</code></td><td>Repeat level feeling</td></tr><tr><td><code>&amp;</code></td><td>(unused)</td><td><code>^g</code></td><td>Do autopickup</td></tr><tr><td><code>*</code></td><td>Target monster or location</td><td><code>^h</code></td><td>(unused)</td></tr><tr><td><code>(</code></td><td>(unused)</td><td><code>^i</code></td><td>(special &#8211; tab)</td></tr><tr><td><code>)</code></td><td>Dump screen to a file</td><td><code>^j</code></td><td>(special &#8211; linefeed)</td></tr><tr><td><code>{</code></td><td>Inscribe an object</td><td><code>^k</code></td><td>(unused)</td></tr><tr><td><code>}</code></td><td>Uninscribe an object</td><td><code>^l</code></td><td>Center map</td></tr><tr><td><code>[</code></td><td>Display visible monster list</td><td><code>^m</code></td><td>(special &#8211; return)</td></tr><tr><td><code>]</code></td><td>Display visible object list</td><td><code>^n</code></td><td>(unused)</td></tr><tr><td><code>-</code></td><td>(unused)</td><td><code>^o</code></td><td>Show previous message</td></tr><tr><td><code>_</code></td><td>Enter store</td><td><code>^p</code></td><td>Show previous messages</td></tr><tr><td><code>+</code></td><td>Alter grid</td><td><code>^q</code></td><td>(unused)</td></tr><tr><td><code>=</code></td><td>Set options</td><td><code>^r</code></td><td>Redraw the screen</td></tr><tr><td><code>;</code></td><td>Walk (with pickup)</td><td><code>^s</code></td><td>Save and don’t quit</td></tr><tr><td><code>:</code></td><td>Take notes</td><td><code>^t</code></td><td>(unused)</td></tr><tr><td><code>'</code></td><td>Target closest monster</td><td><code>^u</code></td><td>(unused)</td></tr><tr><td><code>\"</code></td><td>Enter a user pref command</td><td><code>^v</code></td><td>(unused)</td></tr><tr><td><code>,</code></td><td>Stay still (with pickup)</td><td><code>^w</code></td><td>(special &#8211; wizard mode)</td></tr><tr><td><code>&lt;</code></td><td>Go up staircase</td><td><code>^x</code></td><td>Save and quit</td></tr><tr><td><code>.</code></td><td>Run</td><td><code>^y</code></td><td>(unused)</td></tr><tr><td><code>&gt;</code></td><td>Go down staircase</td><td><code>^z</code></td><td>(unused)</td></tr><tr><td><code>\\</code></td><td>(special &#8211; bypass keymap)</td><td><code>~</code></td><td>Check knowledge</td></tr><tr><td>`</td><td>(special &#8211; escape)</td><td><code>?</code></td><td>Display help</td></tr><tr><td><code>/</code></td><td>Identify symbol</td><td></td><td></td></tr><tr><td><code>|</code></td><td>List contents of quiver</td><td></td><td></td></tr></tbody></table></figure>\n"
+    },
+    {
+      "id": 579,
+      "status": "publish",
+      "date": "2023-05-23T03:25:24",
+      "modified": "2023-05-23T03:25:26",
+      "link": "https://angbandos.skarstech.com/wiki/ego-boots/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Ego Boots:",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Boots of Slow Descent</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These boots protect the wearer from the effects of small falls.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Boots of Stealth</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These boots increase the wearer’s stealth, like a Cloak of Stealth.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Boots of Free Action</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">The wearer of these boots will find himself resistant to paralyzing attacks as well as some slowing attacks.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Boots of Speed</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">The wearer of these boots will become unnaturally fast.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Once again, these are not necessarily the ONLY ego-items in the dungeon, only the most common.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Apart from these there are some very rare and well-made armours in the dungeon with not necessarily any special abilities. These include Shields of Deflection, Adamantite Plate Mail, Mithril Plate Mail, Mithril Chain Mail, and Elven Cloaks. The first four cannot be damaged by acid because of the quality metals they contain.</p>\n\n\n\n<p class=\"wp-block-paragraph\">There are rumors of unique “artifact” items in the dungeon &#8211; weapons and armor of all types. Many of these are more powerful than even the greatest ego-items: some are weak and have little more than a name to recommend them.</p>\n"
+    },
+    {
+      "id": 577,
+      "status": "publish",
+      "date": "2023-05-23T03:24:49",
+      "modified": "2023-05-23T03:24:52",
+      "link": "https://angbandos.skarstech.com/wiki/ego-gloves/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Ego Gloves:",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Gloves of Free Action</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">The wearer of these gloves will find himself resistant to paralyzing attacks as well as some slowing attacks. Because of the special nature of these gloves, magic users may wear these gloves without incurring a mana penalty.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Gloves of Slaying</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These gloves will increase the wearer’s fighting ability by boosting the wearer’s to-hit and to-dam values.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Gloves of Agility</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These gloves will increase the wearer’s dexterity. Because of the special nature of these gloves, magic users may wear these gloves without incurring a mana penalty.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Gauntlets of Power</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These spiked gauntlets will boost the wearer’s strength as well as the wearer’s to-hit and to-dam numbers.</p>\n"
+    },
+    {
+      "id": 575,
+      "status": "publish",
+      "date": "2023-05-23T03:24:21",
+      "modified": "2023-05-23T03:24:23",
+      "link": "https://angbandos.skarstech.com/wiki/ego-cloaks/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Ego Cloaks:",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Cloak of Protection</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This finely made cloak will come with an unnaturally high enchantment and is not affected by elemental based attacks.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Cloak of Stealth</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This cloak will increase the wearer’s stealth, making the wearer less likely to wake up sleeping monsters.Cloak of Aman</p>\n\n\n\n<p class=\"wp-block-paragraph\">These exceptionally rare cloaks provide great stealth, have a very high enchantment, and one random resistance.</p>\n"
+    }
+  ]
+}
