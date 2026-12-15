@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 21,
+    "cumulative_documents": 162,
+    "cumulative_passages": 2614
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0013",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/copying.rst"
+      },
+      "release_blob_sha": "aea105617b8f3c007d8496d6812f01de0c1dbb6a",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "All license clauses, exceptions and asset categories reviewed. Rights evidence does not authorize reproduction in new articles.",
+      "passages": [
+        {
+          "passage_id": "ANG-0013:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 95
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "License sections, exception transitions, or list introductions."
+        },
+        {
+          "passage_id": "ANG-0013:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 97,
+            "length_utf16": 252
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Record pinned upstream GPL v2 or Angband license statement, copyright and additional copyrights; not blanket clearance for legacy Wiki reuse."
+        },
+        {
+          "passage_id": "ANG-0013:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 351,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Record pinned upstream GPL v2 or Angband license statement, copyright and additional copyrights; not blanket clearance for legacy Wiki reuse."
+        },
+        {
+          "passage_id": "ANG-0013:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 422,
+            "length_utf16": 210
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Record pinned upstream GPL v2 or Angband license statement, copyright and additional copyrights; not blanket clearance for legacy Wiki reuse."
+        },
+        {
+          "passage_id": "ANG-0013:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 635,
+            "length_utf16": 30
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "License sections, exception transitions, or list introductions."
+        },
+        {
+          "passage_id": "ANG-0013:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 667,
+            "length_utf16": 103
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "License sections, exception transitions, or list introductions."
+        },
+        {
+          "passage_id": "ANG-0013:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 772,
+            "length_utf16": 161
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Bundled SDL library is identified separately as LGPL; distinguish software license from artwork/documentary rights."
+        },
+        {
+          "passage_id": "ANG-0013:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 935,
+            "length_utf16": 94
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Bundled SDL library is identified separately as LGPL; distinguish software license from artwork/documentary rights."
+        },
+        {
+          "passage_id": "ANG-0013:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1031,
+            "length_utf16": 112
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Bundled SDL library is identified separately as LGPL; distinguish software license from artwork/documentary rights."
+        },
+        {
+          "passage_id": "ANG-0013:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1145,
+            "length_utf16": 107
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Adam Bolt tiles carry upstream use and redistribution permission including modifications; retain provenance."
+        },
+        {
+          "passage_id": "ANG-0013:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1254,
+            "length_utf16": 193
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "David Gervais tiles have stated Creative Commons Attribution 3.0 terms."
+        },
+        {
+          "passage_id": "ANG-0013:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1449,
+            "length_utf16": 75
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "License sections, exception transitions, or list introductions."
+        },
+        {
+          "passage_id": "ANG-0013:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1526,
+            "length_utf16": 148
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Shockbolt tile set has specific attribution and scope; permitted use and no-fee redistribution center on Angband and qualifying incorporated variants."
+        },
+        {
+          "passage_id": "ANG-0013:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1676,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "License sections, exception transitions, or list introductions."
+        },
+        {
+          "passage_id": "ANG-0013:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1707,
+            "length_utf16": 346
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Shockbolt tile set has specific attribution and scope; permitted use and no-fee redistribution center on Angband and qualifying incorporated variants."
+        },
+        {
+          "passage_id": "ANG-0013:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2055,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "License sections, exception transitions, or list introductions."
+        },
+        {
+          "passage_id": "ANG-0013:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2090,
+            "length_utf16": 589
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Shockbolt lists explicit restrictions on modification, other projects, imported tiles and commercial use. Don't assume wiki reuse is covered."
+        },
+        {
+          "passage_id": "ANG-0013:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2681,
+            "length_utf16": 121
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Some Shockbolt tiles derive from Gervais; track provenance separately if preparing images."
+        },
+        {
+          "passage_id": "ANG-0013:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 2804,
+            "length_utf16": 202
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Audio credited to Dubtrain under stated Creative Commons Attribution 4.0 terms."
+        },
+        {
+          "passage_id": "ANG-0013:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 3008,
+            "length_utf16": 164
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream authors and GPL statement for fonts; separate from other asset grants."
+        },
+        {
+          "passage_id": "ANG-0013:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 3174,
+            "length_utf16": 283
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Retain license notices for derivatives; source states a preference encouraging code sharing, not a new grant."
+        }
+      ]
+    }
+  ]
+}
