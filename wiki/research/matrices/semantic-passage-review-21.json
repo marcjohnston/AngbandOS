@@ -1,0 +1,1247 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 2,
+    "batch_passages": 44,
+    "cumulative_documents": 151,
+    "cumulative_passages": 1638
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0001",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/index.rst"
+      },
+      "release_blob_sha": "4346c1bc51d64111d24923e9a67d290d4d7df23f",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full pinned native RST checked by passage, including headings, directives and boundaries; no substantive omitted non-whitespace text detected.",
+      "passages": [
+        {
+          "passage_id": "ANG-0001:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Official manual index heading."
+        },
+        {
+          "passage_id": "ANG-0001:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 39,
+            "length_utf16": 210
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Official overview overlaps the published AngbandOS welcome text; use as upstream provenance, not independent local feature validation.",
+          "parallel_evidence": [
+            "AOS-0425:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0001:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 251,
+            "length_utf16": 583
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Official intro is the origin of the matching legacy boss-goal paragraph; reconcile against the alternate quest account and current rules.",
+          "verification_issue_key": "WINNING-OBJECTIVES",
+          "parallel_evidence": [
+            "AOS-0425:4",
+            "AOS-0436:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0001:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 836,
+            "length_utf16": 336
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Upstream forum invitation only; the project’s current support channels are separate."
+        },
+        {
+          "passage_id": "ANG-0001:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1174,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "External forum target for previous passage."
+        },
+        {
+          "passage_id": "ANG-0001:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1217,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Getting Started contents directive."
+        },
+        {
+          "passage_id": "ANG-0001:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1276,
+            "length_utf16": 31
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Three index entries; the underlying documents are separate reviewed sources."
+        },
+        {
+          "passage_id": "ANG-0001:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1309,
+            "length_utf16": 52
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Manual contents directive."
+        },
+        {
+          "passage_id": "ANG-0001:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1363,
+            "length_utf16": 74
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Seven indexed manual destinations; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0001:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1439,
+            "length_utf16": 46
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Meta contents directive."
+        },
+        {
+          "passage_id": "ANG-0001:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1487,
+            "length_utf16": 31
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Version, licensing and credits documents are separately audited."
+        },
+        {
+          "passage_id": "ANG-0001:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1520,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer toctree directive; not gameplay."
+        },
+        {
+          "passage_id": "ANG-0001:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1578,
+            "length_utf16": 117
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Upstream links to hacking, compiling, debugging and developer documentation. Record as deferred developer navigation without assuming linked files were collected."
+        },
+        {
+          "passage_id": "ANG-0001:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1698,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Index and search heading."
+        },
+        {
+          "passage_id": "ANG-0001:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1737,
+            "length_utf16": 34
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Sphinx search and general index links; no gameplay evidence."
+        }
+      ]
+    },
+    {
+      "source_id": "ANG-0002",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/a-quick-demo.rst"
+      },
+      "release_blob_sha": "b248eadcfa62bbb7bae92d980952502e91df65aa",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full pinned native RST checked by passage, including headings, directives and boundaries; no substantive omitted non-whitespace text detected.",
+      "passages": [
+        {
+          "passage_id": "ANG-0002:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Quick demonstration heading."
+        },
+        {
+          "passage_id": "ANG-0002:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 67,
+            "length_utf16": 191
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same tutorial framing as the historical wiki version; concise practical exercise, not literal replay.",
+          "parallel_evidence": [
+            "AOS-0329:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 260,
+            "length_utf16": 657
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same client assumptions; verify modern AngbandOS clients separately.",
+          "parallel_evidence": [
+            "AOS-0329:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 919,
+            "length_utf16": 256
+          },
+          "targets": [
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same modal prompt handling and cancel suggestion; use observed text and current controls.",
+          "parallel_evidence": [
+            "AOS-0329:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1177,
+            "length_utf16": 680
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same human/warrior setup and point-buy example; entire key sequence is upstream.",
+          "parallel_evidence": [
+            "AOS-0329:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1859,
+            "length_utf16": 608
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same map/glyph/free-view exercise; actual controls and presentation subject to verification.",
+          "parallel_evidence": [
+            "AOS-0329:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2469,
+            "length_utf16": 262
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/wilderness",
+              "section": "Game Reference",
+              "article": "Wilderness"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same walled-town guidance and variant caveat; verify world constraints.",
+          "parallel_evidence": [
+            "AOS-0329:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 2733,
+            "length_utf16": 476
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Updated description uses rectangular stores and explicitly distinguishes passable and opaque rubble. Verify both image and movement/vision separately.",
+          "parallel_evidence": [
+            "AOS-0329:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 3211,
+            "length_utf16": 422
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Shared town creature examples; no guarantee of glyph categories or safety.",
+          "parallel_evidence": [
+            "AOS-0329:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 3635,
+            "length_utf16": 420
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Adds manual cursor movement, interesting-location cycling and quit alternative; confirm current exam behaviors.",
+          "parallel_evidence": [
+            "AOS-0329:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 4057,
+            "length_utf16": 572
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same initial possessions with additional explicit exits between displays; verify starter kits and client actions.",
+          "parallel_evidence": [
+            "AOS-0329:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 4631,
+            "length_utf16": 439
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same filtered equip/unequip practice, not checked bindings.",
+          "parallel_evidence": [
+            "AOS-0329:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 5072,
+            "length_utf16": 478
+          },
+          "targets": [
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same examples of free views versus time-using equip commands; verify respective behavior.",
+          "parallel_evidence": [
+            "AOS-0329:12"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 5552,
+            "length_utf16": 369
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same risk of spending turns nearby, not assurance about current town hostility or game loss.",
+          "parallel_evidence": [
+            "AOS-0329:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 5923,
+            "length_utf16": 496
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same directional practice and discovering stair; check supported layout.",
+          "parallel_evidence": [
+            "AOS-0329:14"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 6421,
+            "length_utf16": 308
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same navigation to the general store, historical glyph and look cancel.",
+          "parallel_evidence": [
+            "AOS-0329:15"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 6731,
+            "length_utf16": 755
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same player versus character framing and channels of feedback.",
+          "parallel_evidence": [
+            "AOS-0329:16"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 7488,
+            "length_utf16": 600
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same distinction between non-world settings and passive processes; leave sandbox cheats out of regular help.",
+          "parallel_evidence": [
+            "AOS-0329:17"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 8090,
+            "length_utf16": 670
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Parallels AOS-0329:18 rhetorical player/character illustration, not gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0002:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 8762,
+            "length_utf16": 1130
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Shared purchase-flow example with vendor listing, acceptance and inventory order; verify actual merchant UI.",
+          "parallel_evidence": [
+            "AOS-0329:19"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 9894,
+            "length_utf16": 740
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Shared oil and house guidance; keep fuel, throwing and storage separate.",
+          "verification_issue_key": "THROWN-OIL-DAMAGE",
+          "parallel_evidence": [
+            "AOS-0329:20"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 10636,
+            "length_utf16": 641
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Shared descent/return loop and regeneration claim; confirm level and town persistence.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR",
+          "parallel_evidence": [
+            "AOS-0329:21"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 11279,
+            "length_utf16": 744
+          },
+          "targets": [
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Replaces the legacy lit-room exercise with a corridor-run example. Verify direction shortcuts and stop conditions."
+        },
+        {
+          "passage_id": "ANG-0002:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 12025,
+            "length_utf16": 489
+          },
+          "targets": [
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Expanded example: identify what stopped movement and act contextually. Verify rubble, doors and alter behavior."
+        },
+        {
+          "passage_id": "ANG-0002:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 12516,
+            "length_utf16": 374
+          },
+          "targets": [
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Expanded example: a run stops at an object; verify pickup versus automatic matching stack or currency acquisition."
+        },
+        {
+          "passage_id": "ANG-0002:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 12892,
+            "length_utf16": 608
+          },
+          "targets": [
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Expanded monster-stop example; objects may be mimics using punctuation upstream. Verify current glyphs, bump combat and drop behavior."
+        },
+        {
+          "passage_id": "ANG-0002:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 13502,
+            "length_utf16": 413
+          },
+          "targets": [
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Expanded corridor/room junction example. Verify how torch radius, ambient light and run stops interact."
+        },
+        {
+          "passage_id": "ANG-0002:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 13917,
+            "length_utf16": 1468
+          },
+          "targets": [
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Shared long practice paragraph adds map viewport conditions and targeting-cross-reference. Verify each action and keep published tutorial shorter.",
+          "verification_issue_key": "CLIENT-VISUALS",
+          "parallel_evidence": [
+            "AOS-0329:24"
+          ]
+        },
+        {
+          "passage_id": "ANG-0002:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 15387,
+            "length_utf16": 600
+          },
+          "targets": [
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Same learning-next overview, with official manual and help cross-reference rather than historical help claim.",
+          "parallel_evidence": [
+            "AOS-0329:25"
+          ]
+        }
+      ]
+    }
+  ]
+}
