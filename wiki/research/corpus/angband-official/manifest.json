@@ -1,0 +1,98 @@
+{
+  "release": "4.2.6",
+  "upstream": "https://github.com/angband/angband/tree/4.2.6/docs",
+  "retrieved": "2026-12-14",
+  "license": "Upstream dual license; see included docs/copying.rst; text only",
+  "archive": "original/angband-4.2.6.json",
+  "archive_git_blob_sha": "60049cfe1ff31403996548aeeff464cc63a5e83d",
+  "documents": [
+    {
+      "path": "docs/index.rst",
+      "upstream_git_blob_sha": "4346c1bc51d64111d24923e9a67d290d4d7df23f",
+      "characters": 1771,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/a-quick-demo.rst",
+      "upstream_git_blob_sha": "b248eadcfa62bbb7bae92d980952502e91df65aa",
+      "characters": 15987,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/guide.rst",
+      "upstream_git_blob_sha": "54ce68551a46b3dac11c26db03b5a44fcc20fe00",
+      "characters": 25136,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/faq.rst",
+      "upstream_git_blob_sha": "3343cfaf2cf700e81c23c78fc61299e3ce4531e3",
+      "characters": 4182,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/birth.rst",
+      "upstream_git_blob_sha": "2645a09af48412dd8914276075f085c4e54a9512",
+      "characters": 34992,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/dungeon.rst",
+      "upstream_git_blob_sha": "c93d2fc1075c03cc71f99c155ab453defcc5488d",
+      "characters": 29055,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/attack.rst",
+      "upstream_git_blob_sha": "9a35e51a85d22ba4c8f9f272dd9a336b0dc93b54",
+      "characters": 35877,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/playing.rst",
+      "upstream_git_blob_sha": "f37148cc6efeb2cda125f956f4ed507f39c07562",
+      "characters": 36695,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/command.rst",
+      "upstream_git_blob_sha": "52e13dc99770b99d6740dbdaf2b4831bfddd297b",
+      "characters": 40953,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/option.rst",
+      "upstream_git_blob_sha": "989aef86291bdf9e749ff3d79f179af0306555ec",
+      "characters": 14611,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/customize.rst",
+      "upstream_git_blob_sha": "28d4a07ad3457d2d92bd74cb565d95712cd821c1",
+      "characters": 32951,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/version.rst",
+      "upstream_git_blob_sha": "c04ba610678b5e8808aafaaf8a9821c71752beef",
+      "characters": 23231,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/copying.rst",
+      "upstream_git_blob_sha": "aea105617b8f3c007d8496d6812f01de0c1dbb6a",
+      "characters": 3457,
+      "requiresTerminologyReview": false
+    },
+    {
+      "path": "docs/thanks.rst",
+      "upstream_git_blob_sha": "4b740cd671841a98b07117a125a9ee633a0f2e61",
+      "characters": 10951,
+      "requiresTerminologyReview": false
+    }
+  ],
+  "limitations": [
+    "SHA-256 and normalization pending",
+    "Player manual and associated metadata only; developer documents deferred"
+  ]
+}
