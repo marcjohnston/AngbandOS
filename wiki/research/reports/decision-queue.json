@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "working-draft-before-phase-1h",
+  "status": "ready-for-interactive-phase-1h-not-started",
   "decisions": [
     {
       "id": "WIKI-RQ-001",
@@ -85,6 +85,107 @@
         "Keep the articles conceptual until the score and birth implementation can be verified."
       ],
       "recommendation": "Keep the Game Reference conceptual. Show only verified values in the Catalog and add pack labels only for real supported differences; keep the old tables out of article prose.",
+      "implementation_verification": "pending-separate-stage"
+    },
+    {
+      "id": "WIKI-RQ-003",
+      "issue_key": "CROSS-SYSTEM-CALCULATION-OWNERSHIP",
+      "status": "open-awaiting-phase-1h",
+      "risk": "medium",
+      "affected_articles": [
+        "gr/damage",
+        "gr/melee",
+        "gr/shooting",
+        "gr/speed",
+        "gr/turn-scheduling-and-energy",
+        "cat/bows-and-launchers",
+        "cat/ability-scores"
+      ],
+      "evidence": [
+        {
+          "passage_id": "ANG-0007:20",
+          "claim": "Verify roll, flat bonus, stat/weight factors, class caps and accumulated partial energy."
+        },
+        {
+          "passage_id": "ANG-0007:21",
+          "claim": "Verify matched ammo, additive properties, launcher multiplier and inspection output."
+        },
+        {
+          "passage_id": "ANG-0007:25",
+          "claim": "Separate equipment contribution by attack mode; verify newer percentage-of-dice option instead of importing it."
+        },
+        {
+          "passage_id": "ANG-0007:60",
+          "claim": "Verify speed-to-action ratios and item rolls; historical ceilings are not current limits."
+        },
+        {
+          "passage_id": "ANG-0010:54",
+          "claim": "Experimental percentage dice bonus versus flat bonus, no current formula assumed."
+        }
+      ],
+      "question": "Where should confirmed formulas shared across several articles live?",
+      "options": [
+        "One cross-system Combat Calculations article in the Catalog, with narrowly scoped anchors for hit, damage, and action rate.",
+        "Embed calculations under existing Catalog entities, with shared explanations owned by one named article.",
+        "Defer a new permanent article until Phase 1I demonstrates enough shared formulas."
+      ],
+      "recommendation": "Reserve a single Catalog home for demonstrably shared formulas; approve title and scope after verification. Keep Game Reference conceptual.",
+      "implementation_verification": "pending-separate-stage"
+    },
+    {
+      "id": "WIKI-RQ-004",
+      "issue_key": "KEYMAPS-VERSUS-MACROS",
+      "status": "open-awaiting-phase-1h",
+      "risk": "medium",
+      "affected_articles": [
+        "ui/keymaps",
+        "ui/macros",
+        "ui/user-preferences"
+      ],
+      "evidence": [
+        {
+          "passage_id": "ANG-0011:53",
+          "claim": "Distinguish one-key expand-to-many from other macro systems; verify bypass and available triggers."
+        },
+        {
+          "passage_id": "ANG-0011:57",
+          "claim": "Verify nesting/recursion policy and distinction from regular replay."
+        },
+        {
+          "passage_id": "ANG-0011:58",
+          "claim": "Upstream menu edits apply until exit unless separately saved; preserve comparison with legacy persistence description."
+        },
+        {
+          "passage_id": "ANG-0011:72",
+          "claim": "Verify early abort on disturbance, invalid input, missing prerequisite or declined prompt, plus permitted null actions."
+        }
+      ],
+      "question": "Should Macros remain a separate article if only keymaps exist in the supported clients?",
+      "options": [
+        "Keep both until verification, using distinct scopes if both facilities exist.",
+        "If no independent macro facility exists, merge the scope into Keymaps and leave a cross-reference or redirect."
+      ],
+      "recommendation": "Keep the approved TOC unchanged now; decide from supported-client input and persistence checks, not from upstream terminology.",
+      "implementation_verification": "pending-separate-stage"
+    },
+    {
+      "id": "WIKI-RQ-005",
+      "issue_key": "GAP-ARTICLE-SCOPE",
+      "status": "open-awaiting-phase-1h",
+      "risk": "medium",
+      "affected_articles": [
+        "gr/scent",
+        "cat/amulets",
+        "cat/gods",
+        "cat/miscellaneous-objects"
+      ],
+      "evidence": [],
+      "question": "How should the four zero-mapping articles be handled once the implementation is checked?",
+      "options": [
+        "Keep approved destinations and fill them from configuration and game behavior.",
+        "Retire or merge only articles whose scope proves absent or redundant."
+      ],
+      "recommendation": "Keep all four now. Verify Scent separately; fill Catalog articles from the actual registries, not by promoting incidental upstream mentions.",
       "implementation_verification": "pending-separate-stage"
     }
   ]
