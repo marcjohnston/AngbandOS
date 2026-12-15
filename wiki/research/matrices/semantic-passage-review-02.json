@@ -1,0 +1,912 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 5,
+    "batch_passages": 36,
+    "cumulative_documents": 7,
+    "cumulative_passages": 53
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0500",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 500
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Checked original HTML in full and checked text between extracted segments; no substantive omitted text found.",
+      "passages": [
+        {
+          "passage_id": "AOS-0500:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 358
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Starting location and town layout; treat building count, lava boundaries and the day/night cycle as upstream-specific leads.",
+          "verification_issue_key": "TOWN-START-LAYOUT"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0459",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 459
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Checked original HTML in full and checked text between extracted segments; no substantive omitted text found.",
+      "passages": [
+        {
+          "passage_id": "AOS-0459:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 276
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Race, class, ability scores and level are candidate sources of skill changes; do not assume all skills scale with level."
+        },
+        {
+          "passage_id": "AOS-0459:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 280,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Infravision heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0459:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 346,
+            "length_utf16": 717
+          },
+          "targets": [
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Heat-based detection can bridge visibility and innate race traits. Verify darkness, equipment, species exceptions and specific racial claims.",
+          "verification_issue_key": "INFRAVISION-TRAITS"
+        },
+        {
+          "passage_id": "AOS-0459:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1067,
+            "length_utf16": 59
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Fighting heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0459:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1130,
+            "length_utf16": 438
+          },
+          "targets": [
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate trained hit ability from blow-count rules and current client inspection. Strength, dexterity and light-weapon claims are candidates, not confirmed behavior.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0459:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1572,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Shooting Ability heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0459:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1643,
+            "length_utf16": 340
+          },
+          "targets": [
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate trained ranged ability and attack mechanics from stat effects. Verify separately for firing and throwing; do not assume the claimed damage and distance effects.",
+          "verification_issue_key": "RANGED-SKILL-EFFECTS"
+        },
+        {
+          "passage_id": "AOS-0459:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1987,
+            "length_utf16": 64
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Saving Throws heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0459:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2055,
+            "length_utf16": 519
+          },
+          "targets": [
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Hostile-effect saves versus self-applied effects; wisdom, level scaling, and a claimed immunity ceiling require current behavior verification."
+        },
+        {
+          "passage_id": "AOS-0459:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2578,
+            "length_utf16": 58
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Stealth heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0459:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2640,
+            "length_utf16": 356
+          },
+          "targets": [
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Noise and creature awareness are useful threads. Do not repeat the claim of normally gaining a first blow without verification.",
+          "verification_issue_key": "STEALTH-SURPRISE"
+        },
+        {
+          "passage_id": "AOS-0459:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 3000,
+            "length_utf16": 60
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Disarming heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0459:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 3064,
+            "length_utf16": 513
+          },
+          "targets": [
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Trap discovery versus safe removal, effects of locks, and experience rewards; the physical/magical skill split and stat effects are upstream-specific leads.",
+          "verification_issue_key": "DISARMING-SPLIT"
+        },
+        {
+          "passage_id": "AOS-0459:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 3581,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Magical Devices heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0459:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 3651,
+            "length_utf16": 312
+          },
+          "targets": [
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Device success, class suitability, Intelligence and level factors; verify device checks independently of casting."
+        },
+        {
+          "passage_id": "AOS-0459:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 3967,
+            "length_utf16": 73
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Searching (Perception) heading; do not treat its historical label as canonical."
+        },
+        {
+          "passage_id": "AOS-0459:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 4044,
+            "length_utf16": 252
+          },
+          "targets": [
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "The described activity is passive detection, not an active search. The Searching edge is context for the distinction, not a claim about execution or class rankings.",
+          "verification_issue_key": "PASSIVE-ACTIVE-SEARCH"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0457",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 457
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Checked original HTML in full and checked text between extracted segments; no substantive omitted text found.",
+      "passages": [
+        {
+          "passage_id": "AOS-0457:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 561
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Starting allocation, generation choices and changes to scores; verify stat count, ceiling, random roller, defaults, drains and restoration independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0457:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 565,
+            "length_utf16": 59
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Strength heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0457:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 628,
+            "length_utf16": 464
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength and carrying/melee topics; preserve the mechanics and numerical split. Treat early-game priority as advice, not a game rule.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0457:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1096,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Intelligence heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0457:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1163,
+            "length_utf16": 606
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence effects on casting, device use and locks/traps; do not import realm and class names, learning caps or the explicit threshold.",
+          "verification_issue_key": "CASTING-STAT-REALMS"
+        },
+        {
+          "passage_id": "AOS-0457:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1773,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Wisdom heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0457:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1834,
+            "length_utf16": 522
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom is candidate evidence for casting and saving throws; verify which classes use it, resource and learning effects, and saves.",
+          "verification_issue_key": "CASTING-STAT-REALMS"
+        },
+        {
+          "passage_id": "AOS-0457:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 2360,
+            "length_utf16": 60
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Dexterity heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0457:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2424,
+            "length_utf16": 564
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity in blows, hit/avoidance, locks, traps and theft resistance. Do not assume the claimed immunity or a player theft command.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0457:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2992,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Constitution heading; evidence is the following passage."
+        },
+        {
+          "passage_id": "AOS-0457:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 3059,
+            "length_utf16": 367
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution, maximum health and recovery are candidate topics. Distinguish an HP formula from the separate, unverified claim of faster recovery."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0482",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 482
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Checked original HTML in full and checked text between extracted segments; no substantive omitted text found.",
+      "passages": [
+        {
+          "passage_id": "AOS-0482:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 556
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Practical device use as an alternative to casting; family inventory belongs in Catalog, while general device/item interactions belong in Game Reference. Verify availability and effect access."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0513",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 513
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Checked original HTML in full and checked text between extracted segments; no substantive omitted text found.",
+      "passages": [
+        {
+          "passage_id": "AOS-0513:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 175
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Starting equipment and spending money support onboarding and resource mechanics; amounts and defaults are not verified."
+        },
+        {
+          "passage_id": "AOS-0513:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 179,
+            "length_utf16": 392
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Basic transactions and price limits; verify whether a selling option exists and its default. Keep configured caps in Catalog.",
+          "verification_issue_key": "STORE-SELLING"
+        },
+        {
+          "passage_id": "AOS-0513:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 575,
+            "length_utf16": 258
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate what a store screen presents from merchant identity and configured payment caps; verify client presentation."
+        },
+        {
+          "passage_id": "AOS-0513:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 837,
+            "length_utf16": 245
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Store command availability and restrictions; verify client-specific behavior and do not assume item-use commands transfer from dungeon play."
+        },
+        {
+          "passage_id": "AOS-0513:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1086,
+            "length_utf16": 673
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conceptual restocking and special cases; exact interval, dungeon-only requirement, buying out stock and retirement are unverified stock rules.",
+          "verification_issue_key": "STORE-RESTOCK"
+        },
+        {
+          "passage_id": "AOS-0513:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1763,
+            "length_utf16": 425
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Acceptance, value of unidentified items, identification on sale, and stock/discard behavior; verify relationship with selling options.",
+          "verification_issue_key": "STORE-SELLING"
+        }
+      ]
+    }
+  ]
+}
