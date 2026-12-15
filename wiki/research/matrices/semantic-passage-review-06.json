@@ -1,0 +1,1232 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 20,
+    "batch_passages": 38,
+    "cumulative_documents": 60,
+    "cumulative_passages": 215
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0778",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 778
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0778:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 437
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Returning to safer depths when underprepared is useful advice. Verify reset, repetition and post-recall behavior, especially with alternate rules.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0776",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 776
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0776:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 416
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish immediately actionable exits from delayed ones. Verify availability, timing and restrictions of each escape before naming examples.",
+          "verification_issue_key": "ESCAPE-TIMING"
+        },
+        {
+          "passage_id": "AOS-0776:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 420,
+            "length_utf16": 423
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Retreat when reproduction overwhelms control. Verify breeders and area effects before tying the advice to specific classes."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0774",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 774
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0774:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 400
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Permission to leave an unfinished floor is the useful lesson. Verify exceptions such as transport restrictions, quests or challenge rules.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0772",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 772
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0772:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 263
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "cat/light-sources",
+              "section": "Angband Catalog",
+              "article": "Light Sources"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Keep a working light source; confirm the claimed depth-dependent darkness and corridor illumination before describing them as rules.",
+          "verification_issue_key": "DEPTH-DARKNESS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0770",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 770
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0770:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 353
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify identification by wearing, combat, spells and rune discovery. Do not assume it is safe to remove all equipped items.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0770:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 357,
+            "length_utf16": 636
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Test-by-use is historical evidence. Verify consumable and ammunition consequences, selling behavior, and which effects can disclose identity.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0770:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 997,
+            "length_utf16": 413
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish identifying a scroll by use from risking its effect. Do not import a specific summoning effect or promise stair access.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0770:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1414,
+            "length_utf16": 115
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate learning item properties from player-written inscriptions; verify whether vanilla rune discovery exists in AngbandOS.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0768",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 768
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0768:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 388
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Resources should sometimes be spent rather than hoarded. The exaggerated named items are jokes, not game entities."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0766",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 766
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0766:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 854
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Balance spare supplies against weight and item-loss risks. Verify item theft/destruction, resist interactions and class-specific carrying assumptions.",
+          "verification_issue_key": "INVENTORY-ITEM-DAMAGE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0764",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 764
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0764:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 458
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Use class strengths and avoid unsupported class rankings or a universal melee/ranged prescription. Group with earlier ranged-tactics sources."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0762",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 762
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "The original HTML itself ends mid-sentence. No further substantive content was skipped by extraction; use only complete statements and track the partial duplicate of AOS-0482.",
+      "passages": [
+        {
+          "passage_id": "AOS-0762:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 560
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "The archived paragraph ends mid-sentence; use only its complete advice. Substantially duplicates AOS-0482; keep the alias for attribution and don't count it as independent evidence.",
+          "verification_issue_key": "SOURCE-DEVICE-TIP-DUPLICATE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0760",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 760
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0760:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 490
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Pay attention and use available detection; do not normalise any particular fatal threat without encounters and rules being verified."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0758",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 758
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0758:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 170
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "A simpler starter class can ease onboarding, but the named class recommendation and jackal encounter must be checked."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0751",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 751
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0751:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Avoid fights that can end immediately; parent context is survival advice, not a monster or damage formula."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0749",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 749
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0749:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Avoid gear-damaging fights; verify item effects and specific monster examples.",
+          "verification_issue_key": "INVENTORY-ITEM-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0749:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 108,
+            "length_utf16": 134
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Avoid draining supplies against poor-value targets. Treat named examples and caster geometry as unverified."
+        },
+        {
+          "passage_id": "AOS-0749:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 247,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Avoid groups you cannot control; not evidence of a domination mechanic."
+        },
+        {
+          "passage_id": "AOS-0749:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 289,
+            "length_utf16": 47
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "An escort can make a unique less safe to engage. Confirm configured escorts and mechanics."
+        },
+        {
+          "passage_id": "AOS-0749:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 341,
+            "length_utf16": 284
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare against the earlier claim that depth is the strongest loot factor; do not assert the same monster improves with depth until checked.",
+          "verification_issue_key": "DROP-DEPTH-AND-MONSTER"
+        },
+        {
+          "passage_id": "AOS-0749:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 630,
+            "length_utf16": 118
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Avoid spending resources on low-return foes. Door containment and reproduction are candidate examples, not universal guarantees."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0747",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 747
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0747:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 307
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare risk and rewards for quickly controlled groups; do not reuse the claims about gains per battle or named monsters."
+        },
+        {
+          "passage_id": "AOS-0747:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 312,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Target high-value monsters only if safe; upstream unique names and loot rules require confirmation."
+        },
+        {
+          "passage_id": "AOS-0747:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 381,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Prefer low-risk rewards when appropriate; the generic advice carries no independent monster data."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0745",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 745
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0745:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 312
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Set return criteria around supplies and escapes rather than the source’s numerical depth goal; verify the example items."
+        },
+        {
+          "passage_id": "AOS-0745:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 316,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conserve consumables against poor-value targets; joins the related low-return encounter tactics."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0739",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 739
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0739:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 128
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Damage output is one practical assessment factor, not a universal ranking over health, defense or level."
+        },
+        {
+          "passage_id": "AOS-0739:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 133,
+            "length_utf16": 331
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Discuss conserving premium resources. Verify whether thrown fuel, brands and slays behave as claimed.",
+          "verification_issue_key": "THROWN-OIL-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0739:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 469,
+            "length_utf16": 114
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Use appropriate temporary effects before dangerous fights; verify the named potion and actual effects."
+        },
+        {
+          "passage_id": "AOS-0739:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 588,
+            "length_utf16": 212
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Treat deeper-is-safer language as one historical strategy, not advice that applies generally or when unprepared.",
+          "verification_issue_key": "DEPTH-STRATEGY"
+        },
+        {
+          "passage_id": "AOS-0739:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 805,
+            "length_utf16": 26
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Standalone starting-equipment label without an explanation in this source."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0737",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 737
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0737:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 453
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical illustrative scenario only. Verify range, ammunition average, fuel damage, vulnerability multiplier and monster HP before numerical reuse.",
+          "verification_issue_key": "THROWN-OIL-DAMAGE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0735",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 735
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0735:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 481
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Example of evaluating a dangerous fight; the assumed blows, probability and fear result are unverified and lack complete setup context.",
+          "verification_issue_key": "HISTORICAL-MELEE-EXAMPLE"
+        },
+        {
+          "passage_id": "AOS-0735:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 485,
+            "length_utf16": 419
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Retain tactical categories, not numerical odds or leveling claims. Verify stacking, hit chance, probability math and exact reward independently.",
+          "verification_issue_key": "HISTORICAL-MELEE-EXAMPLE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0726",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 726
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0726:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 201
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Historical personal progress note introducing advice, with no separate reusable gameplay mechanism."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0724",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 724
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0724:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 362
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Editorial transition to the following practical guide; no stand-alone guidance to map."
+        },
+        {
+          "passage_id": "AOS-0724:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 366,
+            "length_utf16": 234
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Personal disclaimer and historical progress note; not an independent gameplay claim."
+        }
+      ]
+    }
+  ]
+}
