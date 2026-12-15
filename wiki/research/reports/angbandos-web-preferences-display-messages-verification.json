@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "angbandos_commit": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+  "method": "Pinned code trace, eleven isolated client checks using selected TypeScript function bodies with type syntax removed and fake inputs, plus one fixed palette assignment check. No browser rendering, database, account, SignalR live transport, or site mutation.",
+  "assertions_passed": [
+    "null fields accepted",
+    "missing field leaves prior preferences",
+    "populated values retained",
+    "undefined dialog payload throws before HTTP PUT",
+    "missing page index rejected",
+    "missing count rejected",
+    "repetition count formatted",
+    "first page installed",
+    "live overlap replaces latest and appends",
+    "contiguous older page prepends",
+    "unbridgeable newer gap replaces buffer",
+    "32 fixed named palette entries"
+  ],
+  "colors": [
+    [
+      "Background",
+      "#000000"
+    ],
+    [
+      "Black",
+      "#2F4F4F"
+    ],
+    [
+      "Grey",
+      "#696969"
+    ],
+    [
+      "BrightGrey",
+      "#A9A9A9"
+    ],
+    [
+      "Silver",
+      "#778899"
+    ],
+    [
+      "Beige",
+      "#FFE4B5"
+    ],
+    [
+      "BrightBeige",
+      "#F5F5DC"
+    ],
+    [
+      "White",
+      "#D3D3D3"
+    ],
+    [
+      "BrightWhite",
+      "#FFFFFF"
+    ],
+    [
+      "Red",
+      "#8B0000"
+    ],
+    [
+      "BrightRed",
+      "#FF0000"
+    ],
+    [
+      "Copper",
+      "#D2691E"
+    ],
+    [
+      "Orange",
+      "#FF4500"
+    ],
+    [
+      "BrightOrange",
+      "#FFA500"
+    ],
+    [
+      "Brown",
+      "#8B4513"
+    ],
+    [
+      "BrightBrown",
+      "#DEB887"
+    ],
+    [
+      "Gold",
+      "#FFD700"
+    ],
+    [
+      "Yellow",
+      "#F0E68C"
+    ],
+    [
+      "BrightYellow",
+      "#FFFF00"
+    ],
+    [
+      "Chartreuse",
+      "#9ACD32"
+    ],
+    [
+      "BrightChartreuse",
+      "#7FFF00"
+    ],
+    [
+      "Green",
+      "#006400"
+    ],
+    [
+      "BrightGreen",
+      "#32CD32"
+    ],
+    [
+      "Turquoise",
+      "#00CED1"
+    ],
+    [
+      "BrightTurquoise",
+      "#00FFFF"
+    ],
+    [
+      "Blue",
+      "#0000CD"
+    ],
+    [
+      "BrightBlue",
+      "#00BFFF"
+    ],
+    [
+      "Diamond",
+      "#E0FFFF"
+    ],
+    [
+      "Purple",
+      "#800080"
+    ],
+    [
+      "BrightPurple",
+      "#EE82EE"
+    ],
+    [
+      "Pink",
+      "#FF1493"
+    ],
+    [
+      "BrightPink",
+      "#FF69B4"
+    ]
+  ],
+  "view": {
+    "columns": 80,
+    "rows": 45,
+    "default_font": "Courier",
+    "default_bold": true
+  },
+  "preferences": {
+    "stored_fields": 14,
+    "macro_slots": 12,
+    "visual_font_bound_in_play_path": false
+  },
+  "messages": {
+    "initial_requested_batch": 20,
+    "buffer_cases": [
+      "latest overlap",
+      "older contiguous page",
+      "newer discontinuity"
+    ]
+  }
+}

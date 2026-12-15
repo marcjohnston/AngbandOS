@@ -34,7 +34,8 @@
     "implementation-verification-23.md",
     "implementation-verification-24.md",
     "implementation-verification-25.md",
-    "implementation-verification-26.md"
+    "implementation-verification-26.md",
+    "implementation-verification-27.md"
   ],
   "articles": [
     {
@@ -864,7 +865,7 @@
       "article_id": "ui/colors",
       "section": "AngbandOS Web",
       "title": "Colors",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-060",
@@ -902,10 +903,49 @@
               "symbol": "Web preferences fields"
             }
           ]
+        },
+        {
+          "check_id": "I-321",
+          "claim": "Pinned Web implementation and isolated client behavior reconciled.",
+          "result": "The play console uses the fixed RGB map with 32 named assignments, applied by foreground/background enum index. Background and nominal Black are separate values. No palette fields are in account preferences.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/modules/colors-map/colors-map.module.ts",
+              "lines": [
+                3,
+                39
+              ],
+              "symbol": "fixed palette"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/modules/html-console/html-console.module.ts",
+              "lines": [
+                224,
+                228
+              ],
+              "symbol": "foreground/background lookup"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/Controllers/Accounts.cs",
+              "lines": [
+                533,
+                549
+              ],
+              "symbol": "preferences return fields"
+            }
+          ],
+          "verification_method": "current-source-trace-and-isolated-client-assertions",
+          "per_entry_report": "angbandos-web-preferences-display-messages-verification.json"
         }
       ],
       "remaining": [
-        "Check browser contrast and any other player-facing Web color controls before documenting palette edits."
+        "No contrast compliance, pixel appearance, or player-editable color controls were verified in a real browser."
       ]
     },
     {
@@ -1038,7 +1078,7 @@
       "article_id": "ui/customization",
       "section": "AngbandOS Web",
       "title": "Customization",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-061",
@@ -1096,10 +1136,49 @@
               "symbol": "default configuration"
             }
           ]
+        },
+        {
+          "check_id": "I-320",
+          "claim": "Pinned Web implementation and isolated client behavior reconciled.",
+          "result": "Dialog edits account font fields and 12 macro sequences. Saving font fields does not wire them into the play canvas; new layouts instantiate stock ConsoleConfiguration. Cancel may expose direct dereference of missing dialog data, reproduced with an undefined input in isolation.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/preferences-dialog/preferences-dialog.component.html",
+              "lines": [
+                65,
+                75
+              ],
+              "symbol": "save and cancel controls"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                248,
+                265
+              ],
+              "symbol": "afterClosed callback"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                543,
+                579
+              ],
+              "symbol": "default console and preferences request"
+            }
+          ],
+          "verification_method": "current-source-trace-and-isolated-client-assertions",
+          "per_entry_report": "angbandos-web-preferences-display-messages-verification.json"
         }
       ],
       "remaining": [
-        "Try settings and reload in Web; distinguish controls that save from settings that change appearance."
+        "Verify full dialog submission and Cancel behavior in a signed-in browser; not a confirmed deployed defect."
       ]
     },
     {
@@ -1222,7 +1301,7 @@
       "article_id": "ui/macros",
       "section": "AngbandOS Web",
       "title": "Macros",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-052",
@@ -1299,17 +1378,66 @@
           ],
           "verification_method": "isolated-current-typescript-method-test",
           "per_entry_report": "native-recall-and-web-input-verification.json"
+        },
+        {
+          "check_id": "I-324",
+          "claim": "Pinned Web implementation and isolated client behavior reconciled.",
+          "result": "All 12 stored macros have matching client fields in load, update, and backend persistence paths. Prior isolated checks handle decoding and per-slot sending. An omitted field blocks replacing the preferences payload, unlike null, which is an unset slot.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                164,
+                224
+              ],
+              "symbol": "slot handling"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                273,
+                308
+              ],
+              "symbol": "preference validation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                555,
+                587
+              ],
+              "symbol": "preference round trip"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/Controllers/Accounts.cs",
+              "lines": [
+                578,
+                612
+              ],
+              "symbol": "macro persistence contract"
+            }
+          ],
+          "verification_method": "current-source-trace-and-isolated-client-assertions",
+          "per_entry_report": "angbandos-web-preferences-display-messages-verification.json"
         }
       ],
       "remaining": [
-        "Browser/system interception, server handling of unset macros, and authenticated save/reload remain unobserved."
+        "No real browser/OS reserved shortcuts or authenticated save/reload were tested."
       ]
     },
     {
       "article_id": "ui/subwindows",
       "section": "AngbandOS Web",
       "title": "Subwindows",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-062",
@@ -1366,10 +1494,59 @@
           ],
           "verification_method": "isolated-current-typescript-method-test",
           "per_entry_report": "native-recall-and-web-input-verification.json"
+        },
+        {
+          "check_id": "I-325",
+          "claim": "Pinned Web implementation and isolated client behavior reconciled.",
+          "result": "Messages is the wired separate window. Reload opens monitoring with a requested initial batch of 20. Scroll-back requests older entries, and the isolated client updates a latest overlap, prepends contiguous older messages, replaces the buffer after a newer gap, and shows repeated counts.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                460,
+                462
+              ],
+              "symbol": "Messages window"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/messages-window/messages-window.component.ts",
+              "lines": [
+                53,
+                73
+              ],
+              "symbol": "validation and count format"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/messages-window/messages-window.component.ts",
+              "lines": [
+                157,
+                195
+              ],
+              "symbol": "merge and gap handling"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/messages-window/messages-window.component.ts",
+              "lines": [
+                218,
+                243
+              ],
+              "symbol": "reload and page requests"
+            }
+          ],
+          "verification_method": "current-source-trace-and-isolated-client-assertions",
+          "per_entry_report": "angbandos-web-preferences-display-messages-verification.json"
         }
       ],
       "remaining": [
-        "Open a real authenticated session and check actual popup handling, link activation (other buttons not proven), and message pagination."
+        "Real popup policy, hub transport, scrolling and pagination timing remain unobserved; no unbound controls are documented as working."
       ]
     },
     {
@@ -1483,7 +1660,7 @@
       "article_id": "ui/user-preferences",
       "section": "AngbandOS Web",
       "title": "User Preferences",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-053",
@@ -1531,17 +1708,66 @@
               "symbol": "save account preferences"
             }
           ]
+        },
+        {
+          "check_id": "I-323",
+          "claim": "Pinned Web implementation and isolated client behavior reconciled.",
+          "result": "GET and PUT use authenticated per-user storage. GET uses saved rows or nullable values; checked-in SQL code writes changes. PUT echoes request values after writing rather than using the returned stored DTO. Client accepts null fields, while a missing field leaves its prior preference object untouched.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/Controllers/Accounts.cs",
+              "lines": [
+                513,
+                550
+              ],
+              "symbol": "authorized GET"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/Controllers/Accounts.cs",
+              "lines": [
+                558,
+                613
+              ],
+              "symbol": "authorized PUT and echo"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs",
+              "lines": [
+                99,
+                155
+              ],
+              "symbol": "SQL retrieval and save"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                273,
+                308
+              ],
+              "symbol": "client acceptance"
+            }
+          ],
+          "verification_method": "current-source-trace-and-isolated-client-assertions",
+          "per_entry_report": "angbandos-web-preferences-display-messages-verification.json"
         }
       ],
       "remaining": [
-        "Test authenticated Web save and reload; check what rendering settings are actually applied, not only saved."
+        "No actual authenticated database save/reload or deployed response was observed."
       ]
     },
     {
       "article_id": "ui/visuals",
       "section": "AngbandOS Web",
       "title": "Visuals",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-064",
@@ -1589,10 +1815,59 @@
               "symbol": "glyph rendering"
             }
           ]
+        },
+        {
+          "check_id": "I-322",
+          "claim": "Pinned Web implementation and isolated client behavior reconciled.",
+          "result": "The play grid is 80 columns by 45 rows. Font comes from console defaults and measured fit within the parent; the resize observer reconstructs defaults and requests refresh. Account font fields are not used by this initialization/resizing path.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                464,
+                473
+              ],
+              "symbol": "console construction"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                543,
+                551
+              ],
+              "symbol": "resize path"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/modules/html-console/console-configuration.ts",
+              "lines": [
+                3,
+                8
+              ],
+              "symbol": "defaults"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "f8d3b0bd8d8e51a0eebfc1fa42538ed3ba99916e",
+              "path": "AngbandOS.Web/ClientApp/src/app/modules/html-console/html-console.module.ts",
+              "lines": [
+                124,
+                165
+              ],
+              "symbol": "font fit and canvas dimensions"
+            }
+          ],
+          "verification_method": "current-source-trace-and-isolated-client-assertions",
+          "per_entry_report": "angbandos-web-preferences-display-messages-verification.json"
         }
       ],
       "remaining": [
-        "Verify responsive behavior and what visual settings the Web player can actually change. Do not substitute Game Designer color controls for player preferences."
+        "Responsive visual results, actual font substitution and pixel measurements not tested in browsers."
       ]
     },
     {
