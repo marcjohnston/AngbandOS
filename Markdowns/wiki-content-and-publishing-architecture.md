@@ -17,7 +17,7 @@ The Wiki is not merely a place to display generated API reference pages. It is a
 Governing principles:
 
 - One WordPress site and one consistent visual identity.
-- Three broad documentation destinations: **Player Documentation**, **Game Designer**, and **AngbandOS Developer**. Player Documentation contains the four player-facing Wiki sections: Getting Started, User Interface, Game Reference, and Angband Catalog.
+- Three broad documentation destinations: **Player Documentation**, **Game Designer**, and **AngbandOS Developer**. Player Documentation contains the four player-facing Wiki sections: Getting Started with Angband, User Interface, Game Reference, and Angband Catalog.
 - A dedicated **Downloads** destination with its existing URL preserved exactly.
 - A rebuilt **Forums** destination.
 - Site-wide search that can find content across the documentation areas.
@@ -43,7 +43,7 @@ The site should present these destinations as prominent, first-class navigation 
 
 Audience: players.
 
-Purpose: provide the four player-facing Wiki sections—Getting Started, User Interface, Game Reference, and Angband Catalog. These are separate top-level Wiki sections. **Player Documentation** is an umbrella label for the homepage entry point and audience grouping, not a parent section in the Table of Contents.
+Purpose: provide the four player-facing Wiki sections—Getting Started with Angband, User Interface, Game Reference, and Angband Catalog. These are separate top-level Wiki sections. **Player Documentation** is an umbrella label for the homepage entry point and audience grouping, not a parent section in the Table of Contents.
 
 Expected subject areas include:
 
@@ -222,13 +222,13 @@ Search is a first-class Wiki feature, not merely a small default WordPress searc
 - Make search available from all Wiki areas.
 - Present results in a readable, consistent style.
 - Where useful, show which area contains each result.
-- Support filtering or grouping results by Getting Started, User Interface, Game Reference, Angband Catalog, Game Designer, AngbandOS Developer, and Downloads.
+- Support filtering or grouping results by Getting Started with Angband, User Interface, Game Reference, Angband Catalog, Game Designer, AngbandOS Developer, and Downloads.
 
 ### Search coverage
 
 Search should cover published, visitor-accessible content across:
 
-- Getting Started.
+- Getting Started with Angband.
 - User Interface.
 - Game Reference.
 - Angband Catalog.
@@ -260,9 +260,9 @@ All six Wiki sections must be part of one coherent WordPress-managed publication
 
 The implementation may change the existing theme, menus, page templates, plugins, and site organization as needed. The Downloads permalink and Play Now destination are explicit functional constraints and must be preserved.
 
-## 6.1 Getting Started article template
+## 6.1 Getting Started with Angband article template
 
-**Approved for Getting Started.** Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Palatino Linotype headings and readable homepage body type. Omit bylines, publication dates and comments.
+**Approved for Getting Started with Angband.** All five lessons cover vanilla Angband only, including Winning the Game. Assume no RPG or Angband experience. Define terms in context and give concrete, verified instructions rather than pack-agnostic advice. Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Palatino Linotype headings and readable homepage body type. Omit bylines, publication dates and comments.
 
 ### Article sequence
 
@@ -300,12 +300,12 @@ Use the shared Wiki palette and PNG artwork. Make these blocks available across 
 ### Right pane
 
 - **On This Page** links to headings generated from the article body.
-- **Getting Started** lists all five lessons in reading order and highlights the current Page.
+- **Getting Started with Angband** lists all five lessons in reading order and highlights the current Page.
 - **Related Articles** optionally links to relevant articles in other Wiki sections. Hide the panel when empty.
 
 ## 7. Implementation and migration requirements
 
-For Getting Started, Game Reference and Angband Catalog, follow the [Wiki research standards](wiki-research-standards.md). The original Wiki articles are historical research inputs and will be replaced by newly authored articles, not migrated as finished content. Preserve valuable information through the archive and reconciliation process.
+For Getting Started with Angband, Game Reference and Angband Catalog, follow the [Wiki research standards](wiki-research-standards.md). The original Wiki articles are historical research inputs and will be replaced by newly authored articles, not migrated as finished content. Preserve valuable information through the archive and reconciliation process.
 
 Before redesigning or migrating content:
 

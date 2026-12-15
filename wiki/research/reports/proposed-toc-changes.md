@@ -1,13 +1,11 @@
-# Phase 1G: Recommendations for the interactive decision session
+# Phase 1G proposals and recorded editorial decisions
 
-No changes to the approved TOC. The decision queue is open for Phase 1H; no decision was taken on the user’s behalf.
+The earlier research matrix and workbook remain snapshots of Phases 1C–1G. For current names and scope, follow the [approved TOC](../../../Markdowns/wiki-game-play-existing-content-inventory.md), [research standards](../../../Markdowns/wiki-research-standards.md), and [decision queue](decision-queue.json).
 
-| Proposal | Recommendation | Decision |
-|---|---|---|
-| Shared numerical reference | Consolidate verified shared combat and timing formulas in one Catalog destination if warranted. Keep conceptual explanations in Game Reference. | WIKI-RQ-003 |
-| Keymaps versus Macros | Keep both approved titles while client verification is pending. Merge only if no independent macro feature exists. | WIKI-RQ-004 |
-| Preserve four gap articles | Start with implementation/configuration research rather than deleting or filling with generic source prose. | WIKI-RQ-005 |
-| Victory scope | Use default verified pack; treat additional verified pack routes separately if genuinely supported. | WIKI-RQ-001 |
-| Ability score and birth scope | Keep universal concept articles separate from verified Catalog tables and pack-specific settings. | WIKI-RQ-002 |
+- **WIKI-RQ-001:** Rename the section to **Getting Started with Angband**. All five lessons, including **Winning the Game**, teach vanilla Angband only. Assume no prior RPG or Angband knowledge and use concrete, verified mechanics.
+- **WIKI-RQ-002:** Catalog data comes from official documentation and native Angband, not the current AngbandOS pack.
+- **WIKI-RQ-003:** Do not add a shared formulas article. Review individual formulas and their ownership one at a time; no individual formula or placement is approved here.
+- **WIKI-RQ-004:** Verify whether Macros exists separately from Keymaps before proposing a TOC change.
+- **WIKI-RQ-005:** Keep the four gap destinations; use the correct source for each section.
 
-No new articles are required solely to absorb the reviewed corpus. For existing alternate article titles in archived sources, use the approved titles and add cross-references instead of duplicate Destinations.
+The approved section title changes in the repository TOC. The five article titles, stable research identifiers, and WordPress content and URLs are unchanged.

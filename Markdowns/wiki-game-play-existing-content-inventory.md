@@ -289,9 +289,9 @@ The WordPress site has 146 published posts in total. The 135 Game Guide-category
 
 The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The six top-level **Wiki sections** are listed below in their approved order. Use *Wiki section* for these six major areas and *article* for the individual entries within them. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
 
-### 1. Getting Started
+### 1. Getting Started with Angband
 
-Practical, guided advice for players, from starting a character through completing the game. These articles explain what to do and how to make decisions, rather than restating the mechanics reference.
+A concrete, sequential guide to vanilla Angband, from creating a character to winning. Assume readers have never played an RPG or Angband. Explain terms as they come up and show what to do, why, and what to expect using verified native Angband mechanics. All five lessons use this same scope.
 
 | # | Article | Summary |
 |---:|---|---|
@@ -299,7 +299,7 @@ Practical, guided advice for players, from starting a character through completi
 | 2 | Preparing for Your Adventure | Covers character creation, initial preparation, starting resources, town activities, and setting out on the first adventure. |
 | 3 | Exploration and Progression | Guides players through exploring areas and levels, finding routes, gaining experience, and deciding when and where to progress. |
 | 4 | Survival and Strategy | Provides practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. |
-| 5 | Winning the Game | Explains the overall objective, major milestones, and the player's path to completing the game. |
+| 5 | Winning the Game | Explains vanilla Angband’s objective, verified milestones, and route to victory for a first-time RPG player. |
 
 ### 2. User Interface
 
@@ -319,7 +319,7 @@ A concise, multi-client player-facing section for understanding and tailoring th
 
 ### 3. Game Reference
 
-The player-facing reference for reusable game systems and mechanics. It explains how the game works without becoming a listing of one particular game's content. Topics are alphabetized to make this reference section easier to scan; guided player progression remains the purpose of Getting Started.
+The player-facing reference for reusable game systems and mechanics. It explains how the game works without becoming a listing of one particular game's content. Topics are alphabetized to make this reference section easier to scan; guided progression in native Angband remains the purpose of Getting Started with Angband.
 
 | # | Article | Summary |
 |---:|---|---|
@@ -394,7 +394,7 @@ The player-facing reference for reusable game systems and mechanics. It explains
 
 ### 4. Angband Catalog
 
-A game-specific reference for all applicable registered AngbandOS entities, including hidden, rare, disabled, inaccessible and unused entities. Official Angband documentation is a research baseline; actual configurations determine content. Entity-specific calculations belong with entities; dedicated cross-system calculation articles will be identified during mapping. Numerical verification remains deferred.
+A game-specific reference for native Angband entities, including applicable hidden, rare, disabled, inaccessible and unused entities. Use official Angband documentation and native Angband source, data and game behavior; do not use the current AngbandOS pack. Review calculations one at a time with the mechanic or entity they describe; do not assume a common formulas destination.
 
 | # | Article | Summary |
 |---:|---|---|
@@ -678,6 +678,6 @@ External vanilla Angband documentation was reviewed to identify coverage gaps. T
 
 ## 8. Approved editorial reconciliation (2026-12-14)
 
-The canonical TOC above incorporates the approved [editorial decisions](wiki-research-standards.md). Historical candidate lists and deferred-scope statements elsewhere in this inventory are retained as historical records and are superseded by the current TOC and research standards. Renamed topics: Character Progression → Character Advancement; Experience Levels → Experience; Shops → Stores; Town Level → Towns; Targeting and Inspection → Targeting. Attributes remains distinct from Ability Scores. Inspection and client interactions are routed during source mapping. Dedicated cross-system calculation article titles remain to be determined from research coverage. No WordPress changes are implied.
+The canonical TOC above incorporates the approved [editorial decisions](wiki-research-standards.md). Historical candidate lists and deferred-scope statements elsewhere in this inventory are retained as historical records and are superseded by the current TOC and research standards. Renamed topics: Character Progression → Character Advancement; Experience Levels → Experience; Shops → Stores; Town Level → Towns; Targeting and Inspection → Targeting. Attributes remains distinct from Ability Scores. Inspection and client interactions are routed during source mapping. Formula ownership and placement are reviewed individually; no cross-system formula article is approved. No WordPress changes are implied.
 
 Approved subsequent refinement: remove the Skill suffix from Game Reference titles, merge Digging and Mining under Digging and Mining, and consolidate Searching Skill into Searching. Preserve both merged topics' coverage.
