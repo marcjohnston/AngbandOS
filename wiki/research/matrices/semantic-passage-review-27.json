@@ -1,0 +1,1802 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 87,
+    "cumulative_documents": 157,
+    "cumulative_passages": 2206
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0008",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/playing.rst"
+      },
+      "release_blob_sha": "f37148cc6efeb2cda125f956f4ed507f39c07562",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Reviewed full literal RST including both command tables, all disturbance bullets, targeting controls and pathfinding priorities; no non-whitespace boundary leftovers. Mapped behavior by context, not by key text.",
+      "passages": [
+        {
+          "passage_id": "ANG-0008:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 21
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 23,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 75,
+            "length_utf16": 585
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate command IDs, arguments and per-keyset bindings.",
+          "parallel_evidence": [
+            "AOS-0337:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 662,
+            "length_utf16": 627
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check digit and directional letter layouts and modifier chords.",
+          "parallel_evidence": [
+            "AOS-0337:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1291,
+            "length_utf16": 363
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify custom aliases, bypass and encoded control entry.",
+          "parallel_evidence": [
+            "AOS-0337:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1656,
+            "length_utf16": 680
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify repeat syntax, default commands and disturbance; compare this list to the detailed-count list below.",
+          "parallel_evidence": [
+            "AOS-0337:4"
+          ],
+          "verification_issue_key": "REPEAT-DEFAULT-ROSTER"
+        },
+        {
+          "passage_id": "ANG-0008:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2338,
+            "length_utf16": 367
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify prompt classes, default responses and cancellation.",
+          "parallel_evidence": [
+            "AOS-0337:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 2707,
+            "length_utf16": 613
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check list display, floor selection, immediate vs confirmed selection, digit inscriptions and safeguards.",
+          "parallel_evidence": [
+            "AOS-0337:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 3322,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 3413,
+            "length_utf16": 304
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify compass inputs, saved targets and entry to target picker.",
+          "parallel_evidence": [
+            "AOS-0337:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 3719,
+            "length_utf16": 159
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Numeric compass table maps upper, middle and lower diagonals plus cardinals."
+        },
+        {
+          "passage_id": "ANG-0008:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 3880,
+            "length_utf16": 160
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Roguelike compass table maps directional letters to same eight directions."
+        },
+        {
+          "passage_id": "ANG-0008:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 4042,
+            "length_utf16": 640
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify direct walking, run/alter chords and hold action."
+        },
+        {
+          "passage_id": "ANG-0008:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 4684,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 4755,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 4820,
+            "length_utf16": 3429
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Original-keyset control inventory: directional/action keys, combat, item and UI shortcuts, symbols and platform control entries. Use the granular legacy command rows as lineage, not a second independent source."
+        },
+        {
+          "passage_id": "ANG-0008:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 8251,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 8303,
+            "length_utf16": 599
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify optional stair routing, exploration command and disabled default."
+        },
+        {
+          "passage_id": "ANG-0008:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 8904,
+            "length_utf16": 71
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 8977,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 9044,
+            "length_utf16": 3686
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Roguelike layout preserves command families but moves directional bindings, item actions, closest firing, run and several control actions. Confirm current differences through client input."
+        },
+        {
+          "passage_id": "ANG-0008:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 12732,
+            "length_utf16": 51
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 12785,
+            "length_utf16": 599
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Roguelike layout shares option-gated stair and exploration behavior, not independent corroboration."
+        },
+        {
+          "passage_id": "ANG-0008:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 13386,
+            "length_utf16": 58
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 13446,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 13463,
+            "length_utf16": 283
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify release of repeat state and queue after a disturbance."
+        },
+        {
+          "passage_id": "ANG-0008:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 13748,
+            "length_utf16": 3887
+          },
+          "targets": [
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify each interrupt category: completion/input, enemy attacks and visibility, status grades, path obstruction/traps, discovery, hunger, inventory overflow/pickup, curses, recall, light/recharge and transitions. Check polling cadence and keymap sequencing separately."
+        },
+        {
+          "passage_id": "ANG-0008:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 17637,
+            "length_utf16": 25
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 17665,
+            "length_utf16": 211
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify client/OS keystroke interception.",
+          "parallel_evidence": [
+            "AOS-0600:1",
+            "AOS-0647:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 17878,
+            "length_utf16": 653
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Historical Unix terminal signals, build-dependent outcomes and shell resume; verify platform applicability before offering instructions.",
+          "parallel_evidence": [
+            "AOS-0600:2",
+            "AOS-0647:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 18534,
+            "length_utf16": 253
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify alternate caret encoding for control keys.",
+          "parallel_evidence": [
+            "AOS-0600:3",
+            "AOS-0647:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 18789,
+            "length_utf16": 577
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify bypass sequence and why it permits deterministic replay despite bindings.",
+          "parallel_evidence": [
+            "AOS-0600:4",
+            "AOS-0647:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 19368,
+            "length_utf16": 223
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify reserved raw keys and scope of reservations.",
+          "parallel_evidence": [
+            "AOS-0600:5",
+            "AOS-0647:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 19593,
+            "length_utf16": 360
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify cancellation, confirmation prompts and acknowledgement shortcut option.",
+          "parallel_evidence": [
+            "AOS-0600:6",
+            "AOS-0647:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 19956,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 19988,
+            "length_utf16": 455
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify count display and significant interruption, including attempts to repeat attacks.",
+          "parallel_evidence": [
+            "AOS-0602:1",
+            "AOS-0649:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 20445,
+            "length_utf16": 610
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check explicit and implicit counts; roster includes staff and generic equipped-item use, not both listed above.",
+          "parallel_evidence": [
+            "AOS-0602:2",
+            "AOS-0649:2"
+          ],
+          "verification_issue_key": "REPEAT-DEFAULT-ROSTER"
+        },
+        {
+          "passage_id": "ANG-0008:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 21058,
+            "length_utf16": 391
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify stop-on-success/attack/user input and whether canceling key can leak through.",
+          "parallel_evidence": [
+            "AOS-0602:3",
+            "AOS-0649:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 21451,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 21495,
+            "length_utf16": 725
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify selectors, filtering and cycling; upstream quiver is not presumed present.",
+          "parallel_evidence": [
+            "AOS-0604:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 22223,
+            "length_utf16": 344
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify lowercase immediate and uppercase confirmation behavior.",
+          "parallel_evidence": [
+            "AOS-0604:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0008:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 22569,
+            "length_utf16": 55
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 22626,
+            "length_utf16": 19
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 22647,
+            "length_utf16": 776
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Distinguish look, context menu, target prompt, reuse, nearest, direction and cancel/use mouse behavior."
+        },
+        {
+          "passage_id": "ANG-0008:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 23425,
+            "length_utf16": 223
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify clearing selection by entry/cancel and whether other interfaces preserve it."
+        },
+        {
+          "passage_id": "ANG-0008:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 23650,
+            "length_utf16": 641
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Distinguish reachable targets from broader inspectable objects and terrain."
+        },
+        {
+          "passage_id": "ANG-0008:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 24293,
+            "length_utf16": 920
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify free versus interesting modes and entry defaults by invocation."
+        },
+        {
+          "passage_id": "ANG-0008:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 25215,
+            "length_utf16": 77
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify free mode switch that preserves cursor."
+        },
+        {
+          "passage_id": "ANG-0008:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 25294,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify free mode switch recentering on character."
+        },
+        {
+          "passage_id": "ANG-0008:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 25372,
+            "length_utf16": 231
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify nearest-interest recapture and behavior with no candidates."
+        },
+        {
+          "passage_id": "ANG-0008:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 25605,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 25673,
+            "length_utf16": 228
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify staircase/grid navigation can switch mode depending on selected cell."
+        },
+        {
+          "passage_id": "ANG-0008:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 25903,
+            "length_utf16": 224
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify pointer click selection and mode switching."
+        },
+        {
+          "passage_id": "ANG-0008:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 26129,
+            "length_utf16": 631
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify grid priority monster/trap/object/terrain, descriptions, and cycling."
+        },
+        {
+          "passage_id": "ANG-0008:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 26762,
+            "length_utf16": 226
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify keyboard and secondary-click escape conditions."
+        },
+        {
+          "passage_id": "ANG-0008:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 26990,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 27061,
+            "length_utf16": 496
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Distinguish fixed-location persistence from a living target and confirm invalid-selection feedback."
+        },
+        {
+          "passage_id": "ANG-0008:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 27559,
+            "length_utf16": 238
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Check traveling to cursor from look rather than from an action prompt."
+        },
+        {
+          "passage_id": "ANG-0008:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 27799,
+            "length_utf16": 324
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify ignore settings only through eligible contexts and tracked object."
+        },
+        {
+          "passage_id": "ANG-0008:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 28125,
+            "length_utf16": 70
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 28197,
+            "length_utf16": 303
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Check free cursor step sizes versus nearest candidate around a direction."
+        },
+        {
+          "passage_id": "ANG-0008:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 28502,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify next candidate navigation only in relevant mode."
+        },
+        {
+          "passage_id": "ANG-0008:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 28617,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify previous candidate navigation only in relevant mode."
+        },
+        {
+          "passage_id": "ANG-0008:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 28727,
+            "length_utf16": 189
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Upstream look-mode nearest down stair is shown under less-than, converse of ordinary movement above; treat as mode-specific until verified.",
+          "verification_issue_key": "TARGETING-STAIR-BINDINGS"
+        },
+        {
+          "passage_id": "ANG-0008:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 28918,
+            "length_utf16": 187
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Upstream look-mode nearest up stair appears under greater-than; verify separately from normal commands.",
+          "verification_issue_key": "TARGETING-STAIR-BINDINGS"
+        },
+        {
+          "passage_id": "ANG-0008:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 29107,
+            "length_utf16": 384
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify nearest unexplored frontier, with fallback to closed door or rubble."
+        },
+        {
+          "passage_id": "ANG-0008:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 29493,
+            "length_utf16": 121
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 29616,
+            "length_utf16": 344
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify map edge cursor wrapping or scrolling and bounds clamp."
+        },
+        {
+          "passage_id": "ANG-0008:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 29962,
+            "length_utf16": 268
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify whether secondary click cancels or accepts location depending on prompt/mode."
+        },
+        {
+          "passage_id": "ANG-0008:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 30232,
+            "length_utf16": 315
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify modified secondary click selects cell or eligible monster."
+        },
+        {
+          "passage_id": "ANG-0008:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 30549,
+            "length_utf16": 310
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify pathfinding click shortcut and front-end modifier differences."
+        },
+        {
+          "passage_id": "ANG-0008:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 30861,
+            "length_utf16": 563
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify alternate aim lines, projectile path overlay and what knowledge it may reveal."
+        },
+        {
+          "passage_id": "ANG-0008:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 31426,
+            "length_utf16": 159
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify uncertain path segment indicator for unseen terrain."
+        },
+        {
+          "passage_id": "ANG-0008:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 31587,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify blocking/intercepting monster path indicator."
+        },
+        {
+          "passage_id": "ANG-0008:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 31680,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify visible nonignored object path indicator."
+        },
+        {
+          "passage_id": "ANG-0008:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 31719,
+            "length_utf16": 50
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify projectile-blocking terrain path indicator."
+        },
+        {
+          "passage_id": "ANG-0008:77",
+          "ordinal": 77,
+          "locator": {
+            "start_utf16": 31771,
+            "length_utf16": 78
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify unobstructed marked-path indicator."
+        },
+        {
+          "passage_id": "ANG-0008:78",
+          "ordinal": 78,
+          "locator": {
+            "start_utf16": 31851,
+            "length_utf16": 435
+          },
+          "targets": [
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Practical area aiming; verify projectile center, splash and geometry before giving tactics."
+        },
+        {
+          "passage_id": "ANG-0008:79",
+          "ordinal": 79,
+          "locator": {
+            "start_utf16": 32288,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:80",
+          "ordinal": 80,
+          "locator": {
+            "start_utf16": 32356,
+            "length_utf16": 23
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:81",
+          "ordinal": 81,
+          "locator": {
+            "start_utf16": 32381,
+            "length_utf16": 976
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify ways to request travel, route cost, ability-based door/rubble estimates and assumed unknowns."
+        },
+        {
+          "passage_id": "ANG-0008:82",
+          "ordinal": 82,
+          "locator": {
+            "start_utf16": 33359,
+            "length_utf16": 1228
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Review ordered traversal filters and trap avoidance exceptions; wording in third list item is inconsistent with its skip condition, verify behavior before use.",
+          "verification_issue_key": "PATHFINDING-TRAP-PRIORITY"
+        },
+        {
+          "passage_id": "ANG-0008:83",
+          "ordinal": 83,
+          "locator": {
+            "start_utf16": 34589,
+            "length_utf16": 302
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Check distinction between mapped and seen floor; verify damage-terrain ban."
+        },
+        {
+          "passage_id": "ANG-0008:84",
+          "ordinal": 84,
+          "locator": {
+            "start_utf16": 34893,
+            "length_utf16": 822
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify interruption and replay, recomputing destination for autoexplore versus fixed endpoints."
+        },
+        {
+          "passage_id": "ANG-0008:85",
+          "ordinal": 85,
+          "locator": {
+            "start_utf16": 35717,
+            "length_utf16": 272
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify automatic obstruction clearance and neighbor-knowledge gate."
+        },
+        {
+          "passage_id": "ANG-0008:86",
+          "ordinal": 86,
+          "locator": {
+            "start_utf16": 35991,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Heading, anchor, or list introduction only."
+        },
+        {
+          "passage_id": "ANG-0008:87",
+          "ordinal": 87,
+          "locator": {
+            "start_utf16": 36020,
+            "length_utf16": 675
+          },
+          "targets": [
+            {
+              "article_id": "gr/mutations-and-racial-powers",
+              "section": "Game Reference",
+              "article": "Mutations and Racial Powers"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify alternate form restrictions, carried versus worn effects, food/pickup exceptions and reversion.",
+          "parallel_evidence": [
+            "AOS-0606:1"
+          ]
+        }
+      ]
+    }
+  ]
+}
