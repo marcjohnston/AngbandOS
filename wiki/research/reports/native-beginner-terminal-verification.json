@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "client": "native Angband 4.2.6 compiled GNU Make with official USE_TEST terminal backend; actual key commands and native draw callbacks; not a graphical frontend",
+  "environment": "Independent scratch user/save/score/panic/archive directories for each case; no existing saves or account state used.",
+  "case_groups": [
+    {
+      "cases": 3,
+      "completed": 3,
+      "same_default_build": "Human Warrior point buy",
+      "checks": [
+        "birth via key prompts (not the programmatic player-birth cheat/backend helper)",
+        "town status and down staircase",
+        "e opens equipment with wielded Dagger, Escape returns",
+        "i opens inventory and lists consumable supplies, Escape returns",
+        "movement to the visible General Store entrance and Escape to exit",
+        "greater-than then less-than from the two stair tiles, status verified after any more prompt",
+        "E then select the ration seen in inventory; status updated from Fed to Full",
+        "R menu and numeric rest accepted at full health"
+      ],
+      "observed_ration_quantities": [
+        2,
+        3,
+        1
+      ],
+      "unverified": [
+        "paid store transaction",
+        "health regained by resting",
+        "recall timing",
+        "refueling in darkness"
+      ]
+    },
+    {
+      "cases": 3,
+      "objective_observed": 2,
+      "objective_not_observed_within_bound": 1,
+      "checks": [
+        "native keyboard-driven walk through first dungeon floor",
+        "first combat messages against a giant white centipede and a white icky thing in independent games"
+      ],
+      "unverified": [
+        "guaranteed early combat",
+        "kill/payout progression",
+        "long dungeon navigation"
+      ]
+    }
+  ]
+}

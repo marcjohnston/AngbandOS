@@ -1,0 +1,10 @@
+# AngbandOS Wiki Phase 1I: Keyboard-driven novice playthrough checks
+
+Angband 4.2.6, `f3082213b73f3e463e3d0d60bff4b00462beae6e`. [Test results](native-beginner-terminal-verification.json) summarize an in-process native terminal run, not a screenshot test. The built-in test frontend accepted injected keys and reported draw events from the real gameplay UI. This pass did not use the backend's programmatic birth shortcut. Each run used separate temporary player directories and a newly created save.
+
+- **Quick Start:** Three independent runs used the birth menus, point buy, a name and history confirmation to land a Human Warrior in town. The town screen includes the player marker, starting status, and a down staircase under the character. Do not generalize this one terminal's bindings to every graphical client.
+- **Preparing:** In the same three runs, `e` opened equipment and showed the starting dagger wielded; `i` opened inventory. The number of starting rations varied. Walking onto the General Store entrance opened the store, and Escape exited it. The observed merchandise and gold were snapshots only; no transactions were performed.
+- **Exploration:** `>` descended from the town stair to 50 feet (level 1); `<` on the starting up stair returned to town in all three cases. Two separate exploratory games produced an early melee attack notification from walking into a creature, while a third bounded attempt did not. Treat the encounters as examples, not an opening route or a promise about where monsters spawn.
+- **Survival:** An actual ration was consumed in all three runs and the status changed from Fed to Full. The `R` prompt accepted a one-turn rest when already healthy. Injured recovery, lighting/refuel, recall delay and escaping while endangered still need checks.
+
+The numbered report records verified shared behavior rather than test-save details, exact shop stock, or long native screen transcripts. Next: narrow unresolved novice escape/lighting claims and move through the AngbandOS Web and game-reference verification queue.

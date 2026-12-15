@@ -31,7 +31,8 @@
     "implementation-verification-20.md",
     "implementation-verification-21.md",
     "implementation-verification-22.md",
-    "implementation-verification-23.md"
+    "implementation-verification-23.md",
+    "implementation-verification-24.md"
   ],
   "articles": [
     {
@@ -180,12 +181,51 @@
             }
           ],
           "verification_method": "native-integration-tests-and-source"
+        },
+        {
+          "check_id": "I-290",
+          "claim": "New character setup and first town screen exercised through native UI input.",
+          "result": "In three separate disposable games, keyboard prompts led through Human/Warrior point buy, name/history acceptance, and town. The viewport shows the player, town location and start on a down staircase. No graphical-client shortcut assumptions were used.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/main-test.c",
+              "lines": [
+                29,
+                59
+              ],
+              "symbol": "driven key events"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/main-test.c",
+              "lines": [
+                260,
+                290
+              ],
+              "symbol": "native terminal draw callbacks"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-birth.c",
+              "lines": [
+                565,
+                574
+              ],
+              "symbol": "birth command sequence"
+            }
+          ],
+          "per_entry_report": "native-beginner-terminal-verification.json",
+          "verification_method": "native-interactive-terminal-events-with-source"
         }
       ],
       "remaining": [
-        "Validate the actual first-session display and controls in a supported interactive native client."
+        "One terminal frontend and default input setup were exercised; graphical shortcuts and platform-specific startup are not claimed."
       ],
-      "status": "partial"
+      "status": "verified-core-claim"
     },
     {
       "article_id": "gs/preparing-for-your-adventure",
@@ -323,12 +363,41 @@
             }
           ],
           "verification_method": "static-source-and-data"
+        },
+        {
+          "check_id": "I-291",
+          "claim": "Initial gear and the General Store exercised in separate games.",
+          "result": "The equipment screen showed a wielded dagger and a separate inventory listed supplies. Each of three runs navigated to and entered the General Store by stepping onto its entrance, then left with Escape. Counts of starting rations varied; stock snapshots are examples, not a promise.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/main-test.c",
+              "lines": [
+                260,
+                290
+              ],
+              "symbol": "terminal draw callbacks"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/playing.rst",
+              "lines": [
+                185,
+                214
+              ],
+              "symbol": "stock and trading guidance"
+            }
+          ],
+          "per_entry_report": "native-beginner-terminal-verification.json",
+          "verification_method": "native-interactive-terminal-events-with-source"
         }
       ],
       "remaining": [
-        "Check first shop and initial equipment screen in a live native build. Do not promise uniform shop stock."
+        "No purchase, sale, or other classes' starting kits were tested."
       ],
-      "status": "partial"
+      "status": "verified-core-claim"
     },
     {
       "article_id": "gs/exploration-and-progression",
@@ -436,12 +505,41 @@
             }
           ],
           "verification_method": "static-source-and-data"
+        },
+        {
+          "check_id": "I-292",
+          "claim": "First descent/return path and an early attack exercised.",
+          "result": "Three normal games descended from town to level 1 at 50 feet and then returned through the up staircase. In two of three separate bounded dungeon explorations, moving next to and into a creature produced native attack messages. No prescribed layout or encounter is implied.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/main-test.c",
+              "lines": [
+                209,
+                218
+              ],
+              "symbol": "key dispatch"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-core.c",
+              "lines": [
+                75,
+                110
+              ],
+              "symbol": "normal gameplay commands"
+            }
+          ],
+          "per_entry_report": "native-beginner-terminal-verification.json",
+          "verification_method": "native-interactive-terminal-events-with-source"
         }
       ],
       "remaining": [
-        "Run an interactive descent, an early fight and return-up-stair check; source confirms the general progression rules, not a prescribed dungeon route."
+        "No fixed dungeon route, kill progression sequence, or long-run survival was tested."
       ],
-      "status": "partial"
+      "status": "verified-core-claim"
     },
     {
       "article_id": "gs/survival-and-strategy",
@@ -589,10 +687,39 @@
             }
           ],
           "verification_method": "static-source-and-data"
+        },
+        {
+          "check_id": "I-293",
+          "claim": "Food, hunger feedback and resting command exercised.",
+          "result": "Three human-warrior terminals used the eat menu and consumed an actual ration, with status moving from Fed to Full. The rest menu and a numeric rest action were exercised at full health. No injured healing, low-light refueling, recall delay or endangered escape was observed in this run.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/main-test.c",
+              "lines": [
+                209,
+                218
+              ],
+              "symbol": "key dispatch"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/main-test.c",
+              "lines": [
+                269,
+                276
+              ],
+              "symbol": "observed terminal text"
+            }
+          ],
+          "per_entry_report": "native-beginner-terminal-verification.json",
+          "verification_method": "native-interactive-terminal-events-with-source"
         }
       ],
       "remaining": [
-        "Validate these techniques in an interactive game before treating an exact action sequence or message as observed."
+        "Verify injured recovery, refueling, and an actual escape/recall path in gameplay before describing a complete observed strategy."
       ],
       "status": "partial"
     },
