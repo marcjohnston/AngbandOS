@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "scope": "Preliminary source routing from excerpts only; full contextual passage review required in second pass.",
+  "section_abbreviations": {
+    "GS": "Getting Started",
+    "GR": "Game Reference",
+    "UI": "User Interface",
+    "CAT": "Angband Catalog"
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0573",
+      "routing": "CAT Armor; Rare Enhancements; GR Item Enhancements; Ability Scores; Resistance"
+    },
+    {
+      "source_id": "AOS-0571",
+      "routing": "CAT Armor; Rare Enhancements; GR Resistance; Armor; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0569",
+      "routing": "CAT Bows and Launchers; Ammunition; Rare Enhancements; GR Shooting; Damage; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0567",
+      "routing": "CAT Weapons; Rare Enhancements; GR Melee; Item Enhancements; Resistance"
+    },
+    {
+      "source_id": "AOS-0565",
+      "routing": "GR Item Enhancements; structural introduction"
+    },
+    {
+      "source_id": "AOS-0563",
+      "routing": "GR Speed; Turn Scheduling and Energy; CAT cross-system calculations deferred"
+    },
+    {
+      "source_id": "AOS-0561",
+      "routing": "GR Distance Attacks; Resistance; Saving Throws; Casting; Damage; CAT calculations deferred"
+    },
+    {
+      "source_id": "AOS-0559",
+      "routing": "GR Timed Effects; Monster Behavior; CAT Spells; calculations deferred"
+    },
+    {
+      "source_id": "AOS-0557",
+      "routing": "GR Armor; Damage; CAT Armor; calculations deferred"
+    },
+    {
+      "source_id": "AOS-0554",
+      "routing": "GR Equipment; Melee; Digging and Mining; Item Knowledge; CAT Weapons"
+    },
+    {
+      "source_id": "AOS-0552",
+      "routing": "GR Monster Knowledge; UI Commands; CAT Monster Lore"
+    },
+    {
+      "source_id": "AOS-0531",
+      "routing": "GR Death; Save and Restore; conflict C006"
+    },
+    {
+      "source_id": "AOS-0529",
+      "routing": "GS Winning the Game; GR Quests; conflict C001/C007"
+    },
+    {
+      "source_id": "AOS-0527",
+      "routing": "GR Dungeon Feelings; UI Commands; CAT thresholds deferred; exact messages require verification"
+    },
+    {
+      "source_id": "AOS-0525",
+      "routing": "GR Movement; Doors; Searching; Dungeon Generation and Layout; Terrain; UI Commands"
+    },
+    {
+      "source_id": "AOS-0523",
+      "routing": "GR Traps; Disarming; Searching; Perception; UI Commands"
+    },
+    {
+      "source_id": "AOS-0521",
+      "routing": "GR Digging and Mining; Terrain; CAT Digging Tools; Gold and Treasure"
+    },
+    {
+      "source_id": "AOS-0519",
+      "routing": "GR Cursed Items; Item Enhancements; Item Knowledge"
+    },
+    {
+      "source_id": "AOS-0517",
+      "routing": "GR Items; Inventory; Equipment; Item Generation; CAT limits deferred"
+    },
+    {
+      "source_id": "AOS-0515",
+      "routing": "GR Dungeon Generation and Layout; Movement; GS Exploration and Progression; CAT depth conversion deferred"
+    },
+    {
+      "source_id": "AOS-0505",
+      "routing": "GR Line of Sight; Terrain; UI Visuals; structural table"
+    },
+    {
+      "source_id": "AOS-0503",
+      "routing": "GR Line of Sight; Terrain; UI Visuals; structural table"
+    },
+    {
+      "source_id": "AOS-0492",
+      "routing": "UI Visuals; Commands; GR Map Knowledge"
+    },
+    {
+      "source_id": "AOS-0467",
+      "routing": "GR Character Creation; Character Status and Information; Save and Restore"
+    },
+    {
+      "source_id": "AOS-0465",
+      "routing": "GR Character Creation; Ability Scores; CAT Ability Scores; conflict C003"
+    },
+    {
+      "source_id": "AOS-0463",
+      "routing": "CAT Races; Character Classes; cross-system skill calculations deferred; structural tables"
+    },
+    {
+      "source_id": "AOS-0461",
+      "routing": "CAT Races; Character Classes; Ability Scores; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0455",
+      "routing": "GR Character Classes; Casting; CAT Character Classes"
+    },
+    {
+      "source_id": "AOS-0451",
+      "routing": "GR Character Creation; Races; Character Classes; Ability Scores; conflict C002/C004"
+    },
+    {
+      "source_id": "AOS-0436",
+      "routing": "GS Winning the Game; GR Quests; Dungeon Generation and Layout; conflict C001"
+    },
+    {
+      "source_id": "AOS-0434",
+      "routing": "GS Quick Start; UI Commands; Visuals; GR Movement; Inventory; Doors; Traps"
+    },
+    {
+      "source_id": "AOS-0363",
+      "routing": "CAT Spells; Books; Character Classes; numerical verification deferred; structural tables"
+    }
+  ]
+}
