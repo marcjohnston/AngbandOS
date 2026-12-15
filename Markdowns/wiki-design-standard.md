@@ -1,7 +1,7 @@
 # AngbandOS Wiki — Visual Design Standard
 
 **Status:** Approved design direction  
-**Scope:** AngbandOS Wiki homepage, six Wiki sections, article pages, navigation, diagrams, and supporting illustrations.
+**Scope:** AngbandOS Wiki homepage, seven Wiki sections, article pages, navigation, diagrams, and supporting illustrations.
 
 ## 1. Core identity
 
@@ -9,12 +9,13 @@ The AngbandOS **Wiki** uses an approved muted parchment and sepia palette, inspi
 
 The Wiki should feel like an illustrated medieval fantasy codex or an ancient reference compendium. Its warm paper surfaces, ink-like typography, engraved borders, ornamentation, and graphite-style illustrations create the atmosphere. This is a deliberate Wiki-only color direction.
 
-All six top-level Wiki sections share this identity:
+All seven top-level Wiki sections share this identity:
 
 - **Getting Started** — guided player onboarding and progression.
 - **User Interface** — player-facing interface and input customization.
 - **Game Reference** — reference articles explaining reusable game systems and mechanics.
 - **Angband Catalog** — reference listings of the game's specific content.
+- **Angband Variants Encyclopedia** — maintained directory and individual articles for Angband variants.
 - **Game Designer** — documentation for people configuring and designing game content.
 - **AngbandOS Developer** — documentation for people working with the source code, architecture, and development tools.
 
@@ -45,6 +46,7 @@ Subject matter should support the page:
 - **User Interface:** interface panels, controls, and visual customization.
 - **Game Reference:** game systems, mechanics, and rules.
 - **Angband Catalog:** creatures, equipment, gods, spells, and other game-specific subjects.
+- **Angband Variants Encyclopedia:** variant lineage, directory, comparison and dedicated variant articles.
 - **Game Designer:** maps, scrolls, diagrams, instruments, objects, and studies of game elements.
 - **Developer:** gears, mechanisms, architectural studies, technical diagrams, and engineering sketches.
 
@@ -87,13 +89,13 @@ The header should provide:
 - Wiki-section navigation belongs in the left table of contents, not the header buttons.
 - A prominent, consistent search entry point.
 
-Users should be able to move between all six Wiki sections without feeling that they have entered a different website.
+Users should be able to move between all seven Wiki sections without feeling that they have entered a different website.
 
 ## 6. Sidebar article navigation
 
 Use persistent, contextual **left-side article navigation** on documentation landing pages and article pages.
 
-On the homepage, the left pane is the full Wiki table of contents (TOC), covering all six Wiki sections and their article hierarchies in the approved order.
+On the homepage, the left pane is the full Wiki table of contents (TOC), covering all seven Wiki sections and their article hierarchies in the approved order.
 
 Sidebar behavior and presentation:
 
@@ -110,13 +112,14 @@ The sidebar should resemble the table of contents of an illustrated reference wo
 The homepage follows the approved mock's three-column composition, with these implementation requirements overriding the mock's original labels and card count:
 
 - **Left pane:** the full Wiki table of contents.
-- **Center pane:** welcome text and fantasy illustration, followed by six illustrated blocks, one for each Wiki section, in TOC order:
+- **Center pane:** welcome text and fantasy illustration, followed by seven illustrated blocks, one for each Wiki section, in TOC order:
   1. Getting Started
   2. User Interface
   3. Game Reference
   4. Angband Catalog
-  5. Game Designer
-  6. AngbandOS Developer
+  5. Angband Variants Encyclopedia
+  6. Game Designer
+  7. AngbandOS Developer
 - **Right pane:** replace Quick Links with **Leaderboard**; retain **Latest News** and the decorative Adventure Awaits panel shown in the mock.
 - **Header:** use the six navigation buttons specified in section 5 and retain Wiki search.
 
@@ -153,7 +156,7 @@ Keep the article surface clean and spacious. The fantasy styling should frame th
 
 These are governing requirements for future Wiki design and content work:
 
-- One AngbandOS brand across all six Wiki sections.
+- One AngbandOS brand across all seven Wiki sections.
 - Fantasy manuscript layout with the approved warm parchment and sepia Wiki palette.
 - Leonardo da Vinci-inspired pencil line drawings and engraved illustrations.
 - Keep the Wiki palette separate from the strictly grayscale AngbandOS Game Site.
@@ -170,7 +173,7 @@ The approved visual direction is the original homepage mockup image, [Wiki Mock.
 
 The approved visual direction is the concept showing:
 
-- A Wiki homepage with an illustrated dragon/castle masthead, a castle landscape, and six Wiki-section entry blocks as specified in section 7, replacing the mock's original card grouping.
+- A Wiki homepage with an illustrated dragon/castle masthead, a castle landscape, and seven Wiki-section entry blocks as specified in section 7, replacing the mock's original card grouping.
 - A Game Designer page with a contextual left sidebar, article content, and monochrome technical pencil illustration.
 - A Developer page using the same structure, with mechanical and engineering pencil illustrations.
 
