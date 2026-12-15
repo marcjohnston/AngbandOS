@@ -66,3 +66,6 @@ Each dossier records purpose, scope, sources, verified mechanics, code symbols, 
 All collected documents inventoried; every meaningful topic explicitly classified; every applicable in-scope topic has an approved destination; every TOC article assessed for source sufficiency; proposed TOC changes reviewed; discrepancies resolved or explicitly documented; no relevant content silently unaccounted for. Aim for 100% reconciliation, not 100% reuse. Report collection gaps and unresolved verification blockers before authoring affected content.
 
 No collection, workflow implementation, or publication is implied by approval of this standard.
+
+## Normalization deferral
+Approved 2026-12-14: Markdown normalization is deferred and is not a prerequisite for topic extraction, source mapping, verification or dossier preparation. Research directly from archived HTML and RST using stable source IDs and original heading or passage locators. Preserve the originals and retain the normalization utility for optional future use. Downloads is not documentation and is excluded from the active corpus, matrix, bibliography and documentation terminology audit. Record outstanding checksums, attribution and rights review separately; deferral does not waive those requirements. Phase 1C may proceed using the existing source registry.
