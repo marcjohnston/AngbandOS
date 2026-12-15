@@ -9,7 +9,8 @@
   "method": "Static inspection; not runtime verification. Each article status describes specific checked claims and remaining work. Approved TOC titles and stable IDs remain unchanged in this ledger. Previously mapped evidence is candidate research until checked at the correct project and revision.",
   "reports": [
     "implementation-verification-01.md",
-    "implementation-verification-02.md"
+    "implementation-verification-02.md",
+    "implementation-verification-03.md"
   ],
   "articles": [
     {
@@ -1288,10 +1289,68 @@
       "article_id": "cat/ammunition",
       "section": "Angband Catalog",
       "title": "Ammunition",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-036",
+          "claim": "Native registered base data and item-use path.",
+          "result": "Nine base ammo kinds across three types. Native firing compares ammo type with the current launcher’s required type; matching is not based on item name.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1249,
+                1281
+              ],
+              "symbol": "arrow base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1287,
+                1319
+              ],
+              "symbol": "bolt base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1325,
+                1360
+              ],
+              "symbol": "shot base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-attack.c",
+              "lines": [
+                1308,
+                1355
+              ],
+              "symbol": "do_cmd_fire"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-calcs.c",
+              "lines": [
+                2264,
+                2275
+              ],
+              "symbol": "launcher ammo type"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Inspect base damage, breakage and ego eligibility per type; review numbers separately."
       ]
     },
     {
@@ -1342,6 +1401,23 @@
               "symbol": "ego parser directives"
             }
           ]
+        },
+        {
+          "check_id": "I-040",
+          "claim": "Names are assembled at display time.",
+          "result": "A known artifact’s name is appended to a base description. Known ordinary flavored objects use their kind name; do not quote internal name fragments as complete display text.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-desc.c",
+              "lines": [
+                303,
+                339
+              ],
+              "symbol": "object name composition"
+            }
+          ]
         }
       ],
       "remaining": [
@@ -1373,10 +1449,48 @@
       "article_id": "cat/bows-and-launchers",
       "section": "Angband Catalog",
       "title": "Bows and Launchers",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-037",
+          "claim": "Native registered base data and item-use path.",
+          "result": "Five native launcher base kinds and six fixed artifact launcher definitions. Native launcher flags select shots, arrows or bolts, and the multiplier comes from the launcher. These are native catalog details, not AngbandOS damage calculations.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1187,
+                1242
+              ],
+              "symbol": "bow base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                1281,
+                1362
+              ],
+              "symbol": "artifact launchers"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-calcs.c",
+              "lines": [
+                2254,
+                2275
+              ],
+              "symbol": "launcher attributes"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify per-kind parameters and artifact/ego availability."
       ]
     },
     {
@@ -1393,10 +1507,58 @@
       "article_id": "cat/chests",
       "section": "Angband Catalog",
       "title": "Chests",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-039",
+          "claim": "Native registered base data and item-use path.",
+          "result": "Six chest base kinds. Native code checks locks, handles traps and generates contents when opening; trap and treasure outcomes are not implied merely by chest name.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                4910,
+                4968
+              ],
+              "symbol": "chest base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-chest.c",
+              "lines": [
+                498,
+                577
+              ],
+              "symbol": "chest contents and trap effects"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-chest.c",
+              "lines": [
+                580,
+                657
+              ],
+              "symbol": "do_cmd_open_chest"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-chest.c",
+              "lines": [
+                659,
+                745
+              ],
+              "symbol": "do_cmd_disarm_chest"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Map the six kinds to size/material rules and generation; check exact traps and unlock behavior before writing advice."
       ]
     },
     {
@@ -1433,10 +1595,58 @@
       "article_id": "cat/food-and-mushrooms",
       "section": "Angband Catalog",
       "title": "Food and Mushrooms",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-035",
+          "claim": "Native registered base data and item-use path.",
+          "result": "14 food and 12 mushroom base kinds. Both types pass the native edible type test and use the single-item eating path. Do not assume their effects are all beneficial.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                238,
+                454
+              ],
+              "symbol": "food base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                466,
+                653
+              ],
+              "symbol": "mushroom base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-tval.c",
+              "lines": [
+                311,
+                319
+              ],
+              "symbol": "tval_is_edible"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                900,
+                912
+              ],
+              "symbol": "do_cmd_eat_food"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify nutrition, other effects and practical availability per kind."
       ]
     },
     {
@@ -1579,10 +1789,38 @@
       "article_id": "cat/potions",
       "section": "Angband Catalog",
       "title": "Potions",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-033",
+          "claim": "Native registered base data and item-use path.",
+          "result": "41 potion base kinds. Quaffing selects a potion carried or on the floor and uses the single-item effect path.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                3026,
+                3645
+              ],
+              "symbol": "potion base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                917,
+                933
+              ],
+              "symbol": "do_cmd_quaff_potion"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify effects and availability per potion; distinguish drinking from thrown breakage."
       ]
     },
     {
@@ -1619,30 +1857,144 @@
       "article_id": "cat/rings",
       "section": "Angband Catalog",
       "title": "Rings",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-038",
+          "claim": "Native registered base data and item-use path.",
+          "result": "30 normal ring base kinds and six fixed artifact ring entries. Object descriptions add an artifact or identified kind name to an applicable base description; source fragments are not headed as exact display names.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1985,
+                2333
+              ],
+              "symbol": "ring base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                2155,
+                2262
+              ],
+              "symbol": "artifact rings"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-desc.c",
+              "lines": [
+                303,
+                339
+              ],
+              "symbol": "object name composition"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify actual kind and artifact effects, activations and modes of availability."
       ]
     },
     {
       "article_id": "cat/rods",
       "section": "Angband Catalog",
       "title": "Rods",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-032",
+          "claim": "Native registered base data and item-use path.",
+          "result": "25 rod base kinds. A stack can be used while at least one rod is not charging; activation uses the timeout path rather than spending charges.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                4514,
+                4898
+              ],
+              "symbol": "rod base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                832,
+                859
+              ],
+              "symbol": "do_cmd_zap_rod"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-util.c",
+              "lines": [
+                704,
+                714
+              ],
+              "symbol": "obj_can_zap"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                524,
+                539
+              ],
+              "symbol": "charge and timeout accounting"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify effect and recharge expression for each rod, plus display of stacks."
       ]
     },
     {
       "article_id": "cat/scrolls",
       "section": "Angband Catalog",
       "title": "Scrolls",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-034",
+          "claim": "Native registered base data and item-use path.",
+          "result": "39 scroll base kinds. Reading requires passing the native reading check and normally uses a single item from the floor or pack; effects with prompts must be checked for failure and cancellation separately.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                2535,
+                3015
+              ],
+              "symbol": "scroll base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                739,
+                759
+              ],
+              "symbol": "do_cmd_read_scroll"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify per-scroll effects, restrictions and special cancellation semantics."
       ]
     },
     {
@@ -1659,10 +2011,38 @@
       "article_id": "cat/staffs",
       "section": "Angband Catalog",
       "title": "Staffs",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-031",
+          "claim": "Native registered base data and item-use path.",
+          "result": "24 staff base kinds. Staff use requires a charge and uses the charged-device path; do not infer effect radius from the command.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                4127,
+                4502
+              ],
+              "symbol": "staff base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                764,
+                792
+              ],
+              "symbol": "do_cmd_use_staff"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify each staff’s effect, charge expression and generation range."
       ]
     },
     {
@@ -1679,10 +2059,48 @@
       "article_id": "cat/wands",
       "section": "Angband Catalog",
       "title": "Wands",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-030",
+          "claim": "Native registered base data and item-use path.",
+          "result": "30 wand base kinds. A wand draws on charges and can require targeting; available charges alone do not bypass the device-use check.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                3660,
+                4114
+              ],
+              "symbol": "wand base kind data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                798,
+                825
+              ],
+              "symbol": "do_cmd_aim_wand"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                424,
+                452
+              ],
+              "symbol": "aim and device checks"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify per-kind effects, charges, target requirements, and current availability."
       ]
     },
     {
