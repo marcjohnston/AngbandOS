@@ -431,16 +431,9 @@ A game-specific reference for native Angband entities, including applicable hidd
 
 ### 5. Angband Variants Encyclopedia
 
-A comprehensive maintained directory of Angband forks, derivatives and reimplementations, including historical and discontinued variants. See [encyclopedia requirements](wiki-angband-flavors.md).
+The section's parent Page is itself the main encyclopedia article, containing the introduction, comprehensive family tree as a transparent PNG image, and Angband Variant Listing table. These are components of one article, not separate TOC entries. See [encyclopedia requirements](wiki-angband-flavors.md).
 
-| # | Article | Summary |
-|---:|---|---|
-| 1 | Introduction to Angband Variants | Explains the scope and classification of variants. |
-| 2 | Angband Family Tree | Presents verified lineage and links to variant articles. |
-| 3 | Variant Directory | Lists variants, authors, dates, resources and two or three notable differences per variant. |
-| 4 | Variant Comparison | Compares major characteristics across variants. |
-
-Every verified variant receives exactly one dedicated child article, listed alphabetically after the introductory articles. The directory links to each article. The full roster is established through research, not assumed from illustrative examples.
+Every verified variant represented in the listing and tree receives exactly one dedicated child article. Order child articles chronologically by original release date, oldest first, not alphabetically. Unknown dates follow dated entries pending research; use name as a tie-breaker for identical dates. The full roster is established through research.
 
 ### 6. Game Designer
 
