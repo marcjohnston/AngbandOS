@@ -1,0 +1,10 @@
+# AngbandOS Wiki Phase 1I: Native character options and spellbooks
+
+Native Angband 4.2.6 at `f3082213b73f3e463e3d0d60bff4b00462beae6e`. [Per-entry evidence](native-character-books-spells-verification.json) separates pinned character and spell data from the compiled engine's book names.
+
+- **Races and classes:** Eleven races and nine classes are registered in native data. Warrior has no class book registration; the other eight classes do. Class starting equipment can depend on the birth options. Source tables retain exact labels.
+- **Ability scores:** Strength, intelligence, wisdom, dexterity and constitution are separate native axes. A race or class adjustment is not the base score and not the final displayed score. Effective maximum and effective current values are computed separately; arcane and shadow use intelligence, divine and nature wisdom.
+- **Physical books versus class assignments:** Twenty book items are present in the compiled standard object report, five in each of four realms. The unused Mystery Books heading has no entries. Thirty class-specific assignments refer to these twenty physical kinds. A Mage and a Rogue can use the same First Spells item but see different spells.
+- **Spell rows:** 163 active class/book spell records and 133 distinct display names. Equal names are not evidence of identical effects or requirements. In the Rogue's First Spells, the book's declaration allocates space for seven records, but only six spell rows are present. The parser counts the populated records, so do not invent a seventh spell or call this a demonstrated runtime defect. A source base failure value is not the displayed final chance of failure.
+
+Engine output verified the book item labels only. Race and class registries, ability-score handling, learnability and spell effects were checked in source; these checks do not claim live casts or a full character-creation matrix. Next: finish fixed artifacts and monster lore, then follow the remaining native and AngbandOS verification gaps.

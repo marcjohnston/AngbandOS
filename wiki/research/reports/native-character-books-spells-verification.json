@@ -1,0 +1,3100 @@
+{
+  "schema_version": 1,
+  "native_release": "4.2.6",
+  "native_commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "method": "Compiled engine reconciles the physical book labels. Races, classes, score axes and class book/spell records are source verified; not interactive results. The parser uses declared spell capacity as an upper limit and counts only actual registered spells.",
+  "counts": {
+    "races": 11,
+    "classes": 9,
+    "ability_score_axes": 5,
+    "realms": 4,
+    "unique_book_items": 20,
+    "class_book_assignments": 30,
+    "class_book_spell_records": 163,
+    "unique_spell_display_names": 133
+  },
+  "ability_score_axes": [
+    "STR",
+    "INT",
+    "WIS",
+    "DEX",
+    "CON"
+  ],
+  "realms": [
+    {
+      "name": "arcane",
+      "casting_ability": "INT"
+    },
+    {
+      "name": "divine",
+      "casting_ability": "WIS"
+    },
+    {
+      "name": "nature",
+      "casting_ability": "WIS"
+    },
+    {
+      "name": "shadow",
+      "casting_ability": "INT"
+    }
+  ],
+  "races": [
+    {
+      "name": "Human",
+      "native_configuration": [
+        "stats:0:0:0:0:0",
+        "skill-disarm-phys:0",
+        "skill-disarm-magic:0",
+        "skill-device:0",
+        "skill-save:0",
+        "skill-stealth:0",
+        "skill-search:0",
+        "skill-melee:0",
+        "skill-shoot:0",
+        "skill-throw:0",
+        "skill-dig:0",
+        "hitdie:10",
+        "exp:100",
+        "infravision:0",
+        "history:1",
+        "age:14:6",
+        "height:69:10",
+        "weight:165:35"
+      ]
+    },
+    {
+      "name": "Half-Elf",
+      "native_configuration": [
+        "stats:0:1:-1:1:-1",
+        "skill-disarm-phys:2",
+        "skill-disarm-magic:2",
+        "skill-device:3",
+        "skill-save:3",
+        "skill-stealth:1",
+        "skill-search:3",
+        "skill-melee:-1",
+        "skill-shoot:5",
+        "skill-throw:5",
+        "skill-dig:0",
+        "hitdie:10",
+        "exp:120",
+        "infravision:2",
+        "history:4",
+        "age:24:16",
+        "height:71:8",
+        "weight:115:25",
+        "obj-flags:SUST_DEX"
+      ]
+    },
+    {
+      "name": "Elf",
+      "native_configuration": [
+        "stats:-1:2:-1:1:-1",
+        "skill-disarm-phys:5",
+        "skill-disarm-magic:5",
+        "skill-device:6",
+        "skill-save:6",
+        "skill-stealth:2",
+        "skill-search:6",
+        "skill-melee:-5",
+        "skill-shoot:15",
+        "skill-throw:15",
+        "skill-dig:0",
+        "hitdie:9",
+        "exp:120",
+        "infravision:3",
+        "history:5",
+        "age:75:75",
+        "height:73:7",
+        "weight:90:10",
+        "obj-flags:SUST_DEX",
+        "values:RES_LIGHT[1]"
+      ]
+    },
+    {
+      "name": "Hobbit",
+      "native_configuration": [
+        "stats:-2:2:1:3:2",
+        "skill-disarm-phys:15",
+        "skill-disarm-magic:15",
+        "skill-device:18",
+        "skill-save:18",
+        "skill-stealth:4",
+        "skill-search:6",
+        "skill-melee:-10",
+        "skill-shoot:20",
+        "skill-throw:20",
+        "skill-dig:0",
+        "hitdie:7",
+        "exp:120",
+        "infravision:4",
+        "history:10",
+        "age:21:12",
+        "height:34:4",
+        "weight:55:5",
+        "obj-flags:HOLD_LIFE",
+        "player-flags:KNOW_MUSHROOM"
+      ]
+    },
+    {
+      "name": "Gnome",
+      "native_configuration": [
+        "stats:-1:2:0:2:1",
+        "skill-disarm-phys:10",
+        "skill-disarm-magic:10",
+        "skill-device:22",
+        "skill-save:12",
+        "skill-stealth:3",
+        "skill-search:4",
+        "skill-melee:-8",
+        "skill-shoot:12",
+        "skill-throw:12",
+        "skill-dig:0",
+        "hitdie:8",
+        "exp:120",
+        "infravision:4",
+        "history:13",
+        "age:50:40",
+        "height:40:5",
+        "weight:80:5",
+        "obj-flags:FREE_ACT",
+        "player-flags:KNOW_ZAPPER"
+      ]
+    },
+    {
+      "name": "Dwarf",
+      "native_configuration": [
+        "stats:2:-3:2:-2:2",
+        "skill-disarm-phys:2",
+        "skill-disarm-magic:2",
+        "skill-device:9",
+        "skill-save:9",
+        "skill-stealth:-1",
+        "skill-search:2",
+        "skill-melee:15",
+        "skill-shoot:0",
+        "skill-throw:0",
+        "skill-dig:40",
+        "hitdie:11",
+        "exp:120",
+        "infravision:5",
+        "history:16",
+        "age:35:15",
+        "height:47:4",
+        "weight:135:20",
+        "obj-flags:PROT_BLIND",
+        "player-flags:SEE_ORE"
+      ]
+    },
+    {
+      "name": "Half-Orc",
+      "native_configuration": [
+        "stats:2:-1:0:0:1",
+        "skill-disarm-phys:-3",
+        "skill-disarm-magic:-3",
+        "skill-device:-3",
+        "skill-save:-3",
+        "skill-stealth:-1",
+        "skill-search:-3",
+        "skill-melee:12",
+        "skill-shoot:-5",
+        "skill-throw:-5",
+        "skill-dig:0",
+        "hitdie:10",
+        "exp:120",
+        "infravision:3",
+        "history:19",
+        "age:11:4",
+        "height:64:2",
+        "weight:135:15",
+        "values:RES_DARK[1]"
+      ]
+    },
+    {
+      "name": "Half-Troll",
+      "native_configuration": [
+        "stats:4:-4:-2:-4:3",
+        "skill-disarm-phys:-5",
+        "skill-disarm-magic:-5",
+        "skill-device:-8",
+        "skill-save:-8",
+        "skill-stealth:-2",
+        "skill-search:-9",
+        "skill-melee:20",
+        "skill-shoot:-10",
+        "skill-throw:-10",
+        "skill-dig:0",
+        "hitdie:12",
+        "exp:120",
+        "infravision:3",
+        "history:21",
+        "age:20:10",
+        "height:90:16",
+        "weight:240:60",
+        "obj-flags:SUST_STR | REGEN"
+      ]
+    },
+    {
+      "name": "Dunadan",
+      "native_configuration": [
+        "stats:1:2:2:2:3",
+        "skill-disarm-phys:4",
+        "skill-disarm-magic:4",
+        "skill-device:5",
+        "skill-save:5",
+        "skill-stealth:1",
+        "skill-search:3",
+        "skill-melee:15",
+        "skill-shoot:10",
+        "skill-throw:10",
+        "skill-dig:0",
+        "hitdie:10",
+        "exp:120",
+        "infravision:0",
+        "history:1",
+        "age:50:20",
+        "height:80:6",
+        "weight:190:20",
+        "obj-flags:SUST_CON"
+      ]
+    },
+    {
+      "name": "High-Elf",
+      "native_configuration": [
+        "stats:1:3:-1:3:1",
+        "skill-disarm-phys:4",
+        "skill-disarm-magic:4",
+        "skill-device:20",
+        "skill-save:20",
+        "skill-stealth:2",
+        "skill-search:10",
+        "skill-melee:10",
+        "skill-shoot:25",
+        "skill-throw:25",
+        "skill-dig:0",
+        "hitdie:10",
+        "exp:145",
+        "infravision:4",
+        "history:7",
+        "age:100:30",
+        "height:77:6",
+        "weight:190:20",
+        "obj-flags:SEE_INVIS",
+        "values:RES_LIGHT[1]"
+      ]
+    },
+    {
+      "name": "Kobold",
+      "native_configuration": [
+        "stats:-1:-1:0:2:2",
+        "skill-disarm-phys:10",
+        "skill-disarm-magic:10",
+        "skill-device:5",
+        "skill-save:0",
+        "skill-stealth:3",
+        "skill-search:10",
+        "skill-melee:-5",
+        "skill-shoot:10",
+        "skill-throw:10",
+        "skill-dig:0",
+        "hitdie:8",
+        "exp:120",
+        "infravision:5",
+        "history:23",
+        "age:15:10",
+        "height:37:4",
+        "weight:65:5",
+        "values:RES_POIS[1]"
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "name": "Warrior",
+      "native_configuration": [
+        "stats:3:-2:-2:2:2",
+        "skill-disarm-phys:25:15",
+        "skill-disarm-magic:20:10",
+        "skill-device:18:7",
+        "skill-save:18:10",
+        "skill-stealth:0:0",
+        "skill-search:10:12",
+        "skill-melee:70:45",
+        "skill-shoot:55:45",
+        "skill-throw:55:45",
+        "skill-dig:0:0",
+        "hitdie:9",
+        "max-attacks:6",
+        "min-weight:30",
+        "strength-multiplier:5",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:light:Wooden Torch:1:3:none",
+        "equip:potion:Berserk Strength:1:1:none",
+        "equip:sword:Dagger:1:1:none",
+        "equip:soft armour:Soft Leather Armour:1:1:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "player-flags:BRAVERY_30 | NO_MANA | SHIELD_BASH"
+      ],
+      "books": []
+    },
+    {
+      "name": "Mage",
+      "native_configuration": [
+        "stats:-3:3:0:0:-2",
+        "skill-disarm-phys:30:10",
+        "skill-disarm-magic:35:12",
+        "skill-device:36:13",
+        "skill-save:30:9",
+        "skill-stealth:2:0",
+        "skill-search:10:12",
+        "skill-melee:35:15",
+        "skill-shoot:20:15",
+        "skill-throw:20:15",
+        "skill-dig:0:0",
+        "hitdie:0",
+        "max-attacks:4",
+        "min-weight:40",
+        "strength-multiplier:2",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:light:Wooden Torch:1:3:none",
+        "equip:sword:Rapier:1:1:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "player-flags:ZERO_FAIL | BEAM | CHOOSE_SPELLS",
+        "magic:1:300:5"
+      ],
+      "books": [
+        {
+          "title": "[First Spells]",
+          "realm": "arcane",
+          "declared_capacity": 7,
+          "active_spell_count": 7,
+          "spells": [
+            {
+              "name": "Magic Missile",
+              "level": 1,
+              "mana": 1,
+              "base_failure": 22,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:BOLT_OR_BEAM:MISSILE:0:-10",
+                "dice:$Dd4",
+                "expr:D:PLAYER_LEVEL:- 1 / 5 + 3"
+              ]
+            },
+            {
+              "name": "Light Room",
+              "level": 1,
+              "mana": 2,
+              "base_failure": 26,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:LIGHT_AREA",
+                "effect:SPHERE:LIGHT_WEAK:2",
+                "dice:1"
+              ]
+            },
+            {
+              "name": "Find Traps, Doors & Stairs",
+              "level": 1,
+              "mana": 1,
+              "base_failure": 20,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:DETECT_TRAPS",
+                "effect-yx:22:40",
+                "effect:DETECT_DOORS",
+                "effect-yx:22:40",
+                "effect:DETECT_STAIRS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Phase Door",
+              "level": 2,
+              "mana": 2,
+              "base_failure": 22,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:TELEPORT",
+                "dice:10"
+              ]
+            },
+            {
+              "name": "Electric Arc",
+              "level": 2,
+              "mana": 2,
+              "base_failure": 34,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:SHORT_BEAM:ELEC:0:1",
+                "dice:$Dd6",
+                "expr:D:PLAYER_LEVEL:- 1 / 5 + 3"
+              ]
+            },
+            {
+              "name": "Detect Monsters",
+              "level": 3,
+              "mana": 2,
+              "base_failure": 24,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:DETECT_VISIBLE_MONSTERS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Fire Ball",
+              "level": 6,
+              "mana": 5,
+              "base_failure": 33,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:BALL:FIRE:2",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Attacks and Knowledge]",
+          "realm": "arcane",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Recharging",
+              "level": 5,
+              "mana": 5,
+              "base_failure": 28,
+              "first_cast_experience": 6,
+              "effect_directives": [
+                "effect:RECHARGE",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:/ 8 + 6"
+              ]
+            },
+            {
+              "name": "Identify Rune",
+              "level": 8,
+              "mana": 7,
+              "base_failure": 25,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:IDENTIFY"
+              ]
+            },
+            {
+              "name": "Treasure Detection",
+              "level": 10,
+              "mana": 3,
+              "base_failure": 60,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:DETECT_ORE",
+                "effect-yx:22:40",
+                "effect:SENSE_GOLD",
+                "effect-yx:22:40",
+                "effect:SENSE_OBJECTS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Frost Bolt",
+              "level": 13,
+              "mana": 5,
+              "base_failure": 40,
+              "first_cast_experience": 6,
+              "effect_directives": [
+                "effect:BOLT_OR_BEAM:COLD",
+                "dice:$Dd8",
+                "expr:D:PLAYER_LEVEL:- 5 / 3 + 6"
+              ]
+            },
+            {
+              "name": "Reveal Monsters",
+              "level": 15,
+              "mana": 6,
+              "base_failure": 40,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:DETECT_INVISIBLE_MONSTERS",
+                "effect-yx:22:40",
+                "effect:DETECT_VISIBLE_MONSTERS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Acid Spray",
+              "level": 20,
+              "mana": 5,
+              "base_failure": 30,
+              "first_cast_experience": 12,
+              "effect_directives": [
+                "effect:ARC:ACID:10:60",
+                "dice:$Dd8",
+                "expr:D:PLAYER_LEVEL:/ 2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Magical Defences]",
+          "realm": "arcane",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Disable Traps, Destroy Doors",
+              "level": 5,
+              "mana": 5,
+              "base_failure": 30,
+              "first_cast_experience": 6,
+              "effect_directives": [
+                "effect:TOUCH:KILL_DOOR",
+                "effect:TOUCH:KILL_TRAP"
+              ]
+            },
+            {
+              "name": "Teleport Self",
+              "level": 7,
+              "mana": 6,
+              "base_failure": 35,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:TELEPORT",
+                "dice:M$M",
+                "expr:M:PLAYER_LEVEL:* 9 / 5"
+              ]
+            },
+            {
+              "name": "Teleport Other",
+              "level": 15,
+              "mana": 10,
+              "base_failure": 30,
+              "first_cast_experience": 12,
+              "effect_directives": [
+                "effect:BOLT_STATUS:AWAY_ALL",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 3"
+              ]
+            },
+            {
+              "name": "Resistance",
+              "level": 20,
+              "mana": 20,
+              "base_failure": 65,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:SET_VALUE",
+                "dice:20+d20",
+                "effect:TIMED_INC:OPP_ACID",
+                "effect:TIMED_INC:OPP_ELEC",
+                "effect:TIMED_INC:OPP_COLD",
+                "effect:TIMED_INC:OPP_FIRE",
+                "effect:CLEAR_VALUE"
+              ]
+            },
+            {
+              "name": "Tap Magical Energy",
+              "level": 22,
+              "mana": 2,
+              "base_failure": 30,
+              "first_cast_experience": 12,
+              "effect_directives": [
+                "effect:TAP_DEVICE"
+              ]
+            },
+            {
+              "name": "Mana Channel",
+              "level": 25,
+              "mana": 10,
+              "base_failure": 50,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:TIMED_INC:FASTCAST",
+                "dice:5+1d5"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Arcane Control]",
+          "realm": "arcane",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Door Creation",
+              "level": 13,
+              "mana": 9,
+              "base_failure": 40,
+              "first_cast_experience": 12,
+              "effect_directives": [
+                "effect:TOUCH:MAKE_DOOR"
+              ]
+            },
+            {
+              "name": "Mana Bolt",
+              "level": 25,
+              "mana": 8,
+              "base_failure": 60,
+              "first_cast_experience": 30,
+              "effect_directives": [
+                "effect:BOLT_OR_BEAM:MISSILE",
+                "dice:$Dd8",
+                "expr:D:PLAYER_LEVEL:- 10"
+              ]
+            },
+            {
+              "name": "Teleport Level",
+              "level": 28,
+              "mana": 17,
+              "base_failure": 65,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:TELEPORT_LEVEL"
+              ]
+            },
+            {
+              "name": "Detection",
+              "level": 30,
+              "mana": 10,
+              "base_failure": 70,
+              "first_cast_experience": 30,
+              "effect_directives": [
+                "effect:DETECT_TRAPS",
+                "effect-yx:22:40",
+                "effect:DETECT_DOORS",
+                "effect-yx:22:40",
+                "effect:DETECT_STAIRS",
+                "effect-yx:22:40",
+                "effect:DETECT_ORE",
+                "effect-yx:22:40",
+                "effect:SENSE_GOLD",
+                "effect-yx:22:40",
+                "effect:SENSE_OBJECTS",
+                "effect-yx:22:40",
+                "effect:DETECT_INVISIBLE_MONSTERS",
+                "effect-yx:22:40",
+                "effect:DETECT_VISIBLE_MONSTERS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Dimension Door",
+              "level": 35,
+              "mana": 30,
+              "base_failure": 80,
+              "first_cast_experience": 40,
+              "effect_directives": [
+                "effect:TELEPORT_TO"
+              ]
+            },
+            {
+              "name": "Thrust Away",
+              "level": 40,
+              "mana": 12,
+              "base_failure": 90,
+              "first_cast_experience": 40,
+              "effect_directives": [
+                "effect:SHORT_BEAM:FORCE:1:10",
+                "dice:$Dd8",
+                "expr:D:PLAYER_LEVEL:+ 0"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Wizard's Tome of Power]",
+          "realm": "arcane",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Shock Wave",
+              "level": 20,
+              "mana": 5,
+              "base_failure": 40,
+              "first_cast_experience": 16,
+              "effect_directives": [
+                "effect:BALL:SOUND:2",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 2"
+              ]
+            },
+            {
+              "name": "Explosion",
+              "level": 30,
+              "mana": 10,
+              "base_failure": 50,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:BALL:SHARD:2",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 2",
+                "effect:BALL:FORCE:2",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:/ 5"
+              ]
+            },
+            {
+              "name": "Banishment",
+              "level": 35,
+              "mana": 45,
+              "base_failure": 95,
+              "first_cast_experience": 25,
+              "effect_directives": [
+                "effect:BANISH"
+              ]
+            },
+            {
+              "name": "Mass Banishment",
+              "level": 40,
+              "mana": 75,
+              "base_failure": 90,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:MASS_BANISH"
+              ]
+            },
+            {
+              "name": "Mana Storm",
+              "level": 45,
+              "mana": 16,
+              "base_failure": 85,
+              "first_cast_experience": 200,
+              "effect_directives": [
+                "effect:BALL:MANA:3",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 2 + 300"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Druid",
+      "native_configuration": [
+        "stats:-2:0:3:-2:0",
+        "skill-disarm-phys:30:10",
+        "skill-disarm-magic:30:10",
+        "skill-device:24:10",
+        "skill-save:30:10",
+        "skill-stealth:3:0",
+        "skill-search:12:12",
+        "skill-melee:45:20",
+        "skill-shoot:40:30",
+        "skill-throw:40:30",
+        "skill-dig:0:0",
+        "hitdie:2",
+        "max-attacks:4",
+        "min-weight:35",
+        "strength-multiplier:3",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:hafted:Whip:1:1:none",
+        "equip:light:Wooden Torch:1:3:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "player-flags:ZERO_FAIL | CHOOSE_SPELLS | CHARM",
+        "magic:1:350:5"
+      ],
+      "books": [
+        {
+          "title": "[Lesser Charms]",
+          "realm": "nature",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Detect Life",
+              "level": 1,
+              "mana": 1,
+              "base_failure": 23,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:DETECT_LIVING_MONSTERS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Fox Form",
+              "level": 1,
+              "mana": 2,
+              "base_failure": 20,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:SHAPECHANGE:fox"
+              ]
+            },
+            {
+              "name": "Remove Hunger",
+              "level": 2,
+              "mana": 2,
+              "base_failure": 25,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:NOURISH:INC_TO",
+                "dice:50"
+              ]
+            },
+            {
+              "name": "Stinking Cloud",
+              "level": 3,
+              "mana": 2,
+              "base_failure": 27,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:BALL:POIS:2",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:/ 2 + 10"
+              ]
+            },
+            {
+              "name": "Confuse Monster",
+              "level": 5,
+              "mana": 3,
+              "base_failure": 30,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:BOLT_AWARE:MON_CONF",
+                "dice:5+d$S",
+                "expr:S:PLAYER_LEVEL:- 5"
+              ]
+            },
+            {
+              "name": "Slow Monster",
+              "level": 6,
+              "mana": 4,
+              "base_failure": 30,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:BOLT_STATUS:MON_SLOW",
+                "dice:5+d$S",
+                "expr:S:PLAYER_LEVEL:- 5"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Gifts of Nature]",
+          "realm": "nature",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Cure Poison",
+              "level": 4,
+              "mana": 4,
+              "base_failure": 30,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:CURE:POISONED"
+              ]
+            },
+            {
+              "name": "Resist Poison",
+              "level": 7,
+              "mana": 6,
+              "base_failure": 32,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:TIMED_INC:OPP_POIS",
+                "dice:20+d20"
+              ]
+            },
+            {
+              "name": "Turn Stone to Mud",
+              "level": 8,
+              "mana": 3,
+              "base_failure": 25,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:LINE:KILL_WALL",
+                "dice:20+1d30"
+              ]
+            },
+            {
+              "name": "Sense Surroundings",
+              "level": 9,
+              "mana": 4,
+              "base_failure": 35,
+              "first_cast_experience": 6,
+              "effect_directives": [
+                "effect:MAP_AREA",
+                "dice:$Dd$S",
+                "expr:D:PLAYER_LEVEL:/ 30 + 1 * 22",
+                "expr:S:PLAYER_LEVEL:/ 30 + 1 * 44"
+              ]
+            },
+            {
+              "name": "Lightning Strike",
+              "level": 12,
+              "mana": 6,
+              "base_failure": 35,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:STRIKE:ELEC:0",
+                "dice:$Dd4",
+                "expr:D:PLAYER_LEVEL:/ 4",
+                "effect:STRIKE:SOUND:3",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:+ 5"
+              ]
+            },
+            {
+              "name": "Earth Rising",
+              "level": 14,
+              "mana": 5,
+              "base_failure": 40,
+              "first_cast_experience": 12,
+              "effect_directives": [
+                "effect:SHORT_BEAM:SHARD:4:5",
+                "dice:$Dd6",
+                "expr:D:PLAYER_LEVEL:/ 3 + 2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Creature Dominion]",
+          "realm": "nature",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Trance",
+              "level": 20,
+              "mana": 10,
+              "base_failure": 45,
+              "first_cast_experience": 15,
+              "effect_directives": [
+                "effect:TOUCH_AWARE:MON_HOLD",
+                "dice:3+d$D",
+                "expr:D:PLAYER_LEVEL:/ 7"
+              ]
+            },
+            {
+              "name": "Mass Sleep",
+              "level": 25,
+              "mana": 15,
+              "base_failure": 50,
+              "first_cast_experience": 15,
+              "effect_directives": [
+                "effect:PROJECT_LOS:SLEEP_ALL",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 10 + 500"
+              ]
+            },
+            {
+              "name": "Become Pukel-man",
+              "level": 30,
+              "mana": 20,
+              "base_failure": 75,
+              "first_cast_experience": 50,
+              "effect_directives": [
+                "effect:SHAPECHANGE:Pukel-man"
+              ]
+            },
+            {
+              "name": "Eagle's Flight",
+              "level": 35,
+              "mana": 20,
+              "base_failure": 80,
+              "first_cast_experience": 80,
+              "effect_directives": [
+                "effect:SHAPECHANGE:eagle"
+              ]
+            },
+            {
+              "name": "Bear Form",
+              "level": 40,
+              "mana": 20,
+              "base_failure": 85,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:SHAPECHANGE:bear"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Nature Craft]",
+          "realm": "nature",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Tremor",
+              "level": 20,
+              "mana": 20,
+              "base_failure": 60,
+              "first_cast_experience": 16,
+              "effect_directives": [
+                "effect:EARTHQUAKE:TARGETED:4"
+              ]
+            },
+            {
+              "name": "Haste Self",
+              "level": 25,
+              "mana": 12,
+              "base_failure": 65,
+              "first_cast_experience": 15,
+              "effect_directives": [
+                "effect:TIMED_INC:FAST:0:5",
+                "dice:$B+d20",
+                "expr:B:PLAYER_LEVEL:+ 0"
+              ]
+            },
+            {
+              "name": "Revitalize",
+              "level": 35,
+              "mana": 70,
+              "base_failure": 90,
+              "first_cast_experience": 90,
+              "effect_directives": [
+                "effect:RESTORE_STAT:STR",
+                "effect:RESTORE_STAT:INT",
+                "effect:RESTORE_STAT:WIS",
+                "effect:RESTORE_STAT:DEX",
+                "effect:RESTORE_STAT:CON",
+                "effect:RESTORE_EXP"
+              ]
+            },
+            {
+              "name": "Rapid Regeneration",
+              "level": 37,
+              "mana": 20,
+              "base_failure": 90,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:TIMED_INC:HEAL",
+                "dice:5+1d3"
+              ]
+            },
+            {
+              "name": "Herbal Curing",
+              "level": 40,
+              "mana": 20,
+              "base_failure": 90,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:CURE:CUT",
+                "effect:CURE:POISONED",
+                "effect:CURE:STUN",
+                "effect:CURE:BLACKBREATH",
+                "effect:NOURISH:INC_TO",
+                "dice:80"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Wild Forces]",
+          "realm": "nature",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Meteor Swarm",
+              "level": 30,
+              "mana": 14,
+              "base_failure": 85,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:SWARM:METEOR:1",
+                "dice:$B+m$M",
+                "expr:B:PLAYER_LEVEL:/ 2 + 30",
+                "expr:M:PLAYER_LEVEL:/ 20 + 2"
+              ]
+            },
+            {
+              "name": "Rift",
+              "level": 35,
+              "mana": 20,
+              "base_failure": 60,
+              "first_cast_experience": 25,
+              "effect_directives": [
+                "effect:BEAM:GRAVITY",
+                "dice:40+$Dd7",
+                "expr:D:PLAYER_LEVEL:+ 0"
+              ]
+            },
+            {
+              "name": "Ice Storm",
+              "level": 37,
+              "mana": 25,
+              "base_failure": 75,
+              "first_cast_experience": 24,
+              "effect_directives": [
+                "effect:PROJECT_LOS:ICE",
+                "dice:3d$S",
+                "expr:S:PLAYER_LEVEL:* 3"
+              ]
+            },
+            {
+              "name": "Volcanic Eruption",
+              "level": 40,
+              "mana": 30,
+              "base_failure": 75,
+              "first_cast_experience": 50,
+              "effect_directives": [
+                "effect:SPHERE:FIRE:5:5",
+                "dice:$B+d$S",
+                "expr:B:PLAYER_LEVEL:* 3 / 2",
+                "expr:S:PLAYER_LEVEL:* 3",
+                "effect:EARTHQUAKE:NONE:5"
+              ]
+            },
+            {
+              "name": "River of Lightning",
+              "level": 43,
+              "mana": 35,
+              "base_failure": 75,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:ARC:PLASMA:0:20",
+                "dice:$Dd8",
+                "expr:D:PLAYER_LEVEL:+ 10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Priest",
+      "native_configuration": [
+        "stats:-1:-3:3:-1:1",
+        "skill-disarm-phys:25:12",
+        "skill-disarm-magic:25:12",
+        "skill-device:30:10",
+        "skill-save:32:12",
+        "skill-stealth:2:0",
+        "skill-search:10:14",
+        "skill-melee:45:20",
+        "skill-shoot:35:20",
+        "skill-throw:35:20",
+        "skill-dig:0:0",
+        "hitdie:2",
+        "max-attacks:4",
+        "min-weight:35",
+        "strength-multiplier:3",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:light:Wooden Torch:1:3:none",
+        "equip:hafted:Mace:1:1:none",
+        "equip:potion:Cure Serious Wounds:2:2:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "player-flags:BLESS_WEAPON | ZERO_FAIL",
+        "magic:1:350:5"
+      ],
+      "books": [
+        {
+          "title": "[Novice's Handbook]",
+          "realm": "divine",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Call Light",
+              "level": 1,
+              "mana": 1,
+              "base_failure": 10,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:LIGHT_AREA",
+                "effect:SPHERE:LIGHT_WEAK:1:10",
+                "dice:2d$S",
+                "expr:S:PLAYER_LEVEL:/ 2"
+              ]
+            },
+            {
+              "name": "Detect Evil",
+              "level": 1,
+              "mana": 1,
+              "base_failure": 10,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:DETECT_EVIL",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Minor Healing",
+              "level": 1,
+              "mana": 2,
+              "base_failure": 15,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:HEAL_HP",
+                "dice:$B+m$M",
+                "expr:B:PLAYER_LEVEL:+ 10",
+                "expr:M:PLAYER_LEVEL:/ 4",
+                "effect:TIMED_DEC:CUT",
+                "dice:20",
+                "effect:TIMED_DEC:STUN",
+                "dice:20"
+              ]
+            },
+            {
+              "name": "Bless",
+              "level": 1,
+              "mana": 2,
+              "base_failure": 20,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:TIMED_INC:BLESSED",
+                "dice:$B+d$S",
+                "expr:B:PLAYER_LEVEL:+ 10",
+                "expr:S:PLAYER_LEVEL:+ 10"
+              ]
+            },
+            {
+              "name": "Sense Invisible",
+              "level": 3,
+              "mana": 4,
+              "base_failure": 25,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:TIMED_INC:SINVIS",
+                "dice:24+d24"
+              ]
+            },
+            {
+              "name": "Heroism",
+              "level": 5,
+              "mana": 2,
+              "base_failure": 30,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:HEAL_HP",
+                "dice:10",
+                "effect:CURE:AFRAID",
+                "effect:TIMED_INC:HERO",
+                "dice:$B+d$S",
+                "expr:B:PLAYER_LEVEL:- 19",
+                "expr:S:PLAYER_LEVEL:- 19"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Cleansing Power]",
+          "realm": "divine",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Orb of Draining",
+              "level": 7,
+              "mana": 7,
+              "base_failure": 40,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:BALL:HOLY_ORB:2:30",
+                "dice:$B+3d6",
+                "expr:B:PLAYER_LEVEL:* 3 / 2"
+              ]
+            },
+            {
+              "name": "Spear of Light",
+              "level": 7,
+              "mana": 6,
+              "base_failure": 30,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:LINE:LIGHT_WEAK",
+                "dice:6d8"
+              ]
+            },
+            {
+              "name": "Dispel Undead",
+              "level": 10,
+              "mana": 14,
+              "base_failure": 55,
+              "first_cast_experience": 6,
+              "effect_directives": [
+                "effect:PROJECT_LOS_AWARE:DISP_UNDEAD",
+                "dice:d$S",
+                "expr:S:PLAYER_LEVEL:* 5"
+              ]
+            },
+            {
+              "name": "Dispel Evil",
+              "level": 12,
+              "mana": 20,
+              "base_failure": 70,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:PROJECT_LOS_AWARE:DISP_EVIL",
+                "dice:d$S",
+                "expr:S:PLAYER_LEVEL:* 5"
+              ]
+            },
+            {
+              "name": "Protection from Evil",
+              "level": 14,
+              "mana": 8,
+              "base_failure": 42,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:TIMED_INC:PROTEVIL",
+                "dice:$B+d25",
+                "expr:B:PLAYER_LEVEL:* 3"
+              ]
+            },
+            {
+              "name": "Remove Curse",
+              "level": 16,
+              "mana": 6,
+              "base_failure": 38,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:REMOVE_CURSE",
+                "dice:$B+d$S",
+                "expr:B:PLAYER_LEVEL:+ 0",
+                "expr:S:PLAYER_LEVEL:+ 0"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Healing and Sanctuary]",
+          "realm": "divine",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Portal",
+              "level": 10,
+              "mana": 4,
+              "base_failure": 30,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:TELEPORT",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:/ 2 + 30"
+              ]
+            },
+            {
+              "name": "Remembrance",
+              "level": 20,
+              "mana": 30,
+              "base_failure": 90,
+              "first_cast_experience": 50,
+              "effect_directives": [
+                "effect:RESTORE_EXP"
+              ]
+            },
+            {
+              "name": "Word of Recall",
+              "level": 25,
+              "mana": 30,
+              "base_failure": 75,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:RECALL"
+              ]
+            },
+            {
+              "name": "Healing",
+              "level": 30,
+              "mana": 50,
+              "base_failure": 80,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:HEAL_HP",
+                "dice:2000",
+                "effect:CURE:CUT",
+                "effect:CURE:POISONED",
+                "effect:CURE:STUN",
+                "effect:CURE:AMNESIA"
+              ]
+            },
+            {
+              "name": "Restoration",
+              "level": 35,
+              "mana": 70,
+              "base_failure": 90,
+              "first_cast_experience": 130,
+              "effect_directives": [
+                "effect:RESTORE_STAT:STR",
+                "effect:RESTORE_STAT:INT",
+                "effect:RESTORE_STAT:WIS",
+                "effect:RESTORE_STAT:DEX",
+                "effect:RESTORE_STAT:CON"
+              ]
+            },
+            {
+              "name": "Clairvoyance",
+              "level": 37,
+              "mana": 50,
+              "base_failure": 80,
+              "first_cast_experience": 150,
+              "effect_directives": [
+                "effect:LIGHT_LEVEL"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Battle Blessings]",
+          "realm": "divine",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Enchant Weapon",
+              "level": 35,
+              "mana": 50,
+              "base_failure": 80,
+              "first_cast_experience": 230,
+              "effect_directives": [
+                "effect:ENCHANT:TOBOTH",
+                "dice:1d4"
+              ]
+            },
+            {
+              "name": "Enchant Armour",
+              "level": 37,
+              "mana": 60,
+              "base_failure": 85,
+              "first_cast_experience": 250,
+              "effect_directives": [
+                "effect:ENCHANT:TOAC",
+                "dice:1+1d3"
+              ]
+            },
+            {
+              "name": "Smite Evil",
+              "level": 25,
+              "mana": 20,
+              "base_failure": 70,
+              "first_cast_experience": 40,
+              "effect_directives": [
+                "effect:TIMED_INC:ATT_EVIL:0:5",
+                "dice:20+d20"
+              ]
+            },
+            {
+              "name": "Glyph of Warding",
+              "level": 20,
+              "mana": 40,
+              "base_failure": 90,
+              "first_cast_experience": 35,
+              "effect_directives": [
+                "effect:GLYPH:WARDING"
+              ]
+            },
+            {
+              "name": "Demon Bane",
+              "level": 42,
+              "mana": 40,
+              "base_failure": 80,
+              "first_cast_experience": 300,
+              "effect_directives": [
+                "effect:TIMED_INC:ATT_DEMON:0:5",
+                "dice:20+d20"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Wrath of the Valar]",
+          "realm": "divine",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Banish Evil",
+              "level": 25,
+              "mana": 25,
+              "base_failure": 80,
+              "first_cast_experience": 250,
+              "effect_directives": [
+                "effect:PROJECT_LOS_AWARE:AWAY_EVIL",
+                "dice:100"
+              ]
+            },
+            {
+              "name": "Word of Destruction",
+              "level": 35,
+              "mana": 35,
+              "base_failure": 80,
+              "first_cast_experience": 115,
+              "effect_directives": [
+                "effect:DESTRUCTION:LIGHT:15"
+              ]
+            },
+            {
+              "name": "Holy Word",
+              "level": 39,
+              "mana": 32,
+              "base_failure": 95,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:PROJECT_LOS_AWARE:DISP_EVIL",
+                "dice:d$S",
+                "expr:S:PLAYER_LEVEL:* 4",
+                "effect:HEAL_HP",
+                "dice:1000",
+                "effect:CURE:AFRAID",
+                "effect:CURE:POISONED",
+                "effect:CURE:STUN",
+                "effect:CURE:CUT"
+              ]
+            },
+            {
+              "name": "Spear of Oromë",
+              "level": 40,
+              "mana": 10,
+              "base_failure": 75,
+              "first_cast_experience": 130,
+              "effect_directives": [
+                "effect:BEAM:HOLY_ORB",
+                "dice:$Dd8",
+                "expr:D:PLAYER_LEVEL:/ 2"
+              ]
+            },
+            {
+              "name": "Light of Manwë",
+              "level": 42,
+              "mana": 40,
+              "base_failure": 85,
+              "first_cast_experience": 200,
+              "effect_directives": [
+                "effect:BALL:LIGHT:4",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 5",
+                "effect:PROJECT_LOS:LIGHT_WEAK",
+                "dice:100"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Necromancer",
+      "native_configuration": [
+        "stats:-3:3:0:0:-2",
+        "skill-disarm-phys:30:10",
+        "skill-disarm-magic:35:12",
+        "skill-device:36:13",
+        "skill-save:30:9",
+        "skill-stealth:2:0",
+        "skill-search:10:12",
+        "skill-melee:35:25",
+        "skill-shoot:20:15",
+        "skill-throw:20:15",
+        "skill-dig:0:0",
+        "hitdie:2",
+        "max-attacks:4",
+        "min-weight:35",
+        "strength-multiplier:3",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:sword:Main Gauche:1:1:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "player-flags:ZERO_FAIL | CHOOSE_SPELLS | UNLIGHT | EVIL",
+        "magic:1:300:5"
+      ],
+      "books": [
+        {
+          "title": "[Into the Shadows]",
+          "realm": "shadow",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Nether Bolt",
+              "level": 1,
+              "mana": 1,
+              "base_failure": 22,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:BOLT:NETHER",
+                "dice:$Dd4",
+                "expr:D:PLAYER_LEVEL:/ 4 + 3"
+              ]
+            },
+            {
+              "name": "Sense Invisible",
+              "level": 2,
+              "mana": 4,
+              "base_failure": 25,
+              "first_cast_experience": 3,
+              "effect_directives": [
+                "effect:TIMED_INC:SINVIS",
+                "dice:24+d24"
+              ]
+            },
+            {
+              "name": "Create Darkness",
+              "level": 3,
+              "mana": 3,
+              "base_failure": 10,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:DARKEN_AREA",
+                "effect:SPHERE:DARK_WEAK:1:10",
+                "dice:1"
+              ]
+            },
+            {
+              "name": "Bat Form",
+              "level": 3,
+              "mana": 4,
+              "base_failure": 20,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:SHAPECHANGE:bat"
+              ]
+            },
+            {
+              "name": "Read Minds",
+              "level": 4,
+              "mana": 4,
+              "base_failure": 10,
+              "first_cast_experience": 6,
+              "effect_directives": [
+                "effect:DETECT_SOUL",
+                "effect-yx:22:40",
+                "effect:READ_MINDS",
+                "dice:$Dd$S",
+                "expr:D:PLAYER_LEVEL:/ 10",
+                "expr:S:PLAYER_LEVEL:/ 10 + 1"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Dark Rituals]",
+          "realm": "shadow",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Tap Unlife",
+              "level": 7,
+              "mana": 0,
+              "base_failure": 50,
+              "first_cast_experience": 3,
+              "effect_directives": [
+                "effect:TAP_UNLIFE",
+                "dice:$Dd6",
+                "expr:D:PLAYER_LEVEL:/ 4 + 2"
+              ]
+            },
+            {
+              "name": "Crush",
+              "level": 10,
+              "mana": 6,
+              "base_failure": 40,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:PROJECT_LOS:MON_CRUSH",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 4",
+                "effect:DAMAGE",
+                "dice:d$S",
+                "expr:S:PLAYER_LEVEL:* 2"
+              ]
+            },
+            {
+              "name": "Sleep Evil",
+              "level": 12,
+              "mana": 5,
+              "base_failure": 50,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:PROJECT_LOS:SLEEP_EVIL",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 10 + 500"
+              ]
+            },
+            {
+              "name": "Shadow Shift",
+              "level": 15,
+              "mana": 10,
+              "base_failure": 50,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:TELEPORT",
+                "dice:30",
+                "effect:DAMAGE",
+                "dice:2d5"
+              ]
+            },
+            {
+              "name": "Disenchant",
+              "level": 16,
+              "mana": 12,
+              "base_failure": 50,
+              "first_cast_experience": 15,
+              "effect_directives": [
+                "effect:BOLT:DISEN",
+                "dice:2d$S",
+                "expr:S:PLAYER_LEVEL:* 2 + 10"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Fear and Torment]",
+          "realm": "shadow",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Frighten",
+              "level": 17,
+              "mana": 4,
+              "base_failure": 40,
+              "first_cast_experience": 12,
+              "effect_directives": [
+                "effect:BOLT_AWARE:TURN_ALL",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:+ 0"
+              ]
+            },
+            {
+              "name": "Vampire Strike",
+              "level": 20,
+              "mana": 5,
+              "base_failure": 50,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:JUMP_AND_BITE",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 2"
+              ]
+            },
+            {
+              "name": "Dispel Life",
+              "level": 22,
+              "mana": 20,
+              "base_failure": 50,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:PROJECT_LOS_AWARE:MON_DRAIN",
+                "dice:d$S",
+                "expr:S:PLAYER_LEVEL:* 3"
+              ]
+            },
+            {
+              "name": "Dark Spear",
+              "level": 25,
+              "mana": 10,
+              "base_failure": 60,
+              "first_cast_experience": 12,
+              "effect_directives": [
+                "effect:LINE:DARK",
+                "dice:2d$S",
+                "expr:S:PLAYER_LEVEL:* 2"
+              ]
+            },
+            {
+              "name": "Warg Form",
+              "level": 28,
+              "mana": 20,
+              "base_failure": 60,
+              "first_cast_experience": 80,
+              "effect_directives": [
+                "effect:SHAPECHANGE:warg"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Deadly Powers]",
+          "realm": "shadow",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Banish Spirits",
+              "level": 25,
+              "mana": 25,
+              "base_failure": 80,
+              "first_cast_experience": 25,
+              "effect_directives": [
+                "effect:PROJECT_LOS_AWARE:AWAY_SPIRIT",
+                "dice:100"
+              ]
+            },
+            {
+              "name": "Annihilate",
+              "level": 30,
+              "mana": 20,
+              "base_failure": 75,
+              "first_cast_experience": 25,
+              "effect_directives": [
+                "effect:BOLT:MON_DRAIN",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 4"
+              ]
+            },
+            {
+              "name": "Grond's Blow",
+              "level": 35,
+              "mana": 35,
+              "base_failure": 80,
+              "first_cast_experience": 115,
+              "effect_directives": [
+                "effect:DESTRUCTION:DARK:15"
+              ]
+            },
+            {
+              "name": "Unleash Chaos",
+              "level": 38,
+              "mana": 15,
+              "base_failure": 90,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:RANDOM",
+                "dice:3",
+                "effect:BEAM:CHAOS",
+                "dice:8d$S",
+                "expr:S:PLAYER_LEVEL:+ 0",
+                "effect:ARC:CHAOS:0:10",
+                "dice:8d$S",
+                "expr:S:PLAYER_LEVEL:+ 0",
+                "effect:BALL:CHAOS:3",
+                "dice:8d$S",
+                "expr:S:PLAYER_LEVEL:+ 0",
+                "effect:WAKE",
+                "effect:PROJECT_LOS:TURN_ALL",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:+ 0"
+              ]
+            },
+            {
+              "name": "Fume of Mordor",
+              "level": 40,
+              "mana": 50,
+              "base_failure": 80,
+              "first_cast_experience": 150,
+              "effect_directives": [
+                "effect:DARKEN_LEVEL",
+                "dice:1"
+              ]
+            },
+            {
+              "name": "Storm of Darkness",
+              "level": 43,
+              "mana": 16,
+              "base_failure": 80,
+              "first_cast_experience": 200,
+              "effect_directives": [
+                "effect:BALL:DARK:4",
+                "dice:4d$S",
+                "expr:S:PLAYER_LEVEL:* 2"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Corruption of Spirit]",
+          "realm": "shadow",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Power Sacrifice",
+              "level": 27,
+              "mana": 0,
+              "base_failure": 20,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:DAMAGE",
+                "dice:50",
+                "effect:RESTORE_MANA",
+                "dice:50"
+              ]
+            },
+            {
+              "name": "Zone of Unmagic",
+              "level": 32,
+              "mana": 16,
+              "base_failure": 60,
+              "first_cast_experience": 110,
+              "effect_directives": [
+                "effect:SPOT:DISEN:4",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 3"
+              ]
+            },
+            {
+              "name": "Vampire Form",
+              "level": 37,
+              "mana": 20,
+              "base_failure": 60,
+              "first_cast_experience": 140,
+              "effect_directives": [
+                "effect:SHAPECHANGE:vampire",
+                "effect:JUMP_AND_BITE",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:+ 0"
+              ]
+            },
+            {
+              "name": "Curse",
+              "level": 40,
+              "mana": 50,
+              "base_failure": 60,
+              "first_cast_experience": 180,
+              "effect_directives": [
+                "effect:DAMAGE",
+                "dice:100",
+                "effect:CURSE",
+                "dice:$Dd$S",
+                "expr:D:PLAYER_LEVEL:/ 12 + 1",
+                "expr:S:MONSTER_PERCENT_HP_GONE:+ 50"
+              ]
+            },
+            {
+              "name": "Command",
+              "level": 45,
+              "mana": 40,
+              "base_failure": 60,
+              "first_cast_experience": 250,
+              "effect_directives": [
+                "effect:COMMAND",
+                "dice:5+1d10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paladin",
+      "native_configuration": [
+        "stats:1:-3:1:-1:2",
+        "skill-disarm-phys:20:15",
+        "skill-disarm-magic:20:10",
+        "skill-device:24:10",
+        "skill-save:25:11",
+        "skill-stealth:0:0",
+        "skill-search:10:12",
+        "skill-melee:65:40",
+        "skill-shoot:50:30",
+        "skill-throw:50:30",
+        "skill-dig:0:0",
+        "hitdie:6",
+        "max-attacks:5",
+        "min-weight:30",
+        "strength-multiplier:5",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:light:Wooden Torch:1:3:none",
+        "equip:sword:Main Gauche:1:1:none",
+        "equip:scroll:Protection from Evil:1:1:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "equip:prayer book:[Novice's Handbook]:1:1:none",
+        "player-flags:BLESS_WEAPON | SHIELD_BASH",
+        "magic:1:400:3"
+      ],
+      "books": [
+        {
+          "title": "[Novice's Handbook]",
+          "realm": "divine",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Bless",
+              "level": 1,
+              "mana": 2,
+              "base_failure": 20,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:TIMED_INC:BLESSED",
+                "dice:$B+d$S",
+                "expr:B:PLAYER_LEVEL:+ 10",
+                "expr:S:PLAYER_LEVEL:+ 10"
+              ]
+            },
+            {
+              "name": "Detect Evil",
+              "level": 3,
+              "mana": 2,
+              "base_failure": 10,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:DETECT_EVIL",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Call Light",
+              "level": 5,
+              "mana": 3,
+              "base_failure": 10,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:LIGHT_AREA",
+                "effect:SPHERE:LIGHT_WEAK:1:10",
+                "dice:2d$S",
+                "expr:S:PLAYER_LEVEL:/ 2"
+              ]
+            },
+            {
+              "name": "Minor Healing",
+              "level": 7,
+              "mana": 3,
+              "base_failure": 15,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:HEAL_HP",
+                "dice:$B+m$M",
+                "expr:B:PLAYER_LEVEL:+ 10",
+                "expr:M:PLAYER_LEVEL:/ 4",
+                "effect:TIMED_DEC:CUT",
+                "dice:20",
+                "effect:TIMED_DEC:STUN",
+                "dice:20"
+              ]
+            },
+            {
+              "name": "Sense Invisible",
+              "level": 8,
+              "mana": 4,
+              "base_failure": 25,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:TIMED_INC:SINVIS",
+                "dice:24+d24"
+              ]
+            },
+            {
+              "name": "Heroism",
+              "level": 12,
+              "mana": 5,
+              "base_failure": 30,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:HEAL_HP",
+                "dice:10",
+                "effect:CURE:AFRAID",
+                "effect:TIMED_INC:HERO",
+                "dice:$B+d$S",
+                "expr:B:PLAYER_LEVEL:- 14",
+                "expr:S:PLAYER_LEVEL:- 14"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Healing and Sanctuary]",
+          "realm": "divine",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Protection from Evil",
+              "level": 15,
+              "mana": 8,
+              "base_failure": 42,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:TIMED_INC:PROTEVIL",
+                "dice:$B+d25",
+                "expr:B:PLAYER_LEVEL:* 3"
+              ]
+            },
+            {
+              "name": "Remove Curse",
+              "level": 20,
+              "mana": 12,
+              "base_failure": 38,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:REMOVE_CURSE",
+                "dice:$B+d$S",
+                "expr:B:PLAYER_LEVEL:+ 0",
+                "expr:S:PLAYER_LEVEL:+ 0"
+              ]
+            },
+            {
+              "name": "Word of Recall",
+              "level": 25,
+              "mana": 30,
+              "base_failure": 75,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:RECALL"
+              ]
+            },
+            {
+              "name": "Healing",
+              "level": 30,
+              "mana": 50,
+              "base_failure": 80,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:HEAL_HP",
+                "dice:2000",
+                "effect:CURE:CUT",
+                "effect:CURE:POISONED",
+                "effect:CURE:STUN",
+                "effect:CURE:AMNESIA"
+              ]
+            },
+            {
+              "name": "Clairvoyance",
+              "level": 37,
+              "mana": 50,
+              "base_failure": 80,
+              "first_cast_experience": 150,
+              "effect_directives": [
+                "effect:LIGHT_LEVEL"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Battle Blessings]",
+          "realm": "divine",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Smite Evil",
+              "level": 25,
+              "mana": 20,
+              "base_failure": 70,
+              "first_cast_experience": 40,
+              "effect_directives": [
+                "effect:TIMED_INC:ATT_EVIL:0:5",
+                "dice:20+d20"
+              ]
+            },
+            {
+              "name": "Demon Bane",
+              "level": 30,
+              "mana": 40,
+              "base_failure": 80,
+              "first_cast_experience": 150,
+              "effect_directives": [
+                "effect:TIMED_INC:ATT_DEMON:0:5",
+                "dice:20+d20"
+              ]
+            },
+            {
+              "name": "Enchant Weapon",
+              "level": 35,
+              "mana": 50,
+              "base_failure": 80,
+              "first_cast_experience": 230,
+              "effect_directives": [
+                "effect:ENCHANT:TOBOTH",
+                "dice:1d4"
+              ]
+            },
+            {
+              "name": "Enchant Armour",
+              "level": 37,
+              "mana": 60,
+              "base_failure": 85,
+              "first_cast_experience": 250,
+              "effect_directives": [
+                "effect:ENCHANT:TOAC",
+                "dice:1+1d3"
+              ]
+            },
+            {
+              "name": "Single Combat",
+              "level": 40,
+              "mana": 50,
+              "base_failure": 30,
+              "first_cast_experience": 300,
+              "effect_directives": [
+                "effect:SINGLE_COMBAT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rogue",
+      "native_configuration": [
+        "stats:0:1:-3:3:-1",
+        "skill-disarm-phys:45:20",
+        "skill-disarm-magic:45:20",
+        "skill-device:32:10",
+        "skill-save:28:10",
+        "skill-stealth:3:1",
+        "skill-search:20:16",
+        "skill-melee:35:45",
+        "skill-shoot:66:30",
+        "skill-throw:72:45",
+        "skill-dig:0:0",
+        "hitdie:4",
+        "max-attacks:5",
+        "min-weight:20",
+        "strength-multiplier:4",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:light:Wooden Torch:1:3:none",
+        "equip:sword:Dagger:1:1:none",
+        "equip:soft armour:Soft Leather Armour:1:1:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "equip:magic book:[First Spells]:1:1:none",
+        "player-flags:CHOOSE_SPELLS | STEAL",
+        "magic:5:350:2"
+      ],
+      "books": [
+        {
+          "title": "[First Spells]",
+          "realm": "arcane",
+          "declared_capacity": 7,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Detect Monsters",
+              "level": 5,
+              "mana": 1,
+              "base_failure": 50,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:DETECT_VISIBLE_MONSTERS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Phase Door",
+              "level": 7,
+              "mana": 2,
+              "base_failure": 55,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:TELEPORT",
+                "dice:10"
+              ]
+            },
+            {
+              "name": "Object Detection",
+              "level": 10,
+              "mana": 3,
+              "base_failure": 60,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:DETECT_ORE",
+                "effect-yx:22:40",
+                "effect:DETECT_GOLD",
+                "effect-yx:22:40",
+                "effect:DETECT_OBJECTS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Detect Stairs",
+              "level": 12,
+              "mana": 3,
+              "base_failure": 50,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:DETECT_STAIRS",
+                "effect-yx:44:60"
+              ]
+            },
+            {
+              "name": "Recharging",
+              "level": 20,
+              "mana": 10,
+              "base_failure": 50,
+              "first_cast_experience": 6,
+              "effect_directives": [
+                "effect:RECHARGE",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:/ 10 + 4"
+              ]
+            },
+            {
+              "name": "Reveal Monsters",
+              "level": 25,
+              "mana": 3,
+              "base_failure": 40,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:DETECT_INVISIBLE_MONSTERS",
+                "effect-yx:22:40",
+                "effect:DETECT_VISIBLE_MONSTERS",
+                "effect-yx:22:40"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Arcane Control]",
+          "realm": "arcane",
+          "declared_capacity": 4,
+          "active_spell_count": 4,
+          "spells": [
+            {
+              "name": "Teleport Self",
+              "level": 17,
+              "mana": 6,
+              "base_failure": 35,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:TELEPORT",
+                "dice:M$M",
+                "expr:M:PLAYER_LEVEL:* 9 / 5"
+              ]
+            },
+            {
+              "name": "Hit and Run",
+              "level": 23,
+              "mana": 20,
+              "base_failure": 40,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:TIMED_INC:ATT_RUN",
+                "dice:10"
+              ]
+            },
+            {
+              "name": "Teleport Other",
+              "level": 30,
+              "mana": 10,
+              "base_failure": 30,
+              "first_cast_experience": 50,
+              "effect_directives": [
+                "effect:BOLT_STATUS:AWAY_ALL",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:* 3"
+              ]
+            },
+            {
+              "name": "Teleport Level",
+              "level": 35,
+              "mana": 17,
+              "base_failure": 65,
+              "first_cast_experience": 80,
+              "effect_directives": [
+                "effect:TELEPORT_LEVEL"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ranger",
+      "native_configuration": [
+        "stats:0:0:2:1:-1",
+        "skill-disarm-phys:40:15",
+        "skill-disarm-magic:30:10",
+        "skill-device:28:10",
+        "skill-save:32:10",
+        "skill-stealth:3:0",
+        "skill-search:15:15",
+        "skill-melee:60:40",
+        "skill-shoot:72:45",
+        "skill-throw:66:30",
+        "skill-dig:0:0",
+        "hitdie:5",
+        "max-attacks:5",
+        "min-weight:35",
+        "strength-multiplier:4",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:light:Wooden Torch:1:3:none",
+        "equip:sword:Main Gauche:1:1:none",
+        "equip:bow:Short Bow:1:1:none",
+        "equip:arrow:Arrow:15:20:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "equip:nature book:[Lesser Charms]:1:1:none",
+        "player-flags:FAST_SHOT | CHOOSE_SPELLS",
+        "magic:3:400:2"
+      ],
+      "books": [
+        {
+          "title": "[Lesser Charms]",
+          "realm": "nature",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Remove Hunger",
+              "level": 3,
+              "mana": 1,
+              "base_failure": 25,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:NOURISH:INC_TO",
+                "dice:50"
+              ]
+            },
+            {
+              "name": "Detect Life",
+              "level": 5,
+              "mana": 2,
+              "base_failure": 23,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:DETECT_LIVING_MONSTERS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Herbal Curing",
+              "level": 9,
+              "mana": 6,
+              "base_failure": 30,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:CURE:CUT",
+                "effect:CURE:POISONED",
+                "effect:CURE:STUN",
+                "effect:CURE:BLACKBREATH"
+              ]
+            },
+            {
+              "name": "Resist Poison",
+              "level": 12,
+              "mana": 10,
+              "base_failure": 32,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:TIMED_INC:OPP_POIS",
+                "dice:20+d20"
+              ]
+            },
+            {
+              "name": "Turn Stone to Mud",
+              "level": 15,
+              "mana": 5,
+              "base_failure": 25,
+              "first_cast_experience": 5,
+              "effect_directives": [
+                "effect:LINE:KILL_WALL",
+                "dice:20+1d30"
+              ]
+            },
+            {
+              "name": "Sense Surroundings",
+              "level": 20,
+              "mana": 8,
+              "base_failure": 35,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:MAP_AREA",
+                "dice:$Dd$S",
+                "expr:D:PLAYER_LEVEL:/ 30 + 1 * 22",
+                "expr:S:PLAYER_LEVEL:/ 30 + 1 * 44"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Nature Craft]",
+          "realm": "nature",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Cover Tracks",
+              "level": 20,
+              "mana": 20,
+              "base_failure": 40,
+              "first_cast_experience": 40,
+              "effect_directives": [
+                "effect:TIMED_INC:COVERTRACKS:0:5",
+                "dice:$B+d20",
+                "expr:B:PLAYER_LEVEL:* 2"
+              ]
+            },
+            {
+              "name": "Create Arrows",
+              "level": 22,
+              "mana": 20,
+              "base_failure": 40,
+              "first_cast_experience": 40,
+              "effect_directives": [
+                "effect:CREATE_ARROWS"
+              ]
+            },
+            {
+              "name": "Haste Self",
+              "level": 25,
+              "mana": 12,
+              "base_failure": 65,
+              "first_cast_experience": 15,
+              "effect_directives": [
+                "effect:TIMED_INC:FAST:0:5",
+                "dice:$B+d20",
+                "expr:B:PLAYER_LEVEL:+ 0"
+              ]
+            },
+            {
+              "name": "Decoy",
+              "level": 30,
+              "mana": 30,
+              "base_failure": 40,
+              "first_cast_experience": 60,
+              "effect_directives": [
+                "effect:GLYPH:DECOY"
+              ]
+            },
+            {
+              "name": "Brand Ammunition",
+              "level": 40,
+              "mana": 60,
+              "base_failure": 95,
+              "first_cast_experience": 120,
+              "effect_directives": [
+                "effect:BRAND_AMMO"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blackguard",
+      "native_configuration": [
+        "stats:2:0:-3:0:2",
+        "skill-disarm-phys:20:15",
+        "skill-disarm-magic:20:10",
+        "skill-device:24:10",
+        "skill-save:18:10",
+        "skill-stealth:-1:-1",
+        "skill-search:8:10",
+        "skill-melee:65:40",
+        "skill-shoot:35:15",
+        "skill-throw:40:30",
+        "skill-dig:0:0",
+        "hitdie:8",
+        "max-attacks:5",
+        "min-weight:100",
+        "strength-multiplier:5",
+        "equip:shadow book:[Into the Shadows]:1:1:none",
+        "equip:food:Ration of Food:1:3:none",
+        "equip:light:Wooden Torch:1:3:none",
+        "equip:sword:Tulwar:1:1:none",
+        "equip:shield:Leather Shield:1:1:none",
+        "equip:scroll:Word of Recall:1:1:birth_no_recall",
+        "equip:potion:Cure Light Wounds:1:1:none",
+        "obj-flags:IMPAIR_HP",
+        "player-flags:CHOOSE_SPELLS | SHIELD_BASH | COMBAT_REGEN",
+        "magic:1:600:3"
+      ],
+      "books": [
+        {
+          "title": "[Into the Shadows]",
+          "realm": "shadow",
+          "declared_capacity": 6,
+          "active_spell_count": 6,
+          "spells": [
+            {
+              "name": "Seek Battle",
+              "level": 1,
+              "mana": 1,
+              "base_failure": 15,
+              "first_cast_experience": 2,
+              "effect_directives": [
+                "effect:DETECT_FEARFUL_MONSTERS",
+                "effect-yx:22:40"
+              ]
+            },
+            {
+              "name": "Berserk Strength",
+              "level": 3,
+              "mana": 2,
+              "base_failure": 20,
+              "first_cast_experience": 4,
+              "effect_directives": [
+                "effect:CURE:AFRAID",
+                "effect:TIMED_INC:SHERO:0:5",
+                "dice:$B+d$S",
+                "expr:B:PLAYER_LEVEL:+ 5",
+                "expr:S:PLAYER_LEVEL:+ 5"
+              ]
+            },
+            {
+              "name": "Whirlwind Attack",
+              "level": 5,
+              "mana": 4,
+              "base_failure": 25,
+              "first_cast_experience": 6,
+              "effect_directives": [
+                "effect:SWEEP",
+                "dice:$S",
+                "expr:S:PLAYER_LEVEL:+ 10 / 15"
+              ]
+            },
+            {
+              "name": "Shatter Stone",
+              "level": 7,
+              "mana": 3,
+              "base_failure": 20,
+              "first_cast_experience": 8,
+              "effect_directives": [
+                "effect:SHORT_BEAM:KILL_WALL:1",
+                "dice:20+1d30"
+              ]
+            },
+            {
+              "name": "Leap into Battle",
+              "level": 10,
+              "mana": 5,
+              "base_failure": 30,
+              "first_cast_experience": 10,
+              "effect_directives": [
+                "effect:MOVE_ATTACK",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:+ 5 / 15"
+              ]
+            },
+            {
+              "name": "Grim Purpose",
+              "level": 13,
+              "mana": 8,
+              "base_failure": 30,
+              "first_cast_experience": 12,
+              "effect_directives": [
+                "effect:SET_VALUE",
+                "dice:12+d12",
+                "effect:TIMED_INC:OPP_CONF",
+                "effect:TIMED_INC:FREE_ACT",
+                "effect:CLEAR_VALUE"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Fear and Torment]",
+          "realm": "shadow",
+          "declared_capacity": 5,
+          "active_spell_count": 5,
+          "spells": [
+            {
+              "name": "Maim Foe",
+              "level": 15,
+              "mana": 6,
+              "base_failure": 35,
+              "first_cast_experience": 14,
+              "effect_directives": [
+                "effect:MELEE_BLOWS:MON_STUN:6",
+                "dice:$S",
+                "expr:S:PLAYER_LEVEL:/ 15"
+              ]
+            },
+            {
+              "name": "Howl of the Damned",
+              "level": 18,
+              "mana": 8,
+              "base_failure": 30,
+              "first_cast_experience": 16,
+              "effect_directives": [
+                "effect:PROJECT_LOS:TURN_ALL",
+                "dice:$B",
+                "expr:B:PLAYER_LEVEL:+ 0"
+              ]
+            },
+            {
+              "name": "Relentless Taunting",
+              "level": 24,
+              "mana": 10,
+              "base_failure": 32,
+              "first_cast_experience": 20,
+              "effect_directives": [
+                "effect:TIMED_INC:TAUNT",
+                "dice:12+d12"
+              ]
+            },
+            {
+              "name": "Venom",
+              "level": 28,
+              "mana": 18,
+              "base_failure": 35,
+              "first_cast_experience": 30,
+              "effect_directives": [
+                "effect:TIMED_INC:ATT_POIS:0:5",
+                "dice:18+d18"
+              ]
+            },
+            {
+              "name": "Werewolf Form",
+              "level": 32,
+              "mana": 30,
+              "base_failure": 40,
+              "first_cast_experience": 100,
+              "effect_directives": [
+                "effect:SHAPECHANGE:werewolf"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "[Deadly Powers]",
+          "realm": "shadow",
+          "declared_capacity": 4,
+          "active_spell_count": 4,
+          "spells": [
+            {
+              "name": "Bloodlust",
+              "level": 30,
+              "mana": 25,
+              "base_failure": 37,
+              "first_cast_experience": 80,
+              "effect_directives": [
+                "effect:TIMED_INC:BLOODLUST:0:-1",
+                "dice:10"
+              ]
+            },
+            {
+              "name": "Unholy Reprieve",
+              "level": 34,
+              "mana": 45,
+              "base_failure": 60,
+              "first_cast_experience": 120,
+              "effect_directives": [
+                "effect:RESTORE_STAT:STR",
+                "effect:RESTORE_STAT:INT",
+                "effect:RESTORE_STAT:CON",
+                "effect:RESTORE_EXP",
+                "effect:DAMAGE",
+                "dice:66"
+              ]
+            },
+            {
+              "name": "Forceful Blow",
+              "level": 38,
+              "mana": 16,
+              "base_failure": 50,
+              "first_cast_experience": 150,
+              "effect_directives": [
+                "effect:MELEE_BLOWS:FORCE:200",
+                "dice:1"
+              ]
+            },
+            {
+              "name": "Quake",
+              "level": 44,
+              "mana": 39,
+              "base_failure": 55,
+              "first_cast_experience": 175,
+              "effect_directives": [
+                "effect:EARTHQUAKE:NONE:13"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "book_items": [
+    {
+      "title": "[First Spells]",
+      "type": "magic book",
+      "quality": "town",
+      "realm": "arcane",
+      "registry_first_class": "Mage",
+      "item_properties": "25:40:1 to 100",
+      "runtime_name": "Book of Magic Spells [First Spells]",
+      "weight_lb": 3,
+      "kind_level": 1,
+      "computed_value": 25,
+      "usable_by": [
+        "Mage",
+        "Rogue"
+      ]
+    },
+    {
+      "title": "[Attacks and Knowledge]",
+      "type": "magic book",
+      "quality": "town",
+      "realm": "arcane",
+      "registry_first_class": "Mage",
+      "item_properties": "400:40:10 to 100",
+      "runtime_name": "Book of Magic Spells [Attacks and Knowledge]",
+      "weight_lb": 3,
+      "kind_level": 10,
+      "computed_value": 400,
+      "usable_by": [
+        "Mage"
+      ]
+    },
+    {
+      "title": "[Magical Defences]",
+      "type": "magic book",
+      "quality": "town",
+      "realm": "arcane",
+      "registry_first_class": "Mage",
+      "item_properties": "1600:20:30 to 100",
+      "runtime_name": "Book of Magic Spells [Magical Defences]",
+      "weight_lb": 3,
+      "kind_level": 30,
+      "computed_value": 1600,
+      "usable_by": [
+        "Mage"
+      ]
+    },
+    {
+      "title": "[Arcane Control]",
+      "type": "magic book",
+      "quality": "dungeon",
+      "realm": "arcane",
+      "registry_first_class": "Mage",
+      "item_properties": "30000:15:40 to 100",
+      "runtime_name": "Book of Magic Spells [Arcane Control]",
+      "weight_lb": 3,
+      "kind_level": 40,
+      "computed_value": 30000,
+      "usable_by": [
+        "Mage",
+        "Rogue"
+      ]
+    },
+    {
+      "title": "[Wizard's Tome of Power]",
+      "type": "magic book",
+      "quality": "dungeon",
+      "realm": "arcane",
+      "registry_first_class": "Mage",
+      "item_properties": "50000:10:60 to 100",
+      "runtime_name": "Book of Magic Spells [Wizard's Tome of Power]",
+      "weight_lb": 3,
+      "kind_level": 60,
+      "computed_value": 50000,
+      "usable_by": [
+        "Mage"
+      ]
+    },
+    {
+      "title": "[Lesser Charms]",
+      "type": "nature book",
+      "quality": "town",
+      "realm": "nature",
+      "registry_first_class": "Druid",
+      "item_properties": "25:40:1 to 100",
+      "runtime_name": "Book of Nature Magics [Lesser Charms]",
+      "weight_lb": 3,
+      "kind_level": 1,
+      "computed_value": 25,
+      "usable_by": [
+        "Druid",
+        "Ranger"
+      ]
+    },
+    {
+      "title": "[Gifts of Nature]",
+      "type": "nature book",
+      "quality": "town",
+      "realm": "nature",
+      "registry_first_class": "Druid",
+      "item_properties": "400:40:10 to 100",
+      "runtime_name": "Book of Nature Magics [Gifts of Nature]",
+      "weight_lb": 3,
+      "kind_level": 10,
+      "computed_value": 400,
+      "usable_by": [
+        "Druid"
+      ]
+    },
+    {
+      "title": "[Creature Dominion]",
+      "type": "nature book",
+      "quality": "dungeon",
+      "realm": "nature",
+      "registry_first_class": "Druid",
+      "item_properties": "10000:20:30 to 100",
+      "runtime_name": "Book of Nature Magics [Creature Dominion]",
+      "weight_lb": 3,
+      "kind_level": 30,
+      "computed_value": 10000,
+      "usable_by": [
+        "Druid"
+      ]
+    },
+    {
+      "title": "[Nature Craft]",
+      "type": "nature book",
+      "quality": "dungeon",
+      "realm": "nature",
+      "registry_first_class": "Druid",
+      "item_properties": "30000:15:40 to 100",
+      "runtime_name": "Book of Nature Magics [Nature Craft]",
+      "weight_lb": 3,
+      "kind_level": 40,
+      "computed_value": 30000,
+      "usable_by": [
+        "Druid",
+        "Ranger"
+      ]
+    },
+    {
+      "title": "[Wild Forces]",
+      "type": "nature book",
+      "quality": "dungeon",
+      "realm": "nature",
+      "registry_first_class": "Druid",
+      "item_properties": "50000:10:60 to 100",
+      "runtime_name": "Book of Nature Magics [Wild Forces]",
+      "weight_lb": 3,
+      "kind_level": 60,
+      "computed_value": 50000,
+      "usable_by": [
+        "Druid"
+      ]
+    },
+    {
+      "title": "[Novice's Handbook]",
+      "type": "prayer book",
+      "quality": "town",
+      "realm": "divine",
+      "registry_first_class": "Priest",
+      "item_properties": "25:40:1 to 100",
+      "runtime_name": "Holy Book of Prayers [Novice's Handbook]",
+      "weight_lb": 3,
+      "kind_level": 1,
+      "computed_value": 25,
+      "usable_by": [
+        "Priest",
+        "Paladin"
+      ]
+    },
+    {
+      "title": "[Cleansing Power]",
+      "type": "prayer book",
+      "quality": "town",
+      "realm": "divine",
+      "registry_first_class": "Priest",
+      "item_properties": "100:40:5 to 100",
+      "runtime_name": "Holy Book of Prayers [Cleansing Power]",
+      "weight_lb": 3,
+      "kind_level": 5,
+      "computed_value": 100,
+      "usable_by": [
+        "Priest"
+      ]
+    },
+    {
+      "title": "[Healing and Sanctuary]",
+      "type": "prayer book",
+      "quality": "dungeon",
+      "realm": "divine",
+      "registry_first_class": "Priest",
+      "item_properties": "10000:20:30 to 100",
+      "runtime_name": "Holy Book of Prayers [Healing and Sanctuary]",
+      "weight_lb": 3,
+      "kind_level": 30,
+      "computed_value": 10000,
+      "usable_by": [
+        "Priest",
+        "Paladin"
+      ]
+    },
+    {
+      "title": "[Battle Blessings]",
+      "type": "prayer book",
+      "quality": "dungeon",
+      "realm": "divine",
+      "registry_first_class": "Priest",
+      "item_properties": "30000:15:40 to 100",
+      "runtime_name": "Holy Book of Prayers [Battle Blessings]",
+      "weight_lb": 3,
+      "kind_level": 40,
+      "computed_value": 30000,
+      "usable_by": [
+        "Priest",
+        "Paladin"
+      ]
+    },
+    {
+      "title": "[Wrath of the Valar]",
+      "type": "prayer book",
+      "quality": "dungeon",
+      "realm": "divine",
+      "registry_first_class": "Priest",
+      "item_properties": "50000:10:60 to 100",
+      "runtime_name": "Holy Book of Prayers [Wrath of the Valar]",
+      "weight_lb": 3,
+      "kind_level": 60,
+      "computed_value": 50000,
+      "usable_by": [
+        "Priest"
+      ]
+    },
+    {
+      "title": "[Into the Shadows]",
+      "type": "shadow book",
+      "quality": "town",
+      "realm": "shadow",
+      "registry_first_class": "Necromancer",
+      "item_properties": "25:40:1 to 100",
+      "runtime_name": "Necromantic Tome [Into the Shadows]",
+      "weight_lb": 3,
+      "kind_level": 1,
+      "computed_value": 25,
+      "usable_by": [
+        "Necromancer",
+        "Blackguard"
+      ]
+    },
+    {
+      "title": "[Dark Rituals]",
+      "type": "shadow book",
+      "quality": "town",
+      "realm": "shadow",
+      "registry_first_class": "Necromancer",
+      "item_properties": "400:40:10 to 100",
+      "runtime_name": "Necromantic Tome [Dark Rituals]",
+      "weight_lb": 3,
+      "kind_level": 10,
+      "computed_value": 400,
+      "usable_by": [
+        "Necromancer"
+      ]
+    },
+    {
+      "title": "[Fear and Torment]",
+      "type": "shadow book",
+      "quality": "town",
+      "realm": "shadow",
+      "registry_first_class": "Necromancer",
+      "item_properties": "1600:20:30 to 100",
+      "runtime_name": "Necromantic Tome [Fear and Torment]",
+      "weight_lb": 3,
+      "kind_level": 30,
+      "computed_value": 1600,
+      "usable_by": [
+        "Necromancer",
+        "Blackguard"
+      ]
+    },
+    {
+      "title": "[Deadly Powers]",
+      "type": "shadow book",
+      "quality": "dungeon",
+      "realm": "shadow",
+      "registry_first_class": "Necromancer",
+      "item_properties": "30000:15:40 to 100",
+      "runtime_name": "Necromantic Tome [Deadly Powers]",
+      "weight_lb": 3,
+      "kind_level": 40,
+      "computed_value": 30000,
+      "usable_by": [
+        "Necromancer",
+        "Blackguard"
+      ]
+    },
+    {
+      "title": "[Corruption of Spirit]",
+      "type": "shadow book",
+      "quality": "dungeon",
+      "realm": "shadow",
+      "registry_first_class": "Necromancer",
+      "item_properties": "50000:10:60 to 100",
+      "runtime_name": "Necromantic Tome [Corruption of Spirit]",
+      "weight_lb": 3,
+      "kind_level": 60,
+      "computed_value": 50000,
+      "usable_by": [
+        "Necromancer"
+      ]
+    }
+  ]
+}

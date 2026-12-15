@@ -27,7 +27,8 @@
     "implementation-verification-16.md",
     "implementation-verification-17.md",
     "implementation-verification-18.md",
-    "implementation-verification-19.md"
+    "implementation-verification-19.md",
+    "implementation-verification-20.md"
   ],
   "articles": [
     {
@@ -4258,7 +4259,7 @@
       "article_id": "cat/ability-scores",
       "section": "Angband Catalog",
       "title": "Ability Scores",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-090",
@@ -4296,10 +4297,59 @@
               "symbol": "class modifier directives"
             }
           ]
+        },
+        {
+          "check_id": "I-252",
+          "claim": "Native score dimensions and class/race layering verified.",
+          "result": "Five axes: strength, intelligence, wisdom, dexterity, constitution. Rolled base values, adjusted top and adjusted current are distinct. Intelligence is used by arcane and shadow; wisdom by divine and nature.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/list-stats.h",
+              "lines": [
+                14,
+                18
+              ],
+              "symbol": "stat enum"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-birth.c",
+              "lines": [
+                231,
+                272
+              ],
+              "symbol": "rolled stats and racial/class bonuses"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-calcs.c",
+              "lines": [
+                2054,
+                2063
+              ],
+              "symbol": "effective and top stat"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/realm.txt",
+              "lines": [
+                10,
+                32
+              ],
+              "symbol": "casting ability by realm"
+            }
+          ],
+          "verification_method": "native-source-data-and-code",
+          "per_entry_report": "native-character-books-spells-verification.json"
         }
       ],
       "remaining": [
-        "Verify score growth, caps, sustains and relationships individually rather than importing tables."
+        "No broad interactive birth or playthrough has been claimed; this report verifies the pinned configuration and applicable core code."
       ]
     },
     {
@@ -4801,7 +4851,7 @@
       "article_id": "cat/books",
       "section": "Angband Catalog",
       "title": "Books",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-092",
@@ -4839,10 +4889,59 @@
               "symbol": "magic realms"
             }
           ]
+        },
+        {
+          "check_id": "I-253",
+          "claim": "Twenty physical native books and class-specific use verified.",
+          "result": "Twenty unique native engine book names across four real book categories. The empty Mystery Books output heading is not an additional item. Thirty class assignments reference the twenty items; sharing a physical book does not imply sharing its spell roster.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                204,
+                445
+              ],
+              "symbol": "Mage book declarations"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                1409,
+                1476
+              ],
+              "symbol": "Rogue shared book declarations"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                3682,
+                3722
+              ],
+              "symbol": "shared kind and per-class book record"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-spell.c",
+              "lines": [
+                237,
+                247
+              ],
+              "symbol": "class book lookup"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-character-books-spells-verification.json"
         }
       ],
       "remaining": [
-        "Deduplicate by native kind, preserve per-class availability and compare spell lists for shared books."
+        "Physical book names checked against compiled output. Acquisition, learning and interaction are not playtested."
       ]
     },
     {
@@ -4946,7 +5045,7 @@
       "article_id": "cat/character-classes",
       "section": "Angband Catalog",
       "title": "Character Classes",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-093",
@@ -4974,10 +5073,49 @@
               "symbol": "class-specific starting gear"
             }
           ]
+        },
+        {
+          "check_id": "I-251",
+          "claim": "Playable class roster and class-specific start and progression records indexed.",
+          "result": "Nine native classes, eight with book magic. Configured starting equipment is conditional on birth options. Skills, melee parameters and class-book assignments are independently recorded.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                136,
+                172
+              ],
+              "symbol": "Warrior and Mage boundaries"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                136,
+                1739
+              ],
+              "symbol": "class definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                4128,
+                4141
+              ],
+              "symbol": "class registry"
+            }
+          ],
+          "verification_method": "native-source-data-and-code",
+          "per_entry_report": "native-character-books-spells-verification.json"
         }
       ],
       "remaining": [
-        "Verify class features, spellbook access and any configured option dependencies per class."
+        "No broad interactive birth or playthrough has been claimed; this report verifies the pinned configuration and applicable core code."
       ]
     },
     {
@@ -5991,7 +6129,7 @@
       "article_id": "cat/races",
       "section": "Angband Catalog",
       "title": "Races",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-102",
@@ -6019,10 +6157,49 @@
               "symbol": "playable race parser"
             }
           ]
+        },
+        {
+          "check_id": "I-250",
+          "claim": "Playable race roster and source attributes indexed.",
+          "result": "Eleven native race records. Score adjustments, starting skills, traits and progression factors are recorded separately from class adjustments and from equipment or temporary effects.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/p_race.txt",
+              "lines": [
+                67,
+                302
+              ],
+              "symbol": "native race definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                2821,
+                2852
+              ],
+              "symbol": "race registry"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-calcs.c",
+              "lines": [
+                2054,
+                2063
+              ],
+              "symbol": "attribute modifiers"
+            }
+          ],
+          "verification_method": "native-source-data-and-code",
+          "per_entry_report": "native-character-books-spells-verification.json"
         }
       ],
       "remaining": [
-        "Verify each race’s modifiers, traits and effects rather than merging legacy rosters."
+        "No broad interactive birth or playthrough has been claimed; this report verifies the pinned configuration and applicable core code."
       ]
     },
     {
@@ -6498,7 +6675,7 @@
       "article_id": "cat/spells",
       "section": "Angband Catalog",
       "title": "Spells",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-104",
@@ -6526,10 +6703,79 @@
               "symbol": "parse_class_spell"
             }
           ]
+        },
+        {
+          "check_id": "I-254",
+          "claim": "Class/book scoped spells and actual record counts indexed.",
+          "result": "163 spell records in 30 class book assignments; 133 distinct display names are not 133 mechanically unique spells. Rogue's First Spells has six active entries even though its allocated capacity is seven. Base failure is not the displayed final failure chance.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                1411,
+                1453
+              ],
+              "symbol": "Rogue First Spells declarations"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                3682,
+                3722
+              ],
+              "symbol": "book capacity"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                3790,
+                3830
+              ],
+              "symbol": "registered spells"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-spell.c",
+              "lines": [
+                250,
+                294
+              ],
+              "symbol": "per-class index and collection"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-spell.c",
+              "lines": [
+                337,
+                355
+              ],
+              "symbol": "study versus cast eligibility"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-spell.c",
+              "lines": [
+                382,
+                447
+              ],
+              "symbol": "final failure calculation"
+            }
+          ],
+          "verification_method": "native-source-data-and-code",
+          "per_entry_report": "native-character-books-spells-verification.json"
         }
       ],
       "remaining": [
-        "Deduplicate by semantics after checking shared names, class-specific costs, effects and realm."
+        "Effects are indexed in source. Actual cast results, success rates and out-of-mana interactions are not covered by this check."
       ]
     },
     {
