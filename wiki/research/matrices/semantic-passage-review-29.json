@@ -1,0 +1,1725 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 78,
+    "cumulative_documents": 159,
+    "cumulative_passages": 2400
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0010",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/option.rst"
+      },
+      "release_blob_sha": "989aef86291bdf9e749ff3d79f179af0306555ec",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Read and checked native RST coverage. Recorded UI, birth, diagnostic and window flags individually or by explicit diagnostic category; formulas and option availability are only upstream leads.",
+      "passages": [
+        {
+          "passage_id": "ANG-0010:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 59
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 61,
+            "length_utf16": 133
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify options entry point and groups by client."
+        },
+        {
+          "passage_id": "ANG-0010:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 196,
+            "length_utf16": 210
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 408,
+            "length_utf16": 320
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Separate interrupting repeat, clearing input, refreshing output and extra panes."
+        },
+        {
+          "passage_id": "ANG-0010:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 730,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 782,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 829,
+            "length_utf16": 444
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify saved future-character defaults versus resetting to user or maintainer defaults."
+        },
+        {
+          "passage_id": "ANG-0010:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1275,
+            "length_utf16": 267
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify optional keyset, including users without numeric keypad."
+        },
+        {
+          "passage_id": "ANG-0010:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1544,
+            "length_utf16": 83
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1629,
+            "length_utf16": 339
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify stair routing and exploration option; same manual lineage.",
+          "parallel_evidence": [
+            "ANG-0008:18",
+            "ANG-0009:22"
+          ]
+        },
+        {
+          "passage_id": "ANG-0010:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1970,
+            "length_utf16": 79
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify audio effects and front-end support."
+        },
+        {
+          "passage_id": "ANG-0010:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2051,
+            "length_utf16": 153
+          },
+          "targets": [
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify toggle and attack families that report outgoing damage."
+        },
+        {
+          "passage_id": "ANG-0010:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2206,
+            "length_utf16": 73
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2281,
+            "length_utf16": 260
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify stored target overrides direction prompts and stale fixed-location risks.",
+          "parallel_evidence": [
+            "ANG-0008:44"
+          ]
+        },
+        {
+          "passage_id": "ANG-0010:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2543,
+            "length_utf16": 125
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify pickup safety guards."
+        },
+        {
+          "passage_id": "ANG-0010:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2670,
+            "length_utf16": 177
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify matching-inventory autopickup policy."
+        },
+        {
+          "passage_id": "ANG-0010:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2849,
+            "length_utf16": 197
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify retaining known flavors and store exception."
+        },
+        {
+          "passage_id": "ANG-0010:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 3048,
+            "length_utf16": 160
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify target cursor and interaction with sticky targeting."
+        },
+        {
+          "passage_id": "ANG-0010:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 3210,
+            "length_utf16": 152
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify character cursor highlighting between turns."
+        },
+        {
+          "passage_id": "ANG-0010:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 3364,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 3428,
+            "length_utf16": 356
+          },
+          "targets": [
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify interrupt on entering/leaving visible range and exclusion of telepathy.",
+          "parallel_evidence": [
+            "ANG-0008:27"
+          ]
+        },
+        {
+          "passage_id": "ANG-0010:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 3786,
+            "length_utf16": 181
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify solid walls, colors and vein differentiation."
+        },
+        {
+          "passage_id": "ANG-0010:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 3969,
+            "length_utf16": 158
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify shaded glyph/background precedence over solid walls."
+        },
+        {
+          "passage_id": "ANG-0010:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 4129,
+            "length_utf16": 190
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify torchlit color and avoid unsupported performance claims."
+        },
+        {
+          "passage_id": "ANG-0010:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 4321,
+            "length_utf16": 149
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify animation for eligible objects/monsters between turns."
+        },
+        {
+          "passage_id": "ANG-0010:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 4472,
+            "length_utf16": 299
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify centered tracking versus segmented map panning."
+        },
+        {
+          "passage_id": "ANG-0010:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 4773,
+            "length_utf16": 325
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify unique indicator color and whether palette changes are possible."
+        },
+        {
+          "passage_id": "ANG-0010:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 5100,
+            "length_utf16": 150
+          },
+          "targets": [
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify auto-advance versus allowing any key to advance."
+        },
+        {
+          "passage_id": "ANG-0010:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 5252,
+            "length_utf16": 194
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify avatar color based on percentage HP."
+        },
+        {
+          "passage_id": "ANG-0010:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 5448,
+            "length_utf16": 141
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify mouse movement toggle and route behavior."
+        },
+        {
+          "passage_id": "ANG-0010:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 5591,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 5620,
+            "length_utf16": 254
+          },
+          "targets": [
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify rechargeable object notices and equivalent inscription behavior.",
+          "parallel_evidence": [
+            "ANG-0008:27"
+          ]
+        },
+        {
+          "passage_id": "ANG-0010:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 5876,
+            "length_utf16": 235
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify effective cadence versus raw speed modifier display."
+        },
+        {
+          "passage_id": "ANG-0010:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 6114,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 6143,
+            "length_utf16": 552
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Distinguish birth-only options, dead-character quick restart and multiple default sets."
+        },
+        {
+          "passage_id": "ANG-0010:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 6697,
+            "length_utf16": 375
+          },
+          "targets": [
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify existence, count and power of randomized artifact sets."
+        },
+        {
+          "passage_id": "ANG-0010:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 7074,
+            "length_utf16": 235
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify whether direction transitions place character on reciprocal stairs."
+        },
+        {
+          "passage_id": "ANG-0010:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 7311,
+            "length_utf16": 144
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Separate arrival tile from availability of other stairs."
+        },
+        {
+          "passage_id": "ANG-0010:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 7457,
+            "length_utf16": 796
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/quests",
+              "section": "Game Reference",
+              "article": "Quests"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify forced descent, deepest-relative routing, quest lock, recall, and level teleport direction."
+        },
+        {
+          "passage_id": "ANG-0010:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 8255,
+            "length_utf16": 193
+          },
+          "targets": [
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify disabled recall and interaction with forced descent."
+        },
+        {
+          "passage_id": "ANG-0010:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 8450,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify birth option scope for artifact generation."
+        },
+        {
+          "passage_id": "ANG-0010:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 8575,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify same-cell stacking option."
+        },
+        {
+          "passage_id": "ANG-0010:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 8688,
+            "length_utf16": 179
+          },
+          "targets": [
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify dispersal radius and deletion when no legal drop tile."
+        },
+        {
+          "passage_id": "ANG-0010:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 8869,
+            "length_utf16": 486
+          },
+          "targets": [
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare known/identified and unknown artifacts, loss switch and repeatability.",
+          "parallel_evidence": [
+            "ANG-0009:20",
+            "ANG-0009:74"
+          ],
+          "verification_issue_key": "ARTIFACT-LOSS-VISIBILITY"
+        },
+        {
+          "passage_id": "ANG-0010:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 9357,
+            "length_utf16": 133
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify optional hints after entering levels.",
+          "parallel_evidence": [
+            "ANG-0006:88"
+          ]
+        },
+        {
+          "passage_id": "ANG-0010:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 9492,
+            "length_utf16": 54
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify suppression of both hints with option off."
+        },
+        {
+          "passage_id": "ANG-0010:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 9548,
+            "length_utf16": 312
+          },
+          "targets": [
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "No-selling applies purchase behavior, identification and compensating gold; compare legacy sale assumptions.",
+          "parallel_evidence": [
+            "ANG-0006:24"
+          ],
+          "verification_issue_key": "STORE-SELLING-DEFAULT"
+        },
+        {
+          "passage_id": "ANG-0010:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 9862,
+            "length_utf16": 267
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify starter kit versus start gold.",
+          "parallel_evidence": [
+            "ANG-0006:23"
+          ]
+        },
+        {
+          "passage_id": "ANG-0010:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 10131,
+            "length_utf16": 247
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify AI learning about player resistances and attack choice."
+        },
+        {
+          "passage_id": "ANG-0010:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 10380,
+            "length_utf16": 262
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify default known-property scope and pickup trigger."
+        },
+        {
+          "passage_id": "ANG-0010:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 10644,
+            "length_utf16": 195
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify optional all-known consumable flavors separately."
+        },
+        {
+          "passage_id": "ANG-0010:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 10841,
+            "length_utf16": 247
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Experimental persistent floors contradict blanket nonpersistence if enabled; confirm product applicability.",
+          "verification_issue_key": "DUNGEON-PERSISTENCE-OPTION"
+        },
+        {
+          "passage_id": "ANG-0010:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 11090,
+            "length_utf16": 34
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 11126,
+            "length_utf16": 238
+          },
+          "targets": [
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Experimental percentage dice bonus versus flat bonus, no current formula assumed.",
+          "parallel_evidence": [
+            "ANG-0007:25"
+          ]
+        },
+        {
+          "passage_id": "ANG-0010:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 11366,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 11401,
+            "length_utf16": 102
+          },
+          "targets": [],
+          "disposition": "deferred-developer-or-diagnostic",
+          "notes": "Upstream monster/room generation and debug displays are diagnostic options; not player-mechanic evidence."
+        },
+        {
+          "passage_id": "ANG-0010:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 11505,
+            "length_utf16": 99
+          },
+          "targets": [],
+          "disposition": "deferred-developer-or-diagnostic",
+          "notes": "Upstream monster/room generation and debug displays are diagnostic options; not player-mechanic evidence."
+        },
+        {
+          "passage_id": "ANG-0010:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 11606,
+            "length_utf16": 98
+          },
+          "targets": [],
+          "disposition": "deferred-developer-or-diagnostic",
+          "notes": "Upstream monster/room generation and debug displays are diagnostic options; not player-mechanic evidence."
+        },
+        {
+          "passage_id": "ANG-0010:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 11706,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify recovery mode and score consequence.",
+          "parallel_evidence": [
+            "ANG-0006:106"
+          ]
+        },
+        {
+          "passage_id": "ANG-0010:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 11799,
+            "length_utf16": 25
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 11826,
+            "length_utf16": 404
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify platform scope, automatic updates and panel settings."
+        },
+        {
+          "passage_id": "ANG-0010:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 12232,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify inventory-first display and swaps."
+        },
+        {
+          "passage_id": "ANG-0010:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 12315,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify equipment-first display and swaps."
+        },
+        {
+          "passage_id": "ANG-0010:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 12398,
+            "length_utf16": 162
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify basic player statistics and attack metrics."
+        },
+        {
+          "passage_id": "ANG-0010:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 12562,
+            "length_utf16": 165
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify equipment-sourced attributes and known flags display."
+        },
+        {
+          "passage_id": "ANG-0010:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 12729,
+            "length_utf16": 176
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify compact equipment contribution breakdown."
+        },
+        {
+          "passage_id": "ANG-0010:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 12907,
+            "length_utf16": 151
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify target/player viewport and tile sizes."
+        },
+        {
+          "passage_id": "ANG-0010:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 13060,
+            "length_utf16": 66
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify recent-message pane."
+        },
+        {
+          "passage_id": "ANG-0010:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 13128,
+            "length_utf16": 77
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify overview map pane."
+        },
+        {
+          "passage_id": "ANG-0010:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 13207,
+            "length_utf16": 137
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify recall based on recent attack/target/examine."
+        },
+        {
+          "passage_id": "ANG-0010:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 13346,
+            "length_utf16": 224
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify selection-based recall and whether limited to books."
+        },
+        {
+          "passage_id": "ANG-0010:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 13572,
+            "length_utf16": 93
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify nearby known creature list and distances."
+        },
+        {
+          "passage_id": "ANG-0010:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 13667,
+            "length_utf16": 165
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify current status and simultaneous permanent/temporary information."
+        },
+        {
+          "passage_id": "ANG-0010:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 13834,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify known item and distance list."
+        },
+        {
+          "passage_id": "ANG-0010:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 13923,
+            "length_utf16": 43
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title, explanatory formatting, section or index only."
+        },
+        {
+          "passage_id": "ANG-0010:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 13968,
+            "length_utf16": 220
+          },
+          "targets": [
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify HP threshold and whether it also changes mana color."
+        },
+        {
+          "passage_id": "ANG-0010:77",
+          "ordinal": 77,
+          "locator": {
+            "start_utf16": 14190,
+            "length_utf16": 199
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify visual-only delay controls and avoid unverified timing formula."
+        },
+        {
+          "passage_id": "ANG-0010:78",
+          "ordinal": 78,
+          "locator": {
+            "start_utf16": 14391,
+            "length_utf16": 220
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify combined directional input timing and keypad alternative."
+        }
+      ]
+    }
+  ]
+}
