@@ -1,0 +1,1249 @@
+{
+  "site": "https://angbandos.skarstech.com/wiki/",
+  "retrieved": "2026-12-14",
+  "scope": "Published public content metadata only; bodies pending",
+  "posts": [
+    {
+      "id": 952,
+      "slug": "character-class-abilities",
+      "modified": "2026-06-02T16:06:40",
+      "link": "https://angbandos.skarstech.com/wiki/character-class-abilities/",
+      "title": "Character Class Abilities",
+      "password_protected": false
+    },
+    {
+      "id": 950,
+      "slug": "attributes",
+      "modified": "2026-06-02T16:06:26",
+      "link": "https://angbandos.skarstech.com/wiki/attributes/",
+      "title": "Attributes",
+      "password_protected": false
+    },
+    {
+      "id": 947,
+      "slug": "attribute-filters",
+      "modified": "2026-06-02T16:05:42",
+      "link": "https://angbandos.skarstech.com/wiki/attribute-filters/",
+      "title": "Attribute Filters",
+      "password_protected": false
+    },
+    {
+      "id": 945,
+      "slug": "attacks-2",
+      "modified": "2026-06-02T16:05:19",
+      "link": "https://angbandos.skarstech.com/wiki/attacks-2/",
+      "title": "Attacks",
+      "password_protected": false
+    },
+    {
+      "id": 943,
+      "slug": "artifactbiasweightedrandoms",
+      "modified": "2026-06-02T16:06:04",
+      "link": "https://angbandos.skarstech.com/wiki/artifactbiasweightedrandoms/",
+      "title": "Artifact-Bias Weighted Randoms",
+      "password_protected": false
+    },
+    {
+      "id": 941,
+      "slug": "animations",
+      "modified": "2026-06-02T16:04:51",
+      "link": "https://angbandos.skarstech.com/wiki/animations/",
+      "title": "Animations",
+      "password_protected": false
+    },
+    {
+      "id": 939,
+      "slug": "activations",
+      "modified": "2026-06-02T16:04:27",
+      "link": "https://angbandos.skarstech.com/wiki/activations/",
+      "title": "Activations",
+      "password_protected": false
+    },
+    {
+      "id": 937,
+      "slug": "dungeons",
+      "modified": "2026-06-02T16:03:33",
+      "link": "https://angbandos.skarstech.com/wiki/dungeons/",
+      "title": "Dungeons",
+      "password_protected": false
+    },
+    {
+      "id": 931,
+      "slug": "developer-design-notes-and-insights",
+      "modified": "2026-06-02T16:10:52",
+      "link": "https://angbandos.skarstech.com/wiki/developer-design-notes-and-insights/",
+      "title": "Developer Design Notes and Insights",
+      "password_protected": false
+    },
+    {
+      "id": 929,
+      "slug": "random-number-generation",
+      "modified": "2026-06-02T16:10:27",
+      "link": "https://angbandos.skarstech.com/wiki/random-number-generation/",
+      "title": "Random Number Generation",
+      "password_protected": false
+    },
+    {
+      "id": 888,
+      "slug": "artwork",
+      "modified": "2026-06-02T16:17:19",
+      "link": "https://angbandos.skarstech.com/wiki/artwork/",
+      "title": "Artwork",
+      "password_protected": false
+    },
+    {
+      "id": 840,
+      "slug": "how-do-i-contribute-to-the-game",
+      "modified": "2023-05-25T02:18:35",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-contribute-to-the-game/",
+      "title": "How do I contribute to the game?",
+      "password_protected": false
+    },
+    {
+      "id": 838,
+      "slug": "how-do-i-compile-the-game",
+      "modified": "2023-05-25T02:17:56",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-compile-the-game/",
+      "title": "How do I compile the game?",
+      "password_protected": false
+    },
+    {
+      "id": 836,
+      "slug": "how-do-i-get-a-copy-of-the-source-code",
+      "modified": "2023-05-25T02:17:41",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-get-a-copy-of-the-source-code/",
+      "title": "How do I get a copy of the source code?",
+      "password_protected": false
+    },
+    {
+      "id": 834,
+      "slug": "how-do-i-suggest-an-idea-feature",
+      "modified": "2023-05-25T02:17:14",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-suggest-an-idea-feature/",
+      "title": "How do I suggest an idea/feature?",
+      "password_protected": false
+    },
+    {
+      "id": 832,
+      "slug": "what-are-the-current-plans-for-the-game",
+      "modified": "2023-05-25T02:17:01",
+      "link": "https://angbandos.skarstech.com/wiki/what-are-the-current-plans-for-the-game/",
+      "title": "What are the current plans for the game?",
+      "password_protected": false
+    },
+    {
+      "id": 830,
+      "slug": "is-there-a-way-to-disable-that-thing-that-pops-up-when-you-hit-the-enter-key",
+      "modified": "2023-05-25T02:16:45",
+      "link": "https://angbandos.skarstech.com/wiki/is-there-a-way-to-disable-that-thing-that-pops-up-when-you-hit-the-enter-key/",
+      "title": "Is there a way to disable that thing that pops up when you hit the enter key?",
+      "password_protected": false
+    },
+    {
+      "id": 828,
+      "slug": "dark-monsters-are-hard-to-see",
+      "modified": "2023-05-25T02:16:28",
+      "link": "https://angbandos.skarstech.com/wiki/dark-monsters-are-hard-to-see/",
+      "title": "Dark monsters are hard to see",
+      "password_protected": false
+    },
+    {
+      "id": 826,
+      "slug": "how-do-i-report-a-bug",
+      "modified": "2023-05-25T02:16:14",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-report-a-bug/",
+      "title": "How do I report a bug?",
+      "password_protected": false
+    },
+    {
+      "id": 817,
+      "slug": "dont-forget-your-ranged-attacks",
+      "modified": "2023-05-25T02:10:17",
+      "link": "https://angbandos.skarstech.com/wiki/dont-forget-your-ranged-attacks/",
+      "title": "Don’t forget your Ranged Attacks!",
+      "password_protected": false
+    },
+    {
+      "id": 815,
+      "slug": "take-a-break",
+      "modified": "2023-05-25T02:09:16",
+      "link": "https://angbandos.skarstech.com/wiki/take-a-break/",
+      "title": "Take a Break",
+      "password_protected": false
+    },
+    {
+      "id": 813,
+      "slug": "item-collecting",
+      "modified": "2023-05-25T02:09:02",
+      "link": "https://angbandos.skarstech.com/wiki/item-collecting/",
+      "title": "Item Collecting",
+      "password_protected": false
+    },
+    {
+      "id": 811,
+      "slug": "start-from-the-beginning",
+      "modified": "2023-05-25T02:08:50",
+      "link": "https://angbandos.skarstech.com/wiki/start-from-the-beginning/",
+      "title": "Start from the Beginning",
+      "password_protected": false
+    },
+    {
+      "id": 809,
+      "slug": "information-awareness",
+      "modified": "2023-05-25T02:08:37",
+      "link": "https://angbandos.skarstech.com/wiki/information-awareness/",
+      "title": "Information Awareness",
+      "password_protected": false
+    },
+    {
+      "id": 807,
+      "slug": "run-away",
+      "modified": "2023-05-25T02:08:24",
+      "link": "https://angbandos.skarstech.com/wiki/run-away/",
+      "title": "RUN AWAY!",
+      "password_protected": false
+    },
+    {
+      "id": 788,
+      "slug": "regarding-artifacts",
+      "modified": "2023-05-25T02:01:05",
+      "link": "https://angbandos.skarstech.com/wiki/regarding-artifacts/",
+      "title": "Regarding Artifacts",
+      "password_protected": false
+    },
+    {
+      "id": 786,
+      "slug": "the-monster-barely-matters",
+      "modified": "2023-05-25T02:00:47",
+      "link": "https://angbandos.skarstech.com/wiki/the-monster-barely-matters/",
+      "title": "The monster barely matters",
+      "password_protected": false
+    },
+    {
+      "id": 784,
+      "slug": "on-depth-and-item-value",
+      "modified": "2023-05-25T02:00:30",
+      "link": "https://angbandos.skarstech.com/wiki/on-depth-and-item-value/",
+      "title": "On Depth and Item Value",
+      "password_protected": false
+    },
+    {
+      "id": 782,
+      "slug": "try-a-different-strategy",
+      "modified": "2023-05-25T02:00:16",
+      "link": "https://angbandos.skarstech.com/wiki/try-a-different-strategy/",
+      "title": "Try a Different Strategy",
+      "password_protected": false
+    },
+    {
+      "id": 780,
+      "slug": "black-market-deals",
+      "modified": "2023-05-25T02:00:04",
+      "link": "https://angbandos.skarstech.com/wiki/black-market-deals/",
+      "title": "Black Market Deals",
+      "password_protected": false
+    },
+    {
+      "id": 778,
+      "slug": "level-1-is-still-there",
+      "modified": "2023-05-25T01:59:52",
+      "link": "https://angbandos.skarstech.com/wiki/level-1-is-still-there/",
+      "title": "Level 1 is still there",
+      "password_protected": false
+    },
+    {
+      "id": 776,
+      "slug": "get-away-now",
+      "modified": "2023-05-25T01:59:38",
+      "link": "https://angbandos.skarstech.com/wiki/get-away-now/",
+      "title": "Get away NOW!",
+      "password_protected": false
+    },
+    {
+      "id": 774,
+      "slug": "you-can-run-away",
+      "modified": "2023-05-25T01:59:27",
+      "link": "https://angbandos.skarstech.com/wiki/you-can-run-away/",
+      "title": "You can RUN AWAY",
+      "password_protected": false
+    },
+    {
+      "id": 772,
+      "slug": "the-dungeon-is-dark",
+      "modified": "2023-05-25T01:59:14",
+      "link": "https://angbandos.skarstech.com/wiki/the-dungeon-is-dark/",
+      "title": "The dungeon is dark",
+      "password_protected": false
+    },
+    {
+      "id": 770,
+      "slug": "identifying-your-items",
+      "modified": "2023-05-25T01:59:00",
+      "link": "https://angbandos.skarstech.com/wiki/identifying-your-items/",
+      "title": "Identifying your items",
+      "password_protected": false
+    },
+    {
+      "id": 768,
+      "slug": "an-item-you-dont-use-is-useless",
+      "modified": "2023-05-25T01:58:45",
+      "link": "https://angbandos.skarstech.com/wiki/an-item-you-dont-use-is-useless/",
+      "title": "An item you don’t use is useless",
+      "password_protected": false
+    },
+    {
+      "id": 766,
+      "slug": "stockpile",
+      "modified": "2023-05-25T01:58:33",
+      "link": "https://angbandos.skarstech.com/wiki/stockpile/",
+      "title": "Stockpile!",
+      "password_protected": false
+    },
+    {
+      "id": 764,
+      "slug": "rangers-have-a-bow",
+      "modified": "2023-05-25T01:58:21",
+      "link": "https://angbandos.skarstech.com/wiki/rangers-have-a-bow/",
+      "title": "Rangers have a bow",
+      "password_protected": false
+    },
+    {
+      "id": 762,
+      "slug": "use-that-stuff",
+      "modified": "2023-05-25T01:58:04",
+      "link": "https://angbandos.skarstech.com/wiki/use-that-stuff/",
+      "title": "Use that stuff",
+      "password_protected": false
+    },
+    {
+      "id": 760,
+      "slug": "focus",
+      "modified": "2023-05-25T01:52:54",
+      "link": "https://angbandos.skarstech.com/wiki/focus/",
+      "title": "Focus!",
+      "password_protected": false
+    },
+    {
+      "id": 758,
+      "slug": "start-simple",
+      "modified": "2023-05-25T01:52:34",
+      "link": "https://angbandos.skarstech.com/wiki/start-simple/",
+      "title": "Start simple",
+      "password_protected": false
+    },
+    {
+      "id": 751,
+      "slug": "what-to-avoid",
+      "modified": "2023-05-25T01:50:49",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-avoid/",
+      "title": "What to avoid",
+      "password_protected": false
+    },
+    {
+      "id": 749,
+      "slug": "what-to-ignore",
+      "modified": "2023-05-25T01:50:31",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-ignore/",
+      "title": "What to ignore",
+      "password_protected": false
+    },
+    {
+      "id": 747,
+      "slug": "what-to-kill",
+      "modified": "2023-05-25T01:50:09",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-kill/",
+      "title": "What to kill",
+      "password_protected": false
+    },
+    {
+      "id": 745,
+      "slug": "the-first-trip",
+      "modified": "2023-05-25T01:49:42",
+      "link": "https://angbandos.skarstech.com/wiki/the-first-trip/",
+      "title": "The first trip",
+      "password_protected": false
+    },
+    {
+      "id": 739,
+      "slug": "summary",
+      "modified": "2023-05-25T01:47:44",
+      "link": "https://angbandos.skarstech.com/wiki/summary/",
+      "title": "Summary",
+      "password_protected": false
+    },
+    {
+      "id": 737,
+      "slug": "missile-damage",
+      "modified": "2023-05-25T01:47:24",
+      "link": "https://angbandos.skarstech.com/wiki/missile-damage/",
+      "title": "Missile Damage",
+      "password_protected": false
+    },
+    {
+      "id": 735,
+      "slug": "a-fighting-chance",
+      "modified": "2023-05-25T01:47:09",
+      "link": "https://angbandos.skarstech.com/wiki/a-fighting-chance/",
+      "title": "A Fighting Chance",
+      "password_protected": false
+    },
+    {
+      "id": 726,
+      "slug": "surviving-to-clvl-31-dlvl-36",
+      "modified": "2023-07-09T19:01:38",
+      "link": "https://angbandos.skarstech.com/wiki/surviving-to-clvl-31-dlvl-36/",
+      "title": "Surviving to Dungeon Level 31 / 36",
+      "password_protected": false
+    },
+    {
+      "id": 724,
+      "slug": "face-palm-tips",
+      "modified": "2023-05-25T02:01:31",
+      "link": "https://angbandos.skarstech.com/wiki/face-palm-tips/",
+      "title": "Face-palm Tips",
+      "password_protected": false
+    },
+    {
+      "id": 722,
+      "slug": "on-bad-luck",
+      "modified": "2023-05-25T01:43:29",
+      "link": "https://angbandos.skarstech.com/wiki/on-bad-luck/",
+      "title": "On Bad Luck",
+      "password_protected": false
+    },
+    {
+      "id": 720,
+      "slug": "plan-to-be-deep",
+      "modified": "2023-05-25T01:51:09",
+      "link": "https://angbandos.skarstech.com/wiki/plan-to-be-deep/",
+      "title": "Plan to be deep",
+      "password_protected": false
+    },
+    {
+      "id": 718,
+      "slug": "fighting-power",
+      "modified": "2023-05-25T01:42:43",
+      "link": "https://angbandos.skarstech.com/wiki/fighting-power/",
+      "title": "Fighting Power",
+      "password_protected": false
+    },
+    {
+      "id": 709,
+      "slug": "the-basics-2",
+      "modified": "2023-05-25T01:48:06",
+      "link": "https://angbandos.skarstech.com/wiki/the-basics-2/",
+      "title": "The basics",
+      "password_protected": false
+    },
+    {
+      "id": 649,
+      "slug": "command-counts-2",
+      "modified": "2023-05-23T03:49:58",
+      "link": "https://angbandos.skarstech.com/wiki/command-counts-2/",
+      "title": "Command Counts",
+      "password_protected": false
+    },
+    {
+      "id": 647,
+      "slug": "special-keys-2",
+      "modified": "2023-05-23T03:49:40",
+      "link": "https://angbandos.skarstech.com/wiki/special-keys-2/",
+      "title": "Special Keys",
+      "password_protected": false
+    },
+    {
+      "id": 645,
+      "slug": "user-pref-file-commands",
+      "modified": "2023-05-23T03:49:13",
+      "link": "https://angbandos.skarstech.com/wiki/user-pref-file-commands/",
+      "title": "User Pref File Commands",
+      "password_protected": false
+    },
+    {
+      "id": 642,
+      "slug": "extra-commands",
+      "modified": "2023-05-23T03:48:50",
+      "link": "https://angbandos.skarstech.com/wiki/extra-commands/",
+      "title": "Extra Commands",
+      "password_protected": false
+    },
+    {
+      "id": 640,
+      "slug": "help-commands",
+      "modified": "2023-05-23T03:46:56",
+      "link": "https://angbandos.skarstech.com/wiki/help-commands/",
+      "title": "Help Commands",
+      "password_protected": false
+    },
+    {
+      "id": 638,
+      "slug": "saving-and-exiting-commands",
+      "modified": "2023-05-23T03:46:06",
+      "link": "https://angbandos.skarstech.com/wiki/saving-and-exiting-commands/",
+      "title": "Saving and Exiting Commands",
+      "password_protected": false
+    },
+    {
+      "id": 636,
+      "slug": "game-status-commands",
+      "modified": "2023-05-23T03:45:41",
+      "link": "https://angbandos.skarstech.com/wiki/game-status-commands/",
+      "title": "Game Status Commands",
+      "password_protected": false
+    },
+    {
+      "id": 634,
+      "slug": "message-commands",
+      "modified": "2023-05-23T03:44:27",
+      "link": "https://angbandos.skarstech.com/wiki/message-commands/",
+      "title": "Message Commands",
+      "password_protected": false
+    },
+    {
+      "id": 632,
+      "slug": "looking-commands",
+      "modified": "2023-05-23T03:43:59",
+      "link": "https://angbandos.skarstech.com/wiki/looking-commands/",
+      "title": "Looking Commands",
+      "password_protected": false
+    },
+    {
+      "id": 630,
+      "slug": "throwing-and-missile-weapons",
+      "modified": "2023-05-23T03:43:10",
+      "link": "https://angbandos.skarstech.com/wiki/throwing-and-missile-weapons/",
+      "title": "Throwing and Missile Weapons",
+      "password_protected": false
+    },
+    {
+      "id": 628,
+      "slug": "magical-object-commands",
+      "modified": "2023-05-23T03:42:14",
+      "link": "https://angbandos.skarstech.com/wiki/magical-object-commands/",
+      "title": "Magical Object Commands",
+      "password_protected": false
+    },
+    {
+      "id": 626,
+      "slug": "object-manipulation-commands",
+      "modified": "2023-05-23T03:41:33",
+      "link": "https://angbandos.skarstech.com/wiki/object-manipulation-commands/",
+      "title": "Object Manipulation Commands",
+      "password_protected": false
+    },
+    {
+      "id": 624,
+      "slug": "spell-commands",
+      "modified": "2023-05-23T03:40:31",
+      "link": "https://angbandos.skarstech.com/wiki/spell-commands/",
+      "title": "Spell Commands",
+      "password_protected": false
+    },
+    {
+      "id": 622,
+      "slug": "alter-commands",
+      "modified": "2023-05-23T03:39:57",
+      "link": "https://angbandos.skarstech.com/wiki/alter-commands/",
+      "title": "Alter Commands",
+      "password_protected": false
+    },
+    {
+      "id": 620,
+      "slug": "resting-commands",
+      "modified": "2023-05-23T03:39:06",
+      "link": "https://angbandos.skarstech.com/wiki/resting-commands/",
+      "title": "Resting Commands",
+      "password_protected": false
+    },
+    {
+      "id": 618,
+      "slug": "movement-commands",
+      "modified": "2023-05-23T03:38:28",
+      "link": "https://angbandos.skarstech.com/wiki/movement-commands/",
+      "title": "Movement Commands",
+      "password_protected": false
+    },
+    {
+      "id": 616,
+      "slug": "inventory-commands",
+      "modified": "2023-05-23T03:37:48",
+      "link": "https://angbandos.skarstech.com/wiki/inventory-commands/",
+      "title": "Inventory Commands",
+      "password_protected": false
+    },
+    {
+      "id": 606,
+      "slug": "shape-changes",
+      "modified": "2023-05-23T03:33:13",
+      "link": "https://angbandos.skarstech.com/wiki/shape-changes/",
+      "title": "Shape Changes",
+      "password_protected": false
+    },
+    {
+      "id": 604,
+      "slug": "selection-of-objects",
+      "modified": "2023-05-23T03:32:54",
+      "link": "https://angbandos.skarstech.com/wiki/selection-of-objects/",
+      "title": "Selection of Objects",
+      "password_protected": false
+    },
+    {
+      "id": 602,
+      "slug": "command-counts",
+      "modified": "2023-05-23T03:32:40",
+      "link": "https://angbandos.skarstech.com/wiki/command-counts/",
+      "title": "Command Counts",
+      "password_protected": false
+    },
+    {
+      "id": 600,
+      "slug": "special-keys",
+      "modified": "2023-05-23T03:32:24",
+      "link": "https://angbandos.skarstech.com/wiki/special-keys/",
+      "title": "Special Keys",
+      "password_protected": false
+    },
+    {
+      "id": 598,
+      "slug": "roguelike-keyset-command-summary",
+      "modified": "2023-05-23T03:32:03",
+      "link": "https://angbandos.skarstech.com/wiki/roguelike-keyset-command-summary/",
+      "title": "Roguelike Keyset Command Summary",
+      "password_protected": false
+    },
+    {
+      "id": 596,
+      "slug": "original-keyset-command-summary",
+      "modified": "2023-05-23T03:31:44",
+      "link": "https://angbandos.skarstech.com/wiki/original-keyset-command-summary/",
+      "title": "Original Keyset Command Summary",
+      "password_protected": false
+    },
+    {
+      "id": 579,
+      "slug": "ego-boots",
+      "modified": "2023-05-23T03:25:26",
+      "link": "https://angbandos.skarstech.com/wiki/ego-boots/",
+      "title": "Ego Boots:",
+      "password_protected": false
+    },
+    {
+      "id": 577,
+      "slug": "ego-gloves",
+      "modified": "2023-05-23T03:24:52",
+      "link": "https://angbandos.skarstech.com/wiki/ego-gloves/",
+      "title": "Ego Gloves:",
+      "password_protected": false
+    },
+    {
+      "id": 575,
+      "slug": "ego-cloaks",
+      "modified": "2023-05-23T03:24:23",
+      "link": "https://angbandos.skarstech.com/wiki/ego-cloaks/",
+      "title": "Ego Cloaks:",
+      "password_protected": false
+    },
+    {
+      "id": 573,
+      "slug": "ego-helms",
+      "modified": "2023-05-23T03:23:55",
+      "link": "https://angbandos.skarstech.com/wiki/ego-helms/",
+      "title": "Ego Helms:",
+      "password_protected": false
+    },
+    {
+      "id": 571,
+      "slug": "ego-armors-and-shields",
+      "modified": "2023-05-23T03:23:12",
+      "link": "https://angbandos.skarstech.com/wiki/ego-armors-and-shields/",
+      "title": "Ego Armors and Shields:",
+      "password_protected": false
+    },
+    {
+      "id": 569,
+      "slug": "ego-missile-launchers-and-ammo",
+      "modified": "2023-05-23T03:22:41",
+      "link": "https://angbandos.skarstech.com/wiki/ego-missile-launchers-and-ammo/",
+      "title": "Ego Missile Launchers and Ammo:",
+      "password_protected": false
+    },
+    {
+      "id": 567,
+      "slug": "ego-melee-weapons",
+      "modified": "2023-05-23T03:22:09",
+      "link": "https://angbandos.skarstech.com/wiki/ego-melee-weapons/",
+      "title": "Ego Melee Weapons:",
+      "password_protected": false
+    },
+    {
+      "id": 565,
+      "slug": "ego-weapons-and-armor",
+      "modified": "2023-05-23T03:20:32",
+      "link": "https://angbandos.skarstech.com/wiki/ego-weapons-and-armor/",
+      "title": "Ego weapons and armor",
+      "password_protected": false
+    },
+    {
+      "id": 563,
+      "slug": "a-note-on-speed",
+      "modified": "2023-05-23T03:20:12",
+      "link": "https://angbandos.skarstech.com/wiki/a-note-on-speed/",
+      "title": "A note on speed",
+      "password_protected": false
+    },
+    {
+      "id": 561,
+      "slug": "non-melee-attacks-and-resistances",
+      "modified": "2023-05-23T03:19:55",
+      "link": "https://angbandos.skarstech.com/wiki/non-melee-attacks-and-resistances/",
+      "title": "Non-melee attacks and resistances",
+      "password_protected": false
+    },
+    {
+      "id": 559,
+      "slug": "monster-status-effects",
+      "modified": "2023-05-23T03:19:20",
+      "link": "https://angbandos.skarstech.com/wiki/monster-status-effects/",
+      "title": "Monster status effects",
+      "password_protected": false
+    },
+    {
+      "id": 557,
+      "slug": "your-armor-class",
+      "modified": "2023-05-23T03:19:04",
+      "link": "https://angbandos.skarstech.com/wiki/your-armor-class/",
+      "title": "Your Armor Class",
+      "password_protected": false
+    },
+    {
+      "id": 554,
+      "slug": "your-weapon",
+      "modified": "2023-05-23T03:18:47",
+      "link": "https://angbandos.skarstech.com/wiki/your-weapon/",
+      "title": "Your Weapon",
+      "password_protected": false
+    },
+    {
+      "id": 552,
+      "slug": "monster-memories",
+      "modified": "2023-05-23T03:17:57",
+      "link": "https://angbandos.skarstech.com/wiki/monster-memories/",
+      "title": "Monster Memories",
+      "password_protected": false
+    },
+    {
+      "id": 531,
+      "slug": "upon-death-and-dying",
+      "modified": "2023-05-23T03:04:25",
+      "link": "https://angbandos.skarstech.com/wiki/upon-death-and-dying/",
+      "title": "Upon Death and Dying",
+      "password_protected": false
+    },
+    {
+      "id": 529,
+      "slug": "winning-the-game",
+      "modified": "2023-05-23T03:04:01",
+      "link": "https://angbandos.skarstech.com/wiki/winning-the-game/",
+      "title": "Winning The Game",
+      "password_protected": false
+    },
+    {
+      "id": 527,
+      "slug": "level-and-object-feelings",
+      "modified": "2023-05-23T03:03:41",
+      "link": "https://angbandos.skarstech.com/wiki/level-and-object-feelings/",
+      "title": "Level and object feelings",
+      "password_protected": false
+    },
+    {
+      "id": 525,
+      "slug": "staircases-secret-doors-passages-and-rooms",
+      "modified": "2023-05-23T03:02:48",
+      "link": "https://angbandos.skarstech.com/wiki/staircases-secret-doors-passages-and-rooms/",
+      "title": "Staircases, Secret Doors, Passages, and Rooms",
+      "password_protected": false
+    },
+    {
+      "id": 523,
+      "slug": "traps",
+      "modified": "2023-05-23T03:02:32",
+      "link": "https://angbandos.skarstech.com/wiki/traps/",
+      "title": "Traps",
+      "password_protected": false
+    },
+    {
+      "id": 521,
+      "slug": "mining",
+      "modified": "2023-05-23T03:02:17",
+      "link": "https://angbandos.skarstech.com/wiki/mining/",
+      "title": "Mining",
+      "password_protected": false
+    },
+    {
+      "id": 519,
+      "slug": "cursed-objects",
+      "modified": "2023-05-23T03:02:03",
+      "link": "https://angbandos.skarstech.com/wiki/cursed-objects/",
+      "title": "Cursed Objects",
+      "password_protected": false
+    },
+    {
+      "id": 517,
+      "slug": "objects-found-in-the-dungeon",
+      "modified": "2023-05-23T03:01:48",
+      "link": "https://angbandos.skarstech.com/wiki/objects-found-in-the-dungeon/",
+      "title": "Objects Found In The Dungeon",
+      "password_protected": false
+    },
+    {
+      "id": 515,
+      "slug": "within-the-dungeon",
+      "modified": "2023-05-23T03:01:29",
+      "link": "https://angbandos.skarstech.com/wiki/within-the-dungeon/",
+      "title": "Within The Dungeon",
+      "password_protected": false
+    },
+    {
+      "id": 513,
+      "slug": "town-buildings",
+      "modified": "2023-05-23T03:01:02",
+      "link": "https://angbandos.skarstech.com/wiki/town-buildings/",
+      "title": "Town Buildings",
+      "password_protected": false
+    },
+    {
+      "id": 511,
+      "slug": "townspeople",
+      "modified": "2023-05-23T03:00:32",
+      "link": "https://angbandos.skarstech.com/wiki/townspeople/",
+      "title": "Townspeople",
+      "password_protected": false
+    },
+    {
+      "id": 509,
+      "slug": "monsters-2",
+      "modified": "2023-05-23T03:00:02",
+      "link": "https://angbandos.skarstech.com/wiki/monsters-2/",
+      "title": "Monsters",
+      "password_protected": false
+    },
+    {
+      "id": 507,
+      "slug": "objects",
+      "modified": "2023-05-23T02:59:42",
+      "link": "https://angbandos.skarstech.com/wiki/objects/",
+      "title": "Objects",
+      "password_protected": false
+    },
+    {
+      "id": 505,
+      "slug": "features-that-block-line-of-sight",
+      "modified": "2023-05-23T02:59:23",
+      "link": "https://angbandos.skarstech.com/wiki/features-that-block-line-of-sight/",
+      "title": "Features that block line of sight",
+      "password_protected": false
+    },
+    {
+      "id": 503,
+      "slug": "features-that-do-not-block-line-of-sight",
+      "modified": "2023-05-23T02:59:01",
+      "link": "https://angbandos.skarstech.com/wiki/features-that-do-not-block-line-of-sight/",
+      "title": "Features that do not block line of sight",
+      "password_protected": false
+    },
+    {
+      "id": 500,
+      "slug": "the-town-level",
+      "modified": "2023-05-23T02:57:41",
+      "link": "https://angbandos.skarstech.com/wiki/the-town-level/",
+      "title": "The Town Level",
+      "password_protected": false
+    },
+    {
+      "id": 492,
+      "slug": "symbols-on-your-map",
+      "modified": "2023-05-23T02:58:23",
+      "link": "https://angbandos.skarstech.com/wiki/symbols-on-your-map/",
+      "title": "Symbols On Your Map",
+      "password_protected": false
+    },
+    {
+      "id": 482,
+      "slug": "items",
+      "modified": "2023-05-23T00:06:26",
+      "link": "https://angbandos.skarstech.com/wiki/items/",
+      "title": "Items",
+      "password_protected": false
+    },
+    {
+      "id": 467,
+      "slug": "character-name",
+      "modified": "2023-05-22T23:45:39",
+      "link": "https://angbandos.skarstech.com/wiki/character-name/",
+      "title": "Character Name",
+      "password_protected": false
+    },
+    {
+      "id": 465,
+      "slug": "stat-rollers",
+      "modified": "2023-05-22T23:45:17",
+      "link": "https://angbandos.skarstech.com/wiki/stat-rollers/",
+      "title": "Stat rollers",
+      "password_protected": false
+    },
+    {
+      "id": 463,
+      "slug": "ability-tables",
+      "modified": "2023-05-22T23:44:57",
+      "link": "https://angbandos.skarstech.com/wiki/ability-tables/",
+      "title": "Ability Tables",
+      "password_protected": false
+    },
+    {
+      "id": 461,
+      "slug": "stat-bonus-tables",
+      "modified": "2023-05-22T23:44:19",
+      "link": "https://angbandos.skarstech.com/wiki/stat-bonus-tables/",
+      "title": "Stat Bonus Tables",
+      "password_protected": false
+    },
+    {
+      "id": 459,
+      "slug": "skills",
+      "modified": "2023-05-22T23:43:14",
+      "link": "https://angbandos.skarstech.com/wiki/skills/",
+      "title": "Skills",
+      "password_protected": false
+    },
+    {
+      "id": 457,
+      "slug": "stats",
+      "modified": "2023-05-23T00:03:02",
+      "link": "https://angbandos.skarstech.com/wiki/stats/",
+      "title": "Stats",
+      "password_protected": false
+    },
+    {
+      "id": 455,
+      "slug": "classes-2",
+      "modified": "2023-05-23T00:02:23",
+      "link": "https://angbandos.skarstech.com/wiki/classes-2/",
+      "title": "Classes",
+      "password_protected": false
+    },
+    {
+      "id": 451,
+      "slug": "character-characteristics",
+      "modified": "2023-05-22T23:38:04",
+      "link": "https://angbandos.skarstech.com/wiki/character-characteristics/",
+      "title": "Character Characteristics",
+      "password_protected": false
+    },
+    {
+      "id": 440,
+      "slug": "some-basic-game-hints",
+      "modified": "2023-05-22T23:26:56",
+      "link": "https://angbandos.skarstech.com/wiki/some-basic-game-hints/",
+      "title": "Some Basic Game Hints",
+      "password_protected": false
+    },
+    {
+      "id": 438,
+      "slug": "getting-started",
+      "modified": "2023-05-22T23:26:26",
+      "link": "https://angbandos.skarstech.com/wiki/getting-started/",
+      "title": "Getting Started",
+      "password_protected": false
+    },
+    {
+      "id": 436,
+      "slug": "the-aim-of-the-game",
+      "modified": "2023-05-22T23:26:00",
+      "link": "https://angbandos.skarstech.com/wiki/the-aim-of-the-game/",
+      "title": "The Aim of the Game",
+      "password_protected": false
+    },
+    {
+      "id": 434,
+      "slug": "the-basics",
+      "modified": "2023-05-22T23:25:18",
+      "link": "https://angbandos.skarstech.com/wiki/the-basics/",
+      "title": "The Basics",
+      "password_protected": false
+    },
+    {
+      "id": 363,
+      "slug": "prayers",
+      "modified": "2023-05-05T14:07:14",
+      "link": "https://angbandos.skarstech.com/wiki/prayers/",
+      "title": "Prayers",
+      "password_protected": false
+    },
+    {
+      "id": 361,
+      "slug": "spells",
+      "modified": "2023-05-05T14:06:46",
+      "link": "https://angbandos.skarstech.com/wiki/spells/",
+      "title": "Spells",
+      "password_protected": false
+    },
+    {
+      "id": 359,
+      "slug": "attacks",
+      "modified": "2023-05-05T14:06:21",
+      "link": "https://angbandos.skarstech.com/wiki/attacks/",
+      "title": "Attacks",
+      "password_protected": false
+    },
+    {
+      "id": 357,
+      "slug": "classes",
+      "modified": "2023-05-05T14:06:05",
+      "link": "https://angbandos.skarstech.com/wiki/classes/",
+      "title": "Classes",
+      "password_protected": false
+    },
+    {
+      "id": 355,
+      "slug": "races-2",
+      "modified": "2023-07-08T20:32:40",
+      "link": "https://angbandos.skarstech.com/wiki/races-2/",
+      "title": "Races Bonus Tables",
+      "password_protected": false
+    },
+    {
+      "id": 353,
+      "slug": "debug-command-descriptions",
+      "modified": "2023-05-04T23:58:42",
+      "link": "https://angbandos.skarstech.com/wiki/debug-command-descriptions/",
+      "title": "Debug Command Descriptions",
+      "password_protected": false
+    },
+    {
+      "id": 350,
+      "slug": "frequently-asked-questions",
+      "modified": "2023-05-25T02:19:09",
+      "link": "https://angbandos.skarstech.com/wiki/frequently-asked-questions/",
+      "title": "Frequently Asked Questions",
+      "password_protected": false
+    },
+    {
+      "id": 347,
+      "slug": "a-players-guide-to-angband",
+      "modified": "2023-05-25T01:44:49",
+      "link": "https://angbandos.skarstech.com/wiki/a-players-guide-to-angband/",
+      "title": "A Players’ Guide to Angband",
+      "password_protected": false
+    },
+    {
+      "id": 339,
+      "slug": "command-descriptions",
+      "modified": "2023-05-23T03:50:29",
+      "link": "https://angbandos.skarstech.com/wiki/command-descriptions/",
+      "title": "Command Descriptions",
+      "password_protected": false
+    },
+    {
+      "id": 337,
+      "slug": "playing-the-game",
+      "modified": "2023-05-23T03:34:15",
+      "link": "https://angbandos.skarstech.com/wiki/playing-the-game/",
+      "title": "Playing the Game",
+      "password_protected": false
+    },
+    {
+      "id": 335,
+      "slug": "attacking-monsters",
+      "modified": "2023-05-23T03:27:04",
+      "link": "https://angbandos.skarstech.com/wiki/attacking-monsters/",
+      "title": "Attacking monsters",
+      "password_protected": false
+    },
+    {
+      "id": 333,
+      "slug": "exploring-the-dungeon",
+      "modified": "2023-05-23T03:17:05",
+      "link": "https://angbandos.skarstech.com/wiki/exploring-the-dungeon/",
+      "title": "Exploring the Dungeon",
+      "password_protected": false
+    },
+    {
+      "id": 331,
+      "slug": "creating-a-character",
+      "modified": "2023-05-23T00:05:08",
+      "link": "https://angbandos.skarstech.com/wiki/creating-a-character/",
+      "title": "Creating a Character",
+      "password_protected": false
+    },
+    {
+      "id": 329,
+      "slug": "a-quick-demonstration",
+      "modified": "2023-05-04T23:49:28",
+      "link": "https://angbandos.skarstech.com/wiki/a-quick-demonstration/",
+      "title": "A quick demonstration",
+      "password_protected": false
+    },
+    {
+      "id": 183,
+      "slug": "potions",
+      "modified": "2023-05-03T14:35:13",
+      "link": "https://angbandos.skarstech.com/wiki/potions/",
+      "title": "Potions",
+      "password_protected": false
+    },
+    {
+      "id": 181,
+      "slug": "monsters",
+      "modified": "2023-05-03T14:31:57",
+      "link": "https://angbandos.skarstech.com/wiki/monsters/",
+      "title": "Monsters",
+      "password_protected": false
+    },
+    {
+      "id": 106,
+      "slug": "great-ones",
+      "modified": "2022-11-29T00:30:13",
+      "link": "https://angbandos.skarstech.com/wiki/great-ones/",
+      "title": "Great Ones",
+      "password_protected": false
+    },
+    {
+      "id": 77,
+      "slug": "wisdom",
+      "modified": "2022-11-28T23:02:04",
+      "link": "https://angbandos.skarstech.com/wiki/wisdom/",
+      "title": "Wisdom",
+      "password_protected": false
+    },
+    {
+      "id": 75,
+      "slug": "strength",
+      "modified": "2022-11-28T23:01:04",
+      "link": "https://angbandos.skarstech.com/wiki/strength/",
+      "title": "Strength",
+      "password_protected": false
+    },
+    {
+      "id": 73,
+      "slug": "intelligence",
+      "modified": "2022-11-28T22:07:21",
+      "link": "https://angbandos.skarstech.com/wiki/intelligence/",
+      "title": "Intelligence",
+      "password_protected": false
+    },
+    {
+      "id": 71,
+      "slug": "dexterity",
+      "modified": "2022-11-28T22:07:05",
+      "link": "https://angbandos.skarstech.com/wiki/dexterity/",
+      "title": "Dexterity",
+      "password_protected": false
+    },
+    {
+      "id": 69,
+      "slug": "constitution",
+      "modified": "2022-11-28T22:05:57",
+      "link": "https://angbandos.skarstech.com/wiki/constitution/",
+      "title": "Constitution",
+      "password_protected": false
+    },
+    {
+      "id": 67,
+      "slug": "charisma",
+      "modified": "2022-11-28T22:05:26",
+      "link": "https://angbandos.skarstech.com/wiki/charisma/",
+      "title": "Charisma",
+      "password_protected": false
+    },
+    {
+      "id": 61,
+      "slug": "ability-scores",
+      "modified": "2022-11-29T00:24:48",
+      "link": "https://angbandos.skarstech.com/wiki/ability-scores/",
+      "title": "Ability Scores",
+      "password_protected": false
+    },
+    {
+      "id": 57,
+      "slug": "character-classes",
+      "modified": "2022-11-29T00:49:24",
+      "link": "https://angbandos.skarstech.com/wiki/character-classes/",
+      "title": "Character Classes",
+      "password_protected": false
+    }
+  ],
+  "pages": [
+    {
+      "id": 935,
+      "slug": "game-designer",
+      "modified": "2026-12-11T11:05:44",
+      "link": "https://angbandos.skarstech.com/wiki/game-designer/",
+      "title": "Game Designer",
+      "password_protected": false
+    },
+    {
+      "id": 1078,
+      "slug": "products",
+      "modified": "2026-12-07T09:56:50",
+      "link": "https://angbandos.skarstech.com/wiki/products/",
+      "title": "Products",
+      "password_protected": false
+    },
+    {
+      "id": 1030,
+      "slug": "kb",
+      "modified": "2026-12-06T12:48:58",
+      "link": "https://angbandos.skarstech.com/wiki/kb/",
+      "title": "Knowledge Base",
+      "password_protected": false
+    },
+    {
+      "id": 975,
+      "slug": "no-access",
+      "modified": "2026-06-17T16:04:55",
+      "link": "https://angbandos.skarstech.com/wiki/no-access/",
+      "title": "No Access",
+      "password_protected": false
+    },
+    {
+      "id": 959,
+      "slug": "downloads",
+      "modified": "2026-12-11T11:05:46",
+      "link": "https://angbandos.skarstech.com/wiki/downloads/",
+      "title": "Downloads",
+      "password_protected": false
+    },
+    {
+      "id": 697,
+      "slug": "forums",
+      "modified": "2026-12-11T11:05:49",
+      "link": "https://angbandos.skarstech.com/wiki/forums/",
+      "title": "Forums",
+      "password_protected": false
+    },
+    {
+      "id": 689,
+      "slug": "contact-us",
+      "modified": "2023-07-11T17:54:21",
+      "link": "https://angbandos.skarstech.com/wiki/contact-us/",
+      "title": "Contact Us",
+      "password_protected": false
+    },
+    {
+      "id": 425,
+      "slug": "welcome-to-angbandos",
+      "modified": "2026-12-11T11:08:52",
+      "link": "https://angbandos.skarstech.com/wiki/",
+      "title": "Welcome to AngbandOS",
+      "password_protected": false
+    },
+    {
+      "id": 153,
+      "slug": "my-account",
+      "modified": "2023-05-03T13:39:47",
+      "link": "https://angbandos.skarstech.com/wiki/my-account/",
+      "title": "My account",
+      "password_protected": false
+    }
+  ]
+}
