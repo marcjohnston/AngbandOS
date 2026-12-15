@@ -7,7 +7,7 @@
     "editorial_inputs": "e0583aa074b60005070ac2ca75473dd90c223b0a",
     "current_toc_and_web_checks": "e2561327f32da7812f68aa7d0bd98072c6c999db"
   },
-  "method": "Static inspection; not runtime verification. Each article status describes specific checked claims and remaining work. Approved TOC titles and stable IDs remain unchanged in this ledger. Previously mapped evidence is candidate research until checked at the correct project and revision.",
+  "method": "Per-claim static code and data checks, with runtime evidence explicitly labeled where executed. Article status does not imply publication readiness. Approved TOC titles and stable IDs remain unchanged in this ledger. Previously mapped passages are candidate research until checked at the correct project and revision.",
   "reports": [
     "implementation-verification-01.md",
     "implementation-verification-02.md",
@@ -19,7 +19,8 @@
     "implementation-verification-08.md",
     "implementation-verification-09.md",
     "implementation-verification-10.md",
-    "implementation-verification-11.md"
+    "implementation-verification-11.md",
+    "implementation-verification-12.md"
   ],
   "articles": [
     {
@@ -110,10 +111,68 @@
               "symbol": "process_player"
             }
           ]
+        },
+        {
+          "check_id": "I-170",
+          "claim": "Four upstream character-creation integration tests passed.",
+          "result": "Built the pinned native release with the test front end. Ran the upstream Dwarf Priest, Human Warrior, new-game-0 and new-game-1 fixtures. All stdout matched upstream expected output. The new-game fixtures send input through the birth screens, but this does not validate presentation, graphical tiles, or browser behavior.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/main-test.c",
+              "lines": [
+                121,
+                131
+              ],
+              "symbol": "test front-end commands"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "tests/birth/Hu-Wa/input",
+              "lines": [
+                1,
+                5
+              ],
+              "symbol": "Human Warrior fixture"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "tests/birth/Dw-Pa/input",
+              "lines": [
+                1,
+                5
+              ],
+              "symbol": "Dwarf Priest fixture"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "tests/birth/new-game-0/input",
+              "lines": [
+                1,
+                12
+              ],
+              "symbol": "key-driven birth fixture"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "tests/birth/new-game-1/input",
+              "lines": [
+                1,
+                14
+              ],
+              "symbol": "alternate key-driven fixture"
+            }
+          ],
+          "verification_method": "native-integration-tests-and-source"
         }
       ],
       "remaining": [
-        "Walk through first launch with the supported front ends; capture a pinned screenshot and verify prompts."
+        "Validate the actual first-session display and controls in a supported interactive native client."
       ],
       "status": "partial"
     },
@@ -205,10 +264,58 @@
               "symbol": "recall countdown"
             }
           ]
+        },
+        {
+          "check_id": "I-171",
+          "claim": "Concrete Human Warrior outfit and how light sources differ.",
+          "result": "The default-kit Warrior configuration includes food, wooden torches, a potion of Berserk Strength, a dagger, body armor and Word of Recall unless that birth option excludes it. Starter data and the auto-wield loop support a concrete novice example; quantities with ranges are not fixed. A wooden torch consumes itself when exhausted; a refillable lantern uses compatible fuel.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                136,
+                158
+              ],
+              "symbol": "Warrior starting gear"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-birth.c",
+              "lines": [
+                605,
+                666
+              ],
+              "symbol": "outfit and equip"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-util.c",
+              "lines": [
+                682,
+                731
+              ],
+              "symbol": "fuel decay and warning"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1071,
+                1099
+              ],
+              "symbol": "refill checks"
+            }
+          ],
+          "verification_method": "static-source-and-data"
         }
       ],
       "remaining": [
-        "Verify representative front-end store prompts, novice kit checklist and expected fallback if shopping stock differs."
+        "Check first shop and initial equipment screen in a live native build. Do not promise uniform shop stock."
       ],
       "status": "partial"
     },
@@ -280,10 +387,48 @@
               "symbol": "world processing and destination"
             }
           ]
+        },
+        {
+          "check_id": "I-172",
+          "claim": "First-floor movement and the difference between dungeon depth and character level.",
+          "result": "Moving into a non-camouflaged monster attacks instead of moving into that space. Death of a monster through the checked player path grants experience. Character level follows experience thresholds independent of the floor number. The path also records maximum level and may restore drained stats on advancement.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-cave.c",
+              "lines": [
+                1058,
+                1090
+              ],
+              "symbol": "native movement/contact"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-util.c",
+              "lines": [
+                1084,
+                1108
+              ],
+              "symbol": "experience from a kill"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player.c",
+              "lines": [
+                229,
+                285
+              ],
+              "symbol": "level thresholds and XP gain/loss"
+            }
+          ],
+          "verification_method": "static-source-and-data"
         }
       ],
       "remaining": [
-        "Verify experience awards and character-level progression separately from dungeon depth; add a worked first-floor route using the original keyset."
+        "Run an interactive descent, an early fight and return-up-stair check; source confirms the general progression rules, not a prescribed dungeon route."
       ],
       "status": "partial"
     },
@@ -365,10 +510,78 @@
               "symbol": "delayed Recall"
             }
           ]
+        },
+        {
+          "check_id": "I-173",
+          "claim": "A healing example, a local escape, and a slower return to town serve different purposes.",
+          "result": "The native Cure Light Wounds potion has healing plus blindness, cut and confusion effects. Phase Door is a short-range teleport effect, unlike delayed Word of Recall. Teleport can be blocked under some conditions; neither scroll is a universal escape. Hunger makes characters less effective and can lead to fainting and damage.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                3120,
+                3137
+              ],
+              "symbol": "Cure Light Wounds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                2535,
+                2545
+              ],
+              "symbol": "Phase Door"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                2824,
+                2833
+              ],
+              "symbol": "Word of Recall"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/effect-handler-general.c",
+              "lines": [
+                2506,
+                2560
+              ],
+              "symbol": "teleport constraints"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/game-world.c",
+              "lines": [
+                655,
+                714
+              ],
+              "symbol": "digestion and starvation"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-calcs.c",
+              "lines": [
+                2094,
+                2116
+              ],
+              "symbol": "hunger penalties"
+            }
+          ],
+          "verification_method": "static-source-and-data"
         }
       ],
       "remaining": [
-        "Cross-check early danger examples, hunger thresholds and escape consumable advice against 4.2.6, without adding a generic formula tutorial."
+        "Validate these techniques in an interactive game before treating an exact action sequence or message as observed."
       ],
       "status": "partial"
     },
@@ -413,10 +626,48 @@
               "symbol": "retirement"
             }
           ]
+        },
+        {
+          "check_id": "I-174",
+          "claim": "Winning, retirement and score eligibility are separate.",
+          "result": "After the final fixed quest, the winner state is set before retirement. The retirement prompt differs for winners and characters who have not won. The score logic rejects some states, including non-winning retirement, so do not promise every retired character appears on the high score list.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-quest.c",
+              "lines": [
+                241,
+                257
+              ],
+              "symbol": "winner state"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/ui-command.c",
+              "lines": [
+                160,
+                186
+              ],
+              "symbol": "retirement confirmation"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/score.c",
+              "lines": [
+                256,
+                288
+              ],
+              "symbol": "score eligibility"
+            }
+          ],
+          "verification_method": "static-source-and-data"
         }
       ],
       "remaining": [
-        "Before drafting, check any named display or scoring details separately if included."
+        "Core win/retire behavior is verified statically; no full game completion was played through."
       ],
       "status": "verified-core-claim"
     },
