@@ -1,0 +1,7013 @@
+{
+  "schema_version": 1,
+  "native_release": "4.2.6",
+  "native_commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "method": "Defined item kinds keyed by type and parsed singular name; class-created books, artifact-created bases and fixed identities are separate layers. Ego eligibility is the union of parsed kinds for each source directive, not a certainty of normal generation.",
+  "counts": {
+    "defined_object_kinds": 375,
+    "defined_object_types": 31,
+    "book_kinds": 20,
+    "additional_artifact_created_bases": 14,
+    "fixed_artifact_identities": 138,
+    "ego_records": 107,
+    "distinct_ego_suffixes": 79,
+    "ego_kind_compatibility_edges": 1698
+  },
+  "object_kinds": [
+    {
+      "ordinal": 1,
+      "type": "none",
+      "name": "<pile>",
+      "destination": null,
+      "classification": "internal",
+      "dungeon_allocation": null,
+      "internal_role": "map glyph for a pile"
+    },
+    {
+      "ordinal": 2,
+      "type": "none",
+      "name": "<unknown item>",
+      "destination": null,
+      "classification": "internal",
+      "dungeon_allocation": null,
+      "internal_role": "unidentified object map or knowledge proxy"
+    },
+    {
+      "ordinal": 3,
+      "type": "none",
+      "name": "<unknown treasure>",
+      "destination": null,
+      "classification": "internal",
+      "dungeon_allocation": null,
+      "internal_role": "unidentified money map or knowledge proxy"
+    },
+    {
+      "ordinal": 4,
+      "type": "none",
+      "name": "<curse object>",
+      "destination": null,
+      "classification": "internal",
+      "dungeon_allocation": null,
+      "internal_role": "synthetic property object for applying/evaluating curse effects"
+    },
+    {
+      "ordinal": 5,
+      "type": "light",
+      "name": "Wooden Torch",
+      "destination": "cat/light-sources",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "70:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 6,
+      "type": "light",
+      "name": "Lantern",
+      "destination": "cat/light-sources",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "70:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 7,
+      "type": "flask",
+      "name": "Flask of oil",
+      "destination": "cat/flasks-and-fuel",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 8,
+      "type": "food",
+      "name": "Hard Biscuit",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "no-regular-allocation-record",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 9,
+      "type": "food",
+      "name": "Apple",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:0 to 20",
+      "internal_role": null
+    },
+    {
+      "ordinal": 10,
+      "type": "food",
+      "name": "Handful of Dried Fruits",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:0 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 11,
+      "type": "food",
+      "name": "Slime Mold",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 12,
+      "type": "food",
+      "name": "Ration of Food",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:0 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 13,
+      "type": "food",
+      "name": "Scrap of Flesh",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 14,
+      "type": "food",
+      "name": "Slice of Meat",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 15,
+      "type": "food",
+      "name": "Honey-cake",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 16,
+      "type": "food",
+      "name": "Piece of Elvish Waybread",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 17,
+      "type": "food",
+      "name": "Flask of Whisky",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "no-regular-allocation-record",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 18,
+      "type": "food",
+      "name": "Pint of Fine Wine",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "no-regular-allocation-record",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 19,
+      "type": "food",
+      "name": "Sip of Miruvor",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 20,
+      "type": "food",
+      "name": "Swig of Orcish Liquor",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 21,
+      "type": "food",
+      "name": "Draught of the Ents",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 22,
+      "type": "mushroom",
+      "name": "Second Sight",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 23,
+      "type": "mushroom",
+      "name": "Fast Recovery",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:5 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 24,
+      "type": "mushroom",
+      "name": "Vigor",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "25:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 25,
+      "type": "mushroom",
+      "name": "Clear Mind",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:5 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 26,
+      "type": "mushroom",
+      "name": "Emergency",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 27,
+      "type": "mushroom",
+      "name": "Terror",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:5 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 28,
+      "type": "mushroom",
+      "name": "Stoneskin",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:10 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 29,
+      "type": "mushroom",
+      "name": "Turbulence",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "no-regular-allocation-record",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 30,
+      "type": "mushroom",
+      "name": "Debility",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:10 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 31,
+      "type": "mushroom",
+      "name": "Sprinting",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "1:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 32,
+      "type": "mushroom",
+      "name": "Purging",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "1:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 33,
+      "type": "mushroom",
+      "name": "Shadows",
+      "destination": "cat/food-and-mushrooms",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 34,
+      "type": "sword",
+      "name": "Dagger",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:0 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 35,
+      "type": "sword",
+      "name": "Main Gauche",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 36,
+      "type": "sword",
+      "name": "Rapier",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 37,
+      "type": "sword",
+      "name": "Short Sword",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 38,
+      "type": "sword",
+      "name": "Cutlass",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 39,
+      "type": "sword",
+      "name": "Tulwar",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 40,
+      "type": "sword",
+      "name": "Scimitar",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 41,
+      "type": "sword",
+      "name": "Long Sword",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 42,
+      "type": "sword",
+      "name": "Broad Sword",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 43,
+      "type": "sword",
+      "name": "Bastard Sword",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 44,
+      "type": "sword",
+      "name": "Katana",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 45,
+      "type": "sword",
+      "name": "Zweihander",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 46,
+      "type": "sword",
+      "name": "Executioner's Sword",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 47,
+      "type": "sword",
+      "name": "Blade of Chaos",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 48,
+      "type": "hafted",
+      "name": "Whip",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 49,
+      "type": "hafted",
+      "name": "Ball-and-Chain",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 50,
+      "type": "hafted",
+      "name": "Morning Star",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 51,
+      "type": "hafted",
+      "name": "Flail",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 52,
+      "type": "hafted",
+      "name": "Two-Handed Great Flail",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:45 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 53,
+      "type": "hafted",
+      "name": "Mace",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 54,
+      "type": "hafted",
+      "name": "Lead-Filled Mace",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 55,
+      "type": "hafted",
+      "name": "Quarterstaff",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 56,
+      "type": "hafted",
+      "name": "Throwing Hammer",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 57,
+      "type": "hafted",
+      "name": "War Hammer",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 58,
+      "type": "hafted",
+      "name": "Maul",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 59,
+      "type": "hafted",
+      "name": "Great Hammer",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 60,
+      "type": "hafted",
+      "name": "Mace of Disruption",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:80 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 61,
+      "type": "polearm",
+      "name": "Spear",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 62,
+      "type": "polearm",
+      "name": "Awl-Pike",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 63,
+      "type": "polearm",
+      "name": "Trident",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 64,
+      "type": "polearm",
+      "name": "Halberd",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:25 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 65,
+      "type": "polearm",
+      "name": "Pike",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 66,
+      "type": "polearm",
+      "name": "Throwing Axe",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:25 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 67,
+      "type": "polearm",
+      "name": "Beaked Axe",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 68,
+      "type": "polearm",
+      "name": "Broad Axe",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 69,
+      "type": "polearm",
+      "name": "Battle Axe",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 70,
+      "type": "polearm",
+      "name": "Lochaber Axe",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:45 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 71,
+      "type": "polearm",
+      "name": "Great Axe",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 72,
+      "type": "polearm",
+      "name": "Scythe",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:45 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 73,
+      "type": "polearm",
+      "name": "Glaive",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 74,
+      "type": "polearm",
+      "name": "Lance",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 75,
+      "type": "polearm",
+      "name": "Scythe of Slicing",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 76,
+      "type": "polearm",
+      "name": "Lucerne Hammer",
+      "destination": "cat/weapons",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 77,
+      "type": "bow",
+      "name": "Sling",
+      "destination": "cat/bows-and-launchers",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 78,
+      "type": "bow",
+      "name": "Short Bow",
+      "destination": "cat/bows-and-launchers",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 79,
+      "type": "bow",
+      "name": "Long Bow",
+      "destination": "cat/bows-and-launchers",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 80,
+      "type": "bow",
+      "name": "Light Crossbow",
+      "destination": "cat/bows-and-launchers",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 81,
+      "type": "bow",
+      "name": "Heavy Crossbow",
+      "destination": "cat/bows-and-launchers",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 82,
+      "type": "arrow",
+      "name": "Arrow",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 83,
+      "type": "arrow",
+      "name": "Seeker Arrow",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "25:55 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 84,
+      "type": "arrow",
+      "name": "Mithril Arrow",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 85,
+      "type": "bolt",
+      "name": "Bolt",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 86,
+      "type": "bolt",
+      "name": "Seeker Bolt",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "25:65 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 87,
+      "type": "bolt",
+      "name": "Mithril Bolt",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 88,
+      "type": "shot",
+      "name": "Rounded Pebble",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:0 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 89,
+      "type": "shot",
+      "name": "Iron Shot",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "25:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 90,
+      "type": "shot",
+      "name": "Mithril Shot",
+      "destination": "cat/ammunition",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 91,
+      "type": "digger",
+      "name": "Shovel",
+      "destination": "cat/digging-tools",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 92,
+      "type": "digger",
+      "name": "Pick",
+      "destination": "cat/digging-tools",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 93,
+      "type": "digger",
+      "name": "Mattock",
+      "destination": "cat/digging-tools",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 94,
+      "type": "boots",
+      "name": "Pair of Leather Sandals",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 95,
+      "type": "boots",
+      "name": "Pair of Leather Boots",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 96,
+      "type": "boots",
+      "name": "Pair of Iron Shod Boots",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 97,
+      "type": "boots",
+      "name": "Pair of Steel Shod Boots",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 98,
+      "type": "boots",
+      "name": "Pair of Mithril Shod Boots",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 99,
+      "type": "boots",
+      "name": "Pair of Ethereal Slippers",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 100,
+      "type": "helm",
+      "name": "Hard Leather Cap",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 101,
+      "type": "helm",
+      "name": "Metal Cap",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 102,
+      "type": "helm",
+      "name": "Iron Helm",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 103,
+      "type": "helm",
+      "name": "Steel Helm",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 104,
+      "type": "crown",
+      "name": "Iron Crown",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:45 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 105,
+      "type": "crown",
+      "name": "Golden Crown",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:45 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 106,
+      "type": "crown",
+      "name": "Jewel Encrusted Crown",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 107,
+      "type": "soft armor",
+      "name": "Robe",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 108,
+      "type": "soft armor",
+      "name": "Soft Leather Armour",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 109,
+      "type": "soft armor",
+      "name": "Studded Leather Armour",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 110,
+      "type": "soft armor",
+      "name": "Hard Leather Armour",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 111,
+      "type": "soft armor",
+      "name": "Leather Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 112,
+      "type": "hard armor",
+      "name": "Metal Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:25 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 113,
+      "type": "hard armor",
+      "name": "Chain Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 114,
+      "type": "hard armor",
+      "name": "Augmented Chain Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:35 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 115,
+      "type": "hard armor",
+      "name": "Bar Chain Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 116,
+      "type": "hard armor",
+      "name": "Metal Brigandine Armour",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:45 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 117,
+      "type": "hard armor",
+      "name": "Partial Plate Armour",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 118,
+      "type": "hard armor",
+      "name": "Metal Lamellar Armour",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 119,
+      "type": "hard armor",
+      "name": "Full Plate Armour",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "15:55 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 120,
+      "type": "hard armor",
+      "name": "Ribbed Plate Armour",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "15:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 121,
+      "type": "hard armor",
+      "name": "Mithril Chain Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:55 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 122,
+      "type": "hard armor",
+      "name": "Mithril Plate Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:65 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 123,
+      "type": "hard armor",
+      "name": "Adamantite Plate Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:75 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 124,
+      "type": "cloak",
+      "name": "Cloak",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 125,
+      "type": "cloak",
+      "name": "Fur Cloak",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 126,
+      "type": "cloak",
+      "name": "Elven Cloak",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "8:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 127,
+      "type": "cloak",
+      "name": "Ethereal Cloak",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 128,
+      "type": "gloves",
+      "name": "Set of Leather Gloves",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 129,
+      "type": "gloves",
+      "name": "Set of Gauntlets",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 130,
+      "type": "gloves",
+      "name": "Set of Mithril Gauntlets",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 131,
+      "type": "gloves",
+      "name": "Set of Caestus",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 132,
+      "type": "gloves",
+      "name": "Set of Alchemist's Gloves",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 133,
+      "type": "shield",
+      "name": "Wicker Shield",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 134,
+      "type": "shield",
+      "name": "Small Metal Shield",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 135,
+      "type": "shield",
+      "name": "Leather Shield",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 136,
+      "type": "shield",
+      "name": "Large Metal Shield",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 137,
+      "type": "shield",
+      "name": "Knight's Shield",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 138,
+      "type": "shield",
+      "name": "Mithril Shield",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 139,
+      "type": "ring",
+      "name": "Strength",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 140,
+      "type": "ring",
+      "name": "Intelligence",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 141,
+      "type": "ring",
+      "name": "Dexterity",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 142,
+      "type": "ring",
+      "name": "Constitution",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 143,
+      "type": "ring",
+      "name": "Speed",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:75 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 144,
+      "type": "ring",
+      "name": "Searching",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 90",
+      "internal_role": null
+    },
+    {
+      "ordinal": 145,
+      "type": "ring",
+      "name": "Bodykeeping",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 146,
+      "type": "ring",
+      "name": "Soulkeeping",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 147,
+      "type": "ring",
+      "name": "Resist Poison",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 148,
+      "type": "ring",
+      "name": "Resist Fire and Cold",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 149,
+      "type": "ring",
+      "name": "Light",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:25 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 150,
+      "type": "ring",
+      "name": "Flames",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 151,
+      "type": "ring",
+      "name": "Acid",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 152,
+      "type": "ring",
+      "name": "Ice",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 153,
+      "type": "ring",
+      "name": "Lightning",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 154,
+      "type": "ring",
+      "name": "Damage",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 155,
+      "type": "ring",
+      "name": "Accuracy",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 156,
+      "type": "ring",
+      "name": "Slaying",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 157,
+      "type": "ring",
+      "name": "Protection",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:10 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 158,
+      "type": "ring",
+      "name": "Teleportation",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 159,
+      "type": "ring",
+      "name": "Reckless Attacks",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 160,
+      "type": "ring",
+      "name": "Open Wounds",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 161,
+      "type": "ring",
+      "name": "Escaping",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:15 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 162,
+      "type": "ring",
+      "name": "the Mouse",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 163,
+      "type": "ring",
+      "name": "the Dog",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 164,
+      "type": "ring",
+      "name": "Slow Digestion",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 165,
+      "type": "ring",
+      "name": "Feather Falling",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 166,
+      "type": "ring",
+      "name": "Free Action",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 167,
+      "type": "ring",
+      "name": "See Invisible",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 168,
+      "type": "ring",
+      "name": "Digging",
+      "destination": "cat/rings",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 169,
+      "type": "amulet",
+      "name": "Wisdom",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:20 to 90",
+      "internal_role": null
+    },
+    {
+      "ordinal": 170,
+      "type": "amulet",
+      "name": "Resist Lightning",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 171,
+      "type": "amulet",
+      "name": "Resist Acid",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:10 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 172,
+      "type": "amulet",
+      "name": "Resistance",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 173,
+      "type": "amulet",
+      "name": "Sustenance",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 174,
+      "type": "amulet",
+      "name": "the Magi",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 175,
+      "type": "amulet",
+      "name": "ESP",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 176,
+      "type": "amulet",
+      "name": "Devotion",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 177,
+      "type": "amulet",
+      "name": "Weaponmastery",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 178,
+      "type": "amulet",
+      "name": "Trickery",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 179,
+      "type": "amulet",
+      "name": "Regeneration",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 180,
+      "type": "amulet",
+      "name": "Infravision",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:10 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 181,
+      "type": "amulet",
+      "name": "Searching",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 182,
+      "type": "amulet",
+      "name": "Teleportation",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 183,
+      "type": "amulet",
+      "name": "Slow Digestion",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 184,
+      "type": "amulet",
+      "name": "Adornment",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 185,
+      "type": "amulet",
+      "name": "Inertia",
+      "destination": "cat/amulets",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 186,
+      "type": "scroll",
+      "name": "Phase Door",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 187,
+      "type": "scroll",
+      "name": "Teleportation",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 188,
+      "type": "scroll",
+      "name": "Teleport Level",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "16:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 189,
+      "type": "scroll",
+      "name": "Magic Mapping",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 190,
+      "type": "scroll",
+      "name": "Treasure Detection",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:0 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 191,
+      "type": "scroll",
+      "name": "Detect Invisible",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:1 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 192,
+      "type": "scroll",
+      "name": "Identify Rune",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 193,
+      "type": "scroll",
+      "name": "Enchant Weapon To-Hit",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:15 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 194,
+      "type": "scroll",
+      "name": "Enchant Weapon To-Dam",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:15 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 195,
+      "type": "scroll",
+      "name": "Enchant Armour",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:15 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 196,
+      "type": "scroll",
+      "name": "*Enchant Weapon*",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 197,
+      "type": "scroll",
+      "name": "*Enchant Armour*",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 198,
+      "type": "scroll",
+      "name": "Remove Curse",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "16:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 199,
+      "type": "scroll",
+      "name": "*Remove Curse*",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "16:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 200,
+      "type": "scroll",
+      "name": "Summon Monster",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 201,
+      "type": "scroll",
+      "name": "Summon Undead",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 202,
+      "type": "scroll",
+      "name": "Acquirement",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 203,
+      "type": "scroll",
+      "name": "*Acquirement*",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "5:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 204,
+      "type": "scroll",
+      "name": "Dispel Undead",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 205,
+      "type": "scroll",
+      "name": "Banishment",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "25:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 206,
+      "type": "scroll",
+      "name": "Mass Banishment",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 207,
+      "type": "scroll",
+      "name": "Remove Hunger",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "60:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 208,
+      "type": "scroll",
+      "name": "Light",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:0 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 209,
+      "type": "scroll",
+      "name": "Word of Recall",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 210,
+      "type": "scroll",
+      "name": "Recharging",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 211,
+      "type": "scroll",
+      "name": "Door Destruction",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:10 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 212,
+      "type": "scroll",
+      "name": "Deep Descent",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 213,
+      "type": "scroll",
+      "name": "Blessing",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:1 to 50",
+      "internal_role": null
+    },
+    {
+      "ordinal": 214,
+      "type": "scroll",
+      "name": "Holy Chant",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:10 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 215,
+      "type": "scroll",
+      "name": "Holy Prayer",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 216,
+      "type": "scroll",
+      "name": "Protection from Evil",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 217,
+      "type": "scroll",
+      "name": "Monster Confusion",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "16:5 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 218,
+      "type": "scroll",
+      "name": "Rune of Protection",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 219,
+      "type": "scroll",
+      "name": "*Destruction*",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 220,
+      "type": "scroll",
+      "name": "Aggravate Monster",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:5 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 221,
+      "type": "scroll",
+      "name": "Curse Weapon",
+      "destination": "cat/scrolls",
+      "classification": "no-regular-allocation-record",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 222,
+      "type": "scroll",
+      "name": "Curse Armour",
+      "destination": "cat/scrolls",
+      "classification": "no-regular-allocation-record",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 223,
+      "type": "scroll",
+      "name": "Darkness",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:1 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 224,
+      "type": "scroll",
+      "name": "Trap Creation",
+      "destination": "cat/scrolls",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:10 to 70",
+      "internal_role": null
+    },
+    {
+      "ordinal": 225,
+      "type": "potion",
+      "name": "Strength",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 226,
+      "type": "potion",
+      "name": "Intelligence",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 227,
+      "type": "potion",
+      "name": "Wisdom",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 228,
+      "type": "potion",
+      "name": "Dexterity",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 229,
+      "type": "potion",
+      "name": "Constitution",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 230,
+      "type": "potion",
+      "name": "Augmentation",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 231,
+      "type": "potion",
+      "name": "Experience",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:65 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 232,
+      "type": "potion",
+      "name": "Cure Light Wounds",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "80:1 to 15",
+      "internal_role": null
+    },
+    {
+      "ordinal": 233,
+      "type": "potion",
+      "name": "Cure Serious Wounds",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "80:5 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 234,
+      "type": "potion",
+      "name": "Cure Critical Wounds",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "80:12 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 235,
+      "type": "potion",
+      "name": "Healing",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "64:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 236,
+      "type": "potion",
+      "name": "*Healing*",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 237,
+      "type": "potion",
+      "name": "Life",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 238,
+      "type": "potion",
+      "name": "Neutralize Poison",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "60:1 to 35",
+      "internal_role": null
+    },
+    {
+      "ordinal": 239,
+      "type": "potion",
+      "name": "Restore Mana",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "64:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 240,
+      "type": "potion",
+      "name": "Restore Life Levels",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 241,
+      "type": "potion",
+      "name": "Brawn",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 242,
+      "type": "potion",
+      "name": "Intellect",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 243,
+      "type": "potion",
+      "name": "Contemplation",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 244,
+      "type": "potion",
+      "name": "Nimbleness",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 245,
+      "type": "potion",
+      "name": "Toughness",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 246,
+      "type": "potion",
+      "name": "Enlightenment",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:25 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 247,
+      "type": "potion",
+      "name": "*Enlightenment*",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "8:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 248,
+      "type": "potion",
+      "name": "Speed",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 249,
+      "type": "potion",
+      "name": "Heroism",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:1 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 250,
+      "type": "potion",
+      "name": "Berserk Strength",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:3 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 251,
+      "type": "potion",
+      "name": "Boldness",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:1 to 90",
+      "internal_role": null
+    },
+    {
+      "ordinal": 252,
+      "type": "potion",
+      "name": "Resist Heat",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 253,
+      "type": "potion",
+      "name": "Resist Cold",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 254,
+      "type": "potion",
+      "name": "Resist Poison",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 255,
+      "type": "potion",
+      "name": "True Seeing",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:3 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 256,
+      "type": "potion",
+      "name": "Infravision",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:3 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 257,
+      "type": "potion",
+      "name": "Slime Mold Juice",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:1 to 10",
+      "internal_role": null
+    },
+    {
+      "ordinal": 258,
+      "type": "potion",
+      "name": "Sleep",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:0 to 10",
+      "internal_role": null
+    },
+    {
+      "ordinal": 259,
+      "type": "potion",
+      "name": "Blindness",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:0 to 10",
+      "internal_role": null
+    },
+    {
+      "ordinal": 260,
+      "type": "potion",
+      "name": "Confusion",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:0 to 10",
+      "internal_role": null
+    },
+    {
+      "ordinal": 261,
+      "type": "potion",
+      "name": "Poison",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:0 to 10",
+      "internal_role": null
+    },
+    {
+      "ordinal": 262,
+      "type": "potion",
+      "name": "Slowness",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:0 to 10",
+      "internal_role": null
+    },
+    {
+      "ordinal": 263,
+      "type": "potion",
+      "name": "Surprise",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:10 to 15",
+      "internal_role": null
+    },
+    {
+      "ordinal": 264,
+      "type": "potion",
+      "name": "Salt Water",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:3 to 15",
+      "internal_role": null
+    },
+    {
+      "ordinal": 265,
+      "type": "potion",
+      "name": "Dragon Breath",
+      "destination": "cat/potions",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 266,
+      "type": "wand",
+      "name": "Magic Missile",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 267,
+      "type": "wand",
+      "name": "Lightning Bolts",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 268,
+      "type": "wand",
+      "name": "Frost Bolts",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 269,
+      "type": "wand",
+      "name": "Fire Bolts",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 270,
+      "type": "wand",
+      "name": "Acid Bolts",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 271,
+      "type": "wand",
+      "name": "Stinking Cloud",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 272,
+      "type": "wand",
+      "name": "Lightning Balls",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:35 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 273,
+      "type": "wand",
+      "name": "Cold Balls",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 274,
+      "type": "wand",
+      "name": "Fire Balls",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 275,
+      "type": "wand",
+      "name": "Acid Balls",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 276,
+      "type": "wand",
+      "name": "Slow Monster",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 277,
+      "type": "wand",
+      "name": "Confuse Monster",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 278,
+      "type": "wand",
+      "name": "Hold Monster",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 279,
+      "type": "wand",
+      "name": "Stun Monster",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 280,
+      "type": "wand",
+      "name": "Scare Monster",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 281,
+      "type": "wand",
+      "name": "Light",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 282,
+      "type": "wand",
+      "name": "Stone to Mud",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 283,
+      "type": "wand",
+      "name": "Polymorph",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 284,
+      "type": "wand",
+      "name": "Darkness",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 285,
+      "type": "wand",
+      "name": "Clone Monster",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 286,
+      "type": "wand",
+      "name": "Teleport Other",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 287,
+      "type": "wand",
+      "name": "Disable Traps",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 288,
+      "type": "wand",
+      "name": "Wonder",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:3 to 60",
+      "internal_role": null
+    },
+    {
+      "ordinal": 289,
+      "type": "wand",
+      "name": "Dragon's Flame",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 290,
+      "type": "wand",
+      "name": "Dragon's Frost",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 291,
+      "type": "wand",
+      "name": "Dragon's Breath",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 292,
+      "type": "wand",
+      "name": "Drain Life",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 293,
+      "type": "wand",
+      "name": "Annihilation",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 294,
+      "type": "wand",
+      "name": "Heal Monster",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:3 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 295,
+      "type": "wand",
+      "name": "Haste Monster",
+      "destination": "cat/wands",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:3 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 296,
+      "type": "staff",
+      "name": "Summoning",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 297,
+      "type": "staff",
+      "name": "Haste Monsters",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:10 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 298,
+      "type": "staff",
+      "name": "Darkness",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:5 to 40",
+      "internal_role": null
+    },
+    {
+      "ordinal": 299,
+      "type": "staff",
+      "name": "Earthquakes",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 300,
+      "type": "staff",
+      "name": "*Destruction*",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 301,
+      "type": "staff",
+      "name": "Confuse Monsters",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 302,
+      "type": "staff",
+      "name": "Slow Monsters",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 303,
+      "type": "staff",
+      "name": "Sleep Monsters",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 304,
+      "type": "staff",
+      "name": "Detect Invisible",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:5 to 100 ",
+      "internal_role": null
+    },
+    {
+      "ordinal": 305,
+      "type": "staff",
+      "name": "Detect Evil",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 306,
+      "type": "staff",
+      "name": "Mapping",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "40:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 307,
+      "type": "staff",
+      "name": "Curing",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 308,
+      "type": "staff",
+      "name": "Cure Light Wounds",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 309,
+      "type": "staff",
+      "name": "Healing",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 310,
+      "type": "staff",
+      "name": "Dispel Evil",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 311,
+      "type": "staff",
+      "name": "Banishment",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 312,
+      "type": "staff",
+      "name": "Power",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 313,
+      "type": "staff",
+      "name": "Holiness",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 314,
+      "type": "staff",
+      "name": "Light",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:5 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 315,
+      "type": "staff",
+      "name": "Starlight",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 316,
+      "type": "staff",
+      "name": "Teleportation",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "50:20 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 317,
+      "type": "staff",
+      "name": "Speed",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 318,
+      "type": "staff",
+      "name": "Remove Curse",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 319,
+      "type": "staff",
+      "name": "the Magi",
+      "destination": "cat/staffs",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 320,
+      "type": "rod",
+      "name": "Treasure Location",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:8 to 75",
+      "internal_role": null
+    },
+    {
+      "ordinal": 321,
+      "type": "rod",
+      "name": "Detection",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:50 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 322,
+      "type": "rod",
+      "name": "Magic Mapping",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:35 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 323,
+      "type": "rod",
+      "name": "Probing",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:35 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 324,
+      "type": "rod",
+      "name": "Fire Bolts",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 325,
+      "type": "rod",
+      "name": "Frost Bolts",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:25 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 326,
+      "type": "rod",
+      "name": "Lightning Bolts",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:20 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 327,
+      "type": "rod",
+      "name": "Acid Bolts",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:40 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 328,
+      "type": "rod",
+      "name": "Fire Balls",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:75 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 329,
+      "type": "rod",
+      "name": "Cold Balls",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 330,
+      "type": "rod",
+      "name": "Lightning Balls",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:55 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 331,
+      "type": "rod",
+      "name": "Acid Balls",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 332,
+      "type": "rod",
+      "name": "Slow Monster",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 333,
+      "type": "rod",
+      "name": "Hold Monster",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 334,
+      "type": "rod",
+      "name": "Curing",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 335,
+      "type": "rod",
+      "name": "Healing",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:80 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 336,
+      "type": "rod",
+      "name": "Restoration",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:80 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 337,
+      "type": "rod",
+      "name": "Polymorph",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:35 to 80",
+      "internal_role": null
+    },
+    {
+      "ordinal": 338,
+      "type": "rod",
+      "name": "Drain Life",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:75 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 339,
+      "type": "rod",
+      "name": "Teleport Other",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:45 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 340,
+      "type": "rod",
+      "name": "Disable Traps",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 341,
+      "type": "rod",
+      "name": "Light",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "30:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 342,
+      "type": "rod",
+      "name": "Illumination",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "20:10 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 343,
+      "type": "rod",
+      "name": "Recall",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 344,
+      "type": "rod",
+      "name": "Speed",
+      "destination": "cat/rods",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:80 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 345,
+      "type": "chest",
+      "name": "Small wooden chest",
+      "destination": "cat/chests",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "15:5 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 346,
+      "type": "chest",
+      "name": "Large wooden chest",
+      "destination": "cat/chests",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:15 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 347,
+      "type": "chest",
+      "name": "Small iron chest",
+      "destination": "cat/chests",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "15:25 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 348,
+      "type": "chest",
+      "name": "Large iron chest",
+      "destination": "cat/chests",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:35 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 349,
+      "type": "chest",
+      "name": "Small steel chest",
+      "destination": "cat/chests",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "15:45 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 350,
+      "type": "chest",
+      "name": "Large steel chest",
+      "destination": "cat/chests",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "10:55 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 351,
+      "type": "dragon armor",
+      "name": "Black Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "8:35 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 352,
+      "type": "dragon armor",
+      "name": "Blue Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "8:25 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 353,
+      "type": "dragon armor",
+      "name": "White Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "8:30 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 354,
+      "type": "dragon armor",
+      "name": "Red Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "8:40 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 355,
+      "type": "dragon armor",
+      "name": "Green Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "8:60 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 356,
+      "type": "dragon armor",
+      "name": "Multi-Hued Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "5:75 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 357,
+      "type": "dragon armor",
+      "name": "Shining Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "6:75 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 358,
+      "type": "dragon armor",
+      "name": "Law Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "6:80 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 359,
+      "type": "dragon armor",
+      "name": "Gold Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "8:70 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 360,
+      "type": "dragon armor",
+      "name": "Chaos Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "5:85 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 361,
+      "type": "dragon armor",
+      "name": "Balance Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "3:95 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 362,
+      "type": "dragon armor",
+      "name": "Power Dragon Scale Mail",
+      "destination": "cat/armor",
+      "classification": "regular-allocation-record",
+      "dungeon_allocation": "1:100 to 100",
+      "internal_role": null
+    },
+    {
+      "ordinal": 363,
+      "type": "gold",
+      "name": "copper",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 364,
+      "type": "gold",
+      "name": "silver",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 365,
+      "type": "gold",
+      "name": "garnets",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 366,
+      "type": "gold",
+      "name": "gold",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 367,
+      "type": "gold",
+      "name": "opals",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 368,
+      "type": "gold",
+      "name": "sapphires",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 369,
+      "type": "gold",
+      "name": "rubies",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 370,
+      "type": "gold",
+      "name": "diamonds",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 371,
+      "type": "gold",
+      "name": "emeralds",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 372,
+      "type": "gold",
+      "name": "mithril",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 373,
+      "type": "gold",
+      "name": "adamantite",
+      "destination": "cat/gold-and-treasure",
+      "classification": "money-generation",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 374,
+      "type": "hafted",
+      "name": "Mighty Hammer",
+      "destination": "cat/weapons",
+      "classification": "fixed-artifact-only-base",
+      "dungeon_allocation": null,
+      "internal_role": null
+    },
+    {
+      "ordinal": 375,
+      "type": "crown",
+      "name": "Massive Iron Crown",
+      "destination": "cat/armor",
+      "classification": "fixed-artifact-only-base",
+      "dungeon_allocation": null,
+      "internal_role": null
+    }
+  ],
+  "class_created_book_kinds": [
+    {
+      "type": "magic book",
+      "name": "Book of Magic Spells [First Spells]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "magic book",
+      "name": "Book of Magic Spells [Attacks and Knowledge]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "magic book",
+      "name": "Book of Magic Spells [Magical Defences]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "magic book",
+      "name": "Book of Magic Spells [Arcane Control]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "magic book",
+      "name": "Book of Magic Spells [Wizard's Tome of Power]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "nature book",
+      "name": "Book of Nature Magics [Lesser Charms]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "nature book",
+      "name": "Book of Nature Magics [Gifts of Nature]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "nature book",
+      "name": "Book of Nature Magics [Creature Dominion]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "nature book",
+      "name": "Book of Nature Magics [Nature Craft]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "nature book",
+      "name": "Book of Nature Magics [Wild Forces]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "prayer book",
+      "name": "Holy Book of Prayers [Novice's Handbook]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "prayer book",
+      "name": "Holy Book of Prayers [Cleansing Power]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "prayer book",
+      "name": "Holy Book of Prayers [Healing and Sanctuary]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "prayer book",
+      "name": "Holy Book of Prayers [Battle Blessings]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "prayer book",
+      "name": "Holy Book of Prayers [Wrath of the Valar]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "shadow book",
+      "name": "Necromantic Tome [Into the Shadows]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "shadow book",
+      "name": "Necromantic Tome [Dark Rituals]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "shadow book",
+      "name": "Necromantic Tome [Fear and Torment]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "shadow book",
+      "name": "Necromantic Tome [Deadly Powers]",
+      "destination": "cat/books"
+    },
+    {
+      "type": "shadow book",
+      "name": "Necromantic Tome [Corruption of Spirit]",
+      "destination": "cat/books"
+    }
+  ],
+  "artifact_created_bases": [
+    {
+      "type": "light",
+      "base_name": "Phial",
+      "fixed_record": "the Phial of Galadriel"
+    },
+    {
+      "type": "light",
+      "base_name": "Star",
+      "fixed_record": "the Star of Elendil"
+    },
+    {
+      "type": "light",
+      "base_name": "Arkenstone",
+      "fixed_record": "the Arkenstone of Thráin"
+    },
+    {
+      "type": "ring",
+      "base_name": "Ring",
+      "fixed_record": "the Ring of Barahir"
+    },
+    {
+      "type": "ring",
+      "base_name": "Band",
+      "fixed_record": "the Band of Tulkas"
+    },
+    {
+      "type": "ring",
+      "base_name": "Ring of Fire",
+      "fixed_record": "the Ring of Fire 'Narya'"
+    },
+    {
+      "type": "ring",
+      "base_name": "Ring of Adamant",
+      "fixed_record": "the Ring of Adamant 'Nenya'"
+    },
+    {
+      "type": "ring",
+      "base_name": "Ring of Firmament",
+      "fixed_record": "the Ring of Firmament 'Vilya'"
+    },
+    {
+      "type": "ring",
+      "base_name": "Ring of Power",
+      "fixed_record": "the Ring of Power 'The One Ring'"
+    },
+    {
+      "type": "amulet",
+      "base_name": "Amulet",
+      "fixed_record": "the Amulet of Carlammas"
+    },
+    {
+      "type": "amulet",
+      "base_name": "Pendant",
+      "fixed_record": "the Pendant of Ingwë"
+    },
+    {
+      "type": "amulet",
+      "base_name": "Necklace",
+      "fixed_record": "the Necklace of the Dwarves"
+    },
+    {
+      "type": "amulet",
+      "base_name": "Elfstone",
+      "fixed_record": "the Elfstone 'Elessar'"
+    },
+    {
+      "type": "amulet",
+      "base_name": "Jewel",
+      "fixed_record": "the Jewel 'Evenstar'"
+    }
+  ],
+  "ego_templates": [
+    {
+      "ordinal": 1,
+      "source_name": "of Shadows",
+      "allocation": "40:10 to 100",
+      "explicit_rules": [
+        "item:light:Lantern"
+      ],
+      "compatible_object_source_ordinals": [
+        6
+      ],
+      "properties": [
+        "values:STEALTH[d2] | RES_LIGHT[1] | LIGHT[-4]",
+        "min-values:STEALTH[0] | LIGHT[-4]"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "source_name": "of Brightness",
+      "allocation": "50:1 to 30",
+      "explicit_rules": [
+        "item:light:Wooden Torch",
+        "item:light:Lantern"
+      ],
+      "compatible_object_source_ordinals": [
+        5,
+        6
+      ],
+      "properties": [
+        "values:LIGHT[1]",
+        "min-values:LIGHT[1]"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "source_name": "(Everburning)",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "item:light:Lantern"
+      ],
+      "compatible_object_source_ordinals": [
+        6
+      ],
+      "properties": [
+        "flags:NO_FUEL",
+        "flags-off:TAKES_FUEL"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "source_name": "of True Sight",
+      "allocation": "10:20 to 127",
+      "explicit_rules": [
+        "item:light:Lantern"
+      ],
+      "compatible_object_source_ordinals": [
+        6
+      ],
+      "properties": [
+        "flags:PROT_BLIND | SEE_INVIS"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "source_name": "(Holy Avenger)",
+      "allocation": "10:15 to 127",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "combat:d6:d6:d4",
+        "flags:SEE_INVIS | BLESSED | PROT_FEAR | RAND_SUSTAIN",
+        "values:WIS[d4]",
+        "min-values:WIS[0]",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3",
+        "slay:DEMON_3"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "source_name": "(Defender)",
+      "allocation": "10:10 to 80",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "combat:d4:d4:d8",
+        "flags:FREE_ACT | SEE_INVIS | FEATHER | REGEN | RAND_SUSTAIN",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "values:STEALTH[d4] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "min-values:STEALTH[0]"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "source_name": "(Blessed)",
+      "allocation": "20:1 to 60",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:BLESSED | RAND_POWER",
+        "values:WIS[d3]",
+        "min-values:WIS[0]"
+      ]
+    },
+    {
+      "ordinal": 8,
+      "source_name": "of Gondolin",
+      "allocation": "10:20 to 127",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "combat:d7:d7:0",
+        "flags:SEE_INVIS | FREE_ACT | RAND_POWER",
+        "flags:IGNORE_ACID | IGNORE_FIRE",
+        "values:LIGHT[1] | RES_DARK[1]",
+        "min-values:LIGHT[1]",
+        "slay:DEMON_3",
+        "slay:ORC_3",
+        "slay:TROLL_3",
+        "slay:DRAGON_3"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "source_name": "of Westernesse",
+      "allocation": "10:10 to 70",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "combat:d5:d5:0",
+        "flags:FREE_ACT | SEE_INVIS",
+        "values:STR[d2] | DEX[d2] | CON[d2]",
+        "min-values:STR[1] | DEX[1] | CON[1]",
+        "slay:ORC_3",
+        "slay:TROLL_3",
+        "slay:GIANT_3"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "source_name": "of Extra Attacks",
+      "allocation": "10:10 to 127",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "values:BLOWS[d2]",
+        "min-values:BLOWS[0]"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "source_name": "of Fury",
+      "allocation": "2:50 to 127",
+      "explicit_rules": [],
+      "compatible_object_source_ordinals": [],
+      "properties": [
+        "combat:d10:d10:0",
+        "flags:AGGRAVATE | PROT_FEAR",
+        "flags:IGNORE_ACID | IGNORE_FIRE",
+        "values:STR[1+d2M2] | BLOWS[d2]",
+        "min-values:STR[2] | BLOWS[1]"
+      ]
+    },
+    {
+      "ordinal": 12,
+      "source_name": "of Acid",
+      "allocation": "30:1 to 60",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:IGNORE_ACID",
+        "values:RES_ACID[1]",
+        "brand:ACID_3"
+      ]
+    },
+    {
+      "ordinal": 13,
+      "source_name": "of Lightning",
+      "allocation": "30:1 to 60",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:IGNORE_ELEC",
+        "values:RES_ELEC[1]",
+        "brand:ELEC_3"
+      ]
+    },
+    {
+      "ordinal": 14,
+      "source_name": "of Flame",
+      "allocation": "40:1 to 50",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:IGNORE_FIRE",
+        "values:RES_FIRE[1]",
+        "brand:FIRE_3"
+      ]
+    },
+    {
+      "ordinal": 15,
+      "source_name": "of Frost",
+      "allocation": "40:1 to 50",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:IGNORE_COLD",
+        "values:RES_COLD[1]",
+        "brand:COLD_3"
+      ]
+    },
+    {
+      "ordinal": 16,
+      "source_name": "of Venom",
+      "allocation": "60:1 to 40",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "brand:POIS_3"
+      ]
+    },
+    {
+      "ordinal": 17,
+      "source_name": "of Slay Animal",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "slay:ANIMAL_2"
+      ]
+    },
+    {
+      "ordinal": 18,
+      "source_name": "of Slay Evil",
+      "allocation": "60:1 to 40",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "slay:EVIL_2"
+      ]
+    },
+    {
+      "ordinal": 19,
+      "source_name": "of Slay Undead",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "item:hafted:Whip",
+        "item:hafted:Ball-and-Chain",
+        "item:hafted:Morning Star",
+        "item:hafted:Flail",
+        "item:hafted:Two-Handed Great Flail",
+        "item:hafted:Mace",
+        "item:hafted:Lead-Filled Mace",
+        "item:hafted:Quarterstaff",
+        "item:hafted:War Hammer",
+        "item:hafted:Maul",
+        "item:hafted:Great Hammer"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "properties": [
+        "slay:UNDEAD_3"
+      ]
+    },
+    {
+      "ordinal": 20,
+      "source_name": "of Slay Demon",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "slay:DEMON_3"
+      ]
+    },
+    {
+      "ordinal": 21,
+      "source_name": "of Slay Orc",
+      "allocation": "150:1 to 20",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "slay:ORC_3"
+      ]
+    },
+    {
+      "ordinal": 22,
+      "source_name": "of Slay Troll",
+      "allocation": "150:1 to 25",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "slay:TROLL_3"
+      ]
+    },
+    {
+      "ordinal": 23,
+      "source_name": "of Slay Giant",
+      "allocation": "60:1 to 30",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "slay:GIANT_3"
+      ]
+    },
+    {
+      "ordinal": 24,
+      "source_name": "of Slay Dragon",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "slay:DRAGON_3"
+      ]
+    },
+    {
+      "ordinal": 25,
+      "source_name": "of *Slay Animal*",
+      "allocation": "40:1 to 45",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:RAND_RES_POWER",
+        "values:INT[d2]",
+        "min-values:INT[0]",
+        "slay:ANIMAL_2"
+      ]
+    },
+    {
+      "ordinal": 26,
+      "source_name": "of *Slay Evil*",
+      "allocation": "15:10 to 127",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:BLESSED | RAND_RES_POWER",
+        "values:WIS[d2]",
+        "min-values:WIS[0]",
+        "slay:EVIL_2"
+      ]
+    },
+    {
+      "ordinal": 27,
+      "source_name": "of *Slay Undead*",
+      "allocation": "30:10 to 60",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "item:hafted:Whip",
+        "item:hafted:Ball-and-Chain",
+        "item:hafted:Morning Star",
+        "item:hafted:Flail",
+        "item:hafted:Two-Handed Great Flail",
+        "item:hafted:Mace",
+        "item:hafted:Lead-Filled Mace",
+        "item:hafted:Quarterstaff",
+        "item:hafted:War Hammer",
+        "item:hafted:Maul",
+        "item:hafted:Great Hammer"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "properties": [
+        "flags:RAND_RES_POWER",
+        "values:WIS[d2]",
+        "min-values:WIS[0]",
+        "slay:UNDEAD_5"
+      ]
+    },
+    {
+      "ordinal": 28,
+      "source_name": "of *Slay Demon*",
+      "allocation": "30:10 to 60",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags: RAND_RES_POWER",
+        "values:INT[d2]",
+        "min-values:INT[0]",
+        "slay:DEMON_5"
+      ]
+    },
+    {
+      "ordinal": 29,
+      "source_name": "of *Slay Orc*",
+      "allocation": "60:1 to 40",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:RAND_RES_POWER",
+        "values:DEX[d2]",
+        "min-values:DEX[0]",
+        "slay:ORC_3"
+      ]
+    },
+    {
+      "ordinal": 30,
+      "source_name": "of *Slay Troll*",
+      "allocation": "60:1 to 45",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:RAND_RES_POWER",
+        "values:STR[d2]",
+        "min-values:STR[0]",
+        "slay:TROLL_3"
+      ]
+    },
+    {
+      "ordinal": 31,
+      "source_name": "of *Slay Giant*",
+      "allocation": "20:1 to 45",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:RAND_RES_POWER",
+        "values:STR[d2]",
+        "min-values:STR[0]",
+        "slay:GIANT_3"
+      ]
+    },
+    {
+      "ordinal": 32,
+      "source_name": "of *Slay Dragon*",
+      "allocation": "30:10 to 60",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:RAND_RES_POWER",
+        "values:CON[d2]",
+        "min-values:CON[0]",
+        "slay:DRAGON_5"
+      ]
+    },
+    {
+      "ordinal": 33,
+      "source_name": "of Morgul",
+      "allocation": "10:10 to 80",
+      "explicit_rules": [
+        "type:sword",
+        "type:polearm",
+        "type:hafted"
+      ],
+      "compatible_object_source_ordinals": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        374
+      ],
+      "properties": [
+        "flags:SEE_INVIS | AGGRAVATE | HOLD_LIFE | DRAIN_EXP",
+        "brand:POIS_3",
+        "slay:UNDEAD_3"
+      ]
+    },
+    {
+      "ordinal": 34,
+      "source_name": "of Accuracy",
+      "allocation": "100:5 to 70",
+      "explicit_rules": [
+        "type:bow"
+      ],
+      "compatible_object_source_ordinals": [
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "properties": [
+        "combat:d15:d5:0",
+        "min-combat:15:255:0"
+      ]
+    },
+    {
+      "ordinal": 35,
+      "source_name": "of Power",
+      "allocation": "100:5 to 70",
+      "explicit_rules": [
+        "type:bow"
+      ],
+      "compatible_object_source_ordinals": [
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "properties": [
+        "combat:d5:d15:0",
+        "min-combat:255:15:0"
+      ]
+    },
+    {
+      "ordinal": 36,
+      "source_name": "of Lothlórien",
+      "allocation": "5:20 to 127",
+      "explicit_rules": [
+        "item:bow:Short Bow",
+        "item:bow:Long Bow"
+      ],
+      "compatible_object_source_ordinals": [
+        78,
+        79
+      ],
+      "properties": [
+        "combat:d10:d10:0",
+        "flags:FREE_ACT | IGNORE_ACID | IGNORE_FIRE | RAND_POWER",
+        "values:DEX[1+d2M2] | MIGHT[d2]",
+        "min-values:DEX[2] | MIGHT[1]"
+      ]
+    },
+    {
+      "ordinal": 37,
+      "source_name": "of the Haradrim",
+      "allocation": "5:20 to 127",
+      "explicit_rules": [
+        "item:bow:Light Crossbow"
+      ],
+      "compatible_object_source_ordinals": [
+        80
+      ],
+      "properties": [
+        "combat:d5:d5:0",
+        "flags:IGNORE_ACID | IGNORE_FIRE",
+        "values:MIGHT[1] | SHOTS[2d3]",
+        "min-values:MIGHT[1] | SHOTS[2]"
+      ]
+    },
+    {
+      "ordinal": 38,
+      "source_name": "of Extra Might",
+      "allocation": "20:15 to 100",
+      "explicit_rules": [
+        "type:bow"
+      ],
+      "compatible_object_source_ordinals": [
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "properties": [
+        "combat:d5:d10:0",
+        "values:MIGHT[1]",
+        "min-values:MIGHT[0]"
+      ]
+    },
+    {
+      "ordinal": 39,
+      "source_name": "of Extra Shots",
+      "allocation": "10:15 to 100",
+      "explicit_rules": [
+        "type:bow"
+      ],
+      "compatible_object_source_ordinals": [
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "properties": [
+        "combat:d10:d5:0",
+        "values:SHOTS[2d3]",
+        "min-values:SHOTS[2]"
+      ]
+    },
+    {
+      "ordinal": 40,
+      "source_name": "of Buckland",
+      "allocation": "5:20 to 127",
+      "explicit_rules": [
+        "item:bow:Sling"
+      ],
+      "compatible_object_source_ordinals": [
+        77
+      ],
+      "properties": [
+        "combat:d8:d8:0",
+        "flags:IGNORE_ACID | IGNORE_FIRE",
+        "values:DEX[1+d2M2] | SHOTS[2d5] | MIGHT[d2]",
+        "min-values:DEX[2] | SHOTS[2] | MIGHT[1]"
+      ]
+    },
+    {
+      "ordinal": 41,
+      "source_name": "of the Nazgûl",
+      "allocation": "10:10 to 80",
+      "explicit_rules": [
+        "type:bow"
+      ],
+      "compatible_object_source_ordinals": [
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "properties": [
+        "combat:d10:d10:0",
+        "flags:DRAIN_EXP | SEE_INVIS"
+      ]
+    },
+    {
+      "ordinal": 42,
+      "source_name": "of Slay Animal",
+      "allocation": "80:1 to 40",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "slay:ANIMAL_2"
+      ]
+    },
+    {
+      "ordinal": 43,
+      "source_name": "of Slay Evil",
+      "allocation": "10:10 to 100",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "slay:EVIL_2"
+      ]
+    },
+    {
+      "ordinal": 44,
+      "source_name": "of Slay Undead",
+      "allocation": "15:5 to 100",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "slay:UNDEAD_3"
+      ]
+    },
+    {
+      "ordinal": 45,
+      "source_name": "of Slay Demon",
+      "allocation": "15:5 to 100",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "slay:DEMON_3"
+      ]
+    },
+    {
+      "ordinal": 46,
+      "source_name": "of Acid",
+      "allocation": "5:10 to 100",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "flags:IGNORE_ACID",
+        "brand:ACID_3"
+      ]
+    },
+    {
+      "ordinal": 47,
+      "source_name": "of Lightning",
+      "allocation": "5:10 to 100",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "flags:IGNORE_ELEC",
+        "brand:ELEC_3"
+      ]
+    },
+    {
+      "ordinal": 48,
+      "source_name": "of Slay Giant",
+      "allocation": "5:5 to 60",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "slay:GIANT_3"
+      ]
+    },
+    {
+      "ordinal": 49,
+      "source_name": "of Slay Dragon",
+      "allocation": "10:10 to 100",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "slay:DRAGON_3"
+      ]
+    },
+    {
+      "ordinal": 50,
+      "source_name": "of Holy Might",
+      "allocation": "2:30 to 127",
+      "explicit_rules": [
+        "item:shot:Mithril Shot",
+        "item:arrow:Seeker Arrow",
+        "item:arrow:Mithril Arrow",
+        "item:bolt:Seeker Bolt",
+        "item:bolt:Mithril Bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        83,
+        84,
+        86,
+        87,
+        90
+      ],
+      "properties": [
+        "combat:d10:d10:0",
+        "flags:IGNORE_FIRE | IGNORE_ACID",
+        "slay:EVIL_2",
+        "slay:DEMON_3",
+        "slay:UNDEAD_3"
+      ]
+    },
+    {
+      "ordinal": 51,
+      "source_name": "of Venom",
+      "allocation": "20:10 to 60",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "brand:POIS_3"
+      ]
+    },
+    {
+      "ordinal": 52,
+      "source_name": "of Flame",
+      "allocation": "10:10 to 100",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "flags:IGNORE_FIRE",
+        "brand:FIRE_3"
+      ]
+    },
+    {
+      "ordinal": 53,
+      "source_name": "of Frost",
+      "allocation": "10:10 to 100",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "flags:IGNORE_COLD",
+        "brand:COLD_3"
+      ]
+    },
+    {
+      "ordinal": 54,
+      "source_name": "of Wounding",
+      "allocation": "15:15 to 127",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "combat:3+d5:3+d5:0"
+      ]
+    },
+    {
+      "ordinal": 55,
+      "source_name": "of Backbiting",
+      "allocation": "0:10 to 80",
+      "explicit_rules": [
+        "type:shot",
+        "type:arrow",
+        "type:bolt"
+      ],
+      "compatible_object_source_ordinals": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "properties": [
+        "combat:-26+d25:-26+d25:0",
+        "min-combat:255:255:0"
+      ]
+    },
+    {
+      "ordinal": 56,
+      "source_name": "of Digging",
+      "allocation": "100:1 to 40",
+      "explicit_rules": [
+        "type:digger"
+      ],
+      "compatible_object_source_ordinals": [
+        91,
+        92,
+        93
+      ],
+      "properties": [
+        "values:TUNNEL[d4]",
+        "min-values:TUNNEL[1]",
+        "brand:ACID_3"
+      ]
+    },
+    {
+      "ordinal": 57,
+      "source_name": "of Earthquakes",
+      "allocation": "10:10 to 127",
+      "explicit_rules": [
+        "type:digger"
+      ],
+      "compatible_object_source_ordinals": [
+        91,
+        92,
+        93
+      ],
+      "properties": [
+        "combat:d10:d10:0",
+        "flags:IMPACT ",
+        "values:STR[d4] | TUNNEL[d6]",
+        "min-values:STR[1] | TUNNEL[1]",
+        "brand:ACID_3"
+      ]
+    },
+    {
+      "ordinal": 58,
+      "source_name": "of Slow Descent",
+      "allocation": "100:1 to 15",
+      "explicit_rules": [
+        "type:boots"
+      ],
+      "compatible_object_source_ordinals": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "properties": [
+        "flags:FEATHER"
+      ]
+    },
+    {
+      "ordinal": 59,
+      "source_name": "of Stealth",
+      "allocation": "20:15 to 100",
+      "explicit_rules": [
+        "item:boots:Pair of Leather Sandals",
+        "item:boots:Pair of Leather Boots",
+        "item:boots:Pair of Ethereal Slippers"
+      ],
+      "compatible_object_source_ordinals": [
+        94,
+        95,
+        99
+      ],
+      "properties": [
+        "values:STEALTH[d3]",
+        "min-values:STEALTH[0]"
+      ]
+    },
+    {
+      "ordinal": 60,
+      "source_name": "of Free Action",
+      "allocation": "20:1 to 40",
+      "explicit_rules": [
+        "type:boots"
+      ],
+      "compatible_object_source_ordinals": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "properties": [
+        "flags:FREE_ACT"
+      ]
+    },
+    {
+      "ordinal": 61,
+      "source_name": "of Speed",
+      "allocation": "3:20 to 127",
+      "explicit_rules": [
+        "type:boots"
+      ],
+      "compatible_object_source_ordinals": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "properties": [
+        "values:SPEED[2+M8]",
+        "min-values:SPEED[0]"
+      ]
+    },
+    {
+      "ordinal": 62,
+      "source_name": "of Stability",
+      "allocation": "10:15 to 100",
+      "explicit_rules": [
+        "type:boots"
+      ],
+      "compatible_object_source_ordinals": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "properties": [
+        "flags:FEATHER",
+        "values:RES_NEXUS[1]"
+      ]
+    },
+    {
+      "ordinal": 63,
+      "source_name": "of Elvenkind",
+      "allocation": "3:60 to 127",
+      "explicit_rules": [
+        "item:boots:Pair of Leather Boots",
+        "item:boots:Pair of Iron Shod Boots"
+      ],
+      "compatible_object_source_ordinals": [
+        95,
+        96
+      ],
+      "properties": [
+        "flags:FEATHER | IGNORE_ACID | IGNORE_FIRE",
+        "values:STEALTH[d4] | SPEED[4+M5]",
+        "min-values:STEALTH[1] | SPEED[1]"
+      ]
+    },
+    {
+      "ordinal": 64,
+      "source_name": "of Intelligence",
+      "allocation": "100:1 to 40",
+      "explicit_rules": [
+        "type:helm"
+      ],
+      "compatible_object_source_ordinals": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "properties": [
+        "flags:SUST_INT",
+        "values:INT[d2]",
+        "min-values:INT[0]"
+      ]
+    },
+    {
+      "ordinal": 65,
+      "source_name": "of Wisdom",
+      "allocation": "100:1 to 40",
+      "explicit_rules": [
+        "type:helm"
+      ],
+      "compatible_object_source_ordinals": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "properties": [
+        "flags:SUST_WIS",
+        "values:WIS[d2]",
+        "min-values:WIS[0]"
+      ]
+    },
+    {
+      "ordinal": 66,
+      "source_name": "of the Magi",
+      "allocation": "20:20 to 127",
+      "explicit_rules": [
+        "type:crown"
+      ],
+      "compatible_object_source_ordinals": [
+        104,
+        105,
+        106,
+        375
+      ],
+      "properties": [
+        "flags:SUST_INT | RAND_POWER",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "values:INT[d3] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "min-values:INT[0]"
+      ]
+    },
+    {
+      "ordinal": 67,
+      "source_name": "of Might",
+      "allocation": "10:40 to 127",
+      "explicit_rules": [
+        "type:crown"
+      ],
+      "compatible_object_source_ordinals": [
+        104,
+        105,
+        106,
+        375
+      ],
+      "properties": [
+        "flags:SUST_STR | SUST_DEX | SUST_CON | FREE_ACT",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "values:STR[d3] | DEX[d3] | CON[d3]",
+        "min-values:STR[1] | DEX[1] | CON[1]"
+      ]
+    },
+    {
+      "ordinal": 68,
+      "source_name": "of Lordliness",
+      "allocation": "20:40 to 127",
+      "explicit_rules": [
+        "type:crown"
+      ],
+      "compatible_object_source_ordinals": [
+        104,
+        105,
+        106,
+        375
+      ],
+      "properties": [
+        "flags:SUST_WIS | PROT_FEAR | RAND_POWER",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "values:WIS[d3]",
+        "min-values:WIS[1]"
+      ]
+    },
+    {
+      "ordinal": 69,
+      "source_name": "of Seeing",
+      "allocation": "50:10 to 60",
+      "explicit_rules": [
+        "type:helm"
+      ],
+      "compatible_object_source_ordinals": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "properties": [
+        "flags:PROT_BLIND | SEE_INVIS",
+        "values:SEARCH[d5]",
+        "min-values:SEARCH[0]"
+      ]
+    },
+    {
+      "ordinal": 70,
+      "source_name": "of Infravision",
+      "allocation": "100:1 to 20",
+      "explicit_rules": [
+        "type:helm"
+      ],
+      "compatible_object_source_ordinals": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "properties": [
+        "values:INFRA[d5]",
+        "min-values:INFRA[0]"
+      ]
+    },
+    {
+      "ordinal": 71,
+      "source_name": "of Light",
+      "allocation": "50:5 to 30",
+      "explicit_rules": [
+        "type:crown"
+      ],
+      "compatible_object_source_ordinals": [
+        104,
+        105,
+        106,
+        375
+      ],
+      "properties": [
+        "values:LIGHT[1] | RES_LIGHT[1]",
+        "min-values:LIGHT[1]"
+      ]
+    },
+    {
+      "ordinal": 72,
+      "source_name": "of Telepathy",
+      "allocation": "10:40 to 127",
+      "explicit_rules": [
+        "type:helm"
+      ],
+      "compatible_object_source_ordinals": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "properties": [
+        "flags:TELEPATHY"
+      ]
+    },
+    {
+      "ordinal": 73,
+      "source_name": "of Regeneration",
+      "allocation": "20:1 to 60",
+      "explicit_rules": [
+        "type:helm"
+      ],
+      "compatible_object_source_ordinals": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "properties": [
+        "flags:REGEN"
+      ]
+    },
+    {
+      "ordinal": 74,
+      "source_name": "of Serenity",
+      "allocation": "15:20 to 127",
+      "explicit_rules": [
+        "type:crown"
+      ],
+      "compatible_object_source_ordinals": [
+        104,
+        105,
+        106,
+        375
+      ],
+      "properties": [
+        "flags:PROT_CONF | PROT_FEAR | PROT_STUN",
+        "values:RES_SOUND[1]"
+      ]
+    },
+    {
+      "ordinal": 75,
+      "source_name": "of Night and Day",
+      "allocation": "15:10 to 80",
+      "explicit_rules": [
+        "type:crown"
+      ],
+      "compatible_object_source_ordinals": [
+        104,
+        105,
+        106,
+        375
+      ],
+      "properties": [
+        "flags:SEE_INVIS | PROT_BLIND | IGNORE_ACID",
+        "values:LIGHT[1] | RES_LIGHT[1] | RES_DARK[1]",
+        "min-values:LIGHT[1]"
+      ]
+    },
+    {
+      "ordinal": 76,
+      "source_name": "of Resist Acid",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:soft armor",
+        "item:hard armor:Metal Scale Mail",
+        "item:hard armor:Chain Mail",
+        "item:hard armor:Augmented Chain Mail",
+        "item:hard armor:Bar Chain Mail",
+        "item:hard armor:Metal Brigandine Armour",
+        "item:hard armor:Partial Plate Armour"
+      ],
+      "compatible_object_source_ordinals": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "properties": [
+        "min-combat:255:0:0",
+        "flags:IGNORE_ACID",
+        "values:RES_ACID[1]"
+      ]
+    },
+    {
+      "ordinal": 77,
+      "source_name": "of Resist Lightning",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:soft armor",
+        "item:hard armor:Metal Scale Mail",
+        "item:hard armor:Chain Mail",
+        "item:hard armor:Augmented Chain Mail",
+        "item:hard armor:Bar Chain Mail",
+        "item:hard armor:Metal Brigandine Armour",
+        "item:hard armor:Partial Plate Armour"
+      ],
+      "compatible_object_source_ordinals": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "properties": [
+        "min-combat:255:0:0",
+        "flags:IGNORE_ELEC",
+        "values:RES_ELEC[1]"
+      ]
+    },
+    {
+      "ordinal": 78,
+      "source_name": "of Resist Fire",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:soft armor",
+        "item:hard armor:Metal Scale Mail",
+        "item:hard armor:Chain Mail",
+        "item:hard armor:Augmented Chain Mail",
+        "item:hard armor:Bar Chain Mail",
+        "item:hard armor:Metal Brigandine Armour",
+        "item:hard armor:Partial Plate Armour"
+      ],
+      "compatible_object_source_ordinals": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "properties": [
+        "min-combat:255:0:0",
+        "flags:IGNORE_FIRE",
+        "values:RES_FIRE[1]"
+      ]
+    },
+    {
+      "ordinal": 79,
+      "source_name": "of Resist Cold",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:soft armor",
+        "item:hard armor:Metal Scale Mail",
+        "item:hard armor:Chain Mail",
+        "item:hard armor:Augmented Chain Mail",
+        "item:hard armor:Bar Chain Mail",
+        "item:hard armor:Metal Brigandine Armour",
+        "item:hard armor:Partial Plate Armour"
+      ],
+      "compatible_object_source_ordinals": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "properties": [
+        "min-combat:255:0:0",
+        "flags:IGNORE_COLD",
+        "values:RES_COLD[1]"
+      ]
+    },
+    {
+      "ordinal": 80,
+      "source_name": "of Resistance",
+      "allocation": "50:10 to 100",
+      "explicit_rules": [
+        "type:soft armor",
+        "type:hard armor"
+      ],
+      "compatible_object_source_ordinals": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "properties": [
+        "combat:0:0:d10",
+        "min-combat:255:0:0",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ]
+    },
+    {
+      "ordinal": 81,
+      "source_name": "of Elvenkind",
+      "allocation": "10:30 to 127",
+      "explicit_rules": [
+        "type:soft armor",
+        "type:hard armor"
+      ],
+      "compatible_object_source_ordinals": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "properties": [
+        "combat:0:0:d10",
+        "min-combat:255:0:0",
+        "flags:RAND_HI_RES",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "values:STEALTH[d2] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "min-values:STEALTH[0]"
+      ]
+    },
+    {
+      "ordinal": 82,
+      "source_name": "of Permanence",
+      "allocation": "10:30 to 127",
+      "explicit_rules": [
+        "item:soft armor:Robe"
+      ],
+      "compatible_object_source_ordinals": [
+        107
+      ],
+      "properties": [
+        "combat:0:0:d20",
+        "flags:SUST_STR | SUST_DEX | SUST_CON | SUST_INT | SUST_WIS",
+        "flags:HOLD_LIFE",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "flags:RAND_HI_RES",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ]
+    },
+    {
+      "ordinal": 83,
+      "source_name": "(Dwarven)",
+      "allocation": "20:20 to 127",
+      "explicit_rules": [
+        "type:hard armor"
+      ],
+      "compatible_object_source_ordinals": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "properties": [
+        "combat:0:0:d15",
+        "min-combat:255:0:0",
+        "flags:IGNORE_ACID | IGNORE_FIRE",
+        "flags:FREE_ACT | ",
+        "values:STR[d2] | CON[d2] | INFRA[d2M3]",
+        "min-values:STR[1] | CON[1] | INFRA[1]"
+      ]
+    },
+    {
+      "ordinal": 84,
+      "source_name": "of Protection",
+      "allocation": "30:1 to 40",
+      "explicit_rules": [
+        "type:cloak"
+      ],
+      "compatible_object_source_ordinals": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "properties": [
+        "combat:0:0:d10",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "values:RES_SHARD[1]"
+      ]
+    },
+    {
+      "ordinal": 85,
+      "source_name": "of Stealth",
+      "allocation": "60:1 to 70",
+      "explicit_rules": [
+        "type:cloak"
+      ],
+      "compatible_object_source_ordinals": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "properties": [
+        "values:STEALTH[d3]",
+        "min-values:STEALTH[0]"
+      ]
+    },
+    {
+      "ordinal": 86,
+      "source_name": "of Aman",
+      "allocation": "10:20 to 127",
+      "explicit_rules": [
+        "type:cloak"
+      ],
+      "compatible_object_source_ordinals": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "properties": [
+        "combat:0:0:d20",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "flags:RAND_HI_RES",
+        "values:STEALTH[d3]",
+        "min-values:STEALTH[0]"
+      ]
+    },
+    {
+      "ordinal": 87,
+      "source_name": "of the Magi",
+      "allocation": "10:30 to 127",
+      "explicit_rules": [
+        "type:cloak"
+      ],
+      "compatible_object_source_ordinals": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "properties": [
+        "combat:0:0:d4",
+        "flags:SUST_INT | IGNORE_ACID | RAND_POWER",
+        "values:INT[d2] | STEALTH[d3]",
+        "min-values:INT[1] | STEALTH[1]"
+      ]
+    },
+    {
+      "ordinal": 88,
+      "source_name": "of Free Action",
+      "allocation": "100:1 to 60",
+      "explicit_rules": [
+        "type:gloves"
+      ],
+      "compatible_object_source_ordinals": [
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      "properties": [
+        "flags:FREE_ACT"
+      ]
+    },
+    {
+      "ordinal": 89,
+      "source_name": "of Slaying",
+      "allocation": "20:10 to 75",
+      "explicit_rules": [
+        "type:gloves"
+      ],
+      "compatible_object_source_ordinals": [
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      "properties": [
+        "combat:d5:d5:0"
+      ]
+    },
+    {
+      "ordinal": 90,
+      "source_name": "of Agility",
+      "allocation": "10:20 to 50",
+      "explicit_rules": [
+        "type:gloves"
+      ],
+      "compatible_object_source_ordinals": [
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      "properties": [
+        "values:DEX[d5]",
+        "min-values:DEX[0]"
+      ]
+    },
+    {
+      "ordinal": 91,
+      "source_name": "of Power",
+      "allocation": "5:30 to 127",
+      "explicit_rules": [
+        "type:gloves"
+      ],
+      "compatible_object_source_ordinals": [
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      "properties": [
+        "combat:d5:d5:0",
+        "values:STR[d5]",
+        "min-values:STR[0]"
+      ]
+    },
+    {
+      "ordinal": 92,
+      "source_name": "of Thievery",
+      "allocation": "5:40 to 127",
+      "explicit_rules": [
+        "item:gloves:Set of Leather Gloves",
+        "item:gloves:Set of Alchemist's Gloves"
+      ],
+      "compatible_object_source_ordinals": [
+        128,
+        132
+      ],
+      "properties": [
+        "combat:d8:d3:0",
+        "flags:FEATHER | FREE_ACT",
+        "values:DEX[1+M4] | SEARCH[1+d2M3]",
+        "min-values:DEX[1] | SEARCH[2]"
+      ]
+    },
+    {
+      "ordinal": 93,
+      "source_name": "of Combat",
+      "allocation": "5:50 to 127",
+      "explicit_rules": [
+        "item:gloves:Set of Gauntlets",
+        "item:gloves:Set of Mithril Gauntlets",
+        "item:gloves:Set of Caestus"
+      ],
+      "compatible_object_source_ordinals": [
+        129,
+        130,
+        131
+      ],
+      "properties": [
+        "combat:d5:d8:0",
+        "flags:AGGRAVATE",
+        "values:STR[d2] | CON[d2]",
+        "min-values:STR[1] | CON[1]"
+      ]
+    },
+    {
+      "ordinal": 94,
+      "source_name": "(Dwarven)",
+      "allocation": "20:40 to 127",
+      "explicit_rules": [
+        "item:shield:Small Metal Shield"
+      ],
+      "compatible_object_source_ordinals": [
+        134
+      ],
+      "properties": [
+        "combat:1+M3:1+M3:d5",
+        "flags:IGNORE_ACID | IGNORE_FIRE",
+        "flags:FREE_ACT",
+        "values:STR[d2] | CON[d2]",
+        "min-values:STR[1] | CON[1]"
+      ]
+    },
+    {
+      "ordinal": 95,
+      "source_name": "of Resist Acid",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:shield"
+      ],
+      "compatible_object_source_ordinals": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "properties": [
+        "flags:IGNORE_ACID",
+        "values:RES_ACID[1]"
+      ]
+    },
+    {
+      "ordinal": 96,
+      "source_name": "of Resist Lightning",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:shield"
+      ],
+      "compatible_object_source_ordinals": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "properties": [
+        "flags:IGNORE_ELEC",
+        "values:RES_ELEC[1]"
+      ]
+    },
+    {
+      "ordinal": 97,
+      "source_name": "of Resist Fire",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:shield"
+      ],
+      "compatible_object_source_ordinals": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "properties": [
+        "flags:IGNORE_FIRE",
+        "values:RES_FIRE[1]"
+      ]
+    },
+    {
+      "ordinal": 98,
+      "source_name": "of Resist Cold",
+      "allocation": "100:1 to 30",
+      "explicit_rules": [
+        "type:shield"
+      ],
+      "compatible_object_source_ordinals": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "properties": [
+        "flags:IGNORE_COLD",
+        "values:RES_COLD[1]"
+      ]
+    },
+    {
+      "ordinal": 99,
+      "source_name": "of Resistance",
+      "allocation": "50:10 to 100",
+      "explicit_rules": [
+        "type:shield"
+      ],
+      "compatible_object_source_ordinals": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "properties": [
+        "combat:0:0:d10",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ]
+    },
+    {
+      "ordinal": 100,
+      "source_name": "of Elvenkind",
+      "allocation": "10:30 to 127",
+      "explicit_rules": [
+        "type:shield"
+      ],
+      "compatible_object_source_ordinals": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "properties": [
+        "combat:0:0:d10",
+        "flags:RAND_HI_RES",
+        "flags:IGNORE_ACID | IGNORE_FIRE | IGNORE_COLD | IGNORE_ELEC",
+        "values:RES_FIRE[1] | RES_COLD[1] | RES_ACID[1] | RES_ELEC[1] | STEALTH[d2]",
+        "min-values:STEALTH[0]"
+      ]
+    },
+    {
+      "ordinal": 101,
+      "source_name": "of Preservation",
+      "allocation": "5:40 to 127",
+      "explicit_rules": [
+        "type:shield"
+      ],
+      "compatible_object_source_ordinals": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138
+      ],
+      "properties": [
+        "combat:0:0:d20",
+        "flags:SUST_STR | SUST_CON | SUST_DEX | HOLD_LIFE",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+        "flags:RAND_HI_RES",
+        "values:RES_DISEN[1]"
+      ]
+    },
+    {
+      "ordinal": 102,
+      "source_name": "of Craftsmanship",
+      "allocation": "60:20 to 95",
+      "explicit_rules": [
+        "type:dragon armor"
+      ],
+      "compatible_object_source_ordinals": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "properties": [
+        "combat:0:0:1d6M4",
+        "min-combat:0:0:4"
+      ]
+    },
+    {
+      "ordinal": 103,
+      "source_name": "of Stealth",
+      "allocation": "10:20 to 100",
+      "explicit_rules": [
+        "type:dragon armor"
+      ],
+      "compatible_object_source_ordinals": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "properties": [
+        "min-combat:255:0:0",
+        "values:STEALTH[d2]",
+        "min-values:STEALTH[0]"
+      ]
+    },
+    {
+      "ordinal": 104,
+      "source_name": "of Resistance",
+      "allocation": "5:40 to 100",
+      "explicit_rules": [
+        "item:dragon armor:Shining Dragon Scale Mail",
+        "item:dragon armor:Law Dragon Scale Mail",
+        "item:dragon armor:Gold Dragon Scale Mail",
+        "item:dragon armor:Chaos Dragon Scale Mail",
+        "item:dragon armor:Balance Dragon Scale Mail"
+      ],
+      "compatible_object_source_ordinals": [
+        357,
+        358,
+        359,
+        360,
+        361
+      ],
+      "properties": [
+        "combat:0:0:d10",
+        "min-combat:255:0:0",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ]
+    },
+    {
+      "ordinal": 105,
+      "source_name": "of Elvenkind",
+      "allocation": "3:50 to 127",
+      "explicit_rules": [
+        "item:dragon armor:Shining Dragon Scale Mail",
+        "item:dragon armor:Law Dragon Scale Mail",
+        "item:dragon armor:Gold Dragon Scale Mail",
+        "item:dragon armor:Chaos Dragon Scale Mail",
+        "item:dragon armor:Balance Dragon Scale Mail"
+      ],
+      "compatible_object_source_ordinals": [
+        357,
+        358,
+        359,
+        360,
+        361
+      ],
+      "properties": [
+        "combat:0:0:d10",
+        "flags:RAND_HI_RES",
+        "values:STEALTH[d2] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "min-values:STEALTH[0]"
+      ]
+    },
+    {
+      "ordinal": 106,
+      "source_name": "(Dwarven)",
+      "allocation": "5:40 to 127",
+      "explicit_rules": [
+        "type:dragon armor"
+      ],
+      "compatible_object_source_ordinals": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "properties": [
+        "combat:0:0:d15",
+        "min-combat:255:0:5",
+        "flags:FREE_ACT",
+        "values:STR[d2] | CON[d2] | INFRA[d2M3]",
+        "min-values:STR[1] | CON[1] | INFRA[1]"
+      ]
+    },
+    {
+      "ordinal": 107,
+      "source_name": "of Speed",
+      "allocation": "2:40 to 127",
+      "explicit_rules": [
+        "type:dragon armor"
+      ],
+      "compatible_object_source_ordinals": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "properties": [
+        "min-combat:255:0:0",
+        "values:SPEED[d5]",
+        "min-values:SPEED[0]"
+      ]
+    }
+  ],
+  "native_gods_boundary": {
+    "player_deity_registry": "Not found in the pinned native parser list, character creation choices, or divine study implementation.",
+    "lore_not_mechanic_examples": [
+      "Priest manual language describes an unnamed deity.",
+      "Maia monster names refer to associated figures, not worship choices.",
+      "Wrath of the Valar names a prayer book, not a patron menu."
+    ],
+    "editorial_unresolved": "Retain the approved destination. Do not decide whether to publish it as a lore-only cross-reference or scope note during verification."
+  }
+}

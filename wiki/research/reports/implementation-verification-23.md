@@ -1,0 +1,10 @@
+# AngbandOS Wiki Phase 1I: Native item families, ego records, and divine lore boundaries
+
+Angband 4.2.6, `f3082213b73f3e463e3d0d60bff4b00462beae6e`. [Typed evidence](native-catalog-scope-and-ego-verification.json) closes the native registry audit without changing the approved TOC.
+
+- **Items:** 375 typed records in the object file, of which 352 specify ordinary allocation, six omit it, 11 are money, four are internal markers, and two are fixed-only quest artifact bases. The 20 class-created book kinds and 14 artifact-created bases are distinct. Fixed artifact identities, ego overlays, and base kinds are not interchangeable counts. Absence of a dungeon allocation record does not rule out stores (three such foods already have explicit shop stock).
+- **Miscellaneous Objects:** The four records outside the named item families are implementation proxies: the object-pile glyph, unknown item, unknown treasure, and the synthetic curse object. The registry did not reveal a separate collectible family for them. This finding does not remove or rename the approved destination.
+- **Rare Enhancements:** The native term is *ego item*. All 107 template records were resolved to 1,698 compatible base-kind edges by the parser's exact-kind or entire-type rules. There are 79 different suffix texts; repeated suffixes may represent different records and effects. Allocation weights do not amount to a universal rarity ranking.
+- **Gods:** The official guide uses deity language for Priests. The divine realm, class-book study, birth commands and the registered data parsers show no selectable patron or worship/favor subsystem. Named Maia encounters and the Valar prayer-book title supply lore references only. The data does not support a vanilla gameplay deity roster, and no article-format decision was made here.
+
+This was a pinned source reconciliation, not generated stock or loot sampling. No additional unique items were added to the earlier compiled-output count. Next: validate the remaining novice and AngbandOS-specific claims under their own implementations.

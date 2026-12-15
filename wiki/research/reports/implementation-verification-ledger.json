@@ -30,7 +30,8 @@
     "implementation-verification-19.md",
     "implementation-verification-20.md",
     "implementation-verification-21.md",
-    "implementation-verification-22.md"
+    "implementation-verification-22.md",
+    "implementation-verification-23.md"
   ],
   "articles": [
     {
@@ -5717,10 +5718,69 @@
               "symbol": "study selection"
             }
           ]
+        },
+        {
+          "check_id": "I-283",
+          "claim": "Distinguish native divine lore from a player religion mechanic.",
+          "result": "The official class guide attributes priestly spells to a deity; the native registry and birth/command paths do not provide a player-selectable patron or favor system. Divine study draws eligible prayers from a class book. Valar mentions and named Maia encounters are evidence of lore references, not a built-in interactive pantheon.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/birth.rst",
+              "lines": [
+                316,
+                328
+              ],
+              "symbol": "Priest lore and learning"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                4350,
+                4389
+              ],
+              "symbol": "native data parsers"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-core.c",
+              "lines": [
+                59,
+                73
+              ],
+              "symbol": "character creation choices"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1200,
+                1255
+              ],
+              "symbol": "spell learning selection"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/monster.txt",
+              "lines": [
+                10158,
+                10184
+              ],
+              "symbol": "named Maia encounter"
+            }
+          ],
+          "per_entry_report": "native-catalog-scope-and-ego-verification.json",
+          "verification_method": "native-pinned-data-join-and-source-trace"
         }
       ],
       "remaining": [
-        "Check character creation and other potential deity mechanics before concluding the approved Catalog article has no applicable roster. Do not populate it from another game."
+        "Editorial disposition only: retain the approved Catalog destination; decide later whether to use a lore-only cross-reference or a short note about scope. Do not invent a roster or import another game's patron mechanics."
       ],
       "status": "partial"
     },
@@ -5805,7 +5865,7 @@
       "article_id": "cat/items",
       "section": "Angband Catalog",
       "title": "Items",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-098",
@@ -5843,10 +5903,49 @@
               "symbol": "class book registry"
             }
           ]
+        },
+        {
+          "check_id": "I-280",
+          "claim": "Deduplicated typed inventory, fixed layers, and eligibility distinctions.",
+          "result": "375 typed object-file records across 31 types, including four internal kinds, 11 money kinds and two fixed-only bases. There are also 20 class-registered book kinds and 14 artifact-created bases; the 138 fixed artifact identities are a separate layer, not 138 newly counted ordinary items.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                178,
+                5299
+              ],
+              "symbol": "typed item declarations"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                135,
+                171
+              ],
+              "symbol": "artifact-created bases"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                3682,
+                3722
+              ],
+              "symbol": "class book registration"
+            }
+          ],
+          "per_entry_report": "native-catalog-scope-and-ego-verification.json",
+          "verification_method": "native-pinned-data-join-and-source-trace"
         }
       ],
       "remaining": [
-        "Build a deduplicated typed listing and distinguish internal, fixed-only, conditional, and player-available entries."
+        "Registry boundaries verified; no global assertion that every row drops or has a market price."
       ]
     },
     {
@@ -6007,12 +6106,61 @@
               "symbol": "lookup of internal kinds"
             }
           ]
+        },
+        {
+          "check_id": "I-281",
+          "claim": "Check residual kinds against primary Catalog families and runtime proxy use.",
+          "result": "Every typed source item maps to a named existing Catalog family or is one of four internal proxies: pile display, unknown item, unknown gold or the curse implementation object. Class book kinds and artifact-created bases are covered separately. None of the four is a collectible classification.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                3084,
+                3091
+              ],
+              "symbol": "internal object-kind cache"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/ui-map.c",
+              "lines": [
+                211,
+                221
+              ],
+              "symbol": "pile map glyph"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-knowledge.c",
+              "lines": [
+                879,
+                887
+              ],
+              "symbol": "unknown marker kind"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                172,
+                193
+              ],
+              "symbol": "curse proxy construction"
+            }
+          ],
+          "per_entry_report": "native-catalog-scope-and-ego-verification.json",
+          "verification_method": "native-pinned-data-join-and-source-trace"
         }
       ],
       "remaining": [
-        "Check runtime-generated and special objects against other existing Catalog articles before deciding whether any genuine residual entries exist. Keep the approved destination unchanged."
+        "No independent player-facing residual class verified. Keep the approved destination unchanged; content treatment awaits later editorial work."
       ],
-      "status": "partial"
+      "status": "verified-core-claim"
     },
     {
       "article_id": "cat/monster-lore",
@@ -6357,7 +6505,7 @@
       "article_id": "cat/rare-enhancements",
       "section": "Angband Catalog",
       "title": "Rare Enhancements",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-103",
@@ -6385,10 +6533,59 @@
               "symbol": "make_ego_item"
             }
           ]
+        },
+        {
+          "check_id": "I-282",
+          "claim": "Index all native ego templates and eligible base kinds.",
+          "result": "107 ego records, 79 distinct suffix texts and 1,698 record-to-base-kind compatibility edges. Repeated suffixes are not duplicates when allowed kinds or effects differ. Weights are relative to eligible candidates; depth and normal artifact/ego exclusion rules apply.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/ego_item.txt",
+              "lines": [
+                1,
+                1170
+              ],
+              "symbol": "source ego definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                2291,
+                2348
+              ],
+              "symbol": "type-wide and named kind eligibility"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                340,
+                387
+              ],
+              "symbol": "depth and weighted selection"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                490,
+                510
+              ],
+              "symbol": "normal item gate"
+            }
+          ],
+          "per_entry_report": "native-catalog-scope-and-ego-verification.json",
+          "verification_method": "native-pinned-data-join-and-source-trace"
         }
       ],
       "remaining": [
-        "Confirm editorial mapping between Rare Enhancements and native ego entries, per-kind compatibility and meaningful rarity."
+        "Compatibility is a source relationship, not a frequency estimate or generated ego sample. Keep article title and retain native ego terminology in its eventual text."
       ]
     },
     {
