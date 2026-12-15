@@ -10,7 +10,8 @@
   "reports": [
     "implementation-verification-01.md",
     "implementation-verification-02.md",
-    "implementation-verification-03.md"
+    "implementation-verification-03.md",
+    "implementation-verification-04.md"
   ],
   "articles": [
     {
@@ -425,10 +426,48 @@
       "article_id": "ui/commands",
       "section": "User Interface",
       "title": "Commands",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-050",
+          "claim": "Command dispatch, command list, and repeat preprocessing.",
+          "result": "Core dispatch matches an enabled configured command’s key to its script. The command-list script displays hard-coded labels, so treat those labels as separate from active bindings until checked. The command reader handles repeat counts before dispatch.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7714,
+                7744
+              ],
+              "symbol": "ProcessCommand"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10260,
+                10307
+              ],
+              "symbol": "repeat input"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs",
+              "lines": [
+                24,
+                89
+              ],
+              "symbol": "built-in command list"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Reconcile displayed versus configured binding tables and check commands by client before publishing a list."
       ]
     },
     {
@@ -445,20 +484,126 @@
       "article_id": "ui/keymaps",
       "section": "User Interface",
       "title": "Keymaps",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-051",
+          "claim": "Core keymaps and user-editability are distinct.",
+          "result": "The current command reader selects original keymap mode; initialization maps the nine numbered directions or wait to built-in actions. The mapping array is serialized with game state. No user-editable general keymap was found in the traced paths. The backslash prompt still reaches the mapping lookup, so do not apply upstream’s bypass instructions here.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10240,
+                10319
+              ],
+              "symbol": "original mode and expansion"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10418,
+                10438
+              ],
+              "symbol": "MapMovementKeys"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                268,
+                275
+              ],
+              "symbol": "keymap save"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                545,
+                553
+              ],
+              "symbol": "keymap restore"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check all settings and command paths for general editing or alternate modes, then reproduce key handling in supported clients."
       ]
     },
     {
       "article_id": "ui/macros",
       "section": "User Interface",
       "title": "Macros",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-052",
+          "claim": "Distinct Web macro facility verified in source.",
+          "result": "The Web client has 12 editable macro strings, exposed through buttons and Alt+F1 through Alt+F12 when the browser delivers the keystroke. The client translates recognized hex escapes and sends the sequence to a server path that enqueues each character. This is separate from the core keymap table; evidence supports keeping Macros separate for documented Web use.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.html",
+              "lines": [
+                3,
+                17
+              ],
+              "symbol": "macro controls"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                134,
+                224
+              ],
+              "symbol": "keydown and macroClicked"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Web/Hubs/GameHostHub/GameHost.cs",
+              "lines": [
+                295,
+                308
+              ],
+              "symbol": "KeyPressed"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Avalonia/MainWindow.axaml.cs",
+              "lines": [
+                147,
+                172
+              ],
+              "symbol": "Avalonia keyboard translation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.WpfNet6/MainWindow.xaml.cs",
+              "lines": [
+                360,
+                465
+              ],
+              "symbol": "WPF keyboard translation"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Confirm the browser/OS shortcut conflicts, button availability, persistence and behavior in a live game, and separately check desktop clients. Do not promise Web macros on desktop."
       ]
     },
     {
@@ -485,10 +630,58 @@
       "article_id": "ui/user-preferences",
       "section": "User Interface",
       "title": "User Preferences",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-053",
+          "claim": "Web preferences are account-scoped and distinct from native Angband preference files.",
+          "result": "The Web preferences dialog reads and writes font name, font size, and 12 macro definitions using the authenticated account’s preferences endpoint. Server actions use persistent storage under the signed-in user ID. The traced fields do not include a general keymap editor.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                227,
+                258
+              ],
+              "symbol": "preferences dialog"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                555,
+                591
+              ],
+              "symbol": "Web preferences requests"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Web/Controllers/Accounts.cs",
+              "lines": [
+                515,
+                549
+              ],
+              "symbol": "read account preferences"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Web/Controllers/Accounts.cs",
+              "lines": [
+                560,
+                610
+              ],
+              "symbol": "save account preferences"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Test saving and reloading in an authenticated browser. Inventory desktop preferences and distinguish font changes from tile visuals and palette editing."
       ]
     },
     {
