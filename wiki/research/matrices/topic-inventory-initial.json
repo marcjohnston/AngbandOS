@@ -1,0 +1,3562 @@
+{
+  "stage": "1C initial structural pass",
+  "limitations": "Title and heading extraction only; classifications heuristic, not complete semantic coverage. No TOC assignments or verification.",
+  "sources": [
+    {
+      "source_id": "AOS-0438",
+      "topics": [
+        {
+          "topic_id": "AOS-0438-T001",
+          "label": "Getting Started",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0440",
+      "topics": [
+        {
+          "topic_id": "AOS-0440-T001",
+          "label": "Some Basic Game Hints",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0500",
+      "topics": [
+        {
+          "topic_id": "AOS-0500-T001",
+          "label": "The Town Level",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0459",
+      "topics": [
+        {
+          "topic_id": "AOS-0459-T001",
+          "label": "Skills",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0457",
+      "topics": [
+        {
+          "topic_id": "AOS-0457-T001",
+          "label": "Stats",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0482",
+      "topics": [
+        {
+          "topic_id": "AOS-0482-T001",
+          "label": "Items",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0513",
+      "topics": [
+        {
+          "topic_id": "AOS-0513-T001",
+          "label": "Town Buildings",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0511",
+      "topics": [
+        {
+          "topic_id": "AOS-0511-T001",
+          "label": "Townspeople",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0509",
+      "topics": [
+        {
+          "topic_id": "AOS-0509-T001",
+          "label": "Monsters",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0507",
+      "topics": [
+        {
+          "topic_id": "AOS-0507-T001",
+          "label": "Objects",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0952",
+      "topics": [
+        {
+          "topic_id": "AOS-0952-T001",
+          "label": "Character Class Abilities",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0950",
+      "topics": [
+        {
+          "topic_id": "AOS-0950-T001",
+          "label": "Attributes",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0947",
+      "topics": [
+        {
+          "topic_id": "AOS-0947-T001",
+          "label": "Attribute Filters",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0945",
+      "topics": [
+        {
+          "topic_id": "AOS-0945-T001",
+          "label": "Attacks",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0943",
+      "topics": [
+        {
+          "topic_id": "AOS-0943-T001",
+          "label": "Artifact-Bias Weighted Randoms",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0941",
+      "topics": [
+        {
+          "topic_id": "AOS-0941-T001",
+          "label": "Animations",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0939",
+      "topics": [
+        {
+          "topic_id": "AOS-0939-T001",
+          "label": "Activations",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0937",
+      "topics": [
+        {
+          "topic_id": "AOS-0937-T001",
+          "label": "Dungeons",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0931",
+      "topics": [
+        {
+          "topic_id": "AOS-0931-T001",
+          "label": "Developer Design Notes and Insights",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0929",
+      "topics": [
+        {
+          "topic_id": "AOS-0929-T001",
+          "label": "Random Number Generation",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0929-T002",
+          "label": "The Problem with System.Random",
+          "locator": "heading: The Problem with System.Random",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0929-T003",
+          "label": "Evaluating Alternatives",
+          "locator": "heading: Evaluating Alternatives",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0929-T004",
+          "label": "Decision: Xoshiro256++",
+          "locator": "heading: Decision: Xoshiro256++",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0929-T005",
+          "label": "Implementation Highlights",
+          "locator": "heading: Implementation Highlights",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0929-T006",
+          "label": "Conclusion",
+          "locator": "heading: Conclusion",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0888",
+      "topics": [
+        {
+          "topic_id": "AOS-0888-T001",
+          "label": "Artwork",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0840",
+      "topics": [
+        {
+          "topic_id": "AOS-0840-T001",
+          "label": "How do I contribute to the game?",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0838",
+      "topics": [
+        {
+          "topic_id": "AOS-0838-T001",
+          "label": "How do I compile the game?",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0836",
+      "topics": [
+        {
+          "topic_id": "AOS-0836-T001",
+          "label": "How do I get a copy of the source code?",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0836-T002",
+          "label": "Go to the GitHub page, where you can find the bleeding edge as well as all previous versions.",
+          "locator": "heading: Go to the GitHub page, where you can find the bleeding edge as well as all previous versions.",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0834",
+      "topics": [
+        {
+          "topic_id": "AOS-0834-T001",
+          "label": "How do I suggest an idea/feature?",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0832",
+      "topics": [
+        {
+          "topic_id": "AOS-0832-T001",
+          "label": "What are the current plans for the game?",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0830",
+      "topics": [
+        {
+          "topic_id": "AOS-0830-T001",
+          "label": "Is there a way to disable that thing that pops up when you hit the enter key?",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0828",
+      "topics": [
+        {
+          "topic_id": "AOS-0828-T001",
+          "label": "Dark monsters are hard to see",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0826",
+      "topics": [
+        {
+          "topic_id": "AOS-0826-T001",
+          "label": "How do I report a bug?",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0817",
+      "topics": [
+        {
+          "topic_id": "AOS-0817-T001",
+          "label": "Don’t forget your Ranged Attacks!",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0815",
+      "topics": [
+        {
+          "topic_id": "AOS-0815-T001",
+          "label": "Take a Break",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0813",
+      "topics": [
+        {
+          "topic_id": "AOS-0813-T001",
+          "label": "Item Collecting",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0811",
+      "topics": [
+        {
+          "topic_id": "AOS-0811-T001",
+          "label": "Start from the Beginning",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0809",
+      "topics": [
+        {
+          "topic_id": "AOS-0809-T001",
+          "label": "Information Awareness",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0807",
+      "topics": [
+        {
+          "topic_id": "AOS-0807-T001",
+          "label": "RUN AWAY!",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0788",
+      "topics": [
+        {
+          "topic_id": "AOS-0788-T001",
+          "label": "Regarding Artifacts",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0786",
+      "topics": [
+        {
+          "topic_id": "AOS-0786-T001",
+          "label": "The monster barely matters",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0784",
+      "topics": [
+        {
+          "topic_id": "AOS-0784-T001",
+          "label": "On Depth and Item Value",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0782",
+      "topics": [
+        {
+          "topic_id": "AOS-0782-T001",
+          "label": "Try a Different Strategy",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0780",
+      "topics": [
+        {
+          "topic_id": "AOS-0780-T001",
+          "label": "Black Market Deals",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0778",
+      "topics": [
+        {
+          "topic_id": "AOS-0778-T001",
+          "label": "Level 1 is still there",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0776",
+      "topics": [
+        {
+          "topic_id": "AOS-0776-T001",
+          "label": "Get away NOW!",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0774",
+      "topics": [
+        {
+          "topic_id": "AOS-0774-T001",
+          "label": "You can RUN AWAY",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0772",
+      "topics": [
+        {
+          "topic_id": "AOS-0772-T001",
+          "label": "The dungeon is dark",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0770",
+      "topics": [
+        {
+          "topic_id": "AOS-0770-T001",
+          "label": "Identifying your items",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0768",
+      "topics": [
+        {
+          "topic_id": "AOS-0768-T001",
+          "label": "An item you don’t use is useless",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0766",
+      "topics": [
+        {
+          "topic_id": "AOS-0766-T001",
+          "label": "Stockpile!",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0764",
+      "topics": [
+        {
+          "topic_id": "AOS-0764-T001",
+          "label": "Rangers have a bow",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0762",
+      "topics": [
+        {
+          "topic_id": "AOS-0762-T001",
+          "label": "Use that stuff",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0760",
+      "topics": [
+        {
+          "topic_id": "AOS-0760-T001",
+          "label": "Focus!",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0758",
+      "topics": [
+        {
+          "topic_id": "AOS-0758-T001",
+          "label": "Start simple",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0751",
+      "topics": [
+        {
+          "topic_id": "AOS-0751-T001",
+          "label": "What to avoid",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0749",
+      "topics": [
+        {
+          "topic_id": "AOS-0749-T001",
+          "label": "What to ignore",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0747",
+      "topics": [
+        {
+          "topic_id": "AOS-0747-T001",
+          "label": "What to kill",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0745",
+      "topics": [
+        {
+          "topic_id": "AOS-0745-T001",
+          "label": "The first trip",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0739",
+      "topics": [
+        {
+          "topic_id": "AOS-0739-T001",
+          "label": "Summary",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0737",
+      "topics": [
+        {
+          "topic_id": "AOS-0737-T001",
+          "label": "Missile Damage",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0735",
+      "topics": [
+        {
+          "topic_id": "AOS-0735-T001",
+          "label": "A Fighting Chance",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0726",
+      "topics": [
+        {
+          "topic_id": "AOS-0726-T001",
+          "label": "Surviving to Dungeon Level 31 / 36",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0724",
+      "topics": [
+        {
+          "topic_id": "AOS-0724-T001",
+          "label": "Face-palm Tips",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0722",
+      "topics": [
+        {
+          "topic_id": "AOS-0722-T001",
+          "label": "On Bad Luck",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0720",
+      "topics": [
+        {
+          "topic_id": "AOS-0720-T001",
+          "label": "Plan to be deep",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0718",
+      "topics": [
+        {
+          "topic_id": "AOS-0718-T001",
+          "label": "Fighting Power",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0709",
+      "topics": [
+        {
+          "topic_id": "AOS-0709-T001",
+          "label": "The basics",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0649",
+      "topics": [
+        {
+          "topic_id": "AOS-0649-T001",
+          "label": "Command Counts",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0647",
+      "topics": [
+        {
+          "topic_id": "AOS-0647-T001",
+          "label": "Special Keys",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0645",
+      "topics": [
+        {
+          "topic_id": "AOS-0645-T001",
+          "label": "User Pref File Commands",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0642",
+      "topics": [
+        {
+          "topic_id": "AOS-0642-T001",
+          "label": "Extra Commands",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0640",
+      "topics": [
+        {
+          "topic_id": "AOS-0640-T001",
+          "label": "Help Commands",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0638",
+      "topics": [
+        {
+          "topic_id": "AOS-0638-T001",
+          "label": "Saving and Exiting Commands",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0636",
+      "topics": [
+        {
+          "topic_id": "AOS-0636-T001",
+          "label": "Game Status Commands",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0634",
+      "topics": [
+        {
+          "topic_id": "AOS-0634-T001",
+          "label": "Message Commands",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0632",
+      "topics": [
+        {
+          "topic_id": "AOS-0632-T001",
+          "label": "Looking Commands",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0630",
+      "topics": [
+        {
+          "topic_id": "AOS-0630-T001",
+          "label": "Throwing and Missile Weapons",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0628",
+      "topics": [
+        {
+          "topic_id": "AOS-0628-T001",
+          "label": "Magical Object Commands",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0626",
+      "topics": [
+        {
+          "topic_id": "AOS-0626-T001",
+          "label": "Object Manipulation Commands",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0624",
+      "topics": [
+        {
+          "topic_id": "AOS-0624-T001",
+          "label": "Spell Commands",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0622",
+      "topics": [
+        {
+          "topic_id": "AOS-0622-T001",
+          "label": "Alter Commands",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0620",
+      "topics": [
+        {
+          "topic_id": "AOS-0620-T001",
+          "label": "Resting Commands",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0618",
+      "topics": [
+        {
+          "topic_id": "AOS-0618-T001",
+          "label": "Movement Commands",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0616",
+      "topics": [
+        {
+          "topic_id": "AOS-0616-T001",
+          "label": "Inventory Commands",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0606",
+      "topics": [
+        {
+          "topic_id": "AOS-0606-T001",
+          "label": "Shape Changes",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0604",
+      "topics": [
+        {
+          "topic_id": "AOS-0604-T001",
+          "label": "Selection of Objects",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0602",
+      "topics": [
+        {
+          "topic_id": "AOS-0602-T001",
+          "label": "Command Counts",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0600",
+      "topics": [
+        {
+          "topic_id": "AOS-0600-T001",
+          "label": "Special Keys",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0598",
+      "topics": [
+        {
+          "topic_id": "AOS-0598-T001",
+          "label": "Roguelike Keyset Command Summary",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0596",
+      "topics": [
+        {
+          "topic_id": "AOS-0596-T001",
+          "label": "Original Keyset Command Summary",
+          "locator": "document title",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0579",
+      "topics": [
+        {
+          "topic_id": "AOS-0579-T001",
+          "label": "Ego Boots:",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0577",
+      "topics": [
+        {
+          "topic_id": "AOS-0577-T001",
+          "label": "Ego Gloves:",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0575",
+      "topics": [
+        {
+          "topic_id": "AOS-0575-T001",
+          "label": "Ego Cloaks:",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0573",
+      "topics": [
+        {
+          "topic_id": "AOS-0573-T001",
+          "label": "Ego Helms:",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0571",
+      "topics": [
+        {
+          "topic_id": "AOS-0571-T001",
+          "label": "Ego Armors and Shields:",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0569",
+      "topics": [
+        {
+          "topic_id": "AOS-0569-T001",
+          "label": "Ego Missile Launchers and Ammo:",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0567",
+      "topics": [
+        {
+          "topic_id": "AOS-0567-T001",
+          "label": "Ego Melee Weapons:",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0565",
+      "topics": [
+        {
+          "topic_id": "AOS-0565-T001",
+          "label": "Ego weapons and armor",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0563",
+      "topics": [
+        {
+          "topic_id": "AOS-0563-T001",
+          "label": "A note on speed",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0561",
+      "topics": [
+        {
+          "topic_id": "AOS-0561-T001",
+          "label": "Non-melee attacks and resistances",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0559",
+      "topics": [
+        {
+          "topic_id": "AOS-0559-T001",
+          "label": "Monster status effects",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0557",
+      "topics": [
+        {
+          "topic_id": "AOS-0557-T001",
+          "label": "Your Armor Class",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0554",
+      "topics": [
+        {
+          "topic_id": "AOS-0554-T001",
+          "label": "Your Weapon",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0552",
+      "topics": [
+        {
+          "topic_id": "AOS-0552-T001",
+          "label": "Monster Memories",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0531",
+      "topics": [
+        {
+          "topic_id": "AOS-0531-T001",
+          "label": "Upon Death and Dying",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0529",
+      "topics": [
+        {
+          "topic_id": "AOS-0529-T001",
+          "label": "Winning The Game",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0527",
+      "topics": [
+        {
+          "topic_id": "AOS-0527-T001",
+          "label": "Level and object feelings",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0525",
+      "topics": [
+        {
+          "topic_id": "AOS-0525-T001",
+          "label": "Staircases, Secret Doors, Passages, and Rooms",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0523",
+      "topics": [
+        {
+          "topic_id": "AOS-0523-T001",
+          "label": "Traps",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0521",
+      "topics": [
+        {
+          "topic_id": "AOS-0521-T001",
+          "label": "Mining",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0519",
+      "topics": [
+        {
+          "topic_id": "AOS-0519-T001",
+          "label": "Cursed Objects",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0517",
+      "topics": [
+        {
+          "topic_id": "AOS-0517-T001",
+          "label": "Objects Found In The Dungeon",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0515",
+      "topics": [
+        {
+          "topic_id": "AOS-0515-T001",
+          "label": "Within The Dungeon",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0505",
+      "topics": [
+        {
+          "topic_id": "AOS-0505-T001",
+          "label": "Features that block line of sight",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0503",
+      "topics": [
+        {
+          "topic_id": "AOS-0503-T001",
+          "label": "Features that do not block line of sight",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0492",
+      "topics": [
+        {
+          "topic_id": "AOS-0492-T001",
+          "label": "Symbols On Your Map",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0467",
+      "topics": [
+        {
+          "topic_id": "AOS-0467-T001",
+          "label": "Character Name",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0465",
+      "topics": [
+        {
+          "topic_id": "AOS-0465-T001",
+          "label": "Stat rollers",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0463",
+      "topics": [
+        {
+          "topic_id": "AOS-0463-T001",
+          "label": "Ability Tables",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0461",
+      "topics": [
+        {
+          "topic_id": "AOS-0461-T001",
+          "label": "Stat Bonus Tables",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0455",
+      "topics": [
+        {
+          "topic_id": "AOS-0455-T001",
+          "label": "Classes",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0451",
+      "topics": [
+        {
+          "topic_id": "AOS-0451-T001",
+          "label": "Character Characteristics",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0436",
+      "topics": [
+        {
+          "topic_id": "AOS-0436-T001",
+          "label": "The Aim of the Game",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0434",
+      "topics": [
+        {
+          "topic_id": "AOS-0434-T001",
+          "label": "The Basics",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0363",
+      "topics": [
+        {
+          "topic_id": "AOS-0363-T001",
+          "label": "Prayers",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0361",
+      "topics": [
+        {
+          "topic_id": "AOS-0361-T001",
+          "label": "Spells",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0359",
+      "topics": [
+        {
+          "topic_id": "AOS-0359-T001",
+          "label": "Attacks",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0357",
+      "topics": [
+        {
+          "topic_id": "AOS-0357-T001",
+          "label": "Classes",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0355",
+      "topics": [
+        {
+          "topic_id": "AOS-0355-T001",
+          "label": "Races Bonus Tables",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0353",
+      "topics": [
+        {
+          "topic_id": "AOS-0353-T001",
+          "label": "Debug Command Descriptions",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0353-T002",
+          "label": "Item Creation",
+          "locator": "heading: Item Creation",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0353-T003",
+          "label": "Detection / Information",
+          "locator": "heading: Detection / Information",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0353-T004",
+          "label": "Teleportation",
+          "locator": "heading: Teleportation",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0353-T005",
+          "label": "Character Improvement",
+          "locator": "heading: Character Improvement",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0353-T006",
+          "label": "Monsters",
+          "locator": "heading: Monsters",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0353-T007",
+          "label": "Dungeon",
+          "locator": "heading: Dungeon",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0353-T008",
+          "label": "Miscellaneous",
+          "locator": "heading: Miscellaneous",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0350",
+      "topics": [
+        {
+          "topic_id": "AOS-0350-T001",
+          "label": "Frequently Asked Questions",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0347",
+      "topics": [
+        {
+          "topic_id": "AOS-0347-T001",
+          "label": "A Players’ Guide to Angband",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0339",
+      "topics": [
+        {
+          "topic_id": "AOS-0339-T001",
+          "label": "Command Descriptions",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0337",
+      "topics": [
+        {
+          "topic_id": "AOS-0337-T001",
+          "label": "Playing the Game",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0335",
+      "topics": [
+        {
+          "topic_id": "AOS-0335-T001",
+          "label": "Attacking monsters",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0333",
+      "topics": [
+        {
+          "topic_id": "AOS-0333-T001",
+          "label": "Exploring the Dungeon",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0331",
+      "topics": [
+        {
+          "topic_id": "AOS-0331-T001",
+          "label": "Creating a Character",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0329",
+      "topics": [
+        {
+          "topic_id": "AOS-0329-T001",
+          "label": "A quick demonstration",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0183",
+      "topics": [
+        {
+          "topic_id": "AOS-0183-T001",
+          "label": "Potions",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0181",
+      "topics": [
+        {
+          "topic_id": "AOS-0181-T001",
+          "label": "Monsters",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0106",
+      "topics": [
+        {
+          "topic_id": "AOS-0106-T001",
+          "label": "Great Ones",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0106-T002",
+          "label": "Hagarg Ryonis",
+          "locator": "heading: Hagarg Ryonis",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0106-T003",
+          "label": "Lobon",
+          "locator": "heading: Lobon",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0106-T004",
+          "label": "Nath-Horthath",
+          "locator": "heading: Nath-Horthath",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0106-T005",
+          "label": "Tamash",
+          "locator": "heading: Tamash",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0106-T006",
+          "label": "Zo-Kalar",
+          "locator": "heading: Zo-Kalar",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0077",
+      "topics": [
+        {
+          "topic_id": "AOS-0077-T001",
+          "label": "Wisdom",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0075",
+      "topics": [
+        {
+          "topic_id": "AOS-0075-T001",
+          "label": "Strength",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0073",
+      "topics": [
+        {
+          "topic_id": "AOS-0073-T001",
+          "label": "Intelligence",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0071",
+      "topics": [
+        {
+          "topic_id": "AOS-0071-T001",
+          "label": "Dexterity",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0069",
+      "topics": [
+        {
+          "topic_id": "AOS-0069-T001",
+          "label": "Constitution",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0067",
+      "topics": [
+        {
+          "topic_id": "AOS-0067-T001",
+          "label": "Charisma",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0061",
+      "topics": [
+        {
+          "topic_id": "AOS-0061-T001",
+          "label": "Ability Scores",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0061-T002",
+          "label": "Your character has six ability scores:",
+          "locator": "heading: Your character has six ability scores:",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0061-T003",
+          "label": "Ability Score Generation",
+          "locator": "heading: Ability Score Generation",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0061-T004",
+          "label": "Innate Scores and Actual Scores",
+          "locator": "heading: Innate Scores and Actual Scores",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "AOS-0061-T005",
+          "label": "Ability Score Damage",
+          "locator": "heading: Ability Score Damage",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0057",
+      "topics": [
+        {
+          "topic_id": "AOS-0057-T001",
+          "label": "Character Classes",
+          "locator": "document title",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0935",
+      "topics": [
+        {
+          "topic_id": "AOS-0935-T001",
+          "label": "Game Designer",
+          "locator": "document title",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-1030",
+      "topics": [
+        {
+          "topic_id": "AOS-1030-T001",
+          "label": "Knowledge Base",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": true,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "AOS-0425",
+      "topics": [
+        {
+          "topic_id": "AOS-0425-T001",
+          "label": "Welcome to AngbandOS",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0001",
+      "topics": [
+        {
+          "topic_id": "ANG-0001-T001",
+          "label": "index",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0001-T002",
+          "label": "Welcome to Angband",
+          "locator": "heading: Welcome to Angband",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0001-T003",
+          "label": "Indices and tables",
+          "locator": "heading: Indices and tables",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0002",
+      "topics": [
+        {
+          "topic_id": "ANG-0002-T001",
+          "label": "a-quick-demo",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0002-T002",
+          "label": "A quick demonstration",
+          "locator": "heading: A quick demonstration",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0003",
+      "topics": [
+        {
+          "topic_id": "ANG-0003-T001",
+          "label": "guide",
+          "locator": "document title",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T002",
+          "label": "A Players' Guide to Angband",
+          "locator": "heading: A Players' Guide to Angband",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T003",
+          "label": "The basics",
+          "locator": "heading: The basics",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T004",
+          "label": "A Fighting Chance",
+          "locator": "heading: A Fighting Chance",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T005",
+          "label": "Missile Damage",
+          "locator": "heading: Missile Damage",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T006",
+          "label": "Summary",
+          "locator": "heading: Summary",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T007",
+          "label": "Fighting Power",
+          "locator": "heading: Fighting Power",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T008",
+          "label": "Plan to be deep",
+          "locator": "heading: Plan to be deep",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T009",
+          "label": "The first trip",
+          "locator": "heading: The first trip",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T010",
+          "label": "What to kill",
+          "locator": "heading: What to kill",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T011",
+          "label": "What to ignore",
+          "locator": "heading: What to ignore",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T012",
+          "label": "What to avoid",
+          "locator": "heading: What to avoid",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T013",
+          "label": "On Bad Luck",
+          "locator": "heading: On Bad Luck",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T014",
+          "label": "Face-palm Tips",
+          "locator": "heading: Face-palm Tips",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T015",
+          "label": "Start simple",
+          "locator": "heading: Start simple",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T016",
+          "label": "Focus!",
+          "locator": "heading: Focus!",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T017",
+          "label": "Use that stuff",
+          "locator": "heading: Use that stuff",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T018",
+          "label": "Rangers have a bow",
+          "locator": "heading: Rangers have a bow",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T019",
+          "label": "Stockpile!",
+          "locator": "heading: Stockpile!",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T020",
+          "label": "An item you don't use is useless",
+          "locator": "heading: An item you don't use is useless",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T021",
+          "label": "Identifying your items",
+          "locator": "heading: Identifying your items",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T022",
+          "label": "The dungeon is dark",
+          "locator": "heading: The dungeon is dark",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T023",
+          "label": "You can RUN AWAY",
+          "locator": "heading: You can RUN AWAY",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T024",
+          "label": "Get away NOW!",
+          "locator": "heading: Get away NOW!",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T025",
+          "label": "Level 1 is still there",
+          "locator": "heading: Level 1 is still there",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T026",
+          "label": "Black Market Deals",
+          "locator": "heading: Black Market Deals",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T027",
+          "label": "Try a Different Strategy",
+          "locator": "heading: Try a Different Strategy",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T028",
+          "label": "On Depth and Item Value",
+          "locator": "heading: On Depth and Item Value",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T029",
+          "label": "The monster barely matters",
+          "locator": "heading: The monster barely matters",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T030",
+          "label": "Regarding Artifacts",
+          "locator": "heading: Regarding Artifacts",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T031",
+          "label": "Surviving to clvl 31 / dlvl 36",
+          "locator": "heading: Surviving to clvl 31 / dlvl 36",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T032",
+          "label": "RUN AWAY!",
+          "locator": "heading: RUN AWAY!",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T033",
+          "label": "Information Awareness",
+          "locator": "heading: Information Awareness",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T034",
+          "label": "Start from the Beginning",
+          "locator": "heading: Start from the Beginning",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T035",
+          "label": "Item Collecting",
+          "locator": "heading: Item Collecting",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T036",
+          "label": "Take a Break",
+          "locator": "heading: Take a Break",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0003-T037",
+          "label": "Don't forget your Ranged Attacks!",
+          "locator": "heading: Don't forget your Ranged Attacks!",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0004",
+      "topics": [
+        {
+          "topic_id": "ANG-0004-T001",
+          "label": "faq",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T002",
+          "label": "Frequently Asked Questions",
+          "locator": "heading: Frequently Asked Questions",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T003",
+          "label": "Issues and problems",
+          "locator": "heading: Issues and problems",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T004",
+          "label": "How do I report a bug?",
+          "locator": "heading: How do I report a bug?",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T005",
+          "label": "Dark monsters are hard to see",
+          "locator": "heading: Dark monsters are hard to see",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T006",
+          "label": "Is there a way to disable that thing that pops up when you hit the enter key?",
+          "locator": "heading: Is there a way to disable that thing that pops up when you hit the enter key?",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T007",
+          "label": "Development",
+          "locator": "heading: Development",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T008",
+          "label": "What are the current plans for the game?",
+          "locator": "heading: What are the current plans for the game?",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T009",
+          "label": "How do I suggest an idea/feature?",
+          "locator": "heading: How do I suggest an idea/feature?",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T010",
+          "label": "How do I get a copy of the source code?",
+          "locator": "heading: How do I get a copy of the source code?",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T011",
+          "label": "How do I compile the game?",
+          "locator": "heading: How do I compile the game?",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0004-T012",
+          "label": "How do I contribute to the game?",
+          "locator": "heading: How do I contribute to the game?",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0005",
+      "topics": [
+        {
+          "topic_id": "ANG-0005-T001",
+          "label": "birth",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T002",
+          "label": "Creating a Character",
+          "locator": "heading: Creating a Character",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T003",
+          "label": "Character Characteristics",
+          "locator": "heading: Character Characteristics",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T004",
+          "label": "Races",
+          "locator": "heading: Races",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T005",
+          "label": "Classes",
+          "locator": "heading: Classes",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T006",
+          "label": "Stats",
+          "locator": "heading: Stats",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T007",
+          "label": "Skills",
+          "locator": "heading: Skills",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T008",
+          "label": "Stat Bonus Tables",
+          "locator": "heading: Stat Bonus Tables",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T009",
+          "label": "Ability Tables",
+          "locator": "heading: Ability Tables",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T010",
+          "label": "Stat rollers",
+          "locator": "heading: Stat rollers",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0005-T011",
+          "label": "Character Name",
+          "locator": "heading: Character Name",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0006",
+      "topics": [
+        {
+          "topic_id": "ANG-0006-T001",
+          "label": "dungeon",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T002",
+          "label": "Exploring the Dungeon",
+          "locator": "heading: Exploring the Dungeon",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T003",
+          "label": "Symbols On Your Map",
+          "locator": "heading: Symbols On Your Map",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T004",
+          "label": "Features that do not block line of sight",
+          "locator": "heading: Features that do not block line of sight",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T005",
+          "label": "Features that block line of sight",
+          "locator": "heading: Features that block line of sight",
+          "classification": "deferred-developer-designer",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T006",
+          "label": "Objects",
+          "locator": "heading: Objects",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T007",
+          "label": "Monsters",
+          "locator": "heading: Monsters",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T008",
+          "label": "The Town Level",
+          "locator": "heading: The Town Level",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T009",
+          "label": "Townspeople",
+          "locator": "heading: Townspeople",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T010",
+          "label": "Town Buildings",
+          "locator": "heading: Town Buildings",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T011",
+          "label": "Within The Dungeon",
+          "locator": "heading: Within The Dungeon",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T012",
+          "label": "Objects Found In The Dungeon",
+          "locator": "heading: Objects Found In The Dungeon",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T013",
+          "label": "Cursed Objects",
+          "locator": "heading: Cursed Objects",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T014",
+          "label": "Mining",
+          "locator": "heading: Mining",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T015",
+          "label": "Traps",
+          "locator": "heading: Traps",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T016",
+          "label": "Staircases, Secret Doors, Passages, and Rooms",
+          "locator": "heading: Staircases, Secret Doors, Passages, and Rooms",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T017",
+          "label": "Level and object feelings",
+          "locator": "heading: Level and object feelings",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T018",
+          "label": "Winning The Game",
+          "locator": "heading: Winning The Game",
+          "classification": "getting-started-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0006-T019",
+          "label": "Upon Death and Dying",
+          "locator": "heading: Upon Death and Dying",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0007",
+      "topics": [
+        {
+          "topic_id": "ANG-0007-T001",
+          "label": "attack",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T002",
+          "label": "Attacking monsters",
+          "locator": "heading: Attacking monsters",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T003",
+          "label": "Attacking and Being Attacked",
+          "locator": "heading: Attacking and Being Attacked",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T004",
+          "label": "Monster Memories",
+          "locator": "heading: Monster Memories",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T005",
+          "label": "Your Weapon",
+          "locator": "heading: Your Weapon",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T006",
+          "label": "Your Armor Class",
+          "locator": "heading: Your Armor Class",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T007",
+          "label": "Monster status effects",
+          "locator": "heading: Monster status effects",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T008",
+          "label": "Non-melee attacks and resistances",
+          "locator": "heading: Non-melee attacks and resistances",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T009",
+          "label": "A note on speed",
+          "locator": "heading: A note on speed",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T010",
+          "label": "Ego weapons and armor",
+          "locator": "heading: Ego weapons and armor",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T011",
+          "label": "Ego Melee Weapons:",
+          "locator": "heading: Ego Melee Weapons:",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T012",
+          "label": "Ego Missile Launchers and Ammo:",
+          "locator": "heading: Ego Missile Launchers and Ammo:",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T013",
+          "label": "Ego Armors and Shields:",
+          "locator": "heading: Ego Armors and Shields:",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T014",
+          "label": "Ego Helms:",
+          "locator": "heading: Ego Helms:",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T015",
+          "label": "Ego Cloaks:",
+          "locator": "heading: Ego Cloaks:",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T016",
+          "label": "Ego Gloves:",
+          "locator": "heading: Ego Gloves:",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0007-T017",
+          "label": "Ego Boots:",
+          "locator": "heading: Ego Boots:",
+          "classification": "catalog-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0008",
+      "topics": [
+        {
+          "topic_id": "ANG-0008-T001",
+          "label": "playing",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T002",
+          "label": "Playing the Game",
+          "locator": "heading: Playing the Game",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T003",
+          "label": "Original Keyset Command Summary",
+          "locator": "heading: Original Keyset Command Summary",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T004",
+          "label": "Roguelike Keyset Command Summary",
+          "locator": "heading: Roguelike Keyset Command Summary",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T005",
+          "label": "Disturb",
+          "locator": "heading: Disturb",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T006",
+          "label": "Special Keys",
+          "locator": "heading: Special Keys",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T007",
+          "label": "Command Counts",
+          "locator": "heading: Command Counts",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T008",
+          "label": "Selection of Objects",
+          "locator": "heading: Selection of Objects",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T009",
+          "label": "Targeting",
+          "locator": "heading: Targeting",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T010",
+          "label": "Pathfinding",
+          "locator": "heading: Pathfinding",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0008-T011",
+          "label": "Shape Changes",
+          "locator": "heading: Shape Changes",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0009",
+      "topics": [
+        {
+          "topic_id": "ANG-0009-T001",
+          "label": "command",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T002",
+          "label": "Command Descriptions",
+          "locator": "heading: Command Descriptions",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T003",
+          "label": "Inventory Commands",
+          "locator": "heading: Inventory Commands",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T004",
+          "label": "Movement Commands",
+          "locator": "heading: Movement Commands",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T005",
+          "label": "Resting Commands",
+          "locator": "heading: Resting Commands",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T006",
+          "label": "Alter Commands",
+          "locator": "heading: Alter Commands",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T007",
+          "label": "Spell Commands",
+          "locator": "heading: Spell Commands",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T008",
+          "label": "Object Manipulation Commands",
+          "locator": "heading: Object Manipulation Commands",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T009",
+          "label": "Magical Object Commands",
+          "locator": "heading: Magical Object Commands",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T010",
+          "label": "Throwing and Missile Weapons",
+          "locator": "heading: Throwing and Missile Weapons",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T011",
+          "label": "Looking Commands",
+          "locator": "heading: Looking Commands",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T012",
+          "label": "Message Commands",
+          "locator": "heading: Message Commands",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T013",
+          "label": "Game Status Commands",
+          "locator": "heading: Game Status Commands",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T014",
+          "label": "Saving and Exiting Commands",
+          "locator": "heading: Saving and Exiting Commands",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T015",
+          "label": "User Pref File Commands",
+          "locator": "heading: User Pref File Commands",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T016",
+          "label": "Help Commands",
+          "locator": "heading: Help Commands",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T017",
+          "label": "Extra Commands",
+          "locator": "heading: Extra Commands",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T018",
+          "label": "Special Keys",
+          "locator": "heading: Special Keys",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0009-T019",
+          "label": "Command Counts",
+          "locator": "heading: Command Counts",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0010",
+      "topics": [
+        {
+          "topic_id": "ANG-0010-T001",
+          "label": "option",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0010-T002",
+          "label": "Option Descriptions",
+          "locator": "heading: Option Descriptions",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0010-T003",
+          "label": "User Interface Options",
+          "locator": "heading: User Interface Options",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0010-T004",
+          "label": "Birth options",
+          "locator": "heading: Birth options",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0010-T005",
+          "label": "Cheating options",
+          "locator": "heading: Cheating options",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0010-T006",
+          "label": "Window flags",
+          "locator": "heading: Window flags",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0010-T007",
+          "label": "Left Over Information",
+          "locator": "heading: Left Over Information",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0011",
+      "topics": [
+        {
+          "topic_id": "ANG-0011-T001",
+          "label": "customize",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T002",
+          "label": "Customising the game",
+          "locator": "heading: Customising the game",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T003",
+          "label": "User Pref Files",
+          "locator": "heading: User Pref Files",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T004",
+          "label": "Where to find them",
+          "locator": "heading: Where to find them",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T005",
+          "label": "How do they get loaded?",
+          "locator": "heading: How do they get loaded?",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T006",
+          "label": "Ignoring items",
+          "locator": "heading: Ignoring items",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T007",
+          "label": "Inscribing items",
+          "locator": "heading: Inscribing items",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T008",
+          "label": "Showing extra info in subwindows",
+          "locator": "heading: Showing extra info in subwindows",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T009",
+          "label": "Keymaps",
+          "locator": "heading: Keymaps",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T010",
+          "label": "Colours",
+          "locator": "heading: Colours",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T011",
+          "label": "Visuals",
+          "locator": "heading: Visuals",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T012",
+          "label": "Interface details",
+          "locator": "heading: Interface details",
+          "classification": "deferred-user-interface",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T013",
+          "label": "Windows",
+          "locator": "heading: Windows",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T014",
+          "label": "X11",
+          "locator": "heading: X11",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T015",
+          "label": "SDL",
+          "locator": "heading: SDL",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T016",
+          "label": "SDL2",
+          "locator": "heading: SDL2",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0011-T017",
+          "label": "Mac",
+          "locator": "heading: Mac",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0012",
+      "topics": [
+        {
+          "topic_id": "ANG-0012-T001",
+          "label": "version",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T002",
+          "label": "Version Information",
+          "locator": "heading: Version Information",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T003",
+          "label": "Brief Version History",
+          "locator": "heading: Brief Version History",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T004",
+          "label": "Some of the changes between Angband 2.6.1 and 3.0.6",
+          "locator": "heading: Some of the changes between Angband 2.6.1 and 3.0.6",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T005",
+          "label": "A Posting from the Original Author",
+          "locator": "heading: A Posting from the Original Author",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T006",
+          "label": "Previous Versions (outdated)",
+          "locator": "heading: Previous Versions (outdated)",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T007",
+          "label": "VMS Moria Version 4.8",
+          "locator": "heading: VMS Moria Version 4.8",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T008",
+          "label": "Umoria Version 5.2 (formerly UNIX Moria)",
+          "locator": "heading: Umoria Version 5.2 (formerly UNIX Moria)",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T009",
+          "label": "Early Angband credits",
+          "locator": "heading: Early Angband credits",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0012-T010",
+          "label": "Contributors (incomplete)",
+          "locator": "heading: Contributors (incomplete)",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0013",
+      "topics": [
+        {
+          "topic_id": "ANG-0013-T001",
+          "label": "copying",
+          "locator": "document title",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0013-T002",
+          "label": "Copying and licence information",
+          "locator": "heading: Copying and licence information",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    },
+    {
+      "source_id": "ANG-0014",
+      "topics": [
+        {
+          "topic_id": "ANG-0014-T001",
+          "label": "thanks",
+          "locator": "document title",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0014-T002",
+          "label": "Credits",
+          "locator": "heading: Credits",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0014-T003",
+          "label": "Version 4.2.x",
+          "locator": "heading: Version 4.2.x",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0014-T004",
+          "label": "Previous maintainers",
+          "locator": "heading: Previous maintainers",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0014-T005",
+          "label": "Contributors",
+          "locator": "heading: Contributors",
+          "classification": "administrative-history",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0014-T006",
+          "label": "Version 4.0.x",
+          "locator": "heading: Version 4.0.x",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        },
+        {
+          "topic_id": "ANG-0014-T007",
+          "label": "Version 4.1.x",
+          "locator": "heading: Version 4.1.x",
+          "classification": "game-reference-candidate",
+          "review": "provisional; requires passage-level review"
+        }
+      ],
+      "empty_rendered_text": false,
+      "status": "initial structural extraction"
+    }
+  ]
+}
