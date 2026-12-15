@@ -1,0 +1,1699 @@
+{
+  "schema_version": 1,
+  "phase": "1I",
+  "snapshot_refs": {
+    "native_angband_4_2_6": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+    "first_angbandos_mechanics": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+    "editorial_inputs": "e0583aa074b60005070ac2ca75473dd90c223b0a"
+  },
+  "method": "Static inspection; not runtime verification. Each article status describes specific checked claims and remaining work. Approved TOC titles and stable IDs remain unchanged in this ledger. Previously mapped evidence is candidate research until checked at the correct project and revision.",
+  "reports": [
+    "implementation-verification-01.md",
+    "implementation-verification-02.md"
+  ],
+  "articles": [
+    {
+      "article_id": "gs/quick-start",
+      "section": "Getting Started with Angband",
+      "title": "Quick Start",
+      "checks": [
+        {
+          "check_id": "I-010",
+          "claim": "Character creation starts with race, class and stat method, then name and confirmation.",
+          "result": "The native birth UI offers race, class and a choice of point allocation or rolling. Use option labels, not the demo’s hard-coded key sequence. Human and Warrior exist in the release data.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/ui-birth.c",
+              "lines": [
+                1656,
+                1732
+              ],
+              "symbol": "birth stages"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/p_race.txt",
+              "lines": [
+                67,
+                85
+              ],
+              "symbol": "Human"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                136,
+                160
+              ],
+              "symbol": "Warrior"
+            }
+          ]
+        },
+        {
+          "check_id": "I-011",
+          "claim": "What to show in a first session on the default text interface.",
+          "result": "The manual identifies the player as @ in text mode, i for the pack, e for worn gear and l for looking in the original keyset. Inventory and equipment use UI-only handlers; the world does not take a turn just because those lists were opened. Tiles and the roguelike keyset need separate labels.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/a-quick-demo.rst",
+              "lines": [
+                12,
+                43
+              ],
+              "symbol": "default text symbols and client assumptions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/a-quick-demo.rst",
+              "lines": [
+                65,
+                107
+              ],
+              "symbol": "inspection and movement"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/ui-game.c",
+              "lines": [
+                155,
+                169
+              ],
+              "symbol": "equipment and pack UI handlers"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/game-world.c",
+              "lines": [
+                945,
+                995
+              ],
+              "symbol": "process_player"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Walk through first launch with the supported front ends; capture a pinned screenshot and verify prompts."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "gs/preparing-for-your-adventure",
+      "section": "Getting Started with Angband",
+      "title": "Preparing for Your Adventure",
+      "checks": [
+        {
+          "check_id": "I-012",
+          "claim": "Where starter gear and money come from.",
+          "result": "The game gives a starting gold amount, outfits the chosen class from its starting item records and deducts item value. Disabling the kit skips eligible non-food and non-light items and reduces retained stack counts to one. The game then tries to equip starting items.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-birth.c",
+              "lines": [
+                388,
+                394
+              ],
+              "symbol": "starting money"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-birth.c",
+              "lines": [
+                605,
+                666
+              ],
+              "symbol": "player_outfit"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                136,
+                160
+              ],
+              "symbol": "Warrior starter item records"
+            }
+          ]
+        },
+        {
+          "check_id": "I-013",
+          "claim": "Prepare food, light and a way back before the first descent.",
+          "result": "The basic walkthrough shows the general store and fuel purchase. The native manual distinguishes consumable torches and refillable lamps. Selling is a birth option; buying is still available when selling is disabled. Recall is delayed, so it is not an immediate escape.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/a-quick-demo.rst",
+              "lines": [
+                149,
+                184
+              ],
+              "symbol": "first shopping and descent"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/dungeon.rst",
+              "lines": [
+                280,
+                298
+              ],
+              "symbol": "fuel and light"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/option.rst",
+              "lines": [
+                217,
+                227
+              ],
+              "symbol": "selling and starting kit"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/effect-handler-general.c",
+              "lines": [
+                1125,
+                1153
+              ],
+              "symbol": "recall countdown"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Verify representative front-end store prompts, novice kit checklist and expected fallback if shopping stock differs."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "gs/exploration-and-progression",
+      "section": "Getting Started with Angband",
+      "title": "Exploration and Progression",
+      "checks": [
+        {
+          "check_id": "I-014",
+          "claim": "Stairs and whether a floor will be the same when revisited.",
+          "result": "Normally stand on the matching staircase before issuing ascend or descend. Optional autoexplore can navigate to known stairs. The nonpersistent transition path saves the town separately and discards the old dungeon floor; experimental persistent levels follow a different path.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-cave.c",
+              "lines": [
+                56,
+                142
+              ],
+              "symbol": "do_cmd_go_up and do_cmd_go_down"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/generate.c",
+              "lines": [
+                1341,
+                1400
+              ],
+              "symbol": "prepare_next_level"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/option.rst",
+              "lines": [
+                242,
+                247
+              ],
+              "symbol": "persistent levels option"
+            }
+          ]
+        },
+        {
+          "check_id": "I-015",
+          "claim": "Recall direction, delay and retained progress.",
+          "result": "Recall has a countdown. From a dungeon floor it can return the player to town; from town it normally returns to stored recall depth, subject to mode options. Don’t teach this as a guaranteed instant escape or as returning to the same floor layout.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/effect-handler-general.c",
+              "lines": [
+                1103,
+                1153
+              ],
+              "symbol": "recall setup and cancellation"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/game-world.c",
+              "lines": [
+                784,
+                812
+              ],
+              "symbol": "world processing and destination"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Verify experience awards and character-level progression separately from dungeon depth; add a worked first-floor route using the original keyset."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "gs/survival-and-strategy",
+      "section": "Getting Started with Angband",
+      "title": "Survival and Strategy",
+      "checks": [
+        {
+          "check_id": "I-016",
+          "claim": "Manage recovery and avoid assuming safety while resting.",
+          "result": "The Rest command can use a count or stop when resources recover. Code distinguishes full resources, fuller recovery including specified ailments, and partial-resource modes. Disturbances can interrupt repeated actions; don’t equate low or restored HP with safety.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/command.rst",
+              "lines": [
+                186,
+                194
+              ],
+              "symbol": "Rest command"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-util.c",
+              "lines": [
+                1495,
+                1518
+              ],
+              "symbol": "player_resting_complete_special"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/playing.rst",
+              "lines": [
+                257,
+                283
+              ],
+              "symbol": "Disturb"
+            }
+          ]
+        },
+        {
+          "check_id": "I-017",
+          "claim": "Teach retreat and basic supplies without presenting old tactics as mandatory.",
+          "result": "Use the guide’s broad risk-management advice and supported light, stairs and Recall mechanics. The guide says it was written for 3.5.0; its tactical numbers, suggested depths and gear assumptions are not verified for 4.2.6.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/guide.rst",
+              "lines": [
+                5,
+                46
+              ],
+              "symbol": "guide caveat and general advice"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "docs/dungeon.rst",
+              "lines": [
+                261,
+                293
+              ],
+              "symbol": "descent, illumination and fuel"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/effect-handler-general.c",
+              "lines": [
+                1126,
+                1152
+              ],
+              "symbol": "delayed Recall"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Cross-check early danger examples, hunger thresholds and escape consumable advice against 4.2.6, without adding a generic formula tutorial."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "gs/winning-the-game",
+      "section": "Getting Started with Angband",
+      "title": "Winning the Game",
+      "checks": [
+        {
+          "check_id": "I-001",
+          "claim": "Native victory and optional retirement.",
+          "result": "Pinned fixed quests for Sauron at 99 and Morgoth at 100; finishing all fixed quests sets the winner flag. Retirement is a separate choice.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/quest.txt",
+              "lines": [
+                10,
+                18
+              ],
+              "symbol": "fixed quests"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-quest.c",
+              "lines": [
+                219,
+                257
+              ],
+              "symbol": "quest_check"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/ui-command.c",
+              "lines": [
+                160,
+                176
+              ],
+              "symbol": "retirement"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Before drafting, check any named display or scoring details separately if included."
+      ],
+      "status": "verified-core-claim"
+    },
+    {
+      "article_id": "ui/colors",
+      "section": "User Interface",
+      "title": "Colors",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "ui/commands",
+      "section": "User Interface",
+      "title": "Commands",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "ui/customization",
+      "section": "User Interface",
+      "title": "Customization",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "ui/keymaps",
+      "section": "User Interface",
+      "title": "Keymaps",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "ui/macros",
+      "section": "User Interface",
+      "title": "Macros",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "ui/subwindows",
+      "section": "User Interface",
+      "title": "Subwindows",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "ui/targeting",
+      "section": "User Interface",
+      "title": "Targeting",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "ui/user-preferences",
+      "section": "User Interface",
+      "title": "User Preferences",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "ui/visuals",
+      "section": "User Interface",
+      "title": "Visuals",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/abilities",
+      "section": "Game Reference",
+      "title": "Abilities",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/ability-scores",
+      "section": "Game Reference",
+      "title": "Ability Scores",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/armor",
+      "section": "Game Reference",
+      "title": "Armor",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/attributes",
+      "section": "Game Reference",
+      "title": "Attributes",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/casting",
+      "section": "Game Reference",
+      "title": "Casting",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/character-advancement",
+      "section": "Game Reference",
+      "title": "Character Advancement",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/character-classes",
+      "section": "Game Reference",
+      "title": "Character Classes",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/character-creation",
+      "section": "Game Reference",
+      "title": "Character Creation",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/character-status-and-information",
+      "section": "Game Reference",
+      "title": "Character Status and Information",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/combat",
+      "section": "Game Reference",
+      "title": "Combat",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/cursed-items",
+      "section": "Game Reference",
+      "title": "Cursed Items",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/damage",
+      "section": "Game Reference",
+      "title": "Damage",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/death",
+      "section": "Game Reference",
+      "title": "Death",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/digging-and-mining",
+      "section": "Game Reference",
+      "title": "Digging and Mining",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/disarming",
+      "section": "Game Reference",
+      "title": "Disarming",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/distance-attacks",
+      "section": "Game Reference",
+      "title": "Distance Attacks",
+      "checks": [
+        {
+          "check_id": "I-002",
+          "claim": "Throwing is not firing.",
+          "result": "AngbandOS throws a selected item without a launcher filter and uses a full turn; firing has launcher and ammo inputs and separate turn cost. The current shared base hit helper is not the target design.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9227,
+                9266
+              ],
+              "symbol": "DoCmdThrow"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3337,
+                3350
+              ],
+              "symbol": "GetRangedToHit"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Verify other distance-attack modes and treat each formula separately."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "gr/doors",
+      "section": "Game Reference",
+      "title": "Doors",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/dungeon-feelings",
+      "section": "Game Reference",
+      "title": "Dungeon Feelings",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/dungeon-generation-and-layout",
+      "section": "Game Reference",
+      "title": "Dungeon Generation and Layout",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/economy",
+      "section": "Game Reference",
+      "title": "Economy",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/equipment",
+      "section": "Game Reference",
+      "title": "Equipment",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/experience",
+      "section": "Game Reference",
+      "title": "Experience",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/fighting",
+      "section": "Game Reference",
+      "title": "Fighting",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/gods",
+      "section": "Game Reference",
+      "title": "Gods",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/help",
+      "section": "Game Reference",
+      "title": "Help",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/hunger-and-food",
+      "section": "Game Reference",
+      "title": "Hunger and Food",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/input",
+      "section": "Game Reference",
+      "title": "Input",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/inscriptions",
+      "section": "Game Reference",
+      "title": "Inscriptions",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/inventory",
+      "section": "Game Reference",
+      "title": "Inventory",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/item-enhancements",
+      "section": "Game Reference",
+      "title": "Item Enhancements",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/item-generation",
+      "section": "Game Reference",
+      "title": "Item Generation",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/item-identification",
+      "section": "Game Reference",
+      "title": "Item Identification",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/item-knowledge",
+      "section": "Game Reference",
+      "title": "Item Knowledge",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/item-rarity",
+      "section": "Game Reference",
+      "title": "Item Rarity",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/items",
+      "section": "Game Reference",
+      "title": "Items",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/light-and-darkness",
+      "section": "Game Reference",
+      "title": "Light and Darkness",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/line-of-sight",
+      "section": "Game Reference",
+      "title": "Line of Sight",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/magical-devices",
+      "section": "Game Reference",
+      "title": "Magical Devices",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/map-knowledge",
+      "section": "Game Reference",
+      "title": "Map Knowledge",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/melee",
+      "section": "Game Reference",
+      "title": "Melee",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/messages-and-notifications",
+      "section": "Game Reference",
+      "title": "Messages and Notifications",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/monster-behavior",
+      "section": "Game Reference",
+      "title": "Monster Behavior",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/monster-drops",
+      "section": "Game Reference",
+      "title": "Monster Drops",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/monster-knowledge",
+      "section": "Game Reference",
+      "title": "Monster Knowledge",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/movement",
+      "section": "Game Reference",
+      "title": "Movement",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/mutations-and-racial-powers",
+      "section": "Game Reference",
+      "title": "Mutations and Racial Powers",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/perception",
+      "section": "Game Reference",
+      "title": "Perception",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/quests",
+      "section": "Game Reference",
+      "title": "Quests",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/races",
+      "section": "Game Reference",
+      "title": "Races",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/resistance",
+      "section": "Game Reference",
+      "title": "Resistance",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/resting-and-recovery",
+      "section": "Game Reference",
+      "title": "Resting and Recovery",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/running",
+      "section": "Game Reference",
+      "title": "Running",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/save-and-restore",
+      "section": "Game Reference",
+      "title": "Save and Restore",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/saving-throws",
+      "section": "Game Reference",
+      "title": "Saving Throws",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/scent",
+      "section": "Game Reference",
+      "title": "Scent",
+      "checks": [
+        {
+          "check_id": "I-004",
+          "claim": "Player scent can affect monster awareness.",
+          "result": "AngbandOS propagates scent across eligible tiles and tests it in monster processing. A pursuit helper assigns to a parameter passed by value; this call cannot replace the caller’s target. This is not a reproduced runtime defect.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/FlaggedActions/UpdateScentFlaggedAction.cs",
+              "lines": [
+                32,
+                99
+              ],
+              "symbol": "scent map"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9963,
+                9987
+              ],
+              "symbol": "monster awareness"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Models/Monster.cs",
+              "lines": [
+                2537,
+                2595
+              ],
+              "symbol": "TrackPlayerByScent"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Trace other consumers and reproduce the pursuit case; verify whether players ever see scent directly."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "gr/searching",
+      "section": "Game Reference",
+      "title": "Searching",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/shooting",
+      "section": "Game Reference",
+      "title": "Shooting",
+      "checks": [
+        {
+          "check_id": "I-003",
+          "claim": "Launcher and matching ammo needed.",
+          "result": "Firing validates a launcher and filters ammo using that launcher’s allowed item factories.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+              "lines": [
+                18,
+                68
+              ],
+              "symbol": "ExecuteScript"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "729b0429381acff6dfbaa34eff3832a423e2e1b1",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                324,
+                327
+              ],
+              "symbol": "IsAmmunitionFor"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Verify client-facing command binding and relevant shooting-only details separately."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "gr/speed",
+      "section": "Game Reference",
+      "title": "Speed",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/stealth",
+      "section": "Game Reference",
+      "title": "Stealth",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/stores",
+      "section": "Game Reference",
+      "title": "Stores",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/targeting",
+      "section": "Game Reference",
+      "title": "Targeting",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/terrain",
+      "section": "Game Reference",
+      "title": "Terrain",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/timed-effects",
+      "section": "Game Reference",
+      "title": "Timed Effects",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/towns",
+      "section": "Game Reference",
+      "title": "Towns",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/traps",
+      "section": "Game Reference",
+      "title": "Traps",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/turn-scheduling-and-energy",
+      "section": "Game Reference",
+      "title": "Turn Scheduling and Energy",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/visibility",
+      "section": "Game Reference",
+      "title": "Visibility",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "gr/wilderness",
+      "section": "Game Reference",
+      "title": "Wilderness",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/ability-scores",
+      "section": "Angband Catalog",
+      "title": "Ability Scores",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/ammunition",
+      "section": "Angband Catalog",
+      "title": "Ammunition",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/amulets",
+      "section": "Angband Catalog",
+      "title": "Amulets",
+      "checks": [
+        {
+          "check_id": "I-020",
+          "claim": "Native base kinds and fixed artifact definitions.",
+          "result": "17 normal base kinds and five active fixed artifact entries typed amulet are present. No eligible amulet entry was found under the type/item directives in the native ego data. A commented artifact is not an active entry; random artifact generation is a separate mode.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                2340,
+                2526
+              ],
+              "symbol": "amulet kinds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                2265,
+                2344
+              ],
+              "symbol": "amulet artifacts"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/ego_item.txt",
+              "lines": null,
+              "symbol": "type/item directives"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                2593,
+                2601
+              ],
+              "symbol": "ego parser directives"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Cross-check final display names, actual availability, activation behavior, generation modes and random-value expressions before publishing."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "cat/armor",
+      "section": "Angband Catalog",
+      "title": "Armor",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/books",
+      "section": "Angband Catalog",
+      "title": "Books",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/bows-and-launchers",
+      "section": "Angband Catalog",
+      "title": "Bows and Launchers",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/character-classes",
+      "section": "Angband Catalog",
+      "title": "Character Classes",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/chests",
+      "section": "Angband Catalog",
+      "title": "Chests",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/digging-tools",
+      "section": "Angband Catalog",
+      "title": "Digging Tools",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/fixed-artifacts",
+      "section": "Angband Catalog",
+      "title": "Fixed Artifacts",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/flasks-and-fuel",
+      "section": "Angband Catalog",
+      "title": "Flasks and Fuel",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/food-and-mushrooms",
+      "section": "Angband Catalog",
+      "title": "Food and Mushrooms",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/gods",
+      "section": "Angband Catalog",
+      "title": "Gods",
+      "checks": [
+        {
+          "check_id": "I-021",
+          "claim": "A divine magic realm is not a native deity roster.",
+          "result": "No deity registry appears in the data initializer or the gamedata tree; the native divine realm specifies Wisdom and prayers. Studying without the choose-spells flag randomly selects an eligible spell from a book, not from a configured god. This is evidence against a gameplay roster, not a claim that no deity is ever mentioned in flavor text.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                4345,
+                4390
+              ],
+              "symbol": "game data parsers"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/realm.txt",
+              "lines": [
+                9,
+                32
+              ],
+              "symbol": "magic realms"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1197,
+                1255
+              ],
+              "symbol": "study selection"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Check character creation and other potential deity mechanics before concluding the approved Catalog article has no applicable roster. Do not populate it from another game."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "cat/gold-and-treasure",
+      "section": "Angband Catalog",
+      "title": "Gold and Treasure",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/items",
+      "section": "Angband Catalog",
+      "title": "Items",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/light-sources",
+      "section": "Angband Catalog",
+      "title": "Light Sources",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/miscellaneous-objects",
+      "section": "Angband Catalog",
+      "title": "Miscellaneous Objects",
+      "checks": [
+        {
+          "check_id": "I-022",
+          "claim": "The native object type list has no general miscellaneous item type.",
+          "result": "The none type has four active records for the pile, unknown item, unknown treasure and curse object. The native initializer explicitly caches them as internal kinds. A generic label in an old glyph legend is not a collector category.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/list-tvals.h",
+              "lines": [
+                1,
+                40
+              ],
+              "symbol": "base type enumeration"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                171,
+                194
+              ],
+              "symbol": "none kinds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                3083,
+                3093
+              ],
+              "symbol": "lookup of internal kinds"
+            }
+          ]
+        }
+      ],
+      "remaining": [
+        "Check runtime-generated and special objects against other existing Catalog articles before deciding whether any genuine residual entries exist. Keep the approved destination unchanged."
+      ],
+      "status": "partial"
+    },
+    {
+      "article_id": "cat/monster-lore",
+      "section": "Angband Catalog",
+      "title": "Monster Lore",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/potions",
+      "section": "Angband Catalog",
+      "title": "Potions",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/quests",
+      "section": "Angband Catalog",
+      "title": "Quests",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/races",
+      "section": "Angband Catalog",
+      "title": "Races",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/rare-enhancements",
+      "section": "Angband Catalog",
+      "title": "Rare Enhancements",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/rings",
+      "section": "Angband Catalog",
+      "title": "Rings",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/rods",
+      "section": "Angband Catalog",
+      "title": "Rods",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/scrolls",
+      "section": "Angband Catalog",
+      "title": "Scrolls",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/spells",
+      "section": "Angband Catalog",
+      "title": "Spells",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/staffs",
+      "section": "Angband Catalog",
+      "title": "Staffs",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/stores",
+      "section": "Angband Catalog",
+      "title": "Stores",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/wands",
+      "section": "Angband Catalog",
+      "title": "Wands",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    },
+    {
+      "article_id": "cat/weapons",
+      "section": "Angband Catalog",
+      "title": "Weapons",
+      "status": "pending",
+      "checks": [],
+      "remaining": [
+        "Implementation review not yet started."
+      ]
+    }
+  ]
+}
