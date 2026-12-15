@@ -1,0 +1,1889 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 8,
+    "batch_passages": 78,
+    "cumulative_documents": 95,
+    "cumulative_passages": 609
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0579",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 579
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0579:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Slow Descent heading"
+        },
+        {
+          "passage_id": "AOS-0579:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 73,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify fall mitigation and which fall effects it applies to."
+        },
+        {
+          "passage_id": "AOS-0579:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 174,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Stealth boots heading"
+        },
+        {
+          "passage_id": "AOS-0579:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 245,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify stealth modifier and shared enhancement semantics with cloaks."
+        },
+        {
+          "passage_id": "AOS-0579:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 350,
+            "length_utf16": 71
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Free Action boots heading"
+        },
+        {
+          "passage_id": "AOS-0579:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 425,
+            "length_utf16": 142
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check paralysis separately from slowing; do not infer all slow sources are blocked.",
+          "verification_issue_key": "FREE-ACTION-SCOPE"
+        },
+        {
+          "passage_id": "AOS-0579:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 571,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Speed boots heading"
+        },
+        {
+          "passage_id": "AOS-0579:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 640,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify speed effect and configured range."
+        },
+        {
+          "passage_id": "AOS-0579:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 733,
+            "length_utf16": 128
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical list qualifier; no proof of rarity or exhaustiveness."
+        },
+        {
+          "passage_id": "AOS-0579:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 865,
+            "length_utf16": 359
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate intrinsically rare base armor from enhancements and player versus item acid resistance."
+        },
+        {
+          "passage_id": "AOS-0579:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1228,
+            "length_utf16": 264
+          },
+          "targets": [
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish fixed artifacts, enhanced items and ordinary rare bases; don't rank power across categories."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0577",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 577
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0577:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Free Action gloves heading"
+        },
+        {
+          "passage_id": "AOS-0577:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 73,
+            "length_utf16": 258
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check paralysis/slow protection and casting penalties independently.",
+          "verification_issue_key": "FREE-ACTION-SCOPE"
+        },
+        {
+          "passage_id": "AOS-0577:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 335,
+            "length_utf16": 68
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Slaying gloves heading"
+        },
+        {
+          "passage_id": "AOS-0577:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 407,
+            "length_utf16": 141
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate to-hit from to-damage boosts; verify actual attribute values."
+        },
+        {
+          "passage_id": "AOS-0577:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 552,
+            "length_utf16": 68
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Agility gloves heading"
+        },
+        {
+          "passage_id": "AOS-0577:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 624,
+            "length_utf16": 199
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify dexterity modifier and purported casting exception."
+        },
+        {
+          "passage_id": "AOS-0577:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 827,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Power gauntlets heading"
+        },
+        {
+          "passage_id": "AOS-0577:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 900,
+            "length_utf16": 140
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check strength modifier and hit/damage bonuses separately."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0575",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 575
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0575:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Protection cloak heading"
+        },
+        {
+          "passage_id": "AOS-0575:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 71,
+            "length_utf16": 151
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check higher armor values and which elemental damage can harm the item itself."
+        },
+        {
+          "passage_id": "AOS-0575:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 226,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Stealth cloak heading"
+        },
+        {
+          "passage_id": "AOS-0575:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 297,
+            "length_utf16": 153
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate stealth modifier and wake behavior; embedded Aman label starts next entry."
+        },
+        {
+          "passage_id": "AOS-0575:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 454,
+            "length_utf16": 145
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify Aman availability, resistance roll pool, stealth and armor separately."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0573",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 573
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0573:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Stat boosting helms heading"
+        },
+        {
+          "passage_id": "AOS-0573:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 71,
+            "length_utf16": 265
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate increasing a stat from sustaining it; trailing Magi label belongs to next row."
+        },
+        {
+          "passage_id": "AOS-0573:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 340,
+            "length_utf16": 272
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check intelligence boost and sustain, four elemental defenses and random power."
+        },
+        {
+          "passage_id": "AOS-0573:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 616,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Crown of Might heading"
+        },
+        {
+          "passage_id": "AOS-0573:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 685,
+            "length_utf16": 232
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify selected sustains and whether Free Action applies to all slowing and paralysis.",
+          "verification_issue_key": "FREE-ACTION-SCOPE"
+        },
+        {
+          "passage_id": "AOS-0573:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 921,
+            "length_utf16": 70
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Crown of Lordliness heading"
+        },
+        {
+          "passage_id": "AOS-0573:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 995,
+            "length_utf16": 149
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check Wisdom and sustain; embedded Seeing label belongs to next row."
+        },
+        {
+          "passage_id": "AOS-0573:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1148,
+            "length_utf16": 268
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify visibility of invisible creatures, trap discovery and blindness resistance separately."
+        },
+        {
+          "passage_id": "AOS-0573:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1420,
+            "length_utf16": 70
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Infravision helm heading"
+        },
+        {
+          "passage_id": "AOS-0573:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1494,
+            "length_utf16": 344
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish warmth detection, sight versus invisibility, and illumination needed to read or cast.",
+          "verification_issue_key": "INFRAVISION-TRAITS"
+        },
+        {
+          "passage_id": "AOS-0573:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1842,
+            "length_utf16": 64
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Light helm heading"
+        },
+        {
+          "passage_id": "AOS-0573:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1910,
+            "length_utf16": 163
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/light-sources",
+              "section": "Angband Catalog",
+              "article": "Light Sources"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate emitted light from light damage resistance; check both."
+        },
+        {
+          "passage_id": "AOS-0573:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2077,
+            "length_utf16": 74
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Telepathy helm or crown heading"
+        },
+        {
+          "passage_id": "AOS-0573:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2155,
+            "length_utf16": 94
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify telepathy implementation and its detection limits."
+        },
+        {
+          "passage_id": "AOS-0573:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2253,
+            "length_utf16": 71
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Regeneration helm heading"
+        },
+        {
+          "passage_id": "AOS-0573:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2328,
+            "length_utf16": 265
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check health and mana regeneration separately and whether food consumption changes."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0571",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 571
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0571:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 87
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Single-element resistance heading"
+        },
+        {
+          "passage_id": "AOS-0571:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 91,
+            "length_utf16": 489
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify damage fraction, permanent source stacking and protection of the armor itself; embedded multi-element heading applies to next row.",
+          "verification_issue_key": "RESISTANCE-STACKING"
+        },
+        {
+          "passage_id": "AOS-0571:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 584,
+            "length_utf16": 166
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Confirm the Acid/Cold/Fire/Electricity set and how they combine with other levels.",
+          "verification_issue_key": "RESISTANCE-STACKING"
+        },
+        {
+          "passage_id": "AOS-0571:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 754,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Elvenkind heading"
+        },
+        {
+          "passage_id": "AOS-0571:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 827,
+            "length_utf16": 296
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify base defenses, stealth, and the precise random-resistance pool."
+        },
+        {
+          "passage_id": "AOS-0571:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1127,
+            "length_utf16": 70
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Permanence robes heading"
+        },
+        {
+          "passage_id": "AOS-0571:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1201,
+            "length_utf16": 353
+          },
+          "targets": [
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate item protection, wearer resistance, stat sustains and drain protection; verify available enhancements."
+        },
+        {
+          "passage_id": "AOS-0571:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1558,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Dragon armor heading"
+        },
+        {
+          "passage_id": "AOS-0571:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1631,
+            "length_utf16": 311
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/abilities",
+              "section": "Game Reference",
+              "article": "Abilities"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate dragon armor bases, activation, wearer resistance, item acid protection and possible enhancement overlays."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0569",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 569
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0569:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Launcher accuracy heading"
+        },
+        {
+          "passage_id": "AOS-0569:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 73,
+            "length_utf16": 139
+          },
+          "targets": [
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify accuracy modifier; embedded power label applies to next row."
+        },
+        {
+          "passage_id": "AOS-0569:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 216,
+            "length_utf16": 146
+          },
+          "targets": [
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify direct launcher damage modifiers; embedded extra-shots label applies to next row."
+        },
+        {
+          "passage_id": "AOS-0569:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 366,
+            "length_utf16": 134
+          },
+          "targets": [
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check how extra shots change firing throughput or energy; embedded extra-might label applies to next row."
+        },
+        {
+          "passage_id": "AOS-0569:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 504,
+            "length_utf16": 513
+          },
+          "targets": [
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate launcher multiplier from dice, enhancement damage, and slay/brand bonuses; upstream formula is not verified.",
+          "verification_issue_key": "RANGED-DAMAGE-MULTIPLIER"
+        },
+        {
+          "passage_id": "AOS-0569:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1021,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ammunition wounding heading"
+        },
+        {
+          "passage_id": "AOS-0569:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1092,
+            "length_utf16": 236
+          },
+          "targets": [
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify eligible ammo kinds and modifiers; embedded brands/slays label applies to next row."
+        },
+        {
+          "passage_id": "AOS-0569:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1332,
+            "length_utf16": 329
+          },
+          "targets": [
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare ranged brand/slay calculation with melee. Verify each multiplier and inclusion of enchanted damage.",
+          "verification_issue_key": "RANGED-DAMAGE-MULTIPLIER"
+        },
+        {
+          "passage_id": "AOS-0569:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1665,
+            "length_utf16": 167
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical non-exhaustive list qualifier; not prevalence data."
+        },
+        {
+          "passage_id": "AOS-0569:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1836,
+            "length_utf16": 377
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate rare base weapons from eligible overlays and unique artifacts; don't carry over relative power claims."
+        },
+        {
+          "passage_id": "AOS-0569:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2217,
+            "length_utf16": 117
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Transition into armor enhancement headings, not a launcher fact."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0567",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 567
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0567:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 58
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Defender heading"
+        },
+        {
+          "passage_id": "AOS-0567:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 62,
+            "length_utf16": 625
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Unbundle the purported defensive package, regeneration tradeoff, sustain, invisibility detection and Free Action; verify components."
+        },
+        {
+          "passage_id": "AOS-0567:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 691,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Holy Avenger heading"
+        },
+        {
+          "passage_id": "AOS-0567:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 760,
+            "length_utf16": 501
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify slay categories, casting restrictions, Wisdom, armor, detection and random sustain independently."
+        },
+        {
+          "passage_id": "AOS-0567:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1265,
+            "length_utf16": 60
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Blessed heading"
+        },
+        {
+          "passage_id": "AOS-0567:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1329,
+            "length_utf16": 366
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/gods",
+              "section": "Game Reference",
+              "article": "Gods"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify priest weapon restrictions and additional rolls before asserting a deity or casting penalty."
+        },
+        {
+          "passage_id": "AOS-0567:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1699,
+            "length_utf16": 72
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Westernesse heading"
+        },
+        {
+          "passage_id": "AOS-0567:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1775,
+            "length_utf16": 348
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify eligible slay categories, stat boosts, detection and protection; historical lore isn't current proof."
+        },
+        {
+          "passage_id": "AOS-0567:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2127,
+            "length_utf16": 74
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Extra attacks heading"
+        },
+        {
+          "passage_id": "AOS-0567:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2205,
+            "length_utf16": 151
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check blow-count behavior and distinction from ordinary speed; embedded brand heading belongs to next row."
+        },
+        {
+          "passage_id": "AOS-0567:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2360,
+            "length_utf16": 443
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether brands scale base dice and not bonus damage; historical example and elements are comparison only.",
+          "verification_issue_key": "MELEE-BRAND-AND-SLAY-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0567:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2807,
+            "length_utf16": 77
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Slaying heading"
+        },
+        {
+          "passage_id": "AOS-0567:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2888,
+            "length_utf16": 337
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify vulnerable target families, relative multipliers and flat bonus treatment.",
+          "verification_issue_key": "MELEE-BRAND-AND-SLAY-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0567:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 3229,
+            "length_utf16": 79
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Enhanced slaying heading"
+        },
+        {
+          "passage_id": "AOS-0567:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 3312,
+            "length_utf16": 318
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check additional stat modifier and special multipliers against actual definitions.",
+          "verification_issue_key": "MELEE-BRAND-AND-SLAY-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0567:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 3634,
+            "length_utf16": 79
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Digging tools heading"
+        },
+        {
+          "passage_id": "AOS-0567:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 3717,
+            "length_utf16": 196
+          },
+          "targets": [
+            {
+              "article_id": "cat/digging-tools",
+              "section": "Angband Catalog",
+              "article": "Digging Tools"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check which materials remain impassable and how upgraded digging tools affect time."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0565",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 565
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0565:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 309
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "A historical glossary lead for enhanced equipment. Use the approved terminology and document actual registered entries exhaustively rather than infer from the examples."
+        }
+      ]
+    }
+  ]
+}
