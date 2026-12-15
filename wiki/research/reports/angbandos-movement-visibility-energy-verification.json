@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "angbandos_commit": "0ec82a3f97112ece3fbf8f19771af4700aad4616",
+  "method": "Source trace and isolated invariant checks. The two tile helpers were mechanically translated to JS with typed declarations removed and evaluated using synthetic grid objects. No actual game session was launched.",
+  "assertions_passed": [
+    "Default energy table has 200 entries",
+    "Baseline and two neighboring +/−10 reference entries match",
+    "Default gain is nondecreasing, with a top plateau",
+    "Visibility flag alone does not also illuminate a tile",
+    "Player-lit floor is visible even without view flag in helper",
+    "Blindness overrides player lighting",
+    "Blindness stops recording tile and object knowledge",
+    "Player lighting records current terrain and items",
+    "Impassable self-lit tile with dark near neighbor fails visibility helper",
+    "Visible/self-lit impassable tile can mark item without terrain memory",
+    "Lit near neighbor permits seeing impassable tile",
+    "Near light also enables impassable tile terrain memory"
+  ],
+  "boundaries": [
+    "no live corridor/path/energy scenarios",
+    "no complete visibility rendering",
+    "no save-format round trip"
+  ],
+  "follow_up": {
+    "grid_flag_key_difference": {
+      "written": "bools",
+      "read": "TempFlag",
+      "sequential_get_mode": "ignores literal key and uses ordinal",
+      "status": "source concern; not reproduced"
+    },
+    "direct_speed_index_bounds": {
+      "status": "unclamped in scheduler/display; unsupported indices have not been observed in ordinary play"
+    }
+  }
+}
