@@ -1,0 +1,2802 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 118,
+    "cumulative_documents": 154,
+    "cumulative_passages": 1903
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0005",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/birth.rst"
+      },
+      "release_blob_sha": "2645a09af48412dd8914276075f085c4e54a9512",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Reviewed each extracted paragraph and its native RST context. Four whole-table passages were reviewed row-by-row and linked to parallel legacy rows. Revised Blackguard values, skill distinctions, class eligibility and contextual descriptions were preserved as source-version differences, not current verification.",
+      "passages": [
+        {
+          "passage_id": "ANG-0005:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 64,
+            "length_utf16": 291
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Introductory guidance about decisions made at birth; separate user selection from generated attributes.",
+          "parallel_evidence": [
+            "AOS-0331:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 357,
+            "length_utf16": 339
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify birth choices, settings frozen after birth, and class/race selection behavior.",
+          "parallel_evidence": [
+            "AOS-0331:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 698,
+            "length_utf16": 51
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 751,
+            "length_utf16": 231
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Distinguish class/race choices from core ability scores and system attributes; verify whether changing either is possible.",
+          "parallel_evidence": [
+            "AOS-0451:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 984,
+            "length_utf16": 313
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify whether biography and body parameters are flavor-only, how they're generated, and whether editable.",
+          "parallel_evidence": [
+            "AOS-0451:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1299,
+            "length_utf16": 529
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify stat roster, intrinsic and modified caps, and percentile presentation; do not lift five-stat/18/220 model.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0451:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1830,
+            "length_utf16": 347
+          },
+          "targets": [
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Candidate sources of skills: identity, level, scores and equipment. Distinguish trained ability taxonomy from core attributes.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL",
+          "parallel_evidence": [
+            "AOS-0451:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2179,
+            "length_utf16": 173
+          },
+          "targets": [
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/mutations-and-racial-powers",
+              "section": "Game Reference",
+              "article": "Mutations and Racial Powers"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate passive intrinsic bonuses and detection from activated racial powers.",
+          "parallel_evidence": [
+            "AOS-0451:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2354,
+            "length_utf16": 83
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2439,
+            "length_utf16": 579
+          },
+          "targets": [
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify experience sources, initial level, and any class or race curve; note if uses of new items grant anything.",
+          "parallel_evidence": [
+            "AOS-0451:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 3020,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 3078,
+            "length_utf16": 961
+          },
+          "targets": [
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/gold-and-treasure",
+              "section": "Angband Catalog",
+              "article": "Gold and Treasure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Newer RST says fixed starting amount, optional kit trades gold for items, and selling is off by default. Legacy counterpart invokes social class and stats. Distinguish generations and verify current options independently. Verify initial gold, equipment, transaction rules and store-specific caps. Upstream cap figures are not AngbandOS prices.",
+          "verification_issue_key": "STORE-SELLING",
+          "parallel_evidence": [
+            "AOS-0451:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 4041,
+            "length_utf16": 72
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 4115,
+            "length_utf16": 477
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate base armor, known modifiers and dodging; confirm displayed AC notation and actual mitigation.",
+          "verification_issue_key": "ARMOR-KNOWN-DISPLAY",
+          "parallel_evidence": [
+            "AOS-0451:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 4594,
+            "length_utf16": 122
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 4718,
+            "length_utf16": 1308
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "RST adds constrained generation of HP totals at max level, absent from the old excerpt. No first-level, hit die or retroactive progress claim is current until verified. Historical HP growth example includes max first-level roll and retroactive Constitution. Verify both against code before using any numbers.",
+          "verification_issue_key": "BIRTH-HP-MANA",
+          "parallel_evidence": [
+            "AOS-0451:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 6028,
+            "length_utf16": 74
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 6104,
+            "length_utf16": 670
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "RST specifies named class casting stats, rather than just Intelligence for spells/Wisdom for prayers. Verify actual registered classes and mana dependencies. Verify mana sources, recovery, class-specific attributes and retroactive recalculation.",
+          "verification_issue_key": "BIRTH-HP-MANA",
+          "parallel_evidence": [
+            "AOS-0451:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 6776,
+            "length_utf16": 515
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate base speed, action frequency, encumbrance and equipment/temporary effects; check other speed sources.",
+          "verification_issue_key": "SPEED-ENERGY-TABLE",
+          "parallel_evidence": [
+            "AOS-0451:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 7293,
+            "length_utf16": 11
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 7306,
+            "length_utf16": 308
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical roster count and character-creation display; confirm selection and whether adjustments are presented.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 7616,
+            "length_utf16": 10
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 7628,
+            "length_utf16": 305
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Baseline human: lack of intrinsic modifiers, advancement rate and absence of infravision. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 7935,
+            "length_utf16": 13
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 7950,
+            "length_utf16": 320
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Elf: modifiers, Dexterity sustain and weak infravision. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 8272,
+            "length_utf16": 8
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 8282,
+            "length_utf16": 408
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Elf: light resistance plus Dexterity sustain and infravision; verify actual race and tradeoffs. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 8692,
+            "length_utf16": 11
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 8705,
+            "length_utf16": 509
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Hobbit: identification of mushrooms, Hold Life, ranged skills and perception versus melee penalty. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 9216,
+            "length_utf16": 10
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 9228,
+            "length_utf16": 532
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Gnome: Free Action, device competency and ability to recognize some devices, alongside stealth and defenses. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 9762,
+            "length_utf16": 10
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 9774,
+            "length_utf16": 793
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dwarf: blindness protection, digging, treasure detection, saving throws and stealth. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 10569,
+            "length_utf16": 13
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 10584,
+            "length_utf16": 500
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Orc: darkness resistance, infravision, and tradeoffs between resilience and perception. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 11086,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 11103,
+            "length_utf16": 537
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Troll: sustain, regeneration and food tradeoff, and physical versus other skill adjustments. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 11642,
+            "length_utf16": 12
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 11656,
+            "length_utf16": 237
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dunadan: Constitution sustain, broad stat adjustments and lack of infravision. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 11895,
+            "length_utf16": 13
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 11910,
+            "length_utf16": 669
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "High-Elf: see invisible distinct from infravision; light resistance and experience modifier. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 12581,
+            "length_utf16": 11
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 12594,
+            "length_utf16": 458
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kobold: poison resistance, infravision and HP vs Constitution distinction. Candidate ancestry evidence only; verify the actual registered configuration.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "ANG-0005:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 13054,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 13071,
+            "length_utf16": 202
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Explain why class choice changes play and compare actual traits rather than assume the upstream stat/casting model.",
+          "parallel_evidence": [
+            "AOS-0455:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 13275,
+            "length_utf16": 12
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 13289,
+            "length_utf16": 462
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify melee, ranged, devices, stealth and casting as distinct elements of Warrior configuration.",
+          "parallel_evidence": [
+            "AOS-0455:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 13753,
+            "length_utf16": 9
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 13764,
+            "length_utf16": 851
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify casting affinities, device skill, durability, saving throws and failure floor instead of repeating superlative claims.",
+          "parallel_evidence": [
+            "AOS-0455:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 14617,
+            "length_utf16": 10
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 14629,
+            "length_utf16": 542
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify class availability, any nature magic, transformation and class skill emphasis.",
+          "verification_issue_key": "SHAPECHANGE-SUPPORT",
+          "parallel_evidence": [
+            "AOS-0455:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 15173,
+            "length_utf16": 11
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 15186,
+            "length_utf16": 732
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/gods",
+              "section": "Game Reference",
+              "article": "Gods"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "RST explicitly adds hafted alongside blessed weapons; compare before inferring casting penalties or requirements. Check learning control, deity interaction, blessed gear requirements, Wisdom and saving throws; don't assume zero failure.",
+          "parallel_evidence": [
+            "AOS-0455:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 15920,
+            "length_utf16": 16
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 15938,
+            "length_utf16": 572
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify class availability, darkness, spell requirements and backlash. Narrative tyranny is not an actual winning objective.",
+          "parallel_evidence": [
+            "AOS-0455:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 16512,
+            "length_utf16": 12
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 16526,
+            "length_utf16": 487
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify hybrid casting access, prayer progression and skills; avoid upstream rankings.",
+          "parallel_evidence": [
+            "AOS-0455:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 17015,
+            "length_utf16": 10
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 17027,
+            "length_utf16": 934
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check actual rogue skills, first-blow behavior, spell reliability and player theft separately.",
+          "verification_issue_key": "PLAYER-THEFT-SUPPORT",
+          "parallel_evidence": [
+            "AOS-0455:15"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 17963,
+            "length_utf16": 11
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 17976,
+            "length_utf16": 430
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify launcher skills versus general combat and actual spell repertoire.",
+          "parallel_evidence": [
+            "AOS-0455:17"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 18408,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 18425,
+            "length_utf16": 447
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check class registration, weapon/armor constraints, spells and claimed survivability; separate flavor text from game rules.",
+          "parallel_evidence": [
+            "AOS-0455:19"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 18874,
+            "length_utf16": 11
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 18887,
+            "length_utf16": 539
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Starting allocation, generation choices and changes to scores; verify stat count, ceiling, random roller, defaults, drains and restoration independently.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0457:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 19428,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 19495,
+            "length_utf16": 451
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Strength and carrying/melee topics; preserve the mechanics and numerical split. Treat early-game priority as advice, not a game rule.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS",
+          "parallel_evidence": [
+            "AOS-0457:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 19949,
+            "length_utf16": 73
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 20024,
+            "length_utf16": 547
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Newer RST drops the old Intelligence ≤7 prohibition and specifies magical traps, distinct from Dexterity's physical traps. Verify source edition and current rules. Intelligence effects on casting, device use and locks/traps; do not import realm and class names, learning caps or the explicit threshold.",
+          "verification_issue_key": "CASTING-STAT-REALMS",
+          "parallel_evidence": [
+            "AOS-0457:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 20574,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 20637,
+            "length_utf16": 509
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Wisdom is candidate evidence for casting and saving throws; verify which classes use it, resource and learning effects, and saves.",
+          "verification_issue_key": "CASTING-STAT-REALMS",
+          "parallel_evidence": [
+            "AOS-0457:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 21149,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 21218,
+            "length_utf16": 565
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Newer RST explicitly says physical traps. Preserve theft and dexterity claims as verification only. Dexterity in blows, hit/avoidance, locks, traps and theft resistance. Do not assume the claimed immunity or a player theft command.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS",
+          "parallel_evidence": [
+            "AOS-0457:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 21786,
+            "length_utf16": 73
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 21861,
+            "length_utf16": 356
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Constitution, maximum health and recovery are candidate topics. Distinguish an HP formula from the separate, unverified claim of faster recovery.",
+          "parallel_evidence": [
+            "AOS-0457:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:77",
+          "ordinal": 77,
+          "locator": {
+            "start_utf16": 22220,
+            "length_utf16": 13
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:78",
+          "ordinal": 78,
+          "locator": {
+            "start_utf16": 22235,
+            "length_utf16": 250
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Race, class, ability scores and level are candidate sources of skill changes; do not assume all skills scale with level.",
+          "parallel_evidence": [
+            "AOS-0459:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:79",
+          "ordinal": 79,
+          "locator": {
+            "start_utf16": 22487,
+            "length_utf16": 46
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:80",
+          "ordinal": 80,
+          "locator": {
+            "start_utf16": 22535,
+            "length_utf16": 698
+          },
+          "targets": [
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Heat-based detection can bridge visibility and innate race traits. Verify darkness, equipment, species exceptions and specific racial claims.",
+          "verification_issue_key": "INFRAVISION-TRAITS",
+          "parallel_evidence": [
+            "AOS-0459:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:81",
+          "ordinal": 81,
+          "locator": {
+            "start_utf16": 23236,
+            "length_utf16": 189
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:82",
+          "ordinal": 82,
+          "locator": {
+            "start_utf16": 23427,
+            "length_utf16": 425
+          },
+          "targets": [
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate trained hit ability from blow-count rules and current client inspection. Strength, dexterity and light-weapon claims are candidates, not confirmed behavior.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS",
+          "parallel_evidence": [
+            "AOS-0459:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:83",
+          "ordinal": 83,
+          "locator": {
+            "start_utf16": 23855,
+            "length_utf16": 49
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:84",
+          "ordinal": 84,
+          "locator": {
+            "start_utf16": 23906,
+            "length_utf16": 382
+          },
+          "targets": [
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Newer official source separates shooting from throwing and says Shooting affects accuracy but not damage/range, unlike the earlier legacy skills excerpt. Confirm AngbandOS uses its actual configured shared/distinct skills. Separate trained ranged ability and attack mechanics from stat effects. Verify separately for firing and throwing; do not assume the claimed damage and distance effects.",
+          "verification_issue_key": "RANGED-SKILL-EFFECTS",
+          "parallel_evidence": [
+            "AOS-0459:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:85",
+          "ordinal": 85,
+          "locator": {
+            "start_utf16": 24291,
+            "length_utf16": 49
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:86",
+          "ordinal": 86,
+          "locator": {
+            "start_utf16": 24342,
+            "length_utf16": 470
+          },
+          "targets": [
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Official 4.2.6 describes a separate Throwing skill and separates accuracy from strength/weight range and damage. Compare directly with older combined account AOS-0459:7 without creating a new TOC article.",
+          "verification_issue_key": "RANGED-SKILL-EFFECTS",
+          "parallel_evidence": [
+            "AOS-0459:7",
+            "AOS-0630:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:87",
+          "ordinal": 87,
+          "locator": {
+            "start_utf16": 24814,
+            "length_utf16": 47
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:88",
+          "ordinal": 88,
+          "locator": {
+            "start_utf16": 24863,
+            "length_utf16": 513
+          },
+          "targets": [
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Hostile-effect saves versus self-applied effects; wisdom, level scaling, and a claimed immunity ceiling require current behavior verification.",
+          "parallel_evidence": [
+            "AOS-0459:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:89",
+          "ordinal": 89,
+          "locator": {
+            "start_utf16": 25379,
+            "length_utf16": 42
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:90",
+          "ordinal": 90,
+          "locator": {
+            "start_utf16": 25423,
+            "length_utf16": 341
+          },
+          "targets": [
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Noise and creature awareness are useful threads. Do not repeat the claim of normally gaining a first blow without verification.",
+          "verification_issue_key": "STEALTH-SURPRISE",
+          "parallel_evidence": [
+            "AOS-0459:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:91",
+          "ordinal": 91,
+          "locator": {
+            "start_utf16": 25767,
+            "length_utf16": 131
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:92",
+          "ordinal": 92,
+          "locator": {
+            "start_utf16": 25900,
+            "length_utf16": 504
+          },
+          "targets": [
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Trap discovery versus safe removal, effects of locks, and experience rewards; the physical/magical skill split and stat effects are upstream-specific leads.",
+          "verification_issue_key": "DISARMING-SPLIT",
+          "parallel_evidence": [
+            "AOS-0459:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:93",
+          "ordinal": 93,
+          "locator": {
+            "start_utf16": 26407,
+            "length_utf16": 54
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:94",
+          "ordinal": 94,
+          "locator": {
+            "start_utf16": 26463,
+            "length_utf16": 302
+          },
+          "targets": [
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Device success, class suitability, Intelligence and level factors; verify device checks independently of casting.",
+          "parallel_evidence": [
+            "AOS-0459:15"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:95",
+          "ordinal": 95,
+          "locator": {
+            "start_utf16": 26767,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:96",
+          "ordinal": 96,
+          "locator": {
+            "start_utf16": 26819,
+            "length_utf16": 248
+          },
+          "targets": [
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "The described activity is passive detection, not an active search. The Searching edge is context for the distinction, not a claim about execution or class rankings.",
+          "verification_issue_key": "PASSIVE-ACTIVE-SEARCH",
+          "parallel_evidence": [
+            "AOS-0459:17"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:97",
+          "ordinal": 97,
+          "locator": {
+            "start_utf16": 27070,
+            "length_utf16": 35
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:98",
+          "ordinal": 98,
+          "locator": {
+            "start_utf16": 27107,
+            "length_utf16": 315
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Historical example adds racial and class hit dice and then constitution. Check dice, growth, starting HP and bonus calculation; retain no imported coefficients.",
+          "verification_issue_key": "BIRTH-HP-MANA",
+          "parallel_evidence": [
+            "AOS-0461:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:99",
+          "ordinal": 99,
+          "locator": {
+            "start_utf16": 27424,
+            "length_utf16": 260
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:100",
+          "ordinal": 100,
+          "locator": {
+            "start_utf16": 27686,
+            "length_utf16": 1018
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Checked all 11 racial rows and headers against AOS-0461:2–13; the legacy display is parallel evidence. Retain base hit die, XP and infravision columns as discrete claims.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0461:2",
+            "AOS-0461:3",
+            "AOS-0461:4",
+            "AOS-0461:5",
+            "AOS-0461:6",
+            "AOS-0461:7",
+            "AOS-0461:8",
+            "AOS-0461:9",
+            "AOS-0461:10",
+            "AOS-0461:11",
+            "AOS-0461:12",
+            "AOS-0461:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:101",
+          "ordinal": 101,
+          "locator": {
+            "start_utf16": 28707,
+            "length_utf16": 215
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:102",
+          "ordinal": 102,
+          "locator": {
+            "start_utf16": 28924,
+            "length_utf16": 665
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Checked class modifiers and hit dice against AOS-0461:14–23. Blackguard hit-die bonus differs from the legacy version; remaining class rows align as historical evidence. Verify all actual Class configurations.",
+          "verification_issue_key": "BIRTH-HP-MANA",
+          "parallel_evidence": [
+            "AOS-0461:14",
+            "AOS-0461:15",
+            "AOS-0461:16",
+            "AOS-0461:17",
+            "AOS-0461:18",
+            "AOS-0461:19",
+            "AOS-0461:20",
+            "AOS-0461:21",
+            "AOS-0461:22",
+            "AOS-0461:23"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:103",
+          "ordinal": 103,
+          "locator": {
+            "start_utf16": 29592,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:104",
+          "ordinal": 104,
+          "locator": {
+            "start_utf16": 29623,
+            "length_utf16": 328
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:105",
+          "ordinal": 105,
+          "locator": {
+            "start_utf16": 29953,
+            "length_utf16": 1144
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Checked each race's disarm/device/save/stealth/search/fight/bows row against AOS-0463:1–12; same numbers are parallel provenance, not an AngbandOS verification.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL",
+          "parallel_evidence": [
+            "AOS-0463:1",
+            "AOS-0463:2",
+            "AOS-0463:3",
+            "AOS-0463:4",
+            "AOS-0463:5",
+            "AOS-0463:6",
+            "AOS-0463:7",
+            "AOS-0463:8",
+            "AOS-0463:9",
+            "AOS-0463:10",
+            "AOS-0463:11",
+            "AOS-0463:12"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:106",
+          "ordinal": 106,
+          "locator": {
+            "start_utf16": 31100,
+            "length_utf16": 320
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:107",
+          "ordinal": 107,
+          "locator": {
+            "start_utf16": 31422,
+            "length_utf16": 1037
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Checked all class pairs; Blackguard saving, stealth, searching, fighting and bows entries differ from AOS-0463. Preserve separate source tiers; do not merge values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL",
+          "parallel_evidence": [
+            "AOS-0463:13",
+            "AOS-0463:14",
+            "AOS-0463:15",
+            "AOS-0463:16",
+            "AOS-0463:17",
+            "AOS-0463:18",
+            "AOS-0463:19",
+            "AOS-0463:20",
+            "AOS-0463:21",
+            "AOS-0463:22"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:108",
+          "ordinal": 108,
+          "locator": {
+            "start_utf16": 32461,
+            "length_utf16": 558
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "RST adds throwing modifiers and exceptions for rogues, rangers and blackguards; old table lacks that caveat, and AngbandOS must be verified independently. Additive race/class skill model with a ten-level gain interval is upstream arithmetic. Verify actual attribute merge and scaling; keep verified numbers in catalog.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL",
+          "parallel_evidence": [
+            "AOS-0463:23"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:109",
+          "ordinal": 109,
+          "locator": {
+            "start_utf16": 33021,
+            "length_utf16": 289
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate birth/class baseline from equipment and score modifiers; verify which stats apply to each skill.",
+          "parallel_evidence": [
+            "AOS-0463:24"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:110",
+          "ordinal": 110,
+          "locator": {
+            "start_utf16": 33312,
+            "length_utf16": 25
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:111",
+          "ordinal": 111,
+          "locator": {
+            "start_utf16": 33339,
+            "length_utf16": 145
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Historical two-method choice; trailing point-based label belongs with the following description.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0465:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:112",
+          "ordinal": 112,
+          "locator": {
+            "start_utf16": 33486,
+            "length_utf16": 377
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify point-buy curve, budget and conversion of leftover points to gold.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0465:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:113",
+          "ordinal": 113,
+          "locator": {
+            "start_utf16": 33865,
+            "length_utf16": 244
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check recommended default allocation and player reallocation mechanism.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0465:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:114",
+          "ordinal": 114,
+          "locator": {
+            "start_utf16": 34111,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Historical recommendation only; the embedded standard-roller label starts the next passage.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0465:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:115",
+          "ordinal": 115,
+          "locator": {
+            "start_utf16": 34152,
+            "length_utf16": 201
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify dice distribution, random-roll availability and control; do not present historical 3d6 and keybinding as current.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0465:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:116",
+          "ordinal": 116,
+          "locator": {
+            "start_utf16": 34355,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Structural RST heading or index anchor, not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0005:117",
+          "ordinal": 117,
+          "locator": {
+            "start_utf16": 34386,
+            "length_utf16": 387
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify naming, score display and whether names affect file identity or only display.",
+          "parallel_evidence": [
+            "AOS-0467:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0005:118",
+          "ordinal": 118,
+          "locator": {
+            "start_utf16": 34775,
+            "length_utf16": 215
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Roman numeral dynasty increments are a possible historical feature, not a current guarantee.",
+          "parallel_evidence": [
+            "AOS-0467:2"
+          ]
+        }
+      ]
+    }
+  ]
+}
