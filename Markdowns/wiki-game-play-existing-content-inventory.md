@@ -287,7 +287,7 @@ The WordPress site has 146 published posts in total. The 135 Game Guide-category
 
 ## Table of Contents
 
-The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The six top-level **Wiki sections** are listed below in their approved order. Use *Wiki section* for these six major areas and *article* for the individual entries within them. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
+The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The seven top-level **Wiki sections** are listed below in their approved order. Use *Wiki section* for these seven major areas and *article* for the individual entries within them. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
 
 ### 1. Getting Started with Angband
 
@@ -429,7 +429,20 @@ A game-specific reference for native Angband entities, including applicable hidd
 | 29 | Wands | Lists and describes the wands available in the game. |
 | 30 | Weapons | Lists melee weapons, including hafted weapons, polearms, and swords. |
 
-### 5. Game Designer
+### 5. Angband Variants Encyclopedia
+
+A comprehensive maintained directory of Angband forks, derivatives and reimplementations, including historical and discontinued variants. See [encyclopedia requirements](wiki-angband-flavors.md).
+
+| # | Article | Summary |
+|---:|---|---|
+| 1 | Introduction to Angband Variants | Explains the scope and classification of variants. |
+| 2 | Angband Family Tree | Presents verified lineage and links to variant articles. |
+| 3 | Variant Directory | Lists variants, authors, dates, resources and two or three notable differences per variant. |
+| 4 | Variant Comparison | Compares major characteristics across variants. |
+
+Every verified variant receives exactly one dedicated child article, listed alphabetically after the introductory articles. The directory links to each article. The full roster is established through research, not assumed from illustrative examples.
+
+### 6. Game Designer
 
 Documents the GameConfiguration model for people designing, configuring, extending, and balancing game content. Coverage includes configuration classes and every property, their meanings, defaults, relationships, constraints, and usage. Its inventory is driven by configuration metadata.
 
@@ -537,7 +550,7 @@ The five configuration families containing `WeightedRandom` use the approved art
 | Views | `ViewGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Wizard Commands | `WizardCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 
-### 6. AngbandOS Developer
+### 7. AngbandOS Developer
 
 Documents AngbandOS source code, architecture, implementation decisions, development environment, build and contribution workflows, and technical details. This area includes manually authored Markdown articles and GhostDoc-generated API documentation.
 
