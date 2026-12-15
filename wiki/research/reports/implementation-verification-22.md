@@ -1,0 +1,10 @@
+# AngbandOS Wiki Phase 1I: Native monster registry and lore evidence
+
+Native Angband 4.2.6, `f3082213b73f3e463e3d0d60bff4b00462beae6e`. [Machine-readable roster](native-monster-lore-verification.json) includes field definitions, monster bases and a row per engine-matched monster. Its attack and other directives are research data, not copy for a player article.
+
+- **624 source records and 623 engine rows.** The internal `<player>` record is correctly absent from both compiled reports. Every extended report row matches its source ID, full name, level, rarity, base speed relative to normal, average hit points, armor class and experience field. The brief output clips long display fields; the full names were matched using the extended output, not guessed from the clipped display. The 56 base templates are a separate count (including the internal player base).
+- **Unique and quest entries:** 101 unique records, including Sauron and Morgoth (questors at 99 and 100); the engine shows the quest marker instead of duplicating the unique marker. Sixteen records have configured depth zero; this is not proof of an observed encounter.
+- **Rarity zero:** Beorn’s Mountain Bear form, the great earth and water elementals, and the three Sauron forms are excluded by the ordinary allocation-table rarity gate. All six are named shape-change targets. Preserve their names and relationships rather than filing them as six ordinary encounters or deciding that they are unconditionally unspawnable.
+- **Player lore is not spoiler data.** The extended report is written with synthetic full lore. In play, observations and probing can change known facts. Native base flags are indexed separately from flags declared on each monster; effective inherited traits should not be inferred from a source row alone. A rarity weight is not a drop or encounter probability.
+
+The engine generated registry evidence, not a sampled dungeon or a player journal. Next: resolve the less structured native Catalog destinations, then continue AngbandOS and novice follow-up checks.

@@ -29,7 +29,8 @@
     "implementation-verification-18.md",
     "implementation-verification-19.md",
     "implementation-verification-20.md",
-    "implementation-verification-21.md"
+    "implementation-verification-21.md",
+    "implementation-verification-22.md"
   ],
   "articles": [
     {
@@ -6017,7 +6018,7 @@
       "article_id": "cat/monster-lore",
       "section": "Angband Catalog",
       "title": "Monster Lore",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-100",
@@ -6055,10 +6056,89 @@
               "symbol": "rarity parser"
             }
           ]
+        },
+        {
+          "check_id": "I-270",
+          "claim": "Verified all native monster race entries and distinguished lore coverage from generation and actual knowledge.",
+          "result": "The extended native report matches 623 non-player records by native ID, name and numeric fields. Six rarity-zero forms are absent from ordinary allocation and all six appear as shape-change targets. Two questors appear at 99 and 100; 101 records bear the unique flag including both questors. Full spoiler lore does not describe what the player has learned.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/monster.txt",
+              "lines": [
+                233,
+                14798
+              ],
+              "symbol": "monster records and shape declarations"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/monster_base.txt",
+              "lines": [
+                32,
+                522
+              ],
+              "symbol": "inherited base templates"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-init.c",
+              "lines": [
+                1756,
+                1819
+              ],
+              "symbol": "stable race table order"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-make.c",
+              "lines": [
+                71,
+                115
+              ],
+              "symbol": "rarity gate in ordinary allocation"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-util.c",
+              "lines": [
+                1590,
+                1647
+              ],
+              "symbol": "shape choice"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                625,
+                709
+              ],
+              "symbol": "extended report and synthetic lore"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-lore.c",
+              "lines": [
+                303,
+                358
+              ],
+              "symbol": "observation-derived lore"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-monster-lore-verification.json"
         }
       ],
       "remaining": [
-        "Check generation flags, alternate forms, summon-only status, uniqueness and observed lore before deciding display coverage."
+        "Ordinary allocation is distinguished from shape use; live generation frequency, combat, summoning and learned lore are not playtested."
       ]
     },
     {
