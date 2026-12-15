@@ -1,0 +1,2348 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 106,
+    "cumulative_documents": 155,
+    "cumulative_passages": 2009
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0006",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/dungeon.rst"
+      },
+      "release_blob_sha": "c93d2fc1075c03cc71f99c155ab453defcc5488d",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Read all native RST text and tables; archive offsets cover all substantive text. Compared overlapping sections with archived gameplay research. Upstream store defaults, Blackguard survival exception, and other release-specific behavior require current verification.",
+      "passages": [
+        {
+          "passage_id": "ANG-0006:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 67,
+            "length_utf16": 586
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Symbol-based exploration, input and help lookup; command interactions are client-specific."
+        },
+        {
+          "passage_id": "ANG-0006:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 655,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 690,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 731,
+            "length_utf16": 319
+          },
+          "targets": [
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Features, carryable objects and creatures are separate glyph groups.",
+          "parallel_evidence": [
+            "AOS-0492:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1052,
+            "length_utf16": 203
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Some signs are ambiguous; verify the default player marker.",
+          "parallel_evidence": [
+            "AOS-0492:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1257,
+            "length_utf16": 284
+          },
+          "targets": [
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate glyph query from knowledge browsing; verify keys and menu contents.",
+          "parallel_evidence": [
+            "AOS-0492:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1543,
+            "length_utf16": 115
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify whether per-user glyph overrides work by preference file or in-client controls."
+        },
+        {
+          "passage_id": "ANG-0006:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1665,
+            "length_utf16": 81
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1748,
+            "length_utf16": 723
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Legend entries for floor, traps, warding, door states, stairs, lava and eight store entrances; check mechanics separately from glyphs.",
+          "parallel_evidence": [
+            "AOS-0503:1",
+            "AOS-0503:2",
+            "AOS-0503:3",
+            "AOS-0503:4",
+            "AOS-0503:5",
+            "AOS-0503:6",
+            "AOS-0503:7",
+            "AOS-0503:8",
+            "AOS-0503:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2473,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2542,
+            "length_utf16": 406
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify opacity separately for doors, walls, two vein classes and the two rubble states.",
+          "parallel_evidence": [
+            "AOS-0505:1",
+            "AOS-0505:2",
+            "AOS-0505:3",
+            "AOS-0505:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2950,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2968,
+            "length_utf16": 753
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Upstream grouping includes shared glyphs across devices, equipment, supplies, money and object piles; confirm glyphs by current registrations."
+        },
+        {
+          "passage_id": "ANG-0006:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 3724,
+            "length_utf16": 17
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 3743,
+            "length_utf16": 1507
+          },
+          "targets": [
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Letter case and punctuation distinguish upstream monster families; unused slots do not establish AngbandOS roster or glyphs."
+        },
+        {
+          "passage_id": "ANG-0006:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 5252,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 5283,
+            "length_utf16": 327
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify entry location, layout and time-of-day transitions; preserve possible lava separately."
+        },
+        {
+          "passage_id": "ANG-0006:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 5612,
+            "length_utf16": 23
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 5637,
+            "length_utf16": 668
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Examples distinguish crowding, nuisance, neutral wanderers, theft and hostility; confirm which are registered and active."
+        },
+        {
+          "passage_id": "ANG-0006:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 6307,
+            "length_utf16": 306
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Avoid trouble in town; verify whether townsfolk can drop money despite awarding no experience."
+        },
+        {
+          "passage_id": "ANG-0006:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 6615,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 6646,
+            "length_utf16": 282
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Starting kit trades initial money for supplies; confirm availability and default."
+        },
+        {
+          "passage_id": "ANG-0006:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 6930,
+            "length_utf16": 414
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Upstream default no-selling and optional per-shop payment cap; compare legacy merchant prose.",
+          "verification_issue_key": "STORE-SELLING-DEFAULT"
+        },
+        {
+          "passage_id": "ANG-0006:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 7346,
+            "length_utf16": 224
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify proprietor metadata, payment cap display, item list and quoted prices."
+        },
+        {
+          "passage_id": "ANG-0006:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 7572,
+            "length_utf16": 215
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify in-store help and which dungeon actions are disabled."
+        },
+        {
+          "passage_id": "ANG-0006:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 7789,
+            "length_utf16": 639
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify turnover interval, dungeon-only restocking, buyback exposure and forced stock reset/retirement."
+        },
+        {
+          "passage_id": "ANG-0006:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 8430,
+            "length_utf16": 375
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify acceptance of unknown vs known harmful items and whether store giving/sale identifies flavors or runes."
+        },
+        {
+          "passage_id": "ANG-0006:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 8807,
+            "length_utf16": 68
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 8877,
+            "length_utf16": 279
+          },
+          "targets": [
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/food-and-mushrooms",
+              "section": "Angband Catalog",
+              "article": "Food and Mushrooms"
+            },
+            {
+              "article_id": "cat/digging-tools",
+              "section": "Angband Catalog",
+              "article": "Digging Tools"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "General assortment and stable restocking pool are candidate coverage."
+        },
+        {
+          "passage_id": "ANG-0006:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 9158,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 9216,
+            "length_utf16": 321
+          },
+          "targets": [
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify depth-gated stock and buyback-only subtypes at the armor shop."
+        },
+        {
+          "passage_id": "ANG-0006:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 9539,
+            "length_utf16": 64
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 9605,
+            "length_utf16": 316
+          },
+          "targets": [
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify melee, ranged and ammunition stock, including player-sold exceptions."
+        },
+        {
+          "passage_id": "ANG-0006:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 9923,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 9987,
+            "length_utf16": 172
+          },
+          "targets": [
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify basic books in stock and purchase of dungeon books."
+        },
+        {
+          "passage_id": "ANG-0006:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 10161,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 10229,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify alchemy shop’s item families."
+        },
+        {
+          "passage_id": "ANG-0006:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 10317,
+            "length_utf16": 76
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 10395,
+            "length_utf16": 302
+          },
+          "targets": [
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify accessory/device stock and whether returning an empty device lets the player repurchase it charged."
+        },
+        {
+          "passage_id": "ANG-0006:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 10699,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 10767,
+            "length_utf16": 252
+          },
+          "targets": [
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify price premium, exceptional stock and artifact exclusion."
+        },
+        {
+          "passage_id": "ANG-0006:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 11021,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 11073,
+            "length_utf16": 137
+          },
+          "targets": [
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "The eighth legacy slot is noncommercial personal storage; verify current scope and carrying interaction."
+        },
+        {
+          "passage_id": "ANG-0006:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 11212,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 11251,
+            "length_utf16": 185
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "First descent after buying essentials; confirm actual input.",
+          "parallel_evidence": [
+            "AOS-0515:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 11438,
+            "length_utf16": 672
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare depth scale, replacement of exited regions and monster transitions between floors.",
+          "parallel_evidence": [
+            "AOS-0515:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 12112,
+            "length_utf16": 153
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Exploration balances treasure and encounters.",
+          "parallel_evidence": [
+            "AOS-0515:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 12267,
+            "length_utf16": 378
+          },
+          "targets": [
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Distinguish room light and carried light; verify affected actions including disarm, reading and casting.",
+          "parallel_evidence": [
+            "AOS-0515:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 12647,
+            "length_utf16": 484
+          },
+          "targets": [
+            {
+              "article_id": "cat/light-sources",
+              "section": "Angband Catalog",
+              "article": "Light Sources"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify depletion, warnings, refueling method, reserves and lasting light.",
+          "parallel_evidence": [
+            "AOS-0515:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 13133,
+            "length_utf16": 269
+          },
+          "targets": [
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify configured darkness affinity and exceptions to light-related bonuses.",
+          "parallel_evidence": [
+            "AOS-0515:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 13404,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 13463,
+            "length_utf16": 304
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Narrative explanation only; not evidence for a spawn algorithm.",
+          "parallel_evidence": [
+            "AOS-0517:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 13769,
+            "length_utf16": 331
+          },
+          "targets": [
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify terrain exclusions, creature overlap, pile option and stack limit.",
+          "parallel_evidence": [
+            "AOS-0517:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 14102,
+            "length_utf16": 508
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify pickup, slot and stack caps, and gear swaps when full.",
+          "parallel_evidence": [
+            "AOS-0517:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 14612,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 14647,
+            "length_utf16": 308
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify weight, strength threshold, slowing and any hard capacity limit.",
+          "parallel_evidence": [
+            "AOS-0517:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 14957,
+            "length_utf16": 858
+          },
+          "targets": [
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify floor use, random flavors, effective testing conditions and unknown store marker.",
+          "parallel_evidence": [
+            "AOS-0517:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 15817,
+            "length_utf16": 281
+          },
+          "targets": [
+            {
+              "article_id": "cat/chests",
+              "section": "Angband Catalog",
+              "article": "Chests"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check locks, traps, drops and whether carried chests can be manipulated.",
+          "parallel_evidence": [
+            "AOS-0517:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 16100,
+            "length_utf16": 833
+          },
+          "targets": [
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Recall supply, initial inventory, direction, depth, delay, marker and cancellation.",
+          "parallel_evidence": [
+            "AOS-0517:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 16935,
+            "length_utf16": 388
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify syntax, length and visible truncation.",
+          "parallel_evidence": [
+            "AOS-0517:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 17325,
+            "length_utf16": 982
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/cursed-items",
+              "section": "Game Reference",
+              "article": "Cursed Items"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Distinguish player text from generated knowledge, curse, device and ignore indicators.",
+          "parallel_evidence": [
+            "AOS-0517:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 18309,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/rings",
+              "section": "Angband Catalog",
+              "article": "Rings"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Depth-related rumors are verification leads only.",
+          "parallel_evidence": [
+            "AOS-0517:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 18409,
+            "length_utf16": 224
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "cat/food-and-mushrooms",
+              "section": "Angband Catalog",
+              "article": "Food and Mushrooms"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Practical unknown-object caution; validate food effects and item-disguised monsters independently.",
+          "parallel_evidence": [
+            "AOS-0517:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 18635,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 18666,
+            "length_utf16": 280
+          },
+          "targets": [
+            {
+              "article_id": "gr/cursed-items",
+              "section": "Game Reference",
+              "article": "Cursed Items"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check eligible gear, modified properties and intermittent curse effects.",
+          "parallel_evidence": [
+            "AOS-0519:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 18948,
+            "length_utf16": 313
+          },
+          "targets": [
+            {
+              "article_id": "gr/cursed-items",
+              "section": "Game Reference",
+              "article": "Cursed Items"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Evaluate trading off curses against useful properties; verify fragility and destruction conditions.",
+          "parallel_evidence": [
+            "AOS-0519:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 19263,
+            "length_utf16": 13
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 19278,
+            "length_utf16": 271
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "cat/gold-and-treasure",
+              "section": "Angband Catalog",
+              "article": "Gold and Treasure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify quartz/magma treasure and comparative yields.",
+          "parallel_evidence": [
+            "AOS-0521:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 19551,
+            "length_utf16": 312
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "cat/digging-tools",
+              "section": "Angband Catalog",
+              "article": "Digging Tools"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Distinguish digging modifiers, equipment requirements and possible melee use.",
+          "parallel_evidence": [
+            "AOS-0521:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 19865,
+            "length_utf16": 555
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify excavation route and relative hardness; no universal break-even depth.",
+          "parallel_evidence": [
+            "AOS-0521:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 20422,
+            "length_utf16": 206
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify embedded treasure detection and affected area.",
+          "parallel_evidence": [
+            "AOS-0521:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 20630,
+            "length_utf16": 197
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify strength, weapon weight and terrain modifier interactions.",
+          "parallel_evidence": [
+            "AOS-0521:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 20829,
+            "length_utf16": 458
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check trapping scenarios, disconnected stairs and possible excavation escape.",
+          "parallel_evidence": [
+            "AOS-0521:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 21289,
+            "length_utf16": 297
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Vault rumor is not proof of entry rules or permanent-rock excavation.",
+          "parallel_evidence": [
+            "AOS-0521:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 21588,
+            "length_utf16": 11
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:77",
+          "ordinal": 77,
+          "locator": {
+            "start_utf16": 21601,
+            "length_utf16": 460
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify stepping triggers, failure activation and categories.",
+          "parallel_evidence": [
+            "AOS-0523:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:78",
+          "ordinal": 78,
+          "locator": {
+            "start_utf16": 22063,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:79",
+          "ordinal": 79,
+          "locator": {
+            "start_utf16": 22102,
+            "length_utf16": 647
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify passive discovery, active detection and boundary label logic.",
+          "parallel_evidence": [
+            "AOS-0523:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:80",
+          "ordinal": 80,
+          "locator": {
+            "start_utf16": 22751,
+            "length_utf16": 262
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check whether monster-created traps can invalidate prior detection coverage.",
+          "parallel_evidence": [
+            "AOS-0523:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:81",
+          "ordinal": 81,
+          "locator": {
+            "start_utf16": 23015,
+            "length_utf16": 91
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:82",
+          "ordinal": 82,
+          "locator": {
+            "start_utf16": 23108,
+            "length_utf16": 310
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check positional stair use and controls; no assumption that symbols and commands match across clients.",
+          "parallel_evidence": [
+            "AOS-0525:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:83",
+          "ordinal": 83,
+          "locator": {
+            "start_utf16": 23420,
+            "length_utf16": 340
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare minimum natural stair counts with command documentation; verify durability and generation exceptions.",
+          "parallel_evidence": [
+            "AOS-0525:2"
+          ],
+          "verification_issue_key": "STAIR-MINIMUM-COUNTS"
+        },
+        {
+          "passage_id": "ANG-0006:84",
+          "ordinal": 84,
+          "locator": {
+            "start_utf16": 23762,
+            "length_utf16": 448
+          },
+          "targets": [
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify automatic discovery claim and disguised entrances to hidden rooms/corridors.",
+          "parallel_evidence": [
+            "AOS-0525:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:85",
+          "ordinal": 85,
+          "locator": {
+            "start_utf16": 24212,
+            "length_utf16": 155
+          },
+          "targets": [
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify which actors open hidden doors and what state remains.",
+          "parallel_evidence": [
+            "AOS-0525:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:86",
+          "ordinal": 86,
+          "locator": {
+            "start_utf16": 24369,
+            "length_utf16": 36
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:87",
+          "ordinal": 87,
+          "locator": {
+            "start_utf16": 24407,
+            "length_utf16": 51
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:88",
+          "ordinal": 88,
+          "locator": {
+            "start_utf16": 24460,
+            "length_utf16": 158
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify initial danger notification and toggle.",
+          "parallel_evidence": [
+            "AOS-0527:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:89",
+          "ordinal": 89,
+          "locator": {
+            "start_utf16": 24620,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces corresponding table; note exact messages belong to game-text verification."
+        },
+        {
+          "passage_id": "ANG-0006:90",
+          "ordinal": 90,
+          "locator": {
+            "start_utf16": 24649,
+            "length_utf16": 472
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Nine danger labels from quiet to highest alarm; do not import upstream messages as current text.",
+          "parallel_evidence": [
+            "AOS-0527:3",
+            "AOS-0527:4",
+            "AOS-0527:5",
+            "AOS-0527:6",
+            "AOS-0527:7",
+            "AOS-0527:8",
+            "AOS-0527:9",
+            "AOS-0527:10",
+            "AOS-0527:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:91",
+          "ordinal": 91,
+          "locator": {
+            "start_utf16": 25123,
+            "length_utf16": 353
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify depth scaling and whether danger captures initial population rather than later spawns/deaths.",
+          "parallel_evidence": [
+            "AOS-0527:12"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:92",
+          "ordinal": 92,
+          "locator": {
+            "start_utf16": 25478,
+            "length_utf16": 148
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify exploration threshold for treasure signal.",
+          "parallel_evidence": [
+            "AOS-0527:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:93",
+          "ordinal": 93,
+          "locator": {
+            "start_utf16": 25628,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces corresponding table; note exact messages belong to game-text verification."
+        },
+        {
+          "passage_id": "ANG-0006:94",
+          "ordinal": 94,
+          "locator": {
+            "start_utf16": 25657,
+            "length_utf16": 536
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Nine treasure levels plus distinct artifact signal; verify tiers and exact messages.",
+          "parallel_evidence": [
+            "AOS-0527:15",
+            "AOS-0527:16",
+            "AOS-0527:17",
+            "AOS-0527:18",
+            "AOS-0527:19",
+            "AOS-0527:20",
+            "AOS-0527:21",
+            "AOS-0527:22",
+            "AOS-0527:23",
+            "AOS-0527:24"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:95",
+          "ordinal": 95,
+          "locator": {
+            "start_utf16": 26195,
+            "length_utf16": 186
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify loss option, exceptional indicator and treasure minimum when loss is disabled.",
+          "parallel_evidence": [
+            "AOS-0527:25"
+          ],
+          "verification_issue_key": "ARTIFACT-LOSS-VISIBILITY"
+        },
+        {
+          "passage_id": "ANG-0006:96",
+          "ordinal": 96,
+          "locator": {
+            "start_utf16": 26383,
+            "length_utf16": 379
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify repeat command, dual indicator and unknown marker.",
+          "parallel_evidence": [
+            "AOS-0527:26"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:97",
+          "ordinal": 97,
+          "locator": {
+            "start_utf16": 26764,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:98",
+          "ordinal": 98,
+          "locator": {
+            "start_utf16": 26795,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:99",
+          "ordinal": 99,
+          "locator": {
+            "start_utf16": 26830,
+            "length_utf16": 497
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/quests",
+              "section": "Game Reference",
+              "article": "Quests"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Upstream boss depth gates conflict with quest-centered legacy account; implementation still pending.",
+          "parallel_evidence": [
+            "AOS-0529:1"
+          ],
+          "verification_issue_key": "WINNING-OBJECTIVES"
+        },
+        {
+          "passage_id": "ANG-0006:100",
+          "ordinal": 100,
+          "locator": {
+            "start_utf16": 27329,
+            "length_utf16": 417
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Distinguish winner flag and optional play; ancillary rumors not promises.",
+          "parallel_evidence": [
+            "AOS-0529:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:101",
+          "ordinal": 101,
+          "locator": {
+            "start_utf16": 27748,
+            "length_utf16": 256
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify retirement, scores and the risk of death after achieving victory before documenting any exit command.",
+          "parallel_evidence": [
+            "AOS-0529:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:102",
+          "ordinal": 102,
+          "locator": {
+            "start_utf16": 28006,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:103",
+          "ordinal": 103,
+          "locator": {
+            "start_utf16": 28035,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section, index metadata, or substitution only."
+        },
+        {
+          "passage_id": "ANG-0006:104",
+          "ordinal": 104,
+          "locator": {
+            "start_utf16": 28079,
+            "length_utf16": 394
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare negative-HP threshold, irreversible death, added Blackguard exception, tombstone and inventory disclosure/export.",
+          "parallel_evidence": [
+            "AOS-0531:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:105",
+          "ordinal": 105,
+          "locator": {
+            "start_utf16": 28475,
+            "length_utf16": 195
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify options-only state and whether new-character flow reuses it.",
+          "parallel_evidence": [
+            "AOS-0531:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0006:106",
+          "ordinal": 106,
+          "locator": {
+            "start_utf16": 28672,
+            "length_utf16": 383
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify optional recovery, full healing, relocation, markers and score ineligibility.",
+          "parallel_evidence": [
+            "AOS-0531:3"
+          ]
+        }
+      ]
+    }
+  ]
+}
