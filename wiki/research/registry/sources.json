@@ -1,0 +1,3216 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "AOS-0438",
+      "title": "Getting Started",
+      "url": "https://angbandos.skarstech.com/wiki/getting-started/",
+      "modified": "2023-05-22T23:26:26",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 438
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": true,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0440",
+      "title": "Some Basic Game Hints",
+      "url": "https://angbandos.skarstech.com/wiki/some-basic-game-hints/",
+      "modified": "2023-05-22T23:26:56",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 440
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": true,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0500",
+      "title": "The Town Level",
+      "url": "https://angbandos.skarstech.com/wiki/the-town-level/",
+      "modified": "2023-05-23T02:57:41",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 500
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0459",
+      "title": "Skills",
+      "url": "https://angbandos.skarstech.com/wiki/skills/",
+      "modified": "2023-05-22T23:43:14",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 459
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0457",
+      "title": "Stats",
+      "url": "https://angbandos.skarstech.com/wiki/stats/",
+      "modified": "2023-05-23T00:03:02",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 457
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0482",
+      "title": "Items",
+      "url": "https://angbandos.skarstech.com/wiki/items/",
+      "modified": "2023-05-23T00:06:26",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 482
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0513",
+      "title": "Town Buildings",
+      "url": "https://angbandos.skarstech.com/wiki/town-buildings/",
+      "modified": "2023-05-23T03:01:02",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 513
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0511",
+      "title": "Townspeople",
+      "url": "https://angbandos.skarstech.com/wiki/townspeople/",
+      "modified": "2023-05-23T03:00:32",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 511
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0509",
+      "title": "Monsters",
+      "url": "https://angbandos.skarstech.com/wiki/monsters-2/",
+      "modified": "2023-05-23T03:00:02",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 509
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0507",
+      "title": "Objects",
+      "url": "https://angbandos.skarstech.com/wiki/objects/",
+      "modified": "2023-05-23T02:59:42",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 507
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0952",
+      "title": "Character Class Abilities",
+      "url": "https://angbandos.skarstech.com/wiki/character-class-abilities/",
+      "modified": "2026-06-02T16:06:40",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 952
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0950",
+      "title": "Attributes",
+      "url": "https://angbandos.skarstech.com/wiki/attributes/",
+      "modified": "2026-06-02T16:06:26",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 950
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0947",
+      "title": "Attribute Filters",
+      "url": "https://angbandos.skarstech.com/wiki/attribute-filters/",
+      "modified": "2026-06-02T16:05:42",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 947
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0945",
+      "title": "Attacks",
+      "url": "https://angbandos.skarstech.com/wiki/attacks-2/",
+      "modified": "2026-06-02T16:05:19",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 945
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0943",
+      "title": "Artifact-Bias Weighted Randoms",
+      "url": "https://angbandos.skarstech.com/wiki/artifactbiasweightedrandoms/",
+      "modified": "2026-06-02T16:06:04",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 943
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0941",
+      "title": "Animations",
+      "url": "https://angbandos.skarstech.com/wiki/animations/",
+      "modified": "2026-06-02T16:04:51",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 941
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0939",
+      "title": "Activations",
+      "url": "https://angbandos.skarstech.com/wiki/activations/",
+      "modified": "2026-06-02T16:04:27",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 939
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0937",
+      "title": "Dungeons",
+      "url": "https://angbandos.skarstech.com/wiki/dungeons/",
+      "modified": "2026-06-02T16:03:33",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 937
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0931",
+      "title": "Developer Design Notes and Insights",
+      "url": "https://angbandos.skarstech.com/wiki/developer-design-notes-and-insights/",
+      "modified": "2026-06-02T16:10:52",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 931
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0929",
+      "title": "Random Number Generation",
+      "url": "https://angbandos.skarstech.com/wiki/random-number-generation/",
+      "modified": "2026-06-02T16:10:27",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 929
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0888",
+      "title": "Artwork",
+      "url": "https://angbandos.skarstech.com/wiki/artwork/",
+      "modified": "2026-06-02T16:17:19",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 888
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0840",
+      "title": "How do I contribute to the game?",
+      "url": "https://angbandos.skarstech.com/wiki/how-do-i-contribute-to-the-game/",
+      "modified": "2023-05-25T02:18:35",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 840
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0838",
+      "title": "How do I compile the game?",
+      "url": "https://angbandos.skarstech.com/wiki/how-do-i-compile-the-game/",
+      "modified": "2023-05-25T02:17:56",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 838
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0836",
+      "title": "How do I get a copy of the source code?",
+      "url": "https://angbandos.skarstech.com/wiki/how-do-i-get-a-copy-of-the-source-code/",
+      "modified": "2023-05-25T02:17:41",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 836
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0834",
+      "title": "How do I suggest an idea/feature?",
+      "url": "https://angbandos.skarstech.com/wiki/how-do-i-suggest-an-idea-feature/",
+      "modified": "2023-05-25T02:17:14",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 834
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0832",
+      "title": "What are the current plans for the game?",
+      "url": "https://angbandos.skarstech.com/wiki/what-are-the-current-plans-for-the-game/",
+      "modified": "2023-05-25T02:17:01",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 832
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0830",
+      "title": "Is there a way to disable that thing that pops up when you hit the enter key?",
+      "url": "https://angbandos.skarstech.com/wiki/is-there-a-way-to-disable-that-thing-that-pops-up-when-you-hit-the-enter-key/",
+      "modified": "2023-05-25T02:16:45",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 830
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0828",
+      "title": "Dark monsters are hard to see",
+      "url": "https://angbandos.skarstech.com/wiki/dark-monsters-are-hard-to-see/",
+      "modified": "2023-05-25T02:16:28",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 828
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0826",
+      "title": "How do I report a bug?",
+      "url": "https://angbandos.skarstech.com/wiki/how-do-i-report-a-bug/",
+      "modified": "2023-05-25T02:16:14",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 826
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0817",
+      "title": "Don’t forget your Ranged Attacks!",
+      "url": "https://angbandos.skarstech.com/wiki/dont-forget-your-ranged-attacks/",
+      "modified": "2023-05-25T02:10:17",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 817
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0815",
+      "title": "Take a Break",
+      "url": "https://angbandos.skarstech.com/wiki/take-a-break/",
+      "modified": "2023-05-25T02:09:16",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 815
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0813",
+      "title": "Item Collecting",
+      "url": "https://angbandos.skarstech.com/wiki/item-collecting/",
+      "modified": "2023-05-25T02:09:02",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 813
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0811",
+      "title": "Start from the Beginning",
+      "url": "https://angbandos.skarstech.com/wiki/start-from-the-beginning/",
+      "modified": "2023-05-25T02:08:50",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 811
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0809",
+      "title": "Information Awareness",
+      "url": "https://angbandos.skarstech.com/wiki/information-awareness/",
+      "modified": "2023-05-25T02:08:37",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 809
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0807",
+      "title": "RUN AWAY!",
+      "url": "https://angbandos.skarstech.com/wiki/run-away/",
+      "modified": "2023-05-25T02:08:24",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 807
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0788",
+      "title": "Regarding Artifacts",
+      "url": "https://angbandos.skarstech.com/wiki/regarding-artifacts/",
+      "modified": "2023-05-25T02:01:05",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 788
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0786",
+      "title": "The monster barely matters",
+      "url": "https://angbandos.skarstech.com/wiki/the-monster-barely-matters/",
+      "modified": "2023-05-25T02:00:47",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 786
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0784",
+      "title": "On Depth and Item Value",
+      "url": "https://angbandos.skarstech.com/wiki/on-depth-and-item-value/",
+      "modified": "2023-05-25T02:00:30",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 784
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0782",
+      "title": "Try a Different Strategy",
+      "url": "https://angbandos.skarstech.com/wiki/try-a-different-strategy/",
+      "modified": "2023-05-25T02:00:16",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 782
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0780",
+      "title": "Black Market Deals",
+      "url": "https://angbandos.skarstech.com/wiki/black-market-deals/",
+      "modified": "2023-05-25T02:00:04",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 780
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0778",
+      "title": "Level 1 is still there",
+      "url": "https://angbandos.skarstech.com/wiki/level-1-is-still-there/",
+      "modified": "2023-05-25T01:59:52",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 778
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0776",
+      "title": "Get away NOW!",
+      "url": "https://angbandos.skarstech.com/wiki/get-away-now/",
+      "modified": "2023-05-25T01:59:38",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 776
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0774",
+      "title": "You can RUN AWAY",
+      "url": "https://angbandos.skarstech.com/wiki/you-can-run-away/",
+      "modified": "2023-05-25T01:59:27",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 774
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0772",
+      "title": "The dungeon is dark",
+      "url": "https://angbandos.skarstech.com/wiki/the-dungeon-is-dark/",
+      "modified": "2023-05-25T01:59:14",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 772
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0770",
+      "title": "Identifying your items",
+      "url": "https://angbandos.skarstech.com/wiki/identifying-your-items/",
+      "modified": "2023-05-25T01:59:00",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 770
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0768",
+      "title": "An item you don’t use is useless",
+      "url": "https://angbandos.skarstech.com/wiki/an-item-you-dont-use-is-useless/",
+      "modified": "2023-05-25T01:58:45",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 768
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0766",
+      "title": "Stockpile!",
+      "url": "https://angbandos.skarstech.com/wiki/stockpile/",
+      "modified": "2023-05-25T01:58:33",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 766
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0764",
+      "title": "Rangers have a bow",
+      "url": "https://angbandos.skarstech.com/wiki/rangers-have-a-bow/",
+      "modified": "2023-05-25T01:58:21",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 764
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0762",
+      "title": "Use that stuff",
+      "url": "https://angbandos.skarstech.com/wiki/use-that-stuff/",
+      "modified": "2023-05-25T01:58:04",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 762
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0760",
+      "title": "Focus!",
+      "url": "https://angbandos.skarstech.com/wiki/focus/",
+      "modified": "2023-05-25T01:52:54",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 760
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0758",
+      "title": "Start simple",
+      "url": "https://angbandos.skarstech.com/wiki/start-simple/",
+      "modified": "2023-05-25T01:52:34",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 758
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0751",
+      "title": "What to avoid",
+      "url": "https://angbandos.skarstech.com/wiki/what-to-avoid/",
+      "modified": "2023-05-25T01:50:49",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 751
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0749",
+      "title": "What to ignore",
+      "url": "https://angbandos.skarstech.com/wiki/what-to-ignore/",
+      "modified": "2023-05-25T01:50:31",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 749
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0747",
+      "title": "What to kill",
+      "url": "https://angbandos.skarstech.com/wiki/what-to-kill/",
+      "modified": "2023-05-25T01:50:09",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 747
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0745",
+      "title": "The first trip",
+      "url": "https://angbandos.skarstech.com/wiki/the-first-trip/",
+      "modified": "2023-05-25T01:49:42",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 745
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0739",
+      "title": "Summary",
+      "url": "https://angbandos.skarstech.com/wiki/summary/",
+      "modified": "2023-05-25T01:47:44",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 739
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0737",
+      "title": "Missile Damage",
+      "url": "https://angbandos.skarstech.com/wiki/missile-damage/",
+      "modified": "2023-05-25T01:47:24",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 737
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0735",
+      "title": "A Fighting Chance",
+      "url": "https://angbandos.skarstech.com/wiki/a-fighting-chance/",
+      "modified": "2023-05-25T01:47:09",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-004.json",
+      "locator": {
+        "wordpress_id": 735
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0726",
+      "title": "Surviving to Dungeon Level 31 / 36",
+      "url": "https://angbandos.skarstech.com/wiki/surviving-to-clvl-31-dlvl-36/",
+      "modified": "2023-07-09T19:01:38",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 726
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0724",
+      "title": "Face-palm Tips",
+      "url": "https://angbandos.skarstech.com/wiki/face-palm-tips/",
+      "modified": "2023-05-25T02:01:31",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 724
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0722",
+      "title": "On Bad Luck",
+      "url": "https://angbandos.skarstech.com/wiki/on-bad-luck/",
+      "modified": "2023-05-25T01:43:29",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 722
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0720",
+      "title": "Plan to be deep",
+      "url": "https://angbandos.skarstech.com/wiki/plan-to-be-deep/",
+      "modified": "2023-05-25T01:51:09",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 720
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0718",
+      "title": "Fighting Power",
+      "url": "https://angbandos.skarstech.com/wiki/fighting-power/",
+      "modified": "2023-05-25T01:42:43",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 718
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0709",
+      "title": "The basics",
+      "url": "https://angbandos.skarstech.com/wiki/the-basics-2/",
+      "modified": "2023-05-25T01:48:06",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 709
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0649",
+      "title": "Command Counts",
+      "url": "https://angbandos.skarstech.com/wiki/command-counts-2/",
+      "modified": "2023-05-23T03:49:58",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 649
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0647",
+      "title": "Special Keys",
+      "url": "https://angbandos.skarstech.com/wiki/special-keys-2/",
+      "modified": "2023-05-23T03:49:40",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 647
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0645",
+      "title": "User Pref File Commands",
+      "url": "https://angbandos.skarstech.com/wiki/user-pref-file-commands/",
+      "modified": "2023-05-23T03:49:13",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 645
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0642",
+      "title": "Extra Commands",
+      "url": "https://angbandos.skarstech.com/wiki/extra-commands/",
+      "modified": "2023-05-23T03:48:50",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 642
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0640",
+      "title": "Help Commands",
+      "url": "https://angbandos.skarstech.com/wiki/help-commands/",
+      "modified": "2023-05-23T03:46:56",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 640
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0638",
+      "title": "Saving and Exiting Commands",
+      "url": "https://angbandos.skarstech.com/wiki/saving-and-exiting-commands/",
+      "modified": "2023-05-23T03:46:06",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 638
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0636",
+      "title": "Game Status Commands",
+      "url": "https://angbandos.skarstech.com/wiki/game-status-commands/",
+      "modified": "2023-05-23T03:45:41",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 636
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0634",
+      "title": "Message Commands",
+      "url": "https://angbandos.skarstech.com/wiki/message-commands/",
+      "modified": "2023-05-23T03:44:27",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 634
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0632",
+      "title": "Looking Commands",
+      "url": "https://angbandos.skarstech.com/wiki/looking-commands/",
+      "modified": "2023-05-23T03:43:59",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 632
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0630",
+      "title": "Throwing and Missile Weapons",
+      "url": "https://angbandos.skarstech.com/wiki/throwing-and-missile-weapons/",
+      "modified": "2023-05-23T03:43:10",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 630
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0628",
+      "title": "Magical Object Commands",
+      "url": "https://angbandos.skarstech.com/wiki/magical-object-commands/",
+      "modified": "2023-05-23T03:42:14",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 628
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0626",
+      "title": "Object Manipulation Commands",
+      "url": "https://angbandos.skarstech.com/wiki/object-manipulation-commands/",
+      "modified": "2023-05-23T03:41:33",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 626
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0624",
+      "title": "Spell Commands",
+      "url": "https://angbandos.skarstech.com/wiki/spell-commands/",
+      "modified": "2023-05-23T03:40:31",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 624
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0622",
+      "title": "Alter Commands",
+      "url": "https://angbandos.skarstech.com/wiki/alter-commands/",
+      "modified": "2023-05-23T03:39:57",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 622
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0620",
+      "title": "Resting Commands",
+      "url": "https://angbandos.skarstech.com/wiki/resting-commands/",
+      "modified": "2023-05-23T03:39:06",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 620
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0618",
+      "title": "Movement Commands",
+      "url": "https://angbandos.skarstech.com/wiki/movement-commands/",
+      "modified": "2023-05-23T03:38:28",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 618
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0616",
+      "title": "Inventory Commands",
+      "url": "https://angbandos.skarstech.com/wiki/inventory-commands/",
+      "modified": "2023-05-23T03:37:48",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 616
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0606",
+      "title": "Shape Changes",
+      "url": "https://angbandos.skarstech.com/wiki/shape-changes/",
+      "modified": "2023-05-23T03:33:13",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 606
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0604",
+      "title": "Selection of Objects",
+      "url": "https://angbandos.skarstech.com/wiki/selection-of-objects/",
+      "modified": "2023-05-23T03:32:54",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 604
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0602",
+      "title": "Command Counts",
+      "url": "https://angbandos.skarstech.com/wiki/command-counts/",
+      "modified": "2023-05-23T03:32:40",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 602
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0600",
+      "title": "Special Keys",
+      "url": "https://angbandos.skarstech.com/wiki/special-keys/",
+      "modified": "2023-05-23T03:32:24",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 600
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0598",
+      "title": "Roguelike Keyset Command Summary",
+      "url": "https://angbandos.skarstech.com/wiki/roguelike-keyset-command-summary/",
+      "modified": "2023-05-23T03:32:03",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 598
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0596",
+      "title": "Original Keyset Command Summary",
+      "url": "https://angbandos.skarstech.com/wiki/original-keyset-command-summary/",
+      "modified": "2023-05-23T03:31:44",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 596
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0579",
+      "title": "Ego Boots:",
+      "url": "https://angbandos.skarstech.com/wiki/ego-boots/",
+      "modified": "2023-05-23T03:25:26",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 579
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0577",
+      "title": "Ego Gloves:",
+      "url": "https://angbandos.skarstech.com/wiki/ego-gloves/",
+      "modified": "2023-05-23T03:24:52",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 577
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0575",
+      "title": "Ego Cloaks:",
+      "url": "https://angbandos.skarstech.com/wiki/ego-cloaks/",
+      "modified": "2023-05-23T03:24:23",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 575
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0573",
+      "title": "Ego Helms:",
+      "url": "https://angbandos.skarstech.com/wiki/ego-helms/",
+      "modified": "2023-05-23T03:23:55",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 573
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0571",
+      "title": "Ego Armors and Shields:",
+      "url": "https://angbandos.skarstech.com/wiki/ego-armors-and-shields/",
+      "modified": "2023-05-23T03:23:12",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 571
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0569",
+      "title": "Ego Missile Launchers and Ammo:",
+      "url": "https://angbandos.skarstech.com/wiki/ego-missile-launchers-and-ammo/",
+      "modified": "2023-05-23T03:22:41",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 569
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0567",
+      "title": "Ego Melee Weapons:",
+      "url": "https://angbandos.skarstech.com/wiki/ego-melee-weapons/",
+      "modified": "2023-05-23T03:22:09",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 567
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0565",
+      "title": "Ego weapons and armor",
+      "url": "https://angbandos.skarstech.com/wiki/ego-weapons-and-armor/",
+      "modified": "2023-05-23T03:20:32",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 565
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0563",
+      "title": "A note on speed",
+      "url": "https://angbandos.skarstech.com/wiki/a-note-on-speed/",
+      "modified": "2023-05-23T03:20:12",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 563
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0561",
+      "title": "Non-melee attacks and resistances",
+      "url": "https://angbandos.skarstech.com/wiki/non-melee-attacks-and-resistances/",
+      "modified": "2023-05-23T03:19:55",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 561
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0559",
+      "title": "Monster status effects",
+      "url": "https://angbandos.skarstech.com/wiki/monster-status-effects/",
+      "modified": "2023-05-23T03:19:20",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 559
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0557",
+      "title": "Your Armor Class",
+      "url": "https://angbandos.skarstech.com/wiki/your-armor-class/",
+      "modified": "2023-05-23T03:19:04",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 557
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0554",
+      "title": "Your Weapon",
+      "url": "https://angbandos.skarstech.com/wiki/your-weapon/",
+      "modified": "2023-05-23T03:18:47",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 554
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0552",
+      "title": "Monster Memories",
+      "url": "https://angbandos.skarstech.com/wiki/monster-memories/",
+      "modified": "2023-05-23T03:17:57",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 552
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0531",
+      "title": "Upon Death and Dying",
+      "url": "https://angbandos.skarstech.com/wiki/upon-death-and-dying/",
+      "modified": "2023-05-23T03:04:25",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 531
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0529",
+      "title": "Winning The Game",
+      "url": "https://angbandos.skarstech.com/wiki/winning-the-game/",
+      "modified": "2023-05-23T03:04:01",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 529
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0527",
+      "title": "Level and object feelings",
+      "url": "https://angbandos.skarstech.com/wiki/level-and-object-feelings/",
+      "modified": "2023-05-23T03:03:41",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 527
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0525",
+      "title": "Staircases, Secret Doors, Passages, and Rooms",
+      "url": "https://angbandos.skarstech.com/wiki/staircases-secret-doors-passages-and-rooms/",
+      "modified": "2023-05-23T03:02:48",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 525
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0523",
+      "title": "Traps",
+      "url": "https://angbandos.skarstech.com/wiki/traps/",
+      "modified": "2023-05-23T03:02:32",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 523
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0521",
+      "title": "Mining",
+      "url": "https://angbandos.skarstech.com/wiki/mining/",
+      "modified": "2023-05-23T03:02:17",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 521
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0519",
+      "title": "Cursed Objects",
+      "url": "https://angbandos.skarstech.com/wiki/cursed-objects/",
+      "modified": "2023-05-23T03:02:03",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 519
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0517",
+      "title": "Objects Found In The Dungeon",
+      "url": "https://angbandos.skarstech.com/wiki/objects-found-in-the-dungeon/",
+      "modified": "2023-05-23T03:01:48",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 517
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0515",
+      "title": "Within The Dungeon",
+      "url": "https://angbandos.skarstech.com/wiki/within-the-dungeon/",
+      "modified": "2023-05-23T03:01:29",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 515
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0505",
+      "title": "Features that block line of sight",
+      "url": "https://angbandos.skarstech.com/wiki/features-that-block-line-of-sight/",
+      "modified": "2023-05-23T02:59:23",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 505
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0503",
+      "title": "Features that do not block line of sight",
+      "url": "https://angbandos.skarstech.com/wiki/features-that-do-not-block-line-of-sight/",
+      "modified": "2023-05-23T02:59:01",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 503
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0492",
+      "title": "Symbols On Your Map",
+      "url": "https://angbandos.skarstech.com/wiki/symbols-on-your-map/",
+      "modified": "2023-05-23T02:58:23",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 492
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0467",
+      "title": "Character Name",
+      "url": "https://angbandos.skarstech.com/wiki/character-name/",
+      "modified": "2023-05-22T23:45:39",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 467
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0465",
+      "title": "Stat rollers",
+      "url": "https://angbandos.skarstech.com/wiki/stat-rollers/",
+      "modified": "2023-05-22T23:45:17",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 465
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0463",
+      "title": "Ability Tables",
+      "url": "https://angbandos.skarstech.com/wiki/ability-tables/",
+      "modified": "2023-05-22T23:44:57",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 463
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0461",
+      "title": "Stat Bonus Tables",
+      "url": "https://angbandos.skarstech.com/wiki/stat-bonus-tables/",
+      "modified": "2023-05-22T23:44:19",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 461
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0455",
+      "title": "Classes",
+      "url": "https://angbandos.skarstech.com/wiki/classes-2/",
+      "modified": "2023-05-23T00:02:23",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 455
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0451",
+      "title": "Character Characteristics",
+      "url": "https://angbandos.skarstech.com/wiki/character-characteristics/",
+      "modified": "2023-05-22T23:38:04",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 451
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0436",
+      "title": "The Aim of the Game",
+      "url": "https://angbandos.skarstech.com/wiki/the-aim-of-the-game/",
+      "modified": "2023-05-22T23:26:00",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 436
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0434",
+      "title": "The Basics",
+      "url": "https://angbandos.skarstech.com/wiki/the-basics/",
+      "modified": "2023-05-22T23:25:18",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 434
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0363",
+      "title": "Prayers",
+      "url": "https://angbandos.skarstech.com/wiki/prayers/",
+      "modified": "2023-05-05T14:07:14",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 363
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0361",
+      "title": "Spells",
+      "url": "https://angbandos.skarstech.com/wiki/spells/",
+      "modified": "2023-05-05T14:06:46",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 361
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0359",
+      "title": "Attacks",
+      "url": "https://angbandos.skarstech.com/wiki/attacks/",
+      "modified": "2023-05-05T14:06:21",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 359
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0357",
+      "title": "Classes",
+      "url": "https://angbandos.skarstech.com/wiki/classes/",
+      "modified": "2023-05-05T14:06:05",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 357
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0355",
+      "title": "Races Bonus Tables",
+      "url": "https://angbandos.skarstech.com/wiki/races-2/",
+      "modified": "2023-07-08T20:32:40",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 355
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0353",
+      "title": "Debug Command Descriptions",
+      "url": "https://angbandos.skarstech.com/wiki/debug-command-descriptions/",
+      "modified": "2023-05-04T23:58:42",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 353
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0350",
+      "title": "Frequently Asked Questions",
+      "url": "https://angbandos.skarstech.com/wiki/frequently-asked-questions/",
+      "modified": "2023-05-25T02:19:09",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 350
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0347",
+      "title": "A Players’ Guide to Angband",
+      "url": "https://angbandos.skarstech.com/wiki/a-players-guide-to-angband/",
+      "modified": "2023-05-25T01:44:49",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 347
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0339",
+      "title": "Command Descriptions",
+      "url": "https://angbandos.skarstech.com/wiki/command-descriptions/",
+      "modified": "2023-05-23T03:50:29",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 339
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0337",
+      "title": "Playing the Game",
+      "url": "https://angbandos.skarstech.com/wiki/playing-the-game/",
+      "modified": "2023-05-23T03:34:15",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 337
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0335",
+      "title": "Attacking monsters",
+      "url": "https://angbandos.skarstech.com/wiki/attacking-monsters/",
+      "modified": "2023-05-23T03:27:04",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 335
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0333",
+      "title": "Exploring the Dungeon",
+      "url": "https://angbandos.skarstech.com/wiki/exploring-the-dungeon/",
+      "modified": "2023-05-23T03:17:05",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 333
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0331",
+      "title": "Creating a Character",
+      "url": "https://angbandos.skarstech.com/wiki/creating-a-character/",
+      "modified": "2023-05-23T00:05:08",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 331
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0329",
+      "title": "A quick demonstration",
+      "url": "https://angbandos.skarstech.com/wiki/a-quick-demonstration/",
+      "modified": "2023-05-04T23:49:28",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 329
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0183",
+      "title": "Potions",
+      "url": "https://angbandos.skarstech.com/wiki/potions/",
+      "modified": "2023-05-03T14:35:13",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 183
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0181",
+      "title": "Monsters",
+      "url": "https://angbandos.skarstech.com/wiki/monsters/",
+      "modified": "2023-05-03T14:31:57",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 181
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0106",
+      "title": "Great Ones",
+      "url": "https://angbandos.skarstech.com/wiki/great-ones/",
+      "modified": "2022-11-29T00:30:13",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 106
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0077",
+      "title": "Wisdom",
+      "url": "https://angbandos.skarstech.com/wiki/wisdom/",
+      "modified": "2022-11-28T23:02:04",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 77
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0075",
+      "title": "Strength",
+      "url": "https://angbandos.skarstech.com/wiki/strength/",
+      "modified": "2022-11-28T23:01:04",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 75
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0073",
+      "title": "Intelligence",
+      "url": "https://angbandos.skarstech.com/wiki/intelligence/",
+      "modified": "2022-11-28T22:07:21",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 73
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0071",
+      "title": "Dexterity",
+      "url": "https://angbandos.skarstech.com/wiki/dexterity/",
+      "modified": "2022-11-28T22:07:05",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 71
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0069",
+      "title": "Constitution",
+      "url": "https://angbandos.skarstech.com/wiki/constitution/",
+      "modified": "2022-11-28T22:05:57",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 69
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0067",
+      "title": "Charisma",
+      "url": "https://angbandos.skarstech.com/wiki/charisma/",
+      "modified": "2022-11-28T22:05:26",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 67
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0061",
+      "title": "Ability Scores",
+      "url": "https://angbandos.skarstech.com/wiki/ability-scores/",
+      "modified": "2022-11-29T00:24:48",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 61
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0057",
+      "title": "Character Classes",
+      "url": "https://angbandos.skarstech.com/wiki/character-classes/",
+      "modified": "2022-11-29T00:49:24",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 57
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0935",
+      "title": "Game Designer",
+      "url": "https://angbandos.skarstech.com/wiki/game-designer/",
+      "modified": "2026-12-11T11:05:44",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 935
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-1078",
+      "title": "Products",
+      "url": "https://angbandos.skarstech.com/wiki/products/",
+      "modified": "2026-12-07T09:56:50",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 1078
+      },
+      "disposition": "excluded-nondocumentation",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-1030",
+      "title": "Knowledge Base",
+      "url": "https://angbandos.skarstech.com/wiki/kb/",
+      "modified": "2026-12-06T12:48:58",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 1030
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0975",
+      "title": "No Access",
+      "url": "https://angbandos.skarstech.com/wiki/no-access/",
+      "modified": "2026-06-17T16:04:55",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 975
+      },
+      "disposition": "excluded-nondocumentation",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0959",
+      "title": "Downloads",
+      "url": "https://angbandos.skarstech.com/wiki/downloads/",
+      "modified": "2026-12-11T11:05:46",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 959
+      },
+      "disposition": "excluded-nondocumentation",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0697",
+      "title": "Forums",
+      "url": "https://angbandos.skarstech.com/wiki/forums/",
+      "modified": "2026-12-11T11:05:49",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 697
+      },
+      "disposition": "excluded-nondocumentation",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0689",
+      "title": "Contact Us",
+      "url": "https://angbandos.skarstech.com/wiki/contact-us/",
+      "modified": "2023-07-11T17:54:21",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 689
+      },
+      "disposition": "excluded-nondocumentation",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0425",
+      "title": "Welcome to AngbandOS",
+      "url": "https://angbandos.skarstech.com/wiki/",
+      "modified": "2026-12-11T11:08:52",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 425
+      },
+      "disposition": "pending-topic-classification",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "AOS-0153",
+      "title": "My account",
+      "url": "https://angbandos.skarstech.com/wiki/my-account/",
+      "modified": "2023-05-03T13:39:47",
+      "retrieved": "2026-12-14",
+      "type": "legacy-wiki",
+      "archive": "corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 153
+      },
+      "disposition": "excluded-nondocumentation",
+      "terminology_review": false,
+      "license": "unverified",
+      "author": null,
+      "publisher": "AngbandOS",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0001",
+      "title": "index",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/index.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/index.rst"
+      },
+      "git_blob_sha": "4346c1bc51d64111d24923e9a67d290d4d7df23f",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0002",
+      "title": "a-quick-demo",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/a-quick-demo.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/a-quick-demo.rst"
+      },
+      "git_blob_sha": "b248eadcfa62bbb7bae92d980952502e91df65aa",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0003",
+      "title": "guide",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/guide.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/guide.rst"
+      },
+      "git_blob_sha": "54ce68551a46b3dac11c26db03b5a44fcc20fe00",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0004",
+      "title": "faq",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/faq.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/faq.rst"
+      },
+      "git_blob_sha": "3343cfaf2cf700e81c23c78fc61299e3ce4531e3",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0005",
+      "title": "birth",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/birth.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/birth.rst"
+      },
+      "git_blob_sha": "2645a09af48412dd8914276075f085c4e54a9512",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0006",
+      "title": "dungeon",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/dungeon.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/dungeon.rst"
+      },
+      "git_blob_sha": "c93d2fc1075c03cc71f99c155ab453defcc5488d",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0007",
+      "title": "attack",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/attack.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/attack.rst"
+      },
+      "git_blob_sha": "9a35e51a85d22ba4c8f9f272dd9a336b0dc93b54",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0008",
+      "title": "playing",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/playing.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/playing.rst"
+      },
+      "git_blob_sha": "f37148cc6efeb2cda125f956f4ed507f39c07562",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0009",
+      "title": "command",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/command.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/command.rst"
+      },
+      "git_blob_sha": "52e13dc99770b99d6740dbdaf2b4831bfddd297b",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0010",
+      "title": "option",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/option.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/option.rst"
+      },
+      "git_blob_sha": "989aef86291bdf9e749ff3d79f179af0306555ec",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0011",
+      "title": "customize",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/customize.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/customize.rst"
+      },
+      "git_blob_sha": "28d4a07ad3457d2d92bd74cb565d95712cd821c1",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0012",
+      "title": "version",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/version.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/version.rst"
+      },
+      "git_blob_sha": "c04ba610678b5e8808aafaaf8a9821c71752beef",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0013",
+      "title": "copying",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/copying.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/copying.rst"
+      },
+      "git_blob_sha": "aea105617b8f3c007d8496d6812f01de0c1dbb6a",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    },
+    {
+      "id": "ANG-0014",
+      "title": "thanks",
+      "url": "https://github.com/angband/angband/blob/4.2.6/docs/thanks.rst",
+      "version": "4.2.6",
+      "retrieved": "2026-12-14",
+      "type": "official-angband",
+      "archive": "corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/thanks.rst"
+      },
+      "git_blob_sha": "4b740cd671841a98b07117a125a9ee633a0f2e61",
+      "disposition": "pending-topic-classification",
+      "license": "Upstream dual license; see copying.rst",
+      "author": "Angband developers past and present",
+      "publisher": "Angband project",
+      "sha256": null,
+      "normalization": "pending"
+    }
+  ]
+}
