@@ -17,7 +17,7 @@ The Wiki is not merely a place to display generated API reference pages. It is a
 Governing principles:
 
 - One WordPress site and one consistent visual identity.
-- Three broad documentation destinations: **Player Documentation**, **Game Designer**, and **AngbandOS Developer**. Player Documentation contains the four player-facing Wiki sections: Getting Started with Angband, User Interface, Game Reference, and Angband Catalog.
+- Four broad documentation destinations: **Player Documentation**, **Angband Variants Encyclopedia**, **Game Designer**, and **AngbandOS Developer**. Player Documentation contains the four player-facing Wiki sections: Getting Started with Angband, User Interface, Game Reference, and Angband Catalog.
 - A dedicated **Downloads** destination with its existing URL preserved exactly.
 - A rebuilt **Forums** destination.
 - Site-wide search that can find content across the documentation areas.
@@ -29,11 +29,11 @@ All visual presentation on the Wiki must follow the warm parchment and sepia fan
 
 ## 2. Wiki sections and other site destinations
 
-The six major documentation areas are called **Wiki sections**. Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
+The seven major documentation areas are called **Wiki sections**. Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
 
 ### WordPress content structure
 
-Use a WordPress Page for the homepage and a parent Page for each of the six Wiki sections. Articles are child Pages under their section, including individual Angband Catalog entries. Generate the table of contents from the Page hierarchy in the approved section and article order. Use Posts for Latest News, development announcements and release announcements.
+Use a WordPress Page for the homepage and a parent Page for each of the seven Wiki sections. Articles are child Pages under their section, including individual Angband Catalog entries. Generate the table of contents from the Page hierarchy in the approved section and article order. Use Posts for Latest News, development announcements and release announcements.
 
 ## 2.1 Primary site areas and destinations
 
@@ -55,6 +55,10 @@ Expected subject areas include:
 - Game-world concepts and practical player guidance.
 
 The four player-facing sections should be maintained as editorial documentation, not as a raw dump of technical configuration.
+
+### Angband Variants Encyclopedia
+
+A separate top-level Wiki section for the Angband ecosystem, with a directory, family tree, comparison and one canonical child Page per verified variant. Follow the [encyclopedia editorial requirements](wiki-angband-flavors.md). Directory summaries contain only two or three notable differences; detailed coverage belongs in the variant article.
 
 ### 2.2 Game Designer
 
@@ -222,7 +226,7 @@ Search is a first-class Wiki feature, not merely a small default WordPress searc
 - Make search available from all Wiki areas.
 - Present results in a readable, consistent style.
 - Where useful, show which area contains each result.
-- Support filtering or grouping results by Getting Started with Angband, User Interface, Game Reference, Angband Catalog, Game Designer, AngbandOS Developer, and Downloads.
+- Support filtering or grouping results by Getting Started with Angband, User Interface, Game Reference, Angband Catalog, Angband Variants Encyclopedia, Game Designer, AngbandOS Developer, and Downloads.
 
 ### Search coverage
 
@@ -232,6 +236,7 @@ Search should cover published, visitor-accessible content across:
 - User Interface.
 - Game Reference.
 - Angband Catalog.
+- Angband Variants Encyclopedia.
 - Game Designer.
 - AngbandOS Developer, including official API reference pages and Developer design notes.
 - Downloads.
@@ -248,7 +253,7 @@ The implementation should evaluate indexing titles, article content, headings, a
 
 ## 6. Unified WordPress content and design architecture
 
-All six Wiki sections must be part of one coherent WordPress-managed publication.
+All seven Wiki sections must be part of one coherent WordPress-managed publication.
 
 - Use shared global branding, header, footer, typography, warm parchment/sepia Wiki palette, and article components.
 - Use consistent article templates while allowing each area to have its own navigation hierarchy and content organization.
@@ -312,7 +317,7 @@ Before redesigning or migrating content:
 1. Inspect the current WordPress installation, theme, plugins, content, navigation, forum implementation, and Play Now destination.
 2. Back up the WordPress database and relevant files.
 3. Inventory existing pages, posts, media, URLs, and useful forum data.
-4. Identify content that belongs in each of the six Wiki sections.
+4. Identify content that belongs in each of the seven Wiki sections.
 5. Establish the new shared templates and navigation.
 6. Preserve the exact Downloads URL.
 7. Preserve and verify the Play Now destination.
@@ -371,7 +376,7 @@ The related `wiki-design-standard.md` remains authoritative for the visual ident
 - Fantasy manuscript / illustrated codex atmosphere.
 - Leonardo da Vinci-inspired pencil line illustrations with graphite, ink, and restrained sepia tones.
 - The separate AngbandOS Game Site remains strictly grayscale.
-- Shared AngbandOS identity across all six Wiki sections.
+- Shared AngbandOS identity across all seven Wiki sections.
 - Persistent contextual left navigation.
 - Spacious, readable article layouts.
 - Responsive and accessible presentation.
