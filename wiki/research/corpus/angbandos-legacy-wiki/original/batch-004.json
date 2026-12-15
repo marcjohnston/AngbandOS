@@ -1,0 +1,246 @@
+{
+  "source": "production public rendered article HTML",
+  "retrieved": "2026-12-14",
+  "documents": [
+    {
+      "id": 774,
+      "status": "publish",
+      "date": "2023-05-25T01:59:24",
+      "modified": "2023-05-25T01:59:27",
+      "link": "https://angbandos.skarstech.com/wiki/you-can-run-away/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "You can RUN AWAY",
+      "content": "\n<p class=\"wp-block-paragraph\">There is NO RULE that you have to clean out a dungeon – AT ALL. See something you can’t handle? Don’t be afraid to leave – NOW. Sure you could try to avoid it, but then again, it could be a hummerhorn. Half way through the level? You can still LEAVE NOW. Nearly finished with the level? You can still leave NOW. Think of it as a tactical strike, not a genocide mission.</p>\n"
+    },
+    {
+      "id": 772,
+      "status": "publish",
+      "date": "2023-05-25T01:59:11",
+      "modified": "2023-05-25T01:59:14",
+      "link": "https://angbandos.skarstech.com/wiki/the-dungeon-is-dark/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "The dungeon is dark",
+      "content": "\n<p class=\"wp-block-paragraph\">Players will readily note that corridors are unlit; however, what may not be blatantly obvious is that the dungeon gets darker with depth, until it’s pitch black. ALWAYS carry a light source. DON’T drop a light source for more loot!</p>\n"
+    },
+    {
+      "id": 770,
+      "status": "publish",
+      "date": "2023-05-25T01:58:58",
+      "modified": "2023-05-25T01:59:00",
+      "link": "https://angbandos.skarstech.com/wiki/identifying-your-items/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Identifying your items",
+      "content": "\n<p class=\"wp-block-paragraph\">Many items found, especially early in the game, will be unidentified or partially identified. Weapons and armour can be identified by being worn and used in combat, and can be removed if found to be of poor quality. Some characters learn to cast spells to identify the runes on wearable items that define their properties.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Staves, rods and wands can often be identified by being used against monsters, but be aware that some of these magical items can have negative effects. Only use this approach when facing easily defeated monsters. Consuming unidentified potions and mushrooms can be risky, so the risk-averse player may prefer to sell them in the town. Ammunition can normally be identified by being thrown or fired at a monster, and typically the worst thing that can happen is that the attack does little damage to the monster. As with staves, wands and rods, do this when facing a monster than can be easily defeated.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Scrolls can normally be identified by being read, but some scrolls have negative effects. Your character may have a very short life if they read a scroll that summons a horde of undead monsters. If using this approach, it’s a good idea to position your character on top of some stairs so you can quickly escape if a mysterious scroll leaves your character surrounded by monsters.</p>\n\n\n\n<p class=\"wp-block-paragraph\">With weapons and armour, your character will in time learn their inscribed runes.</p>\n"
+    },
+    {
+      "id": 768,
+      "status": "publish",
+      "date": "2023-05-25T01:58:43",
+      "modified": "2023-05-25T01:58:45",
+      "link": "https://angbandos.skarstech.com/wiki/an-item-you-dont-use-is-useless/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "An item you don’t use is useless",
+      "content": "\n<p class=\"wp-block-paragraph\">Common fallacy: you find an incredibly powerful Staff of Mighty BOOM! (3 charges), or a single Potion of become Chuck Norris, and then you keep carrying it around and never actually use it. It could be a life insurance, but you might still reconsider your strategy: maybe you’ve become too careful lately (Angband rewards deliberate risk-taking, after all).</p>\n"
+    },
+    {
+      "id": 766,
+      "status": "publish",
+      "date": "2023-05-25T01:58:31",
+      "modified": "2023-05-25T01:58:33",
+      "link": "https://angbandos.skarstech.com/wiki/stockpile/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Stockpile!",
+      "content": "\n<p class=\"wp-block-paragraph\">Players may not be inclined to carry multiples of an item, or do so in a limited quantity, perhaps due to weight encumbrance concerns. Don’t be afraid to carry a LOT of an item, particularly the basics – food, light, projectiles, cure potions, “run away” scrolls, etc. Don’t be afraid to MAX OUT important items! Some monsters will steal or destroy your items, so it’s worth carrying additional quantities of key items &#8211; such as Scrolls of Recall or important spell/prayer books. This becomes very important when you reach dungeon levels in which monsters develop fire and acid-based attacks. Mages and priests tend to start out with low strength, and so are very limited in how much stuff they can carry, so consider carrying additional copies of the spellbooks that you know you can’t afford to lose during a fight.</p>\n"
+    },
+    {
+      "id": 764,
+      "status": "publish",
+      "date": "2023-05-25T01:58:18",
+      "modified": "2023-05-25T01:58:21",
+      "link": "https://angbandos.skarstech.com/wiki/rangers-have-a-bow/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Rangers have a bow",
+      "content": "\n<p class=\"wp-block-paragraph\">Really a subset of the previous point, but it happens so often… Don’t try to play a ranger like a warrior – rely on the bow! Similarly for mages, don’t do a Gandalf. He may be able to draw a sword and rush headlong in to a pack or orcs, but mages in Angband are considerably more fragile. Priests are better equipped to engage in melee combat &#8211; with their healing abilities compensating for their somewhat fragile nature.</p>\n"
+    },
+    {
+      "id": 762,
+      "status": "publish",
+      "date": "2023-05-25T01:58:02",
+      "modified": "2023-05-25T01:58:04",
+      "link": "https://angbandos.skarstech.com/wiki/use-that-stuff/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Use that stuff",
+      "content": "\n<p class=\"wp-block-paragraph\">Angband has potions, spell books, wands, staffs, rods, activate-able items, melee weapons, ranged weapons, and whatnot. They’re meant to be used, for crying out loud! It can take a while to get used to using all the different types of items, but they work best when used in concert. For those able to use magic devices, rods wands and staves can be very useful when your mana is running low, and allow you access to spells that may not normally be available to your class. They are also very useful for dealing with monsters that</p>\n"
+    },
+    {
+      "id": 760,
+      "status": "publish",
+      "date": "2023-05-25T01:52:51",
+      "modified": "2023-05-25T01:52:54",
+      "link": "https://angbandos.skarstech.com/wiki/focus/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Focus!",
+      "content": "\n<p class=\"wp-block-paragraph\">Angband is a very harsh game, in that the character you’ve been playing for months could be killed by a single careless action. Playing when tired or drunk is probably a good way to leave yourself with nothing but a sad tale to share on the forums. If you have the ability to sense monsters or traps then use it. This is particularly important when you begin to encounter monsters that, without the appropriate gear, will kill your character in a single move.</p>\n"
+    },
+    {
+      "id": 758,
+      "status": "publish",
+      "date": "2023-05-25T01:52:32",
+      "modified": "2023-05-25T01:52:34",
+      "link": "https://angbandos.skarstech.com/wiki/start-simple/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Start simple",
+      "content": "\n<p class=\"wp-block-paragraph\">Begin your Angband career as a warrior. Warriors are relatively simple to begin with, and are less likely to be eaten by a pack of jackals.</p>\n"
+    },
+    {
+      "id": 751,
+      "status": "publish",
+      "date": "2023-05-25T01:50:47",
+      "modified": "2023-05-25T01:50:49",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-avoid/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "What to avoid",
+      "content": "\n<ul class=\"wp-block-list\">\n<li>Anything that can kill you in a single turn.</li>\n</ul>\n"
+    },
+    {
+      "id": 749,
+      "status": "publish",
+      "date": "2023-05-25T01:50:28",
+      "modified": "2023-05-25T01:50:31",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-ignore/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "What to ignore",
+      "content": "\n<ul class=\"wp-block-list\">\n<li>Monsters that will damage or destroy gear. (jellies, water hounds, etc)</li>\n\n\n\n<li>Non-valuable monsters that are likely to use up consumables (baby gold dragons, groups of spell-casters in line-of-sight, etc)</li>\n\n\n\n<li>Mobs that you can’t dominate.</li>\n\n\n\n<li>Uniques with escorts you can’t dominate</li>\n\n\n\n<li>Monsters at shallow depth. Drops for any given monster get better the deeper you go. Killing a novice mage at dl 1 generally gives nothing; at dl 20 he’s likely to drop something worth hundreds of gold. Wormtongue has, on average, a noticeably better drop at dl 20 than dl 10.</li>\n\n\n\n<li>Things that waste effort. (Run-away breeders, low-EXP monsters with no drop. Just close the door and move on.)</li>\n</ul>\n"
+    },
+    {
+      "id": 747,
+      "status": "publish",
+      "date": "2023-05-25T01:50:07",
+      "modified": "2023-05-25T01:50:09",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-kill/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "What to kill",
+      "content": "\n<ul class=\"wp-block-list\">\n<li>Any mobs of monsters that you can defeat (kill or frighten) in a single turn and either give good experience (a pack of wolves) or good drops (weaker orcs, novice humans.) If you are deep enough, this is likely to increase your character by several levels in a single battle.</li>\n\n\n\n<li>Uniques with good drops (Bullroarer, Brodda, Wormtongue)</li>\n\n\n\n<li>Easy kills that are likely to drop something worthwhile.</li>\n</ul>\n"
+    },
+    {
+      "id": 745,
+      "status": "publish",
+      "date": "2023-05-25T01:49:40",
+      "modified": "2023-05-25T01:49:42",
+      "link": "https://angbandos.skarstech.com/wiki/the-first-trip/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "The first trip",
+      "content": "\n<p class=\"wp-block-paragraph\">It’s quite possible to get to 500’ (dl 10) or deeper in the first trip into the dungeon. Plan to return when you run out of either escapes (?Phase door), protection from side-effects (curing potions), or damage (arrows if you are a ranger, flasks of oil if you are otherwise weak.)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Since you don’t have much, don’t spend it on less valuable monsters.</p>\n"
+    },
+    {
+      "id": 739,
+      "status": "publish",
+      "date": "2023-05-25T01:47:42",
+      "modified": "2023-05-25T01:47:44",
+      "link": "https://angbandos.skarstech.com/wiki/summary/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Summary",
+      "content": "\n<ul class=\"wp-block-list\">\n<li>Character power is more closely associated with damage output rather than HP or character level.</li>\n\n\n\n<li>If you preserve your supplies, you can fight well above your weight. Early in the game, this means using flasks of oil against worthwhile targets; later in the game this means using branded or slaying “ego” ammunition. Good ammunition is too valuable to waste on less valuable targets (like red jellies, or groups of orcs.)</li>\n\n\n\n<li>Buffing, generally with !Heroism, can be very helpful to get starting characters out of sticky situations.</li>\n\n\n\n<li>Going deeper in the dungeon is often a more conservative (safer) strategy than staying at a shallow (cl &lt; dl) depth. (cl: character level; dl: dungeon level) HP and character level are easy to come by.</li>\n\n\n\n<li>Starting Equipment</li>\n</ul>\n"
+    },
+    {
+      "id": 737,
+      "status": "publish",
+      "date": "2023-05-25T01:47:21",
+      "modified": "2023-05-25T01:47:24",
+      "link": "https://angbandos.skarstech.com/wiki/missile-damage/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Missile Damage",
+      "content": "\n<p class=\"wp-block-paragraph\">With proper preparation even a weak character has an almost guaranteed chance of killing Bullroarer, if you meet him at a distance (across a lighted room). An unenchanted longbow does 7.5 damage/shot with ordinary (unenchanted) arrows. However, flasks of oil do 7HP nominal damage when thrown, and do triple damage (21HP) vs fire-vulnerable monsters. Bullroarer has 60 HP, so even a small stack of oil will finish him off.</p>\n"
+    },
+    {
+      "id": 735,
+      "status": "publish",
+      "date": "2023-05-25T01:47:07",
+      "modified": "2023-05-25T01:47:09",
+      "link": "https://angbandos.skarstech.com/wiki/a-fighting-chance/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "A Fighting Chance",
+      "content": "\n<p class=\"wp-block-paragraph\">For a melee character, the most important measure of power is how much damage they can do in a single turn. Consider the above cl 1 character with 3 blows from a Rapier (+7,+9), in a fight vs an out-of-depth Bullroarer, with no escapes, no ranged weapons, and no armor. On the face, she has no chance. However, if she can get in the first blow, she in fact has a 71% chance of killing Bullroarer in a single turn, and a 95% chance of frightening him.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Further, with full buffing (!Hero, ?Blessing ?Berserk Strength), the character has an 81% chance of killing him in a single turn. As well as improving the to-hit probability from 91% to 95%, this corresponds to a 50% reduction in the chance of failure in a dangerous situation. Finally, assuming ‘Anar’ does win this battle, she gets 450 experience, and immediately goes jumps to cl 8.</p>\n"
+    }
+  ]
+}
