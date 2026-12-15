@@ -1,0 +1,1397 @@
+{
+  "schema_version": 1,
+  "method": "Structural segmentation and keyword candidate classification; not semantic verification. Offsets are UTF-16 code units in original content; ordinal is split segment index.",
+  "documents": [
+    {
+      "source_id": "ANG-0012",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 59,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 61,
+          "length": 154,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 217,
+          "length": 237,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 456,
+          "length": 93,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 551,
+          "length": 262,
+          "candidates": [
+            "Game Reference",
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 815,
+          "length": 293,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 1110,
+          "length": 61,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 1173,
+          "length": 43,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 9,
+          "start": 1218,
+          "length": 54,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 1274,
+          "length": 59,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 11,
+          "start": 1335,
+          "length": 284,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 12,
+          "start": 1621,
+          "length": 419,
+          "candidates": [
+            "Angband Catalog",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 13,
+          "start": 2042,
+          "length": 454,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 14,
+          "start": 2498,
+          "length": 506,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 15,
+          "start": 3006,
+          "length": 479,
+          "candidates": [
+            "User Interface",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 16,
+          "start": 3487,
+          "length": 418,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 17,
+          "start": 3907,
+          "length": 583,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 18,
+          "start": 4492,
+          "length": 780,
+          "candidates": [
+            "User Interface"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 19,
+          "start": 5274,
+          "length": 690,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 20,
+          "start": 5966,
+          "length": 576,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 21,
+          "start": 6544,
+          "length": 417,
+          "candidates": [
+            "Angband Catalog",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 22,
+          "start": 6963,
+          "length": 554,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 23,
+          "start": 7519,
+          "length": 976,
+          "candidates": [
+            "Angband Catalog",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 24,
+          "start": 8497,
+          "length": 753,
+          "candidates": [
+            "Angband Catalog",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 25,
+          "start": 9252,
+          "length": 272,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 26,
+          "start": 9526,
+          "length": 103,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 27,
+          "start": 9631,
+          "length": 646,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 28,
+          "start": 10279,
+          "length": 320,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 29,
+          "start": 10601,
+          "length": 339,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 30,
+          "start": 10942,
+          "length": 837,
+          "candidates": [
+            "User Interface",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 31,
+          "start": 11781,
+          "length": 112,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 32,
+          "start": 11895,
+          "length": 289,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 33,
+          "start": 12186,
+          "length": 401,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 34,
+          "start": 12589,
+          "length": 1124,
+          "candidates": [
+            "Angband Catalog",
+            "Game Reference",
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 35,
+          "start": 13715,
+          "length": 69,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 36,
+          "start": 13786,
+          "length": 198,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 37,
+          "start": 13986,
+          "length": 160,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 38,
+          "start": 14148,
+          "length": 645,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 39,
+          "start": 14795,
+          "length": 11,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 40,
+          "start": 14808,
+          "length": 457,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 41,
+          "start": 15267,
+          "length": 191,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 42,
+          "start": 15460,
+          "length": 401,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 43,
+          "start": 15863,
+          "length": 478,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 44,
+          "start": 16343,
+          "length": 270,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 45,
+          "start": 16615,
+          "length": 120,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 46,
+          "start": 16737,
+          "length": 240,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 47,
+          "start": 16979,
+          "length": 245,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 48,
+          "start": 17226,
+          "length": 504,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 49,
+          "start": 17732,
+          "length": 557,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 50,
+          "start": 18291,
+          "length": 682,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 51,
+          "start": 18975,
+          "length": 312,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 52,
+          "start": 19289,
+          "length": 422,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 53,
+          "start": 19713,
+          "length": 235,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 54,
+          "start": 19950,
+          "length": 45,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 55,
+          "start": 19997,
+          "length": 57,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 56,
+          "start": 20056,
+          "length": 43,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 57,
+          "start": 20101,
+          "length": 160,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 58,
+          "start": 20263,
+          "length": 8,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 59,
+          "start": 20273,
+          "length": 690,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 60,
+          "start": 20965,
+          "length": 254,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 61,
+          "start": 21221,
+          "length": 81,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 62,
+          "start": 21304,
+          "length": 153,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 63,
+          "start": 21459,
+          "length": 117,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 64,
+          "start": 21578,
+          "length": 19,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 65,
+          "start": 21599,
+          "length": 544,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 66,
+          "start": 22145,
+          "length": 238,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 67,
+          "start": 22385,
+          "length": 43,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 68,
+          "start": 22430,
+          "length": 80,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 69,
+          "start": 22512,
+          "length": 24,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 70,
+          "start": 22538,
+          "length": 39,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 71,
+          "start": 22579,
+          "length": 39,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 72,
+          "start": 22620,
+          "length": 37,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 73,
+          "start": 22659,
+          "length": 37,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 74,
+          "start": 22698,
+          "length": 41,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 75,
+          "start": 22741,
+          "length": 51,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 76,
+          "start": 22794,
+          "length": 437,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "ANG-0013",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 95,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 97,
+          "length": 252,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 351,
+          "length": 69,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 422,
+          "length": 210,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 635,
+          "length": 30,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 667,
+          "length": 103,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 772,
+          "length": 161,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 935,
+          "length": 94,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 9,
+          "start": 1031,
+          "length": 112,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 1145,
+          "length": 107,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 11,
+          "start": 1254,
+          "length": 193,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 12,
+          "start": 1449,
+          "length": 75,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 13,
+          "start": 1526,
+          "length": 148,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 14,
+          "start": 1676,
+          "length": 29,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 15,
+          "start": 1707,
+          "length": 346,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 16,
+          "start": 2055,
+          "length": 33,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 17,
+          "start": 2090,
+          "length": 589,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 18,
+          "start": 2681,
+          "length": 121,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 19,
+          "start": 2804,
+          "length": 202,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 20,
+          "start": 3008,
+          "length": 164,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 21,
+          "start": 3174,
+          "length": 283,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "ANG-0014",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 23,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 25,
+          "length": 27,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 54,
+          "length": 18,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 74,
+          "length": 1288,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 1364,
+          "length": 258,
+          "candidates": [
+            "Deferred Developer or Designer",
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 1624,
+          "length": 1925,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 3551,
+          "length": 151,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 3704,
+          "length": 41,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 9,
+          "start": 3747,
+          "length": 60,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 3809,
+          "length": 67,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 11,
+          "start": 3878,
+          "length": 57,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 12,
+          "start": 3937,
+          "length": 113,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 13,
+          "start": 4052,
+          "length": 118,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 14,
+          "start": 4172,
+          "length": 25,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 15,
+          "start": 4199,
+          "length": 120,
+          "candidates": [
+            "Deferred Developer or Designer",
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 16,
+          "start": 4321,
+          "length": 2377,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 17,
+          "start": 6700,
+          "length": 53,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 18,
+          "start": 6755,
+          "length": 189,
+          "candidates": [
+            "Angband Catalog",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 19,
+          "start": 6946,
+          "length": 112,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 20,
+          "start": 7060,
+          "length": 66,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 21,
+          "start": 7128,
+          "length": 203,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 22,
+          "start": 7333,
+          "length": 73,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 23,
+          "start": 7408,
+          "length": 81,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 24,
+          "start": 7491,
+          "length": 60,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 25,
+          "start": 7553,
+          "length": 97,
+          "candidates": [
+            "Angband Catalog",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 26,
+          "start": 7652,
+          "length": 55,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 27,
+          "start": 7709,
+          "length": 24,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 28,
+          "start": 7735,
+          "length": 50,
+          "candidates": [
+            "Angband Catalog"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 29,
+          "start": 7787,
+          "length": 72,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 30,
+          "start": 7861,
+          "length": 45,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 31,
+          "start": 7908,
+          "length": 53,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 32,
+          "start": 7963,
+          "length": 104,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 33,
+          "start": 8069,
+          "length": 33,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 34,
+          "start": 8104,
+          "length": 110,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 35,
+          "start": 8216,
+          "length": 48,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 36,
+          "start": 8266,
+          "length": 165,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 37,
+          "start": 8433,
+          "length": 42,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 38,
+          "start": 8477,
+          "length": 88,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 39,
+          "start": 8567,
+          "length": 66,
+          "candidates": [
+            "User Interface"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 40,
+          "start": 8635,
+          "length": 97,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 41,
+          "start": 8734,
+          "length": 122,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 42,
+          "start": 8858,
+          "length": 54,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 43,
+          "start": 8914,
+          "length": 27,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 44,
+          "start": 8943,
+          "length": 18,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 45,
+          "start": 8963,
+          "length": 493,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 46,
+          "start": 9458,
+          "length": 38,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 47,
+          "start": 9498,
+          "length": 429,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 48,
+          "start": 9929,
+          "length": 27,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 49,
+          "start": 9958,
+          "length": 18,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 50,
+          "start": 9978,
+          "length": 436,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 51,
+          "start": 10416,
+          "length": 124,
+          "candidates": [
+            "Deferred Developer or Designer",
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 52,
+          "start": 10542,
+          "length": 223,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 53,
+          "start": 10767,
+          "length": 151,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 54,
+          "start": 10920,
+          "length": 29,
+          "candidates": [
+            "Administrative or historical"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    }
+  ]
+}
