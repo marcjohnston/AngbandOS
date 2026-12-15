@@ -13,7 +13,8 @@
     "implementation-verification-02.md",
     "implementation-verification-03.md",
     "implementation-verification-04.md",
-    "implementation-verification-05.md"
+    "implementation-verification-05.md",
+    "implementation-verification-06.md"
   ],
   "articles": [
     {
@@ -960,20 +961,86 @@
       "article_id": "gr/armor",
       "section": "Game Reference",
       "title": "Armor",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-076",
+          "claim": "Base, effective bonus, and known bonus armor class are separate.",
+          "result": "The player’s base armor class and actual bonus are accumulated separately. Dexterity, certain temporary effects and applicable empty equipment containers can contribute to the actual bonus. The known bonus removes bonuses from equipment that is not known. Monster armor is used as a hit threshold, with distinct melee and ranged paths.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3445,
+                3477
+              ],
+              "symbol": "base and bonus armor class"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9745,
+                9764
+              ],
+              "symbol": "melee attack roll"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9050,
+                9074
+              ],
+              "symbol": "ranged attack roll"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace incoming physical damage mitigation independently of accuracy and check displays without treating unverified values as universal."
       ]
     },
     {
       "article_id": "gr/attributes",
       "section": "Game Reference",
       "title": "Attributes",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-072",
+          "claim": "Distinct sources contribute to player, inventory and known-state views.",
+          "result": "Core merges class, race, mutations and equipped attributes for the player. Pack item attributes are aggregated separately from worn effects, and equipment also merges into inventory totals. The known view uses a separate attribute filter rather than granting or withholding the actual effect.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3266,
+                3331
+              ],
+              "symbol": "BuildPlayerEffectiveAttributeSets"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs",
+              "lines": [
+                114,
+                126
+              ],
+              "symbol": "MergeItemAttributeSet"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace timed effects and derived attribute displays; do not use native numerical tables as AngbandOS values."
       ]
     },
     {
@@ -1040,10 +1107,48 @@
       "article_id": "gr/cursed-items",
       "section": "Game Reference",
       "title": "Cursed Items",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-075",
+          "claim": "Removal restrictions and ordinary, heavy and permanent curses.",
+          "result": "Take Off and replacement reject cursed equipped gear. The curse-removal routine scans equipped items, skips permanent curses and allows heavy curses only when requested by the caller. The examined routine does not establish the upstream fragility and breakage rule.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/TakeOffScript.cs",
+              "lines": [
+                18,
+                42
+              ],
+              "symbol": "Take Off"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Scripts/WieldScript.cs",
+              "lines": [
+                103,
+                126
+              ],
+              "symbol": "replacement guards"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7689,
+                7709
+              ],
+              "symbol": "RemoveCurseAux"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Confirm which effects expose each removal option, plus any distinct random curse side effects; do not claim all curse behavior is verified."
       ]
     },
     {
@@ -1168,10 +1273,38 @@
       "article_id": "gr/equipment",
       "section": "Game Reference",
       "title": "Equipment",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-071",
+          "claim": "Wear and wield are driven by allowed equipment containers.",
+          "result": "The command filters eligible gear, chooses a compatible container, takes one item from its stack, and attempts to remove the old item if needed. It refuses to replace cursed gear and can ask for confirmation on already-known cursed gear. Equipment properties contribute to actual player attributes.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Scripts/WieldScript.cs",
+              "lines": [
+                46,
+                162
+              ],
+              "symbol": "ExecuteScript"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3283,
+                3330
+              ],
+              "symbol": "equipment attribute merging"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check intended versus observed overflow and replacement in full containers, plus any item-specific exceptions."
       ]
     },
     {
@@ -1248,10 +1381,38 @@
       "article_id": "gr/inventory",
       "section": "Game Reference",
       "title": "Inventory",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-070",
+          "claim": "Carrying, sorting and stacking.",
+          "result": "The pack attempts to merge a compatible stack before looking for a new slot. Different factories, effective attribute sets, known status, closed containers, and certain differing consumable or charge values block stacking. If no merge is available, insertion sorts the item and can fail when the pack is full.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                13228,
+                13299
+              ],
+              "symbol": "InventoryCarry"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                913,
+                957
+              ],
+              "symbol": "CanAbsorb"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify exact usable capacity in play, pickup rules, weight effects and overflow; do not infer capacity from the raw slot list."
       ]
     },
     {
@@ -1278,20 +1439,106 @@
       "article_id": "gr/item-identification",
       "section": "Game Reference",
       "title": "Item Identification",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-073",
+          "claim": "Ordinary and full item identification are separate actions.",
+          "result": "Ordinary identification makes the kind’s flavor known and marks the chosen item known. Full identification also marks detailed knowledge and invokes an attribute list assembled via identification rules. Both can trigger additional updates; carried items configured for automatic destruction can be removed, with extra conditions in the full script.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Scripts/IdentifyItemScript.cs",
+              "lines": [
+                30,
+                60
+              ],
+              "symbol": "ordinary identify"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Scripts/IdentifyItemFullyScript.cs",
+              "lines": [
+                28,
+                60
+              ],
+              "symbol": "full identify"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                1172,
+                1213
+              ],
+              "symbol": "IdentifyFully"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace which spells or consumables call these scripts and verify actual player messages and edge cases."
       ]
     },
     {
       "article_id": "gr/item-knowledge",
       "section": "Game Reference",
       "title": "Item Knowledge",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-074",
+          "claim": "Factory-wide flavor awareness and per-item identity are distinct.",
+          "result": "Flavor awareness is held on the item factory; a specific item is known if explicitly identified, or if it has Easy Know and its flavor is known. Equipped attributes may still affect actual behavior while hidden in the known view; the merge allows only attributes configured to show for unknown items.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                292,
+                301
+              ],
+              "symbol": "IsFlavorAware"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                1215,
+                1226
+              ],
+              "symbol": "IsKnown"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3297,
+                3321
+              ],
+              "symbol": "known equipment views"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs",
+              "lines": [
+                114,
+                126
+              ],
+              "symbol": "MergeItemAttributeSet"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify in-game display categories and what sensing, store purchase or use reveals. Do not import a native rune system as established AngbandOS behavior."
       ]
     },
     {
@@ -1358,10 +1605,48 @@
       "article_id": "gr/melee",
       "section": "Game Reference",
       "title": "Melee",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-077",
+          "claim": "Melee has a different hit path and attack cadence from shooting.",
+          "result": "The melee command uses melee skill and appropriate attack modifiers, spends a full turn and may make multiple attacks during that turn. It checks hits per attack and has separate ordinary unarmed, weapon, martial-arts and mutation handling.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8655,
+                8689
+              ],
+              "symbol": "natural mutation attack"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8752,
+                8818
+              ],
+              "symbol": "main melee sequence"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9745,
+                9764
+              ],
+              "symbol": "melee hit resolution"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check unarmed, weapon, special and natural attack branches separately. Review any damage or accuracy formula individually."
       ]
     },
     {
