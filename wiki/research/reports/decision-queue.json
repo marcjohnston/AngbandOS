@@ -138,7 +138,7 @@
     {
       "id": "WIKI-RQ-004",
       "issue_key": "KEYMAPS-VERSUS-MACROS",
-      "status": "deferred-to-implementation-verification",
+      "status": "web-feature-verified-statically",
       "risk": "medium",
       "affected_articles": [
         "ui/keymaps",
@@ -169,8 +169,9 @@
         "If no independent macro facility exists, merge the scope into Keymaps and leave a cross-reference or redirect."
       ],
       "recommendation": "Keep the approved TOC unchanged now; decide from supported-client input and persistence checks, not from upstream terminology.",
-      "implementation_verification": "angbandos-client-verification-pending",
-      "resolution": "Verify whether supported AngbandOS clients have a distinct macro facility before proposing a TOC change."
+      "implementation_verification": "web-runtime-check-pending",
+      "resolution": "AngbandOS Web has a distinct account-scoped macro facility (12 sequence slots). Keep Macros separate from built-in Keymaps. Do not import desktop or native Angband instructions.",
+      "verification_report": "implementation-verification-04.md"
     },
     {
       "id": "WIKI-RQ-005",
@@ -193,5 +194,10 @@
       "implementation_verification": "section-appropriate-verification-pending",
       "resolution": "Retain all four destinations. Investigate Scent against the applicable Game Reference implementation; fill the three Catalog gaps from native Angband only."
     }
-  ]
+  ],
+  "scope_sync": {
+    "toc_path": "Markdowns/wiki-game-play-existing-content-inventory.md",
+    "web_section": "AngbandOS Web",
+    "catalog_scope": "active-native-angband-only"
+  }
 }

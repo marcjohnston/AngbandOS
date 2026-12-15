@@ -1,6 +1,6 @@
 # Phase 1D–1E: Coverage and gaps
 
-Research leads are not verified facts. Example mentions and repeated upstream/legacy prose are not a full entity inventory. The approved TOC is unchanged.
+Research leads are not verified facts. Example mentions and repeated upstream/legacy prose are not a full entity inventory. Counts below are the Phase 1D–1E candidate snapshot with updated labels. See the [current verification ledger](implementation-verification-ledger.json) for checked claims. History and Variants are not part of these 112 tracked destinations.
 
 ## Zero mapped passages
 
@@ -26,20 +26,20 @@ Research leads are not verified facts. Example mentions and repeated upstream/le
 
 | Section | Article | Sources | Mapped passages | Assessment |
 |---|---|---|---|---|
-| Getting Started | Quick Start | 17 | 46 | candidate; verify scope |
-| Getting Started | Preparing for Your Adventure | 27 | 65 | candidate; verify scope |
-| Getting Started | Exploration and Progression | 26 | 53 | candidate; verify scope |
-| Getting Started | Survival and Strategy | 45 | 122 | candidate; verify scope |
-| Getting Started | Winning the Game | 8 | 15 | candidate; verify scope |
-| User Interface | Colors | 9 | 24 | candidate; verify scope |
-| User Interface | Commands | 52 | 316 | candidate; verify scope |
-| User Interface | Customization | 23 | 62 | candidate; verify scope |
-| User Interface | Keymaps | 12 | 61 | candidate; verify scope |
-| User Interface | Macros | 2 | 6 | candidate; verify scope |
-| User Interface | Subwindows | 10 | 34 | candidate; verify scope |
-| User Interface | Targeting | 11 | 49 | candidate; verify scope |
-| User Interface | User Preferences | 9 | 31 | candidate; verify scope |
-| User Interface | Visuals | 20 | 105 | candidate; verify scope |
+| Getting Started with Angband | Quick Start | 17 | 46 | candidate; verify scope |
+| Getting Started with Angband | Preparing for Your Adventure | 27 | 65 | candidate; verify scope |
+| Getting Started with Angband | Exploration and Progression | 26 | 53 | candidate; verify scope |
+| Getting Started with Angband | Survival and Strategy | 45 | 122 | candidate; verify scope |
+| Getting Started with Angband | Winning the Game | 8 | 15 | candidate; verify scope |
+| AngbandOS Web | Colors | 9 | 24 | candidate; verify scope |
+| AngbandOS Web | Commands | 52 | 316 | candidate; verify scope |
+| AngbandOS Web | Customization | 23 | 62 | candidate; verify scope |
+| AngbandOS Web | Keymaps | 12 | 61 | candidate; verify scope |
+| AngbandOS Web | Macros | 2 | 6 | candidate; verify scope |
+| AngbandOS Web | Subwindows | 10 | 34 | candidate; verify scope |
+| AngbandOS Web | Targeting | 11 | 49 | candidate; verify scope |
+| AngbandOS Web | User Preferences | 9 | 31 | candidate; verify scope |
+| AngbandOS Web | Visuals | 20 | 105 | candidate; verify scope |
 | Game Reference | Abilities | 5 | 6 | candidate; verify scope |
 | Game Reference | Ability Scores | 22 | 69 | candidate; verify scope |
 | Game Reference | Armor | 14 | 22 | candidate; verify scope |
@@ -139,4 +139,4 @@ Research leads are not verified facts. Example mentions and repeated upstream/le
 | Angband Catalog | Wands | 3 | 3 | thin |
 | Angband Catalog | Weapons | 10 | 27 | candidate; verify scope |
 
-No article is marked ready to publish. Every Catalog entry still needs configured entity coverage, including non-public, disabled, or rare entries within approved scope. Each supported client needs implementation evidence for interface features.
+No article is marked ready to publish. The Angband Catalog is active and finalizes entities against native Angband source and data only. AngbandOS Web requires Web implementation evidence; desktop and native interface material are not player instructions for this section.
