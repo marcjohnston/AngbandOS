@@ -1,0 +1,2696 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 7,
+    "batch_passages": 139,
+    "cumulative_documents": 87,
+    "cumulative_passages": 531
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0616",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 616
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0616:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 79
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Inventory list label."
+        },
+        {
+          "passage_id": "AOS-0616:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 83,
+            "length_utf16": 546
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify backpack capacity, stack behavior, encumbrance threshold and display against implementation; the upstream 23-entry limit is not evidence.",
+          "verification_issue_key": "INVENTORY-CAPACITY-ENCUMBRANCE"
+        },
+        {
+          "passage_id": "AOS-0616:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 633,
+            "length_utf16": 82
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Equipment list label."
+        },
+        {
+          "passage_id": "AOS-0616:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 719,
+            "length_utf16": 720
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify current equipment containers, slot multiplicity, allowed kinds and active equipment effects. Do not import a fixed 12-slot body.",
+          "verification_issue_key": "EQUIPMENT-SLOTS"
+        },
+        {
+          "passage_id": "AOS-0616:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1443,
+            "length_utf16": 79
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Quiver list label."
+        },
+        {
+          "passage_id": "AOS-0616:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1526,
+            "length_utf16": 228
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical quiver capacity and shared space rule are comparison evidence only; confirm current ammunition lives in the approved Backpack design.",
+          "verification_issue_key": "RANGED-AMMO-AND-QUIVER"
+        },
+        {
+          "passage_id": "AOS-0616:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1758,
+            "length_utf16": 80
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Drop-item label."
+        },
+        {
+          "passage_id": "AOS-0616:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1842,
+            "length_utf16": 391
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify adjacency, blocked cells, amount selection and energy for dropping items."
+        },
+        {
+          "passage_id": "AOS-0616:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2237,
+            "length_utf16": 124
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ignore-item label."
+        },
+        {
+          "passage_id": "AOS-0616:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2365,
+            "length_utf16": 506
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify per-item and per-type ignoring, whether quantities matter, and visibility toggle."
+        },
+        {
+          "passage_id": "AOS-0616:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2875,
+            "length_utf16": 88
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Wear or wield label."
+        },
+        {
+          "passage_id": "AOS-0616:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2967,
+            "length_utf16": 364
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify replacement and overflow rules; distinguish wielding from wearing and allowed container types.",
+          "verification_issue_key": "EQUIPMENT-SLOTS"
+        },
+        {
+          "passage_id": "AOS-0616:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 3335,
+            "length_utf16": 142
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Remove equipment label."
+        },
+        {
+          "passage_id": "AOS-0616:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 3481,
+            "length_utf16": 508
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/cursed-items",
+              "section": "Game Reference",
+              "article": "Cursed Items"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify curse restriction, pack overflow and cost. Keep upstream quiver removal as historical comparison.",
+          "verification_issue_key": "EQUIPMENT-SLOTS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0606",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 606
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0606:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 702
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/abilities",
+              "section": "Game Reference",
+              "article": "Abilities"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/mutations-and-racial-powers",
+              "section": "Game Reference",
+              "article": "Mutations and Racial Powers"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether transformation exists, how access to equipment and activations changes, and how it ends; don't infer animal forms or quiver mechanics.",
+          "verification_issue_key": "SHAPECHANGE-SUPPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0604",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 604
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0604:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 809
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify how selection cycles between actual containers and floor; don't import upstream quiver choices, letter selection or key sequences.",
+          "verification_issue_key": "ITEM-SELECTION"
+        },
+        {
+          "passage_id": "AOS-0604:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 813,
+            "length_utf16": 378
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check whether clients confirm item selections, and do not assume uppercase behavior.",
+          "verification_issue_key": "ITEM-SELECTION"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0602",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 602
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0602:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 462
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Near-duplicate of AOS-0649:1; shared repeat/interruption description should not count as independent support.",
+          "verification_issue_key": "CLIENT-COMMAND-COUNTS"
+        },
+        {
+          "passage_id": "AOS-0602:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 466,
+            "length_utf16": 449
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Substantially overlaps AOS-0649:2, but adds a specific repeat count default for open, tunnel, disarm, alter and close not present there. Verify the default separately.",
+          "verification_issue_key": "CLIENT-COMMAND-COUNTS"
+        },
+        {
+          "passage_id": "AOS-0602:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 919,
+            "length_utf16": 425
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Near-duplicate of AOS-0649:3; shared cancellation description is one upstream evidence lineage.",
+          "verification_issue_key": "CLIENT-COMMAND-COUNTS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0600",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 600
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0600:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 242
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Near-duplicate of AOS-0647:1, on host interception.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        },
+        {
+          "passage_id": "AOS-0600:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 246,
+            "length_utf16": 686
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "Historical terminal behavior, near-duplicate of AOS-0647:2; keep excluded from current commands."
+        },
+        {
+          "passage_id": "AOS-0600:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 936,
+            "length_utf16": 296
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Near-duplicate of AOS-0647:3, on control-key notation.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        },
+        {
+          "passage_id": "AOS-0600:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1236,
+            "length_utf16": 705
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Near-duplicate of AOS-0647:4; adds motivation for creating actions unaffected by current mappings, not a separate supported feature.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        },
+        {
+          "passage_id": "AOS-0600:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1945,
+            "length_utf16": 314
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Near-duplicate of AOS-0647:5, on reserved command syntax.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        },
+        {
+          "passage_id": "AOS-0600:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 2263,
+            "length_utf16": 427
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Near-duplicate of AOS-0647:6, on cancel, confirmation, and message advance.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0598",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 598
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full original paired layout checked and aligned by key, not just ordinal. Row notes compare both keysets; a shared action is one evidence lineage, not independent validation. Roguelike only Tab row and differing quiver ordinals recorded.",
+      "passages": [
+        {
+          "passage_id": "AOS-0598:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 152
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Rod versus wand use; activation shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 157,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Southwest walk/run versus book browsing. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 279,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Door closing and character sheet shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 387,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Drop and disarm/lock shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 500,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Equipment list and eating shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 605,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Fuel shared; fire only in the original row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 709,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Pickup and study shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 825,
+            "length_utf16": 105
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "West walk/run versus default-ammo fire. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 935,
+            "length_utf16": 104
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Inventory list and inspection shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1044,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "South walk/run versus unused original keys. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1156,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "North walk/run versus item ignoring. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1268,
+            "length_utf16": 105
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "East walk/run versus looking and map location. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1378,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Cast spell and overview map shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1490,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Southeast walk/run versus repeat. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1612,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Open door/chest shared; ignore toggle on the roguelike uppercase binding. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1718,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Book browsing on the roguelike uppercase binding only. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1812,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Potion use and character-ending quit shared; verify before ever advising the latter. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1924,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Read scroll and rest shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 2027,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Rogue theft and abilities shared; verify whether theft exists. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2132,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Fire and remove equipment versus remove equipment and dig. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2235,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Northeast walk/run versus staff and generic item use. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2357,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Throw and display version shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2463,
+            "length_utf16": 116
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wear/wield shared; map location versus forced walking. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2584,
+            "length_utf16": 90
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Look and generic item use versus unused original keys. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2679,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Northwest walk/run versus unused original keys. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2801,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wand and staff versus rod. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 2907,
+            "length_utf16": 108
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "Debug convention shared; not public-facing player guidance. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0598:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 3020,
+            "length_utf16": 105
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Center map and southwest alter versus unused original keys. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 3130,
+            "length_utf16": 100
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "Break convention shared; document host behavior only if applicable. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0598:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 3235,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ignore binding only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 3331,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Equipment/inventory panel toggle shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 3438,
+            "length_utf16": 118
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Control prefix and repeat dungeon feeling shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 3561,
+            "length_utf16": 94
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Autopickup shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 3660,
+            "length_utf16": 115
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Target action shared; west alter only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 3780,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tab convention shared; distinguish parser from actual binding. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 3883,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Screen dump shared; south alter versus linefeed. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 3999,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Inscribe shared; north alter only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 4112,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Uninscribe shared; east alter versus map centering. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 4226,
+            "length_utf16": 121
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Visible monster list and return convention shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 4352,
+            "length_utf16": 122
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Visible object list shared; southeast alter only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 4479,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Forced walking only in roguelike row; previous message shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 4590,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Store entry and previous messages shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 4697,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Alter grid shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 4789,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Options and redraw shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 4891,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Pickup while walking and save without exit shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 5002,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Notes shared; dig only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 5098,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Closest target shared; northeast alter only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 5220,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Preference prompt shared; repeat only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 5342,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Run versus stay with pickup; wizard mode shared and non-player-facing. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 5448,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ascend and save/quit shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 5553,
+            "length_utf16": 119
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Stay with pickup and northwest alter versus run. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 5677,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Descend shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 5779,
+            "length_utf16": 114
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Bypass and knowledge lookup shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 5898,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Cancel convention and help shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 5994,
+            "length_utf16": 69
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Symbol lookup shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0598:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 6068,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Default ammo on Tab adds a distinct roguelike row; verify actual targeting behavior.",
+          "verification_issue_key": "RANGED-AMMO-AND-QUIVER"
+        },
+        {
+          "passage_id": "AOS-0598:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 6156,
+            "length_utf16": 77
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical quiver list, paired across both tables; evidence for a difference to check, not a supported AngbandOS container.",
+          "verification_issue_key": "RANGED-AMMO-AND-QUIVER"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0596",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 596
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full original paired layout checked and aligned by key, not just ordinal. Row notes compare both keysets; a shared action is one evidence lineage, not independent validation. Roguelike only Tab row and differing quiver ordinals recorded.",
+      "passages": [
+        {
+          "passage_id": "AOS-0596:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 142
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Rod versus wand use; activation shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 147,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Southwest walk/run versus book browsing. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 241,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Door closing and character sheet shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 349,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Drop and disarm/lock shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 462,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Equipment list and eating shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 567,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Fuel shared; fire only in the original row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 675,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Pickup and study shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 791,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "West walk/run versus default-ammo fire. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 899,
+            "length_utf16": 104
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Inventory list and inspection shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1008,
+            "length_utf16": 84
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "South walk/run versus unused original keys. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0596:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1097,
+            "length_utf16": 95
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "North walk/run versus item ignoring. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1197,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "East walk/run versus looking and map location. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1301,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Cast spell and overview map shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1413,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Southeast walk/run versus repeat. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1517,
+            "length_utf16": 96
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Open door/chest shared; ignore toggle on the roguelike uppercase binding. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1618,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Book browsing on the roguelike uppercase binding only. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1707,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Potion use and character-ending quit shared; verify before ever advising the latter. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1819,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Read scroll and rest shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1922,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Rogue theft and abilities shared; verify whether theft exists. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2027,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Fire and remove equipment versus remove equipment and dig. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2130,
+            "length_utf16": 90
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Northeast walk/run versus staff and generic item use. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2225,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Throw and display version shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2331,
+            "length_utf16": 104
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wear/wield shared; map location versus forced walking. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2440,
+            "length_utf16": 84
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "Look and generic item use versus unused original keys. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0596:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2529,
+            "length_utf16": 84
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "Northwest walk/run versus unused original keys. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0596:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2618,
+            "length_utf16": 85
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wand and staff versus rod. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 2708,
+            "length_utf16": 108
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "Debug convention shared; not public-facing player guidance. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0596:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 2821,
+            "length_utf16": 85
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "Center map and southwest alter versus unused original keys. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0596:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 2911,
+            "length_utf16": 100
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "Break convention shared; document host behavior only if applicable. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0596:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 3016,
+            "length_utf16": 85
+          },
+          "targets": [],
+          "disposition": "historical-unused-or-internal-key",
+          "notes": "Ignore binding only in roguelike row. Historical paired keyset comparison; check current client bindings."
+        },
+        {
+          "passage_id": "AOS-0596:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 3106,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Equipment/inventory panel toggle shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 3213,
+            "length_utf16": 118
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Control prefix and repeat dungeon feeling shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 3336,
+            "length_utf16": 94
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Autopickup shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 3435,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Target action shared; west alter only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 3543,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tab convention shared; distinguish parser from actual binding. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 3646,
+            "length_utf16": 116
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Screen dump shared; south alter versus linefeed. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 3767,
+            "length_utf16": 95
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Inscribe shared; north alter only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 3867,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Uninscribe shared; east alter versus map centering. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 3971,
+            "length_utf16": 121
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Visible monster list and return convention shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 4097,
+            "length_utf16": 104
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Visible object list shared; southeast alter only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 4206,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Forced walking only in roguelike row; previous message shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 4309,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Store entry and previous messages shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 4416,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Alter grid shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 4508,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Options and redraw shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 4610,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Pickup while walking and save without exit shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 4721,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Notes shared; dig only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 4813,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Closest target shared; northeast alter only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 4917,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Preference prompt shared; repeat only in roguelike row. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 5024,
+            "length_utf16": 122
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Run versus stay with pickup; wizard mode shared and non-player-facing. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 5151,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ascend and save/quit shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 5256,
+            "length_utf16": 80
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Stay with pickup and northwest alter versus run. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 5341,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Descend shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 5443,
+            "length_utf16": 114
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Bypass and knowledge lookup shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 5562,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Cancel convention and help shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 5658,
+            "length_utf16": 69
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Symbol lookup shared. Historical paired keyset comparison; check current client bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0596:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 5732,
+            "length_utf16": 77
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical quiver list, paired across both tables; evidence for a difference to check, not a supported AngbandOS container.",
+          "verification_issue_key": "RANGED-AMMO-AND-QUIVER"
+        }
+      ]
+    }
+  ]
+}
