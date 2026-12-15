@@ -21,7 +21,8 @@
     "implementation-verification-10.md",
     "implementation-verification-11.md",
     "implementation-verification-12.md",
-    "implementation-verification-13.md"
+    "implementation-verification-13.md",
+    "implementation-verification-14.md"
   ],
   "articles": [
     {
@@ -5698,7 +5699,7 @@
       "article_id": "cat/rods",
       "section": "Angband Catalog",
       "title": "Rods",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-032",
@@ -5746,10 +5747,89 @@
               "symbol": "charge and timeout accounting"
             }
           ]
+        },
+        {
+          "check_id": "I-192",
+          "claim": "Every native base kind matches engine report, with its use and allocation fields traced.",
+          "result": "Reconciled 25 of 25 emitted names. Each row retains its effect chain, timeout expression, native allocation and fixed stock directives. The code distinguishes targeting and actual device-use success.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                4514,
+                4903
+              ],
+              "symbol": "all kinds in the family"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                832,
+                859
+              ],
+              "symbol": "native command"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                424,
+                452
+              ],
+              "symbol": "targeting and device checks"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-util.c",
+              "lines": [
+                884,
+                906
+              ],
+              "symbol": "effect selection and aim rules"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-tval.c",
+              "lines": [
+                115,
+                123
+              ],
+              "symbol": "charges versus timeout"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                160,
+                174
+              ],
+              "symbol": "engine names"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                183,
+                208
+              ],
+              "symbol": "native stock rules"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-devices-verification.json"
         }
       ],
       "remaining": [
-        "Verify effect and recharge expression for each rod, plus display of stacks."
+        "Names, definitions, use model and documented acquisition paths checked. Individual effect activation, actual shop availability, and observed drop probabilities were not live-play tested."
       ]
     },
     {
@@ -5832,7 +5912,7 @@
       "article_id": "cat/staffs",
       "section": "Angband Catalog",
       "title": "Staffs",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-031",
@@ -5860,10 +5940,89 @@
               "symbol": "do_cmd_use_staff"
             }
           ]
+        },
+        {
+          "check_id": "I-191",
+          "claim": "Every native base kind matches engine report, with its use and allocation fields traced.",
+          "result": "Reconciled 24 of 24 emitted names. Each row retains its effect chain, charge expression, native allocation and fixed stock directives. The code distinguishes targeting and actual device-use success.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                4127,
+                4506
+              ],
+              "symbol": "all kinds in the family"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                764,
+                792
+              ],
+              "symbol": "native command"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                424,
+                452
+              ],
+              "symbol": "targeting and device checks"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-util.c",
+              "lines": [
+                884,
+                906
+              ],
+              "symbol": "effect selection and aim rules"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-tval.c",
+              "lines": [
+                115,
+                123
+              ],
+              "symbol": "charges versus timeout"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                160,
+                174
+              ],
+              "symbol": "engine names"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                183,
+                208
+              ],
+              "symbol": "native stock rules"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-devices-verification.json"
         }
       ],
       "remaining": [
-        "Verify each staff’s effect, charge expression and generation range."
+        "Names, definitions, use model and documented acquisition paths checked. Individual effect activation, actual shop availability, and observed drop probabilities were not live-play tested."
       ]
     },
     {
@@ -5918,7 +6077,7 @@
       "article_id": "cat/wands",
       "section": "Angband Catalog",
       "title": "Wands",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-030",
@@ -5956,10 +6115,89 @@
               "symbol": "aim and device checks"
             }
           ]
+        },
+        {
+          "check_id": "I-190",
+          "claim": "Every native base kind matches engine report, with its use and allocation fields traced.",
+          "result": "Reconciled 30 of 30 emitted names. Each row retains its effect chain, charge expression, native allocation and fixed stock directives. The code distinguishes targeting and actual device-use success.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                3660,
+                4118
+              ],
+              "symbol": "all kinds in the family"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                798,
+                826
+              ],
+              "symbol": "native command"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                424,
+                452
+              ],
+              "symbol": "targeting and device checks"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-util.c",
+              "lines": [
+                884,
+                906
+              ],
+              "symbol": "effect selection and aim rules"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-tval.c",
+              "lines": [
+                115,
+                123
+              ],
+              "symbol": "charges versus timeout"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                160,
+                174
+              ],
+              "symbol": "engine names"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                183,
+                208
+              ],
+              "symbol": "native stock rules"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-devices-verification.json"
         }
       ],
       "remaining": [
-        "Verify per-kind effects, charges, target requirements, and current availability."
+        "Names, definitions, use model and documented acquisition paths checked. Individual effect activation, actual shop availability, and observed drop probabilities were not live-play tested."
       ]
     },
     {

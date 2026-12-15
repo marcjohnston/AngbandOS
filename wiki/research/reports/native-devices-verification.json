@@ -1,0 +1,3222 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repo": "angband/angband",
+    "release": "4.2.6",
+    "commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+  },
+  "status": "verified-native-registered-definitions-and-report-names",
+  "method": "Each ordinary base kind matched one entry in the native spoiler report. Base charge and timeout fields are raw configuration, not guaranteed values per generated item. Effect-chain order and operands come from object data. Full effect simulation and statistical availability were not tested.",
+  "groups": [
+    {
+      "family": "wand",
+      "entries": [
+        {
+          "name": "Wand of Magic Missile",
+          "native_spoiler_label_example": "Rusty Wand of Magic Missile",
+          "kind": "Magic Missile",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3660,
+            "end_line": 3672
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 3,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 199,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d10",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_OR_BEAM:MISSILE",
+              "line": 3671,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "3d4",
+                  "line": 3672
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Lightning Bolts",
+          "native_spoiler_label_example": "Aluminium Wand of Lightning Bolts",
+          "kind": "Lightning Bolts",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3674,
+            "end_line": 3686
+          },
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 15,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d8",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BEAM:ELEC",
+              "line": 3685,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "6d6",
+                  "line": 3686
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Frost Bolts",
+          "native_spoiler_label_example": "Silver-Plated Wand of Frost Bolts",
+          "kind": "Frost Bolts",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3688,
+            "end_line": 3700
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT:COLD",
+              "line": 3699,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "12d8",
+                  "line": 3700
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Fire Bolts",
+          "native_spoiler_label_example": "Tin-Plated Wand of Fire Bolts",
+          "kind": "Fire Bolts",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3702,
+            "end_line": 3714
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d8",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_OR_BEAM:FIRE",
+              "line": 3713,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "12d8",
+                  "line": 3714
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Acid Bolts",
+          "native_spoiler_label_example": "Platinum Wand of Acid Bolts",
+          "kind": "Acid Bolts",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3716,
+            "end_line": 3728
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d8",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_OR_BEAM:ACID",
+              "line": 3727,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10d8",
+                  "line": 3728
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Stinking Cloud",
+          "native_spoiler_label_example": "Zinc Wand of Stinking Cloud",
+          "kind": "Stinking Cloud",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3733,
+            "end_line": 3745
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 5,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 200,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d8",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:POIS:3",
+              "line": 3744,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "12",
+                  "line": 3745
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Lightning Balls",
+          "native_spoiler_label_example": "Nickel Wand of Lightning Balls",
+          "kind": "Lightning Balls",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3747,
+            "end_line": 3760
+          },
+          "item_level": 35,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 35,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ELEC"
+          ],
+          "values": [],
+          "base_charge_expression": "4+d8",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:ELEC:2",
+              "line": 3759,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "64",
+                  "line": 3760
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Cold Balls",
+          "native_spoiler_label_example": "Tungsten Wand of Cold Balls",
+          "kind": "Cold Balls",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3762,
+            "end_line": 3775
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_COLD"
+          ],
+          "values": [],
+          "base_charge_expression": "2+d6",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:COLD:2",
+              "line": 3774,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "100",
+                  "line": 3775
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Fire Balls",
+          "native_spoiler_label_example": "Iron Wand of Fire Balls",
+          "kind": "Fire Balls",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3777,
+            "end_line": 3790
+          },
+          "item_level": 55,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_FIRE"
+          ],
+          "values": [],
+          "base_charge_expression": "2+d4",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:FIRE:2",
+              "line": 3789,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "144",
+                  "line": 3790
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Acid Balls",
+          "native_spoiler_label_example": "Lead-Plated Wand of Acid Balls",
+          "kind": "Acid Balls",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3792,
+            "end_line": 3805
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ACID"
+          ],
+          "values": [],
+          "base_charge_expression": "2+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:ACID:2",
+              "line": 3804,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "120",
+                  "line": 3805
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Slow Monster",
+          "native_spoiler_label_example": "Titanium Wand of Slow Monster",
+          "kind": "Slow Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3810,
+            "end_line": 3822
+          },
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 197,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "2+d6",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_AWARE:MON_SLOW",
+              "line": 3821,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10+1d20",
+                  "line": 3822
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Confuse Monster",
+          "native_spoiler_label_example": "Runed Wand of Confuse Monster",
+          "kind": "Confuse Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3824,
+            "end_line": 3836
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 198,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "2+d6",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_AWARE:MON_CONF",
+              "line": 3835,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5+1d5",
+                  "line": 3836
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Hold Monster",
+          "native_spoiler_label_example": "Zirconium Wand of Hold Monster",
+          "kind": "Hold Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3838,
+            "end_line": 3850
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "2+d6",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_AWARE:MON_HOLD",
+              "line": 3849,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "3+1d5",
+                  "line": 3850
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Stun Monster",
+          "native_spoiler_label_example": "Silver Wand of Stun Monster",
+          "kind": "Stun Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3852,
+            "end_line": 3864
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "2+d6",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_AWARE:MON_STUN",
+              "line": 3863,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5+1d5",
+                  "line": 3864
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Scare Monster",
+          "native_spoiler_label_example": "Lead Wand of Scare Monster",
+          "kind": "Scare Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3866,
+            "end_line": 3878
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "3+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_AWARE:TURN_ALL",
+              "line": 3877,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 3878
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Light",
+          "native_spoiler_label_example": "Molybdenum Wand of Light",
+          "kind": "Light",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3883,
+            "end_line": 3896
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 3,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 196,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d10",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LINE:LIGHT_WEAK",
+              "line": 3895,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "6d8",
+                  "line": 3896
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Stone to Mud",
+          "native_spoiler_label_example": "Magnesium Wand of Stone to Mud",
+          "kind": "Stone to Mud",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3898,
+            "end_line": 3910
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 201,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d10",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LINE:KILL_WALL",
+              "line": 3909,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20+1d30",
+                  "line": 3910
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Polymorph",
+          "native_spoiler_label_example": "Mithril Wand of Polymorph",
+          "kind": "Polymorph",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3912,
+            "end_line": 3925
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d8",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_AWARE:MON_POLY",
+              "line": 3923,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "$B",
+                  "line": 3924
+                },
+                {
+                  "field": "expr",
+                  "value": "B:PLAYER_LEVEL:+ 0",
+                  "line": 3925
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Darkness",
+          "native_spoiler_label_example": "Brass Wand of Darkness",
+          "kind": "Darkness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3927,
+            "end_line": 3939
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 3,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d10",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LINE:DARK_WEAK",
+              "line": 3938,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "6d8",
+                  "line": 3939
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Clone Monster",
+          "native_spoiler_label_example": "Ivory Wand of Clone Monster",
+          "kind": "Clone Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3941,
+            "end_line": 3952
+          },
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 15,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "3+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS:MON_CLONE",
+              "line": 3952,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Wand of Teleport Other",
+          "native_spoiler_label_example": "Gold Wand of Teleport Other",
+          "kind": "Teleport Other",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3954,
+            "end_line": 3967
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS:AWAY_ALL",
+              "line": 3965,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "$B",
+                  "line": 3966
+                },
+                {
+                  "field": "expr",
+                  "value": "B:MAX_SIGHT:* 5",
+                  "line": 3967
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Disable Traps",
+          "native_spoiler_label_example": "Mithril-Plated Wand of Disable Traps",
+          "kind": "Disable Traps",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3969,
+            "end_line": 3980
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "4+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ALTER:KILL_TRAP",
+              "line": 3980,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Wand of Wonder",
+          "native_spoiler_label_example": "Gold-Plated Wand of Wonder",
+          "kind": "Wonder",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3982,
+            "end_line": 3996
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 3,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "values": [],
+          "base_charge_expression": "8+d15",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "WONDER",
+              "line": 3994,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "$B+1d100",
+                  "line": 3995
+                },
+                {
+                  "field": "expr",
+                  "value": "B:PLAYER_LEVEL:/ 5",
+                  "line": 3996
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Dragon's Flame",
+          "native_spoiler_label_example": "Pewter Wand of Dragon's Flame",
+          "kind": "Dragon's Flame",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4002,
+            "end_line": 4015
+          },
+          "item_level": 55,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "values": [],
+          "base_charge_expression": "1+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ARC:FIRE:0:30",
+              "line": 4014,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "200",
+                  "line": 4015
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Dragon's Frost",
+          "native_spoiler_label_example": "Chromium Wand of Dragon's Frost",
+          "kind": "Dragon's Frost",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4017,
+            "end_line": 4030
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "values": [],
+          "base_charge_expression": "1+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ARC:COLD:0:30",
+              "line": 4029,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "160",
+                  "line": 4030
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Dragon's Breath",
+          "native_spoiler_label_example": "Bronze Wand of Dragon's Breath",
+          "kind": "Dragon's Breath",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4032,
+            "end_line": 4055
+          },
+          "item_level": 60,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "values": [],
+          "base_charge_expression": "1+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "SELECT",
+              "line": 4044,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 4045
+                }
+              ]
+            },
+            {
+              "effect": "ARC:ACID:0:30",
+              "line": 4046,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "160",
+                  "line": 4047
+                }
+              ]
+            },
+            {
+              "effect": "ARC:ELEC:0:30",
+              "line": 4048,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "160",
+                  "line": 4049
+                }
+              ]
+            },
+            {
+              "effect": "ARC:FIRE:0:30",
+              "line": 4050,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "160",
+                  "line": 4051
+                }
+              ]
+            },
+            {
+              "effect": "ARC:COLD:0:30",
+              "line": 4052,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "160",
+                  "line": 4053
+                }
+              ]
+            },
+            {
+              "effect": "ARC:POIS:0:30",
+              "line": 4054,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "160",
+                  "line": 4055
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Drain Life",
+          "native_spoiler_label_example": "Zinc-Plated Wand of Drain Life",
+          "kind": "Drain Life",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4060,
+            "end_line": 4072
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "3+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS_DAM:MON_DRAIN",
+              "line": 4071,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "150",
+                  "line": 4072
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Annihilation",
+          "native_spoiler_label_example": "Copper Wand of Annihilation",
+          "kind": "Annihilation",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4074,
+            "end_line": 4087
+          },
+          "item_level": 60,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "values": [],
+          "base_charge_expression": "1+d2",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS_DAM:MON_DRAIN",
+              "line": 4086,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "250",
+                  "line": 4087
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Heal Monster",
+          "native_spoiler_label_example": "Steel Wand of Heal Monster",
+          "kind": "Heal Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4092,
+            "end_line": 4104
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 3,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "8+d20",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS:MON_HEAL",
+              "line": 4103,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "4d6",
+                  "line": 4104
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wand of Haste Monster",
+          "native_spoiler_label_example": "Nickel-Plated Wand of Haste Monster",
+          "kind": "Haste Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4106,
+            "end_line": 4118
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 3,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "8+d20",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS:MON_SPEED",
+              "line": 4117,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "100",
+                  "line": 4118
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "staff",
+      "entries": [
+        {
+          "name": "Staff of Summoning",
+          "native_spoiler_label_example": "Locust Staff of Summoning",
+          "kind": "Summoning",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4127,
+            "end_line": 4139
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "2d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "SUMMON:ANY",
+              "line": 4138,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1d3",
+                  "line": 4139
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Haste Monsters",
+          "native_spoiler_label_example": "Walnut Staff of Haste Monsters",
+          "kind": "Haste Monsters",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4141,
+            "end_line": 4153
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 10,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "8+d8",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROJECT_LOS:MON_SPEED",
+              "line": 4152,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50",
+                  "line": 4153
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Darkness",
+          "native_spoiler_label_example": "Dogwood Staff of Darkness",
+          "kind": "Darkness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4155,
+            "end_line": 4168
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 5,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "8+d8",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DARKEN_AREA",
+              "line": 4166,
+              "modifiers": []
+            },
+            {
+              "effect": "SPHERE:DARK_WEAK:3",
+              "line": 4167,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 4168
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Earthquakes",
+          "native_spoiler_label_example": "Hawthorn Staff of Earthquakes",
+          "kind": "Earthquakes",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4172,
+            "end_line": 4183
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "3+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "EARTHQUAKE:NONE:10",
+              "line": 4183,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Staff of *Destruction*",
+          "native_spoiler_label_example": "Maple Staff of *Destruction*",
+          "kind": "*Destruction*",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4185,
+            "end_line": 4196
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "1+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DESTRUCTION:LIGHT:15",
+              "line": 4196,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Staff of Confuse Monsters",
+          "native_spoiler_label_example": "Hemlock Staff of Confuse Monsters",
+          "kind": "Confuse Monsters",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4200,
+            "end_line": 4212
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "3+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROJECT_LOS_AWARE:MON_CONF",
+              "line": 4211,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5+1d5",
+                  "line": 4212
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Slow Monsters",
+          "native_spoiler_label_example": "Ironwood Staff of Slow Monsters",
+          "kind": "Slow Monsters",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4214,
+            "end_line": 4226
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "4+d4",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROJECT_LOS:MON_SLOW",
+              "line": 4225,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10+1d10",
+                  "line": 4226
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Sleep Monsters",
+          "native_spoiler_label_example": "Sycamore Staff of Sleep Monsters",
+          "kind": "Sleep Monsters",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4228,
+            "end_line": 4241
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROJECT_LOS_AWARE:SLEEP_ALL",
+              "line": 4239,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "$B",
+                  "line": 4240
+                },
+                {
+                  "field": "expr",
+                  "value": "B:PLAYER_LEVEL:* 10 + 500",
+                  "line": 4241
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Detect Invisible",
+          "native_spoiler_label_example": "Birch Staff of Detect Invisible",
+          "kind": "Detect Invisible",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4246,
+            "end_line": 4258
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 205,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "8+d15",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DETECT_INVISIBLE_MONSTERS",
+              "line": 4257,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4258
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Detect Evil",
+          "native_spoiler_label_example": "Elm Staff of Detect Evil",
+          "kind": "Detect Evil",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4260,
+            "end_line": 4272
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 206,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "8+d15",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DETECT_EVIL",
+              "line": 4271,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4272
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Mapping",
+          "native_spoiler_label_example": "Aspen Staff of Mapping",
+          "kind": "Mapping",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4274,
+            "end_line": 4286
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 204,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "5+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "MAP_AREA",
+              "line": 4285,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4286
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Curing",
+          "native_spoiler_label_example": "Spruce Staff of Curing",
+          "kind": "Curing",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4291,
+            "end_line": 4306
+          },
+          "item_level": 25,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "4+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "CURE:BLIND",
+              "line": 4302,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 4303,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 4304,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 4305,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 4306,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Staff of Cure Light Wounds",
+          "native_spoiler_label_example": "Eucalyptus Staff of Cure Light Wounds",
+          "kind": "Cure Light Wounds",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4308,
+            "end_line": 4325
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 4319,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 4320
+                }
+              ]
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 4321,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_DEC:CUT",
+              "line": 4322,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 4323
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_DEC:CONFUSED",
+              "line": 4324,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 4325
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Healing",
+          "native_spoiler_label_example": "Ivory Staff of Healing",
+          "kind": "Healing",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4327,
+            "end_line": 4345
+          },
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "1+d2",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 4338,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "300+m35",
+                  "line": 4339
+                }
+              ]
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 4340,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 4341,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 4342,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 4343,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:AMNESIA",
+              "line": 4344,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 4345,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Staff of Dispel Evil",
+          "native_spoiler_label_example": "Cedar Staff of Dispel Evil",
+          "kind": "Dispel Evil",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4350,
+            "end_line": 4362
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "4+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROJECT_LOS:DISP_EVIL:0:1",
+              "line": 4361,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "60",
+                  "line": 4362
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Banishment",
+          "native_spoiler_label_example": "Mulberry Staff of Banishment",
+          "kind": "Banishment",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4364,
+            "end_line": 4375
+          },
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "1+d2",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BANISH",
+              "line": 4375,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Staff of Power",
+          "native_spoiler_label_example": "Hickory Staff of Power",
+          "kind": "Power",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4377,
+            "end_line": 4389
+          },
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "1+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROJECT_LOS:DISP_ALL:0:1",
+              "line": 4388,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "120",
+                  "line": 4389
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Holiness",
+          "native_spoiler_label_example": "Balsa Staff of Holiness",
+          "kind": "Holiness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4391,
+            "end_line": 4418
+          },
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "2d2",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROJECT_LOS:DISP_EVIL:0:1",
+              "line": 4402,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "120",
+                  "line": 4403
+                }
+              ]
+            },
+            {
+              "effect": "HEAL_HP",
+              "line": 4404,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50",
+                  "line": 4405
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_INC:PROTEVIL",
+              "line": 4406,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "$B+1d25",
+                  "line": 4407
+                },
+                {
+                  "field": "expr",
+                  "value": "B:PLAYER_LEVEL:* 3",
+                  "line": 4408
+                }
+              ]
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 4409,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:TERROR",
+              "line": 4410,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:AFRAID",
+              "line": 4411,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 4412,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 4413,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:SLOW",
+              "line": 4414,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 4415,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 4416,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:IMAGE",
+              "line": 4417,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:AMNESIA",
+              "line": 4418,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Staff of Light",
+          "native_spoiler_label_example": "Silver Birch Staff of Light",
+          "kind": "Light",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4423,
+            "end_line": 4436
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 5,
+            "selection_level_max": 80
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 203,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "8+d20",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LIGHT_AREA",
+              "line": 4434,
+              "modifiers": []
+            },
+            {
+              "effect": "SPHERE:LIGHT_WEAK:2",
+              "line": 4435,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2d8",
+                  "line": 4436
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Starlight",
+          "native_spoiler_label_example": "Gnarled Staff of Starlight",
+          "kind": "Starlight",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4438,
+            "end_line": 4450
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 80
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "6+d5",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "STAR:LIGHT",
+              "line": 4449,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "6d8",
+                  "line": 4450
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Teleportation",
+          "native_spoiler_label_example": "Willow Staff of Teleportation",
+          "kind": "Teleportation",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4452,
+            "end_line": 4464
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_MAGIC",
+              "mode": "normal",
+              "line": 202,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "5+d4",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TELEPORT",
+              "line": 4463,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "M60",
+                  "line": 4464
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Speed",
+          "native_spoiler_label_example": "Blackthorn Staff of Speed",
+          "kind": "Speed",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4466,
+            "end_line": 4478
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "4+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:FAST:0:5",
+              "line": 4477,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20+2d10",
+                  "line": 4478
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of Remove Curse",
+          "native_spoiler_label_example": "Golden Staff of Remove Curse",
+          "kind": "Remove Curse",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4480,
+            "end_line": 4492
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "4+d3",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "REMOVE_CURSE",
+              "line": 4491,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "35+d30",
+                  "line": 4492
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Staff of the Magi",
+          "native_spoiler_label_example": "Cottonwood Staff of the Magi",
+          "kind": "the Magi",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4494,
+            "end_line": 4506
+          },
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": "2+1d2",
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:INT",
+              "line": 4505,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_MANA",
+              "line": 4506,
+              "modifiers": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "rod",
+      "entries": [
+        {
+          "name": "Rod of Treasure Location",
+          "native_spoiler_label_example": "Ivory Rod of Treasure Location",
+          "kind": "Treasure Location",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4514,
+            "end_line": 4528
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 8,
+            "selection_level_max": 75
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "50",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DETECT_ORE",
+              "line": 4522,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4523
+                }
+              ]
+            },
+            {
+              "effect": "SENSE_GOLD",
+              "line": 4524,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4525
+                }
+              ]
+            },
+            {
+              "effect": "SENSE_OBJECTS",
+              "line": 4526,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4527
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Detection",
+          "native_spoiler_label_example": "Brass Rod of Detection",
+          "kind": "Detection",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4530,
+            "end_line": 4551
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ELEC"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "100",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DETECT_ORE",
+              "line": 4541,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4542
+                }
+              ]
+            },
+            {
+              "effect": "SENSE_GOLD",
+              "line": 4543,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4544
+                }
+              ]
+            },
+            {
+              "effect": "SENSE_OBJECTS",
+              "line": 4545,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4546
+                }
+              ]
+            },
+            {
+              "effect": "DETECT_INVISIBLE_MONSTERS",
+              "line": 4547,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4548
+                }
+              ]
+            },
+            {
+              "effect": "DETECT_VISIBLE_MONSTERS",
+              "line": 4549,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 4550
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Magic Mapping",
+          "native_spoiler_label_example": "Rusted Steel Rod of Magic Mapping",
+          "kind": "Magic Mapping",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4553,
+            "end_line": 4565
+          },
+          "item_level": 35,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 35,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "100",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "MAP_AREA",
+              "line": 4563,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "33:55",
+                  "line": 4564
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Probing",
+          "native_spoiler_label_example": "Tin-Plated Rod of Probing",
+          "kind": "Probing",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4567,
+            "end_line": 4578
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 35,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "100",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROBE",
+              "line": 4577,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Rod of Fire Bolts",
+          "native_spoiler_label_example": "Mithril Rod of Fire Bolts",
+          "kind": "Fire Bolts",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4583,
+            "end_line": 4595
+          },
+          "item_level": 35,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 80
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "15",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_OR_BEAM:FIRE",
+              "line": 4593,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "12d8",
+                  "line": 4594
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Frost Bolts",
+          "native_spoiler_label_example": "Rusty Iron Rod of Frost Bolts",
+          "kind": "Frost Bolts",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4597,
+            "end_line": 4609
+          },
+          "item_level": 25,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 25,
+            "selection_level_max": 80
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "13",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT:COLD",
+              "line": 4607,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "12d8",
+                  "line": 4608
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Lightning Bolts",
+          "native_spoiler_label_example": "Zirconium Rod of Lightning Bolts",
+          "kind": "Lightning Bolts",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4611,
+            "end_line": 4623
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 80
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "11",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BEAM:ELEC",
+              "line": 4621,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "6d6",
+                  "line": 4622
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Acid Bolts",
+          "native_spoiler_label_example": "Iron Rod of Acid Bolts",
+          "kind": "Acid Bolts",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4625,
+            "end_line": 4637
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 40,
+            "selection_level_max": 80
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "12",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_OR_BEAM:ACID",
+              "line": 4635,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "12d8",
+                  "line": 4636
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Fire Balls",
+          "native_spoiler_label_example": "Cast Iron Rod of Fire Balls",
+          "kind": "Fire Balls",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4642,
+            "end_line": 4654
+          },
+          "item_level": 75,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 75,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "30",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:FIRE:2",
+              "line": 4652,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "144",
+                  "line": 4653
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Cold Balls",
+          "native_spoiler_label_example": "Platinum Rod of Cold Balls",
+          "kind": "Cold Balls",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4656,
+            "end_line": 4668
+          },
+          "item_level": 60,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "25",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:COLD:2",
+              "line": 4666,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "100",
+                  "line": 4667
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Lightning Balls",
+          "native_spoiler_label_example": "Nickel Rod of Lightning Balls",
+          "kind": "Lightning Balls",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4670,
+            "end_line": 4683
+          },
+          "item_level": 55,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 55,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ELEC"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "23",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:ELEC:2",
+              "line": 4681,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "64",
+                  "line": 4682
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Acid Balls",
+          "native_spoiler_label_example": "Silver Rod of Acid Balls",
+          "kind": "Acid Balls",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4685,
+            "end_line": 4697
+          },
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "27",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BALL:ACID:2",
+              "line": 4695,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "120",
+                  "line": 4696
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Slow Monster",
+          "native_spoiler_label_example": "Nickel-Plated Rod of Slow Monster",
+          "kind": "Slow Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4702,
+            "end_line": 4714
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "40",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_AWARE:MON_SLOW",
+              "line": 4712,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10+1d20",
+                  "line": 4713
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Hold Monster",
+          "native_spoiler_label_example": "Magnesium Rod of Hold Monster",
+          "kind": "Hold Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4716,
+            "end_line": 4728
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "40",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_AWARE:MON_HOLD",
+              "line": 4726,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "3+1d5",
+                  "line": 4727
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Curing",
+          "native_spoiler_label_example": "Silver-Gilt Rod of Curing",
+          "kind": "Curing",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4733,
+            "end_line": 4748
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 80
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "100",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "CURE:BLIND",
+              "line": 4743,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 4744,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 4745,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 4746,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 4747,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Rod of Healing",
+          "native_spoiler_label_example": "Aluminium-Plated Rod of Healing",
+          "kind": "Healing",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4750,
+            "end_line": 4765
+          },
+          "item_level": 80,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 80,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ELEC"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "1000",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 4761,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "500",
+                  "line": 4762
+                }
+              ]
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 4763,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 4764,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Rod of Restoration",
+          "native_spoiler_label_example": "Titanium Rod of Restoration",
+          "kind": "Restoration",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4767,
+            "end_line": 4784
+          },
+          "item_level": 80,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 80,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ELEC"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "1000",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 4778,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:INT",
+              "line": 4779,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:WIS",
+              "line": 4780,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:DEX",
+              "line": 4781,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 4782,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_EXP",
+              "line": 4783,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Rod of Polymorph",
+          "native_spoiler_label_example": "Steel Rod of Polymorph",
+          "kind": "Polymorph",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4789,
+            "end_line": 4802
+          },
+          "item_level": 35,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 35,
+            "selection_level_max": 80
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "25",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS:MON_POLY",
+              "line": 4799,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "$B",
+                  "line": 4800
+                },
+                {
+                  "field": "expr",
+                  "value": "B:PLAYER_LEVEL:+ 0",
+                  "line": 4801
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Drain Life",
+          "native_spoiler_label_example": "Copper-Plated Rod of Drain Life",
+          "kind": "Drain Life",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4804,
+            "end_line": 4816
+          },
+          "item_level": 75,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 75,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "23",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS_DAM:MON_DRAIN",
+              "line": 4814,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "150",
+                  "line": 4815
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Teleport Other",
+          "native_spoiler_label_example": "Chromium Rod of Teleport Other",
+          "kind": "Teleport Other",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4818,
+            "end_line": 4831
+          },
+          "item_level": 35,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 45,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "25",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BOLT_STATUS:AWAY_ALL",
+              "line": 4828,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "$B",
+                  "line": 4829
+                },
+                {
+                  "field": "expr",
+                  "value": "B:MAX_SIGHT:* 5",
+                  "line": 4830
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Disable Traps",
+          "native_spoiler_label_example": "Copper Rod of Disable Traps",
+          "kind": "Disable Traps",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4833,
+            "end_line": 4844
+          },
+          "item_level": 35,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "30",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ALTER:KILL_TRAP",
+              "line": 4843,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Rod of Light",
+          "native_spoiler_label_example": "Polished Steel Rod of Light",
+          "kind": "Light",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4846,
+            "end_line": 4859
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "9",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LINE:LIGHT_WEAK",
+              "line": 4857,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "6d8",
+                  "line": 4858
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Illumination",
+          "native_spoiler_label_example": "Lead-Plated Rod of Illumination",
+          "kind": "Illumination",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4861,
+            "end_line": 4874
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "30",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LIGHT_AREA",
+              "line": 4871,
+              "modifiers": []
+            },
+            {
+              "effect": "SPHERE:LIGHT_WEAK:2",
+              "line": 4872,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2d8",
+                  "line": 4873
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rod of Recall",
+          "native_spoiler_label_example": "Mithril-Plated Rod of Recall",
+          "kind": "Recall",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4876,
+            "end_line": 4888
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ELEC"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "60",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RECALL",
+              "line": 4887,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Rod of Speed",
+          "native_spoiler_label_example": "Runed Rod of Speed",
+          "kind": "Speed",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 4890,
+            "end_line": 4903
+          },
+          "item_level": 55,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 80,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "IGNORE_ELEC"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": "100",
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:FAST:0:5",
+              "line": 4901,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20+2d10",
+                  "line": 4902
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
