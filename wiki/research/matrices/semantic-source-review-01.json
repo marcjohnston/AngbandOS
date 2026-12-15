@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "scope": "Source-level contextual review, not passage-level reconciliation. All gameplay and client claims require implementation verification.",
+  "documents": [
+    {
+      "source_id": "AOS-0438",
+      "routing": "Getting Started: Quick Start; Preparing for Your Adventure; User Interface: Commands; Game Reference: Inventory; Equipment"
+    },
+    {
+      "source_id": "AOS-0440",
+      "routing": "Getting Started: Survival and Strategy; Game Reference: Hunger and Food; Light and Darkness; Resting and Recovery; Resistance"
+    },
+    {
+      "source_id": "AOS-0500",
+      "routing": "Game Reference: Towns"
+    },
+    {
+      "source_id": "AOS-0459",
+      "routing": "Game Reference: Fighting; Shooting; Saving Throws; Stealth; Disarming; Magical Devices; Searching; Perception; Angband Catalog: Ability Scores"
+    },
+    {
+      "source_id": "AOS-0457",
+      "routing": "Game Reference: Ability Scores; Character Creation; Character Advancement; Angband Catalog: Ability Scores"
+    },
+    {
+      "source_id": "AOS-0482",
+      "routing": "Game Reference: Items; Magical Devices; Getting Started: Survival and Strategy"
+    },
+    {
+      "source_id": "AOS-0513",
+      "routing": "Game Reference: Towns; Stores; Economy; Item Identification; User Interface: Commands; Angband Catalog: Stores"
+    },
+    {
+      "source_id": "AOS-0511",
+      "routing": "Game Reference: Towns; Monster Behavior; Experience; Angband Catalog: Monster Lore"
+    },
+    {
+      "source_id": "AOS-0509",
+      "routing": "User Interface: Visuals; Angband Catalog: Monster Lore"
+    },
+    {
+      "source_id": "AOS-0507",
+      "routing": "User Interface: Visuals; Angband Catalog: Items"
+    },
+    {
+      "source_id": "AOS-0952",
+      "routing": "Deferred: Game Designer; empty rendered content"
+    },
+    {
+      "source_id": "AOS-0950",
+      "routing": "Deferred: Game Designer; empty rendered content"
+    },
+    {
+      "source_id": "AOS-0947",
+      "routing": "Deferred: Game Designer; empty rendered content"
+    },
+    {
+      "source_id": "AOS-0945",
+      "routing": "Deferred: Game Designer; empty rendered content"
+    },
+    {
+      "source_id": "AOS-0943",
+      "routing": "Deferred: Game Designer; empty rendered content"
+    },
+    {
+      "source_id": "AOS-0941",
+      "routing": "Deferred: Game Designer; empty rendered content"
+    },
+    {
+      "source_id": "AOS-0939",
+      "routing": "Deferred: Game Designer; empty rendered content"
+    },
+    {
+      "source_id": "AOS-0937",
+      "routing": "Deferred: Game Designer; empty rendered content"
+    },
+    {
+      "source_id": "AOS-0931",
+      "routing": "Deferred: AngbandOS Developer"
+    },
+    {
+      "source_id": "AOS-0929",
+      "routing": "Deferred: AngbandOS Developer"
+    },
+    {
+      "source_id": "AOS-0840",
+      "routing": "Deferred: AngbandOS Developer"
+    },
+    {
+      "source_id": "AOS-0838",
+      "routing": "Deferred: AngbandOS Developer"
+    },
+    {
+      "source_id": "AOS-0836",
+      "routing": "Deferred: AngbandOS Developer"
+    },
+    {
+      "source_id": "AOS-0834",
+      "routing": "Deferred: AngbandOS Developer"
+    },
+    {
+      "source_id": "AOS-0888",
+      "routing": "Administrative: historical attribution"
+    },
+    {
+      "source_id": "AOS-0832",
+      "routing": "Historical: upstream plans; verification required"
+    },
+    {
+      "source_id": "AOS-0830",
+      "routing": "User Interface: Keymaps; Commands; User Preferences"
+    },
+    {
+      "source_id": "AOS-0828",
+      "routing": "User Interface: Colors; Visuals"
+    },
+    {
+      "source_id": "AOS-0826",
+      "routing": "Deferred: AngbandOS Developer; bug reporting"
+    },
+    {
+      "source_id": "AOS-0817",
+      "routing": "Getting Started: Survival and Strategy; Game Reference: Shooting; Distance Attacks; Character Classes"
+    },
+    {
+      "source_id": "AOS-0815",
+      "routing": "Getting Started: Survival and Strategy; Game Reference: Save and Restore"
+    },
+    {
+      "source_id": "AOS-0813",
+      "routing": "Getting Started: Exploration and Progression; Survival and Strategy; Game Reference: Inventory; Item Generation"
+    },
+    {
+      "source_id": "AOS-0811",
+      "routing": "Getting Started: Exploration and Progression; Survival and Strategy; Game Reference: Movement; Dungeon Generation and Layout"
+    },
+    {
+      "source_id": "AOS-0809",
+      "routing": "User Interface: Subwindows; Customization; Visuals; Getting Started: Survival and Strategy"
+    },
+    {
+      "source_id": "AOS-0807",
+      "routing": "Getting Started: Survival and Strategy; Game Reference: Monster Knowledge; Searching; Movement; Item Generation"
+    },
+    {
+      "source_id": "AOS-0788",
+      "routing": "Game Reference: Item Generation; Item Rarity; Item Enhancements; Angband Catalog: Fixed Artifacts; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0786",
+      "routing": "Game Reference: Monster Drops; Item Generation; Item Rarity; Angband Catalog: Monster Lore; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0784",
+      "routing": "Game Reference: Item Generation; Item Rarity; Monster Drops; Getting Started: Exploration and Progression; Angband Catalog: cross-system calculations deferred"
+    },
+    {
+      "source_id": "AOS-0782",
+      "routing": "Getting Started: Exploration and Progression; Survival and Strategy; Game Reference: Experience; Death"
+    },
+    {
+      "source_id": "AOS-0780",
+      "routing": "Getting Started: Preparing for Your Adventure; Game Reference: Stores; Economy; Angband Catalog: Stores"
+    },
+    {
+      "source_id": "AOS-0778",
+      "routing": "Getting Started: Exploration and Progression; Game Reference: Movement; Dungeon Generation and Layout"
+    },
+    {
+      "source_id": "AOS-0776",
+      "routing": "Getting Started: Survival and Strategy; Game Reference: Casting; Movement; Monster Behavior; Angband Catalog: Spells"
+    }
+  ]
+}
