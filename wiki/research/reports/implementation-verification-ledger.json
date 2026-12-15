@@ -23,7 +23,8 @@
     "implementation-verification-12.md",
     "implementation-verification-13.md",
     "implementation-verification-14.md",
-    "implementation-verification-15.md"
+    "implementation-verification-15.md",
+    "implementation-verification-16.md"
   ],
   "articles": [
     {
@@ -4977,7 +4978,7 @@
       "article_id": "cat/flasks-and-fuel",
       "section": "Angband Catalog",
       "title": "Flasks and Fuel",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-096",
@@ -5005,10 +5006,69 @@
               "symbol": "do_cmd_refill"
             }
           ]
+        },
+        {
+          "check_id": "I-211",
+          "claim": "Native entry names and separate use paths reconciled.",
+          "result": "The only flask kind is oil. A refillable light takes an oil flask or fuel from a second charged lantern. Refill may cap the equipped lantern, use up the flask, or drain the donor lantern. Throwing an oil flask instead uses the attack’s EXPLODE path. Standard stock lists oil and torches.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                218,
+                232
+              ],
+              "symbol": "base kind"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-util.c",
+              "lines": [
+                741,
+                758
+              ],
+              "symbol": "valid fuel"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1008,
+                1059
+              ],
+              "symbol": "fuel transfer"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-attack.c",
+              "lines": [
+                1288,
+                1304
+              ],
+              "symbol": "thrown explosion branch"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                21,
+                48
+              ],
+              "symbol": "General Store stock"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-light-and-fuel-verification.json"
         }
       ],
       "remaining": [
-        "Trace other valid fuel sources and use limits; check thrown oil separately from lamp fuel."
+        "Known names, properties and paths are verified within the pinned standard set; the optional modes, drop odds and interactive outcomes are not claimed as playtested."
       ]
     },
     {
@@ -5276,7 +5336,7 @@
       "article_id": "cat/light-sources",
       "section": "Angband Catalog",
       "title": "Light Sources",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-099",
@@ -5314,10 +5374,79 @@
               "symbol": "refill eligibility"
             }
           ]
+        },
+        {
+          "check_id": "I-210",
+          "claim": "Native entry names and separate use paths reconciled.",
+          "result": "Two ordinary lights and three fixed lights all match the native report. The torch burns out; the lantern takes fuel. The three fixed entries use fuel-free flags and have distinct illumination, mapping, and whole-level effects.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                196,
+                216
+              ],
+              "symbol": "base kind"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-util.c",
+              "lines": [
+                682,
+                731
+              ],
+              "symbol": "fuel process"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                108,
+                153
+              ],
+              "symbol": "fixed lights"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/activation.txt",
+              "lines": [
+                737,
+                745
+              ],
+              "symbol": "ILLUMINATION"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/activation.txt",
+              "lines": [
+                589,
+                596
+              ],
+              "symbol": "MAPPING"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/activation.txt",
+              "lines": [
+                746,
+                753
+              ],
+              "symbol": "CLAIRVOYANCE"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-light-and-fuel-verification.json"
         }
       ],
       "remaining": [
-        "Verify illumination, fuel behavior, ego modification and special activations per entry."
+        "Known names, properties and paths are verified within the pinned standard set; the optional modes, drop odds and interactive outcomes are not claimed as playtested."
       ]
     },
     {

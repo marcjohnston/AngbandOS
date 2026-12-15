@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repo": "angband/angband",
+    "release": "4.2.6",
+    "commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+  },
+  "status": "verified-native-standard-kinds-artifacts-and-refuel-path",
+  "runtime": "Native spoiler output confirms identity and declared descriptions. Live throwing, depletion, refilling and activating were not executed.",
+  "ordinary": [
+    {
+      "family": "light",
+      "entries": [
+        {
+          "name": "Wooden Torch",
+          "native_spoiler_label_example": "Wooden Torch",
+          "kind": "& Wooden Torch~",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 196,
+            "end_line": 205
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 70,
+            "selection_level_min": 1,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "always",
+              "line": 30,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [
+            "BURNS_OUT",
+            "LIGHT_2",
+            "EASY_KNOW"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": []
+        },
+        {
+          "name": "Lantern",
+          "native_spoiler_label_example": "Lantern",
+          "kind": "& Lantern~",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 207,
+            "end_line": 216
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 70,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [
+            "TAKES_FUEL",
+            "EASY_KNOW",
+            "LIGHT_3",
+            "IGNORE_FIRE"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": []
+        }
+      ]
+    },
+    {
+      "family": "flask",
+      "entries": [
+        {
+          "name": "Flask of oil",
+          "native_spoiler_label_example": "Flask of oil",
+          "kind": "& Flask~ of oil",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 218,
+            "end_line": 228
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 1,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "always",
+              "line": 31,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [
+            "EXPLODE",
+            "THROWING"
+          ],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": "7500",
+          "effect_chain": []
+        }
+      ]
+    }
+  ],
+  "fixed_artifacts": [
+    {
+      "name": "Phial of Galadriel",
+      "observed_heading": "the Phial of Galadriel <+4>",
+      "equipment": "Fuel-free light.",
+      "activation": "Lights the surrounding area and produces weak light in a nearby area.",
+      "timeout_expression": "10+d10",
+      "source": {
+        "repo": "angband/angband",
+        "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+        "path": "lib/gamedata/artifact.txt",
+        "lines": [
+          108,
+          122
+        ],
+        "symbol": "Phial"
+      },
+      "activation_source": {
+        "repo": "angband/angband",
+        "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+        "path": "lib/gamedata/activation.txt",
+        "lines": [
+          737,
+          745
+        ],
+        "symbol": "ILLUMINATION"
+      }
+    },
+    {
+      "name": "Star of Elendil",
+      "observed_heading": "the Star of Elendil <+4>",
+      "equipment": "Fuel-free light and See Invisible.",
+      "activation": "Maps a surrounding area, not the full dungeon level.",
+      "timeout_expression": "50+d50",
+      "source": {
+        "repo": "angband/angband",
+        "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+        "path": "lib/gamedata/artifact.txt",
+        "lines": [
+          124,
+          137
+        ],
+        "symbol": "Star"
+      },
+      "activation_source": {
+        "repo": "angband/angband",
+        "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+        "path": "lib/gamedata/activation.txt",
+        "lines": [
+          589,
+          596
+        ],
+        "symbol": "MAPPING"
+      }
+    },
+    {
+      "name": "Arkenstone of Thráin",
+      "observed_heading": "the Arkenstone of Thráin <+4>",
+      "equipment": "Fuel-free light, See Invisible, Hold Life, and resistance to light and darkness.",
+      "activation": "Illuminates and maps the level and senses objects.",
+      "timeout_expression": "50+d50",
+      "source": {
+        "repo": "angband/angband",
+        "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+        "path": "lib/gamedata/artifact.txt",
+        "lines": [
+          139,
+          153
+        ],
+        "symbol": "Arkenstone"
+      },
+      "activation_source": {
+        "repo": "angband/angband",
+        "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+        "path": "lib/gamedata/activation.txt",
+        "lines": [
+          746,
+          753
+        ],
+        "symbol": "CLAIRVOYANCE"
+      }
+    }
+  ]
+}
