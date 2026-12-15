@@ -305,6 +305,8 @@ Use the shared Wiki palette and PNG artwork. Make these blocks available across 
 
 ## 7. Implementation and migration requirements
 
+For Getting Started, Game Reference and Angband Catalog, follow the [Wiki research standards](wiki-research-standards.md). The original Wiki articles are historical research inputs and will be replaced by newly authored articles, not migrated as finished content. Preserve valuable information through the archive and reconciliation process.
+
 Before redesigning or migrating content:
 
 1. Inspect the current WordPress installation, theme, plugins, content, navigation, forum implementation, and Play Now destination.
@@ -317,7 +319,7 @@ Before redesigning or migrating content:
 8. Implement and validate search.
 9. Establish the Developer draft/import workflow.
 10. Establish the Game Designer permalink/metadata contract.
-11. Migrate or reformat existing content without silently discarding valuable information.
+11. Archive and reconcile original articles, then author replacement content without silently discarding valuable information.
 12. Test navigation, search, links, publishing, drafts, permalinks, and responsive layouts.
 
 Do not claim that GhostDoc publishing, metadata linking, search indexing, or other integrations work until they have been implemented and tested.
