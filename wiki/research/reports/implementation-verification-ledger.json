@@ -20,7 +20,8 @@
     "implementation-verification-09.md",
     "implementation-verification-10.md",
     "implementation-verification-11.md",
-    "implementation-verification-12.md"
+    "implementation-verification-12.md",
+    "implementation-verification-13.md"
   ],
   "articles": [
     {
@@ -4428,12 +4429,151 @@
               "symbol": "object name composition"
             }
           ]
+        },
+        {
+          "check_id": "I-180",
+          "claim": "Pinned runtime names and all standard definitions reconciled",
+          "result": "17 ordinary amulets and five special fixed artifact amulets. Every entry matches the engine-generated output. Exact activated effects are separately linked for four fixed items. Magic Shop configuration includes two ordinary amulets; random stock and generation have separate gates.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                2344,
+                2526
+              ],
+              "symbol": "ordinary kinds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                2267,
+                2337
+              ],
+              "symbol": "fixed records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                160,
+                174
+              ],
+              "symbol": "object report name rendering"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                434,
+                455
+              ],
+              "symbol": "artifact name and info rendering"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-desc.c",
+              "lines": [
+                89,
+                126
+              ],
+              "symbol": "flavored and known jewelry naming"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-birth.c",
+              "lines": [
+                1289,
+                1290
+              ],
+              "symbol": "flavor seed initialization"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                93,
+                113
+              ],
+              "symbol": "ordinary selection weights and level bounds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                1114,
+                1134
+              ],
+              "symbol": "generation-level boost"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                146,
+                168
+              ],
+              "symbol": "special fixed-artifact base"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                578,
+                638
+              ],
+              "symbol": "special artifact eligibility"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                1152,
+                1228
+              ],
+              "symbol": "random stock filters"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                183,
+                208
+              ],
+              "symbol": "Magic Shop stock"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/curse.txt",
+              "lines": [
+                104,
+                113
+              ],
+              "symbol": "teleportation curse"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-jewelry-verification.json"
         }
       ],
       "remaining": [
-        "Cross-check final display names, actual availability, activation behavior, generation modes and random-value expressions before publishing."
+        "Standard kind names, declared properties and fixed-artifact eligibility checked. Actual randomized drops, activation execution and individual observed stock are not live-play tested; do not present allocation weights as probabilities or raw descriptions as verified gameplay outcomes."
       ],
-      "status": "partial"
+      "status": "verified-core-claim"
     },
     {
       "article_id": "cat/armor",
@@ -5361,7 +5501,7 @@
       "article_id": "cat/rings",
       "section": "Angband Catalog",
       "title": "Rings",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-038",
@@ -5399,10 +5539,159 @@
               "symbol": "object name composition"
             }
           ]
+        },
+        {
+          "check_id": "I-181",
+          "claim": "Pinned runtime names and all standard definitions reconciled",
+          "result": "30 ordinary rings and six special fixed artifact rings. Every entry matches the engine-generated output. Separate equipped and activated properties are recorded, including conditional activations, and the speed ring can exceed its configured base expression through extra generation rolls.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1985,
+                2336
+              ],
+              "symbol": "ordinary kinds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                2154,
+                2257
+              ],
+              "symbol": "fixed records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                160,
+                174
+              ],
+              "symbol": "object report name rendering"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                434,
+                455
+              ],
+              "symbol": "artifact name and info rendering"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-desc.c",
+              "lines": [
+                89,
+                126
+              ],
+              "symbol": "flavored and known jewelry naming"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-birth.c",
+              "lines": [
+                1289,
+                1290
+              ],
+              "symbol": "flavor seed initialization"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                93,
+                113
+              ],
+              "symbol": "ordinary selection weights and level bounds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                1114,
+                1134
+              ],
+              "symbol": "generation-level boost"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                146,
+                168
+              ],
+              "symbol": "special fixed-artifact base"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                578,
+                638
+              ],
+              "symbol": "special artifact eligibility"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                1152,
+                1228
+              ],
+              "symbol": "random stock filters"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                183,
+                208
+              ],
+              "symbol": "Magic Shop stock"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                974,
+                993
+              ],
+              "symbol": "ring bonus and curse generation"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/effect-handler-general.c",
+              "lines": [
+                3512,
+                3590
+              ],
+              "symbol": "multi-outcome activation"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-jewelry-verification.json"
         }
       ],
       "remaining": [
-        "Verify actual kind and artifact effects, activations and modes of availability."
+        "Standard kind names, declared properties and fixed-artifact eligibility checked. Actual randomized drops, activation execution and individual observed stock are not live-play tested; do not present allocation weights as probabilities or raw descriptions as verified gameplay outcomes."
       ]
     },
     {

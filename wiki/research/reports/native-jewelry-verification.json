@@ -1,0 +1,2108 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repo": "angband/angband",
+    "release": "4.2.6",
+    "commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+  },
+  "status": "verified-native-names-and-registered-definitions",
+  "runtime": {
+    "tool": "upstream spoiler frontend",
+    "method": "Standard object and fixed artifact report generation on unmodified pinned source; compare each record to a unique reported name.",
+    "scope": "Observed report rendering, not a gameplay drop, activation or every possible randomly generated object."
+  },
+  "cautions": [
+    "Flavor prefixes in the ordinary report are examples, not stable names.",
+    "Selection-level intervals and weights are not hard natural dungeon-depth ranges or percentages. Native depth boosts, weighted pools, store paths and generation conditions are distinct.",
+    "Recorded numeric fields are source data, not formulas approved for AngbandOS design.",
+    "Fixed artifacts are fixed-set entries, not promises for random artifact mode."
+  ],
+  "groups": [
+    {
+      "family": "amulet",
+      "base_kind_count": 17,
+      "fixed_artifact_count": 5,
+      "eligible_ego_directives": 0,
+      "base_kinds": [
+        {
+          "name": "Amulet of Wisdom",
+          "base_kind": "Wisdom",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2344,
+            "end_line": 2352
+          },
+          "native_spoiler_label_example": "Azure Amulet of Wisdom",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 20,
+            "selection_level_max": 90
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_WIS"
+          ],
+          "value_expressions": [
+            "WIS[1+M5]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Resist Lightning",
+          "base_kind": "Resist Lightning",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2356,
+            "end_line": 2364
+          },
+          "native_spoiler_label_example": "Pewter Amulet of Resist Lightning",
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "IGNORE_ELEC",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [
+            "RES_ELEC[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Resist Acid",
+          "base_kind": "Resist Acid",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2366,
+            "end_line": 2374
+          },
+          "native_spoiler_label_example": "Flint Stone Amulet of Resist Acid",
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": true,
+          "shop_locator": {
+            "path": "lib/gamedata/store.txt",
+            "line": 195
+          },
+          "flags": [
+            "IGNORE_ACID",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [
+            "RES_ACID[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Resistance",
+          "base_kind": "Resistance",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2376,
+            "end_line": 2385
+          },
+          "native_spoiler_label_example": "Dragon Tooth Amulet of Resistance",
+          "item_level": 60,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "EASY_KNOW",
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "value_expressions": [
+            "RES_FIRE[1]",
+            "RES_ACID[1]",
+            "RES_ELEC[1]",
+            "RES_COLD[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Sustenance",
+          "base_kind": "Sustenance",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2389,
+            "end_line": 2398
+          },
+          "native_spoiler_label_example": "Driftwood Amulet of Sustenance",
+          "item_level": 60,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_STR",
+            "SUST_INT",
+            "SUST_WIS",
+            "SUST_DEX",
+            "SUST_CON",
+            "HOLD_LIFE",
+            "SLOW_DIGEST",
+            "EASY_KNOW",
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of the Magi",
+          "base_kind": "the Magi",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2400,
+            "end_line": 2411
+          },
+          "native_spoiler_label_example": "Brass Amulet of the Magi",
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "FREE_ACT",
+            "SEE_INVIS",
+            "SUST_INT",
+            "PROT_BLIND",
+            "GOOD",
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "value_expressions": [
+            "SEARCH[1+M3]",
+            "INT[1+M3]"
+          ],
+          "attack_fields": "0d0:0:0",
+          "armor_fields": "0:d5M5",
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of ESP",
+          "base_kind": "ESP",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2413,
+            "end_line": 2421
+          },
+          "native_spoiler_label_example": "Mithril Amulet of ESP",
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "TELEPATHY",
+            "IGNORE_ACID",
+            "IGNORE_ELEC",
+            "IGNORE_FIRE",
+            "IGNORE_COLD"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Devotion",
+          "base_kind": "Devotion",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2423,
+            "end_line": 2431
+          },
+          "native_spoiler_label_example": "Mother-of-Pearl Amulet of Devotion",
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "HOLD_LIFE",
+            "SUST_WIS",
+            "GOOD"
+          ],
+          "value_expressions": [
+            "WIS[1+M3]",
+            "LIGHT[1]",
+            "RES_DARK[1]",
+            "RES_LIGHT[1]",
+            "RES_FIRE[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Weaponmastery",
+          "base_kind": "Weaponmastery",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2433,
+            "end_line": 2443
+          },
+          "native_spoiler_label_example": "Obsidian Amulet of Weaponmastery",
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_STR",
+            "SUST_CON",
+            "FREE_ACT",
+            "PROT_FEAR",
+            "GOOD"
+          ],
+          "value_expressions": [
+            "STR[1+M2]",
+            "RES_DISEN[1]"
+          ],
+          "attack_fields": "0d0:1+M4:1+M4",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Trickery",
+          "base_kind": "Trickery",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2445,
+            "end_line": 2454
+          },
+          "native_spoiler_label_example": "Adamant Amulet of Trickery",
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_DEX",
+            "GOOD"
+          ],
+          "value_expressions": [
+            "DEX[1+M4]",
+            "SPEED[1+M2]",
+            "STEALTH[1+M2]",
+            "SEARCH[1+d3M3]",
+            "INFRA[1+d3M3]",
+            "RES_NEXUS[1]",
+            "RES_POIS[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Regeneration",
+          "base_kind": "Regeneration",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2458,
+            "end_line": 2465
+          },
+          "native_spoiler_label_example": "Agate Amulet of Regeneration",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "REGEN",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Infravision",
+          "base_kind": "Infravision",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2467,
+            "end_line": 2474
+          },
+          "native_spoiler_label_example": "Sea Shell Amulet of Infravision",
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 10,
+            "selection_level_max": 70
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [
+            "INFRA[1+M5]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Searching",
+          "base_kind": "Searching",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2476,
+            "end_line": 2483
+          },
+          "native_spoiler_label_example": "Tortoise Shell Amulet of Searching",
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 40
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [
+            "SEARCH[d5M5]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Teleportation",
+          "base_kind": "Teleportation",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2487,
+            "end_line": 2495
+          },
+          "native_spoiler_label_example": "Crystal Amulet of Teleportation",
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 40
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [
+            {
+              "name": "teleportation",
+              "power": 100,
+              "effects": [
+                {
+                  "operation": "TELEPORT",
+                  "dice": "40",
+                  "expressions": []
+                }
+              ],
+              "interval_expression": "d100",
+              "source": {
+                "path": "lib/gamedata/curse.txt",
+                "start_line": 104,
+                "end_line": 115
+              }
+            }
+          ],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Slow Digestion",
+          "base_kind": "Slow Digestion",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2497,
+            "end_line": 2504
+          },
+          "native_spoiler_label_example": "Silver Amulet of Slow Digestion",
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 15,
+            "selection_level_max": 40
+          },
+          "normal_magic_shop_configured": true,
+          "shop_locator": {
+            "path": "lib/gamedata/store.txt",
+            "line": 194
+          },
+          "flags": [
+            "SLOW_DIGEST",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Adornment",
+          "base_kind": "Adornment",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2506,
+            "end_line": 2513
+          },
+          "native_spoiler_label_example": "Ruby Amulet of Adornment",
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 40
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Amulet of Inertia",
+          "base_kind": "Inertia",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2518,
+            "end_line": 2526
+          },
+          "native_spoiler_label_example": "Carved Oak Amulet of Inertia",
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 15,
+            "selection_level_max": 40
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "FREE_ACT"
+          ],
+          "value_expressions": [
+            "SPEED[-3+1d2]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        }
+      ],
+      "fixed_artifacts": [
+        {
+          "name": "Amulet of Carlammas",
+          "native_spoiler_heading": "the Amulet of Carlammas <+1, +3>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2267,
+            "end_line": 2276
+          },
+          "item_level": 30,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 10,
+            "nominal_min_depth": 50,
+            "strict_max_player_depth": 100
+          },
+          "flags": [],
+          "value_expressions": [
+            "CON[3]",
+            "STR[1]",
+            "RES_FIRE[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "PROTEVIL",
+            "effects": [
+              {
+                "operation": "TIMED_INC:PROTEVIL",
+                "dice": "$B+1d25",
+                "expressions": [
+                  "B:PLAYER_LEVEL:* 3"
+                ]
+              }
+            ],
+            "aim": false,
+            "timeout_expression": "225+d225",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 631,
+              "end_line": 638
+            }
+          }
+        },
+        {
+          "name": "Pendant of Ingwë",
+          "native_spoiler_heading": "the Pendant of Ingwë <+3, +4>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2279,
+            "end_line": 2289
+          },
+          "item_level": 65,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 3,
+            "nominal_min_depth": 65,
+            "strict_max_player_depth": 127
+          },
+          "flags": [
+            "SEE_INVIS",
+            "FREE_ACT",
+            "PROT_CONF"
+          ],
+          "value_expressions": [
+            "INT[3]",
+            "WIS[3]",
+            "INFRA[4]",
+            "RES_ACID[1]",
+            "RES_COLD[1]",
+            "RES_ELEC[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "DISPEL_EVIL",
+            "effects": [
+              {
+                "operation": "PROJECT_LOS:DISP_EVIL:0:1",
+                "dice": "$B",
+                "expressions": [
+                  "B:PLAYER_LEVEL:* 5"
+                ]
+              }
+            ],
+            "aim": false,
+            "timeout_expression": "50+d50",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 790,
+              "end_line": 797
+            }
+          }
+        },
+        {
+          "name": "Necklace of the Dwarves",
+          "native_spoiler_heading": "the Necklace of the Dwarves <+3, +5, +1>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2293,
+            "end_line": 2301
+          },
+          "item_level": 50,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 2,
+            "nominal_min_depth": 50,
+            "strict_max_player_depth": 127
+          },
+          "flags": [
+            "SEE_INVIS",
+            "FREE_ACT",
+            "REGEN",
+            "PROT_FEAR"
+          ],
+          "value_expressions": [
+            "STR[3]",
+            "CON[3]",
+            "INFRA[5]",
+            "LIGHT[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null
+        },
+        {
+          "name": "Elfstone 'Elessar'",
+          "native_spoiler_heading": "the Elfstone 'Elessar' [+10] <+2>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2308,
+            "end_line": 2320
+          },
+          "item_level": 60,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 2,
+            "nominal_min_depth": 60,
+            "strict_max_player_depth": 127
+          },
+          "flags": [
+            "PROT_FEAR"
+          ],
+          "value_expressions": [
+            "STR[2]",
+            "WIS[2]",
+            "SPEED[2]",
+            "RES_FIRE[1]",
+            "RES_POIS[1]"
+          ],
+          "attack_fields": "0d0:0:0",
+          "armor_fields": "0:10",
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "HEAL1",
+            "effects": [
+              {
+                "operation": "HEAL_HP",
+                "dice": "500",
+                "expressions": []
+              },
+              {
+                "operation": "CURE:CUT",
+                "dice": null,
+                "expressions": []
+              }
+            ],
+            "aim": false,
+            "timeout_expression": "200",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 171,
+              "end_line": 178
+            }
+          }
+        },
+        {
+          "name": "Jewel 'Evenstar'",
+          "native_spoiler_heading": "the Jewel 'Evenstar' <+2>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2325,
+            "end_line": 2335
+          },
+          "item_level": 40,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 2,
+            "nominal_min_depth": 30,
+            "strict_max_player_depth": 70
+          },
+          "flags": [
+            "HOLD_LIFE",
+            "SUST_CON",
+            "SUST_WIS",
+            "REGEN"
+          ],
+          "value_expressions": [
+            "WIS[2]",
+            "RES_DARK[1]",
+            "RES_COLD[1]",
+            "RES_NETHER[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "RESTORE_LIFE",
+            "effects": [
+              {
+                "operation": "RESTORE_EXP",
+                "dice": null,
+                "expressions": []
+              }
+            ],
+            "aim": false,
+            "timeout_expression": "150",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 863,
+              "end_line": 868
+            }
+          }
+        }
+      ]
+    },
+    {
+      "family": "ring",
+      "base_kind_count": 30,
+      "fixed_artifact_count": 6,
+      "eligible_ego_directives": 0,
+      "base_kinds": [
+        {
+          "name": "Ring of Strength",
+          "base_kind": "Strength",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 1985,
+            "end_line": 1993
+          },
+          "native_spoiler_label_example": "Moonstone Ring of Strength",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_STR"
+          ],
+          "value_expressions": [
+            "STR[1+M5]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Intelligence",
+          "base_kind": "Intelligence",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 1995,
+            "end_line": 2003
+          },
+          "native_spoiler_label_example": "Quartzite Ring of Intelligence",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_INT"
+          ],
+          "value_expressions": [
+            "INT[1+M5]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Dexterity",
+          "base_kind": "Dexterity",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2005,
+            "end_line": 2013
+          },
+          "native_spoiler_label_example": "Aquamarine Ring of Dexterity",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_DEX"
+          ],
+          "value_expressions": [
+            "DEX[1+M5]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Constitution",
+          "base_kind": "Constitution",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2015,
+            "end_line": 2023
+          },
+          "native_spoiler_label_example": "Malachite Ring of Constitution",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_CON"
+          ],
+          "value_expressions": [
+            "CON[1+M5]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Speed",
+          "base_kind": "Speed",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2025,
+            "end_line": 2033
+          },
+          "native_spoiler_label_example": "Rhodonite Ring of Speed",
+          "item_level": 75,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 75,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "GOOD"
+          ],
+          "value_expressions": [
+            "SPEED[4+M6]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": [
+            "After base generation, apply_magic can roll additional speed bonuses. The base value expression is not a hard maximum."
+          ]
+        },
+        {
+          "name": "Ring of Searching",
+          "base_kind": "Searching",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2035,
+            "end_line": 2042
+          },
+          "native_spoiler_label_example": "Fluorite Ring of Searching",
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 5,
+            "selection_level_max": 90
+          },
+          "normal_magic_shop_configured": true,
+          "shop_locator": {
+            "path": "lib/gamedata/store.txt",
+            "line": 190
+          },
+          "flags": [],
+          "value_expressions": [
+            "SEARCH[d4M2]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Bodykeeping",
+          "base_kind": "Bodykeeping",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2046,
+            "end_line": 2053
+          },
+          "native_spoiler_label_example": "Hematite Ring of Bodykeeping",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_STR",
+            "SUST_DEX",
+            "SUST_CON",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Soulkeeping",
+          "base_kind": "Soulkeeping",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2055,
+            "end_line": 2062
+          },
+          "native_spoiler_label_example": "Jewelled Ring of Soulkeeping",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SUST_STR",
+            "SUST_INT",
+            "SUST_WIS",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Resist Poison",
+          "base_kind": "Resist Poison",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2067,
+            "end_line": 2075
+          },
+          "native_spoiler_label_example": "Garnet Ring of Resist Poison",
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "EASY_KNOW"
+          ],
+          "value_expressions": [
+            "RES_POIS[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Resist Fire and Cold",
+          "base_kind": "Resist Fire and Cold",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2077,
+            "end_line": 2085
+          },
+          "native_spoiler_label_example": "Adamantite Ring of Resist Fire and Cold",
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "IGNORE_COLD",
+            "IGNORE_FIRE",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [
+            "RES_FIRE[1]",
+            "RES_COLD[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Light",
+          "base_kind": "Light",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2089,
+            "end_line": 2096
+          },
+          "native_spoiler_label_example": "Silver Ring of Light",
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 25,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [
+            "SEARCH[1+M5]",
+            "LIGHT[1]",
+            "RES_LIGHT[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Flames",
+          "base_kind": "Flames",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2098,
+            "end_line": 2114
+          },
+          "native_spoiler_label_example": "Diamond Ring of Flames",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "IGNORE_FIRE"
+          ],
+          "value_expressions": [
+            "RES_FIRE[1]"
+          ],
+          "attack_fields": "0d0:0:0",
+          "armor_fields": "0:5+d5M10",
+          "intrinsic_curses": [],
+          "activation": {
+            "effects": [
+              {
+                "operation": "BALL:FIRE:2",
+                "dice": "80",
+                "expressions": []
+              },
+              {
+                "operation": "TIMED_INC:OPP_FIRE",
+                "dice": "20+1d20",
+                "expressions": []
+              }
+            ],
+            "timeout_expression": "50+d50"
+          },
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Acid",
+          "base_kind": "Acid",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2116,
+            "end_line": 2132
+          },
+          "native_spoiler_label_example": "Jet Ring of Acid",
+          "item_level": 25,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "IGNORE_ACID"
+          ],
+          "value_expressions": [
+            "RES_ACID[1]"
+          ],
+          "attack_fields": "0d0:0:0",
+          "armor_fields": "0:5+d5M10",
+          "intrinsic_curses": [],
+          "activation": {
+            "effects": [
+              {
+                "operation": "BALL:ACID:2",
+                "dice": "70",
+                "expressions": []
+              },
+              {
+                "operation": "TIMED_INC:OPP_ACID",
+                "dice": "20+1d20",
+                "expressions": []
+              }
+            ],
+            "timeout_expression": "50+d50"
+          },
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Ice",
+          "base_kind": "Ice",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2134,
+            "end_line": 2150
+          },
+          "native_spoiler_label_example": "Zircon Ring of Ice",
+          "item_level": 28,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "IGNORE_COLD"
+          ],
+          "value_expressions": [
+            "RES_COLD[1]"
+          ],
+          "attack_fields": "0d0:0:0",
+          "armor_fields": "0:5+d5M10",
+          "intrinsic_curses": [],
+          "activation": {
+            "effects": [
+              {
+                "operation": "BALL:COLD:2",
+                "dice": "75",
+                "expressions": []
+              },
+              {
+                "operation": "TIMED_INC:OPP_COLD",
+                "dice": "20+1d20",
+                "expressions": []
+              }
+            ],
+            "timeout_expression": "50+d50"
+          },
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Lightning",
+          "base_kind": "Lightning",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2152,
+            "end_line": 2168
+          },
+          "native_spoiler_label_example": "Amethyst Ring of Lightning",
+          "item_level": 32,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "IGNORE_ELEC"
+          ],
+          "value_expressions": [
+            "RES_ELEC[1]"
+          ],
+          "attack_fields": "0d0:0:0",
+          "armor_fields": "0:5+d5M10",
+          "intrinsic_curses": [],
+          "activation": {
+            "effects": [
+              {
+                "operation": "BALL:ELEC:2",
+                "dice": "85",
+                "expressions": []
+              },
+              {
+                "operation": "TIMED_INC:OPP_ELEC",
+                "dice": "20+1d20",
+                "expressions": []
+              }
+            ],
+            "timeout_expression": "50+d50"
+          },
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Damage",
+          "base_kind": "Damage",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2172,
+            "end_line": 2180
+          },
+          "native_spoiler_label_example": "Gold Ring of Damage",
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [],
+          "attack_fields": "0d0:0:5+d3M7",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Accuracy",
+          "base_kind": "Accuracy",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2183,
+            "end_line": 2191
+          },
+          "native_spoiler_label_example": "Platinum Ring of Accuracy",
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [],
+          "attack_fields": "0d0:10+d6M7:0",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Slaying",
+          "base_kind": "Slaying",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2194,
+            "end_line": 2202
+          },
+          "native_spoiler_label_example": "Amber Ring of Slaying",
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [],
+          "attack_fields": "0d0:d10M10:d5M5",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Protection",
+          "base_kind": "Protection",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2205,
+            "end_line": 2213
+          },
+          "native_spoiler_label_example": "Bronze Ring of Protection",
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 10,
+            "selection_level_max": 40
+          },
+          "normal_magic_shop_configured": true,
+          "shop_locator": {
+            "path": "lib/gamedata/store.txt",
+            "line": 192
+          },
+          "flags": [],
+          "value_expressions": [],
+          "attack_fields": "0d0:0:0",
+          "armor_fields": "0:5+d5M10",
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Teleportation",
+          "base_kind": "Teleportation",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2219,
+            "end_line": 2228
+          },
+          "native_spoiler_label_example": "Lapis Lazuli Ring of Teleportation",
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "EASY_KNOW"
+          ],
+          "value_expressions": [
+            "SPEED[2]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [
+            {
+              "name": "teleportation",
+              "power": 100,
+              "effects": [
+                {
+                  "operation": "TELEPORT",
+                  "dice": "40",
+                  "expressions": []
+                }
+              ],
+              "interval_expression": "d100",
+              "source": {
+                "path": "lib/gamedata/curse.txt",
+                "start_line": 104,
+                "end_line": 115
+              }
+            }
+          ],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Reckless Attacks",
+          "base_kind": "Reckless Attacks",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2230,
+            "end_line": 2238
+          },
+          "native_spoiler_label_example": "Jade Ring of Reckless Attacks",
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [],
+          "attack_fields": "0d0:2+d3:2+d3",
+          "armor_fields": "0:-8+4d3",
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Open Wounds",
+          "base_kind": "Open Wounds",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2240,
+            "end_line": 2254
+          },
+          "native_spoiler_label_example": "Bloodstone Ring of Open Wounds",
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": true,
+          "shop_locator": {
+            "path": "lib/gamedata/store.txt",
+            "line": 193
+          },
+          "flags": [
+            "IMPAIR_HP",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": {
+            "effects": [
+              {
+                "operation": "HEAL_HP",
+                "dice": "40",
+                "expressions": []
+              },
+              {
+                "operation": "CURE:BLIND",
+                "dice": null,
+                "expressions": []
+              },
+              {
+                "operation": "CURE:CUT",
+                "dice": null,
+                "expressions": []
+              },
+              {
+                "operation": "CURE:CONFUSED",
+                "dice": null,
+                "expressions": []
+              }
+            ],
+            "timeout_expression": "10+5d8"
+          },
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Escaping",
+          "base_kind": "Escaping",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2256,
+            "end_line": 2264
+          },
+          "native_spoiler_label_example": "Emerald Ring of Escaping",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 15,
+            "selection_level_max": 80
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "AFRAID",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [
+            "SPEED[2]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of the Mouse",
+          "base_kind": "the Mouse",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2266,
+            "end_line": 2275
+          },
+          "native_spoiler_label_example": "Quartz Ring of the Mouse",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [
+            "DEX[d4]",
+            "STEALTH[d4]"
+          ],
+          "attack_fields": "0d0:0:-3d5",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of the Dog",
+          "base_kind": "the Dog",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2277,
+            "end_line": 2285
+          },
+          "native_spoiler_label_example": "Topaz Ring of the Dog",
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "PROT_FEAR",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [
+            "STEALTH[-2]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Slow Digestion",
+          "base_kind": "Slow Digestion",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2289,
+            "end_line": 2296
+          },
+          "native_spoiler_label_example": "Turquoise Ring of Slow Digestion",
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SLOW_DIGEST",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Feather Falling",
+          "base_kind": "Feather Falling",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2298,
+            "end_line": 2305
+          },
+          "native_spoiler_label_example": "Jasper Ring of Feather Falling",
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": true,
+          "shop_locator": {
+            "path": "lib/gamedata/store.txt",
+            "line": 191
+          },
+          "flags": [
+            "FEATHER",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Free Action",
+          "base_kind": "Free Action",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2307,
+            "end_line": 2314
+          },
+          "native_spoiler_label_example": "Onyx Ring of Free Action",
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "FREE_ACT",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of See Invisible",
+          "base_kind": "See Invisible",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2316,
+            "end_line": 2323
+          },
+          "native_spoiler_label_example": "Alexandrite Ring of See Invisible",
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [
+            "SEE_INVIS",
+            "EASY_KNOW"
+          ],
+          "value_expressions": [],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null,
+          "generation_notes": []
+        },
+        {
+          "name": "Ring of Digging",
+          "base_kind": "Digging",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2325,
+            "end_line": 2336
+          },
+          "native_spoiler_label_example": "Tiger Eye Ring of Digging",
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "normal_magic_shop_configured": false,
+          "shop_locator": null,
+          "flags": [],
+          "value_expressions": [
+            "TUNNEL[2+d3]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": {
+            "effects": [
+              {
+                "operation": "LINE:KILL_WALL",
+                "dice": "20+1d30",
+                "expressions": []
+              }
+            ],
+            "timeout_expression": "15+2d10"
+          },
+          "generation_notes": []
+        }
+      ],
+      "fixed_artifacts": [
+        {
+          "name": "Ring of Barahir",
+          "native_spoiler_heading": "the Ring of Barahir <+1>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2154,
+            "end_line": 2162
+          },
+          "item_level": 50,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 4,
+            "nominal_min_depth": 50,
+            "strict_max_player_depth": 100
+          },
+          "flags": [],
+          "value_expressions": [
+            "STR[1]",
+            "INT[1]",
+            "WIS[1]",
+            "DEX[1]",
+            "CON[1]",
+            "STEALTH[1]",
+            "RES_POIS[1]",
+            "RES_DARK[1]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": null
+        },
+        {
+          "name": "Band of Tulkas",
+          "native_spoiler_heading": "the Band of Tulkas <+4>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2166,
+            "end_line": 2176
+          },
+          "item_level": 60,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 2,
+            "nominal_min_depth": 70,
+            "strict_max_player_depth": 127
+          },
+          "flags": [
+            "PROT_FEAR"
+          ],
+          "value_expressions": [
+            "STR[4]",
+            "DEX[4]",
+            "CON[4]"
+          ],
+          "attack_fields": null,
+          "armor_fields": null,
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "HASTE2",
+            "effects": [
+              {
+                "operation": "TIMED_INC:FAST:0:5",
+                "dice": "75+1d75",
+                "expressions": []
+              }
+            ],
+            "aim": false,
+            "timeout_expression": "150+d150",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 780,
+              "end_line": 786
+            }
+          }
+        },
+        {
+          "name": "Ring of Fire 'Narya'",
+          "native_spoiler_heading": "the Ring of Fire 'Narya' (+2,+2) <+1, +5>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2179,
+            "end_line": 2193
+          },
+          "item_level": 30,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 2,
+            "nominal_min_depth": 70,
+            "strict_max_player_depth": 127
+          },
+          "flags": [
+            "FREE_ACT",
+            "SEE_INVIS",
+            "SLOW_DIGEST",
+            "REGEN",
+            "TELEPATHY",
+            "SUST_STR",
+            "SUST_CON",
+            "PROT_FEAR"
+          ],
+          "value_expressions": [
+            "STR[1]",
+            "INT[1]",
+            "WIS[1]",
+            "DEX[1]",
+            "CON[1]",
+            "SPEED[5]",
+            "RES_FIRE[3]"
+          ],
+          "attack_fields": "0d0:2:2",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "PROTEVIL",
+            "effects": [
+              {
+                "operation": "TIMED_INC:PROTEVIL",
+                "dice": "$B+1d25",
+                "expressions": [
+                  "B:PLAYER_LEVEL:* 3"
+                ]
+              }
+            ],
+            "aim": false,
+            "timeout_expression": "200+4d50",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 631,
+              "end_line": 638
+            }
+          }
+        },
+        {
+          "name": "Ring of Adamant 'Nenya'",
+          "native_spoiler_heading": "the Ring of Adamant 'Nenya' (+3,+3) <+2, +5>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2198,
+            "end_line": 2214
+          },
+          "item_level": 40,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 2,
+            "nominal_min_depth": 80,
+            "strict_max_player_depth": 127
+          },
+          "flags": [
+            "HOLD_LIFE",
+            "FREE_ACT",
+            "SEE_INVIS",
+            "FEATHER",
+            "REGEN",
+            "SUST_INT",
+            "SUST_WIS",
+            "SUST_CON",
+            "PROT_BLIND",
+            "TELEPATHY"
+          ],
+          "value_expressions": [
+            "STR[2]",
+            "INT[2]",
+            "WIS[2]",
+            "DEX[2]",
+            "CON[2]",
+            "SPEED[5]",
+            "RES_COLD[3]"
+          ],
+          "attack_fields": "0d0:3:3",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "RESTORE_LIFE",
+            "effects": [
+              {
+                "operation": "RESTORE_EXP",
+                "dice": null,
+                "expressions": []
+              }
+            ],
+            "aim": false,
+            "timeout_expression": "200+2d50",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 863,
+              "end_line": 868
+            }
+          }
+        },
+        {
+          "name": "Ring of Firmament 'Vilya'",
+          "native_spoiler_heading": "the Ring of Firmament 'Vilya' (+5,+5) <+3, +5>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2219,
+            "end_line": 2235
+          },
+          "item_level": 80,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 1,
+            "nominal_min_depth": 90,
+            "strict_max_player_depth": 127
+          },
+          "flags": [
+            "HOLD_LIFE",
+            "FREE_ACT",
+            "SEE_INVIS",
+            "FEATHER",
+            "SLOW_DIGEST",
+            "REGEN",
+            "TELEPATHY",
+            "SUST_DEX",
+            "SUST_INT",
+            "SUST_CON"
+          ],
+          "value_expressions": [
+            "STR[3]",
+            "INT[3]",
+            "WIS[3]",
+            "DEX[3]",
+            "CON[3]",
+            "SPEED[5]",
+            "RES_ELEC[3]",
+            "RES_POIS[1]",
+            "RES_DARK[1]"
+          ],
+          "attack_fields": "0d0:5:5",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "HEAL2",
+            "effects": [
+              {
+                "operation": "HEAL_HP",
+                "dice": "1000",
+                "expressions": []
+              },
+              {
+                "operation": "CURE:CUT",
+                "dice": null,
+                "expressions": []
+              }
+            ],
+            "aim": false,
+            "timeout_expression": "200+2d50",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 181,
+              "end_line": 188
+            }
+          }
+        },
+        {
+          "name": "Ring of Power 'The One Ring'",
+          "native_spoiler_heading": "the Ring of Power 'The One Ring' (+15,+15) <+5>",
+          "source": {
+            "path": "lib/gamedata/artifact.txt",
+            "start_line": 2241,
+            "end_line": 2257
+          },
+          "item_level": 75,
+          "generation": {
+            "path": "special fixed artifact",
+            "rarity_roll_parameter": 1,
+            "nominal_min_depth": 100,
+            "strict_max_player_depth": 127
+          },
+          "flags": [
+            "AGGRAVATE",
+            "DRAIN_EXP",
+            "SEE_INVIS",
+            "REGEN",
+            "TELEPATHY",
+            "STICKY",
+            "SUST_STR",
+            "SUST_DEX",
+            "SUST_CON",
+            "SUST_INT",
+            "SUST_WIS"
+          ],
+          "value_expressions": [
+            "STR[5]",
+            "INT[5]",
+            "WIS[5]",
+            "DEX[5]",
+            "CON[5]",
+            "SPEED[5]",
+            "RES_FIRE[3]",
+            "RES_COLD[3]",
+            "RES_ELEC[3]",
+            "RES_ACID[3]",
+            "RES_DARK[1]",
+            "RES_DISEN[1]",
+            "RES_POIS[1]",
+            "RES_NETHER[1]"
+          ],
+          "attack_fields": "0d0:15:15",
+          "armor_fields": "0:0",
+          "intrinsic_curses": [],
+          "activation": {
+            "key": "BIZARRE",
+            "effects": [
+              {
+                "operation": "BIZARRE",
+                "dice": null,
+                "expressions": []
+              }
+            ],
+            "aim": true,
+            "timeout_expression": "200+9d50",
+            "source": {
+              "path": "lib/gamedata/activation.txt",
+              "start_line": 1088,
+              "end_line": 1093
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
