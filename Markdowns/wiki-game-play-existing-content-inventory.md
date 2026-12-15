@@ -260,7 +260,7 @@ This category provides a guided path from a new character's first steps through 
 | Preparing for Your Adventure | Guides players through character creation, initial preparation, understanding their starting resources, using the town, and setting out on the first adventure. | Creating a Character; The first trip; Town-related guidance; Some Basic Game Hints |
 | Exploration and Progression | Guides players through exploring areas and levels, finding and using routes, managing exploration, gaining experience, and making decisions about when and where to progress. | Exploring the Dungeon; Within The Dungeon; Staircases, Secret Doors, Passages, and Rooms; Plan to be deep; Level 1 is still there |
 | Survival and Strategy | Brings together practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. It should teach decision-making without duplicating the mechanics explanations in Game Reference. | A Players’ Guide to Angband; Fighting Power; On Bad Luck; Face-palm Tips; What to kill; What to ignore; What to avoid; RUN AWAY advice; Try a Different Strategy |
-| Winning the Game | Explains the overall objective, major milestones, and the player's path to completing the game. Keep game-specific names, encounters, and content details in the deferred Angband Catalog. | The Aim of the Game; Winning The Game; summary and end-goal guidance |
+| Winning the Game | Explains the overall objective, major milestones, and the player's path to completing the game. Keep game-specific names, encounters, and content details in the Angband Catalog. | The Aim of the Game; Winning The Game; summary and end-goal guidance |
 
 
 
@@ -301,14 +301,14 @@ A concrete, sequential guide to vanilla Angband, from creating a character to wi
 | 4 | Survival and Strategy | Provides practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. |
 | 5 | Winning the Game | Explains vanilla Angband’s objective, verified milestones, and route to victory for a first-time RPG player. |
 
-### 2. User Interface
+### 2. AngbandOS Web
 
-A concise, multi-client player-facing section for understanding and tailoring the game's interface and input experience. Each article covers a distinct customization or interaction facility; actual features and instructions must be verified against the AngbandOS implementation.
+A player-facing section specific to the AngbandOS Web client. Verify features and instructions against the AngbandOS Web implementation. Adapt relevant research articles to the actual web client, modifying or excluding unsupported or non-web behavior rather than reproducing native Angband or desktop-client instructions.
 
 | # | Article | Summary |
 |---:|---|---|
 | 1 | Colors | Explains how players can change the colors used to display game elements and messages, where supported. |
-| 2 | Commands | Concise shared and client-specific command reference for Web, Avalonia, WPF and future clients. |
+| 2 | Commands | Command reference specific to the AngbandOS Web client. |
 | 3 | Customization | Explains the overall options and configuration available to tailor gameplay and the user interface. |
 | 4 | Keymaps | Explains how players map a key or key combination to a sequence of game commands. |
 | 5 | Macros | Explains reusable command sequences or input automation, if AngbandOS supports a macro facility distinct from keymaps. |
@@ -609,7 +609,7 @@ The legacy posts contain some useful pointers to generic mechanics, but their ti
 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. | Message Commands |
 | Character Status and Information | Explains how the player's current condition, attributes, and other character information are presented. | Game Status Commands; Character Characteristics |
 
-### Angband Catalog topics — deferred game-specific content
+### Angband Catalog topics — active research
 
 These topics belong to the future **Angband Catalog** documentation area, not the current Game Reference catalog. They are included here so the legacy source material has an explicit future destination.
 
@@ -652,14 +652,14 @@ Do not create active framework topics from the following legacy content, and do 
 - Named monsters, monster lists, monster symbols, lore, and individual monster abilities.
 - Specific spells, prayers, spell realms, spell lists, and class-specific magic.
 - Specific items, weapons, armor, ego items, artifacts, potions, devices, item lists, and item-generation tables.
-- Individual gods, factions, named characters/opponents, setting lore, quests, and specific game-content listings are excluded from framework articles and belong in the deferred **Angband Catalog**. The Game Reference may explain the general god system without cataloging individual gods.
+- Individual gods, factions, named characters/opponents, setting lore, quests, and specific game-content listings are excluded from framework articles and belong in the **Angband Catalog**. The Game Reference may explain the general god system without cataloging individual gods.
 - Any Cthangband-specific content or assumptions.
 
 Generic mechanics that support these content types remain eligible. For example, the catalog may cover how a generic actor attacks, how an effect is resisted, how an item is identified, or how a spell action is resolved, provided the behavior is genuinely implemented as reusable framework functionality.
 
 ### Disposition rule
 
-The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the Game Reference catalog. For the current phase, mine it only for generic mechanics questions; mark game-specific subjects as **Deferred — Angband Catalog** or **Out of scope — Cthangband-specific**. The Angband Catalog phase begins only after the framework refactor is complete and uses vanilla Angband as its sole game-content target.
+The 135-post inventory remains intact as a record of what was published. It is not to be mechanically converted into the Game Reference catalog. For the current phase, mine it only for generic mechanics questions; mark game-specific subjects as **Angband Catalog — research** or **Out of scope — Cthangband-specific**. Angband Catalog research is active now: gather and map relevant articles and content from the research corpus, then verify and finalize against native Angband source code and data. Vanilla Angband remains the sole game-content target.
 
 ## 5. Intake limitations and next steps
 
@@ -671,7 +671,7 @@ Next steps:
 2. Reconcile the candidate mechanics above against the actual framework implementation; remove content-specific assumptions.
 3. Add stable topic IDs to the Game Reference catalog only after the hierarchy has been reviewed.
 4. Record source files and implementation paths for each confirmed mechanic.
-5. Keep Angband Catalog topics deferred until the framework refactor is complete; then plan a separate vanilla Angband content inventory.
+5. Gather and map Angband Catalog research now; finalize content against native Angband source code and data.
 
 Do not copy old factual claims or tables into new Game Reference articles without implementation verification.
 
