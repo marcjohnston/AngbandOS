@@ -1,0 +1,1308 @@
+{
+  "schema_version": 1,
+  "method": "Structural segmentation and keyword candidate classification; not semantic verification. Offsets are UTF-16 code units in original content; ordinal is split segment index.",
+  "documents": [
+    {
+      "source_id": "AOS-0438",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 350,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": true
+        },
+        {
+          "ordinal": 2,
+          "start": 354,
+          "length": 329,
+          "candidates": [
+            "Getting Started",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 687,
+          "length": 501,
+          "candidates": [
+            "User Interface",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 1192,
+          "length": 243,
+          "candidates": [
+            "User Interface",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 1439,
+          "length": 392,
+          "candidates": [
+            "User Interface",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 1835,
+          "length": 258,
+          "candidates": [
+            "User Interface"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0440",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 82,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 86,
+          "length": 160,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": true
+        },
+        {
+          "ordinal": 3,
+          "start": 251,
+          "length": 94,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 350,
+          "length": 88,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 443,
+          "length": 134,
+          "candidates": [
+            "Getting Started",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 582,
+          "length": 88,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 675,
+          "length": 121,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 801,
+          "length": 195,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 9,
+          "start": 1001,
+          "length": 129,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 1135,
+          "length": 166,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 11,
+          "start": 1306,
+          "length": 72,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0500",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 358,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0459",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 276,
+          "candidates": [
+            "Getting Started",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 280,
+          "length": 62,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 346,
+          "length": 717,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 1067,
+          "length": 59,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 1130,
+          "length": 438,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 1572,
+          "length": 67,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 1643,
+          "length": 340,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 1987,
+          "length": 64,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 9,
+          "start": 2055,
+          "length": 519,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 2578,
+          "length": 58,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 11,
+          "start": 2640,
+          "length": 356,
+          "candidates": [
+            "Getting Started",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 12,
+          "start": 3000,
+          "length": 60,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 13,
+          "start": 3064,
+          "length": 513,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 14,
+          "start": 3581,
+          "length": 66,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 15,
+          "start": 3651,
+          "length": 312,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 16,
+          "start": 3967,
+          "length": 73,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 17,
+          "start": 4044,
+          "length": 252,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0457",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 561,
+          "candidates": [
+            "Getting Started",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 565,
+          "length": 59,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 628,
+          "length": 464,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 1096,
+          "length": 63,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 1163,
+          "length": 606,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 1773,
+          "length": 57,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 1834,
+          "length": 522,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 2360,
+          "length": 60,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 9,
+          "start": 2424,
+          "length": 564,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 2992,
+          "length": 63,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 11,
+          "start": 3059,
+          "length": 367,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0482",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 556,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0513",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 175,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 179,
+          "length": 392,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 575,
+          "length": 258,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 837,
+          "length": 245,
+          "candidates": [
+            "User Interface",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 1086,
+          "length": 673,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 1763,
+          "length": 425,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0511",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 699,
+          "candidates": [
+            "User Interface",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 703,
+          "length": 340,
+          "candidates": [
+            "Getting Started",
+            "Game Reference"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0509",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 142,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 147,
+          "length": 81,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 233,
+          "length": 81,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 319,
+          "length": 95,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 419,
+          "length": 88,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 512,
+          "length": 89,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 606,
+          "length": 90,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 701,
+          "length": 78,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 9,
+          "start": 784,
+          "length": 82,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 871,
+          "length": 84,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 11,
+          "start": 960,
+          "length": 78,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 12,
+          "start": 1043,
+          "length": 87,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 13,
+          "start": 1135,
+          "length": 80,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 14,
+          "start": 1220,
+          "length": 90,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 15,
+          "start": 1315,
+          "length": 80,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 16,
+          "start": 1400,
+          "length": 75,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 17,
+          "start": 1480,
+          "length": 96,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 18,
+          "start": 1581,
+          "length": 108,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 19,
+          "start": 1694,
+          "length": 91,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 20,
+          "start": 1790,
+          "length": 96,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 21,
+          "start": 1891,
+          "length": 84,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 22,
+          "start": 1980,
+          "length": 90,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 23,
+          "start": 2075,
+          "length": 81,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 24,
+          "start": 2161,
+          "length": 97,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 25,
+          "start": 2263,
+          "length": 86,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 26,
+          "start": 2354,
+          "length": 76,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 27,
+          "start": 2435,
+          "length": 92,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0507",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 143,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 148,
+          "length": 101,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 254,
+          "length": 103,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 362,
+          "length": 103,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 470,
+          "length": 97,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 572,
+          "length": 85,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 662,
+          "length": 88,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 755,
+          "length": 92,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 9,
+          "start": 852,
+          "length": 102,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 959,
+          "length": 72,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0952",
+      "passages": [],
+      "disposition": "empty-rendered-content"
+    },
+    {
+      "source_id": "AOS-0950",
+      "passages": [],
+      "disposition": "empty-rendered-content"
+    },
+    {
+      "source_id": "AOS-0947",
+      "passages": [],
+      "disposition": "empty-rendered-content"
+    },
+    {
+      "source_id": "AOS-0945",
+      "passages": [],
+      "disposition": "empty-rendered-content"
+    },
+    {
+      "source_id": "AOS-0943",
+      "passages": [],
+      "disposition": "empty-rendered-content"
+    },
+    {
+      "source_id": "AOS-0941",
+      "passages": [],
+      "disposition": "empty-rendered-content"
+    },
+    {
+      "source_id": "AOS-0939",
+      "passages": [],
+      "disposition": "empty-rendered-content"
+    },
+    {
+      "source_id": "AOS-0937",
+      "passages": [],
+      "disposition": "empty-rendered-content"
+    },
+    {
+      "source_id": "AOS-0931",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 303,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 307,
+          "length": 197,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 508,
+          "length": 229,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 741,
+          "length": 269,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    },
+    {
+      "source_id": "AOS-0929",
+      "passages": [
+        {
+          "ordinal": 1,
+          "start": 0,
+          "length": 112,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 2,
+          "start": 116,
+          "length": 59,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 3,
+          "start": 179,
+          "length": 316,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 4,
+          "start": 499,
+          "length": 138,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 5,
+          "start": 642,
+          "length": 373,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 6,
+          "start": 1019,
+          "length": 85,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 7,
+          "start": 1108,
+          "length": 347,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 8,
+          "start": 1460,
+          "length": 231,
+          "candidates": [
+            "Deferred Developer or Designer"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 10,
+          "start": 1702,
+          "length": 166,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 11,
+          "start": 1872,
+          "length": 118,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 12,
+          "start": 1995,
+          "length": 64,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 13,
+          "start": 2063,
+          "length": 125,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 14,
+          "start": 2193,
+          "length": 124,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 15,
+          "start": 2322,
+          "length": 113,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 16,
+          "start": 2440,
+          "length": 183,
+          "candidates": [
+            "Getting Started"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 17,
+          "start": 2628,
+          "length": 153,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 18,
+          "start": 2786,
+          "length": 269,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 19,
+          "start": 3059,
+          "length": 117,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 20,
+          "start": 3181,
+          "length": 108,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 21,
+          "start": 3293,
+          "length": 227,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 22,
+          "start": 3525,
+          "length": 254,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 23,
+          "start": 3784,
+          "length": 239,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 24,
+          "start": 4028,
+          "length": 183,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 26,
+          "start": 4222,
+          "length": 120,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 27,
+          "start": 4347,
+          "length": 149,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 28,
+          "start": 4501,
+          "length": 125,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 29,
+          "start": 4631,
+          "length": 173,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 31,
+          "start": 4815,
+          "length": 292,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 32,
+          "start": 5111,
+          "length": 105,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 33,
+          "start": 5221,
+          "length": 302,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 34,
+          "start": 5527,
+          "length": 62,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 35,
+          "start": 5594,
+          "length": 53,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 36,
+          "start": 5652,
+          "length": 50,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 37,
+          "start": 5707,
+          "length": 65,
+          "candidates": [
+            "Unclassified"
+          ],
+          "terminology_review": false
+        },
+        {
+          "ordinal": 39,
+          "start": 5783,
+          "length": 177,
+          "candidates": [
+            "Game Reference"
+          ],
+          "terminology_review": false
+        }
+      ],
+      "disposition": "candidate-review-required"
+    }
+  ]
+}
