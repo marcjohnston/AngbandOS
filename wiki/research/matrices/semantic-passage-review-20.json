@@ -1,0 +1,4010 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 9,
+    "batch_passages": 217,
+    "cumulative_documents": 149,
+    "cumulative_passages": 1594
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0073",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 73
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0073:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 441
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Keep qualitative questions about Intelligence effects; do not reuse the historical named classes or assume the 3–40+ model.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 445,
+            "length_utf16": 210
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical table column heading; not current scale or evidence of supported classes."
+        },
+        {
+          "passage_id": "AOS-0073:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 660,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 3: historical numeric row. Columns changing since preceding row: initial line. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 746,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 4: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 832,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 5: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 918,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 6: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1004,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 7: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1090,
+            "length_utf16": 85
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 8: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, learning, failure reduction, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1180,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 9: historical numeric row. Columns changing since preceding row: mana, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1268,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 10: historical numeric row. Columns changing since preceding row: minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1357,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 11: historical numeric row. Columns changing since preceding row: minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1446,
+            "length_utf16": 82
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 12: historical numeric row. Columns changing since preceding row: learning, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1533,
+            "length_utf16": 82
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 13: historical numeric row. Columns changing since preceding row: minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1620,
+            "length_utf16": 82
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 14: historical numeric row. Columns changing since preceding row: minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1707,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 15: historical numeric row. Columns changing since preceding row: device skill, disarming, failure reduction, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1793,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 16: historical numeric row. Columns changing since preceding row: minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1879,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 17: historical numeric row. Columns changing since preceding row: minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1965,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 18: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 2053,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 19: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2141,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 20: historical numeric row. Columns changing since preceding row: device skill, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2229,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 21: historical numeric row. Columns changing since preceding row: disarming. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2317,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 22: historical numeric row. Columns changing since preceding row: device skill. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2405,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 23: historical numeric row. Columns changing since preceding row: disarming, mana, learning, failure reduction, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2494,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 24: historical numeric row. Columns changing since preceding row: device skill, disarming. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2583,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 25: historical numeric row. Columns changing since preceding row: disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2674,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 26: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 2763,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 27: historical numeric row. Columns changing since preceding row: disarming, mana, learning, failure reduction, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 2852,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 28: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 2940,
+            "length_utf16": 85
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 29: historical numeric row. Columns changing since preceding row: device skill, mana, failure reduction, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 3030,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 30: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, learning, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 3121,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 31: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 3214,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 32: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 3305,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 33: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 3398,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 34: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 3489,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 35: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 3582,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 36: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 3673,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 37: historical numeric row. Columns changing since preceding row: device skill, disarming, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 3764,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 38: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction, minimum failure. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 3857,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 39: historical numeric row. Columns changing since preceding row: device skill, learning, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 3948,
+            "length_utf16": 85
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence 40+: historical numeric row. Columns changing since preceding row: device skill, disarming, mana, failure reduction. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0073:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 4038,
+            "length_utf16": 259
+          },
+          "targets": [
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify which actor and score factors modify device use."
+        },
+        {
+          "passage_id": "AOS-0073:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 4301,
+            "length_utf16": 244
+          },
+          "targets": [
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check Intelligence, Dexterity and actual disarm skill components."
+        },
+        {
+          "passage_id": "AOS-0073:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 4549,
+            "length_utf16": 138
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify per-level mana and resting maximum."
+        },
+        {
+          "passage_id": "AOS-0073:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 4691,
+            "length_utf16": 299
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify the learning system and whether library research or carrying allowances exists."
+        },
+        {
+          "passage_id": "AOS-0073:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 4994,
+            "length_utf16": 264
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check level and intelligence failure modifiers separately."
+        },
+        {
+          "passage_id": "AOS-0073:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 5262,
+            "length_utf16": 195
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify minimum failure thresholds and exceptions."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0071",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 71
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0071:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 354
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate implications of Dexterity for defense, theft avoidance and fighting; verify exact dependencies.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 358,
+            "length_utf16": 141
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical table column heading; not current scale or evidence of supported classes."
+        },
+        {
+          "passage_id": "AOS-0071:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 504,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 3: historical numeric row. Columns changing since preceding row: initial line. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 568,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 4: historical numeric row. Columns changing since preceding row: anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 632,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 5: historical numeric row. Columns changing since preceding row: anti-theft, armor class. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 696,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 6: historical numeric row. Columns changing since preceding row: anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 760,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 7: historical numeric row. Columns changing since preceding row: anti-theft, armor class. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 824,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 8: historical numeric row. Columns changing since preceding row: anti-theft, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 888,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 9: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 952,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 10: historical numeric row. Columns changing since preceding row: anti-theft. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1017,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 11: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1082,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 12: historical numeric row. Columns changing since preceding row: anti-theft. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1147,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 13: historical numeric row. Columns changing since preceding row: disarming. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1212,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 14: historical numeric row. Columns changing since preceding row: anti-theft. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1277,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 15: historical numeric row. Columns changing since preceding row: armor class. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1342,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 16: historical numeric row. Columns changing since preceding row: disarming, anti-theft, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1407,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 17: historical numeric row. Columns changing since preceding row: accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1472,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 18: historical numeric row. Columns changing since preceding row: disarming, anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1538,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 19: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 1604,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 20: historical numeric row. Columns changing since preceding row: anti-theft. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 1670,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 21: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 1736,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 22: historical numeric row. Columns changing since preceding row: disarming, anti-theft. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 1802,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 23: historical numeric row. Columns changing since preceding row: anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 1868,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 24: historical numeric row. Columns changing since preceding row: anti-theft. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 1934,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 25: historical numeric row. Columns changing since preceding row: disarming, anti-theft. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2000,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 26: historical numeric row. Columns changing since preceding row: anti-theft, armor class. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 2066,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 27: historical numeric row. Columns changing since preceding row: disarming, anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 2132,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 28: historical numeric row. Columns changing since preceding row: disarming, anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 2198,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 29: historical numeric row. Columns changing since preceding row: anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 2264,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 30: historical numeric row. Columns changing since preceding row: anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 2330,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 31: historical numeric row. Columns changing since preceding row: anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 2396,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 32: historical numeric row. Columns changing since preceding row: anti-theft. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 2462,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 33: historical numeric row. Columns changing since preceding row: disarming, anti-theft, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 2531,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 34: historical numeric row. Columns changing since preceding row: armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 2600,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 35: historical numeric row. Columns changing since preceding row: armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 2669,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 36: historical numeric row. Columns changing since preceding row: armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 2738,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 37: historical numeric row. Columns changing since preceding row: armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 2807,
+            "length_utf16": 65
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 38: historical numeric row. Columns changing since preceding row: disarming, armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 2877,
+            "length_utf16": 65
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 39: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 2947,
+            "length_utf16": 66
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity 40+: historical numeric row. Columns changing since preceding row: armor class, accuracy. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0071:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 3018,
+            "length_utf16": 269
+          },
+          "targets": [
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare with Intelligence source and current character capabilities."
+        },
+        {
+          "passage_id": "AOS-0071:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 3291,
+            "length_utf16": 197
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify the current anti-theft check and whether all thief attacks use it."
+        },
+        {
+          "passage_id": "AOS-0071:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 3492,
+            "length_utf16": 337
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check whether Dexterity contributes directly or indirectly to armor or avoidance."
+        },
+        {
+          "passage_id": "AOS-0071:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 3833,
+            "length_utf16": 242
+          },
+          "targets": [
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check melee/firing/throwing accuracy inputs separately."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0069",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 69
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0069:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 264
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate capacity and recovery speed. Compare with other legacy statements about direct HP regeneration.",
+          "verification_issue_key": "CONSTITUTION-RECOVERY"
+        },
+        {
+          "passage_id": "AOS-0069:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 268,
+            "length_utf16": 121
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical table column heading; not current scale or evidence of supported classes."
+        },
+        {
+          "passage_id": "AOS-0069:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 394,
+            "length_utf16": 38
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 3: historical numeric row. Columns changing since preceding row: initial line. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 437,
+            "length_utf16": 38
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 4: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 480,
+            "length_utf16": 36
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 5: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 521,
+            "length_utf16": 38
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 6: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 564,
+            "length_utf16": 36
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 7: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 605,
+            "length_utf16": 36
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 8: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 646,
+            "length_utf16": 36
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 9: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 687,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 10: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 729,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 11: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 771,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 12: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 813,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 13: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 855,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 14: historical numeric row. Columns changing since preceding row: recovery. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 897,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 15: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 941,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 16: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 985,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 17: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1027,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 18: historical numeric row. Columns changing since preceding row: recovery, bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1071,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 19: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 1113,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 20: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 1155,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 21: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 1197,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 22: historical numeric row. Columns changing since preceding row: none. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 1239,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 23: historical numeric row. Columns changing since preceding row: recovery, bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 1283,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 24: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 1325,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 25: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 1369,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 26: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 1411,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 27: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 1455,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 28: historical numeric row. Columns changing since preceding row: recovery, bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 1497,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 29: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 1541,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 30: historical numeric row. Columns changing since preceding row: recovery, bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 1583,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 31: historical numeric row. Columns changing since preceding row: recovery, bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 1627,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 32: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 1669,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 33: historical numeric row. Columns changing since preceding row: recovery, bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 1713,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 34: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 1755,
+            "length_utf16": 37
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 35: historical numeric row. Columns changing since preceding row: recovery, bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 1797,
+            "length_utf16": 38
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 36: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 1840,
+            "length_utf16": 38
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 37: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 1883,
+            "length_utf16": 41
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 38: historical numeric row. Columns changing since preceding row: recovery, bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 1929,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 39: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 1973,
+            "length_utf16": 42
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution 40+: historical numeric row. Columns changing since preceding row: bonus HP. Implementation must verify scale and meanings before use.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0069:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 2020,
+            "length_utf16": 423
+          },
+          "targets": [
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical account distinguishes recovering from cuts, stunning and poison from actual HP regeneration; track contrast with AOS-0457:11.",
+          "verification_issue_key": "CONSTITUTION-RECOVERY"
+        },
+        {
+          "passage_id": "AOS-0069:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 2447,
+            "length_utf16": 190
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check extra HP per level and how score changes affect historical levels.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0067",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 67
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0067:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 289
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-era mentalism and named class roster. Keep only in historical exclusion audit unless an applicable current concept is independently verified."
+        },
+        {
+          "passage_id": "AOS-0067:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 293,
+            "length_utf16": 174
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical table column heading; not current scale or evidence of supported classes."
+        },
+        {
+          "passage_id": "AOS-0067:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 472,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 3 row. Historical deltas: initial line; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 538,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 4 row. Historical deltas: price modifier; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 604,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 5 row. Historical deltas: price modifier; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 670,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 6 row. Historical deltas: price modifier; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 736,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 7 row. Historical deltas: price modifier; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 802,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 8 row. Historical deltas: price modifier, mana, power failure reduction, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 870,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 9 row. Historical deltas: price modifier, mana, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 936,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 10 row. Historical deltas: price modifier, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1003,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 11 row. Historical deltas: price modifier, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1070,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 12 row. Historical deltas: price modifier, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1137,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 13 row. Historical deltas: price modifier, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1204,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 14 row. Historical deltas: price modifier, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1271,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 15 row. Historical deltas: price modifier, power failure reduction, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1337,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 16 row. Historical deltas: price modifier, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1403,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 17 row. Historical deltas: price modifier, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1469,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 18 row. Historical deltas: price modifier, mana, power failure reduction, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1537,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 19 row. Historical deltas: price modifier; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 1604,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 20 row. Historical deltas: price modifier, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 1671,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 21 row. Historical deltas: price modifier; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 1738,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 22 row. Historical deltas: price modifier; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 1805,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 23 row. Historical deltas: price modifier, mana, power failure reduction, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 1871,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 24 row. Historical deltas: price modifier; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 1937,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 25 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2005,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 26 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 2071,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 27 row. Historical deltas: price modifier, mana, power failure reduction, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 2139,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 28 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 2205,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 29 row. Historical deltas: price modifier, mana, power failure reduction, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 2273,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 30 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 2339,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 31 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 2407,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 32 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 2473,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 33 row. Historical deltas: price modifier, mana, power failure reduction, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 2541,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 34 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 2607,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 35 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 2675,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 36 row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 2741,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 37 row. Historical deltas: price modifier, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 2807,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 38 row. Historical deltas: price modifier, mana, power failure reduction, minimum power failure; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 2875,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 39 row. Historical deltas: price modifier, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 2943,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Variant-only Charisma 40+ row. Historical deltas: price modifier, mana, power failure reduction; do not use for current implementation."
+        },
+        {
+          "passage_id": "AOS-0067:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 3010,
+            "length_utf16": 267
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical pricing formula tied to variant Charisma. Do not use as current buying or selling evidence."
+        },
+        {
+          "passage_id": "AOS-0067:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 3281,
+            "length_utf16": 138
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical mana-per-level mechanic tied to the variant class/score model."
+        },
+        {
+          "passage_id": "AOS-0067:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 3423,
+            "length_utf16": 268
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical mentalism power-failure function; exclude from active coverage."
+        },
+        {
+          "passage_id": "AOS-0067:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 3695,
+            "length_utf16": 203
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical mentalism failure floor; exclude from active coverage."
+        }
+      ],
+      "corpus_disposition": "excluded-after-contextual-review"
+    },
+    {
+      "source_id": "AOS-0061",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 61
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0061:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 68
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical six-score roster conflicts with the five-score account in AOS-0451/AOS-0057; verify active configured stats.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 73,
+            "length_utf16": 134
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength as a historical list entry only; verify current configured score roster.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 212,
+            "length_utf16": 115
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence as a historical list entry only; verify current configured score roster.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 332,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom as a historical list entry only; verify current configured score roster.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 440,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity as a historical list entry only; verify current configured score roster.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 554,
+            "length_utf16": 115
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution as a historical list entry only; verify current configured score roster.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 674,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Charisma as a historical list entry only; verify current configured score roster.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 792,
+            "length_utf16": 261
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Absolute maximum 40 is the historical alternate scale; compare rather than mix with 18/percentile and 18/220.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1057,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ability Score Generation heading."
+        },
+        {
+          "passage_id": "AOS-0061:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1119,
+            "length_utf16": 290
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Fixed array in random order is historical, distinct from point-buy and standard dice in other sources.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0061:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1413,
+            "length_utf16": 64
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Innate versus actual heading."
+        },
+        {
+          "passage_id": "AOS-0061:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1482,
+            "length_utf16": 627
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/food-and-mushrooms",
+              "section": "Angband Catalog",
+              "article": "Food and Mushrooms"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify base changes, bounds, fractional progress and which consumables affect them. Don't combine different editions' caps.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2113,
+            "length_utf16": 613
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/mutations-and-racial-powers",
+              "section": "Game Reference",
+              "article": "Mutations and Racial Powers"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish base, permanent configuration and temporary/equipment adjustments. Verify lifecycle of mutations."
+        },
+        {
+          "passage_id": "AOS-0061:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2730,
+            "length_utf16": 331
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare actual equipped effects against known/displayed score effects. Verify per-attribute hidden state; don't infer that all unidentified equipment boosts are visible.",
+          "verification_issue_key": "ARMOR-KNOWN-DISPLAY"
+        },
+        {
+          "passage_id": "AOS-0061:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 3065,
+            "length_utf16": 155
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historic clamping applies to actual rather than innate score in this source. Verify cap independently.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0061:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 3224,
+            "length_utf16": 53
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ability score damage heading."
+        },
+        {
+          "passage_id": "AOS-0061:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 3282,
+            "length_utf16": 594
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify temporary stat loss, confirmation and recovery, and individual racial/item sustains."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0057",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 57
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0057:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 262
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:1; title differs. Preserve this alias and count a single evidence lineage."
+        },
+        {
+          "passage_id": "AOS-0057:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 266,
+            "length_utf16": 346
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:2; title differs. Preserve this alias and count a single evidence lineage."
+        },
+        {
+          "passage_id": "AOS-0057:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 616,
+            "length_utf16": 563
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:3; title differs. Preserve this alias and count a single evidence lineage.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0057:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1183,
+            "length_utf16": 379
+          },
+          "targets": [
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:4; title differs. Preserve this alias and count a single evidence lineage.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0057:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1566,
+            "length_utf16": 207
+          },
+          "targets": [
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/mutations-and-racial-powers",
+              "section": "Game Reference",
+              "article": "Mutations and Racial Powers"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:5; title differs. Preserve this alias and count a single evidence lineage."
+        },
+        {
+          "passage_id": "AOS-0057:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1777,
+            "length_utf16": 613
+          },
+          "targets": [
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:6; title differs. Preserve this alias and count a single evidence lineage."
+        },
+        {
+          "passage_id": "AOS-0057:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2394,
+            "length_utf16": 849
+          },
+          "targets": [
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/gold-and-treasure",
+              "section": "Angband Catalog",
+              "article": "Gold and Treasure"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:7; title differs. Preserve this alias and count a single evidence lineage.",
+          "verification_issue_key": "STORE-SELLING"
+        },
+        {
+          "passage_id": "AOS-0057:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 3247,
+            "length_utf16": 511
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:8; title differs. Preserve this alias and count a single evidence lineage.",
+          "verification_issue_key": "ARMOR-KNOWN-DISPLAY"
+        },
+        {
+          "passage_id": "AOS-0057:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 3762,
+            "length_utf16": 1223
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:9; title differs. Preserve this alias and count a single evidence lineage.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0057:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 4989,
+            "length_utf16": 604
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:10; title differs. Preserve this alias and count a single evidence lineage.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0057:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 5597,
+            "length_utf16": 549
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Byte-identical historical body to AOS-0451:11; title differs. Preserve this alias and count a single evidence lineage.",
+          "verification_issue_key": "SPEED-ENERGY-TABLE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0935",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 935
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0935:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 49
+          },
+          "targets": [],
+          "disposition": "deferred-designer",
+          "notes": "Designer landing placeholder."
+        },
+        {
+          "passage_id": "AOS-0935:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 53,
+            "length_utf16": 31
+          },
+          "targets": [],
+          "disposition": "deferred-designer",
+          "notes": "Editorial marker before projectile script block."
+        },
+        {
+          "passage_id": "AOS-0935:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 90,
+            "length_utf16": 22
+          },
+          "targets": [],
+          "disposition": "deferred-designer",
+          "notes": "Projectile Script section marker, not gameplay evidence."
+        },
+        {
+          "passage_id": "AOS-0935:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 118,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "deferred-designer",
+          "notes": "Plugin listing and Store Factory label; archive for Designer only."
+        },
+        {
+          "passage_id": "AOS-0935:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 213,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "deferred-designer",
+          "notes": "Repeated plugin listing and Store Factory label."
+        },
+        {
+          "passage_id": "AOS-0935:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 308,
+            "length_utf16": 22
+          },
+          "targets": [],
+          "disposition": "deferred-designer",
+          "notes": "Repeated Projectile Script heading."
+        },
+        {
+          "passage_id": "AOS-0935:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 336,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "deferred-designer",
+          "notes": "Repeated configuration listing/Store Factory block."
+        },
+        {
+          "passage_id": "AOS-0935:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 431,
+            "length_utf16": 76
+          },
+          "targets": [],
+          "disposition": "deferred-designer",
+          "notes": "Trailing plugin listing and editorial marker."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-1030",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 1030
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Pinned archive has only whitespace and no gameplay passages; independent site read showed navigation/search/featured/FAQ blocks only. Eligible structural-source audit, not an orphan.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0425",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-011.json",
+      "locator": {
+        "wordpress_id": 425
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0425:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Welcome heading; the following paragraphs contain substantive content."
+        },
+        {
+          "passage_id": "AOS-0425:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 55,
+            "length_utf16": 284
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Current welcome copy supports a turn-based orientation and general progression, without proving specific rules."
+        },
+        {
+          "passage_id": "AOS-0425:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 343,
+            "length_utf16": 244
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate single-player orientation and long-session examples from actual birth choices."
+        },
+        {
+          "passage_id": "AOS-0425:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 591,
+            "length_utf16": 617
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Current site intro repeats boss-centered wording but other archived AngbandOS intro names quests. Validate implemented win criteria and talk about scope before drafting.",
+          "verification_issue_key": "WINNING-OBJECTIVES"
+        },
+        {
+          "passage_id": "AOS-0425:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1212,
+            "length_utf16": 413
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Historical onboarding and forum invitation; intentionally not a player-mechanics article."
+        }
+      ]
+    }
+  ]
+}
