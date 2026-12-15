@@ -69,3 +69,6 @@ No collection, workflow implementation, or publication is implied by approval of
 
 ## Normalization deferral
 Approved 2026-12-14: Markdown normalization is deferred and is not a prerequisite for topic extraction, source mapping, verification or dossier preparation. Research directly from archived HTML and RST using stable source IDs and original heading or passage locators. Preserve the originals and retain the normalization utility for optional future use. Downloads is not documentation and is excluded from the active corpus, matrix, bibliography and documentation terminology audit. Record outstanding checksums, attribution and rights review separately; deferral does not waive those requirements. Phase 1C may proceed using the existing source registry.
+
+## Research conflict precedence
+Approved 2026-12-14: Whenever official Angband documentation conflicts with the original AngbandOS Wiki, prefer official Angband documentation as the research baseline. Record the rejected legacy claim and official source locator. Current AngbandOS implementation and configuration remain authoritative for actual game behavior; verify the baseline in Phase 1I before publication. Absence of an official counterpart is not a conflict and does not establish that a legacy claim is false.
