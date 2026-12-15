@@ -1,0 +1,1242 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 6,
+    "batch_passages": 42,
+    "cumulative_documents": 106,
+    "cumulative_passages": 685
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0552",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 552
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0552:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 779
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Monster memory as an observed history, distinct from glyph identification. Verify which witnessed attacks, motions, multiplication and drops are recorded."
+        },
+        {
+          "passage_id": "AOS-0552:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 783,
+            "length_utf16": 812
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate learning thresholds and presentation: verify which stats and attacks become known, resistance color semantics, and magical discovery.",
+          "verification_issue_key": "MONSTER-KNOWLEDGE-REVEAL"
+        },
+        {
+          "passage_id": "AOS-0552:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 1599,
+            "length_utf16": 225
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check persistence scope across characters; do not import legacy file names or operating-system paths.",
+          "verification_issue_key": "MONSTER-KNOWLEDGE-REVEAL"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0531",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 531
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0531:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 314
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether death occurs at zero or below, permanence, tombstone and identified equipment export.",
+          "verification_issue_key": "DEATH-SAVE-AND-SCORE"
+        },
+        {
+          "passage_id": "AOS-0531:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 318,
+            "length_utf16": 229
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check post-death persistence and preference retention separately from recovering the original character.",
+          "verification_issue_key": "DEATH-SAVE-AND-SCORE"
+        },
+        {
+          "passage_id": "AOS-0531:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 551,
+            "length_utf16": 416
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify any override, destination, markers and score eligibility before describing the upstream feature.",
+          "verification_issue_key": "DEATH-SAVE-AND-SCORE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0529",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 529
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0529:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 528
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gr/quests",
+              "section": "Game Reference",
+              "article": "Quests"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical staged-boss gate and depth limit are candidate comparisons; verify boss identities, stair generation and progression locks.",
+          "verification_issue_key": "WINNING-OBJECTIVES"
+        },
+        {
+          "passage_id": "AOS-0529:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 532,
+            "length_utf16": 449
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify win-state marking and optional continuation, and do not promote artifact rumors to facts.",
+          "verification_issue_key": "WINNING-OBJECTIVES"
+        },
+        {
+          "passage_id": "AOS-0529:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 985,
+            "length_utf16": 338
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify the current retirement or ending workflow and high-score path; do not instruct users to invoke an unverified destructive legacy command.",
+          "verification_issue_key": "DEATH-SAVE-AND-SCORE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0527",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 527
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0527:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 187
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify initial danger notification and availability of any display option.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 191,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces historical danger messages; messages themselves are separately indexed."
+        },
+        {
+          "passage_id": "AOS-0527:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 256,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 1: quiet baseline. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 369,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 2: very low implied danger. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 433,
+            "length_utf16": 57
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 3: relatively safe. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 495,
+            "length_utf16": 59
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 4: below midpoint risk. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 559,
+            "length_utf16": 58
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 5: first nervous warning. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 622,
+            "length_utf16": 58
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 6: anxiety above midpoint. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 685,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 7: very dangerous. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 750,
+            "length_utf16": 51
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 8: extreme danger. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 806,
+            "length_utf16": 56
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream danger tier 9: highest danger warning. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 867,
+            "length_utf16": 411
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify generation snapshot versus dynamic recomputation, and distinguish relative depth-scaled danger from absolute difficulty.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1282,
+            "length_utf16": 182
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify delayed treasure signal and what counts as enough exploration.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1468,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces the historical treasure-label progression."
+        },
+        {
+          "passage_id": "AOS-0527:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1533,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 1: lowest-value loot. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1645,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 2: mostly junk. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1710,
+            "length_utf16": 58
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 3: few treasures. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1773,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 4: low interest. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1842,
+            "length_utf16": 64
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 5: possibly worthwhile. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 1911,
+            "length_utf16": 55
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 6: good rewards. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 1971,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 7: very good rewards. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2036,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 8: excellent rewards. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2101,
+            "length_utf16": 57
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream treasure tier 9: highest normal treasure tier. Treat the label and thresholds as historical; source actual game text and display from the verified implementation.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0527:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2163,
+            "length_utf16": 61
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Special artifact indicator rather than a numbered tier. Verify trigger and actual emitted message.",
+          "verification_issue_key": "ARTIFACT-REGENERATION"
+        },
+        {
+          "passage_id": "AOS-0527:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2229,
+            "length_utf16": 245
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check interaction of artifact loss, artifact presence, special message and minimum treasure tier.",
+          "verification_issue_key": "ARTIFACT-REGENERATION"
+        },
+        {
+          "passage_id": "AOS-0527:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2478,
+            "length_utf16": 413
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify repeat/access paths and whether UI presents separate numeric values or an unknown marker.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0525",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 525
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0525:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 385
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify stair use requires standing on the tile and separate appearance from client command."
+        },
+        {
+          "passage_id": "AOS-0525:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 389,
+            "length_utf16": 373
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify stair counts, connectivity guarantees, passability and durability. Compare minimum counts with AOS-0618, which frames quest exceptions differently.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        },
+        {
+          "passage_id": "AOS-0525:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 766,
+            "length_utf16": 482
+          },
+          "targets": [
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check discovery by adjacency versus active searching, masking glyphs, and uses of secret doors. The absolute adjacency assertion is not assumed.",
+          "verification_issue_key": "PASSIVE-ACTIVE-SEARCH"
+        },
+        {
+          "passage_id": "AOS-0525:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1252,
+            "length_utf16": 189
+          },
+          "targets": [
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify which creature behavior and terrain rules permit passage through hidden doors."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0523",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 523
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0523:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 502
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check trigger rules, hidden state, failed disarm consequences and configured trap classes; don't assume all trigger only by stepping.",
+          "verification_issue_key": "DISARMING-SPLIT"
+        },
+        {
+          "passage_id": "AOS-0523:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 506,
+            "length_utf16": 361
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate passive discovery from active magical detection and UI boundary indicator; verify current labels.",
+          "verification_issue_key": "PASSIVE-ACTIVE-SEARCH"
+        },
+        {
+          "passage_id": "AOS-0523:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 871,
+            "length_utf16": 296
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate snapshot detection and subsequent newly created traps. Verify whether monsters can add traps and what persists in map knowledge."
+        }
+      ]
+    }
+  ]
+}
