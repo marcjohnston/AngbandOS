@@ -29,7 +29,17 @@ Use Palatino Linotype at final pixel size; no substitute fonts or stretching ras
 
 ## 5. Exterior transparency
 
-The approximate half-brown-intensity cutoff is an asset-specific contour aid, not a global RGB or alpha threshold. Identify the irregular exterior frame contour. Construct a temporary protective barrier mask, closing tiny gaps in the mask without painting repairs onto the artwork. Flood-fill only the exterior connected to the canvas boundary. Protect the entire frame and interior explicitly: light frame pixels must not permit leaks into parchment. Apply the mask to the original assembled artwork, retaining opaque interior and natural irregular outline. Never use global color-to-alpha or rectangular cropping. Inspect magnified and at native size against contrasting backgrounds and Wiki background. Correct leaks before proceeding. Reuse the exact same alpha mask for both states.
+Use geometry-based transparency masking, not color-based removal. Trace a closed exterior silhouette of the assembled ornamental frame, including irregular corners and flourishes. Define a protective mask that includes the entire frame and parchment interior. Manually correct the contour wherever necessary; light or low-contrast frame pixels must remain protected.
+
+- Never use global RGB, brown-intensity, brightness or color-to-alpha thresholds to decide transparency. An unconstrained color-based flood fill is prohibited.
+- If exterior flood fill is used, constrain it to the region outside the closed protective contour. Close gaps in the mask, not in the original artwork.
+- Every pixel inside the protected contour must have alpha 255, regardless of RGB value. Only pixels outside the contour may be removed; partial alpha is permitted only along the outermost antialiased silhouette.
+- Apply the mask to the original assembled lossless PNG without altering its RGB values. Preserve the original frame and parchment; do not repaint or regenerate missing pixels.
+- When the contour is ambiguous, favor pixel preservation over aggressive background removal. Retain a few exterior parchment pixels rather than remove any legitimate frame pixels.
+- Reuse the exact same alpha mask for normal and hover states. The hover highlight and lettering must not modify alpha.
+- Inspect at native size and magnified against contrasting backgrounds and the Wiki background. Compare the masked unlettered artwork with the original assembly pixel-for-pixel; verify RGB preservation, full opacity throughout the protected region, and no interior holes or leaks. Correct failures before approval.
+
+The revised Downloads buttons approved on December 15, 2026 establish the accepted conservative, manually defined contour approach for all six buttons.
 
 ## 6. Normal and hover
 
@@ -44,7 +54,7 @@ Save lossless RGBA PNG masters: wiki-v2-button-<label>.png and wiki-v2-button-<l
 - Verify source mapping, all nine slices, target dimensions and original frame/texture preservation.
 - Verify spelling, actual font identity, typography and black lettering.
 - Check seams, clipped ornaments, exterior remnants and interior transparency leaks.
-- Compare alpha masks pixel-for-pixel; verify interior opaque and exterior transparent.
+- Compare alpha masks pixel-for-pixel; verify every protected frame and interior pixel is fully opaque, with partial alpha confined to the outer silhouette. Compare the unlettered masked artwork against the original assembly for RGB preservation; reject any interior pixel loss. Favor conservative contour retention over frame erosion.
 - Verify visible hover contrast and approved color use.
 - Audit PNG colors and alpha against the color standard; report legacy exceptions without unauthorized recoloring.
 - Verify WebP dimensions, transparency and visual fidelity; compare decoded visible pixels for lossless derivatives.
