@@ -25,7 +25,8 @@
     "implementation-verification-14.md",
     "implementation-verification-15.md",
     "implementation-verification-16.md",
-    "implementation-verification-17.md"
+    "implementation-verification-17.md",
+    "implementation-verification-18.md"
   ],
   "articles": [
     {
@@ -4632,7 +4633,7 @@
       "article_id": "cat/armor",
       "section": "Angband Catalog",
       "title": "Armor",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-091",
@@ -4740,10 +4741,59 @@
               "symbol": "wearable slots"
             }
           ]
+        },
+        {
+          "check_id": "I-231",
+          "claim": "Per-kind armor properties, availability, and base versus wearer defenses checked.",
+          "result": "57 ordinary armor display names, 40 fixed artifacts, and one additional quest-artifact-only base. A piece’s base AC is separate from armor bonuses and total wearer defense; timed effects and dexterity also enter player-state calculation.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                288,
+                334
+              ],
+              "symbol": "skip instant artifact bases"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-calcs.c",
+              "lines": [
+                1992,
+                1998
+              ],
+              "symbol": "sum base armor and bonus armor separately"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-calcs.c",
+              "lines": [
+                2150,
+                2233
+              ],
+              "symbol": "status and dexterity modifiers"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-make.c",
+              "lines": [
+                794,
+                823
+              ],
+              "symbol": "Morgoth chosen artifacts"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-weapons-and-armor-verification.json"
         }
       ],
       "remaining": [
-        "Complete per-kind availability and distinguish item armor properties from wearer effects."
+        "Standard registry core verified; actual combat, item drops, optional random artifacts and exact store transaction prices not playtested."
       ]
     },
     {
@@ -6679,7 +6729,7 @@
       "article_id": "cat/weapons",
       "section": "Angband Catalog",
       "title": "Weapons",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-106",
@@ -6737,10 +6787,49 @@
               "symbol": "weapon magic application"
             }
           ]
+        },
+        {
+          "check_id": "I-230",
+          "claim": "Per-kind weapon dice, availability and fixed/ego overlays checked.",
+          "result": "43 ordinary melee base display names plus 63 fixed artifact names verified against engine output; 44 declared bases includes one quest-artifact-only base. Launchers/diggers are separate. Grond’s chosen drop path is separate from ordinary generation.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                288,
+                334
+              ],
+              "symbol": "skip instant artifact bases"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-make.c",
+              "lines": [
+                794,
+                823
+              ],
+              "symbol": "Morgoth chosen artifacts"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                1016,
+                1051
+              ],
+              "symbol": "normal good-kind rules"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-weapons-and-armor-verification.json"
         }
       ],
       "remaining": [
-        "Check availability, damage dice and special attributes per kind, keeping artifact and ego overlays distinct."
+        "Standard registry core verified; actual combat, item drops, optional random artifacts and exact store transaction prices not playtested."
       ]
     }
   ],
