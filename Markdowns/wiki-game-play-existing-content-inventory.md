@@ -303,7 +303,9 @@ A concrete, sequential guide to vanilla Angband, from creating a character to wi
 
 ### 2. History of Angband
 
-A unified historical section covering the origins and evolution of Angband and the history of AngbandOS, including its Cthangband foundation, refactoring and architectural evolution evidenced by GitHub commits, and the long-term AngbandOS vision. Cross-reference the Angband Variants Encyclopedia rather than duplicating its family tree, listing or variant articles. Article titles and internal organization will be determined as historical research and content develop.
+A unified historical section covering the origins and evolution of Angband and the history of AngbandOS, including its Cthangband foundation, refactoring and architectural evolution evidenced by GitHub commits, and the long-term AngbandOS vision. Cross-reference the Angband Variants Encyclopedia rather than duplicating its family tree, listing or variant articles. Additional article titles and internal organization will be determined as historical research and content develop.
+
+- **Credits** — standalone article acknowledging creators, maintainers and contributors to Angband, AngbandOS and their predecessor projects, with verified attribution.
 
 ### 3. Angband Variants Encyclopedia
 
