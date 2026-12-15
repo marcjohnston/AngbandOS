@@ -1,0 +1,495 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 33,
+    "cumulative_documents": 153,
+    "cumulative_passages": 1785
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0004",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/faq.rst"
+      },
+      "release_blob_sha": "3343cfaf2cf700e81c23c78fc61299e3ce4531e3",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Compared every FAQ passage to applicable legacy FAQ material. Retained substantive difference in keymap persistence instructions and distinct support/administrative material without counting an additional independent corroboration.",
+      "passages": [
+        {
+          "passage_id": "ANG-0004:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 80
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "FAQ document heading"
+        },
+        {
+          "passage_id": "ANG-0004:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 82,
+            "length_utf16": 86
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Upstream forum invitation; it does not establish the appropriate AngbandOS contact channel."
+        },
+        {
+          "passage_id": "ANG-0004:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 170,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Local contents directive."
+        },
+        {
+          "passage_id": "ANG-0004:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 205,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Issues category heading."
+        },
+        {
+          "passage_id": "ANG-0004:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 246,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Bug reporting question heading."
+        },
+        {
+          "passage_id": "ANG-0004:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 293,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Upstream support route, shared with AOS-0826:1; retain only as source history.",
+          "parallel_evidence": [
+            "AOS-0826:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 324,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces the bug-report fields."
+        },
+        {
+          "passage_id": "ANG-0004:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 353,
+            "length_utf16": 146
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Upstream combined list of useful environment, version and reproduction fields; defer developer/support guidance.",
+          "parallel_evidence": [
+            "AOS-0826:3",
+            "AOS-0826:4",
+            "AOS-0826:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 501,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Developer support practice for a save that demonstrates an issue; avoid recommending public exposure of save data.",
+          "parallel_evidence": [
+            "AOS-0826:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 592,
+            "length_utf16": 59
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Dark glyph readability heading."
+        },
+        {
+          "passage_id": "ANG-0004:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 653,
+            "length_utf16": 206
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Legacy color/alpha example belongs with client-specific contrast settings. Verify paths and bindings.",
+          "verification_issue_key": "CLIENT-COLORS",
+          "parallel_evidence": [
+            "AOS-0828:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 861,
+            "length_utf16": 155
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Disable Enter pop-up question heading."
+        },
+        {
+          "passage_id": "ANG-0004:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1018,
+            "length_utf16": 141
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Shared first remap step; verify available client controls.",
+          "verification_issue_key": "CLIENT-KEYMAP",
+          "parallel_evidence": [
+            "AOS-0830:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1161,
+            "length_utf16": 337
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Official version changes Append to Save and explains startup-loaded filenames and merging. Verify actual persistence and files instead of adopting either recipe.",
+          "verification_issue_key": "CLIENT-KEYMAP",
+          "parallel_evidence": [
+            "AOS-0830:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1500,
+            "length_utf16": 223
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Shared disable versus rebind example. Verify both behaviors and avoid stale keys.",
+          "verification_issue_key": "CLIENT-KEYMAP",
+          "parallel_evidence": [
+            "AOS-0830:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1726,
+            "length_utf16": 23
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Development category heading."
+        },
+        {
+          "passage_id": "ANG-0004:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1751,
+            "length_utf16": 81
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Roadmap question heading."
+        },
+        {
+          "passage_id": "ANG-0004:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1834,
+            "length_utf16": 129
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "Historical upstream forum pointer is not current AngbandOS roadmap evidence.",
+          "parallel_evidence": [
+            "AOS-0832:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1965,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Feature suggestions heading."
+        },
+        {
+          "passage_id": "ANG-0004:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2034,
+            "length_utf16": 226
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Upstream intake workflow, deferred to developer/support context; confirm current routes separately.",
+          "parallel_evidence": [
+            "AOS-0834:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2262,
+            "length_utf16": 467
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "Upstream governance and variant identity discussion does not establish our current mechanics.",
+          "parallel_evidence": [
+            "AOS-0834:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2731,
+            "length_utf16": 79
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Getting source heading."
+        },
+        {
+          "passage_id": "ANG-0004:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2812,
+            "length_utf16": 94
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Official upstream repository route, not the AngbandOS source code location.",
+          "parallel_evidence": [
+            "AOS-0836:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2908,
+            "length_utf16": 53
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Compilation heading."
+        },
+        {
+          "passage_id": "ANG-0004:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2963,
+            "length_utf16": 74
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Manual compilation pointer, not a current build procedure.",
+          "parallel_evidence": [
+            "AOS-0838:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 3039,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Contributions heading."
+        },
+        {
+          "passage_id": "ANG-0004:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 3106,
+            "length_utf16": 21
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces historical contribution options."
+        },
+        {
+          "passage_id": "ANG-0004:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 3129,
+            "length_utf16": 91
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Combined upstream patch/PR and forum options; verify actual project policy independently.",
+          "parallel_evidence": [
+            "AOS-0840:2",
+            "AOS-0840:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 3222,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Upstream dual-licensing claim; not proof of this project's current contribution terms.",
+          "parallel_evidence": [
+            "AOS-0840:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 3313,
+            "length_utf16": 99
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Candidate upstream CONTRIBUTING file; verify local equivalent when covering Developer.",
+          "parallel_evidence": [
+            "AOS-0840:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 3414,
+            "length_utf16": 404
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Upstream review practices neither promise acceptance nor establish current policy.",
+          "parallel_evidence": [
+            "AOS-0840:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 3820,
+            "length_utf16": 192
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical non-code contributions and mailing list; omit as current directions.",
+          "parallel_evidence": [
+            "AOS-0840:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0004:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 4015,
+            "length_utf16": 167
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "RST link targets for upstream GitHub and forums; no gameplay evidence."
+        }
+      ]
+    }
+  ]
+}
