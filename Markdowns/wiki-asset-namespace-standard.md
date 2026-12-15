@@ -74,3 +74,9 @@ Existing references must be updated alongside any asset renaming. Do not rename 
 ## 7. Precomposed buttons
 
 Follow the [button image generation standard](wiki-button-image-generation-standard.md) for construction, typography, transparency, states and validation. The [color standard](wiki-color-standard.md) is the sole palette authority. Fixed-label masters use `wiki-v2-button-<label>.png` and `wiki-v2-button-<label>-hover.png`, with corresponding final WebP derivatives.
+
+## 8. Decorative frame transparency and rendering
+
+Preserve exterior transparency in heavy and light frame masters and every derived slice. Verify alpha in the source PNG and final published derivative. Do not replace transparent exterior pixels with parchment-colored pixels, and do not use solid or translucent CSS container backgrounds behind decorative frames.
+
+Source slices must reconstruct the original without overlaps or gaps. This asset validation is distinct from browser rendering: the approved heavy-frame CSS deliberately overlaps adjacent rendered slices by 1px to eliminate seams. Keep corners fixed and extend the centered edge and center spans as specified in the [visual design standard](wiki-design-standard.md#13-approved-wordpress-toc-and-frame-rendering-requirements-december-15-2026). Do not modify source slices to implement this overlap. Check all four corners and exterior transparency on QA before publishing.
