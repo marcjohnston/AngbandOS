@@ -58,7 +58,7 @@ The four player-facing sections should be maintained as editorial documentation,
 
 ### Angband Variants Encyclopedia
 
-A separate top-level Wiki section for the Angband ecosystem, with a directory, family tree, comparison and one canonical child Page per verified variant. Follow the [encyclopedia editorial requirements](wiki-angband-flavors.md). Directory summaries contain only two or three notable differences; detailed coverage belongs in the variant article.
+A separate top-level Wiki section for the Angband ecosystem, whose parent Page is the main article containing the introduction, family tree PNG image and Angband Variant Listing table. Create one canonical child Page per verified variant represented in the listing and tree, ordered by original release date (oldest first). Do not create separate introduction, family tree, directory or comparison Pages. Follow the [encyclopedia editorial requirements](wiki-angband-flavors.md). Directory summaries contain only two or three notable differences; detailed coverage belongs in the variant article.
 
 ### 2.2 Game Designer
 
