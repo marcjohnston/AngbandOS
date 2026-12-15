@@ -301,7 +301,17 @@ A concrete, sequential guide to vanilla Angband, from creating a character to wi
 | 4 | Survival and Strategy | Provides practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. |
 | 5 | Winning the Game | Explains vanilla Angband’s objective, verified milestones, and route to victory for a first-time RPG player. |
 
-### 2. AngbandOS Web
+### 2. History of Angband
+
+A unified historical section covering the origins and evolution of Angband and the history of AngbandOS, including its Cthangband foundation, refactoring and architectural evolution evidenced by GitHub commits, and the long-term AngbandOS vision. Cross-reference the Angband Variants Encyclopedia rather than duplicating its family tree, listing or variant articles. Article titles and internal organization will be determined as historical research and content develop.
+
+### 3. Angband Variants Encyclopedia
+
+The section's parent Page is itself the main encyclopedia article, containing the introduction, comprehensive family tree as a transparent PNG image, and Angband Variant Listing table. These are components of one article, not separate TOC entries. See [encyclopedia requirements](wiki-angband-flavors.md).
+
+Every verified variant represented in the listing and tree receives exactly one dedicated child article. Order child articles chronologically by original release date, oldest first, not alphabetically. Unknown dates follow dated entries pending research; use name as a tie-breaker for identical dates. The full roster is established through research.
+
+### 4. AngbandOS Web
 
 A player-facing section specific to the AngbandOS Web client. Verify features and instructions against the AngbandOS Web implementation. Adapt relevant research articles to the actual web client, modifying or excluding unsupported or non-web behavior rather than reproducing native Angband or desktop-client instructions.
 
@@ -317,7 +327,7 @@ A player-facing section specific to the AngbandOS Web client. Verify features an
 | 8 | User Preferences | Explains how interface and gameplay preferences are saved, loaded, and applied between sessions. |
 | 9 | Visuals | Explains how the visual appearance of monsters, objects, terrain, and other game elements can be changed. |
 
-### 3. Game Reference
+### 5. Game Reference
 
 The player-facing reference for reusable game systems and mechanics. It explains how the game works without becoming a listing of one particular game's content. Topics are alphabetized to make this reference section easier to scan; guided progression in native Angband remains the purpose of Getting Started with Angband.
 
@@ -392,7 +402,7 @@ The player-facing reference for reusable game systems and mechanics. It explains
 | 67 | Visibility | Explains when locations and creatures are visible to the player. |
 | 68 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
 
-### 4. Angband Catalog
+### 6. Angband Catalog
 
 A game-specific reference for native Angband entities, including applicable hidden, rare, disabled, inaccessible and unused entities. Use official Angband documentation and native Angband source, data and game behavior; do not use the current AngbandOS pack. Review calculations one at a time with the mechanic or entity they describe; do not assume a common formulas destination.
 
@@ -429,13 +439,7 @@ A game-specific reference for native Angband entities, including applicable hidd
 | 29 | Wands | Lists and describes the wands available in the game. |
 | 30 | Weapons | Lists melee weapons, including hafted weapons, polearms, and swords. |
 
-### 5. Angband Variants Encyclopedia
-
-The section's parent Page is itself the main encyclopedia article, containing the introduction, comprehensive family tree as a transparent PNG image, and Angband Variant Listing table. These are components of one article, not separate TOC entries. See [encyclopedia requirements](wiki-angband-flavors.md).
-
-Every verified variant represented in the listing and tree receives exactly one dedicated child article. Order child articles chronologically by original release date, oldest first, not alphabetically. Unknown dates follow dated entries pending research; use name as a tie-breaker for identical dates. The full roster is established through research.
-
-### 6. Game Designer
+### 7. Game Designer
 
 Documents the GameConfiguration model for people designing, configuring, extending, and balancing game content. Coverage includes configuration classes and every property, their meanings, defaults, relationships, constraints, and usage. Its inventory is driven by configuration metadata.
 
@@ -543,14 +547,9 @@ The five configuration families containing `WeightedRandom` use the approved art
 | Views | `ViewGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Wizard Commands | `WizardCommandGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 
-### 7. AngbandOS Developer
+### 8. AngbandOS Developer
 
 Documents AngbandOS source code, architecture, implementation decisions, development environment, build and contribution workflows, and technical details. This area includes manually authored Markdown articles and GhostDoc-generated API documentation.
-
-
-### 8. History of Angband
-
-A unified historical section covering the origins and evolution of Angband and the history of AngbandOS, including its Cthangband foundation, refactoring and architectural evolution evidenced by GitHub commits, and the long-term AngbandOS vision. Cross-reference the Angband Variants Encyclopedia rather than duplicating its family tree, listing or variant articles. Article titles and internal organization will be determined as historical research and content develop.
 
 
 ## 4. Game Reference framework-mechanics candidates extracted from the legacy inventory
