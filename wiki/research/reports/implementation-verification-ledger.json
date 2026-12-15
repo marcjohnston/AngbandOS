@@ -33,7 +33,8 @@
     "implementation-verification-22.md",
     "implementation-verification-23.md",
     "implementation-verification-24.md",
-    "implementation-verification-25.md"
+    "implementation-verification-25.md",
+    "implementation-verification-26.md"
   ],
   "articles": [
     {
@@ -911,7 +912,7 @@
       "article_id": "ui/commands",
       "section": "AngbandOS Web",
       "title": "Commands",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-050",
@@ -968,10 +969,69 @@
           ],
           "verification_method": "isolated-current-typescript-method-test",
           "per_entry_report": "native-recall-and-web-input-verification.json"
+        },
+        {
+          "check_id": "I-310",
+          "claim": "Checked-in behavior and documentation boundary reconciled.",
+          "result": "Reconciled 56 different configured characters with hard-coded Web-accessible help. g is not standard pickup, comma requests stationarity with pickup, and Esc opens a resume/save-and-quit menu in normal play. n and y are blank help placeholders, not documented normal commands.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs",
+              "lines": [
+                23,
+                88
+              ],
+              "symbol": "printed labels"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+              "lines": [
+                135,
+                146
+              ],
+              "symbol": "load command assembly"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7714,
+                7755
+              ],
+              "symbol": "enabled char match"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8601,
+                8648
+              ],
+              "symbol": "regular items and gold pickup"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10220,
+                10252
+              ],
+              "symbol": "Escape popup"
+            }
+          ],
+          "verification_method": "pinned-source-binding-reconciliation; isolated Web input evidence in report 25",
+          "per_entry_report": "angbandos-web-command-binding-verification.json"
         }
       ],
       "remaining": [
-        "Still reconcile the displayed help list against current enabled server commands and test actual DOM dispatch and game interpretation."
+        "No deployed browser run or production configuration asserted; validate runtime event and help rendering before promising desktop/browser shortcuts."
       ]
     },
     {
@@ -1046,7 +1106,7 @@
       "article_id": "ui/keymaps",
       "section": "AngbandOS Web",
       "title": "Keymaps",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-051",
@@ -1113,10 +1173,49 @@
           ],
           "verification_method": "isolated-current-typescript-method-test",
           "per_entry_report": "native-recall-and-web-input-verification.json"
+        },
+        {
+          "check_id": "I-311",
+          "claim": "Checked-in behavior and documentation boundary reconciled.",
+          "result": "Normal command reading uses original keymap mode. Digits 1–4 and 6–9 expand to semicolon plus direction; keypad 5 expands to comma. Shift plus translated browser direction sends period plus digit. The backslash prompt still passes through expansion; macro storage is not a general remapping UI.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10240,
+                10318
+              ],
+              "symbol": "keymap reader and backslash"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10418,
+                10438
+              ],
+              "symbol": "movement map"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                79,
+                161
+              ],
+              "symbol": "browser key translation"
+            }
+          ],
+          "verification_method": "pinned-source-binding-reconciliation; isolated Web input evidence in report 25",
+          "per_entry_report": "angbandos-web-command-binding-verification.json"
         }
       ],
       "remaining": [
-        "Browser event delivery, default command interception and any configured alternate gameplay bindings still require a real session."
+        "The checked-in paths and isolated input results do not determine OS key interception or every deployed configuration."
       ]
     },
     {
@@ -1277,7 +1376,7 @@
       "article_id": "ui/targeting",
       "section": "AngbandOS Web",
       "title": "Targeting",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-063",
@@ -1335,10 +1434,49 @@
               "symbol": "Targetable"
             }
           ]
+        },
+        {
+          "check_id": "I-312",
+          "claim": "Checked-in behavior and documentation boundary reconciled.",
+          "result": "At the aim prompt, 5 requests reuse if the target still resolves; entering the selector with * clears the previous target. Escape before reopening can leave the existing target, whereas Escape inside an opened selector exits without restoring the previous target. t selects a monster, l a coordinate, and directions move within the panel.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                11533,
+                11592
+              ],
+              "symbol": "aim prompt and course changes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                11595,
+                11691
+              ],
+              "symbol": "clear, choose, and cancel selector"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.html",
+              "lines": [
+                19,
+                32
+              ],
+              "symbol": "canvas display and input handler"
+            }
+          ],
+          "verification_method": "pinned-source-binding-reconciliation; isolated Web input evidence in report 25",
+          "per_entry_report": "angbandos-web-command-binding-verification.json"
         }
       ],
       "remaining": [
-        "Run Web checks for focus, cancel/reselect, target movement and display hints; keep projectile eligibility mechanics in the separate Game Reference article."
+        "No interactive Web prompts, mouse focus or end-to-end projectile action were tested."
       ]
     },
     {
@@ -3931,7 +4069,7 @@
       "article_id": "gr/searching",
       "section": "Game Reference",
       "title": "Searching",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-086",
@@ -3969,10 +4107,59 @@
               "symbol": "toggle search mode"
             }
           ]
+        },
+        {
+          "check_id": "I-314",
+          "claim": "Checked-in behavior and documentation boundary reconciled.",
+          "result": "Current default s runs a search and S toggles auto-search. Movement or standing can invoke a search through the auto-search or perception branch. The explicit search spends energy and checks a 3-by-3 area including the player's grid; visibility and confusion effects can reduce success. An unseen trap/secret door is revealed, not guaranteed on adjacency.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs",
+              "lines": [
+                20,
+                81
+              ],
+              "symbol": "search area and effects"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/ToggleSearchScript.cs",
+              "lines": [
+                17,
+                21
+              ],
+              "symbol": "mode and redraw"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8564,
+                8571
+              ],
+              "symbol": "movement and search"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/StayScript.cs",
+              "lines": [
+                17,
+                31
+              ],
+              "symbol": "stay search path"
+            }
+          ],
+          "verification_method": "pinned-source-binding-reconciliation; isolated Web input evidence in report 25",
+          "per_entry_report": "angbandos-web-command-binding-verification.json"
         }
       ],
       "remaining": [
-        "Verify installed command bindings and consequences of auto-search; do not assume passive adjacency always reveals doors."
+        "No live search hit-rate or dungeon-rule edge cases were sampled. Keep exact formulas internal and generalize no further than these paths."
       ]
     },
     {
@@ -4151,7 +4338,7 @@
       "article_id": "gr/targeting",
       "section": "Game Reference",
       "title": "Targeting",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-140",
@@ -4189,10 +4376,69 @@
               "symbol": "target revalidation"
             }
           ]
+        },
+        {
+          "check_id": "I-313",
+          "claim": "Checked-in behavior and documentation boundary reconciled.",
+          "result": "A stored creature target is tied to that monster, resolves its current coordinates on reuse and is invalid while invisible, blocked by projection rules, or hallucinated. Monster removal clears that target. Coordinate targets store a fixed location; it does not guarantee a spell or shot can reach it.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Models/Targets/MonsterTarget.cs",
+              "lines": [
+                17,
+                32
+              ],
+              "symbol": "moving target and recheck"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Models/Targets/LocationTarget.cs",
+              "lines": [
+                9,
+                15
+              ],
+              "symbol": "fixed coordinates"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                2305,
+                2311
+              ],
+              "symbol": "clear removed target"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                11796,
+                11814
+              ],
+              "symbol": "monster target eligibility"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                14238,
+                14256
+              ],
+              "symbol": "projectable path"
+            }
+          ],
+          "verification_method": "pinned-source-binding-reconciliation; isolated Web input evidence in report 25",
+          "per_entry_report": "angbandos-web-command-binding-verification.json"
         }
       ],
       "remaining": [
-        "Verify deaths, disappearing targets and path obstructions for different attack effects; keep keys in AngbandOS Web."
+        "No live disappearing-target or projectile comparison was observed; document per-effect outcomes separately."
       ]
     },
     {

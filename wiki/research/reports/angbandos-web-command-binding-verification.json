@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "angbandos_commit": "7bd73dc964b35271f90e2dd9829d8619f43bc378",
+  "default_configuration_scope": "The configuration constructed by the checked-in Web GameService for new and resumed play. Source snapshot only, not proof of deployed version or custom configurations.",
+  "help_source": "AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs",
+  "help_labels": [
+    {
+      "key": "4- -6",
+      "line": 27,
+      "action_printed": true
+    },
+    {
+      "key": " /|\\\\    (+Shift",
+      "line": 28,
+      "action_printed": true
+    },
+    {
+      "key": "5",
+      "line": 30,
+      "action_printed": true
+    },
+    {
+      "key": ".",
+      "line": 32,
+      "action_printed": true
+    },
+    {
+      "key": "<",
+      "line": 33,
+      "action_printed": true
+    },
+    {
+      "key": ">",
+      "line": 34,
+      "action_printed": true
+    },
+    {
+      "key": "+",
+      "line": 35,
+      "action_printed": true
+    },
+    {
+      "key": "*",
+      "line": 36,
+      "action_printed": true
+    },
+    {
+      "key": "/",
+      "line": 37,
+      "action_printed": true
+    },
+    {
+      "key": "?",
+      "line": 38,
+      "action_printed": true
+    },
+    {
+      "key": "Esc",
+      "line": 39,
+      "action_printed": true
+    },
+    {
+      "key": "a",
+      "line": 41,
+      "action_printed": true
+    },
+    {
+      "key": "b",
+      "line": 42,
+      "action_printed": true
+    },
+    {
+      "key": "c",
+      "line": 43,
+      "action_printed": true
+    },
+    {
+      "key": "d",
+      "line": 44,
+      "action_printed": true
+    },
+    {
+      "key": "e",
+      "line": 45,
+      "action_printed": true
+    },
+    {
+      "key": "f",
+      "line": 46,
+      "action_printed": true
+    },
+    {
+      "key": "g",
+      "line": 47,
+      "action_printed": true
+    },
+    {
+      "key": "h",
+      "line": 48,
+      "action_printed": true
+    },
+    {
+      "key": "i",
+      "line": 49,
+      "action_printed": true
+    },
+    {
+      "key": "j",
+      "line": 50,
+      "action_printed": true
+    },
+    {
+      "key": "k",
+      "line": 51,
+      "action_printed": true
+    },
+    {
+      "key": "l",
+      "line": 52,
+      "action_printed": true
+    },
+    {
+      "key": "m",
+      "line": 53,
+      "action_printed": true
+    },
+    {
+      "key": "n",
+      "line": 54,
+      "action_printed": false
+    },
+    {
+      "key": "o",
+      "line": 55,
+      "action_printed": true
+    },
+    {
+      "key": "p",
+      "line": 56,
+      "action_printed": true
+    },
+    {
+      "key": "q",
+      "line": 57,
+      "action_printed": true
+    },
+    {
+      "key": "r",
+      "line": 58,
+      "action_printed": true
+    },
+    {
+      "key": "s",
+      "line": 59,
+      "action_printed": true
+    },
+    {
+      "key": "t",
+      "line": 60,
+      "action_printed": true
+    },
+    {
+      "key": "u",
+      "line": 61,
+      "action_printed": true
+    },
+    {
+      "key": "v",
+      "line": 62,
+      "action_printed": true
+    },
+    {
+      "key": "w",
+      "line": 63,
+      "action_printed": true
+    },
+    {
+      "key": "x",
+      "line": 64,
+      "action_printed": true
+    },
+    {
+      "key": "y",
+      "line": 65,
+      "action_printed": false
+    },
+    {
+      "key": "z",
+      "line": 66,
+      "action_printed": true
+    },
+    {
+      "key": "A",
+      "line": 68,
+      "action_printed": true
+    },
+    {
+      "key": "B",
+      "line": 69,
+      "action_printed": true
+    },
+    {
+      "key": "C",
+      "line": 70,
+      "action_printed": true
+    },
+    {
+      "key": "D",
+      "line": 71,
+      "action_printed": true
+    },
+    {
+      "key": "E",
+      "line": 72,
+      "action_printed": true
+    },
+    {
+      "key": "F",
+      "line": 73,
+      "action_printed": true
+    },
+    {
+      "key": "H",
+      "line": 74,
+      "action_printed": true
+    },
+    {
+      "key": "J",
+      "line": 75,
+      "action_printed": true
+    },
+    {
+      "key": "K",
+      "line": 76,
+      "action_printed": true
+    },
+    {
+      "key": "L",
+      "line": 77,
+      "action_printed": true
+    },
+    {
+      "key": "M",
+      "line": 78,
+      "action_printed": true
+    },
+    {
+      "key": "O",
+      "line": 79,
+      "action_printed": true
+    },
+    {
+      "key": "P",
+      "line": 80,
+      "action_printed": true
+    },
+    {
+      "key": "Q",
+      "line": 81,
+      "action_printed": true
+    },
+    {
+      "key": "R",
+      "line": 82,
+      "action_printed": true
+    },
+    {
+      "key": "S",
+      "line": 83,
+      "action_printed": true
+    },
+    {
+      "key": "T",
+      "line": 84,
+      "action_printed": true
+    },
+    {
+      "key": "V",
+      "line": 85,
+      "action_printed": true
+    },
+    {
+      "key": "W",
+      "line": 88,
+      "action_printed": true
+    }
+  ],
+  "default_binding_definitions": [
+    {
+      "key": "b",
+      "command_file": "BrowseGameCommand.cs",
+      "configured_script": "BrowseScript"
+    },
+    {
+      "key": "A",
+      "command_file": "ActivateGameCommand.cs",
+      "configured_script": "ActivateScript"
+    },
+    {
+      "key": "B",
+      "command_file": "BashGameCommand.cs",
+      "configured_script": "BashScript"
+    },
+    {
+      "key": "+",
+      "command_file": "AlterGameCommand.cs",
+      "configured_script": "AlterScript"
+    },
+    {
+      "key": "m",
+      "command_file": "CastGameCommand.cs",
+      "configured_script": "CastScript"
+    },
+    {
+      "key": "\\r",
+      "command_file": "CarriageReturnGameCommand.cs",
+      "configured_script": null
+    },
+    {
+      "key": "a",
+      "command_file": "AimWandGameCommand.cs",
+      "configured_script": "AimWandScript"
+    },
+    {
+      "key": "?",
+      "command_file": "CommandListGameCommand.cs",
+      "configured_script": "ListCommandsScript"
+    },
+    {
+      "key": "e",
+      "command_file": "EquipGameCommand.cs",
+      "configured_script": "EquipScript"
+    },
+    {
+      "key": "K",
+      "command_file": "DestroyAllGameCommand.cs",
+      "configured_script": "DestroyAllWorthlessItemsScript"
+    },
+    {
+      "key": "D",
+      "command_file": "DisarmGameCommand.cs",
+      "configured_script": "DisarmScript"
+    },
+    {
+      "key": "d",
+      "command_file": "DropGameCommand.cs",
+      "configured_script": "DropScript"
+    },
+    {
+      "key": "H",
+      "command_file": "FeelingAndLocationGameCommand.cs",
+      "configured_script": "SayLocationAndFeelingScript"
+    },
+    {
+      "key": "x",
+      "command_file": "ExamineGameCommand.cs",
+      "configured_script": "ExamineScript"
+    },
+    {
+      "key": "f",
+      "command_file": "FireGameCommand.cs",
+      "configured_script": "FireItemScript"
+    },
+    {
+      "key": "_",
+      "command_file": "EnterStoreGameCommand.cs",
+      "configured_script": "EnterStoreScript"
+    },
+    {
+      "key": "c",
+      "command_file": "CloseGameCommand.cs",
+      "configured_script": "CloseScript"
+    },
+    {
+      "key": "k",
+      "command_file": "DestroyGameCommand.cs",
+      "configured_script": "DestroyItemScript"
+    },
+    {
+      "key": "E",
+      "command_file": "EatFoodGameCommand.cs",
+      "configured_script": "EatScript"
+    },
+    {
+      "key": "J",
+      "command_file": "JournalGameCommand.cs",
+      "configured_script": "JournalScript"
+    },
+    {
+      "key": "P",
+      "command_file": "MessagesGameCommand.cs",
+      "configured_script": "MessagesScript"
+    },
+    {
+      "key": "o",
+      "command_file": "OpenGameCommand.cs",
+      "configured_script": "OpenScript"
+    },
+    {
+      "key": "h",
+      "command_file": "ManualGameCommand.cs",
+      "configured_script": "ShowManualScript"
+    },
+    {
+      "key": "q",
+      "command_file": "QuaffPotionGameCommand.cs",
+      "configured_script": "QuaffScript"
+    },
+    {
+      "key": "p",
+      "command_file": "MutantPowerGameCommand.cs",
+      "configured_script": "MutantPowerScript"
+    },
+    {
+      "key": ">",
+      "command_file": "GoDownGameCommand.cs",
+      "configured_script": "GoDownStairsScript"
+    },
+    {
+      "key": "l",
+      "command_file": "LookGameCommand.cs",
+      "configured_script": "LookScript"
+    },
+    {
+      "key": "i",
+      "command_file": "InventoryGameCommand.cs",
+      "configured_script": "InventoryScript"
+    },
+    {
+      "key": "L",
+      "command_file": "LocateGameCommand.cs",
+      "configured_script": "LocateScript"
+    },
+    {
+      "key": "O",
+      "command_file": "MessageOneGameCommand.cs",
+      "configured_script": "MessageOneScript"
+    },
+    {
+      "key": "<",
+      "command_file": "GoUpGameCommand.cs",
+      "configured_script": "GoUpStairsScript"
+    },
+    {
+      "key": "/",
+      "command_file": "QuerySymbolGameCommand.cs",
+      "configured_script": "QuerySymbolScript"
+    },
+    {
+      "key": "j",
+      "command_file": "SpikeGameCommand.cs",
+      "configured_script": "SpikeClosedDoorScript"
+    },
+    {
+      "key": " ",
+      "command_file": "SpaceGameCommand.cs",
+      "configured_script": null
+    },
+    {
+      "key": "F",
+      "command_file": "RefillGameCommand.cs",
+      "configured_script": "RefillScript"
+    },
+    {
+      "key": "r",
+      "command_file": "ReadScrollGameCommand.cs",
+      "configured_script": "ReadScrollScript"
+    },
+    {
+      "key": ",",
+      "command_file": "StayAndPickupGameCommand.cs",
+      "configured_script": "StayAndPickupScript"
+    },
+    {
+      "key": ".",
+      "command_file": "RunGameCommand.cs",
+      "configured_script": "RunScript"
+    },
+    {
+      "key": "Q",
+      "command_file": "RetireGameCommand.cs",
+      "configured_script": "RetireScript"
+    },
+    {
+      "key": "s",
+      "command_file": "SearchGameCommand.cs",
+      "configured_script": "SearchScript"
+    },
+    {
+      "key": "t",
+      "command_file": "TakeOffGameCommand.cs",
+      "configured_script": "TakeOffScript"
+    },
+    {
+      "key": "R",
+      "command_file": "RestGameCommand.cs",
+      "configured_script": "RestInPlaceScript"
+    },
+    {
+      "key": "g",
+      "command_file": "StayGameCommand.cs",
+      "configured_script": "StayScript"
+    },
+    {
+      "key": "v",
+      "command_file": "ThrowGameCommand.cs",
+      "configured_script": "ThrowScript"
+    },
+    {
+      "key": "M",
+      "command_file": "ViewMapGameCommand.cs",
+      "configured_script": "ViewMapScript"
+    },
+    {
+      "key": "T",
+      "command_file": "TunnelGameCommand.cs",
+      "configured_script": "TunnelScript"
+    },
+    {
+      "key": "u",
+      "command_file": "UseStaffGameCommand.cs",
+      "configured_script": "UseStaffScript"
+    },
+    {
+      "key": "S",
+      "command_file": "ToggleSearchGameCommand.cs",
+      "configured_script": "ToggleSearchScript"
+    },
+    {
+      "key": "w",
+      "command_file": "WieldGameCommand.cs",
+      "configured_script": "WieldScript"
+    },
+    {
+      "key": "*",
+      "command_file": "TargetGameCommand.cs",
+      "configured_script": "TargetScript"
+    },
+    {
+      "key": "V",
+      "command_file": "VersionGameCommand.cs",
+      "configured_script": "VersionScript"
+    },
+    {
+      "key": "-",
+      "command_file": "WalkWithoutGamePickupCommand.cs",
+      "configured_script": "WalkWithoutPickupScript"
+    },
+    {
+      "key": "C",
+      "command_file": "ViewCharacterGameCommand.cs",
+      "configured_script": "ViewCharacterScript"
+    },
+    {
+      "key": ";",
+      "command_file": "WalkAndPickupGameCommand.cs",
+      "configured_script": "WalkAndPickupScript"
+    },
+    {
+      "key": "W",
+      "command_file": "WizardModeGameCommand.cs",
+      "configured_script": "EnterWizardModeScript"
+    },
+    {
+      "key": "z",
+      "command_file": "ZapRodGameCommand.cs",
+      "configured_script": "ZapRodScript"
+    }
+  ],
+  "diagnostics": [
+    {
+      "key": "g",
+      "actual": "StayScript runs StepOnGrid(false), which reports ordinary non-money items rather than picking them up. Gold is collected regardless.",
+      "help": "Shown as item pickup.",
+      "status": "source-confirmed-discrepancy"
+    },
+    {
+      "key": ",",
+      "actual": "StayAndPickupScript runs StepOnGrid(true). Keypad 5 expands to comma in regular gameplay.",
+      "help": "Comma omitted, 5 described only as stand still.",
+      "status": "source-confirmed-discrepancy"
+    },
+    {
+      "key": "Esc",
+      "actual": "Regular play reaches a menu with Resume Game and Save and Quit; Escape within a prompt can cancel instead.",
+      "help": "Summarized as Save and Quit.",
+      "status": "source-confirmed-context-omission"
+    },
+    {
+      "key": "*",
+      "actual": "In normal gameplay starts targeting; inside targeting cycles candidates; entering a selector clears the previous target before confirmation.",
+      "help": "Single targeting action label.",
+      "status": "source-confirmed-context-distinction"
+    }
+  ]
+}
