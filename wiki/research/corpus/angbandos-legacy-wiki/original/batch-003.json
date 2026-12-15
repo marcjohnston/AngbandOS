@@ -1,0 +1,246 @@
+{
+  "source": "production public rendered article HTML",
+  "retrieved": "2026-12-14",
+  "documents": [
+    {
+      "id": 830,
+      "status": "publish",
+      "date": "2023-05-25T02:16:44",
+      "modified": "2023-05-25T02:16:45",
+      "link": "https://angbandos.skarstech.com/wiki/is-there-a-way-to-disable-that-thing-that-pops-up-when-you-hit-the-enter-key/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Is there a way to disable that thing that pops up when you hit the enter key?",
+      "content": "\n<p class=\"wp-block-paragraph\">Go into the options menu, choose “Edit keymaps”, then “Create a keymap”. Press Enter at the “Key” prompt and a single space as the “Action”.</p>\n\n\n\n<p class=\"wp-block-paragraph\">And then you’ll probably want to choose to “Append keymaps to a file” so that it persists for next time you load the game.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This just replaces the default action of Enter with a “do nothing but don’t tell me about help” action. If you want to keep the menu available, say on the ‘Tab’ key, you can also remap the Tab keypress to the&nbsp;<code>\\n</code>&nbsp;action.</p>\n"
+    },
+    {
+      "id": 828,
+      "status": "publish",
+      "date": "2023-05-25T02:16:26",
+      "modified": "2023-05-25T02:16:28",
+      "link": "https://angbandos.skarstech.com/wiki/dark-monsters-are-hard-to-see/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Dark monsters are hard to see",
+      "content": "\n<p class=\"wp-block-paragraph\">Fix (reduce) the alpha on your screen, or use the “Interact with colors” screen under the options (<code>=</code>) menu. Navigate to the <code>8</code> using <code>n</code> and increase the color intensity with r(ed)/g(reen)/b(lue).</p>\n"
+    },
+    {
+      "id": 826,
+      "status": "publish",
+      "date": "2023-05-25T02:16:11",
+      "modified": "2023-05-25T02:16:14",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-report-a-bug/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "How do I report a bug?",
+      "content": "\n<p class=\"wp-block-paragraph\">Post on the&nbsp;<a href=\"http://angband.oook.cz/forum\">Angband forum</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Bug reports should include:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>your current operating system (e.g. Windows 10)</li>\n\n\n\n<li>what version the problem appeared in</li>\n\n\n\n<li>the best steps you can figure out to reproduce the bug.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">Savefiles that show the problem might be requested, because they help tracking bugs down.</p>\n"
+    },
+    {
+      "id": 817,
+      "status": "publish",
+      "date": "2023-05-25T02:10:14",
+      "modified": "2023-05-25T02:10:17",
+      "link": "https://angbandos.skarstech.com/wiki/dont-forget-your-ranged-attacks/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Don’t forget your Ranged Attacks!",
+      "content": "\n<p class=\"wp-block-paragraph\">Granted, as your character develops, you become more powerful at melee; however, this does not preclude you from using ranged attacks! It is far to easy to start playing a ranger like a warrior mage if you get a good melee weapon, but don’t forget your ranged skill! You may be “Superb” at Fighting, but ranger’s are even better at Shooting – perhaps even “Legendary” or better.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This can be a hard one to do diligently, especially if your melee weapon is powerful, but try to play diligently and use ranged attacks. Try earlier levels where survivability is much higher and try to play without melee attacks for awhile to get used to using the bow again.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Even as your character matures, try to keep in mind your race / class core strengths.</p>\n"
+    },
+    {
+      "id": 815,
+      "status": "publish",
+      "date": "2023-05-25T02:09:14",
+      "modified": "2023-05-25T02:09:16",
+      "link": "https://angbandos.skarstech.com/wiki/take-a-break/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Take a Break",
+      "content": "\n<p class=\"wp-block-paragraph\">Again, this is another basic tip repeated thorough out the guide; however, learn to stop playing. You can always save your game and resume later when you would be in your prime and optimally ready to play as opposed to trying to continue to play as drowsiness sets in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This may be difficult at first, but it can help you avoid running decent characters into the ground for avoidable mistakes…</p>\n"
+    },
+    {
+      "id": 813,
+      "status": "publish",
+      "date": "2023-05-25T02:09:00",
+      "modified": "2023-05-25T02:09:02",
+      "link": "https://angbandos.skarstech.com/wiki/item-collecting/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Item Collecting",
+      "content": "\n<p class=\"wp-block-paragraph\">Its easy to stockpile, but you’ll run out of space VERY quickly. Further, what was useful may not be useful now and what’s useful now may not be useful later. It can be easy to try to grab everything in sight and then return to town when your inventory is full; however, when you reach this point, try continuing to dive, even with a full inventory.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As your character progresses and you continue to dive you will find better classes of items. Don’t be afraid to toss the less valuable stuff to make room, so you can continue diving.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This is particularly important while diving. If you let a full inventory be a limiting factor, you won’t be able to get nearly as deep as if you are willing to discard items along the way.</p>\n"
+    },
+    {
+      "id": 811,
+      "status": "publish",
+      "date": "2023-05-25T02:08:47",
+      "modified": "2023-05-25T02:08:50",
+      "link": "https://angbandos.skarstech.com/wiki/start-from-the-beginning/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Start from the Beginning",
+      "content": "\n<p class=\"wp-block-paragraph\">Trying to mature your character through the clvl / dlvl 20s can be challenging until you can survive even lower depths. One tip here is to use Recall exclusively to return from the dungeon and use the stairs to return back down to the level you left.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Yes, this is more work, and as your clvl increases, the early levels become exceptionally easy; however, it guarantees that you will always enter a level on stairs, facilitating running away.</p>\n"
+    },
+    {
+      "id": 809,
+      "status": "publish",
+      "date": "2023-05-25T02:08:34",
+      "modified": "2023-05-25T02:08:37",
+      "link": "https://angbandos.skarstech.com/wiki/information-awareness/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Information Awareness",
+      "content": "\n<p class=\"wp-block-paragraph\">Angband offers a LOT of information on a LOT of different screens. If you haven’t already, try enabling multiple consoles – ALL of them – and then try out different options / combinations. Being able to view a lot of information simultaneously at a glance is a considerable benefit over having to be diligent enough to manually check each relevant screen each time.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Also, change the text size. Sure you may be accustomed to your terminal font and size for reading; however, you can read and make sense from context a lot easier than you can reliably identify the glyph, color, and relative position of every character on the screen. Angband may be a text-based game, but you don’t have to play with a tiny (or even normal size font). Using a slightly larger font makes identifying things a LOT easier. The SDL interface is perhaps the easiest for using multiple terminals and changing fonts.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This alone has greatly contributed to my survivability!</p>\n"
+    },
+    {
+      "id": 807,
+      "status": "publish",
+      "date": "2023-05-25T02:08:22",
+      "modified": "2023-05-25T02:08:24",
+      "link": "https://angbandos.skarstech.com/wiki/run-away/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "RUN AWAY!",
+      "content": "\n<p class=\"wp-block-paragraph\">Very first tip is a basic tenet repeated throughout the guide; however, it is far too easy to become engrossed in your achievements (eg an awesome artifact, maximizing stats, a slightly better item, gaining a second blow, getting a speed bonus, etc) and lose it all due to something very avoidable had you been paying diligent attention.</p>\n\n\n\n<p class=\"wp-block-paragraph\">While playing, always make sure to check for the basics – particularly monsters, stairs, and traps. Don’t lose a character, asserting that you can kill a “C” easily only to discover that a “wild dog” is a far cry from a “hellhound”.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Similarly, if you just got some nice artifacts / other equipment or achieved a significant accomplishment – save your game and take a break. You don’t have to continue to play to enjoy your past success, and when you return you will likely be more able to play diligently.</p>\n\n\n\n<p class=\"wp-block-paragraph\">See a few uniques or other monsters that might possibly give you some trouble – maybe? Perhaps with only slight difficulty? See a vault with some cool treasure, but a few troublesome monsters / uniques? If you’re not highly confident (perhaps even 100%) that you can easily survive the level, you can leave on the spot. Just enter the level, immediately do your detection routine (monsters, stairs / traps, etc) assess the immediate threat, and use the stairs immediately if you want to. You can go up as readily as you came down, and you can go down as readily as you came up. Further, artifacts can be regenerated (unless you disabled that option) and as you dive, even better items will be available. So, if you skip out on levels just because you want to play it very conservatively, you will still find great items and better yet, you have a higher chance of survival.</p>\n"
+    },
+    {
+      "id": 788,
+      "status": "publish",
+      "date": "2023-05-25T02:01:02",
+      "modified": "2023-05-25T02:01:05",
+      "link": "https://angbandos.skarstech.com/wiki/regarding-artifacts/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Regarding Artifacts",
+      "content": "\n<p class=\"wp-block-paragraph\">For every single wearable item, there is a small chance that it will be an artifact. This might seem slim, but considering the number of monsters you will slay, it soon adds up. If you work through a large room full of orcs, there’s about a one-in-ten chance that you’ll discover at least one artifact among the carnage. Artifacts typically have impressive statistics and an ability that can be activated.</p>\n"
+    },
+    {
+      "id": 786,
+      "status": "publish",
+      "date": "2023-05-25T02:00:44",
+      "modified": "2023-05-25T02:00:47",
+      "link": "https://angbandos.skarstech.com/wiki/the-monster-barely-matters/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "The monster barely matters",
+      "content": "\n<p class=\"wp-block-paragraph\">If a monster drops an item, it can be anything. Really. You may find rare spellbooks on illiterate Trolls, and jellies may drop artifact weapons. Some rare monsters, like powerful dragons, will carry good or even exceptional objects – but still, the dungeon level is the most important factor. What was “exceptional” on dl8 will probably be rather uninteresting on level 30.</p>\n"
+    },
+    {
+      "id": 784,
+      "status": "publish",
+      "date": "2023-05-25T02:00:27",
+      "modified": "2023-05-25T02:00:30",
+      "link": "https://angbandos.skarstech.com/wiki/on-depth-and-item-value/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "On Depth and Item Value",
+      "content": "\n<p class=\"wp-block-paragraph\">Whenever you kill a monster that may drop an item, a lot of randomness is played out. No need to go into detail just here (if you really want to know, you can look it up in the spoilers), suffice it to say that depth is the single most important factor. You may, of course, find rather valuable and/or useful stuff even on the very first level, but the chances are rather small.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In short: if you want to find better things, you need to go deeper.</p>\n"
+    },
+    {
+      "id": 782,
+      "status": "publish",
+      "date": "2023-05-25T02:00:13",
+      "modified": "2023-05-25T02:00:16",
+      "link": "https://angbandos.skarstech.com/wiki/try-a-different-strategy/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Try a Different Strategy",
+      "content": "\n<p class=\"wp-block-paragraph\">Sure, what you’re doing kinda works, but your characters keep dying off. Playing conservatively? Try playing a character as though the “iron-man” stairs setting is in effect. You’ll probably want some ranged weapons for this, but you may be surprised how fast you can level if you DIVE! Granted, the lower levels are harder, but the deeper you go, the more experience per kill you get. Still fight conservatively, but dive aggressively. Once your character has gotten a decent complement of items and spells … (what next?). Don’t be afraid to throw away characters – DIVE aggressively until you get a good feel for your character and you’ve leveled up.</p>\n"
+    },
+    {
+      "id": 780,
+      "status": "publish",
+      "date": "2023-05-25T02:00:01",
+      "modified": "2023-05-25T02:00:04",
+      "link": "https://angbandos.skarstech.com/wiki/black-market-deals/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Black Market Deals",
+      "content": "\n<p class=\"wp-block-paragraph\">Don’t be afraid to buy from the “blackmarket”. Sure the prices are more expensive than the other stores, but it tends to offer a good selection of items and it can be worth the gold versus not having it in the dungeon. You can always get more gold, but the RNG is random. It’s just another store – don’t worry about the name. The blackmarket is often a good source of potions to increase your stats, so it’s worth checking it each time you visit the town &#8211; and try to have enough gold to purchase potions for the most important stats for your character.</p>\n"
+    },
+    {
+      "id": 778,
+      "status": "publish",
+      "date": "2023-05-25T01:59:49",
+      "modified": "2023-05-25T01:59:52",
+      "link": "https://angbandos.skarstech.com/wiki/level-1-is-still-there/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Level 1 is still there",
+      "content": "\n<p class=\"wp-block-paragraph\">Don’t forget that you can always replay, and re-re-play the early levels for ANY reason whatsoever. Recalled from a depth too deep? Dive from level 1 and reset the depth. Want to fill your armor slots? Need a few more gold? Even if you’re on a streak diving through the dungeon, step back and reassess whether you want to return to an earlier level – you never know what could be lurking around the corner.</p>\n"
+    },
+    {
+      "id": 776,
+      "status": "publish",
+      "date": "2023-05-25T01:59:36",
+      "modified": "2023-05-25T01:59:38",
+      "link": "https://angbandos.skarstech.com/wiki/get-away-now/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Get away NOW!",
+      "content": "\n<p class=\"wp-block-paragraph\">Sure, you should pay more attention and not get yourself in a next turn = death situation, but this is not always avoidable and no one (presumably) is so meticulously patient. ALWAYS carry get away items – Phase Door, Teleport, Recall, Teleport Level, etc. When you can, stockpile those that work NOW. If a unique starts chasing you, you don’t want to be waiting for Recall to kick in.</p>\n\n\n\n<p class=\"wp-block-paragraph\">You should seriously consider a quick escape if dealing with a situation in which monsters are breeding explosively. Some classes, such as mages, are more easily able to handle these though the use of spells that affect multiple monsters simultaneously, but even they should consider leaving if it becomes apparent that the monsters are breeding more quickly than the player can kill them.</p>\n"
+    }
+  ]
+}
