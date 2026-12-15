@@ -287,7 +287,7 @@ The WordPress site has 146 published posts in total. The 135 Game Guide-category
 
 ## Table of Contents
 
-The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The seven top-level **Wiki sections** are listed below in their approved order. Use *Wiki section* for these seven major areas and *article* for the individual entries within them. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
+The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The eight top-level **Wiki sections** are listed below in their approved order. Use *Wiki section* for these eight major areas and *article* for the individual entries within them. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
 
 ### 1. Getting Started with Angband
 
@@ -546,6 +546,11 @@ The five configuration families containing `WeightedRandom` use the approved art
 ### 7. AngbandOS Developer
 
 Documents AngbandOS source code, architecture, implementation decisions, development environment, build and contribution workflows, and technical details. This area includes manually authored Markdown articles and GhostDoc-generated API documentation.
+
+
+### 8. History of Angband
+
+A unified historical section covering the origins and evolution of Angband and the history of AngbandOS, including its Cthangband foundation, refactoring and architectural evolution evidenced by GitHub commits, and the long-term AngbandOS vision. Cross-reference the Angband Variants Encyclopedia rather than duplicating its family tree, listing or variant articles. Article titles and internal organization will be determined as historical research and content develop.
 
 
 ## 4. Game Reference framework-mechanics candidates extracted from the legacy inventory
