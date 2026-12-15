@@ -1,0 +1,12 @@
+# AngbandOS Wiki Phase 1I: Status, recovery, and protection
+
+AngbandOS source pinned to `cff960ae8027d6ba272b126f85565f51c62abcc5`. [Machine-readable findings and isolated fixtures](angbandos-status-recovery-and-protection-verification.json). This is AngbandOS Game Reference evidence, not native Angband Catalog or Getting Started evidence.
+
+- **Character status:** The character sheet is a dedicated overlay with current/max HP and SP, identity, history, and skills. It is separate from the main-screen status widgets. The default hunger field is blank in the normal range.
+- **Food and rest:** Edible items have their own effects, and racial sustenance can replace ordinary nutrition. Hunger can interrupt rest and can cause fainting or starvation. Rest for a count, rest for HP/SP, and rest as needed have different stop conditions. The last waits on specific effects and pending recall, not every possible ailment. Poison and bleeding set the percentage-based HP recovery input to zero; the fractional base contribution is separate. Certain gating conditions skip that health recovery call entirely.
+- **Light:** Current default AngbandOS torches combine with a spare torch; a lantern takes a flask. Do not transfer that torch behavior to the pinned native game. Held fuel, character glow, and self-lit terrain are separate. The blind-expiration exception checks for exactly zero after fuel use.
+- **Timers:** World updates, not individual keypresses, run timer countdowns. Extending an active simple timer need not repeat the start message. Bleeding has severity bands, and its mortal-wound band does not naturally count down.
+- **Resistance:** Each element was traced separately. In isolated fixtures, temporary-only acid, fire, and lightning each entered both reduction branches; cold did not. The cold path can still dispatch pack damage with one protection. Resistance, immunity and separately gated aftereffects should not be presented as one portable formula.
+- **Saving throws:** The paralyzing melee effect can be resisted after impact; the blinding melee effect checked here uses its own resistance instead. Nexus saves apply only in specific branches. The anti-magic calculation reads the prior save property; its update behavior needs a separate verification before making a numeric promise.
+
+Twenty branch assertions passed in isolated JavaScript translations of the four original element functions with mocked game services. This is not an AngbandOS runtime playtest. No code, table of contents, or website was edited.

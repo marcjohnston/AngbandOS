@@ -1,0 +1,574 @@
+{
+  "phase": "1I",
+  "subject": "AngbandOS Game Reference",
+  "source_ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+  "checks": [
+    {
+      "article_id": "gr/character-status-and-information",
+      "check_id": "I-347",
+      "claim": "Character Status and Information core paths and limits",
+      "result": "The dedicated character sheet shows current/max HP and SP, identity/history and skills including Saving Throw; its rendered equipment scores undergo known-attribute checks. The main screen has separate live HP, mana and hunger widgets; hunger is blank in the normal band. The sheet uses an overlay buffer, not a second permanent status pane.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/ViewCharacterScript.cs",
+          "lines": [
+            19,
+            53
+          ],
+          "symbol": "overlay and screen restoration"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+          "lines": [
+            78,
+            100
+          ],
+          "symbol": "known attribute check"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+          "lines": [
+            347,
+            442
+          ],
+          "symbol": "HP/SP and skills"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Singletons/RangedWidget.cs",
+          "lines": [
+            125,
+            150
+          ],
+          "symbol": "threshold widget rendering"
+        }
+      ],
+      "remaining": "Test overlay open/rename/close and the actual live Web display using an authenticated session."
+    },
+    {
+      "article_id": "gr/hunger-and-food",
+      "check_id": "I-348",
+      "claim": "Hunger and Food core paths and limits",
+      "result": "Eating invokes the selected item's eat effect, then ordinary nutrition or a race-specific sustenance script; stack use is a separate condition. State crossings can interrupt rest; the main hunger field uses Gorged, Full, blank, Hungry and two color bands for Weak. Fainting, starvation damage and lower recovery are world effects and are not synonyms for the label.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/EatScript.cs",
+          "lines": [
+            17,
+            73
+          ],
+          "symbol": "consumption and fallback nutrition"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5894,
+            5958
+          ],
+          "symbol": "digestion, fainting and starvation"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            12899,
+            13012
+          ],
+          "symbol": "food category changes and interruption"
+        }
+      ],
+      "remaining": "Verify special diets and representative food/status boundaries in live play."
+    },
+    {
+      "article_id": "gr/light-and-darkness",
+      "check_id": "I-349",
+      "claim": "Light and Darkness core paths and limits",
+      "result": "Current AngbandOS default torch binding combines another torch; the lantern binding uses a flask. Both source paths add fuel, cap the result, expend the selected fuel and recheck light. Carried radius and glow are computed separately from terrain daylight. Slot fuel can expire or warn and interrupt; the blind exception restores one unit only when the decrement lands exactly at zero.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Scripts/RefillLightSourceFromFlaskScript.cs",
+          "lines": [
+            15,
+            50
+          ],
+          "symbol": "flask refill"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Scripts/RefillLightSourceFromTorchScript.cs",
+          "lines": [
+            15,
+            54
+          ],
+          "symbol": "torch refill"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/EquipmentInventoryContainers/LightsourceEquipmentInventoryContainer.cs",
+          "lines": [
+            32,
+            68
+          ],
+          "symbol": "burn and blindness edge"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/FlaggedActions/UpdateTorchRadiusFlaggedAction.cs",
+          "lines": [
+            30,
+            59
+          ],
+          "symbol": "carried light and glow"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5771,
+            5805
+          ],
+          "symbol": "surface ambient light"
+        }
+      ],
+      "remaining": "Confirm refueling and expiry in current AngbandOS live play; alternate burn rates and multiple active light slots not exercised."
+    },
+    {
+      "article_id": "gr/resistance",
+      "check_id": "I-350",
+      "claim": "Resistance core paths and limits",
+      "result": "Confirmed individual acid, cold, lightning and fire dispatches. Source-derived isolated fixtures show temporary-only acid/fire/lightning reaches both reduction branches because the computed resistance flag already includes the timer; cold has a separate flag. In tested cold cases pack-damage dispatch persists with one protection but not both. Poison melee can deal initial damage even if the follow-up timer is prevented.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3358,
+            3392
+          ],
+          "symbol": "resistance and immunity flag assignments"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            6159,
+            6191
+          ],
+          "symbol": "acid"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            6367,
+            6395
+          ],
+          "symbol": "cold"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            6912,
+            6940
+          ],
+          "symbol": "lightning"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            7098,
+            7126
+          ],
+          "symbol": "fire"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/AttackEffects/PoisonAttackEffect.cs",
+          "lines": [
+            14,
+            32
+          ],
+          "symbol": "impact and poison follow-up"
+        }
+      ],
+      "remaining": "Review each higher element or alternate delivery separately; live check the double path and pack effects. No universal reduction formula."
+    },
+    {
+      "article_id": "gr/resting-and-recovery",
+      "check_id": "I-351",
+      "claim": "Resting and Recovery core paths and limits",
+      "result": "The rest prompt distinguishes a count, HP/SP recovery, and selected ailments plus pending recall. Damage, food-state changes and other disturbances may stop rest. Poison/bleeding set the HP recovery percentage to zero after mana handling; the health helper still has a base fractional component. Terrain/race gates can skip health recovery outright. A mortal wound is not automatically cured by waiting.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Scripts/GameCommandScripts/RestInPlaceScript.cs",
+          "lines": [
+            23,
+            68
+          ],
+          "symbol": "rest entry and prompt choices"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5608,
+            5627
+          ],
+          "symbol": "mode completion"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5951,
+            6003
+          ],
+          "symbol": "mana then health recovery"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            12795,
+            12817
+          ],
+          "symbol": "fractional health base"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            4433,
+            4454
+          ],
+          "symbol": "rest interruption"
+        }
+      ],
+      "remaining": "Exercise interrupted rests, injury recovery and mortal wounds in current live AngbandOS; distinguish this from native novice tests."
+    },
+    {
+      "article_id": "gr/saving-throws",
+      "check_id": "I-352",
+      "claim": "Saving Throws core paths and limits",
+      "result": "A save applies only where that effect checks for one: paralyzing melee deals impact first, then checks free action or a save; blinding melee uses blindness resistance without a save at this entry point. Two nexus outcomes check the save, but the shown teleport-to or teleport-away switch cases do not. Do not equate the character-sheet rating with a universal avoidance percentage.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3406,
+            3409
+          ],
+          "symbol": "save assembly and prior property read"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            6331,
+            6363
+          ],
+          "symbol": "nexus case-specific checks"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/AttackEffects/ParalyzeAttackEffect.cs",
+          "lines": [
+            14,
+            36
+          ],
+          "symbol": "free action or save after impact"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/AttackEffects/BlindAttackEffect.cs",
+          "lines": [
+            14,
+            26
+          ],
+          "symbol": "resistance without save"
+        }
+      ],
+      "remaining": "Individually review other save users. The anti-magic conditional reads the prior property value in the assignment; test recalculation order before stating a stable anti-magic floor."
+    },
+    {
+      "article_id": "gr/timed-effects",
+      "check_id": "I-353",
+      "claim": "Timed Effects core paths and limits",
+      "result": "Default ticking occurs with periodic world processing, not on every key. Adding duration at the same base rate does not trigger another start notice; actual expiry can interrupt. Bleeding has severity bands and its own recovery, including the non-decaying mortal-wound band, and poison uses Constitution-based recovery. Quiet SetValue and a regular reset take different paths.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Singletons/Timer.cs",
+          "lines": [
+            89,
+            199
+          ],
+          "symbol": "rates, mutation, reset and periodic decrement"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Timers/HasteTimer.cs",
+          "lines": [
+            11,
+            24
+          ],
+          "symbol": "start and end messages and bonus recalculation"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Timers/PoisoningTimer.cs",
+          "lines": [
+            11,
+            28
+          ],
+          "symbol": "Constitution-based recovery"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Timers/BleedingTimer.cs",
+          "lines": [
+            11,
+            110
+          ],
+          "symbol": "severity, immunity, and recovery"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "cff960ae8027d6ba272b126f85565f51c62abcc5",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            6009,
+            6013
+          ],
+          "symbol": "timer dispatch"
+        }
+      ],
+      "remaining": "Exercise representative reapplication and expiry in current live play; trace outlying timer subclasses independently."
+    }
+  ],
+  "default_configuration_basenames": [
+    "RestGameCommand.cs",
+    "ViewCharacterGameCommand.cs",
+    "RationFoodItemFactory.cs",
+    "BrassLanternLightSourceItemFactory.cs",
+    "WoodenTorchLightSourceItemFactory.cs",
+    "HealthPointsMaxRangedWidget.cs",
+    "ManaMaxRangedWidget.cs",
+    "HungerRangedWidget.cs"
+  ],
+  "fixtures": {
+    "translation": "Original C# method branches translated to JavaScript with truncated integer division and game side effects stubbed. One fixed incoming damage fixture, vulnerability off, acid armor effect off, forced successful stat-loss roll if dispatched; no actual pack destruction, HP, or live world execution observed.",
+    "passed_case_assertions": 20,
+    "element_results": [
+      {
+        "symbol": "AcidDam",
+        "case_order": [
+          "neither",
+          "permanent-only",
+          "temporary-only",
+          "both",
+          "immune"
+        ],
+        "column_order": [
+          "hp_damage_dispatched",
+          "pack_damage_dispatch_calls",
+          "stat_loss_dispatch_calls"
+        ],
+        "results": [
+          [
+            81,
+            1,
+            1
+          ],
+          [
+            27,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "symbol": "ColdDam",
+        "case_order": [
+          "neither",
+          "permanent-only",
+          "temporary-only",
+          "both",
+          "immune"
+        ],
+        "column_order": [
+          "hp_damage_dispatched",
+          "pack_damage_dispatch_calls",
+          "stat_loss_dispatch_calls"
+        ],
+        "results": [
+          [
+            81,
+            1,
+            1
+          ],
+          [
+            27,
+            1,
+            0
+          ],
+          [
+            27,
+            1,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "symbol": "ElecDam",
+        "case_order": [
+          "neither",
+          "permanent-only",
+          "temporary-only",
+          "both",
+          "immune"
+        ],
+        "column_order": [
+          "hp_damage_dispatched",
+          "pack_damage_dispatch_calls",
+          "stat_loss_dispatch_calls"
+        ],
+        "results": [
+          [
+            81,
+            1,
+            1
+          ],
+          [
+            27,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "symbol": "FireDam",
+        "case_order": [
+          "neither",
+          "permanent-only",
+          "temporary-only",
+          "both",
+          "immune"
+        ],
+        "column_order": [
+          "hp_damage_dispatched",
+          "pack_damage_dispatch_calls",
+          "stat_loss_dispatch_calls"
+        ],
+        "results": [
+          [
+            81,
+            1,
+            1
+          ],
+          [
+            27,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+}
