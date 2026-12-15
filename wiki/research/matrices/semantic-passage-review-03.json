@@ -1,0 +1,823 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 3,
+    "batch_passages": 39,
+    "cumulative_documents": 10,
+    "cumulative_passages": 92
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0511",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 511
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full narrative and both passages checked against archive; no substantive omissions.",
+      "passages": [
+        {
+          "passage_id": "AOS-0511:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 699
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate town creature roles and behaviors. Treat the source’s labels, hostility and claims about unrepresented residents as upstream; use registered creatures and actual behavior before discussing individual entries.",
+          "verification_issue_key": "TOWN-CREATURES"
+        },
+        {
+          "passage_id": "AOS-0511:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 703,
+            "length_utf16": 340
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Practical town avoidance and candidate exceptions for experience or treasure. Confirm rewards per implemented town creature rather than reuse the blanket claim.",
+          "verification_issue_key": "TOWN-CREATURES"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0509",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 509
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full two-column legend checked as one contextual table; every extracted row is recorded individually, and intervening markup contains no substantive omitted text.",
+      "passages": [
+        {
+          "passage_id": "AOS-0509:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 142
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Coins and mushroom patches are presented as creature glyph categories; do not confuse them with item symbols.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 147,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase ant versus uppercase Ainu category; verify both configured groups and the labels.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 233,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase bat versus uppercase bird; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 319,
+            "length_utf16": 95
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase centipede versus uppercase canine; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 419,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase dragon versus uppercase ancient dragon; do not infer age or power solely from casing.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 512,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase floating eye versus uppercase elemental; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 606,
+            "length_utf16": 90
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase feline versus uppercase dragonfly; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 701,
+            "length_utf16": 78
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase golem versus uppercase ghost; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 784,
+            "length_utf16": 82
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase humanoid versus uppercase hybrid; broad groups rather than entity names.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 871,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase icky-thing versus uppercase insect; broad groups rather than entity names.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 960,
+            "length_utf16": 78
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase jelly versus uppercase snake; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1043,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase kobold versus uppercase beetle; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1135,
+            "length_utf16": 80
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase tree or ent versus uppercase lich; verify current labels and variants.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1220,
+            "length_utf16": 90
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase mold versus uppercase hydra; verify whether head counts are part of the group or per-entity.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1315,
+            "length_utf16": 80
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase naga versus an upstream unused uppercase slot; do not infer the slot is unused in AngbandOS.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1400,
+            "length_utf16": 75
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase orc versus uppercase ogre; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1480,
+            "length_utf16": 96
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase human versus uppercase giant; do not treat generic labels as individual entries.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1581,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase quadruped versus uppercase pulsing flesh mound; verify configured symbols and names.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1694,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase rodent versus uppercase reptile/amphibian; categories are broad historical labels.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 1790,
+            "length_utf16": 96
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase skeleton versus uppercase spider/scorpion/tick; more than one historical group may share a glyph.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 1891,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase townsperson versus uppercase troll; verify the actual current mapping, and treat town behavior as a separate source.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 1980,
+            "length_utf16": 90
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase minor demon versus uppercase major demon; do not assume the category labels encode difficulty.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2075,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase vortex versus uppercase vampire; verify distinct glyph treatment.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2161,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase worm or worm mass versus uppercase wight/wraith; glyph may cover more than one entity family.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2263,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Unused lowercase slot versus uppercase rock-creature group; verify the claimed unused slot rather than importing it.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2354,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase yeek versus uppercase yeti; check registered group names and glyphs.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0509:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 2435,
+            "length_utf16": 92
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lowercase zombie/mummy versus uppercase hound grouping; verify the extent of each current grouping.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0507",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-001.json",
+      "locator": {
+        "wordpress_id": 507
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full two-column legend checked as one contextual table; every extracted row is recorded individually, and intervening markup contains no substantive omitted text.",
+      "passages": [
+        {
+          "passage_id": "AOS-0507:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 143
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Potion/flask versus polearm; the same glyph can cover multiple item families.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 148,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Scroll or book versus edged weapon; do not infer identity from glyph alone.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 254,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Food/mushroom versus hafted weapon; distinguish symbol groups from actual families.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 362,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wand or rod versus launcher; verify shared glyph and client rendering.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 470,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Staff versus ammunition; route to the catalog index as glyph context, not entity evidence.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 572,
+            "length_utf16": 85
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ring versus soft armor; check punctuation and the specific current grouping.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 662,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Amulet versus hard armor; check punctuation and the specific current grouping.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 755,
+            "length_utf16": 92
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Gold/gems versus miscellaneous armor; distinguish treasure objects and item groups.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 852,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tools, lights and chests grouped under one glyph, versus shields; verify the exact grouping.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        },
+        {
+          "passage_id": "AOS-0507:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 959,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Multiple-item pile indicator; treat it as display behavior rather than a catalog entity.",
+          "verification_issue_key": "GLYPH-LEGEND-ITEMS"
+        }
+      ]
+    }
+  ]
+}
