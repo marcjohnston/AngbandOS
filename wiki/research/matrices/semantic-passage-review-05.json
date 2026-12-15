@@ -1,0 +1,1135 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 20,
+    "batch_passages": 46,
+    "cumulative_documents": 40,
+    "cumulative_passages": 177
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0888",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 888
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full original checked, including the standalone illustration with empty alt text; its original media remains an archive reference, not a gameplay passage.",
+      "passages": [
+        {
+          "passage_id": "AOS-0888:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 138
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Historical artwork provenance; keep as administrative attribution and retain the archived media locator, not a gameplay mapping."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0840",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 840
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0840:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 52
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduction to historical submission options."
+        },
+        {
+          "passage_id": "AOS-0840:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 56,
+            "length_utf16": 94
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Upstream pull-request workflow; build current Developer guidance from the actual AngbandOS repository."
+        },
+        {
+          "passage_id": "AOS-0840:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 155,
+            "length_utf16": 35
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical forum route; do not copy into current contact guidance."
+        },
+        {
+          "passage_id": "AOS-0840:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 201,
+            "length_utf16": 123
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Licensing statement is upstream and not evidence of current AngbandOS licensing; verify from authoritative files if revisited."
+        },
+        {
+          "passage_id": "AOS-0840:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 328,
+            "length_utf16": 133
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Candidate contribution-guideline location; verify it exists at the maintained repository ref."
+        },
+        {
+          "passage_id": "AOS-0840:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 465,
+            "length_utf16": 444
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical expectations for patch review; do not promise current project policy."
+        },
+        {
+          "passage_id": "AOS-0840:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 913,
+            "length_utf16": 226
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical non-code contribution routes; confirm current channels separately."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0838",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 838
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0838:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 78
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical cross-reference to building instructions, with no build procedure in the passage."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0836",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 836
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0836:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 173
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical instructions to obtain upstream code; use the current repository for AngbandOS."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0834",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 834
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0834:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 255
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical feature-request intake; verify current intake rather than using upstream forums."
+        },
+        {
+          "passage_id": "AOS-0834:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 259,
+            "length_utf16": 500
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "Upstream governance and variant commentary does not describe AngbandOS player-facing mechanics."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0832",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 832
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0832:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 221
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "A historical upstream roadmap pointer; no current AngbandOS roadmap is established."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0830",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 830
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0830:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 171
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Remapping a key to suppress a default action is a candidate topic; do not reuse the upstream menu sequence.",
+          "verification_issue_key": "CLIENT-KEYMAP"
+        },
+        {
+          "passage_id": "AOS-0830:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 175,
+            "length_utf16": 156
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Persisting a keymap is relevant only if the client and current configuration support it.",
+          "verification_issue_key": "CLIENT-KEYMAP"
+        },
+        {
+          "passage_id": "AOS-0830:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 335,
+            "length_utf16": 276
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish disabling the default action, reassigning access, and opening help. Verify current clients and key behavior.",
+          "verification_issue_key": "CLIENT-KEYMAP"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0828",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 828
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0828:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 263
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Improving dark glyph readability is useful; gamma/alpha behavior, palette indices and menu keystrokes are client-specific.",
+          "verification_issue_key": "CLIENT-COLORS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0826",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 826
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0826:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 105
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical bug-report channel. Use the current project’s verified channel if later documented."
+        },
+        {
+          "passage_id": "AOS-0826:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 109,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Lead-in to the reporting checklist."
+        },
+        {
+          "passage_id": "AOS-0826:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 174,
+            "length_utf16": 82
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Reporting environment or OS is useful for later support/developer guidance."
+        },
+        {
+          "passage_id": "AOS-0826:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 261,
+            "length_utf16": 44
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Report affected version or build; this is support data, not a game mechanic."
+        },
+        {
+          "passage_id": "AOS-0826:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 310,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Generic reproduction details belong with support guidance, not player mechanics."
+        },
+        {
+          "passage_id": "AOS-0826:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 384,
+            "length_utf16": 123
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical support advice about attaching a save; use current support practice and avoid including private data."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0817",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 817
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0817:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 409
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Retain general advice to use ranged strengths despite strong melee equipment. Verify character class strengths and displayed ratings.",
+          "verification_issue_key": "SKILL-RATINGS"
+        },
+        {
+          "passage_id": "AOS-0817:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 413,
+            "length_utf16": 309
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Practice switching to ranged play on safer levels; this is advice, not a verified difficulty guarantee."
+        },
+        {
+          "passage_id": "AOS-0817:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 726,
+            "length_utf16": 119
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Choose tactics appropriate to the current character’s capabilities; confirm specific traits separately."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0815",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 815
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0815:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 299
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Use saving and later resumption as an alternative to continuing while distracted; verify exact client steps."
+        },
+        {
+          "passage_id": "AOS-0815:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 303,
+            "length_utf16": 157
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "General advice about avoiding preventable errors; group with other break-taking tips rather than repeat."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0813",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 813
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0813:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 380
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Manage limited carrying space without assuming inventory capacity or advancing while unsafe."
+        },
+        {
+          "passage_id": "AOS-0813:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 384,
+            "length_utf16": 216
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Reassess what to retain as rewards change; verify frequency and kinds of depth-related items."
+        },
+        {
+          "passage_id": "AOS-0813:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 604,
+            "length_utf16": 222
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Organize space while exploring; group with the same source’s preceding inventory advice."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0811",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 811
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0811:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 281
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Recall and stairs are presented as retreat options. Verify placement and travel options, and treat the suggested levels as historical advice.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        },
+        {
+          "passage_id": "AOS-0811:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 285,
+            "length_utf16": 225
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Do not promise entering on a stair every time until current options and travel paths are verified.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0809",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 809
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0809:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 396
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Practical use of visible information panels; do not imply every client supports legacy multiple terminals.",
+          "verification_issue_key": "CLIENT-SUBWINDOWS"
+        },
+        {
+          "passage_id": "AOS-0809:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 400,
+            "length_utf16": 559
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Font legibility is useful; verify available settings and avoid attributing upstream terminal facilities to current clients.",
+          "verification_issue_key": "CLIENT-SUBWINDOWS"
+        },
+        {
+          "passage_id": "AOS-0809:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 963,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Personal testimonial elaborating the preceding guidance, not a separate claim."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0807",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 807
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0807:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 368
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Practical warning against distraction after gaining equipment or progression rewards."
+        },
+        {
+          "passage_id": "AOS-0807:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 372,
+            "length_utf16": 266
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Assess monsters, exits and traps instead of assuming identical glyphs imply identical danger."
+        },
+        {
+          "passage_id": "AOS-0807:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 642,
+            "length_utf16": 306
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Disengage from a session and save safely; folds into the same advice as Take a Break."
+        },
+        {
+          "passage_id": "AOS-0807:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 952,
+            "length_utf16": 907
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Assess and retreat if needed; verify stair behavior, depth-linked rewards and artifact regeneration separately.",
+          "verification_issue_key": "ARTIFACT-REGENERATION"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0788",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 788
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0788:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 436
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate artifact generation and capabilities from specific loot odds. Do not adopt the example chance or treat all wearables or artifacts alike.",
+          "verification_issue_key": "ARTIFACT-DROP-RULES"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0786",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 786
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0786:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 405
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Potential influence of monster category and depth; don't treat arbitrary loot or depth primacy as universally true.",
+          "verification_issue_key": "DROP-DEPTH-AND-MONSTER"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0784",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 784
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0784:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 409
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chance and depth in item drops; compare with other source claims and leave quantitative detail for verified catalog work.",
+          "verification_issue_key": "DROP-DEPTH-AND-MONSTER"
+        },
+        {
+          "passage_id": "AOS-0784:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 413,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Practical depth/reward advice, qualified by survival risk and implementation."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0782",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 782
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0782:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 683
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "A risk/reward tactic, not universal advice; verify any restrictions, experience claims and whether the setting exists.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0780",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-003.json",
+      "locator": {
+        "wordpress_id": 780
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0780:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 590
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Buying useful supplies at premium prices is practical advice. Verify actual configured store, prices, stock and stat-potion behavior.",
+          "verification_issue_key": "STORE-SPECIAL-INVENTORY"
+        }
+      ]
+    }
+  ]
+}
