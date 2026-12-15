@@ -1,0 +1,1040 @@
+{
+  "schema_version": 1,
+  "native_release": "4.2.6",
+  "native_commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "chest_evidence": "Native compiled object report for six names and kind levels/weights, and native source for lock, disarm, trap and contents paths. No chest-opening playtest.",
+  "money_and_store_evidence": "Source-only trace through data registration, generation, pickup and store transactions. No observed runtime money piles, stock or transactions.",
+  "chests": [
+    {
+      "name": "Small wooden chest",
+      "size": "Small",
+      "material": "wooden",
+      "kind_level": 5,
+      "weight_lb": 25,
+      "reported_value": 20,
+      "dungeon_allocation": "15:5 to 100",
+      "contents_if_intact": {
+        "successful_item_generations": 1,
+        "quality": "good request",
+        "generation_level_offset_from_origin_depth": 5,
+        "exclude_chests": true
+      }
+    },
+    {
+      "name": "Large wooden chest",
+      "size": "Large",
+      "material": "wooden",
+      "kind_level": 15,
+      "weight_lb": 50,
+      "reported_value": 60,
+      "dungeon_allocation": "10:15 to 100",
+      "contents_if_intact": {
+        "successful_item_generations": 1,
+        "quality": "good plus great request",
+        "generation_level_offset_from_origin_depth": 5,
+        "exclude_chests": true
+      }
+    },
+    {
+      "name": "Small iron chest",
+      "size": "Small",
+      "material": "iron",
+      "kind_level": 25,
+      "weight_lb": 30,
+      "reported_value": 100,
+      "dungeon_allocation": "15:25 to 100",
+      "contents_if_intact": {
+        "successful_item_generations": 2,
+        "quality": "good request",
+        "generation_level_offset_from_origin_depth": 5,
+        "exclude_chests": true
+      }
+    },
+    {
+      "name": "Large iron chest",
+      "size": "Large",
+      "material": "iron",
+      "kind_level": 35,
+      "weight_lb": 100,
+      "reported_value": 150,
+      "dungeon_allocation": "10:35 to 100",
+      "contents_if_intact": {
+        "successful_item_generations": 2,
+        "quality": "good plus great request",
+        "generation_level_offset_from_origin_depth": 5,
+        "exclude_chests": true
+      }
+    },
+    {
+      "name": "Small steel chest",
+      "size": "Small",
+      "material": "steel",
+      "kind_level": 45,
+      "weight_lb": 50,
+      "reported_value": 200,
+      "dungeon_allocation": "15:45 to 100",
+      "contents_if_intact": {
+        "successful_item_generations": 3,
+        "quality": "good request",
+        "generation_level_offset_from_origin_depth": 5,
+        "exclude_chests": true
+      }
+    },
+    {
+      "name": "Large steel chest",
+      "size": "Large",
+      "material": "steel",
+      "kind_level": 55,
+      "weight_lb": 100,
+      "reported_value": 250,
+      "dungeon_allocation": "10:55 to 100",
+      "contents_if_intact": {
+        "successful_item_generations": 3,
+        "quality": "good plus great request",
+        "generation_level_offset_from_origin_depth": 5,
+        "exclude_chests": true
+      }
+    }
+  ],
+  "chest_trap_definitions": [
+    {
+      "name": "locked",
+      "code": "NO_TRAP",
+      "level": 1,
+      "effects": [],
+      "is_magic": false,
+      "destroys_contents": false
+    },
+    {
+      "name": "gas trap",
+      "code": "POISON",
+      "level": 1,
+      "effects": [
+        "TIMED_INC:POISONED"
+      ],
+      "is_magic": false,
+      "destroys_contents": false
+    },
+    {
+      "name": "poison needle",
+      "code": "LOSE_STR",
+      "level": 2,
+      "effects": [
+        "DAMAGE",
+        "DRAIN_STAT:STR"
+      ],
+      "is_magic": false,
+      "destroys_contents": false
+    },
+    {
+      "name": "poison needle",
+      "code": "LOSE_CON",
+      "level": 3,
+      "effects": [
+        "DAMAGE",
+        "DRAIN_STAT:CON"
+      ],
+      "is_magic": false,
+      "destroys_contents": false
+    },
+    {
+      "name": "summoning runes",
+      "code": "SUMMON",
+      "level": 15,
+      "effects": [
+        "SUMMON:ANY"
+      ],
+      "is_magic": true,
+      "destroys_contents": false
+    },
+    {
+      "name": "gas trap",
+      "code": "PARALYZE",
+      "level": 19,
+      "effects": [
+        "TIMED_INC:PARALYZED"
+      ],
+      "is_magic": false,
+      "destroys_contents": false
+    },
+    {
+      "name": "explosion device",
+      "code": "EXPLODE",
+      "level": 25,
+      "effects": [
+        "DAMAGE"
+      ],
+      "is_magic": false,
+      "destroys_contents": true
+    }
+  ],
+  "money_types": [
+    {
+      "name": "copper",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:u"
+    },
+    {
+      "name": "silver",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:s"
+    },
+    {
+      "name": "garnets",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:r"
+    },
+    {
+      "name": "gold",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:y"
+    },
+    {
+      "name": "opals",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:W"
+    },
+    {
+      "name": "sapphires",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:b"
+    },
+    {
+      "name": "rubies",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:r"
+    },
+    {
+      "name": "diamonds",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:w"
+    },
+    {
+      "name": "emeralds",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:g"
+    },
+    {
+      "name": "mithril",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:B"
+    },
+    {
+      "name": "adamantite",
+      "method": "native-source-definition-and-naming-path",
+      "graphics": "$:G"
+    }
+  ],
+  "stores": [
+    {
+      "id": "STORE_GENERAL",
+      "native_display_label": "General Store",
+      "normal_slots": [
+        0,
+        4
+      ],
+      "turnover": 2,
+      "owner_purses": [
+        5000,
+        10000,
+        20000,
+        30000
+      ],
+      "stocks": [
+        {
+          "rule": "always",
+          "type": "cloak",
+          "name": "Cloak"
+        },
+        {
+          "rule": "always",
+          "type": "food",
+          "name": "Ration of Food"
+        },
+        {
+          "rule": "always",
+          "type": "light",
+          "name": "Wooden Torch"
+        },
+        {
+          "rule": "always",
+          "type": "flask",
+          "name": "Flask of Oil"
+        },
+        {
+          "rule": "always",
+          "type": "digger",
+          "name": "Shovel"
+        },
+        {
+          "rule": "always",
+          "type": "digger",
+          "name": "Pick"
+        },
+        {
+          "rule": "always",
+          "type": "shot",
+          "name": "Iron Shot"
+        },
+        {
+          "rule": "always",
+          "type": "arrow",
+          "name": "Arrow"
+        },
+        {
+          "rule": "always",
+          "type": "bolt",
+          "name": "Bolt"
+        },
+        {
+          "rule": "normal",
+          "type": "food",
+          "name": "Pint of Fine Wine"
+        },
+        {
+          "rule": "normal",
+          "type": "food",
+          "name": "Slime Mold"
+        },
+        {
+          "rule": "normal",
+          "type": "food",
+          "name": "Flask of Whisky"
+        },
+        {
+          "rule": "normal",
+          "type": "food",
+          "name": "Hard Biscuit"
+        },
+        {
+          "rule": "normal",
+          "type": "mushroom",
+          "name": "Stoneskin"
+        },
+        {
+          "rule": "normal",
+          "type": "mushroom",
+          "name": "Purging"
+        }
+      ],
+      "purchases": [
+        [
+          "buy",
+          "light"
+        ],
+        [
+          "buy",
+          "food"
+        ],
+        [
+          "buy",
+          "mushroom"
+        ],
+        [
+          "buy",
+          "flask"
+        ],
+        [
+          "buy",
+          "digger"
+        ],
+        [
+          "buy",
+          "cloak"
+        ],
+        [
+          "buy",
+          "shot"
+        ],
+        [
+          "buy",
+          "bolt"
+        ],
+        [
+          "buy",
+          "arrow"
+        ]
+      ],
+      "policy": "normal maintenance, store-specific stock and buy rules"
+    },
+    {
+      "id": "STORE_ARMOR",
+      "native_display_label": "Armoury",
+      "normal_slots": [
+        6,
+        18
+      ],
+      "turnover": 9,
+      "owner_purses": [
+        5000,
+        10000,
+        25000,
+        30000
+      ],
+      "stocks": [
+        {
+          "rule": "normal",
+          "type": "boots",
+          "name": "Pair of Leather Sandals"
+        },
+        {
+          "rule": "normal",
+          "type": "boots",
+          "name": "Pair of Leather Boots"
+        },
+        {
+          "rule": "normal",
+          "type": "boots",
+          "name": "Pair of Iron Shod Boots"
+        },
+        {
+          "rule": "normal",
+          "type": "helm",
+          "name": "Hard Leather Cap"
+        },
+        {
+          "rule": "normal",
+          "type": "helm",
+          "name": "Metal Cap"
+        },
+        {
+          "rule": "normal",
+          "type": "helm",
+          "name": "Iron Helm"
+        },
+        {
+          "rule": "normal",
+          "type": "soft armour",
+          "name": "Robe"
+        },
+        {
+          "rule": "normal",
+          "type": "soft armour",
+          "name": "Soft Leather Armour"
+        },
+        {
+          "rule": "normal",
+          "type": "soft armour",
+          "name": "Studded Leather Armour"
+        },
+        {
+          "rule": "normal",
+          "type": "soft armour",
+          "name": "Hard Leather Armour"
+        },
+        {
+          "rule": "normal",
+          "type": "soft armour",
+          "name": "Leather Scale Mail"
+        },
+        {
+          "rule": "normal",
+          "type": "hard armour",
+          "name": "Metal Scale Mail"
+        },
+        {
+          "rule": "normal",
+          "type": "hard armour",
+          "name": "Chain Mail"
+        },
+        {
+          "rule": "normal",
+          "type": "gloves",
+          "name": "Set of Leather Gloves"
+        },
+        {
+          "rule": "normal",
+          "type": "gloves",
+          "name": "Set of Gauntlets"
+        },
+        {
+          "rule": "normal",
+          "type": "shield",
+          "name": "Wicker Shield"
+        },
+        {
+          "rule": "normal",
+          "type": "shield",
+          "name": "Small Metal Shield"
+        },
+        {
+          "rule": "normal",
+          "type": "shield",
+          "name": "Leather Shield"
+        }
+      ],
+      "purchases": [
+        [
+          "buy",
+          "boots"
+        ],
+        [
+          "buy",
+          "gloves"
+        ],
+        [
+          "buy",
+          "crown"
+        ],
+        [
+          "buy",
+          "helm"
+        ],
+        [
+          "buy",
+          "shield"
+        ],
+        [
+          "buy",
+          "cloak"
+        ],
+        [
+          "buy",
+          "soft armor"
+        ],
+        [
+          "buy",
+          "hard armor"
+        ],
+        [
+          "buy",
+          "dragon armor"
+        ]
+      ],
+      "policy": "normal maintenance, store-specific stock and buy rules"
+    },
+    {
+      "id": "STORE_WEAPON",
+      "native_display_label": "Weapon Smiths",
+      "normal_slots": [
+        3,
+        14
+      ],
+      "turnover": 9,
+      "owner_purses": [
+        5000,
+        10000,
+        25000,
+        30000
+      ],
+      "stocks": [
+        {
+          "rule": "normal",
+          "type": "shot",
+          "name": "Iron Shot"
+        },
+        {
+          "rule": "normal",
+          "type": "arrow",
+          "name": "Arrow"
+        },
+        {
+          "rule": "normal",
+          "type": "bolt",
+          "name": "Bolt"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Dagger"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Main Gauche"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Rapier"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Short Sword"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Cutlass"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Tulwar"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Broad Sword"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Long Sword"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Scimitar"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Katana"
+        },
+        {
+          "rule": "normal",
+          "type": "sword",
+          "name": "Bastard Sword"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Spear"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Awl-Pike"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Trident"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Pike"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Beaked Axe"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Broad Axe"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Battle Axe"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Lance"
+        },
+        {
+          "rule": "normal",
+          "type": "polearm",
+          "name": "Lucerne Hammer"
+        },
+        {
+          "rule": "normal",
+          "type": "hafted",
+          "name": "Whip"
+        },
+        {
+          "rule": "normal",
+          "type": "bow",
+          "name": "Sling"
+        },
+        {
+          "rule": "normal",
+          "type": "bow",
+          "name": "Short Bow"
+        },
+        {
+          "rule": "normal",
+          "type": "bow",
+          "name": "Long Bow"
+        },
+        {
+          "rule": "normal",
+          "type": "bow",
+          "name": "Light Crossbow"
+        }
+      ],
+      "purchases": [
+        [
+          "buy",
+          "shot"
+        ],
+        [
+          "buy",
+          "bolt"
+        ],
+        [
+          "buy",
+          "arrow"
+        ],
+        [
+          "buy",
+          "bow"
+        ],
+        [
+          "buy",
+          "digger"
+        ],
+        [
+          "buy",
+          "sword"
+        ],
+        [
+          "buy",
+          "polearm"
+        ],
+        [
+          "buy",
+          "hafted"
+        ]
+      ],
+      "policy": "normal maintenance, store-specific stock and buy rules"
+    },
+    {
+      "id": "STORE_BOOK",
+      "native_display_label": "Bookseller",
+      "normal_slots": [
+        0,
+        2
+      ],
+      "turnover": 0,
+      "owner_purses": [
+        15000,
+        20000,
+        25000,
+        30000
+      ],
+      "stocks": [
+        {
+          "rule": "always",
+          "type": "prayer book",
+          "name": null
+        },
+        {
+          "rule": "always",
+          "type": "magic book",
+          "name": null
+        },
+        {
+          "rule": "always",
+          "type": "nature book",
+          "name": null
+        },
+        {
+          "rule": "always",
+          "type": "shadow book",
+          "name": null
+        }
+      ],
+      "purchases": [
+        [
+          "buy",
+          "magic book"
+        ],
+        [
+          "buy",
+          "prayer book"
+        ],
+        [
+          "buy",
+          "nature book"
+        ],
+        [
+          "buy",
+          "shadow book"
+        ]
+      ],
+      "policy": "normal maintenance, store-specific stock and buy rules"
+    },
+    {
+      "id": "STORE_ALCHEMY",
+      "native_display_label": "Alchemy Shop",
+      "normal_slots": [
+        6,
+        10
+      ],
+      "turnover": 9,
+      "owner_purses": [
+        10000,
+        10000,
+        15000,
+        15000
+      ],
+      "stocks": [
+        {
+          "rule": "always",
+          "type": "scroll",
+          "name": "Word of Recall"
+        },
+        {
+          "rule": "always",
+          "type": "scroll",
+          "name": "Phase Door"
+        },
+        {
+          "rule": "always",
+          "type": "scroll",
+          "name": "Remove Curse"
+        },
+        {
+          "rule": "always",
+          "type": "potion",
+          "name": "Cure Light Wounds"
+        },
+        {
+          "rule": "normal",
+          "type": "scroll",
+          "name": "Monster Confusion"
+        },
+        {
+          "rule": "normal",
+          "type": "scroll",
+          "name": "Magic Mapping"
+        },
+        {
+          "rule": "normal",
+          "type": "scroll",
+          "name": "Detect Invisible"
+        },
+        {
+          "rule": "normal",
+          "type": "scroll",
+          "name": "Recharging"
+        },
+        {
+          "rule": "normal",
+          "type": "scroll",
+          "name": "Remove Hunger"
+        },
+        {
+          "rule": "normal",
+          "type": "scroll",
+          "name": "Blessing"
+        },
+        {
+          "rule": "normal",
+          "type": "scroll",
+          "name": "Holy Chant"
+        },
+        {
+          "rule": "normal",
+          "type": "potion",
+          "name": "Boldness"
+        },
+        {
+          "rule": "normal",
+          "type": "potion",
+          "name": "Berserk Strength"
+        },
+        {
+          "rule": "normal",
+          "type": "potion",
+          "name": "Resist Heat"
+        },
+        {
+          "rule": "normal",
+          "type": "potion",
+          "name": "Resist Cold"
+        },
+        {
+          "rule": "normal",
+          "type": "potion",
+          "name": "Restore Life Levels"
+        },
+        {
+          "rule": "normal",
+          "type": "potion",
+          "name": "Neutralize Poison"
+        },
+        {
+          "rule": "normal",
+          "type": "potion",
+          "name": "Cure Serious Wounds"
+        },
+        {
+          "rule": "normal",
+          "type": "potion",
+          "name": "Cure Critical Wounds"
+        }
+      ],
+      "purchases": [
+        [
+          "buy",
+          "scroll"
+        ],
+        [
+          "buy",
+          "potion"
+        ]
+      ],
+      "policy": "normal maintenance, store-specific stock and buy rules"
+    },
+    {
+      "id": "STORE_MAGIC",
+      "native_display_label": "Magic Shop",
+      "normal_slots": [
+        4,
+        14
+      ],
+      "turnover": 9,
+      "owner_purses": [
+        15000,
+        20000,
+        25000,
+        30000
+      ],
+      "stocks": [
+        {
+          "rule": "normal",
+          "type": "ring",
+          "name": "Searching"
+        },
+        {
+          "rule": "normal",
+          "type": "ring",
+          "name": "Feather Falling"
+        },
+        {
+          "rule": "normal",
+          "type": "ring",
+          "name": "Protection"
+        },
+        {
+          "rule": "normal",
+          "type": "ring",
+          "name": "Open Wounds"
+        },
+        {
+          "rule": "normal",
+          "type": "amulet",
+          "name": "Slow Digestion"
+        },
+        {
+          "rule": "normal",
+          "type": "amulet",
+          "name": "Resist Acid"
+        },
+        {
+          "rule": "normal",
+          "type": "wand",
+          "name": "Light"
+        },
+        {
+          "rule": "normal",
+          "type": "wand",
+          "name": "Slow Monster"
+        },
+        {
+          "rule": "normal",
+          "type": "wand",
+          "name": "Confuse Monster"
+        },
+        {
+          "rule": "normal",
+          "type": "wand",
+          "name": "Magic Missile"
+        },
+        {
+          "rule": "normal",
+          "type": "wand",
+          "name": "Stinking Cloud"
+        },
+        {
+          "rule": "normal",
+          "type": "wand",
+          "name": "Stone to Mud"
+        },
+        {
+          "rule": "normal",
+          "type": "staff",
+          "name": "Teleportation"
+        },
+        {
+          "rule": "normal",
+          "type": "staff",
+          "name": "Light"
+        },
+        {
+          "rule": "normal",
+          "type": "staff",
+          "name": "Mapping"
+        },
+        {
+          "rule": "normal",
+          "type": "staff",
+          "name": "Detect Invisible"
+        },
+        {
+          "rule": "normal",
+          "type": "staff",
+          "name": "Detect Evil"
+        }
+      ],
+      "purchases": [
+        [
+          "buy",
+          "magic book"
+        ],
+        [
+          "buy",
+          "amulet"
+        ],
+        [
+          "buy",
+          "ring"
+        ],
+        [
+          "buy",
+          "staff"
+        ],
+        [
+          "buy",
+          "wand"
+        ],
+        [
+          "buy",
+          "rod"
+        ]
+      ],
+      "policy": "normal maintenance, store-specific stock and buy rules"
+    },
+    {
+      "id": "STORE_BLACK",
+      "native_display_label": "Black Market",
+      "normal_slots": [
+        6,
+        18
+      ],
+      "turnover": 9,
+      "owner_purses": [
+        15000,
+        20000,
+        25000,
+        30000
+      ],
+      "stocks": [],
+      "purchases": [],
+      "policy": "special generated stock and acceptance rules"
+    },
+    {
+      "id": "HOME",
+      "native_display_label": "Home",
+      "normal_slots": null,
+      "turnover": null,
+      "owner_purses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stocks": [],
+      "purchases": [],
+      "policy": "storage, not shop transactions"
+    }
+  ]
+}

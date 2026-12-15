@@ -26,7 +26,8 @@
     "implementation-verification-15.md",
     "implementation-verification-16.md",
     "implementation-verification-17.md",
-    "implementation-verification-18.md"
+    "implementation-verification-18.md",
+    "implementation-verification-19.md"
   ],
   "articles": [
     {
@@ -4983,7 +4984,7 @@
       "article_id": "cat/chests",
       "section": "Angband Catalog",
       "title": "Chests",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-039",
@@ -5031,10 +5032,69 @@
               "symbol": "do_cmd_disarm_chest"
             }
           ]
+        },
+        {
+          "check_id": "I-240",
+          "claim": "Per-kind names, chest contents, and separate lock and trap paths verified.",
+          "result": "Six compiled chest names; size controls the requested quality and material controls the count when contents survive. Opening is not trap disarming. No-trap can still be locked, and an explosion may destroy contents.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                4910,
+                4968
+              ],
+              "symbol": "six kinds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/chest_trap.txt",
+              "lines": [
+                30,
+                79
+              ],
+              "symbol": "trap definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-chest.c",
+              "lines": [
+                381,
+                411
+              ],
+              "symbol": "trap selection and unlock"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-chest.c",
+              "lines": [
+                498,
+                570
+              ],
+              "symbol": "contents and trap effects"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-chest.c",
+              "lines": [
+                580,
+                730
+              ],
+              "symbol": "opening and disarming"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-chests-gold-stores-verification.json"
         }
       ],
       "remaining": [
-        "Map the six kinds to size/material rules and generation; check exact traps and unlock behavior before writing advice."
+        "No interactive opening, disarm or loot frequency was tested."
       ]
     },
     {
@@ -5458,7 +5518,7 @@
       "article_id": "cat/gold-and-treasure",
       "section": "Angband Catalog",
       "title": "Gold and Treasure",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-097",
@@ -5486,10 +5546,49 @@
               "symbol": "make_gold"
             }
           ]
+        },
+        {
+          "check_id": "I-241",
+          "claim": "Money kinds, naming, value selection, and purse updates traced.",
+          "result": "Eleven named source definitions. A named kind may be selected explicitly; otherwise generated value selects variety. No-selling multiplies payout only while underground and after variety selection. Pickup sums valid piles on the current tile and updates the purse.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                5229,
+                5272
+              ],
+              "symbol": "money registrations"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                1264,
+                1325
+              ],
+              "symbol": "variety and gold generation"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-pickup.c",
+              "lines": [
+                45,
+                118
+              ],
+              "symbol": "pickup and purse update"
+            }
+          ],
+          "verification_method": "native-source-data-and-code",
+          "per_entry_report": "native-chests-gold-stores-verification.json"
         }
       ],
       "remaining": [
-        "Verify naming, pickup and variety selection; review the value formula individually if needed."
+        "Study actual display in a native session and sample payouts only if needed; registry and code paths are source verified."
       ]
     },
     {
@@ -6554,7 +6653,7 @@
       "article_id": "cat/stores",
       "section": "Angband Catalog",
       "title": "Stores",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-105",
@@ -6592,10 +6691,99 @@
               "symbol": "home storage"
             }
           ]
+        },
+        {
+          "check_id": "I-242",
+          "claim": "Native store names, configured stock and buy/sell/storage conditions traced.",
+          "result": "Seven shops and a Home in the native data; stock directives, an individual shop's purchasing conditions, actual gold payment and Home storage are distinct. The Black Market is specially generated. No-selling mode can accept eligible items without paying.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/terrain.txt",
+              "lines": [
+                170,
+                243
+              ],
+              "symbol": "shop display identities"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                21,
+                227
+              ],
+              "symbol": "store directives"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                524,
+                552
+              ],
+              "symbol": "buy list and flags"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                579,
+                656
+              ],
+              "symbol": "pricing and no-selling"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                1290,
+                1410
+              ],
+              "symbol": "stock maintenance"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                1779,
+                1850
+              ],
+              "symbol": "retrieve from Home"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                1865,
+                1997
+              ],
+              "symbol": "selling operation"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                2005,
+                2079
+              ],
+              "symbol": "stash at Home"
+            }
+          ],
+          "verification_method": "native-source-data-and-code",
+          "per_entry_report": "native-chests-gold-stores-verification.json"
         }
       ],
       "remaining": [
-        "Verify stock, trading and operating rules individually; do not carry over legacy prices."
+        "No live store turnover, purchases, sale prices or Home actions were tested."
       ]
     },
     {
