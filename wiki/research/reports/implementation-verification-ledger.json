@@ -28,7 +28,8 @@
     "implementation-verification-17.md",
     "implementation-verification-18.md",
     "implementation-verification-19.md",
-    "implementation-verification-20.md"
+    "implementation-verification-20.md",
+    "implementation-verification-21.md"
   ],
   "articles": [
     {
@@ -4796,7 +4797,7 @@
         {
           "check_id": "I-231",
           "claim": "Per-kind armor properties, availability, and base versus wearer defenses checked.",
-          "result": "57 ordinary armor display names, 40 fixed artifacts, and one additional quest-artifact-only base. A piece’s base AC is separate from armor bonuses and total wearer defense; timed effects and dexterity also enter player-state calculation.",
+          "result": "57 ordinary armor display names, 53 fixed artifacts, and one additional quest-artifact-only base. A piece’s base AC is separate from armor bonuses and total wearer defense; timed effects and dexterity also enter player-state calculation.",
           "evidence": [
             {
               "repo": "angband/angband",
@@ -4840,7 +4841,8 @@
             }
           ],
           "verification_method": "native-compiled-spoiler-output-and-source",
-          "per_entry_report": "native-weapons-and-armor-verification.json"
+          "per_entry_report": "native-weapons-and-armor-verification.json",
+          "correction": "Matched 13 previously missed soft, hard and dragon armor definitions by accounting for the native armor/armour type-token spellings (report 21)."
         }
       ],
       "remaining": [
@@ -5336,7 +5338,7 @@
       "article_id": "cat/fixed-artifacts",
       "section": "Angband Catalog",
       "title": "Fixed Artifacts",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-095",
@@ -5374,10 +5376,79 @@
               "symbol": "artifact generation gate"
             }
           ]
+        },
+        {
+          "check_id": "I-260",
+          "claim": "Full fixed artifact names, bases, allocation and named activations checked.",
+          "result": "All 138 compiled display names match active declarations. 124 use a declared base and 14 use artifact-created bases; 67 declarations reference an activation. Two are assigned to Morgoth's chosen drops rather than ordinary generation. A fixed record is not a guaranteed dungeon find.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                108,
+                2439
+              ],
+              "symbol": "fixed artifact definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                136,
+                170
+              ],
+              "symbol": "artifact-created base kind"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                2870,
+                2907
+              ],
+              "symbol": "activation and recharge placement"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                573,
+                684
+              ],
+              "symbol": "ordinary versus special generation and birth setting gate"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-make.c",
+              "lines": [
+                794,
+                823
+              ],
+              "symbol": "Morgoth chosen artifacts"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                395,
+                451
+              ],
+              "symbol": "fixed artifact output"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-fixed-artifacts-verification.json"
         }
       ],
       "remaining": [
-        "Verify base resolution, special allocation, activation and availability for each named artifact before publication."
+        "The complete standard registry is reconciled; no generated drops, random artifacts, or live actuation are claimed."
       ]
     },
     {

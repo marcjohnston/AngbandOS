@@ -7,7 +7,7 @@
     "weapon_base": 44,
     "armor_base": 58,
     "weapon_fixed": 63,
-    "armor_fixed": 40,
+    "armor_fixed": 53,
     "base_names_in_engine_output": 100,
     "instant_artifact_bases_source_only": 2,
     "ego_templates_with_eligibility": 78
@@ -5989,6 +5989,235 @@
         "values:LIGHT[1]",
         "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
         "values:RES_LIGHT[1] | RES_DARK[1] | RES_NEXUS[1] | RES_NETHER[1]"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "soft armor",
+      "source_type": "soft armour",
+      "base": "Soft Leather Armour",
+      "name": "the Soft Leather Armour 'Hithlomir'",
+      "kind_level": 20,
+      "dungeon_allocation": "20:20 to 80",
+      "runtime_display_parameters": "[10,+20] <+3>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:10:20",
+        "values:STEALTH[3] | RES_DARK[1] | RES_NETHER[1]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "soft armor",
+      "source_type": "soft armour",
+      "base": "Hard Leather Armour",
+      "name": "the Hard Leather Armour of Himring",
+      "kind_level": 30,
+      "dungeon_allocation": "20:25 to 90",
+      "runtime_display_parameters": "[20,+15]",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:20:15",
+        "values:RES_CHAOS[1] | RES_NETHER[1] | RES_POIS[1]",
+        "act:PROTEVIL",
+        "time:100+d100"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "soft armor",
+      "source_type": "soft armour",
+      "base": "Leather Scale Mail",
+      "name": "the Leather Scale Mail 'Thalkettoth'",
+      "kind_level": 20,
+      "dungeon_allocation": "20:30 to 100",
+      "runtime_display_parameters": "(-1) [20,+25] <+3>",
+      "properties": [
+        "attack:1d1:-1:0",
+        "armor:20:25",
+        "flags:FREE_ACT",
+        "values:DEX[3] | SPEED[3] | RES_ACID[1] | RES_SHARD[1]"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "hard armor",
+      "source_type": "hard armour",
+      "base": "Chain Mail",
+      "name": "the Chain Mail of Arvedui",
+      "kind_level": 20,
+      "dungeon_allocation": "30:20 to 75",
+      "runtime_display_parameters": "(-2) [40,+15] <+2>",
+      "properties": [
+        "attack:1d4:-2:0",
+        "armor:40:15",
+        "values:STR[2] | RES_SHARD[1] | RES_NEXUS[1]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "hard armor",
+      "source_type": "hard armour",
+      "base": "Augmented Chain Mail",
+      "name": "the Augmented Chain Mail of Caspanion",
+      "kind_level": 25,
+      "dungeon_allocation": "11:35 to 100",
+      "runtime_display_parameters": "(-2) [45,+20] <+2, +3>",
+      "properties": [
+        "attack:1d4:-2:0",
+        "armor:45:20",
+        "flags:PROT_CONF",
+        "values:INT[2] | WIS[2] | CON[3] | RES_ACID[1] | RES_POIS[1]",
+        "act:DESTROY_DOORS",
+        "time:10"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "hard armor",
+      "source_type": "hard armour",
+      "base": "Metal Brigandine Armour",
+      "name": "the Metal Brigandine Armour of the Rohirrim",
+      "kind_level": 30,
+      "dungeon_allocation": "30:45 to 100",
+      "runtime_display_parameters": "[50,+15] <+2>",
+      "properties": [
+        "attack:1d4:0:0",
+        "armor:50:15",
+        "flags:PROT_FEAR | PROT_CONF",
+        "values:STR[2] | DEX[2]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_SOUND[1]"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "hard armor",
+      "source_type": "hard armour",
+      "base": "Full Plate Armour",
+      "name": "the Full Plate Armour of Isildur",
+      "kind_level": 30,
+      "dungeon_allocation": "30:55 to 127",
+      "runtime_display_parameters": "[75,+25] <+1>",
+      "properties": [
+        "attack:2d4:0:0",
+        "armor:75:25",
+        "flags:PROT_CONF",
+        "values:CON[1] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "values:RES_SOUND[1] | RES_NEXUS[1]"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "hard armor",
+      "source_type": "hard armour",
+      "base": "Mithril Chain Mail",
+      "name": "the Mithril Chain Mail 'Belegennon'",
+      "kind_level": 20,
+      "dungeon_allocation": "30:55 to 127",
+      "runtime_display_parameters": "(-1) [35,+20] <+5>",
+      "properties": [
+        "attack:1d4:-1:0",
+        "armor:35:20",
+        "values:DAM_RED[5]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+        "act:TELE_PHASE",
+        "time:2"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "hard armor",
+      "source_type": "hard armour",
+      "base": "Mithril Plate Mail",
+      "name": "the Mithril Plate Mail of Celeborn",
+      "kind_level": 40,
+      "dungeon_allocation": "30:65 to 127",
+      "runtime_display_parameters": "(-3) [65,+25] <+3>",
+      "properties": [
+        "attack:2d4:-3:0",
+        "armor:65:25",
+        "values:STR[3] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "values:RES_DARK[1] | RES_DISEN[1]",
+        "act:BANISHMENT",
+        "time:500"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "hard armor",
+      "source_type": "hard armour",
+      "base": "Adamantite Plate Mail",
+      "name": "the Adamantite Plate Mail 'Soulkeeper'",
+      "kind_level": 75,
+      "dungeon_allocation": "11:75 to 127",
+      "runtime_display_parameters": "(-4) [90,+20] <+2>",
+      "properties": [
+        "attack:2d4:-4:0",
+        "armor:90:20",
+        "flags:HOLD_LIFE | SUST_CON | PROT_FEAR",
+        "values:CON[2] | RES_ACID[1] | RES_COLD[1] | RES_DARK[1] | RES_NETHER[1]",
+        "values:RES_NEXUS[1] | RES_CHAOS[1]",
+        "act:HEAL2",
+        "time:444"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "dragon armor",
+      "source_type": "dragon armour",
+      "base": "Multi-Hued Dragon Scale Mail",
+      "name": "the Multi-Hued Dragon Scale Mail 'Razorback'",
+      "kind_level": 60,
+      "dungeon_allocation": "11:90 to 127",
+      "runtime_display_parameters": "(-4) [50,+25] <+1>",
+      "properties": [
+        "attack:2d4:-4:0",
+        "armor:50:25",
+        "flags:FREE_ACT | SEE_INVIS | AGGRAVATE",
+        "values:LIGHT[1] | RES_ELEC[3] | RES_DISEN[1] | RES_ACID[1] | RES_FIRE[1]",
+        "values:RES_COLD[1] | RES_POIS[1] | RES_LIGHT[1] | RES_DARK[1]",
+        "act:STAR_BALL",
+        "time:50"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "dragon armor",
+      "source_type": "dragon armour",
+      "base": "Balance Dragon Scale Mail",
+      "name": "the Balance Dragon Scale Mail 'Mediator'",
+      "kind_level": 60,
+      "dungeon_allocation": "8:95 to 127",
+      "runtime_display_parameters": "(-4) [60,+25]",
+      "properties": [
+        "attack:2d4:-4:0",
+        "armor:60:25",
+        "flags:FREE_ACT | SLOW_DIGEST | REGEN | ",
+        "values:RES_CHAOS[1] | RES_DISEN[1] | RES_SHARD[1] | RES_SOUND[1] | RES_NEXUS[1]",
+        "act:STAR_BALL",
+        "time:50"
+      ]
+    },
+    {
+      "group": "armor",
+      "type": "dragon armor",
+      "source_type": "dragon armour",
+      "base": "Power Dragon Scale Mail",
+      "name": "the Power Dragon Scale Mail 'Bladeturner'",
+      "kind_level": 55,
+      "dungeon_allocation": "6:100 to 127",
+      "runtime_display_parameters": "(-8) [80,+35]",
+      "properties": [
+        "attack:2d4:-8:0",
+        "armor:80:35",
+        "flags:HOLD_LIFE | REGEN | PROT_FEAR | PROT_BLIND | PROT_CONF ",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+        "values:RES_LIGHT[1] | RES_DARK[1] | RES_SOUND[1] | RES_SHARD[1] | RES_NETHER[1]",
+        "values:RES_NEXUS[1] | RES_CHAOS[1] | RES_DISEN[1]",
+        "act:RAGE_BLESS_RESIST",
+        "time:50"
       ]
     }
   ],

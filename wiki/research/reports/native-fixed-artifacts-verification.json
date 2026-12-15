@@ -1,0 +1,3538 @@
+{
+  "schema_version": 1,
+  "native_release": "4.2.6",
+  "native_commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "method": "Cross-checked exact whole fixed artifact display names against compiled native output, then resolved declared bases and named activation definitions. No drop or activation playtest.",
+  "counts": {
+    "fixed_artifacts": 138,
+    "registered_activations": 67,
+    "artifact_created_bases": 14,
+    "additional_armor_records": 13
+  },
+  "fixed_artifacts": [
+    {
+      "name": "the Phial of Galadriel",
+      "native_type": "light",
+      "base_kind": "Phial",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "40:5 to 100",
+      "artifact_source_level": 5,
+      "runtime_display_parameters": "<+4>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:0:0",
+        "flags:NO_FUEL",
+        "values:LIGHT[4]",
+        "act:ILLUMINATION",
+        "time:10+d10"
+      ],
+      "activation": {
+        "id": "ILLUMINATION",
+        "recharge": "10+d10",
+        "effect_directives": [
+          "aim:0",
+          "level:12",
+          "power:4",
+          "effect:LIGHT_AREA",
+          "effect:SPHERE:LIGHT_WEAK:3",
+          "dice:2d15"
+        ],
+        "stored_on": "base kind"
+      }
+    },
+    {
+      "name": "the Star of Elendil",
+      "native_type": "light",
+      "base_kind": "Star",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "4:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "<+4>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:0:0",
+        "flags:SEE_INVIS | NO_FUEL",
+        "values:LIGHT[4]",
+        "act:MAPPING",
+        "time:50+d50"
+      ],
+      "activation": {
+        "id": "MAPPING",
+        "recharge": "50+d50",
+        "effect_directives": [
+          "aim:0",
+          "level:30",
+          "power:10",
+          "effect:MAP_AREA",
+          "effect-yx:22:40"
+        ],
+        "stored_on": "base kind"
+      }
+    },
+    {
+      "name": "the Arkenstone of Thráin",
+      "native_type": "light",
+      "base_kind": "Arkenstone",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "2:50 to 127",
+      "artifact_source_level": 50,
+      "runtime_display_parameters": "<+4>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:0:0",
+        "flags:SEE_INVIS | HOLD_LIFE | NO_FUEL",
+        "values:LIGHT[4] | RES_LIGHT[1] | RES_DARK[1]",
+        "act:CLAIRVOYANCE",
+        "time:50+d50"
+      ],
+      "activation": {
+        "id": "CLAIRVOYANCE",
+        "recharge": "50+d50",
+        "effect_directives": [
+          "aim:0",
+          "level:50",
+          "power:22",
+          "effect:LIGHT_LEVEL"
+        ],
+        "stored_on": "base kind"
+      }
+    },
+    {
+      "name": "the Dagger 'Angrist'",
+      "native_type": "sword",
+      "base_kind": "Dagger",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "2:60 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d7) (+18,+16) [+5] <+4>",
+      "properties": [
+        "attack:2d7:18:16",
+        "armor:0:5",
+        "flags:FREE_ACT | SUST_DEX",
+        "values:DEX[4] | RES_ACID[1] | RES_DARK[1]",
+        "brand:ACID_3",
+        "slay:EVIL_2",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Dagger 'Narthanc'",
+      "native_type": "sword",
+      "base_kind": "Dagger",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "40:1 to 50",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "(1d4) (+9,+12) [+10]",
+      "properties": [
+        "attack:1d4:9:12",
+        "armor:0:10",
+        "values:RES_FIRE[1]",
+        "brand:FIRE_3",
+        "act:FIRE_BOLT",
+        "time:8+d8"
+      ],
+      "activation": {
+        "id": "FIRE_BOLT",
+        "recharge": "8+d8",
+        "effect_directives": [
+          "aim:1",
+          "level:1",
+          "power:5",
+          "effect:BOLT:FIRE",
+          "dice:9d8"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Dagger 'Nimthanc'",
+      "native_type": "sword",
+      "base_kind": "Dagger",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "40:1 to 50",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "(1d4) (+9,+12) [+10]",
+      "properties": [
+        "attack:1d4:9:12",
+        "armor:0:10",
+        "values:RES_COLD[1]",
+        "brand:COLD_3",
+        "act:COLD_BOLT",
+        "time:7+d8"
+      ],
+      "activation": {
+        "id": "COLD_BOLT",
+        "recharge": "7+d8",
+        "effect_directives": [
+          "aim:1",
+          "level:1",
+          "power:4",
+          "effect:BOLT_OR_BEAM:COLD",
+          "dice:6d8"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Dagger 'Dethanc'",
+      "native_type": "sword",
+      "base_kind": "Dagger",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "40:1 to 50",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "(1d4) (+9,+12) [+10]",
+      "properties": [
+        "attack:1d4:9:12",
+        "armor:0:10",
+        "values:RES_ELEC[1]",
+        "brand:ELEC_3",
+        "act:ELEC_BOLT",
+        "time:6+d6"
+      ],
+      "activation": {
+        "id": "ELEC_BOLT",
+        "recharge": "6+d6",
+        "effect_directives": [
+          "aim:1",
+          "level:1",
+          "power:5",
+          "effect:BEAM:ELEC",
+          "dice:6d6"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Dagger of Rilia",
+      "native_type": "sword",
+      "base_kind": "Dagger",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "5:5 to 75",
+      "artifact_source_level": 5,
+      "runtime_display_parameters": "(2d4) (+14,+13)",
+      "properties": [
+        "attack:2d4:14:13",
+        "armor:0:0",
+        "values:RES_POIS[1] | RES_DISEN[1]",
+        "slay:ORC_3",
+        "slay:TROLL_3",
+        "brand:POIS_3",
+        "act:STINKING_CLOUD",
+        "time:4+d4"
+      ],
+      "activation": {
+        "id": "STINKING_CLOUD",
+        "recharge": "4+d4",
+        "effect_directives": [
+          "aim:1",
+          "level:3",
+          "power:3",
+          "effect:BALL:POIS:3",
+          "dice:12"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Dagger 'Belangil'",
+      "native_type": "sword",
+      "base_kind": "Dagger",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "2:10 to 80",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "(3d4) (+16,+14) <+2>",
+      "properties": [
+        "attack:3d4:16:14",
+        "armor:0:0",
+        "flags:SEE_INVIS | SLOW_DIGEST | REGEN",
+        "values:DEX[2] | RES_COLD[1]",
+        "brand:COLD_3",
+        "act:COLD_BALL50",
+        "time:5+d5"
+      ],
+      "activation": {
+        "id": "COLD_BALL50",
+        "recharge": "5+d5",
+        "effect_directives": [
+          "aim:1",
+          "level:10",
+          "power:8",
+          "effect:BALL:COLD:2",
+          "dice:50"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Main Gauche of Azaghâl",
+      "native_type": "sword",
+      "base_kind": "Main Gauche",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:18 to 100",
+      "artifact_source_level": 18,
+      "runtime_display_parameters": "(2d5) (+12,+14)",
+      "properties": [
+        "attack:2d5:12:14",
+        "armor:0:0",
+        "flags:PROT_FEAR",
+        "values:RES_FIRE[3] | RES_ACID[1]",
+        "slay:DRAGON_5"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Main Gauche of Maedhros",
+      "native_type": "sword",
+      "base_kind": "Main Gauche",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:15 to 65",
+      "artifact_source_level": 15,
+      "runtime_display_parameters": "(2d6) (+12,+15) <+3>",
+      "properties": [
+        "attack:2d6:12:15",
+        "armor:0:0",
+        "flags:FREE_ACT | SEE_INVIS",
+        "values:INT[3] | DEX[3]",
+        "slay:TROLL_3",
+        "slay:GIANT_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Rapier 'Forasgil'",
+      "native_type": "sword",
+      "base_kind": "Rapier",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "38:5 to 50",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "(1d12) (+12,+19) <+1>",
+      "properties": [
+        "attack:1d12:12:19",
+        "armor:0:0",
+        "values:LIGHT[1] | RES_COLD[1] | RES_LIGHT[1]",
+        "brand:COLD_3",
+        "slay:ANIMAL_2"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Rapier 'Careth Asdriag'",
+      "native_type": "sword",
+      "base_kind": "Rapier",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "10:15 to 80",
+      "artifact_source_level": 15,
+      "runtime_display_parameters": "(2d6) (+16,+12) <+2, +1>",
+      "properties": [
+        "attack:2d6:16:12",
+        "armor:0:0",
+        "values:BLOWS[1] | STR[2] | DEX[2] | CON[2]",
+        "slay:DRAGON_3",
+        "slay:ANIMAL_2",
+        "slay:TROLL_3",
+        "slay:GIANT_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Short Sword 'Sting'",
+      "native_type": "sword",
+      "base_kind": "Short Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "6:20 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(1d7) (+7,+8) <+1, +3, +2>",
+      "properties": [
+        "attack:1d7:7:8",
+        "armor:0:0",
+        "flags:PROT_FEAR | FREE_ACT | SEE_INVIS",
+        "values:SPEED[3] | BLOWS[2] | STR[1] | DEX[1] | CON[1] | LIGHT[1] | RES_LIGHT[1]",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3",
+        "slay:ORC_3",
+        "slay:ANIMAL_2"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Short Sword 'Dagmor'",
+      "native_type": "sword",
+      "base_kind": "Short Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "12:20 to 80",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(1d7) (+13,+11) <+2>",
+      "properties": [
+        "attack:1d7:13:11",
+        "armor:0:0",
+        "flags:SLOW_DIGEST | REGEN",
+        "values:BLOWS[2]",
+        "brand:POIS_3",
+        "slay:ANIMAL_2"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Cutlass 'Gondricam'",
+      "native_type": "sword",
+      "base_kind": "Cutlass",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "12:20 to 65",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(1d8) (+10,+11) [+50] <+4, +2>",
+      "properties": [
+        "attack:1d8:10:11",
+        "armor:0:50",
+        "flags:FEATHER | SEE_INVIS | REGEN | FREE_ACT",
+        "values:DEX[4] | STEALTH[2]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Scimitar 'Haradekket'",
+      "native_type": "sword",
+      "base_kind": "Scimitar",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:20 to 80",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(4d2) (+9,+11) <+2>",
+      "properties": [
+        "attack:4d2:9:11",
+        "armor:0:0",
+        "flags:SEE_INVIS",
+        "values:DEX[2] | BLOWS[2]",
+        "slay:ANIMAL_2",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Long Sword 'Ringil'",
+      "native_type": "sword",
+      "base_kind": "Long Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "1:20 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "(4d5) (+22,+25) <+10, +1>",
+      "properties": [
+        "attack:4d5:22:25",
+        "armor:0:0",
+        "flags:PROT_FEAR | BLESSED | FREE_ACT | SEE_INVIS | SLOW_DIGEST | REGEN",
+        "values:SPEED[10] | LIGHT[1] | RES_COLD[1] | RES_LIGHT[1]",
+        "brand:COLD_3",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3",
+        "slay:TROLL_3",
+        "slay:DEMON_5",
+        "act:COLD_BALL100",
+        "time:40"
+      ],
+      "activation": {
+        "id": "COLD_BALL100",
+        "recharge": "40",
+        "effect_directives": [
+          "aim:1",
+          "level:35",
+          "power:10",
+          "effect:BALL:COLD:2",
+          "dice:100"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Long Sword 'Andúril'",
+      "native_type": "sword",
+      "base_kind": "Long Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:20 to 127",
+      "artifact_source_level": 35,
+      "runtime_display_parameters": "(3d5) (+10,+15) [+10] <+4>",
+      "properties": [
+        "attack:3d5:10:15",
+        "armor:0:10",
+        "flags:PROT_FEAR | FREE_ACT | BLESSED | SUST_STR | SUST_DEX | SEE_INVIS",
+        "values:STR[4] | DEX[4] | RES_FIRE[1] | RES_DISEN[1]",
+        "brand:FIRE_3",
+        "slay:EVIL_2",
+        "slay:TROLL_3",
+        "slay:ORC_3",
+        "slay:UNDEAD_3",
+        "act:FIRE_BALL72",
+        "time:40"
+      ],
+      "activation": {
+        "id": "FIRE_BALL72",
+        "recharge": "40",
+        "effect_directives": [
+          "aim:1",
+          "level:30",
+          "power:9",
+          "effect:BALL:FIRE:2",
+          "dice:72"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Long Sword 'Anguirel'",
+      "native_type": "sword",
+      "base_kind": "Long Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:20 to 127",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d5) (+10,+12) <+2, +3, +1>",
+      "properties": [
+        "attack:2d5:10:12",
+        "armor:0:0",
+        "flags:AGGRAVATE | FREE_ACT | SEE_INVIS",
+        "values:SPEED[3] | STR[2] | CON[2] | BLOWS[1] | LIGHT[1] | ",
+        "values:RES_ELEC[1] | RES_LIGHT[1] | RES_DARK[1]",
+        "brand:POIS_3",
+        "slay:EVIL_2",
+        "slay:DEMON_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Long Sword 'Elvagil'",
+      "native_type": "sword",
+      "base_kind": "Long Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "50:10 to 50",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "(2d5) (+12,+12) <+2>",
+      "properties": [
+        "attack:2d5:12:12",
+        "armor:0:0",
+        "flags:FEATHER | SEE_INVIS",
+        "values:DEX[2] | STEALTH[2]",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Broad Sword 'Aranrúth'",
+      "native_type": "sword",
+      "base_kind": "Broad Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "2:20 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(3d5) (+20,+12) <+4>",
+      "properties": [
+        "attack:3d5:20:12",
+        "armor:0:0",
+        "flags:FREE_ACT | FEATHER | SLOW_DIGEST",
+        "values:DEX[4] | RES_COLD[1]",
+        "slay:DEMON_3",
+        "slay:ORC_3",
+        "act:COLD_BOLT2",
+        "time:50"
+      ],
+      "activation": {
+        "id": "COLD_BOLT2",
+        "recharge": "50",
+        "effect_directives": [
+          "aim:1",
+          "level:20",
+          "power:7",
+          "effect:BOLT:COLD",
+          "dice:12d8"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Broad Sword 'Glamdring'",
+      "native_type": "sword",
+      "base_kind": "Broad Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:20 to 80",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d5) (+10,+15) <+1>",
+      "properties": [
+        "attack:2d5:10:15",
+        "armor:0:0",
+        "flags:BLESSED | SLOW_DIGEST",
+        "values:SEARCH[1] | LIGHT[1] | RES_FIRE[1] | RES_LIGHT[1]",
+        "brand:FIRE_3",
+        "slay:ORC_3",
+        "slay:DEMON_3",
+        "slay:EVIL_2"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Broad Sword 'Aeglin'",
+      "native_type": "sword",
+      "base_kind": "Broad Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:20 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d5) (+12,+16) <+1>",
+      "properties": [
+        "attack:2d5:12:16",
+        "armor:0:0",
+        "flags:BLESSED | PROT_BLIND | SLOW_DIGEST",
+        "values:SEARCH[1] | LIGHT[1] | RES_ELEC[1]",
+        "brand:ELEC_3",
+        "slay:ORC_3",
+        "slay:TROLL_3",
+        "slay:GIANT_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Broad Sword 'Orcrist'",
+      "native_type": "sword",
+      "base_kind": "Broad Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:20 to 80",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d5) (+10,+15) <+1>",
+      "properties": [
+        "attack:2d5:10:15",
+        "armor:0:0",
+        "flags:BLESSED | SLOW_DIGEST",
+        "values:SEARCH[1] | LIGHT[1] | RES_COLD[1] | RES_DARK[1]",
+        "brand:COLD_3",
+        "slay:EVIL_2",
+        "slay:ORC_3",
+        "slay:DRAGON_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Bastard Sword 'Calris'",
+      "native_type": "sword",
+      "base_kind": "Bastard Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:30 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(3d7) (-20,+20) <+5> {cursed}",
+      "properties": [
+        "attack:3d7:0:20",
+        "armor:0:0",
+        "flags:AGGRAVATE",
+        "values:CON[5] | RES_DISEN[1]",
+        "slay:DRAGON_5",
+        "slay:EVIL_2",
+        "slay:DEMON_3",
+        "slay:TROLL_3",
+        "curse:air swing:30"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Bastard Sword of Éowyn",
+      "native_type": "sword",
+      "base_kind": "Bastard Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:30 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(4d4) (+12,+16) <+4, +2>",
+      "properties": [
+        "attack:4d4:12:16",
+        "armor:0:0",
+        "flags:PROT_FEAR",
+        "values:STR[4] | STEALTH[2] | RES_NETHER[1] | RES_DARK[1] | RES_COLD[1]",
+        "slay:EVIL_2",
+        "slay:UNDEAD_5",
+        "slay:GIANT_3",
+        "slay:ANIMAL_2"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Katana 'Aglarang'",
+      "native_type": "sword",
+      "base_kind": "Katana",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "4:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(6d6) (+10,+10) <+5, +1>",
+      "properties": [
+        "attack:6d6:10:10",
+        "armor:0:0",
+        "flags:SUST_DEX",
+        "values:SPEED[5] | DEX[5] | BLOWS[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Zweihander 'Gurthang'",
+      "native_type": "sword",
+      "base_kind": "Zweihander",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(3d6) (+13,+17) <+2>",
+      "properties": [
+        "attack:3d6:13:17",
+        "armor:0:0",
+        "flags:FREE_ACT | SLOW_DIGEST | REGEN",
+        "values:STR[2] | RES_FIRE[1] | RES_POIS[1]",
+        "brand:POIS_3",
+        "brand:FIRE_3",
+        "slay:DRAGON_5"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Zweihander 'Zarcuthra'",
+      "native_type": "sword",
+      "base_kind": "Zweihander",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "1:30 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(3d8) (+19,+21) <+4, +2>",
+      "properties": [
+        "attack:3d8:19:21",
+        "armor:0:0",
+        "flags:FREE_ACT | SEE_INVIS | AGGRAVATE",
+        "values:STR[4] | INFRA[2] | RES_FIRE[1] | RES_CHAOS[1]",
+        "brand:FIRE_3",
+        "slay:DRAGON_5",
+        "slay:ANIMAL_2",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3",
+        "slay:DEMON_3",
+        "slay:TROLL_3",
+        "slay:GIANT_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Zweihander 'Mormegil'",
+      "native_type": "sword",
+      "base_kind": "Zweihander",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(3d6) (-15,-15) [-10] <-10>",
+      "properties": [
+        "attack:3d6:-15:-15",
+        "armor:0:-10",
+        "flags: SEE_INVIS | HOLD_LIFE | AGGRAVATE | DRAIN_EXP",
+        "values:SPEED[-10]",
+        "brand:POIS_3",
+        "slay:DRAGON_5",
+        "slay:UNDEAD_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Executioner's Sword 'Crisdurian'",
+      "native_type": "sword",
+      "base_kind": "Executioner's Sword",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "4:40 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "(4d6) (+18,+19)",
+      "properties": [
+        "attack:4d6:18:19",
+        "armor:0:0",
+        "flags:SEE_INVIS",
+        "slay:DRAGON_3",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3",
+        "slay:TROLL_3",
+        "slay:GIANT_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Blade of Chaos 'Doomcaller'",
+      "native_type": "sword",
+      "base_kind": "Blade of Chaos",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "4:70 to 127",
+      "artifact_source_level": 70,
+      "runtime_display_parameters": "(4d7) (+18,+28) [-50]",
+      "properties": [
+        "attack:4d7:18:28",
+        "armor:0:-50",
+        "flags:FREE_ACT | SEE_INVIS | TELEPATHY | AGGRAVATE",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_CHAOS[1]",
+        "brand:COLD_3",
+        "slay:ANIMAL_2",
+        "slay:DRAGON_5",
+        "slay:EVIL_2",
+        "slay:TROLL_3",
+        "slay:DEMON_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Whip of Gothmog",
+      "native_type": "hafted",
+      "base_kind": "Whip",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "4:60 to 127",
+      "artifact_source_level": 60,
+      "runtime_display_parameters": "(6d3) (+13,+15) <+3, -3, +1>",
+      "properties": [
+        "attack:6d3:13:15",
+        "armor:0:0",
+        "flags:AGGRAVATE",
+        "act:FIRE_BALL",
+        "time:15",
+        "values:STR[3] | INT[-3] | DEX[-3] | WIS[-3] | LIGHT[1]",
+        "values:RES_FIRE[3] | RES_ELEC[1] | RES_DARK[1]",
+        "brand:FIRE_3",
+        "slay:ANIMAL_2",
+        "slay:DRAGON_5",
+        "slay:TROLL_3",
+        "slay:GIANT_3"
+      ],
+      "activation": {
+        "id": "FIRE_BALL",
+        "recharge": "15",
+        "effect_directives": [
+          "aim:1",
+          "level:50",
+          "power:11",
+          "effect:BALL:FIRE:2",
+          "dice:144"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Ball-and-Chain of Fundin Bluecloak",
+      "native_type": "hafted",
+      "base_kind": "Ball-and-Chain",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "2:65 to 127",
+      "artifact_source_level": 65,
+      "runtime_display_parameters": "(4d4) (+13,+17) [+10] <+4, +1>",
+      "properties": [
+        "attack:4d4:13:17",
+        "armor:0:10",
+        "flags:HOLD_LIFE",
+        "values:STR[4] | WIS[4] | LIGHT[1] | RES_FIRE[1] | RES_ELEC[1] | RES_NETHER[1]",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3",
+        "act:DISPEL_EVIL",
+        "time:100+d100"
+      ],
+      "activation": {
+        "id": "DISPEL_EVIL",
+        "recharge": "100+d100",
+        "effect_directives": [
+          "aim:0",
+          "level:65",
+          "power:12",
+          "effect:PROJECT_LOS:DISP_EVIL:0:1",
+          "dice:$B",
+          "expr:B:PLAYER_LEVEL:* 5"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Morning Star 'Bloodspike'",
+      "native_type": "hafted",
+      "base_kind": "Morning Star",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:20 to 75",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d6) (+8,+22) <+4>",
+      "properties": [
+        "attack:2d6:8:22",
+        "armor:0:0",
+        "flags:SEE_INVIS",
+        "values:STR[4] | RES_NEXUS[1]",
+        "brand:POIS_3",
+        "slay:ANIMAL_2",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Morning Star 'Firestar'",
+      "native_type": "hafted",
+      "base_kind": "Morning Star",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:20 to 100",
+      "artifact_source_level": 25,
+      "runtime_display_parameters": "(2d6) (+15,+17) [+2]",
+      "properties": [
+        "attack:2d6:15:17",
+        "armor:0:2",
+        "values:RES_FIRE[3]",
+        "brand:FIRE_3",
+        "act:FIRE_BALL72",
+        "time:20"
+      ],
+      "activation": {
+        "id": "FIRE_BALL72",
+        "recharge": "20",
+        "effect_directives": [
+          "aim:1",
+          "level:30",
+          "power:9",
+          "effect:BALL:FIRE:2",
+          "dice:72"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Flail 'Totila'",
+      "native_type": "hafted",
+      "base_kind": "Flail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "12:20 to 65",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(3d6) (+16,+12) <+2>",
+      "properties": [
+        "attack:3d6:16:12",
+        "armor:0:0",
+        "flags:PROT_CONF",
+        "act:CONFUSE2",
+        "time:15",
+        "values:STEALTH[2] | SPEED[2] | RES_FIRE[1]",
+        "brand:FIRE_3",
+        "slay:EVIL_2"
+      ],
+      "activation": {
+        "id": "CONFUSE2",
+        "recharge": "15",
+        "effect_directives": [
+          "aim:1",
+          "level:20",
+          "power:3",
+          "effect:BOLT_AWARE:MON_CONF",
+          "dice:20"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Two-Handed Great Flail 'Thunderfist'",
+      "native_type": "hafted",
+      "base_kind": "Two-Handed Great Flail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:45 to 127",
+      "artifact_source_level": 45,
+      "runtime_display_parameters": "(3d9) (+5,+18) <+4, +3>",
+      "properties": [
+        "attack:3d9:5:18",
+        "armor:0:0",
+        "flags:PROT_FEAR | ",
+        "values:STR[4] | CON[3] | RES_ELEC[1] | RES_FIRE[1] | RES_DARK[1]",
+        "brand:ELEC_3",
+        "brand:FIRE_3",
+        "slay:ANIMAL_2",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Mace 'Taratol'",
+      "native_type": "hafted",
+      "base_kind": "Mace",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:20 to 100",
+      "artifact_source_level": 35,
+      "runtime_display_parameters": "(3d6) (+12,+12)",
+      "properties": [
+        "attack:3d6:12:12",
+        "armor:0:0",
+        "values:RES_ELEC[3]",
+        "brand:ELEC_3",
+        "slay:DRAGON_5",
+        "act:HASTE1",
+        "time:100+d100"
+      ],
+      "activation": {
+        "id": "HASTE1",
+        "recharge": "100+d100",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:10",
+          "effect:TIMED_INC:FAST:0:5",
+          "dice:20+1d20"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Quarterstaff 'Nar-i-vagil'",
+      "native_type": "hafted",
+      "base_kind": "Quarterstaff",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:20 to 80",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(1d9) (+10,+20) <+4>",
+      "properties": [
+        "attack:1d9:10:20",
+        "armor:0:0",
+        "values:INT[4] | RES_FIRE[1] | RES_POIS[1]",
+        "brand:FIRE_3",
+        "slay:ANIMAL_2"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Quarterstaff 'Eriril'",
+      "native_type": "hafted",
+      "base_kind": "Quarterstaff",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:20 to 100",
+      "artifact_source_level": 15,
+      "runtime_display_parameters": "(1d9) (+13,+15) <+4, +1>",
+      "properties": [
+        "attack:1d9:13:15",
+        "armor:0:0",
+        "flags:SEE_INVIS",
+        "values:INT[4] | WIS[4] | LIGHT[1] | RES_LIGHT[1]",
+        "slay:EVIL_2",
+        "act:DETECT_OBJECTS",
+        "time:50+d50"
+      ],
+      "activation": {
+        "id": "DETECT_OBJECTS",
+        "recharge": "50+d50",
+        "effect_directives": [
+          "aim:0",
+          "level:15",
+          "power:10",
+          "effect:DETECT_OBJECTS",
+          "effect-yx:22:40"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Quarterstaff of Olórin",
+      "native_type": "hafted",
+      "base_kind": "Quarterstaff",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "1:30 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d9) (+10,+13) <+4>",
+      "properties": [
+        "attack:2d9:10:13",
+        "armor:0:0",
+        "flags:HOLD_LIFE | SEE_INVIS",
+        "values:INT[4] | WIS[4] | RES_FIRE[1] | RES_NETHER[1]",
+        "brand:FIRE_3",
+        "slay:DEMON_5",
+        "slay:EVIL_2",
+        "slay:TROLL_3",
+        "slay:ORC_3",
+        "act:PROBING",
+        "time:20"
+      ],
+      "activation": {
+        "id": "PROBING",
+        "recharge": "20",
+        "effect_directives": [
+          "aim:0",
+          "level:20",
+          "power:8",
+          "effect:PROBE"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Great Hammer of Aulë",
+      "native_type": "hafted",
+      "base_kind": "Great Hammer",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "1:40 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "(18d1) (+19,+21) [+5] <+4, +8>",
+      "properties": [
+        "attack:18d1:19:21",
+        "armor:0:5",
+        "flags:PROT_FEAR | FREE_ACT | SEE_INVIS",
+        "values:TUNNEL[8] | WIS[4]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_NEXUS[1]",
+        "brand:ACID_3",
+        "slay:DRAGON_5",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3",
+        "slay:DEMON_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Mace of Disruption 'Deathwreaker'",
+      "native_type": "hafted",
+      "base_kind": "Mace of Disruption",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:80 to 127",
+      "artifact_source_level": 80,
+      "runtime_display_parameters": "(7d8) (+18,+18) <+6, +4>",
+      "properties": [
+        "attack:7d8:18:18",
+        "armor:0:0",
+        "flags:AGGRAVATE",
+        "values:STR[6] | TUNNEL[4]",
+        "values:RES_FIRE[3] | RES_DARK[1] | RES_CHAOS[1] | RES_DISEN[1]",
+        "brand:FIRE_3",
+        "slay:DRAGON_3",
+        "slay:ANIMAL_2",
+        "slay:EVIL_2",
+        "slay:UNDEAD_5"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Spear 'Aiglos'",
+      "native_type": "polearm",
+      "base_kind": "Spear",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "2:15 to 100",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "(3d6) (+15,+25) [+5] <+2, +4>",
+      "properties": [
+        "attack:3d6:15:25",
+        "armor:0:5",
+        "flags:PROT_FEAR | FREE_ACT | SLOW_DIGEST | BLESSED",
+        "values:DEX[4] | WIS[2] | RES_COLD[1]",
+        "brand:COLD_3",
+        "slay:EVIL_2",
+        "slay:TROLL_3",
+        "slay:ORC_3",
+        "slay:UNDEAD_5",
+        "act:COLD_BALL100",
+        "time:35"
+      ],
+      "activation": {
+        "id": "COLD_BALL100",
+        "recharge": "35",
+        "effect_directives": [
+          "aim:1",
+          "level:35",
+          "power:10",
+          "effect:BALL:COLD:2",
+          "dice:100"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Spear of Oromë",
+      "native_type": "polearm",
+      "base_kind": "Spear",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "2:15 to 127",
+      "artifact_source_level": 5,
+      "runtime_display_parameters": "(4d6) (+15,+15) <+4, +1>",
+      "properties": [
+        "attack:4d6:15:15",
+        "armor:0:0",
+        "flags:FEATHER | SEE_INVIS | BLESSED | ",
+        "values:INT[4] | SPEED[4] | INFRA[4] | LIGHT[1] | RES_FIRE[1] | RES_LIGHT[1]",
+        "brand:FIRE_3",
+        "slay:GIANT_3",
+        "slay:ANIMAL_2",
+        "act:STONE_TO_MUD",
+        "time:5"
+      ],
+      "activation": {
+        "id": "STONE_TO_MUD",
+        "recharge": "5",
+        "effect_directives": [
+          "aim:1",
+          "level:5",
+          "power:6",
+          "effect:LINE:KILL_WALL",
+          "dice:20+1d30"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Spear 'Nimloth'",
+      "native_type": "polearm",
+      "base_kind": "Spear",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "8:15 to 65",
+      "artifact_source_level": 15,
+      "runtime_display_parameters": "(1d7) (+11,+13) <+3>",
+      "properties": [
+        "attack:1d7:11:13",
+        "armor:0:0",
+        "flags:BLESSED | SEE_INVIS",
+        "values:STEALTH[3] | SPEED[3] | RES_COLD[1]",
+        "brand:COLD_3",
+        "slay:UNDEAD_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Spear of Melkor",
+      "native_type": "polearm",
+      "base_kind": "Spear",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:THROWING"
+      ],
+      "allocation": "2:65 to 127",
+      "artifact_source_level": 65,
+      "runtime_display_parameters": "(4d6) (-12,+20) <-4>",
+      "properties": [
+        "attack:4d6:-12:20",
+        "armor:0:0 ",
+        "flags:DRAIN_EXP | AGGRAVATE | PROT_BLIND",
+        "values:STEALTH[-4] | WIS[-4] | RES_DARK[1] | RES_LIGHT[1] | RES_NETHER[1]",
+        "brand:POIS_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Trident of Wrath",
+      "native_type": "polearm",
+      "base_kind": "Trident",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:15 to 100",
+      "artifact_source_level": 15,
+      "runtime_display_parameters": "(3d10) (+16,+18) <+2>",
+      "properties": [
+        "attack:3d10:16:18",
+        "armor:0:0 ",
+        "flags:SEE_INVIS | BLESSED | ",
+        "values:STR[2] | DEX[2] | RES_LIGHT[1] | RES_DARK[1]",
+        "brand:POIS_3",
+        "slay:EVIL_2",
+        "slay:UNDEAD_5"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Trident of Ulmo",
+      "native_type": "polearm",
+      "base_kind": "Trident",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "1:30 to 127",
+      "artifact_source_level": 27,
+      "runtime_display_parameters": "(4d10) (+15,+19) <+4>",
+      "properties": [
+        "attack:4d10:15:19",
+        "armor:0:0",
+        "flags:FREE_ACT | HOLD_LIFE | SEE_INVIS | SLOW_DIGEST | REGEN | BLESSED",
+        "values:DEX[4] | RES_ACID[3] | RES_NETHER[1]",
+        "slay:DRAGON_3",
+        "slay:ANIMAL_2",
+        "act:TELE_OTHER",
+        "time:50"
+      ],
+      "activation": {
+        "id": "TELE_OTHER",
+        "recharge": "50",
+        "effect_directives": [
+          "aim:1",
+          "level:25",
+          "power:11",
+          "effect:BOLT_STATUS:AWAY_ALL",
+          "dice:$B",
+          "expr:B:MAX_SIGHT:* 5"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Halberd 'Osondir'",
+      "native_type": "polearm",
+      "base_kind": "Halberd",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "12:25 to 80",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(3d7) (+16,+12) <+3>",
+      "properties": [
+        "attack:3d7:16:12",
+        "armor:0:0",
+        "flags:BLESSED | FEATHER | SEE_INVIS",
+        "values:STR[3] | WIS[3] | RES_FIRE[1] | RES_SOUND[1]",
+        "brand:FIRE_3",
+        "slay:UNDEAD_3",
+        "slay:GIANT_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Pike 'Til-i-arc'",
+      "native_type": "polearm",
+      "base_kind": "Pike",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:20 to 80",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(1d15) (+10,+12) [+10] <+3, +2>",
+      "properties": [
+        "attack:1d15:10:12",
+        "armor:0:10",
+        "flags:SUST_INT | SLOW_DIGEST",
+        "values:STR[3] | INT[3] | SPEED[2] | RES_FIRE[1] | RES_COLD[1]",
+        "brand:FIRE_3",
+        "brand:COLD_3",
+        "slay:DEMON_3",
+        "slay:TROLL_3",
+        "slay:GIANT_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Beaked Axe of Théoden",
+      "native_type": "polearm",
+      "base_kind": "Beaked Axe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:20 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(2d6) (+8,+10) <+3>",
+      "properties": [
+        "attack:2d6:8:10",
+        "armor:0:0",
+        "flags:TELEPATHY | SLOW_DIGEST",
+        "values:WIS[3] | CON[3]",
+        "slay:DRAGON_3",
+        "act:DRAIN_LIFE2",
+        "time:40"
+      ],
+      "activation": {
+        "id": "DRAIN_LIFE2",
+        "recharge": "40",
+        "effect_directives": [
+          "aim:1",
+          "level:30",
+          "power:10",
+          "effect:BOLT:MON_DRAIN",
+          "dice:120"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Beaked Axe of Húrin",
+      "native_type": "polearm",
+      "base_kind": "Beaked Axe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:20 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(3d6) (+12,+15) <+2, +1>",
+      "properties": [
+        "attack:3d6:12:15",
+        "armor:0:0",
+        "act:BERSERKER",
+        "time:80+d80",
+        "values:STR[2] | CON[2] | LIGHT[1] | RES_ACID[1] | RES_DARK[1] | RES_FIRE[1]",
+        "brand:ACID_3",
+        "slay:DRAGON_3",
+        "slay:TROLL_3",
+        "slay:DEMON_5"
+      ],
+      "activation": {
+        "id": "BERSERKER",
+        "recharge": "80+d80",
+        "effect_directives": [
+          "aim:0",
+          "level:20",
+          "power:10",
+          "effect:TIMED_INC:SHERO",
+          "dice:50+1d50"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Broad Axe 'Barukkheled'",
+      "native_type": "polearm",
+      "base_kind": "Broad Axe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "12:20 to 75",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d6) (+13,+19) <+3>",
+      "properties": [
+        "attack:2d6:13:19",
+        "armor:0:0",
+        "flags:SEE_INVIS",
+        "values:CON[3]",
+        "slay:EVIL_2",
+        "slay:TROLL_3",
+        "slay:GIANT_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Battle Axe of Balli Stonehand",
+      "native_type": "polearm",
+      "base_kind": "Battle Axe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(3d8) (+8,+11) [+5] <+3, +1>",
+      "properties": [
+        "attack:3d8:8:11",
+        "armor:0:5",
+        "flags:FREE_ACT | PROT_BLIND | FEATHER | SEE_INVIS | REGEN",
+        "values:STR[3] | CON[3] | STEALTH[1] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1]",
+        "values:RES_COLD[1]",
+        "slay:DEMON_3",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Battle Axe 'Lotharang'",
+      "native_type": "polearm",
+      "base_kind": "Battle Axe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(2d8) (+14,+13) <+3, +1>",
+      "properties": [
+        "attack:2d8:14:13",
+        "armor:0:0",
+        "act:CURE_SERIOUS",
+        "time:3+d3",
+        "values:STR[3] | DEX[3] | BLOWS[1] | RES_DISEN[1]",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": {
+        "id": "CURE_SERIOUS",
+        "recharge": "3+d3",
+        "effect_directives": [
+          "aim:0",
+          "level:25",
+          "power:6",
+          "effect:HEAL_HP",
+          "dice:40",
+          "effect:CURE:BLIND",
+          "effect:CURE:CUT",
+          "effect:CURE:CONFUSED"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Lochaber Axe 'Mundwine'",
+      "native_type": "polearm",
+      "base_kind": "Lochaber Axe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "12:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(3d10) (+12,+17)",
+      "properties": [
+        "attack:3d10:12:17",
+        "armor:0:0",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "slay:EVIL_2",
+        "slay:ANIMAL_2",
+        "slay:DEMON_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Great Axe of Durin",
+      "native_type": "polearm",
+      "base_kind": "Great Axe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "1:40 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(4d4) (+10,+20) [+15] <+3, -1, +5>",
+      "properties": [
+        "attack:4d4:10:20",
+        "armor:0:15",
+        "flags:FREE_ACT | PROT_FEAR",
+        "values:TUNNEL[5] | STR[3] | CON[3] | STEALTH[-1]",
+        "values:RES_ACID[1] | RES_FIRE[1] | RES_LIGHT[1] | RES_DARK[1] | RES_CHAOS[1]",
+        "brand:ACID_3",
+        "brand:FIRE_3",
+        "slay:DRAGON_5",
+        "slay:DEMON_3",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Great Axe of Eönwë",
+      "native_type": "polearm",
+      "base_kind": "Great Axe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "1:40 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(5d4) (+15,+18) [+8] <+2>",
+      "properties": [
+        "attack:5d4:15:18",
+        "armor:0:8",
+        "flags:PROT_FEAR | FREE_ACT | SEE_INVIS | BLESSED",
+        "values:STR[2] | INT[2] | WIS[2] | DEX[2] | CON[2] | RES_COLD[3]",
+        "brand:COLD_3",
+        "slay:EVIL_2",
+        "slay:UNDEAD_3",
+        "slay:DEMON_5",
+        "slay:ORC_3",
+        "act:LOSKILL",
+        "time:1000"
+      ],
+      "activation": {
+        "id": "LOSKILL",
+        "recharge": "1000",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:25",
+          "effect:MASS_BANISH"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Scythe 'Avavir'",
+      "native_type": "polearm",
+      "base_kind": "Scythe",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "12:45 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(5d3) (+18,+12) [+30] <+3, +1>",
+      "properties": [
+        "attack:5d3:18:12",
+        "armor:0:30",
+        "flags:FREE_ACT | SEE_INVIS",
+        "act:RECALL",
+        "time:200",
+        "values:DEX[3] | SPEED[3] | LIGHT[1] | RES_FIRE[1] | RES_COLD[1] | RES_LIGHT[1]",
+        "brand:FIRE_3",
+        "brand:COLD_3"
+      ],
+      "activation": {
+        "id": "RECALL",
+        "recharge": "200",
+        "effect_directives": [
+          "aim:0",
+          "level:20",
+          "power:15",
+          "effect:RECALL"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Glaive of Pain",
+      "native_type": "polearm",
+      "base_kind": "Glaive",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "4:30 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(6d9) (+0,+30)",
+      "properties": [
+        "attack:6d9:0:30",
+        "armor:0:0"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Lance of the Eorlingas",
+      "native_type": "polearm",
+      "base_kind": "Lance",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "4:20 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(2d17) (+3,+21) <+2>",
+      "properties": [
+        "attack:2d17:3:21",
+        "armor:0:0",
+        "flags:PROT_FEAR | SEE_INVIS",
+        "values:STR[2] | DEX[2] | SPEED[2]",
+        "slay:EVIL_2",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Lead-Filled Mace 'Turmil'",
+      "native_type": "hafted",
+      "base_kind": "Lead-Filled Mace",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "7:20 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(4d4) (+10,+11) [+8] <+4, +1>",
+      "properties": [
+        "attack:4d4:10:11",
+        "armor:0:8",
+        "flags:BLESSED | REGEN",
+        "act:DRAIN_LIFE1",
+        "time:40",
+        "values:WIS[4] | INFRA[4] | LIGHT[1] | RES_COLD[3] | RES_LIGHT[1]",
+        "brand:COLD_3",
+        "slay:ORC_3"
+      ],
+      "activation": {
+        "id": "DRAIN_LIFE1",
+        "recharge": "40",
+        "effect_directives": [
+          "aim:1",
+          "level:20",
+          "power:9",
+          "effect:BOLT:MON_DRAIN",
+          "dice:90"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Short Bow of Amrod",
+      "native_type": "bow",
+      "base_kind": "Short Bow",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:SHOOTS_ARROWS"
+      ],
+      "allocation": "10:30 to 100",
+      "artifact_source_level": 25,
+      "runtime_display_parameters": "(x4) (+12,+15) <+2>",
+      "properties": [
+        "attack:0d0:12:15",
+        "armor:0:0",
+        "flags:REGEN",
+        "values:STR[2] | CON[2] | MIGHT[2] | RES_FIRE[1] | RES_ELEC[1] | RES_COLD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Short Bow of Amras",
+      "native_type": "bow",
+      "base_kind": "Short Bow",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:SHOOTS_ARROWS"
+      ],
+      "allocation": "10:30 to 80",
+      "artifact_source_level": 25,
+      "runtime_display_parameters": "(x3) (+12,+15) <+2, +1, +5>",
+      "properties": [
+        "attack:0d0:12:15",
+        "armor:0:0",
+        "flags:SLOW_DIGEST",
+        "values:INT[2] | WIS[2] | DEX[2] | SHOTS[5] | MIGHT[1] | SPEED[1]",
+        "values:RES_FIRE[1] | RES_ELEC[1] | RES_COLD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Long Bow 'Belthronding'",
+      "native_type": "bow",
+      "base_kind": "Long Bow",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:SHOOTS_ARROWS"
+      ],
+      "allocation": "5:40 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "(x3) (+20,+22) <+3, +1, +10>",
+      "properties": [
+        "attack:0d0:20:22",
+        "armor:0:0",
+        "values:DEX[3] | SPEED[1] | STEALTH[1] | SHOTS[10] | RES_DISEN[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Long Bow of Bard",
+      "native_type": "bow",
+      "base_kind": "Long Bow",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:SHOOTS_ARROWS"
+      ],
+      "allocation": "5:40 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(x5) (+17,+19) <+1, +2>",
+      "properties": [
+        "attack:0d0:17:19",
+        "armor:0:0",
+        "flags:FREE_ACT | ",
+        "values:MIGHT[2] | DEX[1] | SPEED[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Light Crossbow 'Cubragol'",
+      "native_type": "bow",
+      "base_kind": "Light Crossbow",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:SHOOTS_BOLTS"
+      ],
+      "allocation": "4:50 to 127",
+      "artifact_source_level": 50,
+      "runtime_display_parameters": "(x3) (+10,+14) <+10>",
+      "properties": [
+        "attack:0d0:10:14",
+        "armor:0:0",
+        "values:SPEED[10] | RES_FIRE[1]",
+        "brand:FIRE_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Heavy Crossbow of Umbar",
+      "native_type": "bow",
+      "base_kind": "Heavy Crossbow",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:SHOOTS_BOLTS"
+      ],
+      "allocation": "5:60 to 127",
+      "artifact_source_level": 45,
+      "runtime_display_parameters": "(x6) (+18,+18) <+1, +2>",
+      "properties": [
+        "attack:4d1:18:18",
+        "armor:0:0",
+        "flags:AGGRAVATE | PROT_BLIND",
+        "act:ARROW",
+        "time:20+d20",
+        "values:MIGHT[2] | STR[1] | CON[1] | RES_LIGHT[1] | RES_DARK[1] | RES_ELEC[1]"
+      ],
+      "activation": {
+        "id": "ARROW",
+        "recharge": "20+d20",
+        "effect_directives": [
+          "aim:1",
+          "level:38",
+          "power:11",
+          "effect:BOLT:ARROW",
+          "dice:150"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Pick of Erebor",
+      "native_type": "digger",
+      "base_kind": "Pick",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:DIG_2"
+      ],
+      "allocation": "20:55 to 100",
+      "artifact_source_level": 55,
+      "runtime_display_parameters": "(4d3) (+5,+20) <+3, +5, +1>",
+      "properties": [
+        "attack:4d3:5:20",
+        "armor:0:0",
+        "flags:SUST_STR",
+        "values:TUNNEL[5] | STR[3] | CON[3] | LIGHT[1]",
+        "values:RES_CHAOS[1] | RES_LIGHT[1] | RES_DARK[1]",
+        "brand:ACID_3",
+        "slay:ORC_3",
+        "slay:TROLL_3",
+        "slay:DEMON_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Mattock of Náin",
+      "native_type": "digger",
+      "base_kind": "Mattock",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:DIG_3"
+      ],
+      "allocation": "12:60 to 100",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "(2d8) (+12,+18) <+4, +6>",
+      "properties": [
+        "attack:2d8:12:18",
+        "armor:0:0",
+        "act:STONE_TO_MUD",
+        "time:2",
+        "values:TUNNEL[6] | SEARCH[4] | INFRA[4] | STR[4] | RES_DARK[1] | RES_DISEN[1]",
+        "slay:ORC_3",
+        "slay:TROLL_3",
+        "slay:GIANT_3",
+        "slay:DRAGON_3"
+      ],
+      "activation": {
+        "id": "STONE_TO_MUD",
+        "recharge": "2",
+        "effect_directives": [
+          "aim:1",
+          "level:5",
+          "power:6",
+          "effect:LINE:KILL_WALL",
+          "dice:20+1d30"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Pair of Leather Boots of Fëanor",
+      "native_type": "boots",
+      "base_kind": "Pair of Leather Boots",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "1:40 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "[2,+20] <+15>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:2:20",
+        "values:SPEED[15] | RES_NEXUS[1]",
+        "act:HASTE1",
+        "time:200"
+      ],
+      "activation": {
+        "id": "HASTE1",
+        "recharge": "200",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:10",
+          "effect:TIMED_INC:FAST:0:5",
+          "dice:20+1d20"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Pair of Leather Boots 'Dal-i-thalion'",
+      "native_type": "boots",
+      "base_kind": "Pair of Leather Boots",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "4:50 to 100",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "[2,+15] <+5>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:2:15",
+        "flags:FREE_ACT",
+        "flags:PROT_CONF | SUST_CON",
+        "values:DEX[5] | SPEED[5] | RES_NETHER[1]",
+        "act:REM_FEAR_POIS",
+        "time:5"
+      ],
+      "activation": {
+        "id": "REM_FEAR_POIS",
+        "recharge": "5",
+        "effect_directives": [
+          "aim:0",
+          "level:10",
+          "power:3",
+          "effect:CURE:AFRAID",
+          "effect:CURE:POISONED"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Pair of Leather Boots of Wormtongue",
+      "native_type": "boots",
+      "base_kind": "Pair of Leather Boots",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "8:15 to 80",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "(-1,-1) [2,+0] <+2, +1>",
+      "properties": [
+        "attack:1d1:-1:-1",
+        "armor:2:0",
+        "flags:FEATHER | TRAP_IMMUNE",
+        "values:MOVES[1] | INT[2] | DEX[2] | STEALTH[2]",
+        "act:TELE_PHASE",
+        "time:20"
+      ],
+      "activation": {
+        "id": "TELE_PHASE",
+        "recharge": "20",
+        "effect_directives": [
+          "aim:0",
+          "level:8",
+          "power:5",
+          "effect:TELEPORT",
+          "dice:10"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Pair of Leather Boots of Radagast",
+      "native_type": "boots",
+      "base_kind": "Pair of Leather Boots",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "8:15 to 70",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "[2,+12] <+1, +3, +5>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:2:12",
+        "flags:FREE_ACT | FEATHER",
+        "values:INFRA[5] | STEALTH[3] | WIS[1] | RES_COLD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Pair of Steel Shod Boots of Thrór",
+      "native_type": "boots",
+      "base_kind": "Pair of Steel Shod Boots",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_FIRE"
+      ],
+      "allocation": "5:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "[7,+20] <+3, -1>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:7:20",
+        "flags:PROT_FEAR",
+        "values:STR[3] | CON[3] | SPEED[3] | STEALTH[-1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Pair of Mithril Shod Boots 'Stormwalker'",
+      "native_type": "boots",
+      "base_kind": "Pair of Mithril Shod Boots",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID | IGNORE_FIRE"
+      ],
+      "allocation": "3:60 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "[8,+24] <+6>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:8:24",
+        "values:SPEED[6] | RES_ELEC[3] | RES_SOUND[1]",
+        "act:BERSERKER",
+        "time:100"
+      ],
+      "activation": {
+        "id": "BERSERKER",
+        "recharge": "100",
+        "effect_directives": [
+          "aim:0",
+          "level:20",
+          "power:10",
+          "effect:TIMED_INC:SHERO",
+          "dice:50+1d50"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Hard Leather Cap of Thranduil",
+      "native_type": "helm",
+      "base_kind": "Hard Leather Cap",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "14:40 to 100",
+      "artifact_source_level": 50,
+      "runtime_display_parameters": "[2,+10] <+2>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:2:10",
+        "flags:PROT_BLIND | TELEPATHY",
+        "values:INT[2] | WIS[2]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Metal Cap of Thengel",
+      "native_type": "helm",
+      "base_kind": "Metal Cap",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "18:10 to 100",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "[3,+12] <+3>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:3:12",
+        "flags:PROT_CONF",
+        "values:WIS[3]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Metal Cap of Celebrimbor",
+      "native_type": "helm",
+      "base_kind": "Metal Cap",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "8:55 to 100",
+      "artifact_source_level": 55,
+      "runtime_display_parameters": "[3,+18] <+2, +3>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:3:18",
+        "values:INT[2] | DEX[2] | SEARCH[3]",
+        "values:RES_FIRE[1] | RES_ACID[1] | RES_DISEN[1] | RES_SHARD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Iron Helm of Dor-Lómin",
+      "native_type": "helm",
+      "base_kind": "Iron Helm",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:40 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "[7,+20] <+4, +2, -1>",
+      "properties": [
+        "attack:1d3:0:0",
+        "armor:7:20",
+        "flags:PROT_FEAR",
+        "flags:SEE_INVIS | TELEPATHY",
+        "values:STR[4] | CON[4] | DEX[2] | STEALTH[-1]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Iron Helm 'Holhenneth'",
+      "native_type": "helm",
+      "base_kind": "Iron Helm",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "18:20 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "[7,+10] <+2>",
+      "properties": [
+        "attack:1d3:0:0",
+        "armor:7:10",
+        "flags:PROT_BLIND | PROT_CONF | SEE_INVIS",
+        "values:INT[2] | WIS[2] | SEARCH[2]",
+        "act:DETECT_ALL",
+        "time:55+d55"
+      ],
+      "activation": {
+        "id": "DETECT_ALL",
+        "recharge": "55+d55",
+        "effect_directives": [
+          "aim:0",
+          "level:20",
+          "power:10",
+          "effect:DETECT_GOLD",
+          "effect-yx:22:40",
+          "effect:SENSE_OBJECTS",
+          "effect-yx:22:40",
+          "effect:DETECT_INVISIBLE_MONSTERS",
+          "effect-yx:22:40",
+          "effect:DETECT_VISIBLE_MONSTERS",
+          "effect-yx:22:40",
+          "effect:MAP_AREA",
+          "effect-yx:11:11"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Iron Helm of Gorlim",
+      "native_type": "helm",
+      "base_kind": "Iron Helm",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "18:20 to 75",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(+8,+8) [7,+10] <-3, -5>",
+      "properties": [
+        "attack:1d3:8:8",
+        "armor:7:10",
+        "flags:PROT_FEAR | ",
+        "flags:SEE_INVIS | FREE_ACT | AGGRAVATE",
+        "values:INT[-3] | WIS[-3] | SEARCH[-5]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Steel Helm of Hammerhand",
+      "native_type": "helm",
+      "base_kind": "Steel Helm",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "11:40 to 127",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "[9,+20] <+3, -2>",
+      "properties": [
+        "attack:1d3:0:0",
+        "armor:9:20",
+        "flags:FREE_ACT",
+        "values:STR[3] | DEX[3] | CON[3] | STEALTH[-2]",
+        "values:RES_ACID[1] | RES_NEXUS[1] | RES_COLD[1] | RES_DARK[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Iron Crown of Berúthiel",
+      "native_type": "crown",
+      "base_kind": "Iron Crown",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "8:45 to 100",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "[0,+20] <-3, -5>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:0:20",
+        "flags:FREE_ACT | SEE_INVIS | TELEPATHY",
+        "values:CON[-5] | STR[-3] | DEX[-3]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Golden Crown of Gondor",
+      "native_type": "crown",
+      "base_kind": "Golden Crown",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID"
+      ],
+      "allocation": "5:45 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "[0,+15] <+3, +2, +1>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:0:15",
+        "flags:PROT_BLIND | PROT_CONF | PROT_STUN",
+        "flags:SEE_INVIS | REGEN",
+        "values:STR[3] | CON[3] | WIS[2] | LIGHT[1]",
+        "values:RES_COLD[1] | RES_FIRE[1] | RES_LIGHT[1]",
+        "act:HEAL1",
+        "time:250"
+      ],
+      "activation": {
+        "id": "HEAL1",
+        "recharge": "250",
+        "effect_directives": [
+          "aim:0",
+          "level:60",
+          "power:13",
+          "effect:HEAL_HP",
+          "dice:500",
+          "effect:CURE:CUT"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Jewel Encrusted Crown of Númenor",
+      "native_type": "crown",
+      "base_kind": "Jewel Encrusted Crown",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID"
+      ],
+      "allocation": "5:60 to 127",
+      "artifact_source_level": 60,
+      "runtime_display_parameters": "[0,+18] <+3, +2, +1>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:0:18",
+        "flags:SEE_INVIS | FREE_ACT | PROT_STUN | PROT_BLIND",
+        "values:INT[3] | DEX[2] | SEARCH[3] | LIGHT[1]",
+        "values:RES_SHARD[1] | RES_COLD[1] | RES_LIGHT[1] | RES_DARK[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Soft Leather Armour 'Hithlomir'",
+      "native_type": "soft armour",
+      "base_kind": "Soft Leather Armour",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "20:20 to 80",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "[10,+20] <+3>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:10:20",
+        "values:STEALTH[3] | RES_DARK[1] | RES_NETHER[1]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Hard Leather Armour of Himring",
+      "native_type": "soft armour",
+      "base_kind": "Hard Leather Armour",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "20:25 to 90",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "[20,+15]",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:20:15",
+        "values:RES_CHAOS[1] | RES_NETHER[1] | RES_POIS[1]",
+        "act:PROTEVIL",
+        "time:100+d100"
+      ],
+      "activation": {
+        "id": "PROTEVIL",
+        "recharge": "100+d100",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:6",
+          "effect:TIMED_INC:PROTEVIL",
+          "dice:$B+1d25",
+          "expr:B:PLAYER_LEVEL:* 3"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Leather Scale Mail 'Thalkettoth'",
+      "native_type": "soft armour",
+      "base_kind": "Leather Scale Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "20:30 to 100",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(-1) [20,+25] <+3>",
+      "properties": [
+        "attack:1d1:-1:0",
+        "armor:20:25",
+        "flags:FREE_ACT",
+        "values:DEX[3] | SPEED[3] | RES_ACID[1] | RES_SHARD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Chain Mail of Arvedui",
+      "native_type": "hard armour",
+      "base_kind": "Chain Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "30:20 to 75",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(-2) [40,+15] <+2>",
+      "properties": [
+        "attack:1d4:-2:0",
+        "armor:40:15",
+        "values:STR[2] | RES_SHARD[1] | RES_NEXUS[1]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Augmented Chain Mail of Caspanion",
+      "native_type": "hard armour",
+      "base_kind": "Augmented Chain Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "11:35 to 100",
+      "artifact_source_level": 25,
+      "runtime_display_parameters": "(-2) [45,+20] <+2, +3>",
+      "properties": [
+        "attack:1d4:-2:0",
+        "armor:45:20",
+        "flags:PROT_CONF",
+        "values:INT[2] | WIS[2] | CON[3] | RES_ACID[1] | RES_POIS[1]",
+        "act:DESTROY_DOORS",
+        "time:10"
+      ],
+      "activation": {
+        "id": "DESTROY_DOORS",
+        "recharge": "10",
+        "effect_directives": [
+          "aim:0",
+          "level:5",
+          "power:6",
+          "effect:TOUCH:KILL_DOOR"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Metal Brigandine Armour of the Rohirrim",
+      "native_type": "hard armour",
+      "base_kind": "Metal Brigandine Armour",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "30:45 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "[50,+15] <+2>",
+      "properties": [
+        "attack:1d4:0:0",
+        "armor:50:15",
+        "flags:PROT_FEAR | PROT_CONF",
+        "values:STR[2] | DEX[2]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_SOUND[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Full Plate Armour of Isildur",
+      "native_type": "hard armour",
+      "base_kind": "Full Plate Armour",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "30:55 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "[75,+25] <+1>",
+      "properties": [
+        "attack:2d4:0:0",
+        "armor:75:25",
+        "flags:PROT_CONF",
+        "values:CON[1] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "values:RES_SOUND[1] | RES_NEXUS[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Mithril Chain Mail 'Belegennon'",
+      "native_type": "hard armour",
+      "base_kind": "Mithril Chain Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID"
+      ],
+      "allocation": "30:55 to 127",
+      "artifact_source_level": 20,
+      "runtime_display_parameters": "(-1) [35,+20] <+5>",
+      "properties": [
+        "attack:1d4:-1:0",
+        "armor:35:20",
+        "values:DAM_RED[5]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+        "act:TELE_PHASE",
+        "time:2"
+      ],
+      "activation": {
+        "id": "TELE_PHASE",
+        "recharge": "2",
+        "effect_directives": [
+          "aim:0",
+          "level:8",
+          "power:5",
+          "effect:TELEPORT",
+          "dice:10"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Mithril Plate Mail of Celeborn",
+      "native_type": "hard armour",
+      "base_kind": "Mithril Plate Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID"
+      ],
+      "allocation": "30:65 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "(-3) [65,+25] <+3>",
+      "properties": [
+        "attack:2d4:-3:0",
+        "armor:65:25",
+        "values:STR[3] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "values:RES_DARK[1] | RES_DISEN[1]",
+        "act:BANISHMENT",
+        "time:500"
+      ],
+      "activation": {
+        "id": "BANISHMENT",
+        "recharge": "500",
+        "effect_directives": [
+          "aim:0",
+          "level:50",
+          "power:20",
+          "effect:BANISH"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Adamantite Plate Mail 'Soulkeeper'",
+      "native_type": "hard armour",
+      "base_kind": "Adamantite Plate Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID"
+      ],
+      "allocation": "11:75 to 127",
+      "artifact_source_level": 75,
+      "runtime_display_parameters": "(-4) [90,+20] <+2>",
+      "properties": [
+        "attack:2d4:-4:0",
+        "armor:90:20",
+        "flags:HOLD_LIFE | SUST_CON | PROT_FEAR",
+        "values:CON[2] | RES_ACID[1] | RES_COLD[1] | RES_DARK[1] | RES_NETHER[1]",
+        "values:RES_NEXUS[1] | RES_CHAOS[1]",
+        "act:HEAL2",
+        "time:444"
+      ],
+      "activation": {
+        "id": "HEAL2",
+        "recharge": "444",
+        "effect_directives": [
+          "aim:0",
+          "level:80",
+          "power:16",
+          "effect:HEAL_HP",
+          "dice:1000",
+          "effect:CURE:CUT"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Cloak 'Colluin'",
+      "native_type": "cloak",
+      "base_kind": "Cloak",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "2:5 to 100",
+      "artifact_source_level": 12,
+      "runtime_display_parameters": "[1,+15]",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:1:15",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+        "act:RESIST_ALL",
+        "time:111"
+      ],
+      "activation": {
+        "id": "RESIST_ALL",
+        "recharge": "111",
+        "effect_directives": [
+          "aim:0",
+          "level:15",
+          "power:10",
+          "effect:SET_VALUE",
+          "dice:20+1d20",
+          "effect:TIMED_INC:OPP_ACID",
+          "effect:TIMED_INC:OPP_ELEC",
+          "effect:TIMED_INC:OPP_FIRE",
+          "effect:TIMED_INC:OPP_COLD",
+          "effect:TIMED_INC:OPP_POIS",
+          "effect:CLEAR_VALUE"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Cloak 'Holcolleth'",
+      "native_type": "cloak",
+      "base_kind": "Cloak",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:5 to 100",
+      "artifact_source_level": 13,
+      "runtime_display_parameters": "[1,+4] <+2, +3>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:1:4",
+        "values:STEALTH[3] | INT[2] | WIS[2] | RES_ACID[1]",
+        "act:SLEEPII",
+        "time:55"
+      ],
+      "activation": {
+        "id": "SLEEPII",
+        "recharge": "55",
+        "effect_directives": [
+          "aim:0",
+          "level:12",
+          "power:8",
+          "effect:TOUCH_AWARE:SLEEP_ALL",
+          "dice:$B",
+          "expr:B:PLAYER_LEVEL:* 10 + 500"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Cloak of Thingol",
+      "native_type": "cloak",
+      "base_kind": "Cloak",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:5 to 100",
+      "artifact_source_level": 62,
+      "runtime_display_parameters": "[1,+18] <+3>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:1:18",
+        "flags:FREE_ACT",
+        "values:DEX[3] | RES_ACID[1] | RES_FIRE[1] | RES_COLD[1]",
+        "act:RECHARGE",
+        "time:70"
+      ],
+      "activation": {
+        "id": "RECHARGE",
+        "recharge": "70",
+        "effect_directives": [
+          "aim:0",
+          "level:60",
+          "power:11",
+          "effect:RECHARGE",
+          "dice:10"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Cloak of Thorongil",
+      "native_type": "cloak",
+      "base_kind": "Cloak",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "10:5 to 75",
+      "artifact_source_level": 5,
+      "runtime_display_parameters": "[1,+10]",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:1:10",
+        "flags:FREE_ACT | PROT_FEAR | SEE_INVIS",
+        "values:RES_ACID[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Cloak 'Colannon'",
+      "native_type": "cloak",
+      "base_kind": "Cloak",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:5 to 100",
+      "artifact_source_level": 26,
+      "runtime_display_parameters": "[1,+15] <+2>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:1:15",
+        "values:STEALTH[2] | SPEED[2] | RES_NEXUS[1]",
+        "act:TELE_LONG",
+        "time:45"
+      ],
+      "activation": {
+        "id": "TELE_LONG",
+        "recharge": "45",
+        "effect_directives": [
+          "aim:0",
+          "level:25",
+          "power:6",
+          "effect:TELEPORT",
+          "dice:M60"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Elven Cloak of Lúthien",
+      "native_type": "cloak",
+      "base_kind": "Elven Cloak",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "2:40 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "[6,+20] <+4, +3, +2>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:6:20",
+        "values:INT[4] | WIS[4] | STEALTH[3] | SPEED[2]",
+        "values:RES_ACID[1] | RES_FIRE[1] | RES_COLD[1]",
+        "act:RESTORE_LIFE",
+        "time:250"
+      ],
+      "activation": {
+        "id": "RESTORE_LIFE",
+        "recharge": "250",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:8",
+          "effect:RESTORE_EXP"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Ethereal Cloak of Tuor",
+      "native_type": "cloak",
+      "base_kind": "Ethereal Cloak",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD "
+      ],
+      "allocation": "2:70 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "[6,+12] <+4>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:6:12",
+        "flags:FREE_ACT | SEE_INVIS",
+        "values:STEALTH[4] | DEX[4] | RES_ACID[3]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Set of Leather Gloves 'Cambeleg'",
+      "native_type": "gloves",
+      "base_kind": "Set of Leather Gloves",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:10 to 100",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "(+8,+8) [1,+15] <+2>",
+      "properties": [
+        "attack:0d0:8:8",
+        "armor:1:15",
+        "flags:FREE_ACT | ",
+        "values:STR[2] | CON[2]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Set of Leather Gloves 'Cammithrim'",
+      "native_type": "gloves",
+      "base_kind": "Set of Leather Gloves",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "18:10 to 80",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "(+5,+5) [1,+10] <+1>",
+      "properties": [
+        "attack:0d0:5:5",
+        "armor:1:10",
+        "flags:FREE_ACT | SUST_CON",
+        "values:LIGHT[1] | RES_LIGHT[1]",
+        "act:MISSILE",
+        "time:2"
+      ],
+      "activation": {
+        "id": "MISSILE",
+        "recharge": "2",
+        "effect_directives": [
+          "aim:1",
+          "level:5",
+          "power:3",
+          "effect:BOLT_OR_BEAM:MISSILE",
+          "dice:3d4"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Set of Gauntlets 'Paurhach'",
+      "native_type": "gloves",
+      "base_kind": "Set of Gauntlets",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "40:10 to 60",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "[3,+14]",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:3:14",
+        "flags:REGEN",
+        "values:RES_FIRE[1]",
+        "act:FIRE_BOLT",
+        "time:8+d8"
+      ],
+      "activation": {
+        "id": "FIRE_BOLT",
+        "recharge": "8+d8",
+        "effect_directives": [
+          "aim:1",
+          "level:1",
+          "power:5",
+          "effect:BOLT:FIRE",
+          "dice:9d8"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Set of Gauntlets 'Paurnimmen'",
+      "native_type": "gloves",
+      "base_kind": "Set of Gauntlets",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:50 to 127",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "[3,+14]",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:3:14",
+        "flags:SLOW_DIGEST",
+        "values:RES_COLD[1]",
+        "brand:COLD_2",
+        "act:COLD_BOLT",
+        "time:7+d7"
+      ],
+      "activation": {
+        "id": "COLD_BOLT",
+        "recharge": "7+d7",
+        "effect_directives": [
+          "aim:1",
+          "level:1",
+          "power:4",
+          "effect:BOLT_OR_BEAM:COLD",
+          "dice:6d8"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Set of Gauntlets 'Pauraegen'",
+      "native_type": "gloves",
+      "base_kind": "Set of Gauntlets",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "23:10 to 75",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "[3,+14] <+1>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:3:14",
+        "values:LIGHT[1] | RES_ELEC[1] | RES_LIGHT[1]",
+        "act:ELEC_BOLT",
+        "time:6+d6"
+      ],
+      "activation": {
+        "id": "ELEC_BOLT",
+        "recharge": "6+d6",
+        "effect_directives": [
+          "aim:1",
+          "level:1",
+          "power:5",
+          "effect:BEAM:ELEC",
+          "dice:6d6"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Set of Gauntlets 'Paurnen'",
+      "native_type": "gloves",
+      "base_kind": "Set of Gauntlets",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "30:10 to 60",
+      "artifact_source_level": 1,
+      "runtime_display_parameters": "(+3,+3) [3,+14]",
+      "properties": [
+        "attack:1d1:3:3",
+        "armor:3:14",
+        "flags:FEATHER",
+        "act:ACID_BOLT",
+        "time:5+d5",
+        "values:RES_ACID[1]"
+      ],
+      "activation": {
+        "id": "ACID_BOLT",
+        "recharge": "5+d5",
+        "effect_directives": [
+          "aim:1",
+          "level:1",
+          "power:4",
+          "effect:BOLT:ACID",
+          "dice:5d8"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Set of Gauntlets 'Camlost'",
+      "native_type": "gloves",
+      "base_kind": "Set of Gauntlets",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "5:10 to 100",
+      "artifact_source_level": 10,
+      "runtime_display_parameters": "(-12,-12) [3,+0] <-3>",
+      "properties": [
+        "attack:1d1:-12:-12",
+        "armor:3:0",
+        "flags:FREE_ACT | DRAIN_EXP | AGGRAVATE",
+        "values:STR[-3] | DEX[-3] | RES_FIRE[1] | RES_DISEN[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Set of Gauntlets of Eöl",
+      "native_type": "gloves",
+      "base_kind": "Set of Gauntlets",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:55 to 127",
+      "artifact_source_level": 55,
+      "runtime_display_parameters": "[3,+14] <+3>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:3:14",
+        "flags:FREE_ACT | FEATHER | AGGRAVATE",
+        "values:INT[3] | RES_ELEC[1] | RES_DARK[1] | RES_POIS[1] | RES_FIRE[3]",
+        "act:MANA_BOLT",
+        "time:30+d30"
+      ],
+      "activation": {
+        "id": "MANA_BOLT",
+        "recharge": "30+d30",
+        "effect_directives": [
+          "aim:1",
+          "level:52",
+          "power:7",
+          "effect:BOLT:MANA",
+          "dice:12d8"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Set of Caestus of Fingolfin",
+      "native_type": "gloves",
+      "base_kind": "Set of Caestus",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "3:40 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "(+10,+10) [5,+20] <+4>",
+      "properties": [
+        "attack:1d1:10:10",
+        "armor:5:20",
+        "flags:FREE_ACT",
+        "values:DEX[4] | RES_ACID[1]",
+        "act:ARROW",
+        "time:30+d30"
+      ],
+      "activation": {
+        "id": "ARROW",
+        "recharge": "30+d30",
+        "effect_directives": [
+          "aim:1",
+          "level:38",
+          "power:11",
+          "effect:BOLT:ARROW",
+          "dice:150"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Wicker Shield of Elros",
+      "native_type": "shield",
+      "base_kind": "Wicker Shield",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "10:50 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "[2,+20] <+1, +4>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:2:20",
+        "flags:PROT_CONF | HOLD_LIFE",
+        "values:CON[4] | WIS[1] | INT[1] | RES_ELEC[1] | RES_SHARD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Small Metal Shield of Thorin",
+      "native_type": "shield",
+      "base_kind": "Small Metal Shield",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "14:40 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "[5,+25] <+3, +4, -1>",
+      "properties": [
+        "attack:1d2:0:0",
+        "armor:5:25",
+        "flags:PROT_FEAR | FREE_ACT",
+        "values:CON[4] | STR[3] | STEALTH[-1] | RES_SOUND[1] | RES_ACID[3] | RES_CHAOS[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Leather Shield of Celegorm",
+      "native_type": "shield",
+      "base_kind": "Leather Shield",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "28:30 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "[8,+20]",
+      "properties": [
+        "attack:1d3:0:0",
+        "armor:8:20",
+        "flags:PROT_BLIND",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+        "values:RES_LIGHT[1] | RES_DARK[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Leather Shield of the Haradrim",
+      "native_type": "shield",
+      "base_kind": "Leather Shield",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "10:35 to 127",
+      "artifact_source_level": 35,
+      "runtime_display_parameters": "(+5,+5) [9,+15] <+2, -2>",
+      "properties": [
+        "attack:1d3:5:5",
+        "armor:9:15",
+        "flags:SUST_STR | SUST_CON | PROT_FEAR | PROT_BLIND",
+        "values:STR[2] | CON[2] | STEALTH[-2] | RES_POIS[1]",
+        "act:BERSERKER",
+        "time:50"
+      ],
+      "activation": {
+        "id": "BERSERKER",
+        "recharge": "50",
+        "effect_directives": [
+          "aim:0",
+          "level:20",
+          "power:10",
+          "effect:TIMED_INC:SHERO",
+          "dice:50+1d50"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Large Metal Shield of Anárion",
+      "native_type": "shield",
+      "base_kind": "Large Metal Shield",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "11:40 to 100",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "[12,+20]",
+      "properties": [
+        "attack:1d5:0:0",
+        "armor:12:20",
+        "flags:SUST_STR | SUST_INT | SUST_WIS | SUST_DEX | SUST_CON",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Knight's Shield of Eärendil",
+      "native_type": "shield",
+      "base_kind": "Knight's Shield",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [],
+      "allocation": "6:65 to 127",
+      "artifact_source_level": 32,
+      "runtime_display_parameters": "[10,+15] <+1>",
+      "properties": [
+        "attack:1d6:0:0",
+        "armor:10:15",
+        "values:RES_DARK[1] | RES_NETHER[1] | RES_ELEC[1] | RES_FIRE[1] | LIGHT[1]",
+        "flags:PROT_BLIND",
+        "act:CURE_TEMP",
+        "time:100"
+      ],
+      "activation": {
+        "id": "CURE_TEMP",
+        "recharge": "100",
+        "effect_directives": [
+          "aim:0",
+          "level:27",
+          "power:9",
+          "effect:CURE:BLIND",
+          "effect:CURE:CUT",
+          "effect:CURE:POISONED",
+          "effect:CURE:STUN",
+          "effect:CURE:CONFUSED"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Mithril Shield of Gil-galad",
+      "native_type": "shield",
+      "base_kind": "Mithril Shield",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID"
+      ],
+      "allocation": "25:70 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "[20,+20] <+5, +1>",
+      "properties": [
+        "attack:1d4:0:0",
+        "armor:20:20",
+        "flags:SUST_WIS | SUST_DEX",
+        "values:WIS[5] | LIGHT[1] | RES_ELEC[1] | RES_ACID[1] | RES_DISEN[1]",
+        "values:RES_DARK[1]",
+        "act:STARLIGHT2",
+        "time:100"
+      ],
+      "activation": {
+        "id": "STARLIGHT2",
+        "recharge": "100",
+        "effect_directives": [
+          "aim:0",
+          "level:30",
+          "power:7",
+          "effect:STAR:LIGHT",
+          "dice:10d8"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Ring of Barahir",
+      "native_type": "ring",
+      "base_kind": "Ring",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "4:50 to 100",
+      "artifact_source_level": 50,
+      "runtime_display_parameters": "<+1>",
+      "properties": [
+        "values:STR[1] | INT[1] | WIS[1] | DEX[1] | CON[1] | STEALTH[1]",
+        "values:RES_POIS[1] | RES_DARK[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Band of Tulkas",
+      "native_type": "ring",
+      "base_kind": "Band",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "2:70 to 127",
+      "artifact_source_level": 60,
+      "runtime_display_parameters": "<+4>",
+      "properties": [
+        "flags:PROT_FEAR | ",
+        "values:STR[4] | DEX[4] | CON[4]",
+        "act:HASTE2",
+        "time:150+d150"
+      ],
+      "activation": {
+        "id": "HASTE2",
+        "recharge": "150+d150",
+        "effect_directives": [
+          "aim:0",
+          "level:60",
+          "power:13",
+          "effect:TIMED_INC:FAST:0:5",
+          "dice:75+1d75"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Ring of Fire 'Narya'",
+      "native_type": "ring",
+      "base_kind": "Ring of Fire",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "2:70 to 127",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "(+2,+2) <+1, +5>",
+      "properties": [
+        "attack:0d0:2:2",
+        "armor:0:0",
+        "flags:FREE_ACT | SEE_INVIS | SLOW_DIGEST | REGEN | TELEPATHY",
+        "flags:SUST_STR | SUST_CON | PROT_FEAR",
+        "act:PROTEVIL",
+        "time:200+4d50",
+        "values:STR[1] | INT[1] | WIS[1] | DEX[1] | CON[1] | SPEED[5] | RES_FIRE[3]"
+      ],
+      "activation": {
+        "id": "PROTEVIL",
+        "recharge": "200+4d50",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:6",
+          "effect:TIMED_INC:PROTEVIL",
+          "dice:$B+1d25",
+          "expr:B:PLAYER_LEVEL:* 3"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Ring of Adamant 'Nenya'",
+      "native_type": "ring",
+      "base_kind": "Ring of Adamant",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "2:80 to 127",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "(+3,+3) <+2, +5>",
+      "properties": [
+        "attack:0d0:3:3",
+        "armor:0:0",
+        "flags:HOLD_LIFE | FREE_ACT | SEE_INVIS | ",
+        "flags:FEATHER | REGEN",
+        "flags:SUST_INT | SUST_WIS | SUST_CON",
+        "flags:PROT_BLIND | TELEPATHY | ",
+        "act:RESTORE_LIFE",
+        "time:200+2d50",
+        "values:STR[2] | INT[2] | WIS[2] | DEX[2] | CON[2] | SPEED[5] | RES_COLD[3]"
+      ],
+      "activation": {
+        "id": "RESTORE_LIFE",
+        "recharge": "200+2d50",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:8",
+          "effect:RESTORE_EXP"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Ring of Firmament 'Vilya'",
+      "native_type": "ring",
+      "base_kind": "Ring of Firmament",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "1:90 to 127",
+      "artifact_source_level": 80,
+      "runtime_display_parameters": "(+5,+5) <+3, +5>",
+      "properties": [
+        "attack:0d0:5:5",
+        "armor:0:0",
+        "flags:HOLD_LIFE | FREE_ACT | SEE_INVIS",
+        "flags:FEATHER | SLOW_DIGEST | REGEN | TELEPATHY",
+        "flags:SUST_DEX | SUST_INT | SUST_CON",
+        "act:HEAL2",
+        "time:200+2d50",
+        "values:STR[3] | INT[3] | WIS[3] | DEX[3] | CON[3] | SPEED[5]",
+        "values:RES_ELEC[3] | RES_POIS[1] | RES_DARK[1]"
+      ],
+      "activation": {
+        "id": "HEAL2",
+        "recharge": "200+2d50",
+        "effect_directives": [
+          "aim:0",
+          "level:80",
+          "power:16",
+          "effect:HEAL_HP",
+          "dice:1000",
+          "effect:CURE:CUT"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Ring of Power 'The One Ring'",
+      "native_type": "ring",
+      "base_kind": "Ring of Power",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "1:100 to 127",
+      "artifact_source_level": 75,
+      "runtime_display_parameters": "(+15,+15) <+5>",
+      "properties": [
+        "attack:0d0:15:15",
+        "armor:0:0",
+        "flags:AGGRAVATE | DRAIN_EXP | SEE_INVIS | REGEN | TELEPATHY | STICKY",
+        "flags:SUST_STR | SUST_DEX | SUST_CON | SUST_INT | SUST_WIS",
+        "values:STR[5] | INT[5] | WIS[5] | DEX[5] | CON[5] | SPEED[5]",
+        "values:RES_FIRE[3] | RES_COLD[3] | RES_ELEC[3] | RES_ACID[3] | RES_DARK[1]",
+        "values:RES_DISEN[1] | RES_POIS[1] | RES_NETHER[1]",
+        "act:BIZARRE",
+        "time:200+9d50"
+      ],
+      "activation": {
+        "id": "BIZARRE",
+        "recharge": "200+9d50",
+        "effect_directives": [
+          "aim:1",
+          "level:80",
+          "power:20",
+          "effect:BIZARRE"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Amulet of Carlammas",
+      "native_type": "amulet",
+      "base_kind": "Amulet",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "10:50 to 100",
+      "artifact_source_level": 30,
+      "runtime_display_parameters": "<+1, +3>",
+      "properties": [
+        "act:PROTEVIL",
+        "time:225+d225",
+        "values:CON[3] | STR[1] | RES_FIRE[1]"
+      ],
+      "activation": {
+        "id": "PROTEVIL",
+        "recharge": "225+d225",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:6",
+          "effect:TIMED_INC:PROTEVIL",
+          "dice:$B+1d25",
+          "expr:B:PLAYER_LEVEL:* 3"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Pendant of Ingwë",
+      "native_type": "amulet",
+      "base_kind": "Pendant",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "3:65 to 127",
+      "artifact_source_level": 65,
+      "runtime_display_parameters": "<+3, +4>",
+      "properties": [
+        "flags:SEE_INVIS | FREE_ACT | PROT_CONF",
+        "values:INT[3] | WIS[3] | INFRA[4] | RES_ACID[1] | RES_COLD[1] | RES_ELEC[1]",
+        "act:DISPEL_EVIL",
+        "time:50+d50"
+      ],
+      "activation": {
+        "id": "DISPEL_EVIL",
+        "recharge": "50+d50",
+        "effect_directives": [
+          "aim:0",
+          "level:65",
+          "power:12",
+          "effect:PROJECT_LOS:DISP_EVIL:0:1",
+          "dice:$B",
+          "expr:B:PLAYER_LEVEL:* 5"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Necklace of the Dwarves",
+      "native_type": "amulet",
+      "base_kind": "Necklace",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "2:50 to 127",
+      "artifact_source_level": 50,
+      "runtime_display_parameters": "<+3, +5, +1>",
+      "properties": [
+        "flags:SEE_INVIS | FREE_ACT | REGEN | PROT_FEAR | ",
+        "values:STR[3] | CON[3] | INFRA[5] | LIGHT[1]"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Elfstone 'Elessar'",
+      "native_type": "amulet",
+      "base_kind": "Elfstone",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "2:60 to 127",
+      "artifact_source_level": 60,
+      "runtime_display_parameters": "[+10] <+2>",
+      "properties": [
+        "attack:0d0:0:0",
+        "armor:0:10",
+        "flags:PROT_FEAR",
+        "values:STR[2] | WIS[2] | SPEED[2] | RES_FIRE[1] | RES_POIS[1]",
+        "act:HEAL1",
+        "time:200"
+      ],
+      "activation": {
+        "id": "HEAL1",
+        "recharge": "200",
+        "effect_directives": [
+          "aim:0",
+          "level:60",
+          "power:13",
+          "effect:HEAL_HP",
+          "dice:500",
+          "effect:CURE:CUT"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Jewel 'Evenstar'",
+      "native_type": "amulet",
+      "base_kind": "Jewel",
+      "base_resolution": "artifact-created kind",
+      "base_kind_flags": [],
+      "allocation": "2:30 to 70",
+      "artifact_source_level": 40,
+      "runtime_display_parameters": "<+2>",
+      "properties": [
+        "flags:HOLD_LIFE | SUST_CON | SUST_WIS | REGEN",
+        "values:WIS[2] | RES_DARK[1] | RES_COLD[1] | RES_NETHER[1]",
+        "act:RESTORE_LIFE",
+        "time:150"
+      ],
+      "activation": {
+        "id": "RESTORE_LIFE",
+        "recharge": "150",
+        "effect_directives": [
+          "aim:0",
+          "level:40",
+          "power:8",
+          "effect:RESTORE_EXP"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Multi-Hued Dragon Scale Mail 'Razorback'",
+      "native_type": "dragon armour",
+      "base_kind": "Multi-Hued Dragon Scale Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD"
+      ],
+      "allocation": "11:90 to 127",
+      "artifact_source_level": 60,
+      "runtime_display_parameters": "(-4) [50,+25] <+1>",
+      "properties": [
+        "attack:2d4:-4:0",
+        "armor:50:25",
+        "flags:FREE_ACT | SEE_INVIS | AGGRAVATE",
+        "values:LIGHT[1] | RES_ELEC[3] | RES_DISEN[1] | RES_ACID[1] | RES_FIRE[1]",
+        "values:RES_COLD[1] | RES_POIS[1] | RES_LIGHT[1] | RES_DARK[1]",
+        "act:STAR_BALL",
+        "time:50"
+      ],
+      "activation": {
+        "id": "STAR_BALL",
+        "recharge": "50",
+        "effect_directives": [
+          "aim:0",
+          "level:60",
+          "power:18",
+          "effect:STAR_BALL:ELEC:3",
+          "dice:150"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Balance Dragon Scale Mail 'Mediator'",
+      "native_type": "dragon armour",
+      "base_kind": "Balance Dragon Scale Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD"
+      ],
+      "allocation": "8:95 to 127",
+      "artifact_source_level": 60,
+      "runtime_display_parameters": "(-4) [60,+25]",
+      "properties": [
+        "attack:2d4:-4:0",
+        "armor:60:25",
+        "flags:FREE_ACT | SLOW_DIGEST | REGEN | ",
+        "values:RES_CHAOS[1] | RES_DISEN[1] | RES_SHARD[1] | RES_SOUND[1] | RES_NEXUS[1]",
+        "act:STAR_BALL",
+        "time:50"
+      ],
+      "activation": {
+        "id": "STAR_BALL",
+        "recharge": "50",
+        "effect_directives": [
+          "aim:0",
+          "level:60",
+          "power:18",
+          "effect:STAR_BALL:ELEC:3",
+          "dice:150"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Power Dragon Scale Mail 'Bladeturner'",
+      "native_type": "dragon armour",
+      "base_kind": "Power Dragon Scale Mail",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:PROT_CONF",
+        "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD"
+      ],
+      "allocation": "6:100 to 127",
+      "artifact_source_level": 55,
+      "runtime_display_parameters": "(-8) [80,+35]",
+      "properties": [
+        "attack:2d4:-8:0",
+        "armor:80:35",
+        "flags:HOLD_LIFE | REGEN | PROT_FEAR | PROT_BLIND | PROT_CONF ",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+        "values:RES_LIGHT[1] | RES_DARK[1] | RES_SOUND[1] | RES_SHARD[1] | RES_NETHER[1]",
+        "values:RES_NEXUS[1] | RES_CHAOS[1] | RES_DISEN[1]",
+        "act:RAGE_BLESS_RESIST",
+        "time:50"
+      ],
+      "activation": {
+        "id": "RAGE_BLESS_RESIST",
+        "recharge": "50",
+        "effect_directives": [
+          "aim:0",
+          "level:50",
+          "power:21",
+          "effect:HEAL_HP",
+          "dice:30",
+          "effect:CURE:AFRAID",
+          "effect:SET_VALUE",
+          "dice:50+1d50",
+          "effect:TIMED_INC:SHERO",
+          "effect:TIMED_INC:BLESSED",
+          "effect:TIMED_INC:OPP_ACID",
+          "effect:TIMED_INC:OPP_ELEC",
+          "effect:TIMED_INC:OPP_FIRE",
+          "effect:TIMED_INC:OPP_COLD",
+          "effect:TIMED_INC:OPP_POIS",
+          "effect:CLEAR_VALUE"
+        ],
+        "stored_on": "artifact"
+      }
+    },
+    {
+      "name": "the Mighty Hammer 'Grond'",
+      "native_type": "hafted",
+      "base_kind": "Mighty Hammer",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:INSTA_ART | QUEST_ART"
+      ],
+      "allocation": "0:100 to 100",
+      "artifact_source_level": 100,
+      "runtime_display_parameters": "(9d9) (+5,+25) [+10]",
+      "properties": [
+        "attack:9d9:5:25",
+        "armor:0:10",
+        "flags:IMPACT | SEE_INVIS | TELEPATHY | AGGRAVATE",
+        "slay:DRAGON_5",
+        "slay:ANIMAL_2",
+        "slay:EVIL_2",
+        "slay:UNDEAD_5",
+        "slay:DEMON_5",
+        "slay:TROLL_3",
+        "slay:ORC_3"
+      ],
+      "activation": null
+    },
+    {
+      "name": "the Massive Iron Crown of Morgoth",
+      "native_type": "crown",
+      "base_kind": "Massive Iron Crown",
+      "base_resolution": "declared object kind",
+      "base_kind_flags": [
+        "flags:INSTA_ART | QUEST_ART"
+      ],
+      "allocation": "0:100 to 100",
+      "artifact_source_level": 100,
+      "runtime_display_parameters": "[0,+0] <+50, +1>",
+      "properties": [
+        "attack:1d1:0:0",
+        "armor:0:0",
+        "flags:PROT_CONF | SEE_INVIS | TELEPATHY | PROT_FEAR | STICKY",
+        "values:STR[50] | INT[50] | WIS[50] | DEX[50] | CON[50] | INFRA[50]",
+        "values:LIGHT[1]",
+        "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+        "values:RES_LIGHT[1] | RES_DARK[1] | RES_NEXUS[1] | RES_NETHER[1]"
+      ],
+      "activation": null
+    }
+  ]
+}
