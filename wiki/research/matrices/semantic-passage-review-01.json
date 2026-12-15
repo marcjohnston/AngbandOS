@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "scope": "Full original contextual review; implementation verification pending. Unprefixed article titles resolve to approved TOC; Commands is UI, Targeting not used here, CAT denotes Angband Catalog.",
+  "documents": [
+    {
+      "source_id": "AOS-0438",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Complete paragraph/list-item semantic content; omitted closing markup is structural.",
+      "passages": [
+        {
+          "ordinal": 1,
+          "targets": [
+            "Quick Start",
+            "Preparing for Your Adventure",
+            "Character Classes",
+            "Races"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginner race/class recommendation; verify availability and relative simplicity; exclude legacy game name"
+        },
+        {
+          "ordinal": 2,
+          "targets": [
+            "Preparing for Your Adventure",
+            "Towns",
+            "Stores",
+            "Wilderness",
+            "Dungeon Generation and Layout"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify starting location, hostile townspeople, shops, sewer and wilderness exits"
+        },
+        {
+          "ordinal": 3,
+          "targets": [
+            "Preparing for Your Adventure",
+            "Commands",
+            "Inventory",
+            "Equipment",
+            "Attributes"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify starting kit, key bindings, equipped passive effects and backpack active use"
+        },
+        {
+          "ordinal": 4,
+          "targets": [
+            "Commands",
+            "Character Status and Information"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify client layout and character sheet binding"
+        },
+        {
+          "ordinal": 5,
+          "targets": [
+            "Exploration and Progression",
+            "Commands",
+            "Movement",
+            "Turn Scheduling and Energy",
+            "Wilderness"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify relative danger, stair command, inspection energy cost"
+        },
+        {
+          "ordinal": 6,
+          "targets": [
+            "Commands",
+            "Help"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify help binding; replace obsolete relative link with approved Related Articles routing"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0440",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Complete paragraph/list-item semantic content; omitted closing markup is structural.",
+      "passages": [
+        {
+          "ordinal": 1,
+          "targets": [],
+          "disposition": "structural",
+          "notes": "Structural introduction; no independent claim"
+        },
+        {
+          "ordinal": 2,
+          "targets": [
+            "Survival and Strategy",
+            "Turn Scheduling and Energy"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Turn-based deliberate input advice; exclude legacy game name"
+        },
+        {
+          "ordinal": 3,
+          "targets": [
+            "Preparing for Your Adventure",
+            "Hunger and Food"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify starvation effects"
+        },
+        {
+          "ordinal": 4,
+          "targets": [
+            "Preparing for Your Adventure",
+            "Light and Darkness"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Retain light advice; avoid absolute death claim"
+        },
+        {
+          "ordinal": 5,
+          "targets": [
+            "Survival and Strategy",
+            "Combat",
+            "Monster Behavior"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Corridor tactics; verify movement and surrounding behavior"
+        },
+        {
+          "ordinal": 6,
+          "targets": [
+            "Survival and Strategy",
+            "Resting and Recovery"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify recovery mechanics"
+        },
+        {
+          "ordinal": 7,
+          "targets": [
+            "Survival and Strategy",
+            "Movement",
+            "Dungeon Feelings",
+            "Dungeon Generation and Layout"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify special-level exception and loss on departure; obsolete relative link"
+        },
+        {
+          "ordinal": 8,
+          "targets": [
+            "Survival and Strategy",
+            "Resistance"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify depth-dependent threats; avoid unsupported universal thresholds"
+        },
+        {
+          "ordinal": 9,
+          "targets": [
+            "Exploration and Progression",
+            "Wilderness",
+            "Dungeon Generation and Layout"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify entrance monster difficulty correlation"
+        },
+        {
+          "ordinal": 10,
+          "targets": [
+            "Survival and Strategy",
+            "Item Identification",
+            "CAT Potions",
+            "CAT Scrolls"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Risk of unknown consumables; verify effects"
+        },
+        {
+          "ordinal": 11,
+          "targets": [
+            "CAT Monster Lore",
+            "Monster Drops"
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify named monster presence and treasure; exclude if unsupported"
+        }
+      ]
+    }
+  ]
+}
