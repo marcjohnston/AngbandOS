@@ -14,7 +14,8 @@
     "implementation-verification-03.md",
     "implementation-verification-04.md",
     "implementation-verification-05.md",
-    "implementation-verification-06.md"
+    "implementation-verification-06.md",
+    "implementation-verification-07.md"
   ],
   "articles": [
     {
@@ -1057,10 +1058,28 @@
       "article_id": "gr/character-advancement",
       "section": "Game Reference",
       "title": "Character Advancement",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-088",
+          "claim": "Changing character level refreshes derived resources and unlock-related state.",
+          "result": "A point total can move character level up or down. Both paths schedule changes to life, mana, spells and bonuses. Some first-time-level rewards or mutation handling are conditional; do not generalize them to all characters.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12493,
+                12539
+              ],
+              "symbol": "level adjustments and conditional rewards"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace permitted rewards, class-specific unlocks and exact level handling, then verify in play."
       ]
     },
     {
@@ -1165,10 +1184,38 @@
       "article_id": "gr/death",
       "section": "Game Reference",
       "title": "Death",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-089",
+          "claim": "Negative health enters the death path, with conditional exceptions.",
+          "result": "After damage, the examined core path tests for health below zero. Conditional protections can prevent death; otherwise it records the cause, clears the winner flag and marks the player dead. This does not establish every possible instant-death path or the subsequent save and score behavior.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                13066,
+                13120
+              ],
+              "symbol": "TakeHit death and warning branches"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5442,
+                5468
+              ],
+              "symbol": "state checks in outer game processing"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify all death entry paths and post-death persistence, including front-end results and score behavior."
       ]
     },
     {
@@ -1311,10 +1358,38 @@
       "article_id": "gr/experience",
       "section": "Game Reference",
       "title": "Experience",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-087",
+          "claim": "Experience totals are distinct from character level and maximum experience.",
+          "result": "Gaining experience adds points and triggers a level eligibility check. The check bounds current and maximum totals; thresholds depend on the configured progression table and character multiplier, not dungeon-floor number.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12695,
+                12703
+              ],
+              "symbol": "GainExperience"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12469,
+                12507
+              ],
+              "symbol": "experience bounds and level checks"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check experience earnings, drains and recovery from concrete source paths and review thresholds individually."
       ]
     },
     {
@@ -1351,10 +1426,48 @@
       "article_id": "gr/hunger-and-food",
       "section": "Game Reference",
       "title": "Hunger and Food",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-082",
+          "claim": "Hunger is tracked independently of combat health.",
+          "result": "The world loop reduces food; regeneration and slow digestion modify consumption. Very low food can reduce regeneration, cause fainting, and eventually produce starvation damage subject to protections. Very high food can affect speed.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5894,
+                5958
+              ],
+              "symbol": "food consumption and starvation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12899,
+                12969
+              ],
+              "symbol": "food states"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3429,
+                3436
+              ],
+              "symbol": "overfull speed"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify food use paths, applicable status strings and edge thresholds; do not substitute native Angband item data."
       ]
     },
     {
@@ -1565,10 +1678,38 @@
       "article_id": "gr/light-and-darkness",
       "section": "Game Reference",
       "title": "Light and Darkness",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-084",
+          "claim": "Equipped light and innate glow contribute separately.",
+          "result": "The light update sums equipped light sources, applies a configured cap to that sum, then compares it with innate glow. The player’s changing light level triggers lighting and monster updates. Surrounding tiles are marked using light level and terrain rules.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/FlaggedActions/UpdateTorchRadiusFlaggedAction.cs",
+              "lines": [
+                30,
+                60
+              ],
+              "symbol": "equipped lighting and glow"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/FlaggedActions/UpdateLightFlaggedAction.cs",
+              "lines": [
+                18,
+                96
+              ],
+              "symbol": "light spread"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace refueling, expiration and where ambient map light differs from carried light."
       ]
     },
     {
@@ -1753,10 +1894,58 @@
       "article_id": "gr/resting-and-recovery",
       "section": "Game Reference",
       "title": "Resting and Recovery",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-083",
+          "claim": "Timed rest, resource recovery and fuller recovery are different modes.",
+          "result": "The rest command accepts a turn count, a health-and-mana mode, or a fuller recovery mode that also checks selected status effects. Interrupting disturbances can stop it. Rest affects regeneration, but food and some conditions change actual recovery.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Scripts/GameCommandScripts/RestInPlaceScript.cs",
+              "lines": [
+                24,
+                82
+              ],
+              "symbol": "rest modes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5608,
+                5635
+              ],
+              "symbol": "completion and input cancellation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5951,
+                6003
+              ],
+              "symbol": "regeneration conditions"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                4433,
+                4449
+              ],
+              "symbol": "disturb cancels rest"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check interruptions and remaining preconditions in behavior; do not claim every ailment disappears on rest."
       ]
     },
     {
@@ -1841,10 +2030,48 @@
       "article_id": "gr/searching",
       "section": "Game Reference",
       "title": "Searching",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-086",
+          "claim": "Manual search and searching while moving share a discovery path.",
+          "result": "Search checks nearby tiles for hidden traps, secret doors and trapped chests. Lack of light, blindness, confusion or hallucination can reduce success. Moving can invoke the same search routine when search mode is on or a perception check succeeds.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs",
+              "lines": [
+                20,
+                83
+              ],
+              "symbol": "nearby discovery"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8548,
+                8569
+              ],
+              "symbol": "movement and perception"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/ToggleSearchScript.cs",
+              "lines": [
+                17,
+                22
+              ],
+              "symbol": "toggle search mode"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify installed command bindings and consequences of auto-search; do not assume passive adjacency always reveals doors."
       ]
     },
     {
@@ -1889,10 +2116,38 @@
       "article_id": "gr/speed",
       "section": "Game Reference",
       "title": "Speed",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-081",
+          "claim": "Speed changes how much energy a player gains per tick.",
+          "result": "Core derives speed from attributes, searching, food, carried weight, haste and slow among other conditions. Actual computed speed indexes the energy table. The compared visible-only value excludes hidden speed.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3424,
+                3443
+              ],
+              "symbol": "derived and displayed speed"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5599,
+                5607
+              ],
+              "symbol": "energy gain"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify extreme table indexes and current visible scale, and address numeric formulas individually."
       ]
     },
     {
@@ -1969,20 +2224,86 @@
       "article_id": "gr/turn-scheduling-and-energy",
       "section": "Game Reference",
       "title": "Turn Scheduling and Energy",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-080",
+          "claim": "Energy separates actions from world ticks.",
+          "result": "Player turns require enough energy; spending actions debit their own cost. Commands that leave energy use at zero allow the input loop to continue without the same cost as a move. The outer loop processes player, monsters and world, with a separate turn-completed signal.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5427,
+                5478
+              ],
+              "symbol": "outer game loop"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5590,
+                5607
+              ],
+              "symbol": "player energy threshold"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5637,
+                5700
+              ],
+              "symbol": "action resolution"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace monster energy ordering and test a free action, full-turn action and lower-cost shot under one scenario."
       ]
     },
     {
       "article_id": "gr/visibility",
       "section": "Game Reference",
       "title": "Visibility",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-085",
+          "claim": "Map visibility is not the same as clear, illuminated sight.",
+          "result": "The visibility helper rejects blindness, accepts player-lit tiles, and otherwise checks whether a tile is both in view and lit, with extra handling for impassable tiles. The simpler map-view flag alone does not guarantee illuminated vision. Creature visibility and projectile eligibility have distinct checks.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                14205,
+                14236
+              ],
+              "symbol": "PlayerCanSeeBold and map visibility"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e2561327f32da7812f68aa7d0bd98072c6c999db",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                11796,
+                11814
+              ],
+              "symbol": "monster target eligibility"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace map memory, invisibility, telepathy and sensing separately before documenting what the player can see."
       ]
     },
     {
