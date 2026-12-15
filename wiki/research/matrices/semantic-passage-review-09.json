@@ -1,0 +1,1274 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 5,
+    "batch_passages": 50,
+    "cumulative_documents": 80,
+    "cumulative_passages": 392
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0626",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 626
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0626:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 78
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Eat command label; details follow."
+        },
+        {
+          "passage_id": "AOS-0626:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 82,
+            "length_utf16": 673
+          },
+          "targets": [
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/food-and-mushrooms",
+              "section": "Angband Catalog",
+              "article": "Food and Mushrooms"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify hunger stages, starvation, visible meter, fullness slowdown and eating energy; no upstream percentages assumed.",
+          "verification_issue_key": "HUNGER-FULLNESS"
+        },
+        {
+          "passage_id": "AOS-0626:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 759,
+            "length_utf16": 91
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Refuel command label; details follow."
+        },
+        {
+          "passage_id": "AOS-0626:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 854,
+            "length_utf16": 281
+          },
+          "targets": [
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "cat/light-sources",
+              "section": "Angband Catalog",
+              "article": "Light Sources"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify compatible fuel, capacity, overflow and energy for each light type. Don't repeat the two-flask example without checking."
+        },
+        {
+          "passage_id": "AOS-0626:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1139,
+            "length_utf16": 82
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Quaff command label; details follow."
+        },
+        {
+          "passage_id": "AOS-0626:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1225,
+            "length_utf16": 196
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify consume action, whether use identifies effects, and action cost."
+        },
+        {
+          "passage_id": "AOS-0626:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1425,
+            "length_utf16": 81
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Read scroll command label; details follow."
+        },
+        {
+          "passage_id": "AOS-0626:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1510,
+            "length_utf16": 425
+          },
+          "targets": [
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check effect targeting, what cancellation preserves, whether identifications survive cancellation, and energy.",
+          "verification_issue_key": "SCROLL-CANCEL-AND-CONSUMPTION"
+        },
+        {
+          "passage_id": "AOS-0626:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1939,
+            "length_utf16": 86
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Inscribe command label; details follow."
+        },
+        {
+          "passage_id": "AOS-0626:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2029,
+            "length_utf16": 529
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify per-item versus per-stack inscriptions and precedence of manual versus generated markers."
+        },
+        {
+          "passage_id": "AOS-0626:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2562,
+            "length_utf16": 252
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Do not import the upstream unknown-rune marker until the known-item model and actual output are verified.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0626:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2818,
+            "length_utf16": 337
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify tried and empty markers and each meaningful command inscription before documenting literal syntax."
+        },
+        {
+          "passage_id": "AOS-0626:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 3159,
+            "length_utf16": 88
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Uninscribe command label; details follow."
+        },
+        {
+          "passage_id": "AOS-0626:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 3251,
+            "length_utf16": 166
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check whether removal affects manual, automatic and game-generated inscriptions differently."
+        },
+        {
+          "passage_id": "AOS-0626:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 3421,
+            "length_utf16": 132
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ignore toggle label; details follow."
+        },
+        {
+          "passage_id": "AOS-0626:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 3557,
+            "length_utf16": 235
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check if ignoring hides items globally or by category, whether reversible, and its interaction with pickup."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0624",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 624
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0624:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 129
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Browse book label; details follow."
+        },
+        {
+          "passage_id": "AOS-0624:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 133,
+            "length_utf16": 351
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify class/book eligibility and whether level, mana and known state are presented before casting."
+        },
+        {
+          "passage_id": "AOS-0624:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 488,
+            "length_utf16": 83
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Study label; details follow."
+        },
+        {
+          "passage_id": "AOS-0624:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 575,
+            "length_utf16": 691
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify study eligibility, class selection rules, displayed prompt, book tiers and energy; don't import upstream realm counts or deity selection.",
+          "verification_issue_key": "SPELL-LEARNING-CASTING"
+        },
+        {
+          "passage_id": "AOS-0624:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1270,
+            "length_utf16": 96
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Cast label; details follow."
+        },
+        {
+          "passage_id": "AOS-0624:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1370,
+            "length_utf16": 724
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify spell knowledge and book needs, insufficient mana behavior, blindness/confusion/light and actual energy scaling.",
+          "verification_issue_key": "SPELL-LEARNING-CASTING"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0622",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 622
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0622:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 105
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Tunnel command label; details follow."
+        },
+        {
+          "passage_id": "AOS-0622:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 109,
+            "length_utf16": 720
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/digging-tools",
+              "section": "Angband Catalog",
+              "article": "Digging Tools"
+            },
+            {
+              "article_id": "cat/gold-and-treasure",
+              "section": "Angband Catalog",
+              "article": "Gold and Treasure"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check hardness, hidden valuables, equipment or inventory tool selection, strength/weight effects and energy.",
+          "verification_issue_key": "DIGGING-TOOL-SELECTION"
+        },
+        {
+          "passage_id": "AOS-0622:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 833,
+            "length_utf16": 88
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Open door or chest label; details follow."
+        },
+        {
+          "passage_id": "AOS-0622:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 925,
+            "length_utf16": 471
+          },
+          "targets": [
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "cat/chests",
+              "section": "Angband Catalog",
+              "article": "Chests"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify automatic lock-picking, chest trap initiation, direction and retries."
+        },
+        {
+          "passage_id": "AOS-0622:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1400,
+            "length_utf16": 80
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Close door label; details follow."
+        },
+        {
+          "passage_id": "AOS-0622:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1484,
+            "length_utf16": 371
+          },
+          "targets": [
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify broken-door behavior, visibility behind closed doors and which monsters can open doors."
+        },
+        {
+          "passage_id": "AOS-0622:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1859,
+            "length_utf16": 106
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Disarm or lock label; details follow."
+        },
+        {
+          "passage_id": "AOS-0622:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1969,
+            "length_utf16": 495
+          },
+          "targets": [
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "cat/chests",
+              "section": "Angband Catalog",
+              "article": "Chests"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate exposure, failed disarm versus triggering, door locking and how monsters overcome it."
+        },
+        {
+          "passage_id": "AOS-0622:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2468,
+            "length_utf16": 73
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Alter label; details follow."
+        },
+        {
+          "passage_id": "AOS-0622:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2545,
+            "length_utf16": 542
+          },
+          "targets": [
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify which adjacent actions a context-sensitive command chooses and whether client keymaps can combine directions."
+        },
+        {
+          "passage_id": "AOS-0622:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 3091,
+            "length_utf16": 73
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Steal label; details follow."
+        },
+        {
+          "passage_id": "AOS-0622:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 3168,
+            "length_utf16": 418
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether player theft exists, class restrictions, sleep, relative speed and consequences before publishing.",
+          "verification_issue_key": "PLAYER-THEFT-SUPPORT"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0620",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 620
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0620:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 151
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Stay and pick up label; details follow."
+        },
+        {
+          "passage_id": "AOS-0620:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 155,
+            "length_utf16": 276
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check whether waiting automatically picks up objects and how repeat/energy applies."
+        },
+        {
+          "passage_id": "AOS-0620:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 435,
+            "length_utf16": 79
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Pick up floor objects label; details follow."
+        },
+        {
+          "passage_id": "AOS-0620:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 518,
+            "length_utf16": 272
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check selection, capacity limits and exact energy for objects versus gold; keep historical fractions unverified.",
+          "verification_issue_key": "PICKUP-ENERGY"
+        },
+        {
+          "passage_id": "AOS-0620:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 794,
+            "length_utf16": 72
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Rest label; details follow."
+        },
+        {
+          "passage_id": "AOS-0620:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 870,
+            "length_utf16": 619
+          },
+          "targets": [
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify timed, resource-restoring and fully healed modes, interruptions and input semantics."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0618",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 618
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0618:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 104
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Directional movement label; details follow."
+        },
+        {
+          "passage_id": "AOS-0618:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 108,
+            "length_utf16": 465
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify bump-to-attack, trap and door automation, modifier action and energy by client."
+        },
+        {
+          "passage_id": "AOS-0618:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 577,
+            "length_utf16": 72
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Walk label; details follow."
+        },
+        {
+          "passage_id": "AOS-0618:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 653,
+            "length_utf16": 217
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate forced movement that bypasses automatic interaction; verify protections and consequences."
+        },
+        {
+          "passage_id": "AOS-0618:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 874,
+            "length_utf16": 112
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Run label; details follow."
+        },
+        {
+          "passage_id": "AOS-0618:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 990,
+            "length_utf16": 549
+          },
+          "targets": [
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify bend following, choices, interruption conditions and configurable settings."
+        },
+        {
+          "passage_id": "AOS-0618:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1543,
+            "length_utf16": 86
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ascend label; details follow."
+        },
+        {
+          "passage_id": "AOS-0618:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1633,
+            "length_utf16": 807
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate level regeneration, object persistence, town routing and artifact loss options; verify ladder guarantees and exact depth.",
+          "verification_issue_key": "ARTIFACT-REGENERATION"
+        },
+        {
+          "passage_id": "AOS-0618:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2444,
+            "length_utf16": 85
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Descend label; details follow."
+        },
+        {
+          "passage_id": "AOS-0618:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2533,
+            "length_utf16": 387
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/quests",
+              "section": "Game Reference",
+              "article": "Quests"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify stair existence, special quest gates and level entry and energy handling.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        }
+      ]
+    }
+  ]
+}
