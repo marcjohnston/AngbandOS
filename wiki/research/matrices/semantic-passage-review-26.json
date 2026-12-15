@@ -1,0 +1,2824 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 110,
+    "cumulative_documents": 156,
+    "cumulative_passages": 2119
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0007",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/attack.rst"
+      },
+      "release_blob_sha": "9a35e51a85d22ba4c8f9f272dd9a336b0dc93b54",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Read the complete RST including status details, resistances and all item examples; compared explicit passage lineage for overlapping legacy entries. Preserve off-slot damage and vulnerability treatment as upstream-only verification leads.",
+      "passages": [
+        {
+          "passage_id": "ANG-0007:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 58,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 117,
+            "length_utf16": 379
+          },
+          "targets": [
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Bump attacks and distinct player/monster ranged attacks; verify controls and attack families."
+        },
+        {
+          "passage_id": "ANG-0007:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 498,
+            "length_utf16": 437
+          },
+          "targets": [
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Separate monsters passing through from those destroying walls; verify whether obstruction blocks projectile, spell and melee interaction."
+        },
+        {
+          "passage_id": "ANG-0007:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 937,
+            "length_utf16": 148
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify fallback unarmed damage versus class abilities and equipped weapon."
+        },
+        {
+          "passage_id": "ANG-0007:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1087,
+            "length_utf16": 593
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify slot counts and equipment grants; upstream arrangement is not a copy of the current container model."
+        },
+        {
+          "passage_id": "ANG-0007:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1682,
+            "length_utf16": 247
+          },
+          "targets": [
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Separate thrown ammo from matched launcher attacks and verify any multiplier."
+        },
+        {
+          "passage_id": "ANG-0007:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1931,
+            "length_utf16": 413
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Keep hit chance, zero-damage messaging and whether monster/player armor also mitigates separate."
+        },
+        {
+          "passage_id": "ANG-0007:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2346,
+            "length_utf16": 248
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify inspection of blow count, damage and target-dependent modifiers."
+        },
+        {
+          "passage_id": "ANG-0007:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2596,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2631,
+            "length_utf16": 736
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Current glyphs are ambiguous; verify observations recorded and how the player looks up a specific monster.",
+          "parallel_evidence": [
+            "AOS-0552:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 3369,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 3410,
+            "length_utf16": 778
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify learned thresholds, resistance colors, attack detail and magical discovery.",
+          "parallel_evidence": [
+            "AOS-0552:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 4190,
+            "length_utf16": 191
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify character-sharing and account/persistence scope; upstream paths are platform-specific reference only.",
+          "parallel_evidence": [
+            "AOS-0552:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 4383,
+            "length_utf16": 23
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 4408,
+            "length_utf16": 504
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare equipped melee use and carried alternatives; verify automatic best-digger selection.",
+          "parallel_evidence": [
+            "AOS-0554:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 4914,
+            "length_utf16": 82
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 4998,
+            "length_utf16": 241
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check separately how signed accuracy and damage bonuses are displayed and revealed.",
+          "parallel_evidence": [
+            "AOS-0554:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 5241,
+            "length_utf16": 40
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 5283,
+            "length_utf16": 1114
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify roll, flat bonus, stat/weight factors, class caps and accumulated partial energy.",
+          "parallel_evidence": [
+            "AOS-0554:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 6399,
+            "length_utf16": 426
+          },
+          "targets": [
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify matched ammo, additive properties, launcher multiplier and inspection output.",
+          "parallel_evidence": [
+            "AOS-0554:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 6827,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 6874,
+            "length_utf16": 655
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify which enhancement effects are obvious when worn and which need witnessed use or identification.",
+          "parallel_evidence": [
+            "AOS-0554:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 7531,
+            "length_utf16": 74
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 7607,
+            "length_utf16": 605
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Separate equipment contribution by attack mode; verify newer percentage-of-dice option instead of importing it."
+        },
+        {
+          "passage_id": "ANG-0007:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 8214,
+            "length_utf16": 53
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 8269,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 8304,
+            "length_utf16": 222
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Describe AC inputs conceptually; check whether the upstream typical range applies.",
+          "parallel_evidence": [
+            "AOS-0557:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 8528,
+            "length_utf16": 554
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check negative AC, hit chance, physical mitigation and acid damage to the wearer or equipment.",
+          "parallel_evidence": [
+            "AOS-0557:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 9084,
+            "length_utf16": 85
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 9171,
+            "length_utf16": 757
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare base/known enchantment notation, discovery conditions and armor accuracy penalty.",
+          "parallel_evidence": [
+            "AOS-0557:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 9930,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 9977,
+            "length_utf16": 464
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify eligibility and when effects combine versus overwrite.",
+          "parallel_evidence": [
+            "AOS-0559:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 10443,
+            "length_utf16": 160
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify hold duration, break on hit and crit eligibility.",
+          "parallel_evidence": [
+            "AOS-0559:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 10605,
+            "length_utf16": 208
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify stun reductions, skipped turns and critical interactions.",
+          "parallel_evidence": [
+            "AOS-0559:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 10815,
+            "length_utf16": 544
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare confusion consequences for spell failures, targeting, motion, minor stun and crits.",
+          "parallel_evidence": [
+            "AOS-0559:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 11361,
+            "length_utf16": 82
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check stacking, increment and duration for monster-specific slow rather than assume player values.",
+          "parallel_evidence": [
+            "AOS-0559:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 11445,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify sleep, waking and noise.",
+          "parallel_evidence": [
+            "AOS-0559:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 11528,
+            "length_utf16": 206
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare fleeing, casting failures and interactions with confusion/disenchantment.",
+          "parallel_evidence": [
+            "AOS-0559:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 11736,
+            "length_utf16": 148
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify disenchantment targeting and casting overlap with fear.",
+          "parallel_evidence": [
+            "AOS-0559:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 11887,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 11956,
+            "length_utf16": 353
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare nonmelee armor and hit checks; verify by projection.",
+          "parallel_evidence": [
+            "AOS-0561:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 12311,
+            "length_utf16": 1570
+          },
+          "targets": [
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify magical versus physical resist/saves, class/level/Wisdom scaling, sustains, critical stun and free-action exceptions.",
+          "parallel_evidence": [
+            "AOS-0561:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 13883,
+            "length_utf16": 453
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check distinctions between teleport and level change, nexus protection and creature immunity.",
+          "parallel_evidence": [
+            "AOS-0561:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 14338,
+            "length_utf16": 459
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate projection forms and player/monster elemental mitigation.",
+          "parallel_evidence": [
+            "AOS-0561:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 14799,
+            "length_utf16": 718
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify first-hit bolts, centered balls, falloff, HP-based breath caps and caster scaling.",
+          "parallel_evidence": [
+            "AOS-0561:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 15519,
+            "length_utf16": 864
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify same-source duration versus mixed-source mitigation; upstream fractions not current facts.",
+          "parallel_evidence": [
+            "AOS-0561:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 16385,
+            "length_utf16": 753
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify carried, equipped and ground vulnerability, saving checks and element families.",
+          "parallel_evidence": [
+            "AOS-0561:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 17140,
+            "length_utf16": 281
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify complete wearer and equipment protection separately, and obtain current immunity grants.",
+          "parallel_evidence": [
+            "AOS-0561:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 17423,
+            "length_utf16": 545
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify newer vulnerability and immunity precedence, permanent mitigation interaction and block on temporary resistance."
+        },
+        {
+          "passage_id": "ANG-0007:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 17970,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 18029,
+            "length_utf16": 1361
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate Hold Life, nether, melee drain, undead immunity and draining spells/devices.",
+          "parallel_evidence": [
+            "AOS-0561:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 19392,
+            "length_utf16": 1272
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify projection-by-projection taxonomy and side effects, including transport, slowing, stats and experience.",
+          "parallel_evidence": [
+            "AOS-0561:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 20666,
+            "length_utf16": 485
+          },
+          "targets": [
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check each floor-item destruction rule and mana exception separately from carried gear.",
+          "parallel_evidence": [
+            "AOS-0561:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 21153,
+            "length_utf16": 487
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify stun/cut thresholds, hit and spell penalties, knockout, damage over time, treatment and display.",
+          "parallel_evidence": [
+            "AOS-0561:12"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 21642,
+            "length_utf16": 299
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify when mitigation and prevention of secondary effects differ; no general rule from upstream fractions.",
+          "parallel_evidence": [
+            "AOS-0561:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 21943,
+            "length_utf16": 768
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Keep situational defenses separate from verified protection exceptions for time, gravity and physical damage.",
+          "parallel_evidence": [
+            "AOS-0561:14"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 22713,
+            "length_utf16": 31
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 22746,
+            "length_utf16": 392
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify natural rates, display labels and possible random speed variation.",
+          "parallel_evidence": [
+            "AOS-0563:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 23140,
+            "length_utf16": 672
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/rings",
+              "section": "Angband Catalog",
+              "article": "Rings"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify speed-to-action ratios and item rolls; historical ceilings are not current limits.",
+          "parallel_evidence": [
+            "AOS-0563:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 23814,
+            "length_utf16": 914
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify haste/slow amounts, sources and duration vs intensity stacking.",
+          "parallel_evidence": [
+            "AOS-0563:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 24730,
+            "length_utf16": 43
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        },
+        {
+          "passage_id": "ANG-0007:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 24775,
+            "length_utf16": 278
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Historical examples are not an exhaustive registered inventory; use approved terminology.",
+          "parallel_evidence": [
+            "AOS-0565:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 25055,
+            "length_utf16": 631
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Defender package, sustain, detection, regeneration/food side effect and defensive bonuses.",
+          "parallel_evidence": [
+            "AOS-0567:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 25688,
+            "length_utf16": 525
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check Holy Avenger slays, protection, detection and priest/paladin rules separately.",
+          "parallel_evidence": [
+            "AOS-0567:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 26215,
+            "length_utf16": 190
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Blessed weapon Wisdom, class interaction and random extra power.",
+          "parallel_evidence": [
+            "AOS-0567:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 26407,
+            "length_utf16": 321
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Westernesse target families, stat increases, detection and protection; narrative attribution not game evidence.",
+          "parallel_evidence": [
+            "AOS-0567:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 26730,
+            "length_utf16": 120
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify extra blows independently of general speed.",
+          "parallel_evidence": [
+            "AOS-0567:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 26852,
+            "length_utf16": 498
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify brand scaling of dice versus enchantment and wearer resistances.",
+          "parallel_evidence": [
+            "AOS-0567:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 27352,
+            "length_utf16": 340
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify normal slaying families and damage factors; separate dice from flat bonus.",
+          "parallel_evidence": [
+            "AOS-0567:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 27694,
+            "length_utf16": 327
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify upgraded slays and attribute bonus.",
+          "parallel_evidence": [
+            "AOS-0567:15"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 28023,
+            "length_utf16": 315
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/digging-tools",
+              "section": "Angband Catalog",
+              "article": "Digging Tools"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify enhanced mining, permanent terrain and acid brand.",
+          "parallel_evidence": [
+            "AOS-0567:17"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 28340,
+            "length_utf16": 177
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify accuracy subtype and its supported launchers.",
+          "parallel_evidence": [
+            "AOS-0569:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 28519,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify high damage bonus subtype.",
+          "parallel_evidence": [
+            "AOS-0569:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 28632,
+            "length_utf16": 105
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify extra shot throughput and energy.",
+          "parallel_evidence": [
+            "AOS-0569:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 28739,
+            "length_utf16": 499
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify extra multiplier and which base/effect/enchantment components it scales.",
+          "parallel_evidence": [
+            "AOS-0569:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:77",
+          "ordinal": 77,
+          "locator": {
+            "start_utf16": 29240,
+            "length_utf16": 158
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Wounding bonuses and ammunition eligibility.",
+          "parallel_evidence": [
+            "AOS-0569:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:78",
+          "ordinal": 78,
+          "locator": {
+            "start_utf16": 29400,
+            "length_utf16": 334
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify ranged branded/slaying ammo factors and treatment of flat damage.",
+          "parallel_evidence": [
+            "AOS-0569:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:79",
+          "ordinal": 79,
+          "locator": {
+            "start_utf16": 29736,
+            "length_utf16": 134
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "List caveats and transition only; not exhaustiveness evidence."
+        },
+        {
+          "passage_id": "ANG-0007:80",
+          "ordinal": 80,
+          "locator": {
+            "start_utf16": 29872,
+            "length_utf16": 345
+          },
+          "targets": [
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify rare base weapons separately from enhancement eligibility; no artifact power ranking inferred.",
+          "parallel_evidence": [
+            "AOS-0569:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:81",
+          "ordinal": 81,
+          "locator": {
+            "start_utf16": 30219,
+            "length_utf16": 83
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "List caveats and transition only; not exhaustiveness evidence."
+        },
+        {
+          "passage_id": "ANG-0007:82",
+          "ordinal": 82,
+          "locator": {
+            "start_utf16": 30304,
+            "length_utf16": 544
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify single resistance and independent item damage protection.",
+          "parallel_evidence": [
+            "AOS-0571:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:83",
+          "ordinal": 83,
+          "locator": {
+            "start_utf16": 30851,
+            "length_utf16": 150
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify four-element resistance set and current stacking rules.",
+          "parallel_evidence": [
+            "AOS-0571:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:84",
+          "ordinal": 84,
+          "locator": {
+            "start_utf16": 31003,
+            "length_utf16": 289
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Elvenkind rarity, stealth and possible resistance roll pool.",
+          "parallel_evidence": [
+            "AOS-0571:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:85",
+          "ordinal": 85,
+          "locator": {
+            "start_utf16": 31294,
+            "length_utf16": 349
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify permanence robes and separate sustains, drain protection and resists.",
+          "parallel_evidence": [
+            "AOS-0571:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:86",
+          "ordinal": 86,
+          "locator": {
+            "start_utf16": 31645,
+            "length_utf16": 305
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify dragon armors’ base effects, breaths and enhancement possibilities.",
+          "parallel_evidence": [
+            "AOS-0571:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:87",
+          "ordinal": 87,
+          "locator": {
+            "start_utf16": 31952,
+            "length_utf16": 262
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Check stat boost and sustain separately for helms.",
+          "parallel_evidence": [
+            "AOS-0573:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:88",
+          "ordinal": 88,
+          "locator": {
+            "start_utf16": 32216,
+            "length_utf16": 264
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Magi intelligence protection, elemental effects and random roll.",
+          "parallel_evidence": [
+            "AOS-0573:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:89",
+          "ordinal": 89,
+          "locator": {
+            "start_utf16": 32482,
+            "length_utf16": 208
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Might attribute boosts/sustains and paralysis protection; do not conflate with slowing.",
+          "parallel_evidence": [
+            "AOS-0573:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:90",
+          "ordinal": 90,
+          "locator": {
+            "start_utf16": 32692,
+            "length_utf16": 201
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Lordliness Wisdom, fear protection and extra roll.",
+          "parallel_evidence": [
+            "AOS-0573:7"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:91",
+          "ordinal": 91,
+          "locator": {
+            "start_utf16": 32895,
+            "length_utf16": 263
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify Seeing’s invisible/trap detection separately from rumor of blindness immunity.",
+          "parallel_evidence": [
+            "AOS-0573:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:92",
+          "ordinal": 92,
+          "locator": {
+            "start_utf16": 33160,
+            "length_utf16": 254
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Distinguish warmth sensing from actual illumination for reading.",
+          "parallel_evidence": [
+            "AOS-0573:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:93",
+          "ordinal": 93,
+          "locator": {
+            "start_utf16": 33416,
+            "length_utf16": 147
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify emitted light and light resistance separately.",
+          "parallel_evidence": [
+            "AOS-0573:12"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:94",
+          "ordinal": 94,
+          "locator": {
+            "start_utf16": 33565,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify telepathy scope and eligible headgear.",
+          "parallel_evidence": [
+            "AOS-0573:14"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:95",
+          "ordinal": 95,
+          "locator": {
+            "start_utf16": 33653,
+            "length_utf16": 260
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify health/mana and additional hunger from regeneration helm.",
+          "parallel_evidence": [
+            "AOS-0573:16"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:96",
+          "ordinal": 96,
+          "locator": {
+            "start_utf16": 33917,
+            "length_utf16": 204
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify cloak enchantment, item durability and shard defense.",
+          "parallel_evidence": [
+            "AOS-0575:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:97",
+          "ordinal": 97,
+          "locator": {
+            "start_utf16": 34123,
+            "length_utf16": 127
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify stealth effect on waking creatures.",
+          "parallel_evidence": [
+            "AOS-0575:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:98",
+          "ordinal": 98,
+          "locator": {
+            "start_utf16": 34252,
+            "length_utf16": 129
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify rare Aman package, enhancement magnitude and resistance pool.",
+          "parallel_evidence": [
+            "AOS-0575:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:99",
+          "ordinal": 99,
+          "locator": {
+            "start_utf16": 34383,
+            "length_utf16": 115
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare modern no-slowing claim here (only paralysis described); verify old casting/slow exceptions separately.",
+          "parallel_evidence": [
+            "AOS-0577:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:100",
+          "ordinal": 100,
+          "locator": {
+            "start_utf16": 34500,
+            "length_utf16": 129
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify both Slaying glove combat modifiers.",
+          "parallel_evidence": [
+            "AOS-0577:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:101",
+          "ordinal": 101,
+          "locator": {
+            "start_utf16": 34631,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Dexterity boost described without older casting qualifier; verify separately.",
+          "parallel_evidence": [
+            "AOS-0577:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:102",
+          "ordinal": 102,
+          "locator": {
+            "start_utf16": 34703,
+            "length_utf16": 116
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify strength and both combat adjustments for Power gloves.",
+          "parallel_evidence": [
+            "AOS-0577:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:103",
+          "ordinal": 103,
+          "locator": {
+            "start_utf16": 34821,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify which falls Slow Descent prevents.",
+          "parallel_evidence": [
+            "AOS-0579:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:104",
+          "ordinal": 104,
+          "locator": {
+            "start_utf16": 34932,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare boots with cloak but verify actual stealth effects.",
+          "parallel_evidence": [
+            "AOS-0579:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:105",
+          "ordinal": 105,
+          "locator": {
+            "start_utf16": 35020,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify paralysis protection and separate slowing rules.",
+          "parallel_evidence": [
+            "AOS-0579:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:106",
+          "ordinal": 106,
+          "locator": {
+            "start_utf16": 35111,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify boot speed amount and variation.",
+          "parallel_evidence": [
+            "AOS-0579:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:107",
+          "ordinal": 107,
+          "locator": {
+            "start_utf16": 35185,
+            "length_utf16": 95
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "List caveats and transition only; not exhaustiveness evidence."
+        },
+        {
+          "passage_id": "ANG-0007:108",
+          "ordinal": 108,
+          "locator": {
+            "start_utf16": 35282,
+            "length_utf16": 303
+          },
+          "targets": [
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify rare base gear and acid immunity of metals independent of wearer protection.",
+          "parallel_evidence": [
+            "AOS-0579:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:109",
+          "ordinal": 109,
+          "locator": {
+            "start_utf16": 35587,
+            "length_utf16": 224
+          },
+          "targets": [
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate unique items from enhancement/base rarity; cannot infer power from category.",
+          "parallel_evidence": [
+            "AOS-0579:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0007:110",
+          "ordinal": 110,
+          "locator": {
+            "start_utf16": 35813,
+            "length_utf16": 64
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native section/anchor, substitution or cross-reference; not independent gameplay evidence."
+        }
+      ]
+    }
+  ]
+}
