@@ -6,11 +6,11 @@
 
 A top-level Wiki section, distinct from History of Angband (historical narrative). Include active, maintained, dormant, discontinued and obscure variants, including AngbandOS. Research direct and indirect forks, rewrites and inspired games; distinguish inspiration from code ancestry. Vanilla Angband is the comparison baseline. Ancestors and related games may appear in lineage context without being misclassified as variants.
 
-The master TOC is [here](wiki-game-play-existing-content-inventory.md#table-of-contents). Use a WordPress parent Page with introductory child Pages for Introduction to Angband Variants, Angband Family Tree, Variant Directory and Variant Comparison, followed by one dedicated child Page per verified variant, alphabetically ordered.
+The master TOC is [here](wiki-game-play-existing-content-inventory.md#table-of-contents). Use a WordPress parent Page that is itself the main encyclopedia article, containing the introduction, family tree image and Angband Variant Listing table. Do not create separate introductory, family tree, directory or comparison articles. Every verified variant represented in the listing and tree receives exactly one dedicated child Page. Order children by original release date, oldest first; place unknown dates after dated entries pending research, and break identical-date ties by name.
 
-## Directory
+## Angband Variant Listing
 
-Maintain one canonical record per variant. Include name (linked to its article), short description, original author(s), maintainers where known, first release date, last maintained date, latest version, development status, parent/lineage, official website URL, GitHub repository URL (or other source repository where applicable), and Notable Differences. The latter contains only two or three concise bullets describing the most significant differences from vanilla Angband. Full details belong in the dedicated article. Unknown fields must be marked unknown, not guessed. Distinguish release dates from last meaningful maintenance activity. Support sorting and filtering.
+Maintain one canonical record per variant. Include name (linked to its article), short description, original author(s), maintainers where known, first release date, last maintained date, latest version, development status, parent/lineage, official website URL, GitHub repository URL (or other source repository where applicable), and Notable Differences. The latter contains only two or three concise bullets describing the most significant differences from vanilla Angband. Full details belong in the dedicated article. Unknown fields must be marked unknown, not guessed. Distinguish release dates from last meaningful maintenance activity. Default to original release date, oldest first, consistent with the TOC; support sorting and filtering without changing the canonical TOC order.
 
 ## Individual variant articles
 
@@ -18,7 +18,7 @@ Exactly one canonical article per variant, including AngbandOS, using the shared
 
 ## Family tree
 
-Research comprehensive lineage from primary sources and historical archives. Distinguish source-code descent, reimplementation and inspiration; represent uncertainty explicitly. Preserve multiple ancestry relationships when supported. Provide a transparent PNG tree illustration consistent with Wiki standards and a text-accessible equivalent. A future interactive presentation may link nodes to articles. Use the same canonical records for the directory, tree and article information panels.
+Research comprehensive lineage from primary sources and historical archives. Distinguish source-code descent, reimplementation and inspiration; represent uncertainty explicitly. Preserve multiple ancestry relationships when supported. Provide a transparent PNG tree illustration consistent with Wiki standards and a text-accessible equivalent. Use the same canonical records for the listing, tree and article information panels.
 
 ## Maintenance and research
 
