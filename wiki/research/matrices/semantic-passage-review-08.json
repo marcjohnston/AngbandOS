@@ -1,0 +1,1374 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 5,
+    "batch_passages": 62,
+    "cumulative_documents": 75,
+    "cumulative_passages": 342
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0636",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 636
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0636:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 86
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Character description label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 90,
+            "length_utf16": 423
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Character status and export: verify current/potential scores, skills, name editing, inventory and house export.",
+          "verification_issue_key": "CLIENT-CHARACTER-STATUS"
+        },
+        {
+          "passage_id": "AOS-0636:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 517,
+            "length_utf16": 83
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Knowledge menu label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 604,
+            "length_utf16": 150
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Knowledge categories are candidate facilities, not confirmed menus."
+        },
+        {
+          "passage_id": "AOS-0636:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 758,
+            "length_utf16": 58
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Object knowledge label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 820,
+            "length_utf16": 608
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check flavor-wide knowledge, ignore/custom glyph controls, and automatic inscription separately.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0636:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1432,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Rune knowledge label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1492,
+            "length_utf16": 337
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream shared learned properties and auto-inscribing require confirmation before mentioning rune support.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0636:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1833,
+            "length_utf16": 60
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Artifact knowledge label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1897,
+            "length_utf16": 457
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate lost, known and regenerated artifacts; reconcile claimed option with earlier retreat advice.",
+          "verification_issue_key": "ARTIFACT-REGENERATION"
+        },
+        {
+          "passage_id": "AOS-0636:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2358,
+            "length_utf16": 60
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Enhanced object knowledge label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2422,
+            "length_utf16": 231
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Groups of enhancements and compatibility restrictions are candidate behavior; use current terminology."
+        },
+        {
+          "passage_id": "AOS-0636:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2657,
+            "length_utf16": 59
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Monster knowledge label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2720,
+            "length_utf16": 413
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify cross-character knowledge, visual controls, uniqueness and availability."
+        },
+        {
+          "passage_id": "AOS-0636:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 3137,
+            "length_utf16": 59
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Terrain feature label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 3200,
+            "length_utf16": 241
+          },
+          "targets": [
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate encountered terrain from configuration and lighting-dependent symbols."
+        },
+        {
+          "passage_id": "AOS-0636:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 3445,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Trap feature label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 3505,
+            "length_utf16": 237
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check trap discovery versus lighting-dependent representation."
+        },
+        {
+          "passage_id": "AOS-0636:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 3746,
+            "length_utf16": 70
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Shapechange label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 3820,
+            "length_utf16": 185
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/mutations-and-racial-powers",
+              "section": "Game Reference",
+              "article": "Mutations and Racial Powers"
+            },
+            {
+              "article_id": "gr/abilities",
+              "section": "Game Reference",
+              "article": "Abilities"
+            },
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish timed transformation from mutation and permanent traits; verify feature itself.",
+          "verification_issue_key": "SHAPECHANGE-SUPPORT"
+        },
+        {
+          "passage_id": "AOS-0636:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 4009,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Store and home label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 4079,
+            "length_utf16": 265
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify last-visit versus live store content, and whether home behaves as described.",
+          "verification_issue_key": "CLIENT-STORE-SNAPSHOT"
+        },
+        {
+          "passage_id": "AOS-0636:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 4348,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Hall of fame label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 4415,
+            "length_utf16": 116
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify leaderboard support, ranking and which characters are eligible."
+        },
+        {
+          "passage_id": "AOS-0636:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 4535,
+            "length_utf16": 68
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Character history label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 4607,
+            "length_utf16": 93
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate character history, distinct from save state or replay."
+        },
+        {
+          "passage_id": "AOS-0636:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 4704,
+            "length_utf16": 72
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Equipment comparison label; details follow."
+        },
+        {
+          "passage_id": "AOS-0636:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 4780,
+            "length_utf16": 1932
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify known-only stats, source locations, filters, comparison modes and commands.",
+          "verification_issue_key": "CLIENT-EQUIPMENT-COMPARE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0634",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 634
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0634:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 75
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Dungeon feeling command label; details follow."
+        },
+        {
+          "passage_id": "AOS-0634:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 79,
+            "length_utf16": 244
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-feelings",
+              "section": "Game Reference",
+              "article": "Dungeon Feelings"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate initial danger and later treasure feelings; verify timing and availability.",
+          "verification_issue_key": "DUNGEON-FEELING-TIMING"
+        },
+        {
+          "passage_id": "AOS-0634:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 327,
+            "length_utf16": 80
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Message history label; details follow."
+        },
+        {
+          "passage_id": "AOS-0634:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 411,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate scrollable history; verify retention, navigation and exit."
+        },
+        {
+          "passage_id": "AOS-0634:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 546,
+            "length_utf16": 78
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Take notes label; details follow."
+        },
+        {
+          "passage_id": "AOS-0634:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 628,
+            "length_utf16": 168
+          },
+          "targets": [
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate user notes in messages or history; verify support and formatting."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0632",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 632
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0632:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 80
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Full-screen map label; details follow."
+        },
+        {
+          "passage_id": "AOS-0632:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 84,
+            "length_utf16": 406
+          },
+          "targets": [
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Overview map and stairs: verify scale, visibility and what discovered features are included."
+        },
+        {
+          "passage_id": "AOS-0632:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 494,
+            "length_utf16": 145
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Locate the player label; details follow."
+        },
+        {
+          "passage_id": "AOS-0632:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 643,
+            "length_utf16": 383
+          },
+          "targets": [
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate panning and recentering; verify sectors and navigation."
+        },
+        {
+          "passage_id": "AOS-0632:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1030,
+            "length_utf16": 131
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Look or examine label; details follow."
+        },
+        {
+          "passage_id": "AOS-0632:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1165,
+            "length_utf16": 742
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate examining creatures, objects and terrain from aiming. Verify recall and navigation controls."
+        },
+        {
+          "passage_id": "AOS-0632:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1911,
+            "length_utf16": 83
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Inspect an item label; details follow."
+        },
+        {
+          "passage_id": "AOS-0632:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1998,
+            "length_utf16": 325
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify what inspection can disclose about unknown powers, resistance and attack stats."
+        },
+        {
+          "passage_id": "AOS-0632:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2327,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Visible monster list label; details follow."
+        },
+        {
+          "passage_id": "AOS-0632:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2420,
+            "length_utf16": 216
+          },
+          "targets": [
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify visible counts, position and sleep indicators."
+        },
+        {
+          "passage_id": "AOS-0632:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2640,
+            "length_utf16": 86
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Visible item list label; details follow."
+        },
+        {
+          "passage_id": "AOS-0632:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2730,
+            "length_utf16": 188
+          },
+          "targets": [
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify visible items, counts and relative position list."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0630",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 630
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0630:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 127
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Fire item label; details follow."
+        },
+        {
+          "passage_id": "AOS-0630:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 131,
+            "length_utf16": 348
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify compatible launcher, ammo location, breakage and energy. Do not import a separate vanilla quiver.",
+          "verification_issue_key": "RANGED-AMMO-AND-QUIVER"
+        },
+        {
+          "passage_id": "AOS-0630:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 483,
+            "length_utf16": 107
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Fire default ammo label; details follow."
+        },
+        {
+          "passage_id": "AOS-0630:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 594,
+            "length_utf16": 388
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify nearest-target shortcut, defaults, eligibility and cancellation costs.",
+          "verification_issue_key": "RANGED-AMMO-AND-QUIVER"
+        },
+        {
+          "passage_id": "AOS-0630:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 986,
+            "length_utf16": 81
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Throw label; details follow."
+        },
+        {
+          "passage_id": "AOS-0630:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1071,
+            "length_utf16": 1065
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify skill, stack use, breakage, trajectory, auto-launch and oil effects independently.",
+          "verification_issue_key": "THROWING-AUTOLAUNCH"
+        },
+        {
+          "passage_id": "AOS-0630:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2140,
+            "length_utf16": 82
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Targeting mode label; details follow."
+        },
+        {
+          "passage_id": "AOS-0630:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 2226,
+            "length_utf16": 2432
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Keep client navigation distinct from creature/location eligibility, persistence, projection paths, obstructions and area attacks.",
+          "verification_issue_key": "TARGETING-PROJECTION"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0628",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-006.json",
+      "locator": {
+        "wordpress_id": 628
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0628:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 83
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Activate object label; details follow."
+        },
+        {
+          "passage_id": "AOS-0628:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 87,
+            "length_utf16": 406
+          },
+          "targets": [
+            {
+              "article_id": "gr/abilities",
+              "section": "Game Reference",
+              "article": "Abilities"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify equipped-item restrictions, effect availability, energy and controls."
+        },
+        {
+          "passage_id": "AOS-0628:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 497,
+            "length_utf16": 126
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Aim wand label; details follow."
+        },
+        {
+          "passage_id": "AOS-0628:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 627,
+            "length_utf16": 575
+          },
+          "targets": [
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/wands",
+              "section": "Angband Catalog",
+              "article": "Wands"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify success, aimed directions, bolt/beam effects, obstacles and cost per effect."
+        },
+        {
+          "passage_id": "AOS-0628:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1206,
+            "length_utf16": 128
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Use staff label; details follow."
+        },
+        {
+          "passage_id": "AOS-0628:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1338,
+            "length_utf16": 322
+          },
+          "targets": [
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/staffs",
+              "section": "Angband Catalog",
+              "article": "Staffs"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify success, effect scope and energy; don't assume scroll equivalence."
+        },
+        {
+          "passage_id": "AOS-0628:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1664,
+            "length_utf16": 129
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Zap rod label; details follow."
+        },
+        {
+          "passage_id": "AOS-0628:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1797,
+            "length_utf16": 574
+          },
+          "targets": [
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/rods",
+              "section": "Angband Catalog",
+              "article": "Rods"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify recharge versus charges, directions and destruction; no assumed indestructibility.",
+          "verification_issue_key": "ROD-RECHARGE"
+        }
+      ]
+    }
+  ]
+}
