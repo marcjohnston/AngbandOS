@@ -1,0 +1,4766 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repo": "angband/angband",
+    "release": "4.2.6",
+    "commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e"
+  },
+  "status": "verified-native-kind-registration-and-unique-report-match",
+  "method": "All 106 source records reconciled against the native spoiler output. Two fixed-width scroll labels match unique source-name prefixes. The rows preserve ordered effects and allocation/stock evidence, not verified playthrough results.",
+  "groups": [
+    {
+      "family": "potion",
+      "entries": [
+        {
+          "name": "Potion of Strength",
+          "native_spoiler_label_example": "Metallic Red Potion of Strength",
+          "kind": "Strength",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3026,
+            "end_line": 3036
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 3035,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:STR",
+              "line": 3036,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Intelligence",
+          "native_spoiler_label_example": "Viscous Pink Potion of Intelligence",
+          "kind": "Intelligence",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3038,
+            "end_line": 3048
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:INT",
+              "line": 3047,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:INT",
+              "line": 3048,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Wisdom",
+          "native_spoiler_label_example": "Gold Potion of Wisdom",
+          "kind": "Wisdom",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3050,
+            "end_line": 3060
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:WIS",
+              "line": 3059,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:WIS",
+              "line": 3060,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Dexterity",
+          "native_spoiler_label_example": "Orange Speckled Potion of Dexterity",
+          "kind": "Dexterity",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3062,
+            "end_line": 3072
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:DEX",
+              "line": 3071,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:DEX",
+              "line": 3072,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Constitution",
+          "native_spoiler_label_example": "Chartreuse Potion of Constitution",
+          "kind": "Constitution",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3074,
+            "end_line": 3084
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 3083,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:CON",
+              "line": 3084,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Augmentation",
+          "native_spoiler_label_example": "Crimson Potion of Augmentation",
+          "kind": "Augmentation",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3086,
+            "end_line": 3105
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 3096,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:STR",
+              "line": 3097,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:INT",
+              "line": 3098,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:INT",
+              "line": 3099,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:WIS",
+              "line": 3100,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:WIS",
+              "line": 3101,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:DEX",
+              "line": 3102,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:DEX",
+              "line": 3103,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 3104,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:CON",
+              "line": 3105,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Experience",
+          "native_spoiler_label_example": "Pungent Potion of Experience",
+          "kind": "Experience",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3107,
+            "end_line": 3116
+          },
+          "item_level": 65,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 65,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "GAIN_EXP",
+              "line": 3115,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "200000",
+                  "line": 3116
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Cure Light Wounds",
+          "native_spoiler_label_example": "Light Brown Potion of Cure Light Wounds",
+          "kind": "Cure Light Wounds",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3120,
+            "end_line": 3137
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 80,
+            "selection_level_min": 1,
+            "selection_level_max": 15
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "always",
+              "line": 163,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 3129,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 3130
+                }
+              ]
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 3131,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_DEC:CUT",
+              "line": 3132,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 3133
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_DEC:CONFUSED",
+              "line": 3134,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 3135
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 3136,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3137
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Cure Serious Wounds",
+          "native_spoiler_label_example": "Mustard Yellow Potion of Cure Serious Wounds",
+          "kind": "Cure Serious Wounds",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3139,
+            "end_line": 3154
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 80,
+            "selection_level_min": 5,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 177,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 3148,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "40",
+                  "line": 3149
+                }
+              ]
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 3150,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 3151,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 3152,
+              "modifiers": []
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 3153,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3154
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Cure Critical Wounds",
+          "native_spoiler_label_example": "Grey Potion of Cure Critical Wounds",
+          "kind": "Cure Critical Wounds",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3156,
+            "end_line": 3174
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 80,
+            "selection_level_min": 12,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 178,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 3165,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "60",
+                  "line": 3166
+                }
+              ]
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 3167,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 3168,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 3169,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 3170,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:AMNESIA",
+              "line": 3171,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 3172,
+              "modifiers": []
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 3173,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3174
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Healing",
+          "native_spoiler_label_example": "Oily Yellow Potion of Healing",
+          "kind": "Healing",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3176,
+            "end_line": 3194
+          },
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 64,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 3185,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "300+m35",
+                  "line": 3186
+                }
+              ]
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 3187,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 3188,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 3189,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 3190,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:AMNESIA",
+              "line": 3191,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 3192,
+              "modifiers": []
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 3193,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3194
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of *Healing*",
+          "native_spoiler_label_example": "Metallic Blue Potion of *Healing*",
+          "kind": "*Healing*",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3196,
+            "end_line": 3213
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 3206,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1200",
+                  "line": 3207
+                }
+              ]
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 3208,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 3209,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 3210,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 3211,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:AMNESIA",
+              "line": 3212,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 3213,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Life",
+          "native_spoiler_label_example": "Copper Speckled Potion of Life",
+          "kind": "Life",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3215,
+            "end_line": 3240
+          },
+          "item_level": 60,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_EXP",
+              "line": 3226,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 3227,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 3228,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 3229,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 3230,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:AMNESIA",
+              "line": 3231,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 3232,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:IMAGE",
+              "line": 3233,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 3234,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:INT",
+              "line": 3235,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:WIS",
+              "line": 3236,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:DEX",
+              "line": 3237,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 3238,
+              "modifiers": []
+            },
+            {
+              "effect": "HEAL_HP",
+              "line": 3239,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5000",
+                  "line": 3240
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Neutralize Poison",
+          "native_spoiler_label_example": "Tangerine Potion of Neutralize Poison",
+          "kind": "Neutralize Poison",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3242,
+            "end_line": 3251
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 60,
+            "selection_level_min": 1,
+            "selection_level_max": 35
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 176,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "CURE:POISONED",
+              "line": 3251,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Restore Mana",
+          "native_spoiler_label_example": "Misty Potion of Restore Mana",
+          "kind": "Restore Mana",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3253,
+            "end_line": 3262
+          },
+          "item_level": 25,
+          "normal_allocation": {
+            "weight": 64,
+            "selection_level_min": 15,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_MANA",
+              "line": 3262,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Restore Life Levels",
+          "native_spoiler_label_example": "Cloudy Potion of Restore Life Levels",
+          "kind": "Restore Life Levels",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3269,
+            "end_line": 3278
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 175,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_EXP",
+              "line": 3278,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Brawn",
+          "native_spoiler_label_example": "Magenta Potion of Brawn",
+          "kind": "Brawn",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3283,
+            "end_line": 3294
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 3292,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:STR",
+              "line": 3293,
+              "modifiers": []
+            },
+            {
+              "effect": "LOSE_RANDOM_STAT:STR",
+              "line": 3294,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Intellect",
+          "native_spoiler_label_example": "Cyan Potion of Intellect",
+          "kind": "Intellect",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3296,
+            "end_line": 3307
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:INT",
+              "line": 3305,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:INT",
+              "line": 3306,
+              "modifiers": []
+            },
+            {
+              "effect": "LOSE_RANDOM_STAT:INT",
+              "line": 3307,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Contemplation",
+          "native_spoiler_label_example": "Black Potion of Contemplation",
+          "kind": "Contemplation",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3309,
+            "end_line": 3320
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:WIS",
+              "line": 3318,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:WIS",
+              "line": 3319,
+              "modifiers": []
+            },
+            {
+              "effect": "LOSE_RANDOM_STAT:WIS",
+              "line": 3320,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Nimbleness",
+          "native_spoiler_label_example": "Red Potion of Nimbleness",
+          "kind": "Nimbleness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3322,
+            "end_line": 3333
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:DEX",
+              "line": 3331,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:DEX",
+              "line": 3332,
+              "modifiers": []
+            },
+            {
+              "effect": "LOSE_RANDOM_STAT:DEX",
+              "line": 3333,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Toughness",
+          "native_spoiler_label_example": "White Potion of Toughness",
+          "kind": "Toughness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3335,
+            "end_line": 3346
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 3344,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:CON",
+              "line": 3345,
+              "modifiers": []
+            },
+            {
+              "effect": "LOSE_RANDOM_STAT:CON",
+              "line": 3346,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Enlightenment",
+          "native_spoiler_label_example": "Cerulean Potion of Enlightenment",
+          "kind": "Enlightenment",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3351,
+            "end_line": 3361
+          },
+          "item_level": 25,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 25,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LIGHT_LEVEL",
+              "line": 3360,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3361
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of *Enlightenment*",
+          "native_spoiler_label_example": "Light Pink Potion of *Enlightenment*",
+          "kind": "*Enlightenment*",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3363,
+            "end_line": 3388
+          },
+          "item_level": 70,
+          "normal_allocation": {
+            "weight": 8,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LIGHT_LEVEL",
+              "line": 3373,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3374
+                }
+              ]
+            },
+            {
+              "effect": "RESTORE_STAT:INT",
+              "line": 3375,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:INT",
+              "line": 3376,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:WIS",
+              "line": 3377,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:WIS",
+              "line": 3378,
+              "modifiers": []
+            },
+            {
+              "effect": "DETECT_ORE",
+              "line": 3379,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 3380
+                }
+              ]
+            },
+            {
+              "effect": "DETECT_GOLD",
+              "line": 3381,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 3382
+                }
+              ]
+            },
+            {
+              "effect": "DETECT_OBJECTS",
+              "line": 3383,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 3384
+                }
+              ]
+            },
+            {
+              "effect": "DETECT_INVISIBLE_MONSTERS",
+              "line": 3385,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "500:500",
+                  "line": 3386
+                }
+              ]
+            },
+            {
+              "effect": "DETECT_VISIBLE_MONSTERS",
+              "line": 3387,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "500:500",
+                  "line": 3388
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Speed",
+          "native_spoiler_label_example": "Icky Green Potion of Speed",
+          "kind": "Speed",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3393,
+            "end_line": 3403
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 1,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:FAST:0:5",
+              "line": 3402,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20+2d10",
+                  "line": 3403
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Heroism",
+          "native_spoiler_label_example": "Blue Potion of Heroism",
+          "kind": "Heroism",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3405,
+            "end_line": 3418
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 1,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 3414,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 3415
+                }
+              ]
+            },
+            {
+              "effect": "CURE:AFRAID",
+              "line": 3416,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC:HERO",
+              "line": 3417,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "25+1d25",
+                  "line": 3418
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Berserk Strength",
+          "native_spoiler_label_example": "Light Violet Potion of Berserk Strength",
+          "kind": "Berserk Strength",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3420,
+            "end_line": 3433
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 3,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 172,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 3429,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "30",
+                  "line": 3430
+                }
+              ]
+            },
+            {
+              "effect": "CURE:AFRAID",
+              "line": 3431,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC:SHERO",
+              "line": 3432,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "25+1d25",
+                  "line": 3433
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Boldness",
+          "native_spoiler_label_example": "Light Purple Potion of Boldness",
+          "kind": "Boldness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3435,
+            "end_line": 3444
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 1,
+            "selection_level_max": 90
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 171,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "CURE:AFRAID",
+              "line": 3444,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of Resist Heat",
+          "native_spoiler_label_example": "Light Teal Potion of Resist Heat",
+          "kind": "Resist Heat",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3446,
+            "end_line": 3456
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 173,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:OPP_FIRE",
+              "line": 3455,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50+1d10",
+                  "line": 3456
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Resist Cold",
+          "native_spoiler_label_example": "Clear Potion of Resist Cold",
+          "kind": "Resist Cold",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3458,
+            "end_line": 3468
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 174,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:OPP_COLD",
+              "line": 3467,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50+1d10",
+                  "line": 3468
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Resist Poison",
+          "native_spoiler_label_example": "Purple Potion of Resist Poison",
+          "kind": "Resist Poison",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3470,
+            "end_line": 3481
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:OPP_POIS",
+              "line": 3479,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50+1d10",
+                  "line": 3480
+                }
+              ]
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 3481,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Potion of True Seeing",
+          "native_spoiler_label_example": "Teal Potion of True Seeing",
+          "kind": "True Seeing",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3483,
+            "end_line": 3494
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 3,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "CURE:BLIND",
+              "line": 3492,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC:SINVIS",
+              "line": 3493,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50+2d6",
+                  "line": 3494
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Infravision",
+          "native_spoiler_label_example": "Violet Potion of Infravision",
+          "kind": "Infravision",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3496,
+            "end_line": 3506
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 3,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:SINFRA",
+              "line": 3505,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "100+4d25",
+                  "line": 3506
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Slime Mold Juice",
+          "native_spoiler_label_example": "Purple Speckled Potion of Slime Mold Juice",
+          "kind": "Slime Mold Juice",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3511,
+            "end_line": 3521
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 1,
+            "selection_level_max": 10
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 3520,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 3521
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Sleep",
+          "native_spoiler_label_example": "Shimmering Potion of Sleep",
+          "kind": "Sleep",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3523,
+            "end_line": 3537
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 0,
+            "selection_level_max": 10
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:PARALYZED",
+              "line": 3534,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5+1d5",
+                  "line": 3535
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 3536,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3537
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Blindness",
+          "native_spoiler_label_example": "Hazy Potion of Blindness",
+          "kind": "Blindness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3539,
+            "end_line": 3551
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 0,
+            "selection_level_max": 10
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:BLIND",
+              "line": 3550,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "75+4d25",
+                  "line": 3551
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Confusion",
+          "native_spoiler_label_example": "Ochre Potion of Confusion",
+          "kind": "Confusion",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3553,
+            "end_line": 3567
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 0,
+            "selection_level_max": 10
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:CONFUSED",
+              "line": 3564,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10+4d5",
+                  "line": 3565
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 3566,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3567
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Poison",
+          "native_spoiler_label_example": "Brown Potion of Poison",
+          "kind": "Poison",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3569,
+            "end_line": 3581
+          },
+          "item_level": 3,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 0,
+            "selection_level_max": 10
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:POISONED",
+              "line": 3580,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10+2d7",
+                  "line": 3581
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Slowness",
+          "native_spoiler_label_example": "Vespertine Potion of Slowness",
+          "kind": "Slowness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3583,
+            "end_line": 3597
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 0,
+            "selection_level_max": 10
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:SLOW",
+              "line": 3594,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "15+1d25",
+                  "line": 3595
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 3596,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 3597
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Surprise",
+          "native_spoiler_label_example": "Metallic Green Potion of Surprise",
+          "kind": "Surprise",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3599,
+            "end_line": 3616
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 10,
+            "selection_level_max": 15
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RANDOM",
+              "line": 3608,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 3609
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_INC:SCRAMBLE",
+              "line": 3610,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20+1d20",
+                  "line": 3611
+                }
+              ]
+            },
+            {
+              "effect": "SHAPECHANGE:bat",
+              "line": 3612,
+              "modifiers": []
+            },
+            {
+              "effect": "DRAIN_STAT:INT",
+              "line": 3613,
+              "modifiers": []
+            },
+            {
+              "effect": "DRAIN_STAT:WIS",
+              "line": 3614,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC:STONESKIN",
+              "line": 3615,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20+1d20",
+                  "line": 3616
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Salt Water",
+          "native_spoiler_label_example": "Vermilion Potion of Salt Water",
+          "kind": "Salt Water",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3618,
+            "end_line": 3632
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 3,
+            "selection_level_max": 15
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:SET_TO",
+              "line": 3628,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2",
+                  "line": 3629
+                }
+              ]
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 3630,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC_NO_RES:PARALYZED",
+              "line": 3631,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "4",
+                  "line": 3632
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Potion of Dragon Breath",
+          "native_spoiler_label_example": "Ultramarine Potion of Dragon Breath",
+          "kind": "Dragon Breath",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3637,
+            "end_line": 3652
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "SELECT",
+              "line": 3647,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2",
+                  "line": 3648
+                }
+              ]
+            },
+            {
+              "effect": "BREATH:FIRE:0:20",
+              "line": 3649,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "80",
+                  "line": 3650
+                }
+              ]
+            },
+            {
+              "effect": "BREATH:COLD:0:20",
+              "line": 3651,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "80",
+                  "line": 3652
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "scroll",
+      "entries": [
+        {
+          "name": "Scroll of Phase Door",
+          "native_spoiler_label_example": "Scroll titled \"pro quo bo ium\" of Phase Door",
+          "kind": "Phase Door",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2535,
+            "end_line": 2545
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 1,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "always",
+              "line": 161,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TELEPORT",
+              "line": 2544,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 2545
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Teleportation",
+          "native_spoiler_label_example": "Scroll titled \"opor lo nus\" of Teleportation",
+          "kind": "Teleportation",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2547,
+            "end_line": 2557
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TELEPORT",
+              "line": 2556,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "M60",
+                  "line": 2557
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Teleport Level",
+          "native_spoiler_label_example": "Scroll titled \"infino hatu\" of Teleport Level",
+          "kind": "Teleport Level",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2559,
+            "end_line": 2568
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 16,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TELEPORT_LEVEL",
+              "line": 2568,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Magic Mapping",
+          "native_spoiler_label_example": "Scroll titled \"lis seniam jus\" of Magic Mapping",
+          "kind": "Magic Mapping",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2573,
+            "end_line": 2583
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 165,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "MAP_AREA",
+              "line": 2582,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 2583
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Treasure Detection",
+          "native_spoiler_label_example": "Scroll titled \"imo inus inse\" of Treasure Detection",
+          "kind": "Treasure Detection",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2585,
+            "end_line": 2599
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 0,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DETECT_ORE",
+              "line": 2594,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 2595
+                }
+              ]
+            },
+            {
+              "effect": "SENSE_GOLD",
+              "line": 2596,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 2597
+                }
+              ]
+            },
+            {
+              "effect": "SENSE_OBJECTS",
+              "line": 2598,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 2599
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Detect Invisible",
+          "native_spoiler_label_example": "Scroll titled \"puenus ectus\" of Detect Invisible",
+          "kind": "Detect Invisible",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2601,
+            "end_line": 2611
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 1,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 166,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DETECT_INVISIBLE_MONSTERS",
+              "line": 2610,
+              "modifiers": [
+                {
+                  "field": "effect-yx",
+                  "value": "22:40",
+                  "line": 2611
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Identify Rune",
+          "native_spoiler_label_example": "Scroll titled \"intea abo\" of Identify Rune",
+          "kind": "Identify Rune",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2613,
+            "end_line": 2622
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "IDENTIFY",
+              "line": 2622,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Enchant Weapon To-Hit",
+          "native_spoiler_label_example": "Scroll titled \"hui vo agia\" of Enchant Weapon To-Hi",
+          "kind": "Enchant Weapon To-Hit",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2626,
+            "end_line": 2636
+          },
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 15,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ENCHANT:TOHIT",
+              "line": 2635,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 2636
+                }
+              ]
+            }
+          ],
+          "spoiler_name_note": "Fixed-width output clipped the title; this is a unique prefix match, and the full name comes from the source kind."
+        },
+        {
+          "name": "Scroll of Enchant Weapon To-Dam",
+          "native_spoiler_label_example": "Scroll titled \"lea protio\" of Enchant Weapon To-Dam",
+          "kind": "Enchant Weapon To-Dam",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2638,
+            "end_line": 2648
+          },
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 15,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ENCHANT:TODAM",
+              "line": 2647,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 2648
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Enchant Armour",
+          "native_spoiler_label_example": "Scroll titled \"eximus solus\" of Enchant Armour",
+          "kind": "Enchant Armour",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2650,
+            "end_line": 2660
+          },
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 15,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ENCHANT:TOAC",
+              "line": 2659,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 2660
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of *Enchant Weapon*",
+          "native_spoiler_label_example": "Scroll titled \"co izzy lestus\" of *Enchant Weapon*",
+          "kind": "*Enchant Weapon*",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2662,
+            "end_line": 2672
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ENCHANT:TOBOTH",
+              "line": 2671,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1d3",
+                  "line": 2672
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of *Enchant Armour*",
+          "native_spoiler_label_example": "Scroll titled \"mo pra tactor\" of *Enchant Armour*",
+          "kind": "*Enchant Armour*",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2675,
+            "end_line": 2685
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ENCHANT:TOAC",
+              "line": 2684,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2+1d3",
+                  "line": 2685
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Remove Curse",
+          "native_spoiler_label_example": "Scroll titled \"ratio co\" of Remove Curse",
+          "kind": "Remove Curse",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2688,
+            "end_line": 2698
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 16,
+            "selection_level_min": 10,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "always",
+              "line": 162,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "REMOVE_CURSE",
+              "line": 2697,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20+d20",
+                  "line": 2698
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of *Remove Curse*",
+          "native_spoiler_label_example": "Scroll titled \"lamontus alto\" of *Remove Curse*",
+          "kind": "*Remove Curse*",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2701,
+            "end_line": 2711
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 16,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "REMOVE_CURSE",
+              "line": 2710,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50+d50",
+                  "line": 2711
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Summon Monster",
+          "native_spoiler_label_example": "Scroll titled \"plis milistum\" of Summon Monster",
+          "kind": "Summon Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2715,
+            "end_line": 2725
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 1,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "SUMMON:ANY",
+              "line": 2724,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1d3",
+                  "line": 2725
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Summon Undead",
+          "native_spoiler_label_example": "Scroll titled \"quanus struo\" of Summon Undead",
+          "kind": "Summon Undead",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2727,
+            "end_line": 2737
+          },
+          "item_level": 15,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 15,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "SUMMON:UNDEAD",
+              "line": 2736,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1d3",
+                  "line": 2737
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Acquirement",
+          "native_spoiler_label_example": "Scroll titled \"pacres vorue\" of Acquirement",
+          "kind": "Acquirement",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2739,
+            "end_line": 2748
+          },
+          "item_level": 20,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ACQUIRE",
+              "line": 2747,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1",
+                  "line": 2748
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of *Acquirement*",
+          "native_spoiler_label_example": "Scroll titled \"na cum des\" of *Acquirement*",
+          "kind": "*Acquirement*",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2750,
+            "end_line": 2759
+          },
+          "item_level": 60,
+          "normal_allocation": {
+            "weight": 5,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "ACQUIRE",
+              "line": 2758,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1+1d2",
+                  "line": 2759
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Dispel Undead",
+          "native_spoiler_label_example": "Scroll titled \"cio pugisit\" of Dispel Undead",
+          "kind": "Dispel Undead",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2764,
+            "end_line": 2774
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "PROJECT_LOS:DISP_UNDEAD:0:1",
+              "line": 2773,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "60",
+                  "line": 2774
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Banishment",
+          "native_spoiler_label_example": "Scroll titled \"tum plam exper\" of Banishment",
+          "kind": "Banishment",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2776,
+            "end_line": 2784
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 25,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "BANISH",
+              "line": 2784,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Mass Banishment",
+          "native_spoiler_label_example": "Scroll titled \"inveo ga pligo\" of Mass Banishment",
+          "kind": "Mass Banishment",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2786,
+            "end_line": 2794
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "MASS_BANISH",
+              "line": 2794,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Remove Hunger",
+          "native_spoiler_label_example": "Scroll titled \"ineo sanda ase\" of Remove Hunger",
+          "kind": "Remove Hunger",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2799,
+            "end_line": 2809
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 60,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 168,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_TO",
+              "line": 2808,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50",
+                  "line": 2809
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Light",
+          "native_spoiler_label_example": "Scroll titled \"mato pro\" of Light",
+          "kind": "Light",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2811,
+            "end_line": 2822
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 0,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "LIGHT_AREA",
+              "line": 2820,
+              "modifiers": []
+            },
+            {
+              "effect": "SPHERE:LIGHT_WEAK:2",
+              "line": 2821,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2d8",
+                  "line": 2822
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Word of Recall",
+          "native_spoiler_label_example": "Scroll titled \"omensio teo\" of Word of Recall",
+          "kind": "Word of Recall",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2824,
+            "end_line": 2833
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "always",
+              "line": 160,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RECALL",
+              "line": 2833,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Recharging",
+          "native_spoiler_label_example": "Scroll titled \"co quandio\" of Recharging",
+          "kind": "Recharging",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2835,
+            "end_line": 2845
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 167,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RECHARGE",
+              "line": 2844,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "6",
+                  "line": 2845
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Door Destruction",
+          "native_spoiler_label_example": "Scroll titled \"que inctus fer\" of Door Destruction",
+          "kind": "Door Destruction",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2847,
+            "end_line": 2856
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 10,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TOUCH:KILL_DOOR",
+              "line": 2856,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Deep Descent",
+          "native_spoiler_label_example": "Scroll titled \"ger pra co\" of Deep Descent",
+          "kind": "Deep Descent",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2858,
+            "end_line": 2867
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 1,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DEEP_DESCENT",
+              "line": 2867,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Blessing",
+          "native_spoiler_label_example": "Scroll titled \"vo initus dio\" of Blessing",
+          "kind": "Blessing",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2872,
+            "end_line": 2882
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 50,
+            "selection_level_min": 1,
+            "selection_level_max": 50
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 169,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:BLESSED",
+              "line": 2881,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "6+1d12",
+                  "line": 2882
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Holy Chant",
+          "native_spoiler_label_example": "Scroll titled \"preccedo\" of Holy Chant",
+          "kind": "Holy Chant",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2884,
+            "end_line": 2894
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 10,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 170,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:BLESSED",
+              "line": 2893,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "12+1d24",
+                  "line": 2894
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Holy Prayer",
+          "native_spoiler_label_example": "Scroll titled \"ma undo trogra\" of Holy Prayer",
+          "kind": "Holy Prayer",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2896,
+            "end_line": 2906
+          },
+          "item_level": 25,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:BLESSED",
+              "line": 2905,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "24+1d48",
+                  "line": 2906
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Protection from Evil",
+          "native_spoiler_label_example": "Scroll titled \"queo prius or\" of Protection from Ev",
+          "kind": "Protection from Evil",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2908,
+            "end_line": 2919
+          },
+          "item_level": 30,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:PROTEVIL",
+              "line": 2917,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "$B+1d25",
+                  "line": 2918
+                },
+                {
+                  "field": "expr",
+                  "value": "B:PLAYER_LEVEL:* 3",
+                  "line": 2919
+                }
+              ]
+            }
+          ],
+          "spoiler_name_note": "Fixed-width output clipped the title; this is a unique prefix match, and the full name comes from the source kind."
+        },
+        {
+          "name": "Scroll of Monster Confusion",
+          "native_spoiler_label_example": "Scroll titled \"pro edo pera\" of Monster Confusion",
+          "kind": "Monster Confusion",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2924,
+            "end_line": 2934
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 16,
+            "selection_level_min": 5,
+            "selection_level_max": 60
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_ALCHEMY",
+              "mode": "normal",
+              "line": 164,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:ATT_CONF",
+              "line": 2933,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10000",
+                  "line": 2934
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Rune of Protection",
+          "native_spoiler_label_example": "Scroll titled \"exor rectoma\" of Rune of Protection",
+          "kind": "Rune of Protection",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2936,
+            "end_line": 2944
+          },
+          "item_level": 60,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 70,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "GLYPH:WARDING",
+              "line": 2944,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of *Destruction*",
+          "native_spoiler_label_example": "Scroll titled \"copic conveo\" of *Destruction*",
+          "kind": "*Destruction*",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2946,
+            "end_line": 2954
+          },
+          "item_level": 40,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 40,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DESTRUCTION:LIGHT:15",
+              "line": 2954,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Aggravate Monster",
+          "native_spoiler_label_example": "Scroll titled \"vivis leo por\" of Aggravate Monster",
+          "kind": "Aggravate Monster",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2958,
+            "end_line": 2970
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 5,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "WAKE",
+              "line": 2968,
+              "modifiers": []
+            },
+            {
+              "effect": "PROJECT_LOS:MON_SPEED",
+              "line": 2969,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "25",
+                  "line": 2970
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Curse Weapon",
+          "native_spoiler_label_example": "Scroll titled \"ficeo indego\" of Curse Weapon",
+          "kind": "Curse Weapon",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2972,
+            "end_line": 2981
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": null,
+            "selection_level_min": null,
+            "selection_level_max": null
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "CURSE_WEAPON",
+              "line": 2981,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Curse Armour",
+          "native_spoiler_label_example": "Scroll titled \"infictuo sus\" of Curse Armour",
+          "kind": "Curse Armour",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2983,
+            "end_line": 2992
+          },
+          "item_level": 50,
+          "normal_allocation": {
+            "weight": null,
+            "selection_level_min": null,
+            "selection_level_max": null
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "CURSE_ARMOR",
+              "line": 2992,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Darkness",
+          "native_spoiler_label_example": "Scroll titled \"sa repus\" of Darkness",
+          "kind": "Darkness",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 2994,
+            "end_line": 3005
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 1,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "DARKEN_AREA",
+              "line": 3003,
+              "modifiers": []
+            },
+            {
+              "effect": "SPHERE:DARK_WEAK:3",
+              "line": 3004,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 3005
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scroll of Trap Creation",
+          "native_spoiler_label_example": "Scroll titled \"fortia que\" of Trap Creation",
+          "kind": "Trap Creation",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 3007,
+            "end_line": 3017
+          },
+          "item_level": 10,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 10,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TOUCH:MAKE_TRAP:3",
+              "line": 3017,
+              "modifiers": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "food",
+      "entries": [
+        {
+          "name": "Hard Biscuit",
+          "native_spoiler_label_example": "Hard Biscuit",
+          "kind": "& Hard Biscuit~",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 238,
+            "end_line": 247
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": null,
+            "selection_level_min": null,
+            "selection_level_max": null
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "normal",
+              "line": 40,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 245,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 246
+                }
+              ]
+            },
+            {
+              "effect": "CRUNCH",
+              "line": 247,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Apple",
+          "native_spoiler_label_example": "Apple",
+          "kind": "& Apple~",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 250,
+            "end_line": 261
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 0,
+            "selection_level_max": 20
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 260,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 261
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Handful of Dried Fruits",
+          "native_spoiler_label_example": "Handful of Dried Fruits",
+          "kind": "& Handful~ of Dried Fruits",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 264,
+            "end_line": 274
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 0,
+            "selection_level_max": 50
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 273,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "15",
+                  "line": 274
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Slime Mold",
+          "native_spoiler_label_example": "Slime Mold",
+          "kind": "& Slime Mold~",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 278,
+            "end_line": 289
+          },
+          "item_level": 1,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "normal",
+              "line": 38,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 288,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "15",
+                  "line": 289
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ration of Food",
+          "native_spoiler_label_example": "Ration of Food",
+          "kind": "& Ration~ of Food",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 293,
+            "end_line": 304
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 40,
+            "selection_level_min": 0,
+            "selection_level_max": 50
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "always",
+              "line": 29,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 303,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "30",
+                  "line": 304
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Scrap of Flesh",
+          "native_spoiler_label_example": "Scrap of Flesh",
+          "kind": "& Scrap~ of Flesh",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 309,
+            "end_line": 330
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RANDOM",
+              "line": 319,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 320
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 321,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 322
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 323,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 324
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 325,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10",
+                  "line": 326
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:SET_TO",
+              "line": 327,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "1d4",
+                  "line": 328
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:SET_TO",
+              "line": 329,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5+1d4",
+                  "line": 330
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Slice of Meat",
+          "native_spoiler_label_example": "Slice of Meat",
+          "kind": "& Slice~ of Meat",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 335,
+            "end_line": 346
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 345,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "40",
+                  "line": 346
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Honey-cake",
+          "native_spoiler_label_example": "Honey-cake",
+          "kind": "& Honey-cake~",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 350,
+            "end_line": 361
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 30,
+            "selection_level_min": 20,
+            "selection_level_max": 70
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_TO",
+              "line": 360,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "60",
+                  "line": 361
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Piece of Elvish Waybread",
+          "native_spoiler_label_example": "Piece of Elvish Waybread",
+          "kind": "& Piece~ of Elvish Waybread",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 366,
+            "end_line": 380
+          },
+          "item_level": 5,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 30,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_TO",
+              "line": 376,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "75",
+                  "line": 377
+                }
+              ]
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 378,
+              "modifiers": []
+            },
+            {
+              "effect": "HEAL_HP",
+              "line": 379,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "4d8",
+                  "line": 380
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Flask of Whisky",
+          "native_spoiler_label_example": "Flask of Whisky",
+          "kind": "& Flask~ of Whisky",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 384,
+            "end_line": 395
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": null,
+            "selection_level_min": null,
+            "selection_level_max": null
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "normal",
+              "line": 39,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 392,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "3",
+                  "line": 393
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_INC:CONFUSED",
+              "line": 394,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "-1+1d5",
+                  "line": 395
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pint of Fine Wine",
+          "native_spoiler_label_example": "Pint of Fine Wine",
+          "kind": "& Pint~ of Fine Wine",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 398,
+            "end_line": 409
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": null,
+            "selection_level_min": null,
+            "selection_level_max": null
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "normal",
+              "line": 37,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 406,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "3",
+                  "line": 407
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_INC:BOLD",
+              "line": 408,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "79+1d41",
+                  "line": 409
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sip of Miruvor",
+          "native_spoiler_label_example": "Sip of Miruvor",
+          "kind": "& Sip~ of Miruvor",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 412,
+            "end_line": 424
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 10,
+            "selection_level_max": 50
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 421,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "3",
+                  "line": 422
+                }
+              ]
+            },
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 423,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 424,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Swig of Orcish Liquor",
+          "native_spoiler_label_example": "Swig of Orcish Liquor",
+          "kind": "& Swig~ of Orcish Liquor",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 428,
+            "end_line": 443
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 438,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 439
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_SET:STUN",
+              "line": 440,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2+1d3",
+                  "line": 441
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_SET:SLOW",
+              "line": 442,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2+1d3",
+                  "line": 443
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Draught of the Ents",
+          "native_spoiler_label_example": "Draught of the Ents",
+          "kind": "& Draught~ of the Ents",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 446,
+            "end_line": 460
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 60,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_TO",
+              "line": 455,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "60",
+                  "line": 456
+                }
+              ]
+            },
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 457,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 458,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:STR",
+              "line": 459,
+              "modifiers": []
+            },
+            {
+              "effect": "GAIN_STAT:CON",
+              "line": 460,
+              "modifiers": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "mushroom",
+      "entries": [
+        {
+          "name": "Mushroom of Second Sight",
+          "native_spoiler_label_example": "Mottled Mushroom of Second Sight",
+          "kind": "Second Sight",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 466,
+            "end_line": 479
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "CURE:BLIND",
+              "line": 475,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC:TELEPATHY",
+              "line": 476,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50+7d7",
+                  "line": 477
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 478,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 479
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Fast Recovery",
+          "native_spoiler_label_example": "Spotted Mushroom of Fast Recovery",
+          "kind": "Fast Recovery",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 481,
+            "end_line": 497
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 5,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "HEAL_HP",
+              "line": 490,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "30",
+                  "line": 491
+                }
+              ]
+            },
+            {
+              "effect": "CURE:STUN",
+              "line": 492,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:CUT",
+              "line": 493,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 494,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:BLIND",
+              "line": 495,
+              "modifiers": []
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 496,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 497
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Vigor",
+          "native_spoiler_label_example": "Waxy Mushroom of Vigor",
+          "kind": "Vigor",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 499,
+            "end_line": 514
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 25,
+            "selection_level_min": 20,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 508,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:INT",
+              "line": 509,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:WIS",
+              "line": 510,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:DEX",
+              "line": 511,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 512,
+              "modifiers": []
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 513,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 514
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Clear Mind",
+          "native_spoiler_label_example": "Fragile Mushroom of Clear Mind",
+          "kind": "Clear Mind",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 516,
+            "end_line": 533
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 5,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_MANA",
+              "line": 525,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "20",
+                  "line": 526
+                }
+              ]
+            },
+            {
+              "effect": "CURE:CONFUSED",
+              "line": 527,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:AFRAID",
+              "line": 528,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:IMAGE",
+              "line": 529,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC:OPP_CONF",
+              "line": 530,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50+7d7",
+                  "line": 531
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 532,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 533
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Emergency",
+          "native_spoiler_label_example": "Woody Mushroom of Emergency",
+          "kind": "Emergency",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 535,
+            "end_line": 553
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 5,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "SET_VALUE",
+              "line": 544,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "25+5d5",
+                  "line": 545
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_INC:IMAGE",
+              "line": 546,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC:OPP_FIRE",
+              "line": 547,
+              "modifiers": []
+            },
+            {
+              "effect": "TIMED_INC:OPP_COLD",
+              "line": 548,
+              "modifiers": []
+            },
+            {
+              "effect": "CLEAR_VALUE",
+              "line": 549,
+              "modifiers": []
+            },
+            {
+              "effect": "HEAL_HP",
+              "line": 550,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "200",
+                  "line": 551
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 552,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 553
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Terror",
+          "native_spoiler_label_example": "Gelatinous Mushroom of Terror",
+          "kind": "Terror",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 555,
+            "end_line": 567
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 5,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_SET:TERROR",
+              "line": 564,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "25+5d5",
+                  "line": 565
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 566,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 567
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Stoneskin",
+          "native_spoiler_label_example": "Slimy Mushroom of Stoneskin",
+          "kind": "Stoneskin",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 570,
+            "end_line": 582
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 10,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "normal",
+              "line": 41,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_SET:STONESKIN",
+              "line": 579,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "50+7d7",
+                  "line": 580
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 581,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 582
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Turbulence",
+          "native_spoiler_label_example": "Wrinkled Mushroom of Turbulence",
+          "kind": "Turbulence",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 585,
+            "end_line": 594
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": null,
+            "selection_level_min": null,
+            "selection_level_max": null
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": "500",
+          "effect_chain": []
+        },
+        {
+          "name": "Mushroom of Debility",
+          "native_spoiler_label_example": "Furry Mushroom of Debility",
+          "kind": "Debility",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 596,
+            "end_line": 611
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 10,
+            "selection_level_min": 10,
+            "selection_level_max": 40
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "RESTORE_MANA",
+              "line": 605,
+              "modifiers": []
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 606,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 607
+                }
+              ]
+            },
+            {
+              "effect": "RANDOM",
+              "line": 608,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "2",
+                  "line": 609
+                }
+              ]
+            },
+            {
+              "effect": "DRAIN_STAT:STR",
+              "line": 610,
+              "modifiers": []
+            },
+            {
+              "effect": "DRAIN_STAT:CON",
+              "line": 611,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Sprinting",
+          "native_spoiler_label_example": "Speckled Mushroom of Sprinting",
+          "kind": "Sprinting",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 613,
+            "end_line": 625
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 1,
+            "selection_level_min": 15,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "TIMED_INC:SPRINT",
+              "line": 622,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "100",
+                  "line": 623
+                }
+              ]
+            },
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 624,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 625
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Purging",
+          "native_spoiler_label_example": "Firm Mushroom of Purging",
+          "kind": "Purging",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 628,
+            "end_line": 642
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 1,
+            "selection_level_min": 15,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [
+            {
+              "store": "STORE_GENERAL",
+              "mode": "normal",
+              "line": 42,
+              "path": "lib/gamedata/store.txt"
+            }
+          ],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:SET_TO",
+              "line": 638,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 639
+                }
+              ]
+            },
+            {
+              "effect": "RESTORE_STAT:STR",
+              "line": 640,
+              "modifiers": []
+            },
+            {
+              "effect": "RESTORE_STAT:CON",
+              "line": 641,
+              "modifiers": []
+            },
+            {
+              "effect": "CURE:POISONED",
+              "line": 642,
+              "modifiers": []
+            }
+          ]
+        },
+        {
+          "name": "Mushroom of Shadows",
+          "native_spoiler_label_example": "Moist Mushroom of Shadows",
+          "kind": "Shadows",
+          "source": {
+            "path": "lib/gamedata/object.txt",
+            "start_line": 645,
+            "end_line": 657
+          },
+          "item_level": 0,
+          "normal_allocation": {
+            "weight": 20,
+            "selection_level_min": 50,
+            "selection_level_max": 100
+          },
+          "fixed_store_stock": [],
+          "flags": [],
+          "values": [],
+          "base_charge_expression": null,
+          "timeout_expression": null,
+          "base_pval_expression": null,
+          "effect_chain": [
+            {
+              "effect": "NOURISH:INC_BY",
+              "line": 654,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "5",
+                  "line": 655
+                }
+              ]
+            },
+            {
+              "effect": "TIMED_INC:STEALTH",
+              "line": 656,
+              "modifiers": [
+                {
+                  "field": "dice",
+                  "value": "10+d10",
+                  "line": 657
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

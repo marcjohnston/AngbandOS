@@ -22,7 +22,8 @@
     "implementation-verification-11.md",
     "implementation-verification-12.md",
     "implementation-verification-13.md",
-    "implementation-verification-14.md"
+    "implementation-verification-14.md",
+    "implementation-verification-15.md"
   ],
   "articles": [
     {
@@ -5014,7 +5015,7 @@
       "article_id": "cat/food-and-mushrooms",
       "section": "Angband Catalog",
       "title": "Food and Mushrooms",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-035",
@@ -5062,10 +5063,79 @@
               "symbol": "do_cmd_eat_food"
             }
           ]
+        },
+        {
+          "check_id": "I-202",
+          "claim": "Native consumable kind records matched to the engine.",
+          "result": "All 14 food and 12 mushroom kinds matched. Three foods with no dungeon allocation have explicit General Store normal-stock directives; Turbulence has neither an active allocation nor a consumption effect in its base record. Preserve it in the audit, not as a verified normal drop.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                238,
+                460
+              ],
+              "symbol": "food definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                466,
+                657
+              ],
+              "symbol": "mushroom definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                900,
+                912
+              ],
+              "symbol": "item-specific use"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                578,
+                617
+              ],
+              "symbol": "handling of unused effects"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                145,
+                171
+              ],
+              "symbol": "native spoiler name renderer"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                21,
+                48
+              ],
+              "symbol": "General Store stock"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-consumables-verification.json"
         }
       ],
       "remaining": [
-        "Verify nutrition, other effects and practical availability per kind."
+        "Standard registered items, data effects and base availability evidence recorded; individual effects, excluded generation routes, and interactive use were not live-play tested."
       ]
     },
     {
@@ -5350,7 +5420,7 @@
       "article_id": "cat/potions",
       "section": "Angband Catalog",
       "title": "Potions",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-033",
@@ -5378,10 +5448,69 @@
               "symbol": "do_cmd_quaff_potion"
             }
           ]
+        },
+        {
+          "check_id": "I-200",
+          "claim": "Native consumable kind records matched to the engine.",
+          "result": "All 41 definitions and generated names matched. Each effect chain and acquisition field is indexed. Drinking is a single-item use path; this does not establish the separate thrown-potion result.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                3026,
+                3652
+              ],
+              "symbol": "potion definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                917,
+                933
+              ],
+              "symbol": "item-specific use"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                578,
+                617
+              ],
+              "symbol": "handling of unused effects"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                145,
+                171
+              ],
+              "symbol": "native spoiler name renderer"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                21,
+                48
+              ],
+              "symbol": "General Store stock"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-consumables-verification.json"
         }
       ],
       "remaining": [
-        "Verify effects and availability per potion; distinguish drinking from thrown breakage."
+        "Standard registered items, data effects and base availability evidence recorded; individual effects, excluded generation routes, and interactive use were not live-play tested."
       ]
     },
     {
@@ -5836,7 +5965,7 @@
       "article_id": "cat/scrolls",
       "section": "Angband Catalog",
       "title": "Scrolls",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-034",
@@ -5864,10 +5993,69 @@
               "symbol": "do_cmd_read_scroll"
             }
           ]
+        },
+        {
+          "check_id": "I-201",
+          "claim": "Native consumable kind records matched to the engine.",
+          "result": "All 39 registered scrolls matched uniquely, including two clipped renderer labels resolved by unique prefixes. Two curse scrolls are registered but their ordinary allocation is disabled in the current file. Reading has a prerequisite guard and consumes through the single-item path.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                2535,
+                3017
+              ],
+              "symbol": "scroll definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                739,
+                759
+              ],
+              "symbol": "item-specific use"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                578,
+                617
+              ],
+              "symbol": "handling of unused effects"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/wiz-spoil.c",
+              "lines": [
+                145,
+                171
+              ],
+              "symbol": "native spoiler name renderer"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                21,
+                48
+              ],
+              "symbol": "General Store stock"
+            }
+          ],
+          "verification_method": "native-compiled-spoiler-output-and-source",
+          "per_entry_report": "native-consumables-verification.json"
         }
       ],
       "remaining": [
-        "Verify per-scroll effects, restrictions and special cancellation semantics."
+        "Standard registered items, data effects and base availability evidence recorded; individual effects, excluded generation routes, and interactive use were not live-play tested."
       ]
     },
     {
