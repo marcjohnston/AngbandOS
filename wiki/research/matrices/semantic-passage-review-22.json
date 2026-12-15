@@ -1,0 +1,2679 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 114,
+    "cumulative_documents": 152,
+    "cumulative_passages": 1752
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0003",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/guide.rst"
+      },
+      "release_blob_sha": "54ce68551a46b3dac11c26db03b5a44fcc20fe00",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Reviewed each RST passage against the matching legacy passage(s). Retained structural and example boundaries, combined list rows with explicit parallel identifiers, and did not treat the same dated strategy text as independent proof or current game behavior.",
+      "passages": [
+        {
+          "passage_id": "ANG-0003:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 93
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: A Players' Guide to Angband."
+        },
+        {
+          "passage_id": "ANG-0003:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 95,
+            "length_utf16": 364
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Useful distinction between introductory advice and an intermediate guide; no transfer of upstream game promises.",
+          "parallel_evidence": [
+            "AOS-0347:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 461,
+            "length_utf16": 223
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "The guide explicitly marks its historical version and age. Use as provenance for related strategy sources, not gameplay authority.",
+          "parallel_evidence": [
+            "AOS-0347:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 686,
+            "length_utf16": 21
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: The basics."
+        },
+        {
+          "passage_id": "ANG-0003:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 709,
+            "length_utf16": 484
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gr/quests",
+              "section": "Game Reference",
+              "article": "Quests"
+            },
+            {
+              "article_id": "cat/quests",
+              "section": "Angband Catalog",
+              "article": "Quests"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "The upstream pair of bosses and depth checkpoints are candidate historical comparisons only; verify AngbandOS win state and required objectives.",
+          "verification_issue_key": "WINNING-OBJECTIVES",
+          "parallel_evidence": [
+            "AOS-0709:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1195,
+            "length_utf16": 465
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Frame visits as forays with retreat options, not mandatory full clear; leave historical exact target depth to objective verification.",
+          "parallel_evidence": [
+            "AOS-0709:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1662,
+            "length_utf16": 449
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Skip dangerous encounters or vaults whenever game rules permit; distinguish this from required objective completion.",
+          "parallel_evidence": [
+            "AOS-0709:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 2113,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Lead-in to the summary list.",
+          "parallel_evidence": [
+            "AOS-0709:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2165,
+            "length_utf16": 85
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "List consolidates three objective/action items and a transition into one extracted paragraph. Stair travel is cited as the general way to progress; verify gating and alternate travel. First named upstream objective is not established as an AngbandOS requirement. Final upstream objective is not established as an AngbandOS requirement. Quick-start group heading.",
+          "verification_issue_key": "WINNING-OBJECTIVES",
+          "parallel_evidence": [
+            "AOS-0709:5",
+            "AOS-0709:6",
+            "AOS-0709:7",
+            "AOS-0709:8"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2252,
+            "length_utf16": 340
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Historical sample uses specific class/race choices and a point-buy target. Verify birth options, combinations and constraints before adapting.",
+          "verification_issue_key": "BIRTH-STATS",
+          "parallel_evidence": [
+            "AOS-0709:10"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2594,
+            "length_utf16": 372
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Qualitative tradeoff among blows, casting and health; do not reuse the stat targets or HP threshold without checks.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS",
+          "parallel_evidence": [
+            "AOS-0709:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2968,
+            "length_utf16": 19
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces the historical character dump.",
+          "parallel_evidence": [
+            "AOS-0709:12"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2989,
+            "length_utf16": 32
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "This native RST preserves the display across separate rows; all are the same 3.5.0 character example. Archived upstream version-specific character dump: useful historical context for the surrounding example, not current configuration, gameplay stats or stat-block output.",
+          "parallel_evidence": [
+            "AOS-0709:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 3023,
+            "length_utf16": 477
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "This native RST preserves the display across separate rows; all are the same 3.5.0 character example. Archived upstream version-specific character dump: useful historical context for the surrounding example, not current configuration, gameplay stats or stat-block output.",
+          "parallel_evidence": [
+            "AOS-0709:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 3502,
+            "length_utf16": 608
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "This native RST preserves the display across separate rows; all are the same 3.5.0 character example. Archived upstream version-specific character dump: useful historical context for the surrounding example, not current configuration, gameplay stats or stat-block output.",
+          "parallel_evidence": [
+            "AOS-0709:13"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 4113,
+            "length_utf16": 35
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: A Fighting Chance."
+        },
+        {
+          "passage_id": "ANG-0003:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 4150,
+            "length_utf16": 450
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Example of evaluating a dangerous fight; the assumed blows, probability and fear result are unverified and lack complete setup context.",
+          "verification_issue_key": "HISTORICAL-MELEE-EXAMPLE",
+          "parallel_evidence": [
+            "AOS-0735:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 4602,
+            "length_utf16": 385
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Retain tactical categories, not numerical odds or leveling claims. Verify stacking, hit chance, probability math and exact reward independently.",
+          "verification_issue_key": "HISTORICAL-MELEE-EXAMPLE",
+          "parallel_evidence": [
+            "AOS-0735:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 4989,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Missile Damage."
+        },
+        {
+          "passage_id": "ANG-0003:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 5020,
+            "length_utf16": 422
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Historical illustrative scenario only. Verify range, ammunition average, fuel damage, vulnerability multiplier and monster HP before numerical reuse.",
+          "verification_issue_key": "THROWN-OIL-DAMAGE",
+          "parallel_evidence": [
+            "AOS-0737:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 5444,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Summary."
+        },
+        {
+          "passage_id": "ANG-0003:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 5461,
+            "length_utf16": 775
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "The official RST groups five archived list rows in one paragraph, retaining each evidence locator. Damage output is one practical assessment factor, not a universal ranking over health, defense or level. Discuss conserving premium resources. Verify whether thrown fuel, brands and slays behave as claimed. Use appropriate temporary effects before dangerous fights; verify the named potion and actual effects. Treat deeper-is-safer language as one historical strategy, not advice that applies generally or when unprepared. Standalone starting-equipment label without an explanation in this source.",
+          "verification_issue_key": "THROWN-OIL-DAMAGE",
+          "parallel_evidence": [
+            "AOS-0739:1",
+            "AOS-0739:2",
+            "AOS-0739:3",
+            "AOS-0739:4",
+            "AOS-0739:5"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 6238,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Fighting Power."
+        },
+        {
+          "passage_id": "ANG-0003:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 6269,
+            "length_utf16": 221
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Consider blows and damage together when choosing a starter weapon. Verify candidate weapons, availability, attack calculations and attack counts; discard the advice to restart as a universal rule.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS",
+          "parallel_evidence": [
+            "AOS-0718:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 6492,
+            "length_utf16": 31
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Plan to be deep."
+        },
+        {
+          "passage_id": "ANG-0003:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 6525,
+            "length_utf16": 246
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Prepare a way back before the first trip. Verify a recall item is available and do not repeat an unverified numerical depth/value comparison.",
+          "verification_issue_key": "DROP-DEPTH-AND-MONSTER",
+          "parallel_evidence": [
+            "AOS-0720:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 6773,
+            "length_utf16": 34
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces the deeper-trip preparation list.",
+          "parallel_evidence": [
+            "AOS-0720:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 6809,
+            "length_utf16": 11
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Escape supplies group heading.",
+          "parallel_evidence": [
+            "AOS-0720:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 6822,
+            "length_utf16": 32
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Consider carrying immediate escapes; the count and example item are historical recommendations. Plan a route or spell for the return trip; verify availability and delay.",
+          "verification_issue_key": "ESCAPE-TIMING",
+          "parallel_evidence": [
+            "AOS-0720:5",
+            "AOS-0720:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 6856,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Group heading; subsequent entries give mitigation examples, not a comprehensive list.",
+          "parallel_evidence": [
+            "AOS-0720:9"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 6925,
+            "length_utf16": 92
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify whether the named cure clears blindness and how use reveals identity. Verify whether the stronger cure clears confusion and how use reveals identity.",
+          "verification_issue_key": "CURE-AND-IDENTIFICATION",
+          "parallel_evidence": [
+            "AOS-0720:11",
+            "AOS-0720:12"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 7019,
+            "length_utf16": 10
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Group heading for temporary benefits.",
+          "parallel_evidence": [
+            "AOS-0720:15"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 7031,
+            "length_utf16": 39
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Candidate temporary protection from fear; verify actual effect and item name.",
+          "parallel_evidence": [
+            "AOS-0720:17"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 7072,
+            "length_utf16": 47
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ranged preparation heading.",
+          "parallel_evidence": [
+            "AOS-0720:20"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 7121,
+            "length_utf16": 418
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Use distance tactically; verify whether oil can be thrown, what it does, and which client command performs the action. Distinguish throwing ammunition from firing it and confirm recovery. Treat quantities and bindings as historical.",
+          "verification_issue_key": "THROWN-OIL-DAMAGE",
+          "parallel_evidence": [
+            "AOS-0720:22",
+            "AOS-0720:23"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 7541,
+            "length_utf16": 8
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Armor group heading.",
+          "parallel_evidence": [
+            "AOS-0720:26"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 7551,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Comparing early armor costs with other supplies is advice; do not assume armor is never worth buying.",
+          "parallel_evidence": [
+            "AOS-0720:28"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 7666,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Ensure enough starter food and lighting. Content of starting kits and how long they last need verification.",
+          "parallel_evidence": [
+            "AOS-0720:29"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 7768,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: The first trip."
+        },
+        {
+          "passage_id": "ANG-0003:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 7799,
+            "length_utf16": 281
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Set return criteria around supplies and escapes rather than the source’s numerical depth goal; verify the example items.",
+          "parallel_evidence": [
+            "AOS-0745:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 8082,
+            "length_utf16": 68
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Conserve consumables against poor-value targets; joins the related low-return encounter tactics.",
+          "parallel_evidence": [
+            "AOS-0745:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 8152,
+            "length_utf16": 25
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: What to kill."
+        },
+        {
+          "passage_id": "ANG-0003:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 8179,
+            "length_utf16": 401
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Compare risk and rewards for quickly controlled groups; do not reuse the claims about gains per battle or named monsters. Target high-value monsters only if safe; upstream unique names and loot rules require confirmation. Prefer low-risk rewards when appropriate; the generic advice carries no independent monster data.",
+          "parallel_evidence": [
+            "AOS-0747:1",
+            "AOS-0747:2",
+            "AOS-0747:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 8582,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: What to ignore."
+        },
+        {
+          "passage_id": "ANG-0003:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 8613,
+            "length_utf16": 678
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Avoid gear-damaging fights; verify item effects and specific monster examples. Avoid draining supplies against poor-value targets. Treat named examples and caster geometry as unverified. Avoid groups you cannot control; not evidence of a domination mechanic. An escort can make a unique less safe to engage. Confirm configured escorts and mechanics. Compare against the earlier claim that depth is the strongest loot factor; do not assert the same monster improves with depth until checked. Avoid spending resources on low-return foes. Door containment and reproduction are candidate examples, not universal guarantees.",
+          "verification_issue_key": "INVENTORY-ITEM-DAMAGE",
+          "parallel_evidence": [
+            "AOS-0749:1",
+            "AOS-0749:2",
+            "AOS-0749:3",
+            "AOS-0749:4",
+            "AOS-0749:5",
+            "AOS-0749:6"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 9293,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: What to avoid."
+        },
+        {
+          "passage_id": "ANG-0003:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 9322,
+            "length_utf16": 46
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Avoid fights that can end immediately; parent context is survival advice, not a monster or damage formula.",
+          "parallel_evidence": [
+            "AOS-0751:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 9370,
+            "length_utf16": 23
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: On Bad Luck."
+        },
+        {
+          "passage_id": "ANG-0003:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 9395,
+            "length_utf16": 692
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Long exposure creates repeated risk; balance that against the danger of individual moves. Treat fast diving as one possible strategy, not a guaranteed reduction in deaths.",
+          "verification_issue_key": "DEPTH-STRATEGY",
+          "parallel_evidence": [
+            "AOS-0722:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 10089,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Face-palm Tips."
+        },
+        {
+          "passage_id": "ANG-0003:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 10120,
+            "length_utf16": 331
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Editorial transition to the following practical guide; no stand-alone guidance to map.",
+          "parallel_evidence": [
+            "AOS-0724:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 10453,
+            "length_utf16": 202
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Personal disclaimer and historical progress note; not an independent gameplay claim.",
+          "parallel_evidence": [
+            "AOS-0724:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 10657,
+            "length_utf16": 25
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Start simple."
+        },
+        {
+          "passage_id": "ANG-0003:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 10684,
+            "length_utf16": 139
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "A simpler starter class can ease onboarding, but the named class recommendation and jackal encounter must be checked.",
+          "parallel_evidence": [
+            "AOS-0758:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 10825,
+            "length_utf16": 13
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Focus!."
+        },
+        {
+          "passage_id": "ANG-0003:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 10840,
+            "length_utf16": 459
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Pay attention and use available detection; do not normalise any particular fatal threat without encounters and rules being verified.",
+          "parallel_evidence": [
+            "AOS-0760:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 11301,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Use that stuff."
+        },
+        {
+          "passage_id": "ANG-0003:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 11332,
+            "length_utf16": 529
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "cat/items",
+              "section": "Angband Catalog",
+              "article": "Items"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Both guide editions already end one sentence mid-clause; only complete statements are evidence. The archived paragraph ends mid-sentence; use only its complete advice. Substantially duplicates AOS-0482; keep the alias for attribution and don't count it as independent evidence. Practical device use as an alternative to casting; family inventory belongs in Catalog, while general device/item interactions belong in Game Reference. Verify availability and effect access.",
+          "verification_issue_key": "SOURCE-DEVICE-TIP-DUPLICATE",
+          "parallel_evidence": [
+            "AOS-0762:1",
+            "AOS-0482:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 11863,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Rangers have a bow."
+        },
+        {
+          "passage_id": "ANG-0003:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 11903,
+            "length_utf16": 424
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Use class strengths and avoid unsupported class rankings or a universal melee/ranged prescription. Group with earlier ranged-tactics sources.",
+          "parallel_evidence": [
+            "AOS-0764:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 12329,
+            "length_utf16": 21
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Stockpile!."
+        },
+        {
+          "passage_id": "ANG-0003:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 12352,
+            "length_utf16": 818
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Balance spare supplies against weight and item-loss risks. Verify item theft/destruction, resist interactions and class-specific carrying assumptions.",
+          "verification_issue_key": "INVENTORY-ITEM-DAMAGE",
+          "parallel_evidence": [
+            "AOS-0766:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 13172,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: An item you don't use is useless."
+        },
+        {
+          "passage_id": "ANG-0003:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 13239,
+            "length_utf16": 357
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Resources should sometimes be spent rather than hoarded. The exaggerated named items are jokes, not game entities.",
+          "parallel_evidence": [
+            "AOS-0768:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 13598,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Identifying your items."
+        },
+        {
+          "passage_id": "ANG-0003:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 13645,
+            "length_utf16": 323
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify identification by wearing, combat, spells and rune discovery. Do not assume it is safe to remove all equipped items.",
+          "verification_issue_key": "ITEM-ID-RUNES",
+          "parallel_evidence": [
+            "AOS-0770:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 13970,
+            "length_utf16": 602
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Test-by-use is historical evidence. Verify consumable and ammunition consequences, selling behavior, and which effects can disclose identity.",
+          "verification_issue_key": "ITEM-ID-RUNES",
+          "parallel_evidence": [
+            "AOS-0770:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 14574,
+            "length_utf16": 379
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Distinguish identifying a scroll by use from risking its effect. Do not import a specific summoning effect or promise stair access.",
+          "verification_issue_key": "ITEM-ID-RUNES",
+          "parallel_evidence": [
+            "AOS-0770:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 14955,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate learning item properties from player-written inscriptions; verify whether vanilla rune discovery exists in AngbandOS.",
+          "verification_issue_key": "ITEM-ID-RUNES",
+          "parallel_evidence": [
+            "AOS-0770:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 15038,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: The dungeon is dark."
+        },
+        {
+          "passage_id": "ANG-0003:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 15079,
+            "length_utf16": 232
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "cat/light-sources",
+              "section": "Angband Catalog",
+              "article": "Light Sources"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Keep a working light source; confirm the claimed depth-dependent darkness and corridor illumination before describing them as rules.",
+          "verification_issue_key": "DEPTH-DARKNESS",
+          "parallel_evidence": [
+            "AOS-0772:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 15313,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: You can RUN AWAY."
+        },
+        {
+          "passage_id": "ANG-0003:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 15348,
+            "length_utf16": 371
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Permission to leave an unfinished floor is the useful lesson. Verify exceptions such as transport restrictions, quests or challenge rules.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR",
+          "parallel_evidence": [
+            "AOS-0774:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 15721,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Get away NOW!."
+        },
+        {
+          "passage_id": "ANG-0003:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 15750,
+            "length_utf16": 386
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Distinguish immediately actionable exits from delayed ones. Verify availability, timing and restrictions of each escape before naming examples.",
+          "verification_issue_key": "ESCAPE-TIMING",
+          "parallel_evidence": [
+            "AOS-0776:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 16138,
+            "length_utf16": 389
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Retreat when reproduction overwhelms control. Verify breeders and area effects before tying the advice to specific classes.",
+          "parallel_evidence": [
+            "AOS-0776:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:77",
+          "ordinal": 77,
+          "locator": {
+            "start_utf16": 16529,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Level 1 is still there."
+        },
+        {
+          "passage_id": "ANG-0003:78",
+          "ordinal": 78,
+          "locator": {
+            "start_utf16": 16576,
+            "length_utf16": 407
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Returning to safer depths when underprepared is useful advice. Verify reset, repetition and post-recall behavior, especially with alternate rules.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR",
+          "parallel_evidence": [
+            "AOS-0778:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:79",
+          "ordinal": 79,
+          "locator": {
+            "start_utf16": 16985,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Black Market Deals."
+        },
+        {
+          "passage_id": "ANG-0003:80",
+          "ordinal": 80,
+          "locator": {
+            "start_utf16": 17024,
+            "length_utf16": 554
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Buying useful supplies at premium prices is practical advice. Verify actual configured store, prices, stock and stat-potion behavior.",
+          "verification_issue_key": "STORE-SPECIAL-INVENTORY",
+          "parallel_evidence": [
+            "AOS-0780:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:81",
+          "ordinal": 81,
+          "locator": {
+            "start_utf16": 17580,
+            "length_utf16": 49
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Try a Different Strategy."
+        },
+        {
+          "passage_id": "ANG-0003:82",
+          "ordinal": 82,
+          "locator": {
+            "start_utf16": 17631,
+            "length_utf16": 655
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "A risk/reward tactic, not universal advice; verify any restrictions, experience claims and whether the setting exists.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR",
+          "parallel_evidence": [
+            "AOS-0782:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:83",
+          "ordinal": 83,
+          "locator": {
+            "start_utf16": 18288,
+            "length_utf16": 47
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: On Depth and Item Value."
+        },
+        {
+          "passage_id": "ANG-0003:84",
+          "ordinal": 84,
+          "locator": {
+            "start_utf16": 18337,
+            "length_utf16": 378
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Chance and depth in item drops; compare with other source claims and leave quantitative detail for verified catalog work.",
+          "verification_issue_key": "DROP-DEPTH-AND-MONSTER",
+          "parallel_evidence": [
+            "AOS-0784:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:85",
+          "ordinal": 85,
+          "locator": {
+            "start_utf16": 18717,
+            "length_utf16": 67
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Practical depth/reward advice, qualified by survival risk and implementation.",
+          "parallel_evidence": [
+            "AOS-0784:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:86",
+          "ordinal": 86,
+          "locator": {
+            "start_utf16": 18786,
+            "length_utf16": 53
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: The monster barely matters."
+        },
+        {
+          "passage_id": "ANG-0003:87",
+          "ordinal": 87,
+          "locator": {
+            "start_utf16": 18841,
+            "length_utf16": 375
+          },
+          "targets": [
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Potential influence of monster category and depth; don't treat arbitrary loot or depth primacy as universally true.",
+          "verification_issue_key": "DROP-DEPTH-AND-MONSTER",
+          "parallel_evidence": [
+            "AOS-0786:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:88",
+          "ordinal": 88,
+          "locator": {
+            "start_utf16": 19218,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Regarding Artifacts."
+        },
+        {
+          "passage_id": "ANG-0003:89",
+          "ordinal": 89,
+          "locator": {
+            "start_utf16": 19259,
+            "length_utf16": 405
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Separate artifact generation and capabilities from specific loot odds. Do not adopt the example chance or treat all wearables or artifacts alike.",
+          "verification_issue_key": "ARTIFACT-DROP-RULES",
+          "parallel_evidence": [
+            "AOS-0788:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:90",
+          "ordinal": 90,
+          "locator": {
+            "start_utf16": 19666,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Surviving to clvl 31 / dlvl 36."
+        },
+        {
+          "passage_id": "ANG-0003:91",
+          "ordinal": 91,
+          "locator": {
+            "start_utf16": 19729,
+            "length_utf16": 170
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Historical personal progress note introducing advice, with no separate reusable gameplay mechanism.",
+          "parallel_evidence": [
+            "AOS-0726:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:92",
+          "ordinal": 92,
+          "locator": {
+            "start_utf16": 19901,
+            "length_utf16": 19
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: RUN AWAY!."
+        },
+        {
+          "passage_id": "ANG-0003:93",
+          "ordinal": 93,
+          "locator": {
+            "start_utf16": 19922,
+            "length_utf16": 337
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Practical warning against distraction after gaining equipment or progression rewards.",
+          "parallel_evidence": [
+            "AOS-0807:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:94",
+          "ordinal": 94,
+          "locator": {
+            "start_utf16": 20261,
+            "length_utf16": 233
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Assess monsters, exits and traps instead of assuming identical glyphs imply identical danger.",
+          "parallel_evidence": [
+            "AOS-0807:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:95",
+          "ordinal": 95,
+          "locator": {
+            "start_utf16": 20496,
+            "length_utf16": 273
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Disengage from a session and save safely; folds into the same advice as Take a Break.",
+          "parallel_evidence": [
+            "AOS-0807:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:96",
+          "ordinal": 96,
+          "locator": {
+            "start_utf16": 20771,
+            "length_utf16": 874
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Assess and retreat if needed; verify stair behavior, depth-linked rewards and artifact regeneration separately.",
+          "verification_issue_key": "ARTIFACT-REGENERATION",
+          "parallel_evidence": [
+            "AOS-0807:4"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:97",
+          "ordinal": 97,
+          "locator": {
+            "start_utf16": 21647,
+            "length_utf16": 43
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Information Awareness."
+        },
+        {
+          "passage_id": "ANG-0003:98",
+          "ordinal": 98,
+          "locator": {
+            "start_utf16": 21692,
+            "length_utf16": 367
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Practical use of visible information panels; do not imply every client supports legacy multiple terminals.",
+          "verification_issue_key": "CLIENT-SUBWINDOWS",
+          "parallel_evidence": [
+            "AOS-0809:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:99",
+          "ordinal": 99,
+          "locator": {
+            "start_utf16": 22061,
+            "length_utf16": 525
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Font legibility is useful; verify available settings and avoid attributing upstream terminal facilities to current clients.",
+          "verification_issue_key": "CLIENT-SUBWINDOWS",
+          "parallel_evidence": [
+            "AOS-0809:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:100",
+          "ordinal": 100,
+          "locator": {
+            "start_utf16": 22588,
+            "length_utf16": 55
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Personal testimonial elaborating the preceding guidance, not a separate claim.",
+          "parallel_evidence": [
+            "AOS-0809:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:101",
+          "ordinal": 101,
+          "locator": {
+            "start_utf16": 22645,
+            "length_utf16": 49
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Start from the Beginning."
+        },
+        {
+          "passage_id": "ANG-0003:102",
+          "ordinal": 102,
+          "locator": {
+            "start_utf16": 22696,
+            "length_utf16": 250
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Recall and stairs are presented as retreat options. Verify placement and travel options, and treat the suggested levels as historical advice.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR",
+          "parallel_evidence": [
+            "AOS-0811:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:103",
+          "ordinal": 103,
+          "locator": {
+            "start_utf16": 22948,
+            "length_utf16": 191
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Do not promise entering on a stair every time until current options and travel paths are verified.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR",
+          "parallel_evidence": [
+            "AOS-0811:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:104",
+          "ordinal": 104,
+          "locator": {
+            "start_utf16": 23141,
+            "length_utf16": 31
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Item Collecting."
+        },
+        {
+          "passage_id": "ANG-0003:105",
+          "ordinal": 105,
+          "locator": {
+            "start_utf16": 23174,
+            "length_utf16": 349
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Manage limited carrying space without assuming inventory capacity or advancing while unsafe.",
+          "parallel_evidence": [
+            "AOS-0813:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:106",
+          "ordinal": 106,
+          "locator": {
+            "start_utf16": 23525,
+            "length_utf16": 182
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Reassess what to retain as rewards change; verify frequency and kinds of depth-related items.",
+          "parallel_evidence": [
+            "AOS-0813:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:107",
+          "ordinal": 107,
+          "locator": {
+            "start_utf16": 23709,
+            "length_utf16": 188
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Organize space while exploring; group with the same source’s preceding inventory advice.",
+          "parallel_evidence": [
+            "AOS-0813:3"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:108",
+          "ordinal": 108,
+          "locator": {
+            "start_utf16": 23899,
+            "length_utf16": 25
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Take a Break."
+        },
+        {
+          "passage_id": "ANG-0003:109",
+          "ordinal": 109,
+          "locator": {
+            "start_utf16": 23926,
+            "length_utf16": 268
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Use saving and later resumption as an alternative to continuing while distracted; verify exact client steps.",
+          "parallel_evidence": [
+            "AOS-0815:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:110",
+          "ordinal": 110,
+          "locator": {
+            "start_utf16": 24196,
+            "length_utf16": 125
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "General advice about avoiding preventable errors; group with other break-taking tips rather than repeat.",
+          "parallel_evidence": [
+            "AOS-0815:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:111",
+          "ordinal": 111,
+          "locator": {
+            "start_utf16": 24323,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Guide structural heading: Don't forget your Ranged Attacks!."
+        },
+        {
+          "passage_id": "ANG-0003:112",
+          "ordinal": 112,
+          "locator": {
+            "start_utf16": 24392,
+            "length_utf16": 379
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Retain general advice to use ranged strengths despite strong melee equipment. Verify character class strengths and displayed ratings.",
+          "verification_issue_key": "SKILL-RATINGS",
+          "parallel_evidence": [
+            "AOS-0817:1"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:113",
+          "ordinal": 113,
+          "locator": {
+            "start_utf16": 24773,
+            "length_utf16": 275
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Practice switching to ranged play on safer levels; this is advice, not a verified difficulty guarantee.",
+          "parallel_evidence": [
+            "AOS-0817:2"
+          ]
+        },
+        {
+          "passage_id": "ANG-0003:114",
+          "ordinal": 114,
+          "locator": {
+            "start_utf16": 25050,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Choose tactics appropriate to the current character’s capabilities; confirm specific traits separately.",
+          "parallel_evidence": [
+            "AOS-0817:3"
+          ]
+        }
+      ]
+    }
+  ]
+}
