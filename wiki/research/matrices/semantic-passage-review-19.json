@@ -1,0 +1,4146 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 5,
+    "batch_passages": 222,
+    "cumulative_documents": 140,
+    "cumulative_passages": 1377
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0183",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 183
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Reviewed all 54 names and descriptions. Each of the 54 cropped-out image alt strings exactly repeats its following entry name; preserve original assets but do not count redundant alt labels as omitted gameplay evidence.",
+      "passages": [
+        {
+          "passage_id": "AOS-0183:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 1383,
+            "length_utf16": 44
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: *Enlightenment*. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1433,
+            "length_utf16": 276
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "*Enlightenment*: verify full reveal, light, carried-item knowledge, detection. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2169,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: *Healing*. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 2213,
+            "length_utf16": 169
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "*Healing*: verify cure set for superior healing. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2846,
+            "length_utf16": 40
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Apple Juice. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2892,
+            "length_utf16": 137
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Apple Juice: verify nourishment-only and fixed color. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 4020,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Augmentation. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 4067,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Augmentation: verify restore and increase all stats. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 4673,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Berserk Strength. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 4724,
+            "length_utf16": 197
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Berserk Strength: verify temporary HP, fear protection, hit and AC modifiers. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 5381,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Blindness. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 5425,
+            "length_utf16": 124
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Blindness: verify blindness duration and resistance. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 6007,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Boldness. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 6050,
+            "length_utf16": 57
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Boldness: verify removal of fear versus protection. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 6567,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Charisma. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 6610,
+            "length_utf16": 124
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Charisma: verify Charisma existence before gain or restore. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 7196,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Clumsiness. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 7241,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Clumsiness: verify Dexterity drain and sustain. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 7808,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Confusion. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 7852,
+            "length_utf16": 146
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Confusion: verify confusion and chaos-resistance exception. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 8466,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Constitution. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 8513,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Constitution: verify restore and raise Constitution. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 9127,
+            "length_utf16": 49
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Cure Critical Wounds. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 9182,
+            "length_utf16": 168
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Cure Critical Wounds: verify critical tier's HP and cure list. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 9826,
+            "length_utf16": 46
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Cure Light Wounds. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 9878,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Cure Light Wounds: verify light tier's HP, cut, blindness cures. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:81",
+          "ordinal": 81,
+          "locator": {
+            "start_utf16": 10481,
+            "length_utf16": 48
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Cure Serious Wounds. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:82",
+          "ordinal": 82,
+          "locator": {
+            "start_utf16": 10535,
+            "length_utf16": 159
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Cure Serious Wounds: verify serious tier's cut, blindness and confusion cures. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:87",
+          "ordinal": 87,
+          "locator": {
+            "start_utf16": 11146,
+            "length_utf16": 34
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Death. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:88",
+          "ordinal": 88,
+          "locator": {
+            "start_utf16": 11186,
+            "length_utf16": 147
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Death: verify damage and invulnerability exception. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:93",
+          "ordinal": 93,
+          "locator": {
+            "start_utf16": 11807,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Detect Invisible. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:94",
+          "ordinal": 94,
+          "locator": {
+            "start_utf16": 11858,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Detect Invisible: verify visibility range and effect duration. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:99",
+          "ordinal": 99,
+          "locator": {
+            "start_utf16": 12958,
+            "length_utf16": 40
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Detonations. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:100",
+          "ordinal": 100,
+          "locator": {
+            "start_utf16": 13004,
+            "length_utf16": 227
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Detonations: verify ingested versus thrown damage, cut and stun. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:105",
+          "ordinal": 105,
+          "locator": {
+            "start_utf16": 13693,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Dexterity. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:106",
+          "ordinal": 106,
+          "locator": {
+            "start_utf16": 13737,
+            "length_utf16": 126
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dexterity: verify restore and raise Dexterity. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:111",
+          "ordinal": 111,
+          "locator": {
+            "start_utf16": 14331,
+            "length_utf16": 42
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Enlightenment. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:112",
+          "ordinal": 112,
+          "locator": {
+            "start_utf16": 14379,
+            "length_utf16": 110
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Enlightenment: verify level reveal and full illumination. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:117",
+          "ordinal": 117,
+          "locator": {
+            "start_utf16": 14951,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Experience. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:118",
+          "ordinal": 118,
+          "locator": {
+            "start_utf16": 14996,
+            "length_utf16": 154
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Experience: verify gain cap and current-experience relationship. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:123",
+          "ordinal": 123,
+          "locator": {
+            "start_utf16": 15606,
+            "length_utf16": 36
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Healing. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:124",
+          "ordinal": 124,
+          "locator": {
+            "start_utf16": 15648,
+            "length_utf16": 168
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Healing: verify ordinary healing and cure list. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:129",
+          "ordinal": 129,
+          "locator": {
+            "start_utf16": 16272,
+            "length_utf16": 36
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Heroism. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:130",
+          "ordinal": 130,
+          "locator": {
+            "start_utf16": 16314,
+            "length_utf16": 164
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Heroism: verify HP, fear resistance and attack modifier. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:135",
+          "ordinal": 135,
+          "locator": {
+            "start_utf16": 16944,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Infra-vision. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:136",
+          "ordinal": 136,
+          "locator": {
+            "start_utf16": 16991,
+            "length_utf16": 126
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Infra-vision: verify increased detection radius and duration. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:141",
+          "ordinal": 141,
+          "locator": {
+            "start_utf16": 17585,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Intelligence. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:142",
+          "ordinal": 142,
+          "locator": {
+            "start_utf16": 17632,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Intelligence: verify restore and raise Intelligence. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:147",
+          "ordinal": 147,
+          "locator": {
+            "start_utf16": 18214,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Life. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:148",
+          "ordinal": 148,
+          "locator": {
+            "start_utf16": 18253,
+            "length_utf16": 236
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Life: verify XP/stat restoration, HP and side-effect cures. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:153",
+          "ordinal": 153,
+          "locator": {
+            "start_utf16": 18957,
+            "length_utf16": 42
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Lose Memories. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:154",
+          "ordinal": 154,
+          "locator": {
+            "start_utf16": 19005,
+            "length_utf16": 127
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Lose Memories: verify experience drain and Hold Life eligibility. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:159",
+          "ordinal": 159,
+          "locator": {
+            "start_utf16": 19588,
+            "length_utf16": 36
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Naivety. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:160",
+          "ordinal": 160,
+          "locator": {
+            "start_utf16": 19630,
+            "length_utf16": 101
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Naivety: verify Wisdom drain and sustain. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:165",
+          "ordinal": 165,
+          "locator": {
+            "start_utf16": 20207,
+            "length_utf16": 46
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Neutralize Poison. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:166",
+          "ordinal": 166,
+          "locator": {
+            "start_utf16": 20259,
+            "length_utf16": 139
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Neutralize Poison: verify complete poison removal. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:171",
+          "ordinal": 171,
+          "locator": {
+            "start_utf16": 20852,
+            "length_utf16": 35
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Poison. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:172",
+          "ordinal": 172,
+          "locator": {
+            "start_utf16": 20893,
+            "length_utf16": 158
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Poison: verify poison onset and resistance. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:177",
+          "ordinal": 177,
+          "locator": {
+            "start_utf16": 21515,
+            "length_utf16": 40
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Resist Cold. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:178",
+          "ordinal": 178,
+          "locator": {
+            "start_utf16": 21561,
+            "length_utf16": 193
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Resist Cold: verify cold resistance duration and stacking. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:183",
+          "ordinal": 183,
+          "locator": {
+            "start_utf16": 22218,
+            "length_utf16": 40
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Resist Heat. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:184",
+          "ordinal": 184,
+          "locator": {
+            "start_utf16": 22264,
+            "length_utf16": 193
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Resist Heat: verify fire resistance duration and stacking. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:189",
+          "ordinal": 189,
+          "locator": {
+            "start_utf16": 22931,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Restore Charisma. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:190",
+          "ordinal": 190,
+          "locator": {
+            "start_utf16": 22982,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Restore Charisma: verify verify Charisma exists before low-stat recovery. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:195",
+          "ordinal": 195,
+          "locator": {
+            "start_utf16": 23570,
+            "length_utf16": 49
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Restore Constitution. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:196",
+          "ordinal": 196,
+          "locator": {
+            "start_utf16": 23625,
+            "length_utf16": 153
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Restore Constitution: verify Constitution restore plus poison and confusion interactions. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:201",
+          "ordinal": 201,
+          "locator": {
+            "start_utf16": 24254,
+            "length_utf16": 46
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Restore Dexterity. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:202",
+          "ordinal": 202,
+          "locator": {
+            "start_utf16": 24306,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Restore Dexterity: verify Dexterity restoration, not growth. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:207",
+          "ordinal": 207,
+          "locator": {
+            "start_utf16": 24895,
+            "length_utf16": 49
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Restore Intelligence. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:208",
+          "ordinal": 208,
+          "locator": {
+            "start_utf16": 24950,
+            "length_utf16": 110
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Restore Intelligence: verify Intelligence restoration, not growth. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:213",
+          "ordinal": 213,
+          "locator": {
+            "start_utf16": 25540,
+            "length_utf16": 48
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Restore Life Levels. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:214",
+          "ordinal": 214,
+          "locator": {
+            "start_utf16": 25594,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Restore Life Levels: verify restore previously drained experience. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:219",
+          "ordinal": 219,
+          "locator": {
+            "start_utf16": 26168,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Restore Mana. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:220",
+          "ordinal": 220,
+          "locator": {
+            "start_utf16": 26215,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Restore Mana: verify restoration ceiling. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:225",
+          "ordinal": 225,
+          "locator": {
+            "start_utf16": 26798,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Restore Strength. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:226",
+          "ordinal": 226,
+          "locator": {
+            "start_utf16": 26849,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Restore Strength: verify Strength restoration, not growth. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:231",
+          "ordinal": 231,
+          "locator": {
+            "start_utf16": 27425,
+            "length_utf16": 43
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Restore Wisdom. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:232",
+          "ordinal": 232,
+          "locator": {
+            "start_utf16": 27474,
+            "length_utf16": 104
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Restore Wisdom: verify Wisdom restoration, not growth. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:237",
+          "ordinal": 237,
+          "locator": {
+            "start_utf16": 28038,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Ruination. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:238",
+          "ordinal": 238,
+          "locator": {
+            "start_utf16": 28082,
+            "length_utf16": 172
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ruination: verify damage, permanent drain and sustain bypass. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:243",
+          "ordinal": 243,
+          "locator": {
+            "start_utf16": 28709,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Salt Water. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:244",
+          "ordinal": 244,
+          "locator": {
+            "start_utf16": 28754,
+            "length_utf16": 216
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Salt Water: verify forced hunger, poison and paralysis interaction. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:249",
+          "ordinal": 249,
+          "locator": {
+            "start_utf16": 29440,
+            "length_utf16": 43
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Self Knowledge. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:250",
+          "ordinal": 250,
+          "locator": {
+            "start_utf16": 29489,
+            "length_utf16": 182
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Self Knowledge: verify list of known intrinsic, timed and gear effects. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:255",
+          "ordinal": 255,
+          "locator": {
+            "start_utf16": 30133,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Sickliness. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:256",
+          "ordinal": 256,
+          "locator": {
+            "start_utf16": 30178,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Sickliness: verify Constitution drain and sustain. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:261",
+          "ordinal": 261,
+          "locator": {
+            "start_utf16": 30743,
+            "length_utf16": 34
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Sleep. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:262",
+          "ordinal": 262,
+          "locator": {
+            "start_utf16": 30783,
+            "length_utf16": 116
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Sleep: verify sleep versus paralysis and Free Action interaction. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:267",
+          "ordinal": 267,
+          "locator": {
+            "start_utf16": 31383,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Slime Mold Juice. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:268",
+          "ordinal": 268,
+          "locator": {
+            "start_utf16": 31434,
+            "length_utf16": 136
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Slime Mold Juice: verify nourishment-only and historical fixed color. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:273",
+          "ordinal": 273,
+          "locator": {
+            "start_utf16": 32034,
+            "length_utf16": 40
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Slow Poison. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:274",
+          "ordinal": 274,
+          "locator": {
+            "start_utf16": 32080,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Slow Poison: verify halving versus removing poison. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:279",
+          "ordinal": 279,
+          "locator": {
+            "start_utf16": 32627,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Slowness. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:280",
+          "ordinal": 280,
+          "locator": {
+            "start_utf16": 32670,
+            "length_utf16": 168
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Slowness: verify slow amount and duration stacking. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:285",
+          "ordinal": 285,
+          "locator": {
+            "start_utf16": 33290,
+            "length_utf16": 34
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Speed. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:286",
+          "ordinal": 286,
+          "locator": {
+            "start_utf16": 33330,
+            "length_utf16": 206
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Speed: verify new haste versus refresh behavior. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:291",
+          "ordinal": 291,
+          "locator": {
+            "start_utf16": 33996,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Strength. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:292",
+          "ordinal": 292,
+          "locator": {
+            "start_utf16": 34039,
+            "length_utf16": 124
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength: verify restore and raise Strength. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:297",
+          "ordinal": 297,
+          "locator": {
+            "start_utf16": 34623,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Stupidity. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:298",
+          "ordinal": 298,
+          "locator": {
+            "start_utf16": 34667,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Stupidity: verify Intelligence drain and sustain. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:303",
+          "ordinal": 303,
+          "locator": {
+            "start_utf16": 35238,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Ugliness. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:304",
+          "ordinal": 304,
+          "locator": {
+            "start_utf16": 35281,
+            "length_utf16": 105
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ugliness: verify public treatment conditional on Charisma registration. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:309",
+          "ordinal": 309,
+          "locator": {
+            "start_utf16": 35838,
+            "length_utf16": 34
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Water. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:310",
+          "ordinal": 310,
+          "locator": {
+            "start_utf16": 35878,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Water: verify nourishment-only and historical fixed color. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:315",
+          "ordinal": 315,
+          "locator": {
+            "start_utf16": 36467,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Weakness. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:316",
+          "ordinal": 316,
+          "locator": {
+            "start_utf16": 36510,
+            "length_utf16": 105
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Weakness: verify Strength drain and sustain. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        },
+        {
+          "passage_id": "AOS-0183:321",
+          "ordinal": 321,
+          "locator": {
+            "start_utf16": 37071,
+            "length_utf16": 35
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical item name: Wisdom. Description follows. Any duplicate image alt label is not additional effect evidence."
+        },
+        {
+          "passage_id": "AOS-0183:322",
+          "ordinal": 322,
+          "locator": {
+            "start_utf16": 37112,
+            "length_utf16": 120
+          },
+          "targets": [
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom: verify restore and raise Wisdom. Historic values and effects are not current claims.",
+          "verification_issue_key": "POTION-EFFECT-REGISTRY"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0181",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 181
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "The one omitted image alt string exactly repeats the heading. Variant-specific source retained only in the exclusion audit.",
+      "passages": [
+        {
+          "passage_id": "AOS-0181:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 884,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Excluded historical variant-specific line. Named entity match in excluded pack; original archive is not applicable Monster Lore evidence."
+        },
+        {
+          "passage_id": "AOS-0181:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 947,
+            "length_utf16": 115
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Excluded historical variant-specific line. Named entity match in excluded pack; original archive is not applicable Monster Lore evidence."
+        }
+      ],
+      "corpus_disposition": "excluded-after-contextual-review"
+    },
+    {
+      "source_id": "AOS-0106",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 106
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0106:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 352
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity pantheon and relationship material; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 356,
+            "length_utf16": 325
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity pantheon and relationship material; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 685,
+            "length_utf16": 46
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity entry label; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 736,
+            "length_utf16": 249
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 989,
+            "length_utf16": 153
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1146,
+            "length_utf16": 112
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1262,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity entry label; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1305,
+            "length_utf16": 250
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1559,
+            "length_utf16": 165
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1728,
+            "length_utf16": 111
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1843,
+            "length_utf16": 46
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity entry label; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1894,
+            "length_utf16": 305
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2203,
+            "length_utf16": 131
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2338,
+            "length_utf16": 111
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2453,
+            "length_utf16": 39
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity entry label; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2497,
+            "length_utf16": 293
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2794,
+            "length_utf16": 124
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2922,
+            "length_utf16": 104
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 3030,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity entry label; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 3076,
+            "length_utf16": 263
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 3343,
+            "length_utf16": 106
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        },
+        {
+          "passage_id": "AOS-0106:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 3453,
+            "length_utf16": 104
+          },
+          "targets": [],
+          "disposition": "excluded-historical-variant-content",
+          "notes": "Historical variant-specific deity lore, patron or favor claim; exclude old source from active coverage. Current behavior needs independent implementation evidence."
+        }
+      ],
+      "corpus_disposition": "excluded-after-contextual-review"
+    },
+    {
+      "source_id": "AOS-0077",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 77
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0077:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 377
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate Wisdom relationships for saves and casting. Do not import formula or named class roster.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 381,
+            "length_utf16": 187
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical numeric column header; distinguish the 3–40+ scale from an 18/percentile scale."
+        },
+        {
+          "passage_id": "AOS-0077:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 573,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 3: historical lookup row. Columns changing since the prior row: initial row. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 648,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 4: historical lookup row. Columns changing since the prior row: none. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 723,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 5: historical lookup row. Columns changing since the prior row: none. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 798,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 6: historical lookup row. Columns changing since the prior row: none. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 873,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 7: historical lookup row. Columns changing since the prior row: none. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 948,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 8: historical lookup row. Columns changing since the prior row: save, mana, learning rate, failure reduction, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1027,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 9: historical lookup row. Columns changing since the prior row: mana, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1104,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 10: historical lookup row. Columns changing since the prior row: floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1182,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 11: historical lookup row. Columns changing since the prior row: floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1260,
+            "length_utf16": 71
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 12: historical lookup row. Columns changing since the prior row: learning rate, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1336,
+            "length_utf16": 71
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 13: historical lookup row. Columns changing since the prior row: floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1412,
+            "length_utf16": 71
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 14: historical lookup row. Columns changing since the prior row: floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1488,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 15: historical lookup row. Columns changing since the prior row: save, failure reduction, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1563,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 16: historical lookup row. Columns changing since the prior row: floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1638,
+            "length_utf16": 70
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 17: historical lookup row. Columns changing since the prior row: floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1713,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 18: historical lookup row. Columns changing since the prior row: save, mana, failure reduction, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1790,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 19: historical lookup row. Columns changing since the prior row: none. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 1867,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 20: historical lookup row. Columns changing since the prior row: floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 1944,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 21: historical lookup row. Columns changing since the prior row: none. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2021,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 22: historical lookup row. Columns changing since the prior row: none. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2098,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 23: historical lookup row. Columns changing since the prior row: save, mana, learning rate, failure reduction, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2176,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 24: historical lookup row. Columns changing since the prior row: none. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2254,
+            "length_utf16": 75
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 25: historical lookup row. Columns changing since the prior row: save, mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2334,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 26: historical lookup row. Columns changing since the prior row: mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 2412,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 27: historical lookup row. Columns changing since the prior row: save, mana, learning rate, failure reduction, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 2490,
+            "length_utf16": 71
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 28: historical lookup row. Columns changing since the prior row: save, mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 2566,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 29: historical lookup row. Columns changing since the prior row: save, mana, failure reduction, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 2644,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 30: historical lookup row. Columns changing since the prior row: save, mana, learning rate, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 2722,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 31: historical lookup row. Columns changing since the prior row: save, mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 2803,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 32: historical lookup row. Columns changing since the prior row: save, mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 2882,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 33: historical lookup row. Columns changing since the prior row: save, mana, failure reduction, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 2963,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 34: historical lookup row. Columns changing since the prior row: save, mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 3042,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 35: historical lookup row. Columns changing since the prior row: save, mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 3123,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 36: historical lookup row. Columns changing since the prior row: save, mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 3202,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 37: historical lookup row. Columns changing since the prior row: save, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 3281,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 38: historical lookup row. Columns changing since the prior row: save, mana, failure reduction, floor. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 3362,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 39: historical lookup row. Columns changing since the prior row: save, learning rate, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 3441,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wisdom 40+: historical lookup row. Columns changing since the prior row: save, mana, failure reduction. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 3519,
+            "length_utf16": 247
+          },
+          "targets": [
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify which traits and configurations contribute to a save; historical bonus only.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 3770,
+            "length_utf16": 138
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check maximum mana per level and rounding.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 3912,
+            "length_utf16": 299
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify spell learning, library research and banking separately.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 4215,
+            "length_utf16": 258
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate level modifier from score modifier and verify formula.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0077:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 4477,
+            "length_utf16": 195
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check the minimum failure floor and exceptions.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0075",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-010.json",
+      "locator": {
+        "wordpress_id": 75
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0075:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 481
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate Strength relationships for attack and load. Do not import old weights.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 485,
+            "length_utf16": 152
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical numeric column header; distinguish the 3–40+ scale from an 18/percentile scale."
+        },
+        {
+          "passage_id": "AOS-0075:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 642,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 3: historical lookup row. Columns changing since the prior row: initial row. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 719,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 4: historical lookup row. Columns changing since the prior row: hit, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 796,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 5: historical lookup row. Columns changing since the prior row: digging, hit, damage, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 873,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 6: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 950,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 7: historical lookup row. Columns changing since the prior row: digging, hit, damage, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1027,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 8: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1105,
+            "length_utf16": 73
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 9: historical lookup row. Columns changing since the prior row: wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1183,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 10: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1262,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 11: historical lookup row. Columns changing since the prior row: wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1341,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 12: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1420,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 13: historical lookup row. Columns changing since the prior row: wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1499,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 14: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1578,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 15: historical lookup row. Columns changing since the prior row: wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1657,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 16: historical lookup row. Columns changing since the prior row: digging, damage, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1736,
+            "length_utf16": 74
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 17: historical lookup row. Columns changing since the prior row: damage, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1815,
+            "length_utf16": 75
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 18: historical lookup row. Columns changing since the prior row: digging, hit, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 1895,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 19: historical lookup row. Columns changing since the prior row: digging, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 1976,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 20: historical lookup row. Columns changing since the prior row: digging, damage, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2057,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 21: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2138,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 22: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2219,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 23: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2300,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 24: historical lookup row. Columns changing since the prior row: digging, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2381,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 25: historical lookup row. Columns changing since the prior row: digging, hit, damage, wield. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2462,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 26: historical lookup row. Columns changing since the prior row: digging, hit, damage, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 2543,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 27: historical lookup row. Columns changing since the prior row: digging, hit, wield. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 2624,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 28: historical lookup row. Columns changing since the prior row: digging, hit, damage, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 2705,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 29: historical lookup row. Columns changing since the prior row: digging, hit, damage. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 2786,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 30: historical lookup row. Columns changing since the prior row: digging, hit, damage, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 2867,
+            "length_utf16": 76
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 31: historical lookup row. Columns changing since the prior row: digging, hit, damage. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 2948,
+            "length_utf16": 77
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 32: historical lookup row. Columns changing since the prior row: digging, hit, damage, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 3030,
+            "length_utf16": 78
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 33: historical lookup row. Columns changing since the prior row: digging, hit, damage, wield. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 3113,
+            "length_utf16": 78
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 34: historical lookup row. Columns changing since the prior row: digging, hit, damage, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 3196,
+            "length_utf16": 78
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 35: historical lookup row. Columns changing since the prior row: digging, hit, damage. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 3279,
+            "length_utf16": 78
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 36: historical lookup row. Columns changing since the prior row: digging, hit, damage, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 3362,
+            "length_utf16": 78
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 37: historical lookup row. Columns changing since the prior row: digging, hit, damage. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 3445,
+            "length_utf16": 80
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 38: historical lookup row. Columns changing since the prior row: digging, hit, damage, wield, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 3530,
+            "length_utf16": 80
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 39: historical lookup row. Columns changing since the prior row: damage. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 3615,
+            "length_utf16": 81
+          },
+          "targets": [
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Strength 40+: historical lookup row. Columns changing since the prior row: hit, damage, carry. All values remain unverified against implementation.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 3701,
+            "length_utf16": 391
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate material and tool modifiers from Strength baseline.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 4096,
+            "length_utf16": 240
+          },
+          "targets": [
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check Strength contribution independently for melee, thrown and launched accuracy.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 4340,
+            "length_utf16": 175
+          },
+          "targets": [
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify which attack types use Strength damage.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 4519,
+            "length_utf16": 239
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify wield weight and hit/damage penalties.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        },
+        {
+          "passage_id": "AOS-0075:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 4762,
+            "length_utf16": 270
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify load thresholds, what weight counts, and speed penalties.",
+          "verification_issue_key": "LEGACY-SCORE-SCALE"
+        }
+      ]
+    }
+  ]
+}
