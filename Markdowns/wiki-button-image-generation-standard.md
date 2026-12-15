@@ -50,11 +50,33 @@ Save lossless RGBA PNG masters: wiki-v2-button-<label>.png and wiki-v2-button-<l
 - Verify WebP dimensions, transparency and visual fidelity; compare decoded visible pixels for lossless derivatives.
 - Present both states for approval and record actual settings and checks. Never claim unperformed validation.
 
-## 9. Unresolved implementation details
+## 9. Numeric typography and highlight settings
 
-Recover exact approved Home font size, weight, spacing, icon source, hover pixel mapping and remaining button widths before production. The failed Downloads attempt's substitute font, 10% darkening and assumed Home width are not approved defaults. No new images are authorized by this document alone.
+Recovered original Home instructions: double the original text padding on each axis; enlarge the original hover highlight padding by 50%. These are relative to the respective original padding values, not to each other. The original numeric baselines could not be recovered.
 
-## 10. References
+The following are newly selected provisional implementation settings, not verified historical measurements:
+
+| Setting | Value |
+| --- | --- |
+| Font | Palatino Linotype |
+| Font size | 24 px |
+| Font weight | Bold (700) |
+| Additional letter spacing | 0 px |
+| Horizontal text padding | 24 px per side |
+| Vertical text padding | 14 px per side |
+| Hover highlight horizontal padding | 12 px per side |
+| Hover highlight vertical padding | 6 px per side |
+| Text alignment | Center measured ink bounds in both axes |
+| Text color, both states | True black, per color standard |
+| Highlight color | Medium graphite, per color standard |
+
+Measure actual ink bounds of the final label (including approved icon and gap where applicable). Canvas width = ink width + 48 px; canvas height = ink height + 28 px. Highlight width = ink width + 24 px; highlight height = ink height + 12 px. Center highlight behind the label, restrict to interior parchment and preserve frame and alpha. Draw lettering last. Use native font proportions. If these dimensions conflict with the native slice geometry or approved Home reference (151 × 53), stop and reconcile before publishing. Do not claim these provisional settings reproduce the historical Home until verified.
+
+## 10. Unresolved implementation details
+
+Verify the provisional numeric settings against the approved Home masters before production; recover icon source and exact historical hover pixel mapping. The failed Downloads attempt's substitute font, 10% darkening and assumed Home width are not approved defaults. No new images are authorized by this document alone.
+
+## 11. References
 
 - [Color standard](wiki-color-standard.md)
 - [Asset namespace](wiki-asset-namespace-standard.md)
