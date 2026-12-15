@@ -1,0 +1,619 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 54,
+    "cumulative_documents": 163,
+    "cumulative_passages": 2668
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0014",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/thanks.rst"
+      },
+      "release_blob_sha": "4b740cd671841a98b07117a125a9ee633a0f2e61",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "All original contributor list blocks and specific role statements reviewed, including asset and documentation credits. No gameplay article destination or unresolved orphan.",
+      "passages": [
+        {
+          "passage_id": "ANG-0014:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 23
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 25,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 54,
+            "length_utf16": 18
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 74,
+            "length_utf16": 1288
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1364,
+            "length_utf16": 258
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1624,
+            "length_utf16": 1925
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 3551,
+            "length_utf16": 151
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 3704,
+            "length_utf16": 41
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 3747,
+            "length_utf16": 60
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 3809,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 3878,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 3937,
+            "length_utf16": 113
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 4052,
+            "length_utf16": 118
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 4172,
+            "length_utf16": 25
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 4199,
+            "length_utf16": 120
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 4321,
+            "length_utf16": 2377
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 6700,
+            "length_utf16": 53
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Tileset creator and related map assets identified; credits alone do not establish reuse terms."
+        },
+        {
+          "passage_id": "ANG-0014:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 6755,
+            "length_utf16": 189
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 6946,
+            "length_utf16": 112
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 7060,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 7128,
+            "length_utf16": 203
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 7333,
+            "length_utf16": 73
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 7408,
+            "length_utf16": 81
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 7491,
+            "length_utf16": 60
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 7553,
+            "length_utf16": 97
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 7652,
+            "length_utf16": 55
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 7709,
+            "length_utf16": 24
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Tileset creator and related map assets identified; credits alone do not establish reuse terms."
+        },
+        {
+          "passage_id": "ANG-0014:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 7735,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 7787,
+            "length_utf16": 72
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 7861,
+            "length_utf16": 45
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 7908,
+            "length_utf16": 53
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 7963,
+            "length_utf16": 104
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 8069,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 8104,
+            "length_utf16": 110
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 8216,
+            "length_utf16": 48
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Tileset creator and related map assets identified; credits alone do not establish reuse terms."
+        },
+        {
+          "passage_id": "ANG-0014:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 8266,
+            "length_utf16": 165
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 8433,
+            "length_utf16": 42
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 8477,
+            "length_utf16": 88
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Manual and RST formatting work credited upstream; preserve original source-level attribution."
+        },
+        {
+          "passage_id": "ANG-0014:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 8567,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 8635,
+            "length_utf16": 97
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 8734,
+            "length_utf16": 122
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 8858,
+            "length_utf16": 54
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 8914,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 8943,
+            "length_utf16": 18
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 8963,
+            "length_utf16": 493
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 9458,
+            "length_utf16": 38
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 9498,
+            "length_utf16": 429
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 9929,
+            "length_utf16": 27
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 9958,
+            "length_utf16": 18
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        },
+        {
+          "passage_id": "ANG-0014:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 9978,
+            "length_utf16": 436
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 10416,
+            "length_utf16": 124
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 10542,
+            "length_utf16": 223
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 10767,
+            "length_utf16": 151
+          },
+          "targets": [],
+          "disposition": "rights-and-attribution-review",
+          "notes": "Upstream version, contributor and historical feature provenance only; retain source locator for credits, omit personal contact details from deliverables."
+        },
+        {
+          "passage_id": "ANG-0014:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 10920,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Credit title, version section, list introduction or native symbol substitution."
+        }
+      ]
+    }
+  ]
+}
