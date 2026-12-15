@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "scope": "Preliminary excerpt and heading-based routing only; full contextual passage review required. Official source precedence applies subject to implementation verification.",
+  "section_abbreviations": {
+    "GS": "Getting Started",
+    "GR": "Game Reference",
+    "UI": "User Interface",
+    "CAT": "Angband Catalog"
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0361",
+      "routing": "CAT Spells; Books; Character Classes; numerical tables deferred"
+    },
+    {
+      "source_id": "AOS-0359",
+      "routing": "CAT cross-system attack calculations; Races; Character Classes"
+    },
+    {
+      "source_id": "AOS-0357",
+      "routing": "CAT Races; mislabeled duplicate candidate AOS-0355"
+    },
+    {
+      "source_id": "AOS-0355",
+      "routing": "CAT Races; Ability Scores; numerical tables deferred"
+    },
+    {
+      "source_id": "AOS-0353",
+      "routing": "Deferred Developer and Designer; wizard commands"
+    },
+    {
+      "source_id": "AOS-0350",
+      "routing": "Structural FAQ landing page"
+    },
+    {
+      "source_id": "AOS-0347",
+      "routing": "GS Survival and Strategy; structural introduction; historical guide caveat"
+    },
+    {
+      "source_id": "AOS-0339",
+      "routing": "UI Commands; GR Input; Turn Scheduling and Energy"
+    },
+    {
+      "source_id": "AOS-0337",
+      "routing": "UI Commands; Keymaps; GR Input"
+    },
+    {
+      "source_id": "AOS-0335",
+      "routing": "GR Combat; Melee; Distance Attacks; Targeting; Line of Sight; Damage"
+    },
+    {
+      "source_id": "AOS-0333",
+      "routing": "GS Quick Start; UI Visuals; Commands"
+    },
+    {
+      "source_id": "AOS-0331",
+      "routing": "GR Character Creation; GS Preparing for Your Adventure; UI User Preferences"
+    },
+    {
+      "source_id": "AOS-0329",
+      "routing": "GS Quick Start; UI Commands; client assumptions require verification"
+    },
+    {
+      "source_id": "AOS-0183",
+      "routing": "CAT Potions; GR Item Identification; Timed Effects; numerical verification deferred"
+    },
+    {
+      "source_id": "AOS-0181",
+      "routing": "CAT Monster Lore"
+    },
+    {
+      "source_id": "AOS-0106",
+      "routing": "CAT Gods; GR Gods; inherited lore applicability requires verification"
+    },
+    {
+      "source_id": "AOS-0077",
+      "routing": "CAT Ability Scores; GR Saving Throws; Casting"
+    },
+    {
+      "source_id": "AOS-0075",
+      "routing": "CAT Ability Scores; GR Digging and Mining; Fighting; Inventory"
+    },
+    {
+      "source_id": "AOS-0073",
+      "routing": "CAT Ability Scores; GR Casting; Magical Devices; Disarming"
+    },
+    {
+      "source_id": "AOS-0071",
+      "routing": "CAT Ability Scores; GR Armor; Fighting; Disarming"
+    },
+    {
+      "source_id": "AOS-0069",
+      "routing": "CAT Ability Scores; GR Resting and Recovery; Timed Effects"
+    },
+    {
+      "source_id": "AOS-0067",
+      "routing": "CAT Ability Scores; GR Economy; Casting; conflict C002"
+    },
+    {
+      "source_id": "AOS-0061",
+      "routing": "GR Ability Scores; Character Creation; CAT Ability Scores; conflicts C002/C003/C004"
+    },
+    {
+      "source_id": "AOS-0057",
+      "routing": "GR Character Classes; Character Creation; Ability Scores; CAT Character Classes; duplicate candidate AOS-0451"
+    },
+    {
+      "source_id": "AOS-0935",
+      "routing": "Deferred Game Designer; shortcode structure"
+    },
+    {
+      "source_id": "AOS-1030",
+      "routing": "Empty rendered content; reconcile"
+    },
+    {
+      "source_id": "AOS-0425",
+      "routing": "GS Quick Start; Winning the Game; conflict C001"
+    },
+    {
+      "source_id": "ANG-0001",
+      "routing": "GS Quick Start; Winning the Game; structural index"
+    },
+    {
+      "source_id": "ANG-0002",
+      "routing": "GS Quick Start; Preparing for Your Adventure; UI Commands; Visuals"
+    },
+    {
+      "source_id": "ANG-0003",
+      "routing": "GS Survival and Strategy; Exploration and Progression; Preparing for Your Adventure; Winning the Game; GR combat and item mechanics; CAT numerical examples; overlaps legacy guide"
+    },
+    {
+      "source_id": "ANG-0004",
+      "routing": "UI Colors; Keymaps; deferred Developer; overlaps legacy FAQ"
+    },
+    {
+      "source_id": "ANG-0005",
+      "routing": "GR Character Creation; Races; Character Classes; Ability Scores; skills; CAT Races; Character Classes; Ability Scores; numerical tables"
+    },
+    {
+      "source_id": "ANG-0006",
+      "routing": "GR Dungeon Generation and Layout; Terrain; Line of Sight; Towns; Stores; Items; Cursed Items; Digging and Mining; Traps; Doors; Dungeon Feelings; Death; GS Winning the Game; UI Visuals"
+    },
+    {
+      "source_id": "ANG-0007",
+      "routing": "GR Combat; Melee; Distance Attacks; Monster Knowledge; Armor; Timed Effects; Resistance; Speed; Item Enhancements; CAT Weapons; Armor; Rare Enhancements; calculations"
+    },
+    {
+      "source_id": "ANG-0008",
+      "routing": "UI Commands; Keymaps; Targeting; GR Input; Targeting; Movement; shape changes coverage gap candidate"
+    },
+    {
+      "source_id": "ANG-0009",
+      "routing": "UI Commands; Targeting; GR gameplay mechanics by command category; CAT numerical rules; detailed routing pending"
+    },
+    {
+      "source_id": "ANG-0010",
+      "routing": "UI Customization; User Preferences; Subwindows; GR Character Creation; Death; gameplay options require verification"
+    },
+    {
+      "source_id": "ANG-0011",
+      "routing": "UI User Preferences; Customization; Subwindows; Keymaps; Colors; Visuals; GR Inscriptions; Item Knowledge; platform-specific verification"
+    },
+    {
+      "source_id": "ANG-0012",
+      "routing": "Historical upstream version information; deferred Developer"
+    },
+    {
+      "source_id": "ANG-0013",
+      "routing": "Administrative licensing and attribution; rights review"
+    },
+    {
+      "source_id": "ANG-0014",
+      "routing": "Administrative historical credits; attribution review"
+    }
+  ]
+}
