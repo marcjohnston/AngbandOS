@@ -1,0 +1,1173 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 5,
+    "batch_passages": 34,
+    "cumulative_documents": 100,
+    "cumulative_passages": 643
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0563",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 563
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0563:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 423
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate configured speed, displayed speed labels and random variation for non-uniques; verify all values.",
+          "verification_issue_key": "SPEED-ENERGY-TABLE"
+        },
+        {
+          "passage_id": "AOS-0563:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 427,
+            "length_utf16": 718
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/rings",
+              "section": "Angband Catalog",
+              "article": "Rings"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare action-rate scaling against realized turn scheduling. Exact breakpoints, bonuses and item ranges are historical only.",
+          "verification_issue_key": "SPEED-ENERGY-TABLE"
+        },
+        {
+          "passage_id": "AOS-0563:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 1149,
+            "length_utf16": 954
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate permanent speed from temporary haste and slow. Verify amount, duration stacking, creature differences and source effects.",
+          "verification_issue_key": "HASTE-SLOW-STACKING"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0561",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 561
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0561:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 384
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check non-melee hit and mitigation independently; don't assert breath or spells always bypass every hit/armor check."
+        },
+        {
+          "passage_id": "AOS-0561:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 388,
+            "length_utf16": 1505
+          },
+          "targets": [
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate save eligibility, effect resistance, Free Action, stunning knockouts, monster immunity and stat sustains. Confirm attack-by-attack rather than apply blanket guarantees.",
+          "verification_issue_key": "FREE-ACTION-SCOPE"
+        },
+        {
+          "passage_id": "AOS-0561:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 1897,
+            "length_utf16": 483
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify teleport versus teleport-level, nexus resistance, immunity and save rules; no guarantee for all bosses.",
+          "verification_issue_key": "TELEPORT-RESISTANCE"
+        },
+        {
+          "passage_id": "AOS-0561:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 2384,
+            "length_utf16": 493
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish bolt, ball and breath mechanics and player versus creature resistance; verify per projection.",
+          "verification_issue_key": "TARGETING-PROJECTION"
+        },
+        {
+          "passage_id": "AOS-0561:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 2881,
+            "length_utf16": 758
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify interception, area drop-off, breath scaling with remaining HP, damage caps, and caster-level expressions separately.",
+          "verification_issue_key": "TARGETING-PROJECTION"
+        },
+        {
+          "passage_id": "AOS-0561:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 3643,
+            "length_utf16": 898
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare permanent and temporary effects, player vs monster treatment and duration stacking. Do not reuse one-third and one-ninth factors as AngbandOS rules.",
+          "verification_issue_key": "RESISTANCE-STACKING"
+        },
+        {
+          "passage_id": "AOS-0561:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 4545,
+            "length_utf16": 787
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate item vulnerability by element, location and equipment/inventory context. Check saves destruction chances and player resistance interaction.",
+          "verification_issue_key": "INVENTORY-ITEM-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0561:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 5336,
+            "length_utf16": 315
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify immunity vs mitigation, wearer vs equipment protection, and how the game grants immunities."
+        },
+        {
+          "passage_id": "AOS-0561:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 5655,
+            "length_utf16": 1334
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/wands",
+              "section": "Angband Catalog",
+              "article": "Wands"
+            },
+            {
+              "article_id": "cat/rods",
+              "section": "Angband Catalog",
+              "article": "Rods"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate Hold Life, nether resistance, melee experience drain and undead interactions. Upstream percentages and spells require individual verification.",
+          "verification_issue_key": "NETHER-EXPERIENCE-DRAIN"
+        },
+        {
+          "passage_id": "AOS-0561:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 6993,
+            "length_utf16": 1306
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Mixed damage/effect taxonomy: check disenchantment, chaos, nexus, light/dark, sound, shards, inertia, gravity, force, plasma, time, water, ice and mana individually; do not import universal effect lists.",
+          "verification_issue_key": "PROJECTION-EFFECT-CATALOG"
+        },
+        {
+          "passage_id": "AOS-0561:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 8303,
+            "length_utf16": 512
+          },
+          "targets": [
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ground item destruction is separate from pack damage. Verify the elemental lists, qualifiers and mana-storm claim against item definitions.",
+          "verification_issue_key": "INVENTORY-ITEM-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0561:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 8819,
+            "length_utf16": 521
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate stun accuracy/activation penalties, knockout, bleeding and visible indicators. Verify thresholds and cures."
+        },
+        {
+          "passage_id": "AOS-0561:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 9344,
+            "length_utf16": 333
+          },
+          "targets": [
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify which resistances prevent side effects versus mitigate damage and their formulas; don't repeat one-half to two-thirds range as a blanket rule.",
+          "verification_issue_key": "RESISTANCE-STACKING"
+        },
+        {
+          "passage_id": "AOS-0561:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 9681,
+            "length_utf16": 797
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate recommended defenses from claimed direct or partial immunity. Verify stated exceptions individually, especially time, gravity and elemental side effects.",
+          "verification_issue_key": "PROJECTION-EFFECT-CATALOG"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0559",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 559
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0559:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 361
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Introduce non-damage control and creature eligibility; trailing hold label starts the next description."
+        },
+        {
+          "passage_id": "AOS-0559:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 365,
+            "length_utf16": 164
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify break-on-hit immobilization, duration, and critical-hit association; trailing stun label starts next.",
+          "verification_issue_key": "MONSTER-STATUS-EFFECTS"
+        },
+        {
+          "passage_id": "AOS-0559:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 533,
+            "length_utf16": 236
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify stun reductions, skip chance, critical hits and durations; trailing confusion label starts next.",
+          "verification_issue_key": "MONSTER-STATUS-EFFECTS"
+        },
+        {
+          "passage_id": "AOS-0559:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 773,
+            "length_utf16": 362
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify confusion impacts on spell failures, targeting, motion, crits and duration; trailing slow label starts next.",
+          "verification_issue_key": "MONSTER-STATUS-EFFECTS"
+        },
+        {
+          "passage_id": "AOS-0559:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1139,
+            "length_utf16": 112
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check slow increments and duration; compare separate speed sources before settling any numerical description.",
+          "verification_issue_key": "HASTE-SLOW-STACKING"
+        },
+        {
+          "passage_id": "AOS-0559:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1255,
+            "length_utf16": 112
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify sleep and wake triggers; trailing fear label starts next.",
+          "verification_issue_key": "MONSTER-STATUS-EFFECTS"
+        },
+        {
+          "passage_id": "AOS-0559:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1371,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check fleeing and spell failure when afraid; trailing disenchant label starts next.",
+          "verification_issue_key": "MONSTER-STATUS-EFFECTS"
+        },
+        {
+          "passage_id": "AOS-0559:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1486,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether the current monster disenchantment effect exists and how it affects casting.",
+          "verification_issue_key": "MONSTER-STATUS-EFFECTS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0557",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 557
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0557:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 253
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Explain what AC represents; historic range is not proof of cap or typical values.",
+          "verification_issue_key": "ARMOR-CLASS-RESOLUTION"
+        },
+        {
+          "passage_id": "AOS-0557:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 257,
+            "length_utf16": 588
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate hit chance, melee mitigation and acid protection/damage to armor. Check negative AC and zero-damage message semantics.",
+          "verification_issue_key": "ARMOR-CLASS-RESOLUTION"
+        },
+        {
+          "passage_id": "AOS-0557:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 849,
+            "length_utf16": 791
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify display of base AC and known bonuses, how they are learned, and whether armor has an accuracy penalty.",
+          "verification_issue_key": "ARMOR-KNOWN-DISPLAY"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0554",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-007.json",
+      "locator": {
+        "wordpress_id": 554
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0554:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 535
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate equipped weapons from carried backups and digging equipment; reconcile automatic tool choice with the actual container design.",
+          "verification_issue_key": "DIGGING-TOOL-SELECTION"
+        },
+        {
+          "passage_id": "AOS-0554:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 539,
+            "length_utf16": 275
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate to-hit and to-damage labels and verify presentational notation and known visibility."
+        },
+        {
+          "passage_id": "AOS-0554:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 818,
+            "length_utf16": 1186
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Keep dice semantics distinct from bonus damage; verify attack counts, weapon weight, class/stat factors and fractional energy.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0554:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 2008,
+            "length_utf16": 472
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Reconcile launcher multiplier and ammo damage formula with enhancement research; verify what current inspection shows.",
+          "verification_issue_key": "RANGED-DAMAGE-MULTIPLIER"
+        },
+        {
+          "passage_id": "AOS-0554:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 2484,
+            "length_utf16": 684
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "cat/rare-enhancements",
+              "section": "Angband Catalog",
+              "article": "Rare Enhancements"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify when equipping reveals modifiers versus learned resistances and whether attacks or identification reveal them.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0554:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 3172,
+            "length_utf16": 108
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Historical pointer to the enhanced-weapon list; no independent evidence."
+        }
+      ]
+    }
+  ]
+}
