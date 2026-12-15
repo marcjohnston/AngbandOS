@@ -1,0 +1,246 @@
+{
+  "source": "production public rendered article HTML",
+  "retrieved": "2026-12-14",
+  "documents": [
+    {
+      "id": 573,
+      "status": "publish",
+      "date": "2023-05-23T03:23:53",
+      "modified": "2023-05-23T03:23:55",
+      "link": "https://angbandos.skarstech.com/wiki/ego-helms/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Ego Helms:",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Stat Boosting Helms</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">There are magical helms found in the dungeon that have the ability to boost the wearer’s intelligence or wisdom. In addition to boosting the relevant stat these helms will also prevent that stat from being drained.Crown of the Magi</p>\n\n\n\n<p class=\"wp-block-paragraph\">This is the great crown of the wizards. The wearer will have an increased (and sustained) intelligence, and will also be given resistance against fire, frost, acid, and lightning. These valuable helms also have an additional random power.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Crown of Might</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This is the crown of the warriors. The wearer will have an increased and sustained strength, dexterity, and constitution, and will also be immune to any foe’s attempt to slow or paralyze him or her.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Crown of Lordliness</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This is the great crown of the priests. The wearer will have an increased and sustained wisdom.Helm/Crown of Seeing</p>\n\n\n\n<p class=\"wp-block-paragraph\">This is the great helmet or crown of the rogues. The wearer will be able to see invisible creatures, and will have an increased ability to locate traps. It is also rumored that the wearer of such a helm will not be able to be blinded.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Helm of Infravision</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This helmet allows the character to see monsters even in total darkness, with the ability to see heat. Note that spellbooks are the same temperature as the surroundings, and so cannot be read unless some real light is present. (Some monsters which are invisible to normal vision can be seen under infravision.)</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Helm of Light</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">In addition to providing a permanent light source for the wearer, this helm also provides resistance against light-based attacks.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Helm/Crown of Telepathy</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This helm or crown grants the wearer the power of telepathy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Helm of Regeneration</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This helm will help you regenerate hit points and mana more quickly than normal, allowing you to fight longer before needing to rest. You will use food faster than normal while wearing this helm because of the regenerative effects.</p>\n"
+    },
+    {
+      "id": 571,
+      "status": "publish",
+      "date": "2023-05-23T03:23:10",
+      "modified": "2023-05-23T03:23:12",
+      "link": "https://angbandos.skarstech.com/wiki/ego-armors-and-shields/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Ego Armors and Shields:",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>of Resist Acid, Lightning, Fire or Cold</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">A character wearing armor or a shield with one such resistance will take only 1/3 of normal damage from attacks involving the relevant element of acid, lightning, fire or cold. Note that multiple permanent sources of resistance are NOT cumulative: wearing two is no better than wearing one. However, armor which provides resistance to acid cannot itself be damaged by acid, and this is a good reason to wear more than one such piece of armor.of Resistance</p>\n\n\n\n<p class=\"wp-block-paragraph\">A character wearing armor with this ability will have resistance to Acid, Cold, Fire, and Lightning as explained in each part above.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Armor of Elvenkind</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This is the same as Resistance armor, only generally better enchanted. It will make you more stealthy. This armor also possesses an extra resistance, at random from the following list: poison, light, dark, nexus, nether, chaos, disenchantment, sound, and shards.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Robes of Permanence</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These robes are designed especially for wizards. Just like Elvenkind armor, they provide resistance to fire, cold, acid, and electricity and cannot be damaged by acid. They sustain all of your stats and protect you from a good deal of all experience draining. Also like Elvenkind armor, they have one random resistance.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Dragon Scale Mails</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These extremely rare pieces of armour come in many different colors, each protecting you against the relevant dragons. Naturally they are all resistant to acid damage. They also occasionally allow you to breathe as a dragon would. Dragon Scale Mails can also have egos as well.</p>\n"
+    },
+    {
+      "id": 569,
+      "status": "publish",
+      "date": "2023-05-23T03:22:38",
+      "modified": "2023-05-23T03:22:41",
+      "link": "https://angbandos.skarstech.com/wiki/ego-missile-launchers-and-ammo/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Ego Missile Launchers and Ammo:",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Launchers of Accuracy</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These launchers have an unnaturally high to-hit number, making them extremely accurate.Launchers of Power</p>\n\n\n\n<p class=\"wp-block-paragraph\">These launchers do an unnaturally high amount of damage due to their high to-dam number.Launchers of Extra Shots</p>\n\n\n\n<p class=\"wp-block-paragraph\">These launchers allow the wielder to shoot more times per round than normal.Launchers of Extra Might</p>\n\n\n\n<p class=\"wp-block-paragraph\">These launchers have a higher base damage than normally made launchers of their type. For instance, a ‘Long Bow of Extra Might (x3)(+X,+Y)(+1)’ is really a Long Bow ‘(x4)(+X,+Y)’ where ‘(+X,+Y)’ is the standard to-hit and to-dam. As the damage multiplier with the bow affects <strong>everything</strong> the base arrow damage, the magical damage bonus on both the bow and the arrow, and any bonuses for slaying or elemental-branded arrows &#8211; this makes it a powerful weapon.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Ammo of Wounding</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This ammunition &#8211; whether it be pebbles, iron shots, arrows, bolts, seeker arrows or seeker bolts &#8211; has big bonuses to-hit and to-damage.Ammo of Elemental Brands, and Ammo of Slaying enemies</p>\n\n\n\n<p class=\"wp-block-paragraph\">This works in the same way as melee weapons of the same type: double damage for slay evil and slay animal, triple damage for all other slays and for all elemental brands. Unlike melee weapons, the slays and elemental brands&nbsp;<strong>do</strong>&nbsp;affect the magical damage bonus for ammo.</p>\n\n\n\n<p class=\"wp-block-paragraph\">These are the most common types of ego-weapon: note that they are not the ONLY ego-items available in the dungeon, there may be more.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Apart from these there are some very rare and well made weapons in the dungeon with not necessarily any special abilities. These include Blades of Chaos, Maces of Disruption, and Scythes of Slicing. They can also be ego weapons like the ones above. For example, a Blade of Chaos (Holy Avenger) is much more powerful than many artifact weapons!</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some pieces of armor will possess special abilities denoted by the following names:</p>\n"
+    },
+    {
+      "id": 567,
+      "status": "publish",
+      "date": "2023-05-23T03:22:06",
+      "modified": "2023-05-23T03:22:09",
+      "link": "https://angbandos.skarstech.com/wiki/ego-melee-weapons/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Ego Melee Weapons:",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>(Defender)</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">A magical weapon that actually helps the wielder defend himself, thus increasing his/her armor class, and protecting him/her against damage from fire, cold, acid, lightning, and falls. This weapon also will increase your stealth, let you see invisible creatures, protect you from paralyzation and some slowing attacks, and help you regenerate hit points and mana faster. As a result of the regeneration ability, you will use up food somewhat faster than normal while wielding such a weapon. These powerful weapons also will sustain one stat, though this stat will vary from weapon to weapon.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>(Holy Avenger)</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">A Holy Avenger is often one of the most powerful weapons. A Holy Avenger will increase your wisdom and your armour class. This weapon will do extra damage when used against evil, demonic and undead creatures, and will also give you the ability to see invisible creatures. These weapons are basically extremely powerful versions of Blessed Blades and can be wielded by priests with no penalty. These weapons, like (Defender) weapons, also will sustain one random stat.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>(Blessed)</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">A blessed blade will increase your wisdom. If you are a priest, wielding a non-blessed sword or polearm causes a small penalty while attacking and may infuriate your god, decreasing the chances that she will accept your prayers: a blessed blade may be wielded without this penalty. Blessed blades also have one extra, random, power.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Weapon of Westernesse</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">A Weapon of Westernesse is one of the more powerful weapons. It does extra damage against orcs, trolls, and giants, while increasing your strength, dexterity, and constitution. It also lets you see invisible creatures and protects from paralyzation and some slowing attacks. These blades were made by the Dunedain.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Weapon of Extra Attacks</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">A weapon of extra attacks will allow the wielder to deliver extra attacks during each round.Elemental Branded Weapons</p>\n\n\n\n<p class=\"wp-block-paragraph\">Each of the five elemental attacks has a corresponding weapon which will do treble its base damage to creatures not resistant to that element. (It should be noted that the magical damage bonus is not affected by this: a weapon of Flame ‘(2d6) (+5,+6)’ does 6d6+6 damage per hit, not 6d6+18, against creatures which are not fire-resistant.) There are weapons of Flame, Frost, Lightning, Acid and Poison brands.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Weapons of Slaying enemies</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These weapons do extra damage against creatures of a vulnerable type. Weapons of Slay Evil and Slay Animal do double the base damage, while weapons of Slay Orc, Troll, Giant, Dragon, Demon and Undead do triple the base damage. As with elemental branded weapons, the magical damage bonus is not affected.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Weapons of *Slay*ing enemies</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These weapons, in addition to doing extra damage to your enemies, have extra powers as well. In each case, one stat is increased. Weapons of *Slay* Dragon, Demon or Undead are also more powerful against their opponents, doing five times their base damage rather than the normal three.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Shovels and Picks of Digging</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">These powerful diggers will dig through granite as if it were mere wood, and mineral veins as if they were butter. Permanent rock is still an impassable obstacle.</p>\n"
+    },
+    {
+      "id": 565,
+      "status": "publish",
+      "date": "2023-05-23T03:20:30",
+      "modified": "2023-05-23T03:20:32",
+      "link": "https://angbandos.skarstech.com/wiki/ego-weapons-and-armor/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Ego weapons and armor",
+      "content": "\n<p class=\"wp-block-paragraph\">Some of the ego weapons that you might find in the dungeon are listed below. This will give you a small taste of the items that can be found. However if you wish to discover these items on your own, you may not wish to continue. Ego weapons are denoted by the following “names”:</p>\n"
+    },
+    {
+      "id": 563,
+      "status": "publish",
+      "date": "2023-05-23T03:20:10",
+      "modified": "2023-05-23T03:20:12",
+      "link": "https://angbandos.skarstech.com/wiki/a-note-on-speed/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "A note on speed",
+      "content": "\n<p class=\"wp-block-paragraph\">Monsters which do not move at normal speed generally move “slowly” (-10 to speed), “fairly quickly” (+5), “quickly” (+10), “very quickly” (+20) or “incredibly quickly” (+30). (It will surprise nobody that Morgoth is one of the few monsters in the last category.) This is further adjusted by the fact that any non-unique monster may have a random adjustment from (-2) to (+2) to its own speed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Generally, (+10) is exactly double normal speed, and (-10) exactly half. (+20) is about three times normal speed, but after that there is less noticeable improvement as speed goes higher &#8211; for instance, (+30) is not quite four times normal speed, and higher values than this are largely irrelevant. The player may find items which can be worn or wielded that provide speed bonuses: these may include boots of speed, rings of speed and a few very rare artifacts. Boots will provide a random 1d10 to speed: rings of speed may be bigger than that &#8211; generally the best that the player will get is two just over (+10), but individual rings of up to (+23) speed have been known.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Separate from the question of permanent speed (as determined by the player’s speed items and the monster’s natural speed) is that of temporary speed. The player may cast a spell of haste-self, or use a potion, staff or rod of speed or use an artifact activation to speed him temporarily: or a monster may cast a haste-self spell, or be affected by another monster “shrieking for help” or the player reading a scroll of aggravate monster. In all cases, (+10) speed is added temporarily to the affected monster or player. Using two or more sources of temporary speed is cumulative only in duration &#8211; one cannot get from normal speed to (+20) using a potion and a spell of speed. Spells of temporary slowing (including monsters breathing inertia or gravity) are handled the same way, with exactly (-10) being subtracted from the player or monster’s speed temporarily, for the duration of the spell or breath’s effect.</p>\n"
+    },
+    {
+      "id": 561,
+      "status": "publish",
+      "date": "2023-05-23T03:19:53",
+      "modified": "2023-05-23T03:19:55",
+      "link": "https://angbandos.skarstech.com/wiki/non-melee-attacks-and-resistances/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Non-melee attacks and resistances",
+      "content": "\n<p class=\"wp-block-paragraph\">The player may at some time gain access to non-melee attacks, and many monsters also have them. Perhaps the most famous of this type of attack is dragon breath, but monsters may also cast spells at the player, and vice versa. This damage generally is not affected by armor class, and does not need a hit roll to hit the player or monster being aimed at.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some attacks are purely magical: attack spells which blind, confuse, slow, scare or paralyze the target. These attacks are resisted by monsters of higher level (native to deeper dungeon depths) and characters with a high saving throw &#8211; saving throws being dependent on class, level and wisdom. There are also available resistances to fear, blindness, confusion and stunning, and the power of “free action” prevents magical paralysis and most slowing attacks (the player may still be paralyzed by being “knocked out” in melee or by a stunning attack, but this is very rare and can be prevented with protection from stunning.) There are monsters that can cause status effects such as blindness, paralysis or confusion through their melee attack. Since this is a physical effect and not a mental one, the player will not get a saving throw. However, having resistance to that effect will prevent the negative status in all cases. It should also be noticed that most unique monsters automatically pass their saving throws, and some monsters are naturally resistant to confusion, fear and sleep. Some monsters may have spells that ‘cause wounds’ that can be deadly if successful but do no damage if the saving throw is passed. Some melee attacks by monsters may drain a stat, as can some traps: this is prevented by having that stat sustained. Drained stats are temporary and can be restored on gaining a new character level or consuming rare items found in the dungeon.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some monsters may cast spells that teleport the player character. There is no saving throw, except to those that would actually teleport him up or down one dungeon level. Having resistance to nexus will also prevent being level-teleported, but will not help against normal teleportation spell attacks. The player may teleport monsters in the same way, with a spell, wand or rod. No monsters, even Morgoth himself, can resist this teleportation. Yet…</p>\n\n\n\n<p class=\"wp-block-paragraph\">Other attacks are usually element-based, including the aforementioned example of dragon breath. Many monsters can breathe various attacks or cast bolt or ball spells, and the player may also have access to bolt and ball spells (or breathe like a dragon, in some rare circumstances). The player, and the monsters, may be resistant to these forms of attack: resistance is handled in different ways for the player and the monster, and for different attack forms.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Bolt spells will hit the first monster (or the player) in the line of fire: ball spells may centre on a target which may be hiding behind other targets. Ball spells and breath weapons affect an area: other monsters caught in the blast take reduced damage depending on their distance from the centre of the blast. Breath weapons are proportional to a fraction of the monster’s current hit points and drop off in power with distance from the monster, with a maximum cap on the damage (which is higher for the most common of such attacks, owing to the fact that the resistances are also easier to find). Bolt and ball spell damage is calculated differently &#8211; often (but not always) relative to character or monster level.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In the case of fire, cold, lightning, acid and poison, if the monster has resistance to a player attack of this kind it will take almost no damage. If the player has one or more permanent sources of resistance, they will take 1/3 of the damage they would normally take: if the player has a temporary source of resistance (whether from potion, spell or item activation), this will also reduce the damage to 1/3 of its normal level, allowing the character to take only 1/9 damage if they have both permanent and temporary resistance. Having more than one source of permanent resistance confers no extra bonus, and using more than one source of temporary resistance increases only the duration of the resistance: in both cases, either the resistance is present or it is not. But one permanent resistance and one temporary resistance are both effective simultaneously.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Elemental attacks also have a chance to damage wielded equipment or destroy items in the character’s inventory. Fire attacks destroy scrolls, staves, magic books and arrows. Acid attacks destroy scrolls, staves, arrows, bolts and can damage armor. Electricity attacks can destroy wands, rods, rings and amulets. Cold attacks can destroy potions. Items in your inventory get a saving throw, and they are unharmed if they pass it. Having resistance to the element will make an item less likely to be destroyed. Items on the floor that get caught in an elemental ball or breath are automatically destroyed without a saving throw. Weapons, armor and chests can also be destroyed if they are lying on the floor, but cannot be harmed if they are in your pack.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The character may also gain immunity to fire, cold, lightning and acid if he is fortunate to find any of the few artifacts that provide these immunities: immunity means that no damage is taken, and the character’s equipment is also totally protected. Immunities are EXTREMELY rare.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Another attack that the player will come into contact with all too often is the soul-chilling nature of the undead, which can drain the character’s life experience. Some monsters have a life-draining melee attack, others may cast ball or bolt spells or, in extreme cases, breathe the very force of the netherworld (shortened by the game to “nether”.) There are two powers which are of assistance in this case: that of “hold life” will prevent 90% of all experience drains, and in the other 10% of cases, the amount of experience lost will be reduced by 90%. That of “resistance to nether forces” will provide resistance to nether bolts, balls and breaths, reducing the damage and preventing any experience drains from these attacks, but has no effect on melee “hits to drain experience”. Monsters caught in the blast from a nether ball or breath will take damage proportional to distance from the centre of the attack, except for undead who are totally immune. The player may find wands or rods of Drain Life, which similarly are ineffective on those undead creatures which have no life to drain: however, the real player equivalent attack spell is the priest/paladin spell of “Orb of Draining”, a ball spell which does damage to all monsters, double damage to evil monsters, and is resisted by none.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Other attack forms are rarer, but may include: disenchantment (both in melee or by a monster breath), chaos (breath or melee, which if unresisted will cause the player to hallucinate and be confused, and may drain life experience), nexus (which may teleport the player to the monster, away from the monster, up or down a level, or swap over two of the player’s “internal” stats), light and darkness (which will blind a character unless they have protection from blindness or resistance to light or dark), sound (which will stun a character without sound resistance or protection from stunning), crystal shards (which will cut a non-resistant character), inertia (which will slow a character regardless of free action), gravity (which will blink a character, also stunning and slowing), force (which will stun the character), plasma (which will stun), time (which may drain experience regardless of hold life, or drain stats regardless of sustains), water bolts and balls (which may confuse and stun, and do considerable damage from high-level monsters), ice bolts (which may cut and stun, and damage potions), and mana bolts and balls (the latter usually known as Mana Storms.) Magic missiles are included in the “mana” category, whether cast by the monster or the player.</p>\n\n\n\n<p class=\"wp-block-paragraph\">In addition items on the ground are especially vulnerable to elemental effects. Potions on the ground will always be destroyed by cold, shards, sound and force. Scrolls, staves, books, and non-metal gear will always get destroyed by fire or plasma. Scrolls, staves, and all non-mithril gear will be destroyed by acid. Rings, amulets, wands and rods will be destroyed by lightning and plasma. And finally nearly everything will be destroyed by a mana storm if left on the ground.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some attacks may stun or cut the player. These can either be spells or breath attacks (sound, water balls) or from melee. A stunned character receives a penalty to hit and is much more likely to fail a spell or activation. If a character gets very stunned, they may be knocked out and at the mercy of the enemies. A cut character will slowly lose life until healed either by potions, spells or natural regeneration. Both stunning and cut status are displayed at the bottom of the screen.</p>\n\n\n\n<p class=\"wp-block-paragraph\">There are resistances available to chaos, disenchantment, confusion, nexus, sound, shards, light and darkness: all of these will reduce the damage and prevent side-effects other than physical damage. With these resistances, as with nether resistance, damage is a random fraction between 1/2 and 2/3.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It should be noted that not all of these are actually vital to completing the game: indeed, of the above list, only fire, cold, acid, lightning, poison and confusion resists are regarded as truly vital, with blindness, chaos and nether the next most desirable. Some attack forms are not resistible, but thankfully these are rare: resist shards will prevent all other magical attacks which cut (namely ice bolts), and confusion resistance will prevent confusion by a water bolt or ball, but there is no resistance to the physical damage caused by these following attacks: inertia, force, gravity, plasma, time, ice, water, mana. There is no resistance to any of the side-effects of a time attack, or indeed to anything but the stunning effects of a gravity attack.</p>\n"
+    },
+    {
+      "id": 559,
+      "status": "publish",
+      "date": "2023-05-23T03:19:18",
+      "modified": "2023-05-23T03:19:20",
+      "link": "https://angbandos.skarstech.com/wiki/monster-status-effects/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Monster status effects",
+      "content": "\n<p class=\"wp-block-paragraph\">You will find some spells and items which can affect monsters in ways which do not involve directly dealing them damage. These are ‘status effects’. They are listed with their effects below. These status effects will either work on a monster type or they won’t; some monsters resist particular effects but not all do.Hold Monster:</p>\n\n\n\n<p class=\"wp-block-paragraph\">Paralyses a monster until you hit them. Increases chance of player getting a critical hit. Normal duration 3-8 turns.Stun Monster:</p>\n\n\n\n<p class=\"wp-block-paragraph\">Reduces the monster’s melee accuracy and damage by 25%. 1 in 10 chance that the monster will miss the turn. Increases chance of player getting a critical hit. Normal duration 5-10 turns.Confuse Monster:</p>\n\n\n\n<p class=\"wp-block-paragraph\">Monster spells fail 50% more often. Monster at least 40% more likely to miss target with spells/ranged attacks. Monster ball &amp; bolt spells sometimes go in the wrong direction. 30% chance of erratic movement, more when more confused. Increases chance of player getting a critical hit. Normal duration 5-10 turns.Slow Monster:</p>\n\n\n\n<p class=\"wp-block-paragraph\">-2 speed, more if more slowed. Normal duration 10 or more turns.Sleep Monster:</p>\n\n\n\n<p class=\"wp-block-paragraph\">Puts monsters to sleep, but they can wake up again quite easily.Scare Monster:</p>\n\n\n\n<p class=\"wp-block-paragraph\">Monster will run away. Monster spells fail 20% more often.Disenchant Monster:</p>\n\n\n\n<p class=\"wp-block-paragraph\">Monster spells fail 50% more often. Normal duration 5-10 turns.</p>\n"
+    },
+    {
+      "id": 557,
+      "status": "publish",
+      "date": "2023-05-23T03:19:02",
+      "modified": "2023-05-23T03:19:04",
+      "link": "https://angbandos.skarstech.com/wiki/your-armor-class/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Your Armor Class",
+      "content": "\n<p class=\"wp-block-paragraph\">Your armor class (or AC) is a number that describes the amount and the quality of armor being worn. Armor class will generally run from about 0 to 200, though exceptionally good armor can improve even on the latter figure.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The higher your armor class, the more protective it is. A negative armor class would actually help get you hit. Armor protects you in three manners. First, it makes you harder to be hit for damage. A hit for no damage counts as a miss, and is described as a miss. Second, good armor will absorb some of the damage that your character would have taken from normal attacks. Third, acid damage is reduced by wearing body armor (but the armor may be damaged instead). It is obvious that a high armor class is vital for surviving the deeper levels of Angband.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Armor class values are always displayed between a set of square brackets, as ‘[#]’ or ‘[#,+#]’. The first value is the base armor class of the armor. The second number is the magical bonus of the item, which is only displayed if known, and will always have a sign preceding the value. These plusses can be determined by wielding the armor in combat and being hit. Note that a few rings, amulets, and weapons also have the ‘[+#]’ notation, indicating that they provide an armor bonus. Many pieces of heavy body armor will also have a ‘(-#)’ (in normal brackets) before the ‘[#,+#]’, which indicates that the weight of the armor decreases your chances of hitting monsters. This can range from nonexistent for very light armor to ‘(-8)’ for the heaviest armor!</p>\n"
+    },
+    {
+      "id": 554,
+      "status": "publish",
+      "date": "2023-05-23T03:18:25",
+      "modified": "2023-05-23T03:18:47",
+      "link": "https://angbandos.skarstech.com/wiki/your-weapon/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Your Weapon",
+      "content": "\n<p class=\"wp-block-paragraph\">Carrying a weapon in your backpack does you no good. You must wield a weapon before it can be used in a fight. A secondary weapon can be kept by keeping it in the backpack, and switching it with the primary weapon when needed. This is most often used when switching between two weapons, each of which provides a rare power that the character needs at two separate times. Note that a digging tool need only be carried in your pack, as when you try to dig your best digging tool will automatically be used.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Weapons have two main magical characteristics, their enchanted ability to hit and their enchanted ability to do damage, expressed as ‘(+#,+#)’. A normal weapon would be ‘(+0,+0)’. Many weapons in Angband have bonuses to hit and/or to damage.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Angband assumes that your youth in the rough environment near the dungeons has taught you the relative merits of different weapons, and displays as part of their description the damage dice which define their capabilities. Any damage enchantment is added to the dice roll for that weapon. The dice used for a given weapon is displayed as ‘XdY’. The number&nbsp;<code>X</code>&nbsp;indicates how many dice to roll, and number&nbsp;<code>Y</code>&nbsp;indicates how many sides they have. A ‘2d6’ weapon will thus give damage from 2 to 12, plus any damage bonus. The weight of a weapon is also a consideration. Heavy weapons may hit harder, but they are also harder to use. Depending on your strength, dexterity, character class, and weapon weight, you may get attacks more quickly: high dexterity and strength and low weapon weight are the main factors. Warriors may get up to a maximum of 6 attacks per round: pure spellcasters are limited to only 4: other classes may get up to 5. Your attacks per round with a weapon are displayed as a decimal, e.g. 2.3 or 3.4 etc. The fractions take the form of unused energy which is carried over to your next turn.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Missile weapons, such as bows, have their characteristics added to those of the missile used, if the proper weapon/missile combination is used, and then the launcher multiplier is applied to the total damage, making missile weapons very powerful given the proper missiles, especially if they are enchanted. Like weapons,&nbsp;<code>I</code>nspecting ammunition will tell you how much damage you will do with your current missile launcher.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Finally, some rare weapons have special abilities. These are called ego weapons, and are feared by great and meek. An ego weapon must be wielded to receive the benefit of its abilities. It should be noted that some of these items are considerably more powerful than others, and generally the most powerful items are the rarest. Some items will have an obvious effect, like an increase in infravision, or extra strength. These effects will be noticed as soon as you wield the item. Other effects, like most resistances, will need to be learned. You can learn them by either suffering an appropriate attack, or by using magical means of identification.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some of the more common ego weapons are described at the end of this file.</p>\n"
+    },
+    {
+      "id": 552,
+      "status": "publish",
+      "date": "2023-05-23T03:17:55",
+      "modified": "2023-05-23T03:17:57",
+      "link": "https://angbandos.skarstech.com/wiki/monster-memories/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Monster Memories",
+      "content": "\n<p class=\"wp-block-paragraph\">There are hundreds of different creatures in the pits of Angband, many of which have the same letter symbol and color on the screen. The exact species of a creature can be discovered by&nbsp;<code>l</code>ooking at it. It is also very difficult to keep track of the capabilities of various creatures. Luckily, Angband automatically keeps track of your experiences with a particular creature. This feature is called the monster memory. Your monster memory recalls the particular attacks of each creature (whether or not technically a monster) which you have suffered, as well as recalling if you have observed them to multiply or move erratically, or drop treasure, etc. Otherwise you would simply have to take notes, which is an unnecessary bother.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you have killed enough of a particular creature, or suffered enough attacks, recalling the monster memory may also provide you with information not otherwise available, such as an armor class, hit dice, spell types, frequency of spell casting, or the amount of damage for breaths or spells. These attacks will be color coded to inform you of whether or not you currently resist a specific attack. Red or orange means you do not resist it, yellow means you partially resist it, and green means you resist it or are immune. If you attack a monster with specific elemental attacks you will learn if the monster resists that element or if they are immune. There are other magical means to learn about monster’s abilities that don’t require you to actually experience the attacks.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This memory can be used by all your characters; it is stored in a file called ‘lore.txt’ in your user directory (~/.angband/Angband in Linux, lib/user in Windows, Documents/Angband in macOS).</p>\n"
+    },
+    {
+      "id": 531,
+      "status": "publish",
+      "date": "2023-05-23T03:04:23",
+      "modified": "2023-05-23T03:04:25",
+      "link": "https://angbandos.skarstech.com/wiki/upon-death-and-dying/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Upon Death and Dying",
+      "content": "\n<p class=\"wp-block-paragraph\">If your character falls below 0 hit points, they have died and cannot be restored. A tombstone showing information about your character will be displayed. You are also permitted to get a record of your character, and all your equipment (identified) either on the screen or in a file.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Your character will leave behind a reduced save file, which contains only your option choices. It may be restored, in which case a new character is generated exactly as if the file was not there.</p>\n\n\n\n<p class=\"wp-block-paragraph\">There are a variety of ways to “cheat” death (including using a special “cheating option”) when it would otherwise occur. This will fully heal your character, returning him to the town, and marking him in various ways as a character which has cheated death. Cheating death, like using any of the “cheating options”, will prevent your character from appearing on the high score list.</p>\n"
+    },
+    {
+      "id": 529,
+      "status": "publish",
+      "date": "2023-05-23T03:03:59",
+      "modified": "2023-05-23T03:04:01",
+      "link": "https://angbandos.skarstech.com/wiki/winning-the-game/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Winning The Game",
+      "content": "\n<p class=\"wp-block-paragraph\">If your character has killed Sauron (a difficult task), who lives on level 99 (4950’) in the dungeon, a magical staircase will appear that will allow you to finally reach level 100. Morgoth lurks on this level of his dungeon, and you will not be able to go below his level until you have killed him. Try to avoid wandering around on level 100 unless you are ready for him, since he has a habit of coming at you across the dungeon, the Mighty Hammer ‘Grond’ in hand, to slay you for your impudence.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you should actually survive the attempt of killing Morgoth, you will receive the status of WINNER. You may continue to explore, and may even save the game and play more later, but since you have defeated the toughest creature alive, there is really not much point. Unless you wish to listen to the rumors of a powerful ring buried somewhere in the dungeon, or a suit of dragon scale mail that resists everything…</p>\n\n\n\n<p class=\"wp-block-paragraph\">When you are ready to retire, simply kill your character (using the&nbsp;<code>Q</code>&nbsp;key) to have your character entered into the high score list as a winner. Note that until you retire, you can still be killed, so you may want to retire before wandering into yet another horde of greater demons.</p>\n"
+    },
+    {
+      "id": 527,
+      "status": "publish",
+      "date": "2023-05-23T03:03:39",
+      "modified": "2023-05-23T03:03:41",
+      "link": "https://angbandos.skarstech.com/wiki/level-and-object-feelings/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Level and object feelings",
+      "content": "\n<p class=\"wp-block-paragraph\">Unless you have disabled the option to get feelings you will get a message upon entering a dungeon giving you a general feel of how dangerous that level is.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The possible messages are :</p>\n\n\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td>1</td><td>“This seems a quiet, peaceful place”</td></tr><tr><td>2</td><td>“This seems a tame, sheltered place”</td></tr><tr><td>3</td><td>“This place seems reasonably safe”</td></tr><tr><td>4</td><td>“This place does not seem too risky”</td></tr><tr><td>5</td><td>“You feel nervous about this place”</td></tr><tr><td>6</td><td>“You feel anxious about this place”</td></tr><tr><td>7</td><td>“This place seems terribly dangerous”</td></tr><tr><td>8</td><td>“This place seems murderous”</td></tr><tr><td>9</td><td>“Omens of death haunt this place”</td></tr></tbody></table></figure>\n\n\n\n<p class=\"wp-block-paragraph\">This feeling depends only on the monsters present in the dungeon when you first enter it. It will not get reduced to safer feeling as you kill monsters neither will it increase if new ones are summoned. This feeling also depends on your current dungeon depth. A dungeon you feel nervous about at 2000’ is way more dangerous than a murderous one at 50’.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Once you have explored a certain amount of the dungeon you will also get a feeling about how good are the objects lying on the floor of the dungeon.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The possible messages are :</p>\n\n\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td>1</td><td>“there is naught but cobwebs here.”</td></tr><tr><td>2</td><td>“there are only scraps of junk here.”</td></tr><tr><td>3</td><td>“there aren’t many treasures here.”</td></tr><tr><td>4</td><td>“there may not be much interesting here.”</td></tr><tr><td>5</td><td>“there may be something worthwhile here.”</td></tr><tr><td>6</td><td>“there are good treasures here.”</td></tr><tr><td>7</td><td>“there are very good treasures here.”</td></tr><tr><td>8</td><td>“there are excellent treasures here.”</td></tr><tr><td>9</td><td>“there are superb treasures here.”</td></tr><tr><td>$</td><td>“you sense an item of wondrous power!”</td></tr></tbody></table></figure>\n\n\n\n<p class=\"wp-block-paragraph\">The last message indicates an artifact is present and is only possible if the option to lose artifacts is on (if that option is off, an artifact will guarantee a feeling of 5 or better).</p>\n\n\n\n<p class=\"wp-block-paragraph\">You may review your level feeling any time by using the ^f command. You may also consult it by checking the LF: indicator at the bottom left of the screen. The first number after it is the level feeling and the second one is the object feeling. The second one will be ? if you need to explore more before getting a feeling about the value of the treasures present in the dungeon.</p>\n"
+    },
+    {
+      "id": 525,
+      "status": "publish",
+      "date": "2023-05-23T03:02:46",
+      "modified": "2023-05-23T03:02:48",
+      "link": "https://angbandos.skarstech.com/wiki/staircases-secret-doors-passages-and-rooms/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Staircases, Secret Doors, Passages, and Rooms",
+      "content": "\n<p class=\"wp-block-paragraph\">Staircases are the manner in which you get deeper or climb out of the dungeon. The symbols for the up and down staircases are the same as the commands to use them. A&nbsp;<code>&lt;</code>&nbsp;represents an up staircase and a&nbsp;<code>&gt;</code>&nbsp;represents a down staircase. You must move your character over the staircase before you can use it.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Most levels have at least one up staircase and at least two down staircases. You may have trouble finding some well hidden secret doors, or you may have to dig through obstructions to get to them, but you can always find the stairs if you look hard enough. Stairs, like permanent rock, and shop entrances, cannot be destroyed by any means.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Many secret doors are used within the dungeon to confuse and demoralize adventurers foolish enough to enter, although all secret doors can be discovered by stepping adjacent to them. Secret doors will sometimes hide rooms or corridors, or even entire sections of that level of the dungeon. Sometimes they simply hide small empty closets or even dead ends. Secret doors always look like granite walls, just like traps always look like normal floors.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Creatures in the dungeon will generally know and use these secret doors, and can often be counted on to leave them open behind them when they pass through.</p>\n"
+    },
+    {
+      "id": 523,
+      "status": "publish",
+      "date": "2023-05-23T03:02:30",
+      "modified": "2023-05-23T03:02:32",
+      "link": "https://angbandos.skarstech.com/wiki/traps/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Traps",
+      "content": "\n<p class=\"wp-block-paragraph\">There are many traps located in the dungeon of varying danger. These traps are hidden from sight and are triggered only when your character walks over them. If you have found a trap you can attempt to&nbsp;<code>D</code>isarm it, but failure may mean activating it. Traps can be physical dangers such as pits, or magical runes or inscriptions which will cause an effect when triggered. Your character may be better at disarming one of these types of traps than the other.</p>\n\n\n\n<p class=\"wp-block-paragraph\">All characters have a chance to notice traps when they first come into view (dependent on searching skill). Some players will also get access to magical means of detecting all traps within a certain radius. If you cast one of these spells, there will be a ‘Dtrap’ green label on the bottom of the screen, below the dungeon map.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Some monsters have the ability to create new traps on the level that may be hidden, even if the player is in a detected zone. The detection only finds the traps that exist at the time of detection, it does not inform you of new ones that have since been created.</p>\n"
+    }
+  ]
+}
