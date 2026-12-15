@@ -15,7 +15,8 @@
     "implementation-verification-04.md",
     "implementation-verification-05.md",
     "implementation-verification-06.md",
-    "implementation-verification-07.md"
+    "implementation-verification-07.md",
+    "implementation-verification-08.md"
   ],
   "articles": [
     {
@@ -2320,10 +2321,48 @@
       "article_id": "cat/ability-scores",
       "section": "Angband Catalog",
       "title": "Ability Scores",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-090",
+          "claim": "Native stat roster.",
+          "result": "Native Angband defines Strength, Intelligence, Wisdom, Dexterity and Constitution. Race and class data use this five-stat structure. Do not include a sixth stat from a different game or borrow another stat scale.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/list-stats.h",
+              "lines": [
+                14,
+                18
+              ],
+              "symbol": "native stat enumeration"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/p_race.txt",
+              "lines": [
+                5,
+                22
+              ],
+              "symbol": "race attributes"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                11,
+                27
+              ],
+              "symbol": "class modifier directives"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify score growth, caps, sustains and relationships individually rather than importing tables."
       ]
     },
     {
@@ -2470,20 +2509,166 @@
       "article_id": "cat/armor",
       "section": "Angband Catalog",
       "title": "Armor",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-091",
+          "claim": "Native armor bases and body slots.",
+          "result": "The native object file has 58 active entries in boots, gloves, helms, crowns, shields, cloaks, soft armor, hard armor and dragon armor. The body data maps these across worn slots. Counts include artifact-only stand-ins; do not describe each as normally obtainable.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1412,
+                1484
+              ],
+              "symbol": "boots kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1831,
+                1887
+              ],
+              "symbol": "gloves kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1489,
+                1532
+              ],
+              "symbol": "helm kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1534,
+                5299
+              ],
+              "symbol": "crown kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1908,
+                1976
+              ],
+              "symbol": "shield kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1780,
+                1825
+              ],
+              "symbol": "cloak kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1575,
+                1629
+              ],
+              "symbol": "soft armor kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1631,
+                1776
+              ],
+              "symbol": "hard armor kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                4974,
+                5213
+              ],
+              "symbol": "dragon armor kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/body.txt",
+              "lines": [
+                11,
+                23
+              ],
+              "symbol": "wearable slots"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Complete per-kind availability and distinguish item armor properties from wearer effects."
       ]
     },
     {
       "article_id": "cat/books",
       "section": "Angband Catalog",
       "title": "Books",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-092",
+          "claim": "Books are registered from class data.",
+          "result": "The pinned class data contains 30 book directives across classes, including repeated books. The parser assigns magic realm, class placement and town/dungeon status and registers the corresponding kind, so counting only object.txt omits these books.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                90,
+                99
+              ],
+              "symbol": "book registration format"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                3682,
+                3721
+              ],
+              "symbol": "parse_class_book"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/realm.txt",
+              "lines": [
+                9,
+                32
+              ],
+              "symbol": "magic realms"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Deduplicate by native kind, preserve per-class availability and compare spell lists for shared books."
       ]
     },
     {
@@ -2538,10 +2723,38 @@
       "article_id": "cat/character-classes",
       "section": "Angband Catalog",
       "title": "Character Classes",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-093",
+          "claim": "Native class roster.",
+          "result": "Nine active class records: Warrior, Mage, Druid, Priest, Necromancer, Paladin, Rogue, Ranger and Blackguard. Data registers skills and equipment directives by class rather than providing a single starting kit.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                136,
+                1738
+              ],
+              "symbol": "class records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-birth.c",
+              "lines": [
+                605,
+                636
+              ],
+              "symbol": "class-specific starting gear"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify class features, spellbook access and any configured option dependencies per class."
       ]
     },
     {
@@ -2606,30 +2819,124 @@
       "article_id": "cat/digging-tools",
       "section": "Angband Catalog",
       "title": "Digging Tools",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-094",
+          "claim": "Native digging-tool records.",
+          "result": "Three base diggers: shovel, pick and mattock. Do not infer their digging ability from item name or base combat damage alone; modifiers and compatible overlays are separate.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                1369,
+                1404
+              ],
+              "symbol": "digger kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object_base.txt",
+              "lines": [
+                50,
+                53
+              ],
+              "symbol": "digger base flags"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace tunneling and tool selection, plus per-tool and ego effects."
       ]
     },
     {
       "article_id": "cat/fixed-artifacts",
       "section": "Angband Catalog",
       "title": "Fixed Artifacts",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-095",
+          "claim": "Active fixed definitions are not drop guarantees.",
+          "result": "The native artifact file contains 138 active named definitions with a base-object directive. Comments do not count. Generation separately checks the no-artifacts option, among other restrictions. Keep fixed definitions distinct from randomized variants and special-only entries.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                108,
+                2439
+              ],
+              "symbol": "active artifact definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                573,
+                600
+              ],
+              "symbol": "special artifact generation"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                651,
+                671
+              ],
+              "symbol": "artifact generation gate"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify base resolution, special allocation, activation and availability for each named artifact before publication."
       ]
     },
     {
       "article_id": "cat/flasks-and-fuel",
       "section": "Angband Catalog",
       "title": "Flasks and Fuel",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-096",
+          "claim": "Native oil flask and refueling restrictions.",
+          "result": "The flask base type has one active kind, the flask of oil. Refill checks an equipped light and its fuel flags, then filters usable fuel; do not assume any light can be refilled.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                218,
+                232
+              ],
+              "symbol": "oil flask data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1071,
+                1100
+              ],
+              "symbol": "do_cmd_refill"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace other valid fuel sources and use limits; check thrown oil separately from lamp fuel."
       ]
     },
     {
@@ -2742,30 +3049,134 @@
       "article_id": "cat/gold-and-treasure",
       "section": "Angband Catalog",
       "title": "Gold and Treasure",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-097",
+          "claim": "Native treasure kinds and generated value.",
+          "result": "Eleven active gold-type base records. Actual value is assigned at generation; it varies with depth and receives a separate no-selling adjustment in the dungeon. A type’s internal name does not establish exact display wording or typical payout.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                5229,
+                5279
+              ],
+              "symbol": "gold kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                1294,
+                1321
+              ],
+              "symbol": "make_gold"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify naming, pickup and variety selection; review the value formula individually if needed."
       ]
     },
     {
       "article_id": "cat/items",
       "section": "Angband Catalog",
       "title": "Items",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-098",
+          "claim": "Native item registry combines multiple data sources.",
+          "result": "object.txt contains 375 active typed records across 31 types, including four internal placeholders and special bases. This is not the total list of player-available items because books are loaded from class data and artifacts and ego templates are separate.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                171,
+                5301
+              ],
+              "symbol": "base records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-init.c",
+              "lines": [
+                3083,
+                3093
+              ],
+              "symbol": "internal kinds"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                3682,
+                3719
+              ],
+              "symbol": "class book registry"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Build a deduplicated typed listing and distinguish internal, fixed-only, conditional, and player-available entries."
       ]
     },
     {
       "article_id": "cat/light-sources",
       "section": "Angband Catalog",
       "title": "Light Sources",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-099",
+          "claim": "Native regular and special lights.",
+          "result": "Wooden torch and lantern are the two ordinary light kind records; one burns out and the other accepts fuel. Three fixed light artifacts use different bases. Effects and generation rules of artifacts and ego lights are separate from standard torch/lantern behavior.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                196,
+                217
+              ],
+              "symbol": "light kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/artifact.txt",
+              "lines": [
+                108,
+                157
+              ],
+              "symbol": "fixed light definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1080,
+                1097
+              ],
+              "symbol": "refill eligibility"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify illumination, fuel behavior, ego modification and special activations per entry."
       ]
     },
     {
@@ -2820,10 +3231,48 @@
       "article_id": "cat/monster-lore",
       "section": "Angband Catalog",
       "title": "Monster Lore",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-100",
+          "claim": "Separate native monster bases from race entries.",
+          "result": "The pinned monster file has 624 named records including an internal player record. The monster-base file has 56 base records including the internal player base. Counts are source inventories, not assertions that every record can generate or belongs in the player-facing lore list.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/monster.txt",
+              "lines": [
+                233,
+                14798
+              ],
+              "symbol": "monster records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/monster_base.txt",
+              "lines": [
+                32,
+                522
+              ],
+              "symbol": "monster bases"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/mon-init.c",
+              "lines": [
+                1255,
+                1266
+              ],
+              "symbol": "rarity parser"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check generation flags, alternate forms, summon-only status, uniqueness and observed lore before deciding display coverage."
       ]
     },
     {
@@ -2868,30 +3317,114 @@
       "article_id": "cat/quests",
       "section": "Angband Catalog",
       "title": "Quests",
-      "status": "pending",
-      "checks": [],
+      "status": "verified-core-claim",
+      "checks": [
+        {
+          "check_id": "I-101",
+          "claim": "Native configured fixed quest roster.",
+          "result": "Only Sauron on level 99 and Morgoth on level 100 are declared as fixed quests at this pin. Core completion checks matching depth and monster race and sets the winner flag when all fixed quests have been cleared. No distributed quest roster was imported.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/quest.txt",
+              "lines": [
+                1,
+                19
+              ],
+              "symbol": "fixed quest data"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-quest.c",
+              "lines": [
+                219,
+                257
+              ],
+              "symbol": "completion logic"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Retain native-only scope; any expanded claims about alternate game modes or reward consequences require separate evidence."
       ]
     },
     {
       "article_id": "cat/races",
       "section": "Angband Catalog",
       "title": "Races",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-102",
+          "claim": "Native playable race data.",
+          "result": "Eleven records: Human, Half-Elf, Elf, Hobbit, Gnome, Dwarf, Half-Orc, Half-Troll, Dunadan, High-Elf and Kobold. These are playable race definitions, not monster races.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/p_race.txt",
+              "lines": [
+                67,
+                301
+              ],
+              "symbol": "playable race definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                2847,
+                2854
+              ],
+              "symbol": "playable race parser"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify each race’s modifiers, traits and effects rather than merging legacy rosters."
       ]
     },
     {
       "article_id": "cat/rare-enhancements",
       "section": "Angband Catalog",
       "title": "Rare Enhancements",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-103",
+          "claim": "Native ego templates and legal applicability.",
+          "result": "107 active named ego templates are declared with allocation records. Native generation selects a legal template and applies it to an eligible base; already-artifact or already-ego items are excluded by the normal ego selection path. The count is not a general rarity ranking.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/ego_item.txt",
+              "lines": [
+                126,
+                1168
+              ],
+              "symbol": "ego templates"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                490,
+                509
+              ],
+              "symbol": "make_ego_item"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Confirm editorial mapping between Rare Enhancements and native ego entries, per-kind compatibility and meaningful rarity."
       ]
     },
     {
@@ -3042,10 +3575,38 @@
       "article_id": "cat/spells",
       "section": "Angband Catalog",
       "title": "Spells",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-104",
+          "claim": "Native spells are ordered within class books.",
+          "result": "The class file contains 163 spell directives. The parser binds each to the current class book and realm and indexes it for that class. It is a directive count, not a unique-spell count or a combined cross-class balance table.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/class.txt",
+              "lines": [
+                206,
+                1737
+              ],
+              "symbol": "book and spell directives"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/init.c",
+              "lines": [
+                3790,
+                3819
+              ],
+              "symbol": "parse_class_spell"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Deduplicate by semantics after checking shared names, class-specific costs, effects and realm."
       ]
     },
     {
@@ -3090,10 +3651,48 @@
       "article_id": "cat/stores",
       "section": "Angband Catalog",
       "title": "Stores",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-105",
+          "claim": "Native shops and home are separate.",
+          "result": "Store data has eight records: seven store types and a Home. Native sale handling distinguishes paid sales from no-selling mode. Home has its own storage path. This is not the AngbandOS-specific store roster.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/store.txt",
+              "lines": [
+                21,
+                228
+              ],
+              "symbol": "store and home definitions"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                1951,
+                1969
+              ],
+              "symbol": "selling option"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/store.c",
+              "lines": [
+                870,
+                900
+              ],
+              "symbol": "home storage"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify stock, trading and operating rules individually; do not carry over legacy prices."
       ]
     },
     {
@@ -3148,10 +3747,68 @@
       "article_id": "cat/weapons",
       "section": "Angband Catalog",
       "title": "Weapons",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-106",
+          "claim": "Native melee weapon bases and their families.",
+          "result": "There are 44 active sword, hafted and polearm records, including special bases that do not necessarily appear as normal drops. Launchers, ammo and digging tools have separate destinations.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                665,
+                823
+              ],
+              "symbol": "sword kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                830,
+                5289
+              ],
+              "symbol": "hafted kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                989,
+                1183
+              ],
+              "symbol": "polearm kind records"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object_base.txt",
+              "lines": [
+                55,
+                71
+              ],
+              "symbol": "melee type defaults"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/obj-make.c",
+              "lines": [
+                753,
+                802
+              ],
+              "symbol": "weapon magic application"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check availability, damage dice and special attributes per kind, keeping artifact and ego overlays distinct."
       ]
     }
   ],
