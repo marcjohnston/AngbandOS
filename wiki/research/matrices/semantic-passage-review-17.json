@@ -1,0 +1,2508 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 8,
+    "batch_passages": 138,
+    "cumulative_documents": 131,
+    "cumulative_passages": 1120
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0359",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 359
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0359:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 407
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Original six-class headings appear over two columns of tables; preserve position of the race column."
+        },
+        {
+          "passage_id": "AOS-0359:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 412,
+            "length_utf16": 155
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Human: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 572,
+            "length_utf16": 158
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Elf: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 735,
+            "length_utf16": 154
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Elf: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 894,
+            "length_utf16": 157
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Hobbit: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1056,
+            "length_utf16": 155
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Gnome: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1216,
+            "length_utf16": 156
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dwarf: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1377,
+            "length_utf16": 159
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Orc: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1541,
+            "length_utf16": 164
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Troll: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1710,
+            "length_utf16": 156
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kobold: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1871,
+            "length_utf16": 159
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dunadan: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0359:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2035,
+            "length_utf16": 160
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "High-Elf: historical starting blow counts by class and difference markers. Do not equate this source with maximum attacks or current attack rates.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0357",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 357
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0357:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 344
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "First race table header: ability modifiers, hit dice, experience and intrinsics. Archived article title says Classes but the rows index races."
+        },
+        {
+          "passage_id": "AOS-0357:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 349,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Human: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 465,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Elf: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 602,
+            "length_utf16": 142
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Elf: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 749,
+            "length_utf16": 144
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Hobbit: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 898,
+            "length_utf16": 144
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Gnome: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1047,
+            "length_utf16": 150
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dwarf: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1202,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Orc: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1339,
+            "length_utf16": 166
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Troll: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1510,
+            "length_utf16": 147
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kobold: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1662,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dunadan: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1798,
+            "length_utf16": 175
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "High-Elf: this edition's stat, hit-die, experience and trait row. Compare with AOS-0461 before accepting any stat roster, computation baseline or values.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1978,
+            "length_utf16": 390
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Second race table header: skill modifiers and infravision."
+        },
+        {
+          "passage_id": "AOS-0357:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2373,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Human: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2486,
+            "length_utf16": 127
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Elf: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2618,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Elf: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2746,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Hobbit: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2882,
+            "length_utf16": 128
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Gnome: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 3015,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dwarf: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 3143,
+            "length_utf16": 128
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Orc: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 3276,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Troll: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 3412,
+            "length_utf16": 128
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kobold: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 3545,
+            "length_utf16": 120
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dunadan: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0357:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 3670,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "High-Elf: this edition's skill/infravision row; compare with AOS-0463 without conflating aiming and shooting or separate disarm models.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0355",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 355
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Compared all 24 extracted rows against AOS-0357; archived HTML is identical. Retain source and passage audits, not independent mappings.",
+      "passages": [
+        {
+          "passage_id": "AOS-0355:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 344
+          },
+          "targets": [],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:1; archived HTML matches exactly. Keep attribution but count only one evidence lineage."
+        },
+        {
+          "passage_id": "AOS-0355:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 349,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:2; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 465,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:3; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 602,
+            "length_utf16": 142
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:4; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 749,
+            "length_utf16": 144
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:5; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 898,
+            "length_utf16": 144
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:6; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1047,
+            "length_utf16": 150
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:7; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1202,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:8; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1339,
+            "length_utf16": 166
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:9; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1510,
+            "length_utf16": 147
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:10; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1662,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:11; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1798,
+            "length_utf16": 175
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:12; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1978,
+            "length_utf16": 390
+          },
+          "targets": [],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:13; archived HTML matches exactly. Keep attribution but count only one evidence lineage."
+        },
+        {
+          "passage_id": "AOS-0355:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2373,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:14; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2486,
+            "length_utf16": 127
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:15; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2618,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:16; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2746,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:17; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2882,
+            "length_utf16": 128
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:18; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 3015,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:19; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 3143,
+            "length_utf16": 128
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:20; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 3276,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:21; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 3412,
+            "length_utf16": 128
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:22; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 3545,
+            "length_utf16": 120
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:23; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        },
+        {
+          "passage_id": "AOS-0355:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 3670,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "duplicate-source-passage",
+          "notes": "Duplicate of AOS-0357:24; archived HTML matches exactly. Keep attribution but count only one evidence lineage.",
+          "verification_issue_key": "RACE-TABLE-EDITION"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0353",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 353
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0353:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 131
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Item Creation group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 136,
+            "length_utf16": 70
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Create object group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 210,
+            "length_utf16": 144
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Object creation menus and floor placement. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 358,
+            "length_utf16": 148
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Artifact creation menus and placement. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 510,
+            "length_utf16": 170
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Batch generation of good objects. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 684,
+            "length_utf16": 183
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Batch generation of excellent objects. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 871,
+            "length_utf16": 404
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Object reroll/edit and test statistics. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1279,
+            "length_utf16": 309
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Generation by tester item category and variation. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1592,
+            "length_utf16": 152
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Detection/Information group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1749,
+            "length_utf16": 64
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Detect all group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1817,
+            "length_utf16": 131
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Broad debug detection. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1952,
+            "length_utf16": 97
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Local map reveal. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2053,
+            "length_utf16": 136
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Forced item knowledge. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2193,
+            "length_utf16": 134
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Forced monster recall. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2331,
+            "length_utf16": 130
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Resetting monster recall. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2465,
+            "length_utf16": 97
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Revealing hidden monsters. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2566,
+            "length_utf16": 125
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Full-level debug lighting. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2695,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Spoiler file generation. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 2788,
+            "length_utf16": 134
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Teleportation group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2927,
+            "length_utf16": 68
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Teleport level group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2999,
+            "length_utf16": 118
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Debug level transition. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 3121,
+            "length_utf16": 97
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Short distance debug teleport. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 3222,
+            "length_utf16": 108
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Long distance debug teleport. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 3334,
+            "length_utf16": 105
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Teleport to selected location. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 3443,
+            "length_utf16": 150
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Character Improvement group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 3598,
+            "length_utf16": 71
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Cure all maladies group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 3673,
+            "length_utf16": 180
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Restore test character status. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 3857,
+            "length_utf16": 151
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Advance character and set resources. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 4012,
+            "length_utf16": 120
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Editing character stats and resources. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 4136,
+            "length_utf16": 139
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Adding test experience. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 4279,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Rerating test hit points. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 4340,
+            "length_utf16": 124
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Monsters group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 4469,
+            "length_utf16": 68
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Summon monster group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 4541,
+            "length_utf16": 164
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Summoning named monsters. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 4709,
+            "length_utf16": 139
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Summoning groups of random monsters. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 4852,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Removing monsters by distance. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 5035,
+            "length_utf16": 109
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Test damage in line of sight. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 5148,
+            "length_utf16": 122
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Dungeon group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 5275,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Create a trap group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 5346,
+            "length_utf16": 139
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Trap test placement. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 5489,
+            "length_utf16": 146
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Invoking configured effects with parameters. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 5639,
+            "length_utf16": 117
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Quit without saving. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 5760,
+            "length_utf16": 145
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Grid flag test visualization. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 5909,
+            "length_utf16": 175
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Terrain type test visualization. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 6088,
+            "length_utf16": 461
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Object and monster generation statistics. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 6553,
+            "length_utf16": 823
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Dungeon connectivity and invalid-start diagnostic. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 7380,
+            "length_utf16": 243
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Room or pit population histograms. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 7627,
+            "length_utf16": 178
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Sound and scent reach diagnostics. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 7809,
+            "length_utf16": 160
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Object pushing diagnostic. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 7973,
+            "length_utf16": 88
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Exporting test maps. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 8065,
+            "length_utf16": 134
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Miscellaneous group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 8204,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Developer-only Animations demo group or command label; following passage has the description."
+        },
+        {
+          "passage_id": "AOS-0353:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 8277,
+            "length_utf16": 135
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Animation visualization. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        },
+        {
+          "passage_id": "AOS-0353:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 8416,
+            "length_utf16": 73
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Inspecting recent test input. This is upstream privileged debugging, not a normal gameplay command; verify current developer tooling separately."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0350",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 350
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0350:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 67
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "FAQ entry point with no independent answer. Audit as navigation, not orphan gameplay prose."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0347",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 347
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0347:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 395
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Useful distinction between introductory advice and an intermediate guide; no transfer of upstream game promises."
+        },
+        {
+          "passage_id": "AOS-0347:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 399,
+            "length_utf16": 256
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "The guide explicitly marks its historical version and age. Use as provenance for related strategy sources, not gameplay authority."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0339",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 339
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0339:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 408
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical explanation of parallel keysets; document actual client differences, not assumed aliases.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0339:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 412,
+            "length_utf16": 253
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish repeat count, stack quantity and command-specific argument.",
+          "verification_issue_key": "CLIENT-COMMAND-COUNTS"
+        },
+        {
+          "passage_id": "AOS-0339:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 669,
+            "length_utf16": 241
+          },
+          "targets": [
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate display-only actions, failed actions and successful state-changing actions; verify blind-scroll example.",
+          "verification_issue_key": "SCROLL-CANCEL-AND-CONSUMPTION"
+        },
+        {
+          "passage_id": "AOS-0339:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 914,
+            "length_utf16": 108
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Command picker lead-in and the starting label; the next passage has functional details."
+        },
+        {
+          "passage_id": "AOS-0339:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1026,
+            "length_utf16": 332
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "A browsable command picker is useful for onboarding if the applicable client provides it. Verify access and which commands are listed."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0337",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 337
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0337:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 616
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate actions from encoded arguments and physical input. Check whether either historical keyset is exposed.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0337:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 620,
+            "length_utf16": 762
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare original keypad input and roguelike modifiers without assuming bindings.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0337:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 1386,
+            "length_utf16": 453
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate map extensions, bypass and caret input; shares AOS-0647/0600 research lineage.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        },
+        {
+          "passage_id": "AOS-0337:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1843,
+            "length_utf16": 539
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "partial-duplicate-requires-verification",
+          "notes": "Repeat behavior and default count claim overlap AOS-0602:2. Verify the five-command default and actual parser.",
+          "verification_issue_key": "CLIENT-COMMAND-COUNTS"
+        },
+        {
+          "passage_id": "AOS-0337:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 2386,
+            "length_utf16": 401
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check prompts by argument type and default and cancellation semantics."
+        },
+        {
+          "passage_id": "AOS-0337:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 2791,
+            "length_utf16": 737
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify menus, floor selection, unconfirmed versus confirmed selection, and shortcut or warning inscription syntax.",
+          "verification_issue_key": "ITEM-SELECTION"
+        },
+        {
+          "passage_id": "AOS-0337:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 3532,
+            "length_utf16": 390
+          },
+          "targets": [
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Direction vs target command and pre-existing target use; confirm current controls."
+        },
+        {
+          "passage_id": "AOS-0337:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 3926,
+            "length_utf16": 141
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Original directional layout header."
+        },
+        {
+          "passage_id": "AOS-0337:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 4071,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical numeric-keypad northwest/north/northeast mapping.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0337:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 4159,
+            "length_utf16": 33
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical numeric-keypad west/east mapping.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0337:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 4197,
+            "length_utf16": 34
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical numeric-keypad southwest/south/southeast mapping.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0337:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 4236,
+            "length_utf16": 86
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Roguelike directional layout header."
+        },
+        {
+          "passage_id": "AOS-0337:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 4326,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical roguelike northwest/north/northeast mapping.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0337:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 4414,
+            "length_utf16": 33
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical roguelike west/east mapping.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0337:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 4452,
+            "length_utf16": 34
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical roguelike southwest/south/southeast mapping.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        },
+        {
+          "passage_id": "AOS-0337:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 4530,
+            "length_utf16": 693
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check modifier shortcuts, plain walk and wait separately; do not treat upstream keyset choices as available.",
+          "verification_issue_key": "LEGACY-KEYSET-BINDINGS"
+        }
+      ]
+    }
+  ]
+}
