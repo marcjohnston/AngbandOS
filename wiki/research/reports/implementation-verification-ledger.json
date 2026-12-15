@@ -32,7 +32,8 @@
     "implementation-verification-21.md",
     "implementation-verification-22.md",
     "implementation-verification-23.md",
-    "implementation-verification-24.md"
+    "implementation-verification-24.md",
+    "implementation-verification-25.md"
   ],
   "articles": [
     {
@@ -716,10 +717,59 @@
           ],
           "per_entry_report": "native-beginner-terminal-verification.json",
           "verification_method": "native-interactive-terminal-events-with-source"
+        },
+        {
+          "check_id": "I-300",
+          "claim": "Follow-up behavior and verification boundary.",
+          "result": "Actual native Recall scroll use returned all three fresh characters to town after a delay, not instantly. Waiting input counts were 17, 19 and 26 for these trials; do not promise those counts. Three fresh characters with an equipped Wooden Torch were refused by the refuel command; a torch is not replenished like a lantern.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/effect-handler-general.c",
+              "lines": [
+                1092,
+                1154
+              ],
+              "symbol": "recall setup and special modes"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/game-world.c",
+              "lines": [
+                784,
+                808
+              ],
+              "symbol": "recall countdown and return"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1071,
+                1096
+              ],
+              "symbol": "refill eligibility"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                196,
+                231
+              ],
+              "symbol": "torch and lantern differences"
+            }
+          ],
+          "verification_method": "native-terminal-play",
+          "per_entry_report": "native-recall-and-web-input-verification.json"
         }
       ],
       "remaining": [
-        "Verify injured recovery, refueling, and an actual escape/recall path in gameplay before describing a complete observed strategy."
+        "Native recall and torch refusal are observed. Test successful oil/lantern refueling and recovery from lost HP for a complete observed strategy; do not infer a reliable panic escape from quiet-stair trials."
       ],
       "status": "partial"
     },
@@ -899,10 +949,29 @@
               "symbol": "built-in command list"
             }
           ]
+        },
+        {
+          "check_id": "I-302",
+          "claim": "Follow-up behavior and verification boundary.",
+          "result": "Isolated examples: ArrowLeft sends 4, Shift+PageDown sends .3, Escape sends an escape character and consumes default handling; a plain single letter goes through, Shift alone does not.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "0bd30aad7568be02a47090e2c609da45aeb16ec7",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                79,
+                161
+              ],
+              "symbol": "onKeyDown"
+            }
+          ],
+          "verification_method": "isolated-current-typescript-method-test",
+          "per_entry_report": "native-recall-and-web-input-verification.json"
         }
       ],
       "remaining": [
-        "Reconcile hard-coded command-list text with current enabled bindings and reproduce Web key handling."
+        "Still reconcile the displayed help list against current enabled server commands and test actual DOM dispatch and game interpretation."
       ]
     },
     {
@@ -1025,10 +1094,29 @@
               "symbol": "keymap restore"
             }
           ]
+        },
+        {
+          "check_id": "I-301",
+          "claim": "Follow-up behavior and verification boundary.",
+          "result": "Isolated exact handler sends keypad-direction strings including Shift plus direction where configured. It refuses input when an input control is focused or no live hub reference exists. This is browser-handler behavior under mocks, not runtime exposure of an editable general keymap.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "0bd30aad7568be02a47090e2c609da45aeb16ec7",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                75,
+                161
+              ],
+              "symbol": "onKeyDown and sendKeypressedMessage"
+            }
+          ],
+          "verification_method": "isolated-current-typescript-method-test",
+          "per_entry_report": "native-recall-and-web-input-verification.json"
         }
       ],
       "remaining": [
-        "Check Web-visible controls and settings for general editing or alternate keysets, then reproduce browser key handling."
+        "Browser event delivery, default command interception and any configured alternate gameplay bindings still require a real session."
       ]
     },
     {
@@ -1093,10 +1181,29 @@
               "symbol": "WPF keyboard translation"
             }
           ]
+        },
+        {
+          "check_id": "I-303",
+          "claim": "Follow-up behavior and verification boundary.",
+          "result": "Direct button handler and Alt+F1 handler sent exactly one mocked hub payload for a stored sequence including decoded escape. Fn alone sent nothing. Unset Alt+F2 reached the mocked hub with null; this is not proof of what the server does. Alt+Fn branch did not call preventDefault.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "0bd30aad7568be02a47090e2c609da45aeb16ec7",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                136,
+                224
+              ],
+              "symbol": "Alt function keys, macro decoding and hub send"
+            }
+          ],
+          "verification_method": "isolated-current-typescript-method-test",
+          "per_entry_report": "native-recall-and-web-input-verification.json"
         }
       ],
       "remaining": [
-        "Check browser/OS shortcut conflicts, buttons, persistence, and sequence behavior in a live Web session."
+        "Browser/system interception, server handling of unset macros, and authenticated save/reload remain unobserved."
       ]
     },
     {
@@ -1141,10 +1248,29 @@
               "symbol": "messages window component"
             }
           ]
+        },
+        {
+          "check_id": "I-304",
+          "claim": "Follow-up behavior and verification boundary.",
+          "result": "Messages handler requests its watch-route URL, named window and dimensions; it was asserted against a mocked window object, not an actual popup.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "0bd30aad7568be02a47090e2c609da45aeb16ec7",
+              "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+              "lines": [
+                460,
+                462
+              ],
+              "symbol": "openMessagesWindow"
+            }
+          ],
+          "verification_method": "isolated-current-typescript-method-test",
+          "per_entry_report": "native-recall-and-web-input-verification.json"
         }
       ],
       "remaining": [
-        "Open Messages in a live Web session; check popup blocking and message pagination. Do not list unbound buttons as working features."
+        "Open a real authenticated session and check actual popup handling, link activation (other buttons not proven), and message pagination."
       ]
     },
     {

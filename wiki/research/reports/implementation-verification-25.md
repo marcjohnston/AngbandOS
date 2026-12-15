@@ -1,0 +1,9 @@
+# AngbandOS Wiki Phase 1I: Native recall and isolated Web input checks
+
+[Verification data](native-recall-and-web-input-verification.json). These checks use separate native Angband and AngbandOS revisions.
+
+- **Vanilla survival, actual play:** Three newly created Human Warriors read a Scroll of Word of Recall on level 1, stayed on that level after reading, then reached town after waiting. The source has exceptions and a timed countdown; this is not an instant panic escape. In three further trials, the native equipment screen showed a Wooden Torch and the refill action rejected it. A lantern is a different item. Successful lantern refueling and injured recovery were not observed.
+- **AngbandOS Web input, isolated execution:** Twelve assertions ran against extracted, unchanged TypeScript handler bodies with mocked browser and SignalR objects, pinned to `0bd30aad7568be02a47090e2c609da45aeb16ec7`. Tested examples include Arrow Left, Shift + Page Down, Escape, input focus, and no connection. Stored macro sequences are decoded before sending; an unset Alt + F2 sent null to the mock, and the Alt function-key branch did not suppress defaults. This does not establish server behavior or say every browser receives that shortcut.
+- **AngbandOS Messages, isolated execution:** The handler requests a named window for the current connection's messages route. A fake window confirmed the request, not real popup policy or loaded content. The cloud shell used here has Node, but no .NET or Docker on PATH and its local Chromium launcher has no browser executable. The pinned Web project uses .NET 6 and SQL-backed Identity. No authenticated deployment or backend was tested; continue with isolated and source checks where the app cannot be run.
+
+These narrow findings add evidence without promoting source-only or mock-only claims to real browser results. No wiki articles or application code were changed.

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "native_commit": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "angbandos_commit": "0bd30aad7568be02a47090e2c609da45aeb16ec7",
+  "native": {
+    "method": "Actual keyboard input to pinned native game through USE_TEST terminal draw instrumentation using disposable directories",
+    "recall": {
+      "valid_runs": 3,
+      "initial_depth": 1,
+      "outcome": "All returned to town after a delay",
+      "wait_inputs_observed": [
+        17,
+        19,
+        26
+      ],
+      "conditions": "Default Human Warrior, ordinary first dungeon level, no active combat when reading"
+    },
+    "wooden_torch": {
+      "confirmed_runs": 3,
+      "outcome": "Equipped Wooden Torch rejected by refuel command",
+      "positive_lantern_not_tested": true
+    }
+  },
+  "web": {
+    "method": "Node v24 TypeScript strip on exact method bodies with mocked document, window and hub",
+    "assertion_count": 12,
+    "covered": [
+      "direction mapping",
+      "shifted direction prefix",
+      "Escape",
+      "ordinary letter",
+      "modifier-only key",
+      "F1 without Alt",
+      "Alt+F1 with decoded Escape",
+      "unset Alt+F2 null payload",
+      "input focus guard",
+      "direct macro button method",
+      "Messages window request",
+      "missing hub guard"
+    ],
+    "missing": [
+      "actual Angular DOM route",
+      "authenticated app persistence",
+      "SignalR/server behavior",
+      "real popup handling"
+    ],
+    "observed_local_dependencies": {
+      "node": "24.24.0",
+      "dotnet": "not on PATH",
+      "docker": "not on PATH",
+      "chromium": "launcher present; browser binary missing in that local shell environment"
+    },
+    "source_requirements": {
+      "framework": "net6.0",
+      "identity": "ASP.NET Core Identity with SQL Server",
+      "configuration": "connection string is supplied outside project source"
+    }
+  }
+}
