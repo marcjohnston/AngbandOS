@@ -1,0 +1,1873 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 5,
+    "batch_passages": 78,
+    "cumulative_documents": 120,
+    "cumulative_passages": 812
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0463",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 463
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0463:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 181
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Racial skill table header: physical and magical disarm, devices, saves, stealth, search, fighting and bows."
+        },
+        {
+          "passage_id": "AOS-0463:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 186,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Human: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 304,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Elf: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 411,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Elf: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 514,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Hobbit: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 625,
+            "length_utf16": 104
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Gnome: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 734,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dwarf: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 839,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Orc: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 953,
+            "length_utf16": 112
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Troll: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1070,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dunadan: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1177,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "High-Elf: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1288,
+            "length_utf16": 104
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kobold: historical additive racial skill vector, including separate physical/magical disarm columns. Check whether the race and current skill definitions exist; do not copy numeric values.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1397,
+            "length_utf16": 210
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class skill header with base and periodic gain pairs."
+        },
+        {
+          "passage_id": "AOS-0463:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1612,
+            "length_utf16": 160
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Warrior: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1777,
+            "length_utf16": 142
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Mage: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1924,
+            "length_utf16": 144
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Druid: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2073,
+            "length_utf16": 145
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Priest: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2223,
+            "length_utf16": 149
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Necromancer: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 2377,
+            "length_utf16": 146
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Paladin: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2528,
+            "length_utf16": 144
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Rogue: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2677,
+            "length_utf16": 145
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ranger: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2827,
+            "length_utf16": 149
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Blackguard: historical class base and progression vector; verify registered class, configured skills and progression rather than use upstream figures.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2981,
+            "length_utf16": 437
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Additive race/class skill model with a ten-level gain interval is upstream arithmetic. Verify actual attribute merge and scaling; keep verified numbers in catalog.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0463:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 3422,
+            "length_utf16": 323
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate birth/class baseline from equipment and score modifiers; verify which stats apply to each skill."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0461",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 461
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0461:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 343
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical example adds racial and class hit dice and then constitution. Check dice, growth, starting HP and bonus calculation; retain no imported coefficients.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 347,
+            "length_utf16": 175
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Race modifier table header: five stats, base hit die, experience and infravision."
+        },
+        {
+          "passage_id": "AOS-0461:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 527,
+            "length_utf16": 120
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Human: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 652,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Elf: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 768,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Elf: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 879,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Hobbit: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 993,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Gnome: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1105,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dwarf: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1219,
+            "length_utf16": 110
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Orc: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1334,
+            "length_utf16": 114
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Half-Troll: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1453,
+            "length_utf16": 112
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Dunadan: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1570,
+            "length_utf16": 112
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "High-Elf: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1687,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kobold: archived race modifiers, base HP die, experience rate and infravision. Verify this race and its own values independently.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0461:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1800,
+            "length_utf16": 171
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class modifier table header: five stats and hit-die bonus."
+        },
+        {
+          "passage_id": "AOS-0461:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1976,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Warrior: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2081,
+            "length_utf16": 82
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Mage: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2168,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Druid: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2256,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Priest: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 2345,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Necromancer: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2439,
+            "length_utf16": 85
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Paladin: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2529,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Rogue: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2617,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ranger: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0461:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2706,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Blackguard: historical ability-score modifiers and HP-die addition. Check current class configuration; don't adopt these values.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0455",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 455
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0455:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 230
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Explain why class choice changes play and compare actual traits rather than assume the upstream stat/casting model."
+        },
+        {
+          "passage_id": "AOS-0455:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 234,
+            "length_utf16": 58
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Warrior category heading."
+        },
+        {
+          "passage_id": "AOS-0455:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 296,
+            "length_utf16": 474
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify melee, ranged, devices, stealth and casting as distinct elements of Warrior configuration."
+        },
+        {
+          "passage_id": "AOS-0455:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 774,
+            "length_utf16": 55
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Mage category heading."
+        },
+        {
+          "passage_id": "AOS-0455:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 833,
+            "length_utf16": 856
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify casting affinities, device skill, durability, saving throws and failure floor instead of repeating superlative claims."
+        },
+        {
+          "passage_id": "AOS-0455:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1693,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Druid category heading."
+        },
+        {
+          "passage_id": "AOS-0455:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1753,
+            "length_utf16": 551
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify class availability, any nature magic, transformation and class skill emphasis.",
+          "verification_issue_key": "SHAPECHANGE-SUPPORT"
+        },
+        {
+          "passage_id": "AOS-0455:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 2308,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Priest category heading."
+        },
+        {
+          "passage_id": "AOS-0455:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 2369,
+            "length_utf16": 728
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/gods",
+              "section": "Game Reference",
+              "article": "Gods"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check learning control, deity interaction, blessed gear requirements, Wisdom and saving throws; don't assume zero failure."
+        },
+        {
+          "passage_id": "AOS-0455:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 3101,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Necromancer category heading."
+        },
+        {
+          "passage_id": "AOS-0455:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 3167,
+            "length_utf16": 577
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify class availability, darkness, spell requirements and backlash. Narrative tyranny is not an actual winning objective."
+        },
+        {
+          "passage_id": "AOS-0455:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 3748,
+            "length_utf16": 58
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Paladin category heading."
+        },
+        {
+          "passage_id": "AOS-0455:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 3810,
+            "length_utf16": 499
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify hybrid casting access, prayer progression and skills; avoid upstream rankings."
+        },
+        {
+          "passage_id": "AOS-0455:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 4313,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Rogue category heading."
+        },
+        {
+          "passage_id": "AOS-0455:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 4373,
+            "length_utf16": 936
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check actual rogue skills, first-blow behavior, spell reliability and player theft separately.",
+          "verification_issue_key": "PLAYER-THEFT-SUPPORT"
+        },
+        {
+          "passage_id": "AOS-0455:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 5313,
+            "length_utf16": 57
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ranger category heading."
+        },
+        {
+          "passage_id": "AOS-0455:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 5374,
+            "length_utf16": 445
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify launcher skills versus general combat and actual spell repertoire."
+        },
+        {
+          "passage_id": "AOS-0455:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 5823,
+            "length_utf16": 61
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Blackguard category heading."
+        },
+        {
+          "passage_id": "AOS-0455:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 5888,
+            "length_utf16": 458
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check class registration, weapon/armor constraints, spells and claimed survivability; separate flavor text from game rules."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0451",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 451
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0451:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 262
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish class/race choices from core ability scores and system attributes; verify whether changing either is possible."
+        },
+        {
+          "passage_id": "AOS-0451:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 266,
+            "length_utf16": 346
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether biography and body parameters are flavor-only, how they're generated, and whether editable."
+        },
+        {
+          "passage_id": "AOS-0451:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 616,
+            "length_utf16": 563
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify stat roster, intrinsic and modified caps, and percentile presentation; do not lift five-stat/18/220 model.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0451:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1183,
+            "length_utf16": 379
+          },
+          "targets": [
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/saving-throws",
+              "section": "Game Reference",
+              "article": "Saving Throws"
+            },
+            {
+              "article_id": "gr/stealth",
+              "section": "Game Reference",
+              "article": "Stealth"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate sources of skills: identity, level, scores and equipment. Distinguish trained ability taxonomy from core attributes.",
+          "verification_issue_key": "RACE-CLASS-SKILL-MODEL"
+        },
+        {
+          "passage_id": "AOS-0451:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1566,
+            "length_utf16": 207
+          },
+          "targets": [
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            },
+            {
+              "article_id": "gr/mutations-and-racial-powers",
+              "section": "Game Reference",
+              "article": "Mutations and Racial Powers"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate passive intrinsic bonuses and detection from activated racial powers."
+        },
+        {
+          "passage_id": "AOS-0451:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1777,
+            "length_utf16": 613
+          },
+          "targets": [
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/character-classes",
+              "section": "Game Reference",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/races",
+              "section": "Game Reference",
+              "article": "Races"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify experience sources, initial level, and any class or race curve; note if uses of new items grant anything."
+        },
+        {
+          "passage_id": "AOS-0451:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2394,
+            "length_utf16": 849
+          },
+          "targets": [
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            },
+            {
+              "article_id": "cat/gold-and-treasure",
+              "section": "Angband Catalog",
+              "article": "Gold and Treasure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify initial gold, equipment, transaction rules and store-specific caps. Upstream cap figures are not AngbandOS prices.",
+          "verification_issue_key": "STORE-SELLING"
+        },
+        {
+          "passage_id": "AOS-0451:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 3247,
+            "length_utf16": 511
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/armor",
+              "section": "Angband Catalog",
+              "article": "Armor"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate base armor, known modifiers and dodging; confirm displayed AC notation and actual mitigation.",
+          "verification_issue_key": "ARMOR-KNOWN-DISPLAY"
+        },
+        {
+          "passage_id": "AOS-0451:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 3762,
+            "length_utf16": 1223
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical HP growth example includes max first-level roll and retroactive Constitution. Verify both against code before using any numbers.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0451:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 4989,
+            "length_utf16": 604
+          },
+          "targets": [
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/character-advancement",
+              "section": "Game Reference",
+              "article": "Character Advancement"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify mana sources, recovery, class-specific attributes and retroactive recalculation.",
+          "verification_issue_key": "BIRTH-HP-MANA"
+        },
+        {
+          "passage_id": "AOS-0451:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 5597,
+            "length_utf16": 549
+          },
+          "targets": [
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate base speed, action frequency, encumbrance and equipment/temporary effects; check other speed sources.",
+          "verification_issue_key": "SPEED-ENERGY-TABLE"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0436",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 436
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0436:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 644
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/quests",
+              "section": "Game Reference",
+              "article": "Quests"
+            },
+            {
+              "article_id": "cat/quests",
+              "section": "Angband Catalog",
+              "article": "Quests"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical AngbandOS wiki account names a distributed fixed/randomized quest framework. This conflicts with the imported two-boss ending accounts at AOS-0529 and AOS-0709; retain both as historical evidence and verify current win conditions separately.",
+          "verification_issue_key": "WINNING-OBJECTIVES"
+        }
+      ]
+    }
+  ]
+}
