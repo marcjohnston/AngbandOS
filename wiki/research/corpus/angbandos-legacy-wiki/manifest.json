@@ -1,0 +1,1311 @@
+{
+  "retrieved": "2026-12-14",
+  "scope": "Public published rendered HTML only",
+  "expected": 155,
+  "archived": 155,
+  "missing": [],
+  "batches": [
+    {
+      "path": "original/batch-001.json",
+      "git_blob_sha": "d498ccab8ff15a9f1a625c0be6ee228b7165ef5c",
+      "count": 10
+    },
+    {
+      "path": "original/batch-002.json",
+      "git_blob_sha": "74702a4c94c777745cec1f68264df0d1355f85d2",
+      "count": 16
+    },
+    {
+      "path": "original/batch-003.json",
+      "git_blob_sha": "d62f6276519542216a11dfa9baf4dcb4bbe36c60",
+      "count": 16
+    },
+    {
+      "path": "original/batch-004.json",
+      "git_blob_sha": "d331c2a17d6ba8b962a97cc312ad00af2feaa63c",
+      "count": 16
+    },
+    {
+      "path": "original/batch-005.json",
+      "git_blob_sha": "9d68c40c0e5d008c73aa9fd836bad534784e573f",
+      "count": 16
+    },
+    {
+      "path": "original/batch-006.json",
+      "git_blob_sha": "b5a20d820fd6d04029efc9bd89d6a0f24a272791",
+      "count": 16
+    },
+    {
+      "path": "original/batch-007.json",
+      "git_blob_sha": "d0f63a36f84512142a6a032b7a788ca577676143",
+      "count": 16
+    },
+    {
+      "path": "original/batch-008.json",
+      "git_blob_sha": "eca16f95a19f699177f2bf1a8afe0946229a430c",
+      "count": 16
+    },
+    {
+      "path": "original/batch-009.json",
+      "git_blob_sha": "3b072873dcb3e781f0848a7eccae1c9afc1b5b0b",
+      "count": 16
+    },
+    {
+      "path": "original/batch-010.json",
+      "git_blob_sha": "5dd24423e56d241095735264eb04deae6b80204a",
+      "count": 8
+    },
+    {
+      "path": "original/batch-011.json",
+      "git_blob_sha": "890b31c78848e084a22b5ad7d22d86d8781e304d",
+      "count": 9
+    }
+  ],
+  "documents": [
+    {
+      "id": 438,
+      "batch": 1,
+      "title": "Getting Started",
+      "link": "https://angbandos.skarstech.com/wiki/getting-started/",
+      "modified": "2023-05-22T23:26:26",
+      "requiresTerminologyReview": true
+    },
+    {
+      "id": 440,
+      "batch": 1,
+      "title": "Some Basic Game Hints",
+      "link": "https://angbandos.skarstech.com/wiki/some-basic-game-hints/",
+      "modified": "2023-05-22T23:26:56",
+      "requiresTerminologyReview": true
+    },
+    {
+      "id": 500,
+      "batch": 1,
+      "title": "The Town Level",
+      "link": "https://angbandos.skarstech.com/wiki/the-town-level/",
+      "modified": "2023-05-23T02:57:41",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 459,
+      "batch": 1,
+      "title": "Skills",
+      "link": "https://angbandos.skarstech.com/wiki/skills/",
+      "modified": "2023-05-22T23:43:14",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 457,
+      "batch": 1,
+      "title": "Stats",
+      "link": "https://angbandos.skarstech.com/wiki/stats/",
+      "modified": "2023-05-23T00:03:02",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 482,
+      "batch": 1,
+      "title": "Items",
+      "link": "https://angbandos.skarstech.com/wiki/items/",
+      "modified": "2023-05-23T00:06:26",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 513,
+      "batch": 1,
+      "title": "Town Buildings",
+      "link": "https://angbandos.skarstech.com/wiki/town-buildings/",
+      "modified": "2023-05-23T03:01:02",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 511,
+      "batch": 1,
+      "title": "Townspeople",
+      "link": "https://angbandos.skarstech.com/wiki/townspeople/",
+      "modified": "2023-05-23T03:00:32",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 509,
+      "batch": 1,
+      "title": "Monsters",
+      "link": "https://angbandos.skarstech.com/wiki/monsters-2/",
+      "modified": "2023-05-23T03:00:02",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 507,
+      "batch": 1,
+      "title": "Objects",
+      "link": "https://angbandos.skarstech.com/wiki/objects/",
+      "modified": "2023-05-23T02:59:42",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 952,
+      "batch": 2,
+      "title": "Character Class Abilities",
+      "link": "https://angbandos.skarstech.com/wiki/character-class-abilities/",
+      "modified": "2026-06-02T16:06:40",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 950,
+      "batch": 2,
+      "title": "Attributes",
+      "link": "https://angbandos.skarstech.com/wiki/attributes/",
+      "modified": "2026-06-02T16:06:26",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 947,
+      "batch": 2,
+      "title": "Attribute Filters",
+      "link": "https://angbandos.skarstech.com/wiki/attribute-filters/",
+      "modified": "2026-06-02T16:05:42",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 945,
+      "batch": 2,
+      "title": "Attacks",
+      "link": "https://angbandos.skarstech.com/wiki/attacks-2/",
+      "modified": "2026-06-02T16:05:19",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 943,
+      "batch": 2,
+      "title": "Artifact-Bias Weighted Randoms",
+      "link": "https://angbandos.skarstech.com/wiki/artifactbiasweightedrandoms/",
+      "modified": "2026-06-02T16:06:04",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 941,
+      "batch": 2,
+      "title": "Animations",
+      "link": "https://angbandos.skarstech.com/wiki/animations/",
+      "modified": "2026-06-02T16:04:51",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 939,
+      "batch": 2,
+      "title": "Activations",
+      "link": "https://angbandos.skarstech.com/wiki/activations/",
+      "modified": "2026-06-02T16:04:27",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 937,
+      "batch": 2,
+      "title": "Dungeons",
+      "link": "https://angbandos.skarstech.com/wiki/dungeons/",
+      "modified": "2026-06-02T16:03:33",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 931,
+      "batch": 2,
+      "title": "Developer Design Notes and Insights",
+      "link": "https://angbandos.skarstech.com/wiki/developer-design-notes-and-insights/",
+      "modified": "2026-06-02T16:10:52",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 929,
+      "batch": 2,
+      "title": "Random Number Generation",
+      "link": "https://angbandos.skarstech.com/wiki/random-number-generation/",
+      "modified": "2026-06-02T16:10:27",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 888,
+      "batch": 2,
+      "title": "Artwork",
+      "link": "https://angbandos.skarstech.com/wiki/artwork/",
+      "modified": "2026-06-02T16:17:19",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 840,
+      "batch": 2,
+      "title": "How do I contribute to the game?",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-contribute-to-the-game/",
+      "modified": "2023-05-25T02:18:35",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 838,
+      "batch": 2,
+      "title": "How do I compile the game?",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-compile-the-game/",
+      "modified": "2023-05-25T02:17:56",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 836,
+      "batch": 2,
+      "title": "How do I get a copy of the source code?",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-get-a-copy-of-the-source-code/",
+      "modified": "2023-05-25T02:17:41",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 834,
+      "batch": 2,
+      "title": "How do I suggest an idea/feature?",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-suggest-an-idea-feature/",
+      "modified": "2023-05-25T02:17:14",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 832,
+      "batch": 2,
+      "title": "What are the current plans for the game?",
+      "link": "https://angbandos.skarstech.com/wiki/what-are-the-current-plans-for-the-game/",
+      "modified": "2023-05-25T02:17:01",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 830,
+      "batch": 3,
+      "title": "Is there a way to disable that thing that pops up when you hit the enter key?",
+      "link": "https://angbandos.skarstech.com/wiki/is-there-a-way-to-disable-that-thing-that-pops-up-when-you-hit-the-enter-key/",
+      "modified": "2023-05-25T02:16:45",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 828,
+      "batch": 3,
+      "title": "Dark monsters are hard to see",
+      "link": "https://angbandos.skarstech.com/wiki/dark-monsters-are-hard-to-see/",
+      "modified": "2023-05-25T02:16:28",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 826,
+      "batch": 3,
+      "title": "How do I report a bug?",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-report-a-bug/",
+      "modified": "2023-05-25T02:16:14",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 817,
+      "batch": 3,
+      "title": "Don’t forget your Ranged Attacks!",
+      "link": "https://angbandos.skarstech.com/wiki/dont-forget-your-ranged-attacks/",
+      "modified": "2023-05-25T02:10:17",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 815,
+      "batch": 3,
+      "title": "Take a Break",
+      "link": "https://angbandos.skarstech.com/wiki/take-a-break/",
+      "modified": "2023-05-25T02:09:16",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 813,
+      "batch": 3,
+      "title": "Item Collecting",
+      "link": "https://angbandos.skarstech.com/wiki/item-collecting/",
+      "modified": "2023-05-25T02:09:02",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 811,
+      "batch": 3,
+      "title": "Start from the Beginning",
+      "link": "https://angbandos.skarstech.com/wiki/start-from-the-beginning/",
+      "modified": "2023-05-25T02:08:50",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 809,
+      "batch": 3,
+      "title": "Information Awareness",
+      "link": "https://angbandos.skarstech.com/wiki/information-awareness/",
+      "modified": "2023-05-25T02:08:37",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 807,
+      "batch": 3,
+      "title": "RUN AWAY!",
+      "link": "https://angbandos.skarstech.com/wiki/run-away/",
+      "modified": "2023-05-25T02:08:24",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 788,
+      "batch": 3,
+      "title": "Regarding Artifacts",
+      "link": "https://angbandos.skarstech.com/wiki/regarding-artifacts/",
+      "modified": "2023-05-25T02:01:05",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 786,
+      "batch": 3,
+      "title": "The monster barely matters",
+      "link": "https://angbandos.skarstech.com/wiki/the-monster-barely-matters/",
+      "modified": "2023-05-25T02:00:47",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 784,
+      "batch": 3,
+      "title": "On Depth and Item Value",
+      "link": "https://angbandos.skarstech.com/wiki/on-depth-and-item-value/",
+      "modified": "2023-05-25T02:00:30",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 782,
+      "batch": 3,
+      "title": "Try a Different Strategy",
+      "link": "https://angbandos.skarstech.com/wiki/try-a-different-strategy/",
+      "modified": "2023-05-25T02:00:16",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 780,
+      "batch": 3,
+      "title": "Black Market Deals",
+      "link": "https://angbandos.skarstech.com/wiki/black-market-deals/",
+      "modified": "2023-05-25T02:00:04",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 778,
+      "batch": 3,
+      "title": "Level 1 is still there",
+      "link": "https://angbandos.skarstech.com/wiki/level-1-is-still-there/",
+      "modified": "2023-05-25T01:59:52",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 776,
+      "batch": 3,
+      "title": "Get away NOW!",
+      "link": "https://angbandos.skarstech.com/wiki/get-away-now/",
+      "modified": "2023-05-25T01:59:38",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 774,
+      "batch": 4,
+      "title": "You can RUN AWAY",
+      "link": "https://angbandos.skarstech.com/wiki/you-can-run-away/",
+      "modified": "2023-05-25T01:59:27",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 772,
+      "batch": 4,
+      "title": "The dungeon is dark",
+      "link": "https://angbandos.skarstech.com/wiki/the-dungeon-is-dark/",
+      "modified": "2023-05-25T01:59:14",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 770,
+      "batch": 4,
+      "title": "Identifying your items",
+      "link": "https://angbandos.skarstech.com/wiki/identifying-your-items/",
+      "modified": "2023-05-25T01:59:00",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 768,
+      "batch": 4,
+      "title": "An item you don’t use is useless",
+      "link": "https://angbandos.skarstech.com/wiki/an-item-you-dont-use-is-useless/",
+      "modified": "2023-05-25T01:58:45",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 766,
+      "batch": 4,
+      "title": "Stockpile!",
+      "link": "https://angbandos.skarstech.com/wiki/stockpile/",
+      "modified": "2023-05-25T01:58:33",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 764,
+      "batch": 4,
+      "title": "Rangers have a bow",
+      "link": "https://angbandos.skarstech.com/wiki/rangers-have-a-bow/",
+      "modified": "2023-05-25T01:58:21",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 762,
+      "batch": 4,
+      "title": "Use that stuff",
+      "link": "https://angbandos.skarstech.com/wiki/use-that-stuff/",
+      "modified": "2023-05-25T01:58:04",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 760,
+      "batch": 4,
+      "title": "Focus!",
+      "link": "https://angbandos.skarstech.com/wiki/focus/",
+      "modified": "2023-05-25T01:52:54",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 758,
+      "batch": 4,
+      "title": "Start simple",
+      "link": "https://angbandos.skarstech.com/wiki/start-simple/",
+      "modified": "2023-05-25T01:52:34",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 751,
+      "batch": 4,
+      "title": "What to avoid",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-avoid/",
+      "modified": "2023-05-25T01:50:49",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 749,
+      "batch": 4,
+      "title": "What to ignore",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-ignore/",
+      "modified": "2023-05-25T01:50:31",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 747,
+      "batch": 4,
+      "title": "What to kill",
+      "link": "https://angbandos.skarstech.com/wiki/what-to-kill/",
+      "modified": "2023-05-25T01:50:09",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 745,
+      "batch": 4,
+      "title": "The first trip",
+      "link": "https://angbandos.skarstech.com/wiki/the-first-trip/",
+      "modified": "2023-05-25T01:49:42",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 739,
+      "batch": 4,
+      "title": "Summary",
+      "link": "https://angbandos.skarstech.com/wiki/summary/",
+      "modified": "2023-05-25T01:47:44",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 737,
+      "batch": 4,
+      "title": "Missile Damage",
+      "link": "https://angbandos.skarstech.com/wiki/missile-damage/",
+      "modified": "2023-05-25T01:47:24",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 735,
+      "batch": 4,
+      "title": "A Fighting Chance",
+      "link": "https://angbandos.skarstech.com/wiki/a-fighting-chance/",
+      "modified": "2023-05-25T01:47:09",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 726,
+      "batch": 5,
+      "title": "Surviving to Dungeon Level 31 / 36",
+      "link": "https://angbandos.skarstech.com/wiki/surviving-to-clvl-31-dlvl-36/",
+      "modified": "2023-07-09T19:01:38",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 724,
+      "batch": 5,
+      "title": "Face-palm Tips",
+      "link": "https://angbandos.skarstech.com/wiki/face-palm-tips/",
+      "modified": "2023-05-25T02:01:31",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 722,
+      "batch": 5,
+      "title": "On Bad Luck",
+      "link": "https://angbandos.skarstech.com/wiki/on-bad-luck/",
+      "modified": "2023-05-25T01:43:29",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 720,
+      "batch": 5,
+      "title": "Plan to be deep",
+      "link": "https://angbandos.skarstech.com/wiki/plan-to-be-deep/",
+      "modified": "2023-05-25T01:51:09",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 718,
+      "batch": 5,
+      "title": "Fighting Power",
+      "link": "https://angbandos.skarstech.com/wiki/fighting-power/",
+      "modified": "2023-05-25T01:42:43",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 709,
+      "batch": 5,
+      "title": "The basics",
+      "link": "https://angbandos.skarstech.com/wiki/the-basics-2/",
+      "modified": "2023-05-25T01:48:06",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 649,
+      "batch": 5,
+      "title": "Command Counts",
+      "link": "https://angbandos.skarstech.com/wiki/command-counts-2/",
+      "modified": "2023-05-23T03:49:58",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 647,
+      "batch": 5,
+      "title": "Special Keys",
+      "link": "https://angbandos.skarstech.com/wiki/special-keys-2/",
+      "modified": "2023-05-23T03:49:40",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 645,
+      "batch": 5,
+      "title": "User Pref File Commands",
+      "link": "https://angbandos.skarstech.com/wiki/user-pref-file-commands/",
+      "modified": "2023-05-23T03:49:13",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 642,
+      "batch": 5,
+      "title": "Extra Commands",
+      "link": "https://angbandos.skarstech.com/wiki/extra-commands/",
+      "modified": "2023-05-23T03:48:50",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 640,
+      "batch": 5,
+      "title": "Help Commands",
+      "link": "https://angbandos.skarstech.com/wiki/help-commands/",
+      "modified": "2023-05-23T03:46:56",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 638,
+      "batch": 5,
+      "title": "Saving and Exiting Commands",
+      "link": "https://angbandos.skarstech.com/wiki/saving-and-exiting-commands/",
+      "modified": "2023-05-23T03:46:06",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 636,
+      "batch": 5,
+      "title": "Game Status Commands",
+      "link": "https://angbandos.skarstech.com/wiki/game-status-commands/",
+      "modified": "2023-05-23T03:45:41",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 634,
+      "batch": 5,
+      "title": "Message Commands",
+      "link": "https://angbandos.skarstech.com/wiki/message-commands/",
+      "modified": "2023-05-23T03:44:27",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 632,
+      "batch": 5,
+      "title": "Looking Commands",
+      "link": "https://angbandos.skarstech.com/wiki/looking-commands/",
+      "modified": "2023-05-23T03:43:59",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 630,
+      "batch": 5,
+      "title": "Throwing and Missile Weapons",
+      "link": "https://angbandos.skarstech.com/wiki/throwing-and-missile-weapons/",
+      "modified": "2023-05-23T03:43:10",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 628,
+      "batch": 6,
+      "title": "Magical Object Commands",
+      "link": "https://angbandos.skarstech.com/wiki/magical-object-commands/",
+      "modified": "2023-05-23T03:42:14",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 626,
+      "batch": 6,
+      "title": "Object Manipulation Commands",
+      "link": "https://angbandos.skarstech.com/wiki/object-manipulation-commands/",
+      "modified": "2023-05-23T03:41:33",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 624,
+      "batch": 6,
+      "title": "Spell Commands",
+      "link": "https://angbandos.skarstech.com/wiki/spell-commands/",
+      "modified": "2023-05-23T03:40:31",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 622,
+      "batch": 6,
+      "title": "Alter Commands",
+      "link": "https://angbandos.skarstech.com/wiki/alter-commands/",
+      "modified": "2023-05-23T03:39:57",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 620,
+      "batch": 6,
+      "title": "Resting Commands",
+      "link": "https://angbandos.skarstech.com/wiki/resting-commands/",
+      "modified": "2023-05-23T03:39:06",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 618,
+      "batch": 6,
+      "title": "Movement Commands",
+      "link": "https://angbandos.skarstech.com/wiki/movement-commands/",
+      "modified": "2023-05-23T03:38:28",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 616,
+      "batch": 6,
+      "title": "Inventory Commands",
+      "link": "https://angbandos.skarstech.com/wiki/inventory-commands/",
+      "modified": "2023-05-23T03:37:48",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 606,
+      "batch": 6,
+      "title": "Shape Changes",
+      "link": "https://angbandos.skarstech.com/wiki/shape-changes/",
+      "modified": "2023-05-23T03:33:13",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 604,
+      "batch": 6,
+      "title": "Selection of Objects",
+      "link": "https://angbandos.skarstech.com/wiki/selection-of-objects/",
+      "modified": "2023-05-23T03:32:54",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 602,
+      "batch": 6,
+      "title": "Command Counts",
+      "link": "https://angbandos.skarstech.com/wiki/command-counts/",
+      "modified": "2023-05-23T03:32:40",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 600,
+      "batch": 6,
+      "title": "Special Keys",
+      "link": "https://angbandos.skarstech.com/wiki/special-keys/",
+      "modified": "2023-05-23T03:32:24",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 598,
+      "batch": 6,
+      "title": "Roguelike Keyset Command Summary",
+      "link": "https://angbandos.skarstech.com/wiki/roguelike-keyset-command-summary/",
+      "modified": "2023-05-23T03:32:03",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 596,
+      "batch": 6,
+      "title": "Original Keyset Command Summary",
+      "link": "https://angbandos.skarstech.com/wiki/original-keyset-command-summary/",
+      "modified": "2023-05-23T03:31:44",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 579,
+      "batch": 6,
+      "title": "Ego Boots:",
+      "link": "https://angbandos.skarstech.com/wiki/ego-boots/",
+      "modified": "2023-05-23T03:25:26",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 577,
+      "batch": 6,
+      "title": "Ego Gloves:",
+      "link": "https://angbandos.skarstech.com/wiki/ego-gloves/",
+      "modified": "2023-05-23T03:24:52",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 575,
+      "batch": 6,
+      "title": "Ego Cloaks:",
+      "link": "https://angbandos.skarstech.com/wiki/ego-cloaks/",
+      "modified": "2023-05-23T03:24:23",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 573,
+      "batch": 7,
+      "title": "Ego Helms:",
+      "link": "https://angbandos.skarstech.com/wiki/ego-helms/",
+      "modified": "2023-05-23T03:23:55",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 571,
+      "batch": 7,
+      "title": "Ego Armors and Shields:",
+      "link": "https://angbandos.skarstech.com/wiki/ego-armors-and-shields/",
+      "modified": "2023-05-23T03:23:12",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 569,
+      "batch": 7,
+      "title": "Ego Missile Launchers and Ammo:",
+      "link": "https://angbandos.skarstech.com/wiki/ego-missile-launchers-and-ammo/",
+      "modified": "2023-05-23T03:22:41",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 567,
+      "batch": 7,
+      "title": "Ego Melee Weapons:",
+      "link": "https://angbandos.skarstech.com/wiki/ego-melee-weapons/",
+      "modified": "2023-05-23T03:22:09",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 565,
+      "batch": 7,
+      "title": "Ego weapons and armor",
+      "link": "https://angbandos.skarstech.com/wiki/ego-weapons-and-armor/",
+      "modified": "2023-05-23T03:20:32",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 563,
+      "batch": 7,
+      "title": "A note on speed",
+      "link": "https://angbandos.skarstech.com/wiki/a-note-on-speed/",
+      "modified": "2023-05-23T03:20:12",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 561,
+      "batch": 7,
+      "title": "Non-melee attacks and resistances",
+      "link": "https://angbandos.skarstech.com/wiki/non-melee-attacks-and-resistances/",
+      "modified": "2023-05-23T03:19:55",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 559,
+      "batch": 7,
+      "title": "Monster status effects",
+      "link": "https://angbandos.skarstech.com/wiki/monster-status-effects/",
+      "modified": "2023-05-23T03:19:20",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 557,
+      "batch": 7,
+      "title": "Your Armor Class",
+      "link": "https://angbandos.skarstech.com/wiki/your-armor-class/",
+      "modified": "2023-05-23T03:19:04",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 554,
+      "batch": 7,
+      "title": "Your Weapon",
+      "link": "https://angbandos.skarstech.com/wiki/your-weapon/",
+      "modified": "2023-05-23T03:18:47",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 552,
+      "batch": 7,
+      "title": "Monster Memories",
+      "link": "https://angbandos.skarstech.com/wiki/monster-memories/",
+      "modified": "2023-05-23T03:17:57",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 531,
+      "batch": 7,
+      "title": "Upon Death and Dying",
+      "link": "https://angbandos.skarstech.com/wiki/upon-death-and-dying/",
+      "modified": "2023-05-23T03:04:25",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 529,
+      "batch": 7,
+      "title": "Winning The Game",
+      "link": "https://angbandos.skarstech.com/wiki/winning-the-game/",
+      "modified": "2023-05-23T03:04:01",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 527,
+      "batch": 7,
+      "title": "Level and object feelings",
+      "link": "https://angbandos.skarstech.com/wiki/level-and-object-feelings/",
+      "modified": "2023-05-23T03:03:41",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 525,
+      "batch": 7,
+      "title": "Staircases, Secret Doors, Passages, and Rooms",
+      "link": "https://angbandos.skarstech.com/wiki/staircases-secret-doors-passages-and-rooms/",
+      "modified": "2023-05-23T03:02:48",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 523,
+      "batch": 7,
+      "title": "Traps",
+      "link": "https://angbandos.skarstech.com/wiki/traps/",
+      "modified": "2023-05-23T03:02:32",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 521,
+      "batch": 8,
+      "title": "Mining",
+      "link": "https://angbandos.skarstech.com/wiki/mining/",
+      "modified": "2023-05-23T03:02:17",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 519,
+      "batch": 8,
+      "title": "Cursed Objects",
+      "link": "https://angbandos.skarstech.com/wiki/cursed-objects/",
+      "modified": "2023-05-23T03:02:03",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 517,
+      "batch": 8,
+      "title": "Objects Found In The Dungeon",
+      "link": "https://angbandos.skarstech.com/wiki/objects-found-in-the-dungeon/",
+      "modified": "2023-05-23T03:01:48",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 515,
+      "batch": 8,
+      "title": "Within The Dungeon",
+      "link": "https://angbandos.skarstech.com/wiki/within-the-dungeon/",
+      "modified": "2023-05-23T03:01:29",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 505,
+      "batch": 8,
+      "title": "Features that block line of sight",
+      "link": "https://angbandos.skarstech.com/wiki/features-that-block-line-of-sight/",
+      "modified": "2023-05-23T02:59:23",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 503,
+      "batch": 8,
+      "title": "Features that do not block line of sight",
+      "link": "https://angbandos.skarstech.com/wiki/features-that-do-not-block-line-of-sight/",
+      "modified": "2023-05-23T02:59:01",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 492,
+      "batch": 8,
+      "title": "Symbols On Your Map",
+      "link": "https://angbandos.skarstech.com/wiki/symbols-on-your-map/",
+      "modified": "2023-05-23T02:58:23",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 467,
+      "batch": 8,
+      "title": "Character Name",
+      "link": "https://angbandos.skarstech.com/wiki/character-name/",
+      "modified": "2023-05-22T23:45:39",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 465,
+      "batch": 8,
+      "title": "Stat rollers",
+      "link": "https://angbandos.skarstech.com/wiki/stat-rollers/",
+      "modified": "2023-05-22T23:45:17",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 463,
+      "batch": 8,
+      "title": "Ability Tables",
+      "link": "https://angbandos.skarstech.com/wiki/ability-tables/",
+      "modified": "2023-05-22T23:44:57",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 461,
+      "batch": 8,
+      "title": "Stat Bonus Tables",
+      "link": "https://angbandos.skarstech.com/wiki/stat-bonus-tables/",
+      "modified": "2023-05-22T23:44:19",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 455,
+      "batch": 8,
+      "title": "Classes",
+      "link": "https://angbandos.skarstech.com/wiki/classes-2/",
+      "modified": "2023-05-23T00:02:23",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 451,
+      "batch": 8,
+      "title": "Character Characteristics",
+      "link": "https://angbandos.skarstech.com/wiki/character-characteristics/",
+      "modified": "2023-05-22T23:38:04",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 436,
+      "batch": 8,
+      "title": "The Aim of the Game",
+      "link": "https://angbandos.skarstech.com/wiki/the-aim-of-the-game/",
+      "modified": "2023-05-22T23:26:00",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 434,
+      "batch": 8,
+      "title": "The Basics",
+      "link": "https://angbandos.skarstech.com/wiki/the-basics/",
+      "modified": "2023-05-22T23:25:18",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 363,
+      "batch": 8,
+      "title": "Prayers",
+      "link": "https://angbandos.skarstech.com/wiki/prayers/",
+      "modified": "2023-05-05T14:07:14",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 361,
+      "batch": 9,
+      "title": "Spells",
+      "link": "https://angbandos.skarstech.com/wiki/spells/",
+      "modified": "2023-05-05T14:06:46",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 359,
+      "batch": 9,
+      "title": "Attacks",
+      "link": "https://angbandos.skarstech.com/wiki/attacks/",
+      "modified": "2023-05-05T14:06:21",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 357,
+      "batch": 9,
+      "title": "Classes",
+      "link": "https://angbandos.skarstech.com/wiki/classes/",
+      "modified": "2023-05-05T14:06:05",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 355,
+      "batch": 9,
+      "title": "Races Bonus Tables",
+      "link": "https://angbandos.skarstech.com/wiki/races-2/",
+      "modified": "2023-07-08T20:32:40",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 353,
+      "batch": 9,
+      "title": "Debug Command Descriptions",
+      "link": "https://angbandos.skarstech.com/wiki/debug-command-descriptions/",
+      "modified": "2023-05-04T23:58:42",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 350,
+      "batch": 9,
+      "title": "Frequently Asked Questions",
+      "link": "https://angbandos.skarstech.com/wiki/frequently-asked-questions/",
+      "modified": "2023-05-25T02:19:09",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 347,
+      "batch": 9,
+      "title": "A Players’ Guide to Angband",
+      "link": "https://angbandos.skarstech.com/wiki/a-players-guide-to-angband/",
+      "modified": "2023-05-25T01:44:49",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 339,
+      "batch": 9,
+      "title": "Command Descriptions",
+      "link": "https://angbandos.skarstech.com/wiki/command-descriptions/",
+      "modified": "2023-05-23T03:50:29",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 337,
+      "batch": 9,
+      "title": "Playing the Game",
+      "link": "https://angbandos.skarstech.com/wiki/playing-the-game/",
+      "modified": "2023-05-23T03:34:15",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 335,
+      "batch": 9,
+      "title": "Attacking monsters",
+      "link": "https://angbandos.skarstech.com/wiki/attacking-monsters/",
+      "modified": "2023-05-23T03:27:04",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 333,
+      "batch": 9,
+      "title": "Exploring the Dungeon",
+      "link": "https://angbandos.skarstech.com/wiki/exploring-the-dungeon/",
+      "modified": "2023-05-23T03:17:05",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 331,
+      "batch": 9,
+      "title": "Creating a Character",
+      "link": "https://angbandos.skarstech.com/wiki/creating-a-character/",
+      "modified": "2023-05-23T00:05:08",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 329,
+      "batch": 9,
+      "title": "A quick demonstration",
+      "link": "https://angbandos.skarstech.com/wiki/a-quick-demonstration/",
+      "modified": "2023-05-04T23:49:28",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 183,
+      "batch": 9,
+      "title": "Potions",
+      "link": "https://angbandos.skarstech.com/wiki/potions/",
+      "modified": "2023-05-03T14:35:13",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 181,
+      "batch": 9,
+      "title": "Monsters",
+      "link": "https://angbandos.skarstech.com/wiki/monsters/",
+      "modified": "2023-05-03T14:31:57",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 106,
+      "batch": 9,
+      "title": "Great Ones",
+      "link": "https://angbandos.skarstech.com/wiki/great-ones/",
+      "modified": "2022-11-29T00:30:13",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 77,
+      "batch": 10,
+      "title": "Wisdom",
+      "link": "https://angbandos.skarstech.com/wiki/wisdom/",
+      "modified": "2022-11-28T23:02:04",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 75,
+      "batch": 10,
+      "title": "Strength",
+      "link": "https://angbandos.skarstech.com/wiki/strength/",
+      "modified": "2022-11-28T23:01:04",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 73,
+      "batch": 10,
+      "title": "Intelligence",
+      "link": "https://angbandos.skarstech.com/wiki/intelligence/",
+      "modified": "2022-11-28T22:07:21",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 71,
+      "batch": 10,
+      "title": "Dexterity",
+      "link": "https://angbandos.skarstech.com/wiki/dexterity/",
+      "modified": "2022-11-28T22:07:05",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 69,
+      "batch": 10,
+      "title": "Constitution",
+      "link": "https://angbandos.skarstech.com/wiki/constitution/",
+      "modified": "2022-11-28T22:05:57",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 67,
+      "batch": 10,
+      "title": "Charisma",
+      "link": "https://angbandos.skarstech.com/wiki/charisma/",
+      "modified": "2022-11-28T22:05:26",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 61,
+      "batch": 10,
+      "title": "Ability Scores",
+      "link": "https://angbandos.skarstech.com/wiki/ability-scores/",
+      "modified": "2022-11-29T00:24:48",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 57,
+      "batch": 10,
+      "title": "Character Classes",
+      "link": "https://angbandos.skarstech.com/wiki/character-classes/",
+      "modified": "2022-11-29T00:49:24",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 935,
+      "batch": 11,
+      "title": "Game Designer",
+      "link": "https://angbandos.skarstech.com/wiki/game-designer/",
+      "modified": "2026-12-11T11:05:44",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 1078,
+      "batch": 11,
+      "title": "Products",
+      "link": "https://angbandos.skarstech.com/wiki/products/",
+      "modified": "2026-12-07T09:56:50",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 1030,
+      "batch": 11,
+      "title": "Knowledge Base",
+      "link": "https://angbandos.skarstech.com/wiki/kb/",
+      "modified": "2026-12-06T12:48:58",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 975,
+      "batch": 11,
+      "title": "No Access",
+      "link": "https://angbandos.skarstech.com/wiki/no-access/",
+      "modified": "2026-06-17T16:04:55",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 959,
+      "batch": 11,
+      "title": "Downloads",
+      "link": "https://angbandos.skarstech.com/wiki/downloads/",
+      "modified": "2026-12-11T11:05:46",
+      "requiresTerminologyReview": true
+    },
+    {
+      "id": 697,
+      "batch": 11,
+      "title": "Forums",
+      "link": "https://angbandos.skarstech.com/wiki/forums/",
+      "modified": "2026-12-11T11:05:49",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 689,
+      "batch": 11,
+      "title": "Contact Us",
+      "link": "https://angbandos.skarstech.com/wiki/contact-us/",
+      "modified": "2023-07-11T17:54:21",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 425,
+      "batch": 11,
+      "title": "Welcome to AngbandOS",
+      "link": "https://angbandos.skarstech.com/wiki/",
+      "modified": "2026-12-11T11:08:52",
+      "requiresTerminologyReview": false
+    },
+    {
+      "id": 153,
+      "batch": 11,
+      "title": "My account",
+      "link": "https://angbandos.skarstech.com/wiki/my-account/",
+      "modified": "2023-05-03T13:39:47",
+      "requiresTerminologyReview": false
+    }
+  ],
+  "limitations": [
+    "Native WXR and media not archived",
+    "SHA-256 pending",
+    "Normalization and rights review pending"
+  ]
+}
