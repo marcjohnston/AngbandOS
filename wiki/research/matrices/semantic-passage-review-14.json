@@ -1,0 +1,1607 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 9,
+    "batch_passages": 49,
+    "cumulative_documents": 115,
+    "cumulative_passages": 734
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0521",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 521
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0521:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 302
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "cat/gold-and-treasure",
+              "section": "Angband Catalog",
+              "article": "Gold and Treasure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check which veins carry treasure and whether richness differs by vein type."
+        },
+        {
+          "passage_id": "AOS-0521:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 306,
+            "length_utf16": 346
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "cat/digging-tools",
+              "section": "Angband Catalog",
+              "article": "Digging Tools"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate digging bonus and display from melee bonuses; verify which tools are dual-purpose.",
+          "verification_issue_key": "DIGGING-TOOL-SELECTION"
+        },
+        {
+          "passage_id": "AOS-0521:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 656,
+            "length_utf16": 588
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Following veins can be practical. Verify hardness and worn-versus-carried tool mechanics; no universal changeover depth.",
+          "verification_issue_key": "DIGGING-TOOL-SELECTION"
+        },
+        {
+          "passage_id": "AOS-0521:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1248,
+            "length_utf16": 240
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            },
+            {
+              "article_id": "cat/staffs",
+              "section": "Angband Catalog",
+              "article": "Staffs"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check exact area and whether detection reveals embedded treasure already within view."
+        },
+        {
+          "passage_id": "AOS-0521:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1492,
+            "length_utf16": 231
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "cat/digging-tools",
+              "section": "Angband Catalog",
+              "article": "Digging Tools"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check if strength, weapon weight, and tools affect digging, without assuming automatic choice.",
+          "verification_issue_key": "DIGGING-TOOL-SELECTION"
+        },
+        {
+          "passage_id": "AOS-0521:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1727,
+            "length_utf16": 273
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "A carried excavation tool might serve as backup; verify how players can become trapped and which terrain can be altered."
+        },
+        {
+          "passage_id": "AOS-0521:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2004,
+            "length_utf16": 331
+          },
+          "targets": [
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Vault access and guarding creatures are historical leads, not promises; verify permanent rock and rule exceptions."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0519",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 519
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0519:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 311
+          },
+          "targets": [
+            {
+              "article_id": "gr/cursed-items",
+              "section": "Game Reference",
+              "article": "Cursed Items"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate item effects, intermittent player effects, and what can be cursed. Do not infer universal curse eligibility."
+        },
+        {
+          "passage_id": "AOS-0519:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 315,
+            "length_utf16": 345
+          },
+          "targets": [
+            {
+              "article_id": "gr/cursed-items",
+              "section": "Game Reference",
+              "article": "Cursed Items"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check remove-curse attempts, breakage and fragility, and whether equipment removal is independently blocked.",
+          "verification_issue_key": "CURSE-REMOVAL-FRAGILITY"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0517",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 517
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0517:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 334
+          },
+          "targets": [
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "gr/monster-drops",
+              "section": "Game Reference",
+              "article": "Monster Drops"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "The abandoned adventurers are narrative framing, not proof of an item generation mechanism."
+        },
+        {
+          "passage_id": "AOS-0517:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 338,
+            "length_utf16": 373
+          },
+          "targets": [
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify same-cell stacking, creature overlap, incompatible terrain, and stack limits; upstream 40 cap unverified.",
+          "verification_issue_key": "INVENTORY-CAPACITY-ENCUMBRANCE"
+        },
+        {
+          "passage_id": "AOS-0517:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 715,
+            "length_utf16": 553
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check pickup, limits and what happens when replacing gear with a full pack; don't import 23/12/40 limits.",
+          "verification_issue_key": "EQUIPMENT-SLOTS"
+        },
+        {
+          "passage_id": "AOS-0517:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1272,
+            "length_utf16": 342
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify weight-to-speed thresholds, strength scaling and any absolute carrying limit.",
+          "verification_issue_key": "INVENTORY-CAPACITY-ENCUMBRANCE"
+        },
+        {
+          "passage_id": "AOS-0517:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1618,
+            "length_utf16": 793
+          },
+          "targets": [
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate floor use, class commands, random flavors, merchant disclosure, and identification by use. Verify markers and mechanic differences.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0517:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 2415,
+            "length_utf16": 315
+          },
+          "targets": [
+            {
+              "article_id": "cat/chests",
+              "section": "Angband Catalog",
+              "article": "Chests"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify chests' locks, traps, treasure and whether commands work on carried chests."
+        },
+        {
+          "passage_id": "AOS-0517:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2734,
+            "length_utf16": 867
+          },
+          "targets": [
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check Recall source and starter kit, timing, depth destination, visible indicator and whether a second use cancels.",
+          "verification_issue_key": "ESCAPE-TIMING"
+        },
+        {
+          "passage_id": "AOS-0517:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 3605,
+            "length_utf16": 354
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify text limits, syntax and player-visible truncation rather than import historical tags."
+        },
+        {
+          "passage_id": "AOS-0517:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 3963,
+            "length_utf16": 374
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check generated markers for unknown or tried gear and whether action effects require successful observed use.",
+          "verification_issue_key": "ITEM-ID-RUNES"
+        },
+        {
+          "passage_id": "AOS-0517:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 4341,
+            "length_utf16": 130
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            },
+            {
+              "article_id": "cat/rings",
+              "section": "Angband Catalog",
+              "article": "Rings"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Depth-dependent item families are a lead only; omit rumor as a promise."
+        },
+        {
+          "passage_id": "AOS-0517:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 4475,
+            "length_utf16": 256
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/food-and-mushrooms",
+              "section": "Angband Catalog",
+              "article": "Food and Mushrooms"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Safe lesson is uncertainty in unknown items. Verify any object-disguised creatures before providing examples."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0515",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 515
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0515:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 250
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "First descent after preparing supplies; verify controls and displayed stair symbol."
+        },
+        {
+          "passage_id": "AOS-0515:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 254,
+            "length_utf16": 706
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify depth units, mutable level persistence and whether creatures follow between floors.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        },
+        {
+          "passage_id": "AOS-0515:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 964,
+            "length_utf16": 187
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Frame progression as balance between reward and encounters, not a promise of level contents."
+        },
+        {
+          "passage_id": "AOS-0515:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1155,
+            "length_utf16": 412
+          },
+          "targets": [
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/searching",
+              "section": "Game Reference",
+              "article": "Searching"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check ambient light, carried light, and actual penalties or action restrictions in darkness.",
+          "verification_issue_key": "DEPTH-DARKNESS"
+        },
+        {
+          "passage_id": "AOS-0515:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1571,
+            "length_utf16": 525
+          },
+          "targets": [
+            {
+              "article_id": "cat/light-sources",
+              "section": "Angband Catalog",
+              "article": "Light Sources"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify when fuel burns, inventory spares, warnings, refueling and permanent light."
+        },
+        {
+          "passage_id": "AOS-0515:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 2100,
+            "length_utf16": 302
+          },
+          "targets": [
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether a current class has a darkness affinity; do not import the upstream racial/class exception."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0505",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 505
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0505:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 133
+          },
+          "targets": [
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical secret door and wall share one glyph; verify masking and visibility rules."
+        },
+        {
+          "passage_id": "AOS-0505:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 138,
+            "length_utf16": 95
+          },
+          "targets": [
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Compare closed door and mineral vein; determine glyph and opacity separately."
+        },
+        {
+          "passage_id": "AOS-0505:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 238,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Locked doors and treasured veins have distinct historical meanings; verify actual display and detection."
+        },
+        {
+          "passage_id": "AOS-0505:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 352,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Both rubble types share a legacy glyph. Passability and opacity must be checked independently."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0503",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 503
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0503:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 152
+          },
+          "targets": [
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Floor versus entrance to ordinary store; verify glyphs rather than infer store numbering."
+        },
+        {
+          "passage_id": "AOS-0503:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 157,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Hidden trap uses a floor glyph in the legend; check visibility states and the separate armor shop."
+        },
+        {
+          "passage_id": "AOS-0503:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 264,
+            "length_utf16": 106
+          },
+          "targets": [
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Known trap glyph is a candidate; paired historical weapon store number is not current data."
+        },
+        {
+          "passage_id": "AOS-0503:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 375,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Warding glyph and bookshop entry are independent legend entries; verify each."
+        },
+        {
+          "passage_id": "AOS-0503:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 488,
+            "length_utf16": 104
+          },
+          "targets": [
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Open-door symbols and alchemy store identifiers need verification."
+        },
+        {
+          "passage_id": "AOS-0503:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 597,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Broken/open doors may look alike but have different rules; magic shop is separate."
+        },
+        {
+          "passage_id": "AOS-0503:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 705,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ascending stair symbol and special store number are historical; confirm both."
+        },
+        {
+          "passage_id": "AOS-0503:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 823,
+            "length_utf16": 108
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "cat/stores",
+              "section": "Angband Catalog",
+              "article": "Stores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Descending stair and home markers; verify current home classification."
+        },
+        {
+          "passage_id": "AOS-0503:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 936,
+            "length_utf16": 68
+          },
+          "targets": [
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "The upstream lava glyph can also signify walls; distinguish opacity from appearance."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0492",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 492
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0492:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 350
+          },
+          "targets": [
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/items",
+              "section": "Game Reference",
+              "article": "Items"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Classify terrain, objects and actors without assuming all creatures are hostile."
+        },
+        {
+          "passage_id": "AOS-0492:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 354,
+            "length_utf16": 237
+          },
+          "targets": [
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Shared glyphs require position and visual context; verify the current default player glyph."
+        },
+        {
+          "passage_id": "AOS-0492:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 595,
+            "length_utf16": 336
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate legend and knowledge lookup. Don't import exact commands or the historical help filename."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0467",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 467
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0467:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 418
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify naming, score display and whether names affect file identity or only display."
+        },
+        {
+          "passage_id": "AOS-0467:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 422,
+            "length_utf16": 249
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Roman numeral dynasty increments are a possible historical feature, not a current guarantee."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0465",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 465
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0465:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 193
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical two-method choice; trailing point-based label belongs with the following description.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0465:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 197,
+            "length_utf16": 389
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify point-buy curve, budget and conversion of leftover points to gold.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0465:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 590,
+            "length_utf16": 270
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check recommended default allocation and player reallocation mechanism.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0465:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 864,
+            "length_utf16": 86
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical recommendation only; the embedded standard-roller label starts the next passage.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0465:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 954,
+            "length_utf16": 232
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify dice distribution, random-roll availability and control; do not present historical 3d6 and keybinding as current.",
+          "verification_issue_key": "BIRTH-STATS"
+        }
+      ]
+    }
+  ]
+}
