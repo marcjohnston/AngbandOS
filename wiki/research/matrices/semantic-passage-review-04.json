@@ -1,0 +1,565 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; eight eligible blank bodies, developer hub, and historical RNG rationale.",
+  "counts": {
+    "batch_documents": 10,
+    "batch_passages": 39,
+    "cumulative_documents": 20,
+    "cumulative_passages": 131
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0952",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 952
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Literal empty archive body and no extracted passages. Eligible source audit only; not orphan gameplay research.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0950",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 950
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Literal empty archive body and no extracted passages. Eligible source audit only; not orphan gameplay research.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0947",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 947
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Literal empty archive body and no extracted passages. Eligible source audit only; not orphan gameplay research.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0945",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 945
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Literal empty archive body and no extracted passages. Eligible source audit only; not orphan gameplay research.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0943",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 943
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Literal empty archive body and no extracted passages. Eligible source audit only; not orphan gameplay research.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0941",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 941
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Literal empty archive body and no extracted passages. Eligible source audit only; not orphan gameplay research.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0939",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 939
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Literal empty archive body and no extracted passages. Eligible source audit only; not orphan gameplay research.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0937",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 937
+      },
+      "review_status": "eligible-empty-source-verified",
+      "boundary_review": "Literal empty archive body and no extracted passages. Eligible source audit only; not orphan gameplay research.",
+      "passages": []
+    },
+    {
+      "source_id": "AOS-0931",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 931
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Reviewed full original, with list/table context where applicable; no substantive omitted text found.",
+      "passages": [
+        {
+          "passage_id": "AOS-0931:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 303
+          },
+          "targets": [],
+          "disposition": "administrative-developer-hub",
+          "notes": "Hub introduction; describes a developer destination rather than game behavior."
+        },
+        {
+          "passage_id": "AOS-0931:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 307,
+            "length_utf16": 197
+          },
+          "targets": [],
+          "disposition": "administrative-developer-hub",
+          "notes": "Editorial remit for technical change notes only."
+        },
+        {
+          "passage_id": "AOS-0931:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 508,
+            "length_utf16": 229
+          },
+          "targets": [],
+          "disposition": "administrative-developer-hub",
+          "notes": "Archive purpose for technical decisions; no gameplay claim."
+        },
+        {
+          "passage_id": "AOS-0931:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 741,
+            "length_utf16": 269
+          },
+          "targets": [],
+          "disposition": "administrative-developer-hub",
+          "notes": "Audience and editorial intent; no player-facing subject."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0929",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-002.json",
+      "locator": {
+        "wordpress_id": 929
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Reviewed full original, with list/table context where applicable; no substantive omitted text found.",
+      "passages": [
+        {
+          "passage_id": "AOS-0929:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 112
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Title label; structural."
+        },
+        {
+          "passage_id": "AOS-0929:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 116,
+            "length_utf16": 59
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Content label; structural."
+        },
+        {
+          "passage_id": "AOS-0929:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 179,
+            "length_utf16": 316
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical motivation for deterministic state and reliable replays; keep debugging context in Developer."
+        },
+        {
+          "passage_id": "AOS-0929:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 499,
+            "length_utf16": 138
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Problem section heading."
+        },
+        {
+          "passage_id": "AOS-0929:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 642,
+            "length_utf16": 373
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical .NET RNG state-access claim and platform-specific algorithm; verify against the relevant runtime if revisited."
+        },
+        {
+          "passage_id": "AOS-0929:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1019,
+            "length_utf16": 85
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduction to the two following issues."
+        },
+        {
+          "passage_id": "AOS-0929:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1108,
+            "length_utf16": 347
+          },
+          "targets": [
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Exact state continuity is the useful concept; distinguish the design requirement from any promise that all gameplay resumes identically.",
+          "verification_issue_key": "RNG-SAVE-CONTINUITY"
+        },
+        {
+          "passage_id": "AOS-0929:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1460,
+            "length_utf16": 231
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Debug replay and hypothetical lockstep are technical history, not evidence of a multiplayer feature."
+        },
+        {
+          "passage_id": "AOS-0929:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1702,
+            "length_utf16": 166
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Seed-based workaround is described as an alternative; don't treat it as current behavior."
+        },
+        {
+          "passage_id": "AOS-0929:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1872,
+            "length_utf16": 118
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Alternatives section heading."
+        },
+        {
+          "passage_id": "AOS-0929:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1995,
+            "length_utf16": 64
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduction to the following comparison table."
+        },
+        {
+          "passage_id": "AOS-0929:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2063,
+            "length_utf16": 125
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Comparison table header; keep the rows together."
+        },
+        {
+          "passage_id": "AOS-0929:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2193,
+            "length_utf16": 124
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "LCG comparison and serialized state size belong to the historical technical alternatives."
+        },
+        {
+          "passage_id": "AOS-0929:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2322,
+            "length_utf16": 113
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "PCG32 comparison belongs to the historical technical alternatives."
+        },
+        {
+          "passage_id": "AOS-0929:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2440,
+            "length_utf16": 183
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Xoshiro256++ comparison belongs to algorithm selection background, not end-user gameplay documentation."
+        },
+        {
+          "passage_id": "AOS-0929:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2628,
+            "length_utf16": 153
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical System.Random comparison belongs to technical alternatives."
+        },
+        {
+          "passage_id": "AOS-0929:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2786,
+            "length_utf16": 269
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Explains why state access outweighed RNG selection criteria; make no general claim about suitability outside this context."
+        },
+        {
+          "passage_id": "AOS-0929:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 3059,
+            "length_utf16": 117
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Decision heading."
+        },
+        {
+          "passage_id": "AOS-0929:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 3181,
+            "length_utf16": 108
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduction to the list of decision factors."
+        },
+        {
+          "passage_id": "AOS-0929:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 3293,
+            "length_utf16": 227
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Treat claims ruling out patterns or correlations as qualitative design rationale, not a proven statistical guarantee."
+        },
+        {
+          "passage_id": "AOS-0929:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 3525,
+            "length_utf16": 254
+          },
+          "targets": [
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "State restoration is a candidate for Save and Restore; four-word implementation specifics stay in Developer.",
+          "verification_issue_key": "RNG-SAVE-CONTINUITY"
+        },
+        {
+          "passage_id": "AOS-0929:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 3784,
+            "length_utf16": 239
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Performance and subsystem examples are technical leads only; no comparative benchmark or subsystem wiring verified."
+        },
+        {
+          "passage_id": "AOS-0929:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 4028,
+            "length_utf16": 183
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Jump features and proposed independent streams describe potential, not implemented separate streams."
+        },
+        {
+          "passage_id": "AOS-0929:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 4222,
+            "length_utf16": 120
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Implementation section heading."
+        },
+        {
+          "passage_id": "AOS-0929:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 4347,
+            "length_utf16": 149
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Historical seeding mechanism; confirm against current code before technical reuse."
+        },
+        {
+          "passage_id": "AOS-0929:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 4501,
+            "length_utf16": 125
+          },
+          "targets": [
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Serialized RNG continuity is a candidate for player-facing Save and Restore only if the current restore path verifies it.",
+          "verification_issue_key": "RNG-SAVE-CONTINUITY"
+        },
+        {
+          "passage_id": "AOS-0929:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 4631,
+            "length_utf16": 173
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Specific methods are a historical API snapshot; verify current signatures in Developer work."
+        },
+        {
+          "passage_id": "AOS-0929:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 4815,
+            "length_utf16": 292
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Keep the broad determinism assertion in Developer until serialization, input and replay behavior are verified."
+        },
+        {
+          "passage_id": "AOS-0929:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 5111,
+            "length_utf16": 105
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Conclusion heading."
+        },
+        {
+          "passage_id": "AOS-0929:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 5221,
+            "length_utf16": 302
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Technical recap of the runtime and rationale; exact runtime-algorithm claims not validated."
+        },
+        {
+          "passage_id": "AOS-0929:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 5527,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Technical design recap, not direct evidence of coverage today."
+        },
+        {
+          "passage_id": "AOS-0929:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 5594,
+            "length_utf16": 53
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Saves and replays are separate verification subjects; do not promise 'perfect' behavior in player guidance."
+        },
+        {
+          "passage_id": "AOS-0929:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 5652,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Qualitative RNG assessment is not a demonstrated benchmark or statistical guarantee."
+        },
+        {
+          "passage_id": "AOS-0929:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 5707,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Procedural-generation suitability is historical design rationale, not evidence of any specific game rule."
+        },
+        {
+          "passage_id": "AOS-0929:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 5783,
+            "length_utf16": 177
+          },
+          "targets": [],
+          "disposition": "deferred-developer",
+          "notes": "Conclusion reiterates the technical goals without additional player-facing behavior."
+        }
+      ]
+    }
+  ]
+}
