@@ -1,0 +1,2096 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned official Angband 4.2.6 RST; candidate routing, not AngbandOS implementation verification.",
+  "counts": {
+    "batch_documents": 1,
+    "batch_passages": 117,
+    "cumulative_documents": 160,
+    "cumulative_passages": 2517
+  },
+  "documents": [
+    {
+      "source_id": "ANG-0011",
+      "archive": "wiki/research/corpus/angband-official/original/angband-4.2.6.json",
+      "locator": {
+        "path": "docs/customize.rst"
+      },
+      "release_blob_sha": "28d4a07ad3457d2d92bd74cb565d95712cd821c1",
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Reviewed all native RST examples and platform-specific material; desktop upstream procedures remain comparison-only, not unresolved AngbandOS orphans. Recorded possible client persistence and text glyph behavior differences.",
+      "passages": [
+        {
+          "passage_id": "ANG-0011:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 62
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 64,
+            "length_utf16": 93
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 159,
+            "length_utf16": 657
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Keep options, item policies, layout, bindings, glyphs and palette changes distinct."
+        },
+        {
+          "passage_id": "ANG-0011:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 818,
+            "length_utf16": 310
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify options in save versus core preference file versus front-end storage."
+        },
+        {
+          "passage_id": "ANG-0011:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1131,
+            "length_utf16": 20
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1153,
+            "length_utf16": 31
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1186,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify saving and loading personal settings."
+        },
+        {
+          "passage_id": "ANG-0011:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1277,
+            "length_utf16": 243
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify specific preferences supported, including typed message audio and color."
+        },
+        {
+          "passage_id": "ANG-0011:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1522,
+            "length_utf16": 182
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Upstream editable text and shipped defaults; verify current settings locations and representation."
+        },
+        {
+          "passage_id": "ANG-0011:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1706,
+            "length_utf16": 135
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify load/save management and options menu."
+        },
+        {
+          "passage_id": "ANG-0011:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1843,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1882,
+            "length_utf16": 78
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Upstream macOS user settings location only; not a current AngbandOS path."
+        },
+        {
+          "passage_id": "ANG-0011:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1962,
+            "length_utf16": 56
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Upstream Linux user settings location only; not a current AngbandOS path."
+        },
+        {
+          "passage_id": "ANG-0011:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2020,
+            "length_utf16": 46
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Upstream Windows portable user settings location only; not a current AngbandOS path."
+        },
+        {
+          "passage_id": "ANG-0011:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2068,
+            "length_utf16": 47
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2117,
+            "length_utf16": 329
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Compare initialization defaults, fonts and optional graphics applying after character load/birth."
+        },
+        {
+          "passage_id": "ANG-0011:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2448,
+            "length_utf16": 63
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 2513,
+            "length_utf16": 313
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify scope and precedence: shared window config, race, class and character name."
+        },
+        {
+          "passage_id": "ANG-0011:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 2828,
+            "length_utf16": 122
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify class-specific keymap loading."
+        },
+        {
+          "passage_id": "ANG-0011:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2952,
+            "length_utf16": 138
+          },
+          "targets": [
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify individual preference command entry interface."
+        },
+        {
+          "passage_id": "ANG-0011:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 3092,
+            "length_utf16": 140
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify whether changing presentation requires explicit redraw.",
+          "parallel_evidence": [
+            "ANG-0009:101"
+          ]
+        },
+        {
+          "passage_id": "ANG-0011:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 3234,
+            "length_utf16": 13
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 3249,
+            "length_utf16": 29
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 3280,
+            "length_utf16": 897
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify ignore-and-drop, temporary global reveal, per-object restoration and visible status text.",
+          "parallel_evidence": [
+            "ANG-0009:13",
+            "ANG-0009:47"
+          ]
+        },
+        {
+          "passage_id": "ANG-0011:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 4179,
+            "length_utf16": 276
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Separate wearables’ quality/enhancement filters from other item types."
+        },
+        {
+          "passage_id": "ANG-0011:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 4457,
+            "length_utf16": 230
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify quality and enhancement filters separately and combined."
+        },
+        {
+          "passage_id": "ANG-0011:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 4689,
+            "length_utf16": 25
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 4716,
+            "length_utf16": 57
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify negative-stat bad-quality classification."
+        },
+        {
+          "passage_id": "ANG-0011:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 4775,
+            "length_utf16": 72
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify neutral nonmagical classification."
+        },
+        {
+          "passage_id": "ANG-0011:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 4849,
+            "length_utf16": 148
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify positive numerical bonus versus excluded special properties."
+        },
+        {
+          "passage_id": "ANG-0011:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 4999,
+            "length_utf16": 60
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "cat/fixed-artifacts",
+              "section": "Angband Catalog",
+              "article": "Fixed Artifacts"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify threshold that preserves artifacts only."
+        },
+        {
+          "passage_id": "ANG-0011:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 5062,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 5079,
+            "length_utf16": 33
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 5114,
+            "length_utf16": 308
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify manual notes versus auto-inscribing on discovery.",
+          "parallel_evidence": [
+            "ANG-0009:43",
+            "ANG-0009:72"
+          ]
+        },
+        {
+          "passage_id": "ANG-0011:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 5424,
+            "length_utf16": 89
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify recharge warning syntax and observable event.",
+          "parallel_evidence": [
+            "ANG-0010:32"
+          ]
+        },
+        {
+          "passage_id": "ANG-0011:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 5515,
+            "length_utf16": 618
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify automatic pickup, numeric cap and existing-stack requirement."
+        },
+        {
+          "passage_id": "ANG-0011:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 6135,
+            "length_utf16": 284
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify command-specific and blanket safety confirmations."
+        },
+        {
+          "passage_id": "ANG-0011:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 6421,
+            "length_utf16": 186
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify repeated confirmation tags do not silently collapse or consume potion."
+        },
+        {
+          "passage_id": "ANG-0011:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 6609,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify compound safety tags combine for different actions."
+        },
+        {
+          "passage_id": "ANG-0011:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 6734,
+            "length_utf16": 128
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify protective confirm for Recall scroll to avoid accidental transport."
+        },
+        {
+          "passage_id": "ANG-0011:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 6864,
+            "length_utf16": 525
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify stable digit alias by command and duplicate resolution."
+        },
+        {
+          "passage_id": "ANG-0011:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 7391,
+            "length_utf16": 232
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify device-specific digit bindings without assuming upstream keyset."
+        },
+        {
+          "passage_id": "ANG-0011:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 7625,
+            "length_utf16": 631
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/casting",
+              "section": "Game Reference",
+              "article": "Casting"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify stable book selection avoids unexpectedly using an unrelated book."
+        },
+        {
+          "passage_id": "ANG-0011:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 8258,
+            "length_utf16": 711
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Upstream quiver includes designated slots, duplicate priority, and differences between keysets; verify system availability and note divergence if absent.",
+          "parallel_evidence": [
+            "ANG-0009:11"
+          ]
+        },
+        {
+          "passage_id": "ANG-0011:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 8971,
+            "length_utf16": 324
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify worn-item confirmation conditioned on command, and pack exemption."
+        },
+        {
+          "passage_id": "ANG-0011:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 9297,
+            "length_utf16": 157
+          },
+          "targets": [
+            {
+              "article_id": "gr/inscriptions",
+              "section": "Game Reference",
+              "article": "Inscriptions"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify worn-item wildcard and scope."
+        },
+        {
+          "passage_id": "ANG-0011:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 9457,
+            "length_utf16": 37
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 9496,
+            "length_utf16": 65
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 9563,
+            "length_utf16": 657
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify assignment, visibility and controls per front end, not merely core option existence.",
+          "parallel_evidence": [
+            "ANG-0010:61"
+          ]
+        },
+        {
+          "passage_id": "ANG-0011:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 10222,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify available secondary information choices independently of specific client setup."
+        },
+        {
+          "passage_id": "ANG-0011:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 10338,
+            "length_utf16": 12
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 10352,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 10369,
+            "length_utf16": 375
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/macros",
+              "section": "User Interface",
+              "article": "Macros"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Distinguish one-key expand-to-many from other macro systems; verify bypass and available triggers."
+        },
+        {
+          "passage_id": "ANG-0011:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 10746,
+            "length_utf16": 952
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify query, remove, replace, build, undo and confirm flow."
+        },
+        {
+          "passage_id": "ANG-0011:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 11700,
+            "length_utf16": 363
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify prompt suppression in a sequence; distinguish command text from host keystrokes."
+        },
+        {
+          "passage_id": "ANG-0011:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 12065,
+            "length_utf16": 421
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify per-keyset action interpretation and same-key binding scopes."
+        },
+        {
+          "passage_id": "ANG-0011:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 12488,
+            "length_utf16": 165
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/macros",
+              "section": "User Interface",
+              "article": "Macros"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify nesting/recursion policy and distinction from regular replay."
+        },
+        {
+          "passage_id": "ANG-0011:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 12655,
+            "length_utf16": 352
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Upstream menu edits apply until exit unless separately saved; preserve comparison with legacy persistence description.",
+          "parallel_evidence": [
+            "ANG-0004:14",
+            "AOS-0830:2"
+          ],
+          "verification_issue_key": "KEYMAP-PERSISTENCE"
+        },
+        {
+          "passage_id": "ANG-0011:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 13009,
+            "length_utf16": 736
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify modifier representation, physical keypad handling and shift/control shortcuts."
+        },
+        {
+          "passage_id": "ANG-0011:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 13747,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify combined-modifier serialized examples and layout effects."
+        },
+        {
+          "passage_id": "ANG-0011:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 13848,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify bracketed special-key name notation."
+        },
+        {
+          "passage_id": "ANG-0011:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 13941,
+            "length_utf16": 54
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify combined modifiers with function/tab keys."
+        },
+        {
+          "passage_id": "ANG-0011:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 13997,
+            "length_utf16": 30
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify Escape support and serialized spelling."
+        },
+        {
+          "passage_id": "ANG-0011:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 14029,
+            "length_utf16": 120
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify whether editing preference files is actually applicable."
+        },
+        {
+          "passage_id": "ANG-0011:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 14151,
+            "length_utf16": 51
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify storage fields for action and trigger."
+        },
+        {
+          "passage_id": "ANG-0011:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 14204,
+            "length_utf16": 157
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify action-before-trigger ordering and keyset IDs."
+        },
+        {
+          "passage_id": "ANG-0011:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 14363,
+            "length_utf16": 36
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Native one-keyset sample; treat as RST syntax evidence only."
+        },
+        {
+          "passage_id": "ANG-0011:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 14401,
+            "length_utf16": 231
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify multi-trigger association and support across keysets."
+        },
+        {
+          "passage_id": "ANG-0011:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 14634,
+            "length_utf16": 57
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Native cross-keyset sample; not a current configuration template."
+        },
+        {
+          "passage_id": "ANG-0011:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 14693,
+            "length_utf16": 233
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify preinstalled direction bindings and precedence."
+        },
+        {
+          "passage_id": "ANG-0011:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 14928,
+            "length_utf16": 272
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/macros",
+              "section": "User Interface",
+              "article": "Macros"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify compound actions and stable spellbook addressing."
+        },
+        {
+          "passage_id": "ANG-0011:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 15202,
+            "length_utf16": 885
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/macros",
+              "section": "User Interface",
+              "article": "Macros"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify early abort on disturbance, invalid input, missing prerequisite or declined prompt, plus permitted null actions."
+        },
+        {
+          "passage_id": "ANG-0011:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 16089,
+            "length_utf16": 863
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/macros",
+              "section": "User Interface",
+              "article": "Macros"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify Escape-first interruption works for selection prompts versus text and yes/no; later macro keys not consumed."
+        },
+        {
+          "passage_id": "ANG-0011:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 16954,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 16971,
+            "length_utf16": 203
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify per-client color editor presence and effect."
+        },
+        {
+          "passage_id": "ANG-0011:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 17176,
+            "length_utf16": 257
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify palette navigation, RGB adjustment and persistence."
+        },
+        {
+          "passage_id": "ANG-0011:77",
+          "ordinal": 77,
+          "locator": {
+            "start_utf16": 17436,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:78",
+          "ordinal": 78,
+          "locator": {
+            "start_utf16": 17453,
+            "length_utf16": 303
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "reconciled-official-lineage-verification-required",
+          "notes": "Verify entity presentation controls through knowledge screens.",
+          "parallel_evidence": [
+            "ANG-0009:91"
+          ]
+        },
+        {
+          "passage_id": "ANG-0011:79",
+          "ordinal": 79,
+          "locator": {
+            "start_utf16": 17758,
+            "length_utf16": 144
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify graphics tile changes versus text palette behavior; compare broader attr/char edit claim.",
+          "verification_issue_key": "TEXT-GLYPH-EDITING"
+        },
+        {
+          "passage_id": "ANG-0011:80",
+          "ordinal": 80,
+          "locator": {
+            "start_utf16": 17904,
+            "length_utf16": 140
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Verify visual changes persist and scope can be selected."
+        },
+        {
+          "passage_id": "ANG-0011:81",
+          "ordinal": 81,
+          "locator": {
+            "start_utf16": 18046,
+            "length_utf16": 22
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:82",
+          "ordinal": 82,
+          "locator": {
+            "start_utf16": 18070,
+            "length_utf16": 35
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:83",
+          "ordinal": 83,
+          "locator": {
+            "start_utf16": 18107,
+            "length_utf16": 415
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            }
+          ],
+          "disposition": "official-baseline-verification-required",
+          "notes": "Separate client-managed presentation and persistence from common game behavior; inventory compare only."
+        },
+        {
+          "passage_id": "ANG-0011:84",
+          "ordinal": 84,
+          "locator": {
+            "start_utf16": 18524,
+            "length_utf16": 15
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:85",
+          "ordinal": 85,
+          "locator": {
+            "start_utf16": 18541,
+            "length_utf16": 831
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Windows-only upstream defaults, save on close, pane visibility, geometry and fonts; not current client instructions."
+        },
+        {
+          "passage_id": "ANG-0011:86",
+          "ordinal": 86,
+          "locator": {
+            "start_utf16": 19374,
+            "length_utf16": 430
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Windows upstream pane content shortcut and reset-layout behavior."
+        },
+        {
+          "passage_id": "ANG-0011:87",
+          "ordinal": 87,
+          "locator": {
+            "start_utf16": 19806,
+            "length_utf16": 345
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Windows upstream alternate drawing algorithm and Vista-era compatibility."
+        },
+        {
+          "passage_id": "ANG-0011:88",
+          "ordinal": 88,
+          "locator": {
+            "start_utf16": 20153,
+            "length_utf16": 854
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Windows upstream font tile dimensions and automatic sizing precedence."
+        },
+        {
+          "passage_id": "ANG-0011:89",
+          "ordinal": 89,
+          "locator": {
+            "start_utf16": 21009,
+            "length_utf16": 1327
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Windows upstream text/graphics switching, tile multipliers and aspect ratios."
+        },
+        {
+          "passage_id": "ANG-0011:90",
+          "ordinal": 90,
+          "locator": {
+            "start_utf16": 22338,
+            "length_utf16": 238
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Windows upstream executable-adjacent INI replay; not an AngbandOS path."
+        },
+        {
+          "passage_id": "ANG-0011:91",
+          "ordinal": 91,
+          "locator": {
+            "start_utf16": 22578,
+            "length_utf16": 7
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:92",
+          "ordinal": 92,
+          "locator": {
+            "start_utf16": 22587,
+            "length_utf16": 482
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "X11 upstream CLI subwindow count and environment configuration."
+        },
+        {
+          "passage_id": "ANG-0011:93",
+          "ordinal": 93,
+          "locator": {
+            "start_utf16": 23071,
+            "length_utf16": 435
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "X11 upstream per-window font, offsets, rows and columns."
+        },
+        {
+          "passage_id": "ANG-0011:94",
+          "ordinal": 94,
+          "locator": {
+            "start_utf16": 23508,
+            "length_utf16": 7
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:95",
+          "ordinal": 95,
+          "locator": {
+            "start_utf16": 23517,
+            "length_utf16": 314
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL upstream composite window and status bar buttons."
+        },
+        {
+          "passage_id": "ANG-0011:96",
+          "ordinal": 96,
+          "locator": {
+            "start_utf16": 23833,
+            "length_utf16": 742
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL upstream version dialog, terminal selection/visibility, font, fullscreen/tiles and save-exit actions."
+        },
+        {
+          "passage_id": "ANG-0011:97",
+          "ordinal": 97,
+          "locator": {
+            "start_utf16": 24577,
+            "length_utf16": 247
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL upstream dragging and resizing."
+        },
+        {
+          "passage_id": "ANG-0011:98",
+          "ordinal": 98,
+          "locator": {
+            "start_utf16": 24826,
+            "length_utf16": 468
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL upstream graphics confirmation and text mode."
+        },
+        {
+          "passage_id": "ANG-0011:99",
+          "ordinal": 99,
+          "locator": {
+            "start_utf16": 25296,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL upstream frontend-specific persistence and automatic loading."
+        },
+        {
+          "passage_id": "ANG-0011:100",
+          "ordinal": 100,
+          "locator": {
+            "start_utf16": 25575,
+            "length_utf16": 9
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:101",
+          "ordinal": 101,
+          "locator": {
+            "start_utf16": 25586,
+            "length_utf16": 483
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream single placement per subwindow across primary and additional windows."
+        },
+        {
+          "passage_id": "ANG-0011:102",
+          "ordinal": 102,
+          "locator": {
+            "start_utf16": 26071,
+            "length_utf16": 176
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream per-window menu layout."
+        },
+        {
+          "passage_id": "ANG-0011:103",
+          "ordinal": 103,
+          "locator": {
+            "start_utf16": 26249,
+            "length_utf16": 351
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream pane toggles and main-window exception."
+        },
+        {
+          "passage_id": "ANG-0011:104",
+          "ordinal": 104,
+          "locator": {
+            "start_utf16": 26602,
+            "length_utf16": 829
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream move/size modes that suspend game input."
+        },
+        {
+          "passage_id": "ANG-0011:105",
+          "ordinal": 105,
+          "locator": {
+            "start_utf16": 27433,
+            "length_utf16": 634
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream font, tiles, purpose, borders, opacity and z-order."
+        },
+        {
+          "passage_id": "ANG-0011:106",
+          "ordinal": 106,
+          "locator": {
+            "start_utf16": 28069,
+            "length_utf16": 284
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream per-window fullscreen control."
+        },
+        {
+          "passage_id": "ANG-0011:107",
+          "ordinal": 107,
+          "locator": {
+            "start_utf16": 28355,
+            "length_utf16": 794
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 keypad modifier binds keypad input but may conflict with nonstandard layouts; source cites a version-specific issue."
+        },
+        {
+          "passage_id": "ANG-0011:108",
+          "ordinal": 108,
+          "locator": {
+            "start_utf16": 29151,
+            "length_utf16": 825
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream menu shortcuts, keyboard navigation, activation and additional windows."
+        },
+        {
+          "passage_id": "ANG-0011:109",
+          "ordinal": 109,
+          "locator": {
+            "start_utf16": 29978,
+            "length_utf16": 223
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream About, diagnostics and save-exit entries."
+        },
+        {
+          "passage_id": "ANG-0011:110",
+          "ordinal": 110,
+          "locator": {
+            "start_utf16": 30203,
+            "length_utf16": 279
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "SDL2 upstream frontend-specific settings file and reload."
+        },
+        {
+          "passage_id": "ANG-0011:111",
+          "ordinal": 111,
+          "locator": {
+            "start_utf16": 30484,
+            "length_utf16": 7
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Native heading, anchor or list transition."
+        },
+        {
+          "passage_id": "ANG-0011:112",
+          "ordinal": 112,
+          "locator": {
+            "start_utf16": 30493,
+            "length_utf16": 729
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "macOS upstream placement, pane closure/reopen and content prerequisite."
+        },
+        {
+          "passage_id": "ANG-0011:113",
+          "ordinal": 113,
+          "locator": {
+            "start_utf16": 31224,
+            "length_utf16": 301
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "macOS upstream per-window font dialog."
+        },
+        {
+          "passage_id": "ANG-0011:114",
+          "ordinal": 114,
+          "locator": {
+            "start_utf16": 31527,
+            "length_utf16": 771
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "macOS upstream ASCII and graphical tile scaling."
+        },
+        {
+          "passage_id": "ANG-0011:115",
+          "ordinal": 115,
+          "locator": {
+            "start_utf16": 32300,
+            "length_utf16": 506
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "macOS upstream preferences persistence, stored path and reset context."
+        },
+        {
+          "passage_id": "ANG-0011:116",
+          "ordinal": 116,
+          "locator": {
+            "start_utf16": 32808,
+            "length_utf16": 36
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Upstream reset command; not a current AngbandOS procedure."
+        },
+        {
+          "passage_id": "ANG-0011:117",
+          "ordinal": 117,
+          "locator": {
+            "start_utf16": 32846,
+            "length_utf16": 105
+          },
+          "targets": [],
+          "disposition": "upstream-platform-reference",
+          "notes": "Upstream reset removes saved/cached preferences."
+        }
+      ]
+    }
+  ]
+}
