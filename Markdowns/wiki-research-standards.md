@@ -5,7 +5,7 @@ Branch: dev. Production promotion is manual.
 Related: [Content and publishing architecture](angbandos-wiki-content-and-publishing-architecture.md).
 
 ## Scope and editorial policy
-Populate Getting Started, Game Reference (formerly Game Guide), and Angband Catalog using the approved TOC. Getting Started teaches practical progression; Game Reference explains mechanics; Angband Catalog identifies actual game entities. The original WordPress articles will be replaced with newly authored content, not migrated as finished articles. Preserve Downloads and Play Now destinations. Work on wiki-qa drafts; do not change production until approved. Preserve relevant legacy URLs with redirects.
+Populate Getting Started, Game Reference (formerly Game Guide), Angband Catalog, and User Interface as needed using the approved TOC. Getting Started teaches practical progression; Game Reference explains mechanics; Angband Catalog identifies actual game entities. The original WordPress articles will be replaced with newly authored content, not migrated as finished articles. Preserve Downloads and Play Now destinations. Work on wiki-qa drafts; do not change production until approved. Preserve relevant legacy URLs with redirects.
 
 Exclude Cthangband-specific sources, terminology, articles, historical commentary and references from the active corpus and published content. **The term `Cthangband` is strictly prohibited in all AngbandOS Wiki documentation, including drafts and published articles, regardless of capitalization.** This prohibition applies to titles, body text, headings, captions, alternative text, citations, references, bibliographies, metadata, link labels and URLs embedded in articles. Do not mention the term even in historical explanations or comparisons. Validate documentation case-insensitively before publication and reject any occurrence. The internal exclusion policy itself and the immutable historical source archive are not Wiki documentation and are exempt solely for policy enforcement and archival integrity. An immutable original Wiki archive may retain historical material verbatim, but excluded material must not enter the active research corpus or new articles. Document inherited mechanics solely as current AngbandOS mechanics verified against implementation.
 
@@ -46,7 +46,7 @@ Generate article References from actually used, publicly citable matrix entries 
 1. A: Collect and archive source documents.
 2. B: Inventory and index sources.
 3. C: Extract and classify meaningful topics.
-4. D: Build content-to-TOC matrix for the three sections.
+4. D: Build content-to-TOC matrix for the four in-scope sections.
 5. E: Report unmapped topics and recommendations.
 6. F: Report conflicting, obsolete and excluded material.
 7. G: Propose TOC revisions.
@@ -72,3 +72,6 @@ Approved 2026-12-14: Markdown normalization is deferred and is not a prerequisit
 
 ## Research conflict precedence
 Approved 2026-12-14: Whenever official Angband documentation conflicts with the original AngbandOS Wiki, prefer official Angband documentation as the research baseline. Record the rejected legacy claim and official source locator. Current AngbandOS implementation and configuration remain authoritative for actual game behavior; verify the baseline in Phase 1I before publication. Absence of an official counterpart is not a conflict and does not establish that a legacy claim is false.
+
+## Expanded research scope and calculation ownership
+Approved 2026-12-14: User Interface is now in scope for topic extraction, source mapping and article population as needed. Keyboard assignments, keysets, command input and interface customization belong to User Interface. Gameplay calculations and numerical formulas belong to Angband Catalog and will be updated later against the implementation and configurations; retain their source references and mark numerical verification deferred. Game Reference explains mechanics conceptually and may link to Catalog calculations. Existing TOC approval requirements remain in force; propose new articles where needed rather than silently changing the TOC. Game Designer and AngbandOS Developer remain deferred.
