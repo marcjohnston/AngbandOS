@@ -1,0 +1,246 @@
+{
+  "source": "production public rendered article HTML",
+  "retrieved": "2026-12-14",
+  "documents": [
+    {
+      "id": 726,
+      "status": "publish",
+      "date": "2023-05-25T01:44:21",
+      "modified": "2023-07-09T19:01:38",
+      "link": "https://angbandos.skarstech.com/wiki/surviving-to-clvl-31-dlvl-36/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Surviving to Dungeon Level 31 / 36",
+      "content": "\n<p class=\"wp-block-paragraph\">Additional tips learned from various failed attempts. Still have not beat angband, but making considerable progress of late, particularly with my (now) current character.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n"
+    },
+    {
+      "id": 724,
+      "status": "publish",
+      "date": "2023-05-25T01:43:52",
+      "modified": "2023-05-25T02:01:31",
+      "link": "https://angbandos.skarstech.com/wiki/face-palm-tips/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Face-palm Tips",
+      "content": "\n<p class=\"wp-block-paragraph\">The preceding is good advice; however, it does not offer much more than generalizations, albeit valid, for the “intermediate” (?) player. The following is intended to state what many perceive to be blatantly obvious, hence “you did WHAT!” face-palm deaths. This really should be cleaned up and refactored, but placing here for now.</p>\n\n\n\n<p class=\"wp-block-paragraph\">WARNING. I have yet to defeat Angband. This is a compilation of some of the better tips I’ve learned while trying to explore the depths… (to Level ~35). Additional advice would be greatly appreciated!</p>\n\n\n\n<h3 class=\"wp-block-heading\"></h3>\n"
+    },
+    {
+      "id": 722,
+      "status": "publish",
+      "date": "2023-05-25T01:43:27",
+      "modified": "2023-05-25T01:43:29",
+      "link": "https://angbandos.skarstech.com/wiki/on-bad-luck/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "On Bad Luck",
+      "content": "\n<p class=\"wp-block-paragraph\">This is rule number one of Angband: don’t take unnecessary risks. If you take enough low-probability chances of death, you’ll never survive to fight Sauron. Such deaths are generally called ‘stupid’, but that’s not always accurate. Sometimes it’s just bad luck. But given enough chances, you are guaranteed to receive it. It’s the trick to extremely fast dives: the fewer moves you make, the less chance any one of them will be fatal, even if on average, your individual moves are riskier than in slower play. But the strategy applies more generally: unless you are exceedingly careful in play, messing around long enough at any one depth guarantees that something bad will eventually happen.</p>\n"
+    },
+    {
+      "id": 720,
+      "status": "publish",
+      "date": "2023-05-25T01:43:08",
+      "modified": "2023-05-25T01:51:09",
+      "link": "https://angbandos.skarstech.com/wiki/plan-to-be-deep/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Plan to be deep",
+      "content": "\n<p class=\"wp-block-paragraph\">Always make sure to have a scroll of recall, even on your first trip into the dungeon. Monsters and items at dl 5 (250’) and deeper are much (~100x) more valuable than items at dl 1. (The example above may be contrived, but it is representative.)</p>\n\n\n\n<p class=\"wp-block-paragraph\">To survive deep(er) you will want:</p>\n\n\n\n<ol class=\"wp-block-list\">\n<li>Escapes:</li>\n</ol>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<ul class=\"wp-block-list\">\n<li>3+ ?Phase Door</li>\n\n\n\n<li>1 ?Recall</li>\n</ul>\n</blockquote>\n\n\n\n<ol class=\"wp-block-list\" start=\"2\">\n<li>Protection from secondary effects (confusion, blindness, poison)</li>\n</ol>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<ul class=\"wp-block-list\">\n<li>1 !CLW (for identification and blindness)</li>\n\n\n\n<li>1+ !CSW (for identification and confusion)</li>\n</ul>\n</blockquote>\n\n\n\n<ol class=\"wp-block-list\" start=\"3\">\n<li>Buffing</li>\n</ol>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<ul class=\"wp-block-list\">\n<li>1 !Hero (for protection from fear.)</li>\n</ul>\n</blockquote>\n\n\n\n<ol class=\"wp-block-list\" start=\"4\">\n<li>Ranged attack to soften up a (single) unique</li>\n</ol>\n\n\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<ul class=\"wp-block-list\">\n<li>~5 Flasks of Oil to kill dangerous and/or valuable monsters (throw oil for damage with the&nbsp;<code>v</code>&nbsp;throw command)</li>\n\n\n\n<li>~10-20 Iron shots (or arrows for Rangers) to throw at non-dangerous monsters with annoying side effects. (Stat drainers and acid damagers that are between you and the stairs down.) extra arrows for a ranger (shoot arrows with the&nbsp;<code>f</code>&nbsp;fire command.) Shots can be reused; oil can’t.</li>\n</ul>\n</blockquote>\n\n\n\n<ol class=\"wp-block-list\" start=\"5\">\n<li>Armor</li>\n</ol>\n\n\n\n<p class=\"wp-block-paragraph\">Don’t bother buying armor &#8211; it’s very expensive in comparison to AC. You will find it in the dungeon soon enough.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Your starting equipment will include more than enough food and illumination for the first trip down.</p>\n"
+    },
+    {
+      "id": 718,
+      "status": "publish",
+      "date": "2023-05-25T01:42:41",
+      "modified": "2023-05-25T01:42:43",
+      "link": "https://angbandos.skarstech.com/wiki/fighting-power/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Fighting Power",
+      "content": "\n<p class=\"wp-block-paragraph\">Buy a light weapon that gives you the maximum possible blows, with the highest dice available. This is generally a Rapier, Main Gauche, or Dagger. If these are not available, you may be better off quitting and restarting.</p>\n"
+    },
+    {
+      "id": 709,
+      "status": "publish",
+      "date": "2023-05-25T01:29:46",
+      "modified": "2023-05-25T01:48:06",
+      "link": "https://angbandos.skarstech.com/wiki/the-basics-2/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "The basics",
+      "content": "\n<p class=\"wp-block-paragraph\">As borrowed from a classic rgra post, there’s not much that you actually have to do. Your one and only mission is to slay Morgoth on dungeon level 100. In order to get there, you need to go down a lot of stairs and kill Sauron on dungeon level 99. That’s about it – everything else is optional. Of course, before you can kill Sauron you’ll need lots of experience and good equipment, but by the time you get that deep you’ll have both. Just see to it that you don’t die along the way.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The one and most important thing you need to get in your head is that you can’t possibly kill every monster on every level. Think of the game as forays into the dungeon from which you want to return with cool stuff; think of the shallower levels as obstacles you need to overcome on your way deeper into the dungeon; or whatever you like. Just never-ever think of it as a killing spree. Until you find Sauron, your task is to survive and eventually get to level 99.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The next point is that you don’t need to fight any particular monster (other than the big two). Yes, there might be a rather impressive hoard in that vault – but if the monsters guarding it are too many or too fierce, well, just give it a pass. Angband offers an endless supply of monsters and treasure and everything. There will always be another day – provided you live to see another day. Sometimes you just have to bug out and run for your life.</p>\n\n\n\n<p class=\"wp-block-paragraph\">So, let me recap, the vital points of Angband are:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>go down a lot of stairs</li>\n\n\n\n<li>kill Sauron (dl 99)</li>\n\n\n\n<li>kill Morgoth (dl 100)</li>\n\n\n\n<li>Quick start</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">From this point, the guide assumes that you are playing a fighting class (warrior, ranger, rogue or paladin) and race (Dunedain, High-Elf, Dwarf, Half-Orc, Half-Troll.) First, use the ‘cost-based’ stats selection, and create a character with 3 or 4 blows (Don’t pick a class/race combinations, like Dwarf Ranger, that can only get 2 blows.)</p>\n\n\n\n<p class=\"wp-block-paragraph\">First, set your stats to get maximum blows. If you have a combination with good dexterity, select 18/10 dexterity, and then set your strength to 17 or 18. Set your spell-casting stat to something low but usable (~12), and spend the rest on constitution. For a beginning character, constitution is least important, because it doesn’t add significant HP until well above 18.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Example character:</p>\n\n\n\n<pre class=\"wp-block-preformatted\"> [Angband 3.5.0 Character Dump]\n\nName   Anar         Age            102          Self  RB  CB  EB   Best\nSex    Female       Height       5'11\"   STR:     17  +1  +0  +0     18\nRace   High-Elf     Weight    14st 0lb   INT:     10  +3  +2  +0     15\nClass  Ranger       Turns used:          WIS:     10  -1  -2  +0      7\nTitle  Runner       Game             1   DEX:     18  +3  +1  +0  18/40\nHP     14/14        Standard         0   CON:     10  +1  -1  +0     10\nSP     0/0          Resting          0\n\nLevel                  1    Armor        [0,+2]    Saving Throw     49%\nCur Exp                0                           Stealth         Good\nMax Exp                0    Melee        1d4,+2    Disarming        36%\nAdv Exp               23    To-hit        23,+4    Magic Devices     55\n                            Blows      2.0/turn    Perception   1 <strong>in</strong> 20\nGold                 139                           Searching        27%\nBurden          18.5 lbs    Shoot to-dam     +0    Infravision    40 ft\nSpeed             Normal    To-hit        33,+4\nMax Depth           Town    Shots        1/turn\n</pre>\n"
+    },
+    {
+      "id": 649,
+      "status": "publish",
+      "date": "2023-05-23T03:49:56",
+      "modified": "2023-05-23T03:49:58",
+      "link": "https://angbandos.skarstech.com/wiki/command-counts-2/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Command Counts",
+      "content": "\n<p class=\"wp-block-paragraph\">Some commands can be executed a fixed number of times by preceding them with a count. Counted commands will execute until the count expires, until you type any character, or until something significant happens, such as being attacked. Thus, a counted command doesn’t work to attack another creature. While the command is being repeated, the number of times left to be repeated will flash by on the line at the bottom of the screen.</p>\n\n\n\n<p class=\"wp-block-paragraph\">To give a count to a command, type&nbsp;<code>0</code>, the repeat count, and then the command. If you want to give a movement command and you are using the original command set (where the movement commands are digits), press space after the count and you will be prompted for the command.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Counted commands are very useful for time consuming commands, as they automatically terminate on success, or if you are attacked. You may also terminate any counted command (or resting or running), by typing any character. This character is ignored, but it is safest to use a ‘SPACE’ or ‘ESCAPE’ which are always ignored as commands in case you type the command just after the count expires.</p>\n"
+    },
+    {
+      "id": 647,
+      "status": "publish",
+      "date": "2023-05-23T03:49:38",
+      "modified": "2023-05-23T03:49:40",
+      "link": "https://angbandos.skarstech.com/wiki/special-keys-2/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Special Keys",
+      "content": "\n<p class=\"wp-block-paragraph\">Certain special keys may be intercepted by the operating system or the host machine, causing unexpected results. In general, these special keys are control keys, and often, you can disable their special effects.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you are playing on a UNIX or similar system, then Ctrl-c will interrupt Angband. The second and third interrupt will induce a warning bell, and the fourth will induce both a warning bell and a special message, since the fifth will either quit without saving (if Angband was compiled without the SETGID option which puts the save files in a shared location for all users) or kill your character (if Angband was compiled with the SETGID option). Also, ‘Ctrl-z’ will suspend the game, and return you to the original command shell, until you resume the game with the ‘fg’ command. The ‘Ctrl-\\’ and ‘Ctrl-d’ and ‘Ctrl-s’ keys should not be intercepted.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It is often possible to specify “control-keys” without actually pressing the control key, by typing a caret (<code>^</code>) followed by the key. This is useful for specifying control-key commands which might be caught by the operating system as explained above.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Pressing backslash (<code>\\</code>) before a command will bypass all keymaps, and the next keypress will be interpreted as an “underlying command” key, unless it is a caret (<code>^</code>), in which case the keypress after that will be turned into a control-key and interpreted as a command in the underlying angband keyset. For example, the sequence&nbsp;<code>\\</code>&nbsp;+&nbsp;<code>.</code>&nbsp;+&nbsp;<code>6</code>&nbsp;will always mean “run east”, even if the&nbsp;<code>.</code>&nbsp;key has been mapped to a different underlying command.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The&nbsp;<code>0</code>&nbsp;and&nbsp;<code>^</code>&nbsp;and&nbsp;<code>\\</code>&nbsp;keys all have special meaning when entered at the command prompt, and there is no “useful” way to specify any of them as an “underlying command”, which is okay, since they would have no effect.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For many input requests or queries, the special character ESCAPE will abort the command. The ‘[y/n]’ prompts may be answered with&nbsp;<code>y</code>&nbsp;or&nbsp;<code>n</code>, or ‘ESCAPE’. The ‘-more-’ message prompts may be cleared (after reading the displayed message) by pressing ‘ESCAPE’, ‘SPACE’, ‘RETURN’, ‘LINEFEED’, or by any keypress, if the “quick_messages” option is turned on.</p>\n"
+    },
+    {
+      "id": 645,
+      "status": "publish",
+      "date": "2023-05-23T03:49:10",
+      "modified": "2023-05-23T03:49:13",
+      "link": "https://angbandos.skarstech.com/wiki/user-pref-file-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "User Pref File Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Interact with options</strong> (<code>=</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Allow you to interact with options. Note that using the “cheat” options may mark your savefile as unsuitable for the high score list. The “window” options allow you to specify what should be drawn in any of the special sub-windows (not available on all platforms). See the help files ‘customize.txt’ and ‘options.txt’ for more info. You can also interact with keymaps under this menu.Interact with keymaps &#8211; option submenu</p>\n\n\n\n<p class=\"wp-block-paragraph\">Allow you to interact with keymaps. You may load or save keymaps from user pref files, or define keymaps. You must define a “current action”, shown at the bottom of the screen, before you attempt to use any of the “create macro” commands, which use that “current action” as their action.Interact with visuals &#8211; option submenu</p>\n\n\n\n<p class=\"wp-block-paragraph\">Allow you to interact with visuals. You may load or save visuals from user pref files, or modify the attr/char mappings for the monsters, objects, and terrain features. You must use the “redraw” command (‘^r’) to redraw the map after changing attr/char mappings. NOTE: It is generally easier to modify visuals via the “knowledge” menus.Interact with colors &#8211; option submenu</p>\n\n\n\n<p class=\"wp-block-paragraph\">Allow the user to interact with colors. This command only works on some systems. NOTE: It is commonly used to brighten the ‘Light Dark’ color (eg. Cave Spiders) on displays with bad alpha settings.</p>\n"
+    },
+    {
+      "id": 642,
+      "status": "publish",
+      "date": "2023-05-23T03:48:36",
+      "modified": "2023-05-23T03:48:50",
+      "link": "https://angbandos.skarstech.com/wiki/extra-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Extra Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Toggle Choice Windo</strong>w (‘^e’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Toggles the display in any sub-windows (if available) which are displaying your inventory or equipment.Redraw Screen (‘^r’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command adapts to various changes in global options, and redraws all of the windows. It is normally only necessary in abnormal situations, such as after changing the visual attr/char mappings, or enabling “graphics” mode.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Save screen dump </strong>(<code>)</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command dumps a “snap-shot” of the current screen to a file, including encoded color information. The command has two variants: </p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>html, suitable for viewing in a web browser.</li>\n\n\n\n<li>forum embedded html for vBulletin, suitable for pasting in web forums like&nbsp;<a href=\"http://angband.oook.cz/forums\">http://angband.oook.cz/forums</a>.</li>\n</ul>\n"
+    },
+    {
+      "id": 640,
+      "status": "publish",
+      "date": "2023-05-23T03:46:54",
+      "modified": "2023-05-23T03:46:56",
+      "link": "https://angbandos.skarstech.com/wiki/help-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Help Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Help </strong>(<code>?</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Brings up the Angband on-line help system. Note that the help files are just text files in a particular format, and that other help files may be available on the Net. In particular, there are a variety of spoiler files which do not come with the standard distribution. Check the place you got Angband from or ask on the Angband forums, angband.oook.cz , about them.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Identify Symbol </strong>(<code>/</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Use this command to find out what a character stands for. For instance, by pressing ‘/.’, you can find out that the&nbsp;<code>.</code>&nbsp;symbol stands for a floor spot. When used with a symbol that represents creatures, the this command will tell you only what class of creature the symbol stands for, not give you specific information about a creature you can see. To get that, use the Look command.</p>\n\n\n\n<p class=\"wp-block-paragraph\">There are three special symbols you can use with the Identify Symbol command to access specific parts of your monster memory. Typing ‘Ctrl-a’ when asked for a symbol will recall details about all monsters, typing ‘Ctrl-u’ will recall details about all unique monsters, and typing ‘Ctrl-n’ will recall details about all non-unique monsters.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If the character stands for a creature, you are asked if you want to recall details. If you answer yes, information about the creatures you have encountered with that symbol is shown in the Recall window if available, or on the screen if not. You can also answer <code>k</code> to see the list sorted by number of kills, or <code>p</code> to see the list sorted by dungeon level the monster is normally found on. Pressing ‘ESCAPE’ at any point will exit this command.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Game Version </strong>(<code>V</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command will tell you what version of Angband you are using. For more information, see the ‘version.txt’ help file.</p>\n"
+    },
+    {
+      "id": 638,
+      "status": "publish",
+      "date": "2023-05-23T03:46:04",
+      "modified": "2023-05-23T03:46:06",
+      "link": "https://angbandos.skarstech.com/wiki/saving-and-exiting-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Saving and Exiting Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Save and Quit </strong>(‘Ctrl-x’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">To save your game so that you can return to it later, use this command. Save files will also be generated (hopefully) if the game crashes due to a system error. After you die, you can use your savefile to play again with the same options and such.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Save </strong>(‘Ctrl-s’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command saves the game but doesn’t exit Angband. Use this frequently if you are paranoid about having your computer crash (or your power go out) while you are playing.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Quit </strong>(<code>Q</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Kills your character and exits Angband. You will be prompted to make sure you really want to do this, and then asked to verify that choice. Note that dead characters are dead forever.</p>\n"
+    },
+    {
+      "id": 636,
+      "status": "publish",
+      "date": "2023-05-23T03:45:39",
+      "modified": "2023-05-23T03:45:41",
+      "link": "https://angbandos.skarstech.com/wiki/game-status-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Game Status Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Character Description</strong> (<code>C</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Brings up a full description of your character, including your skill levels, your current and potential stats, and various other information. From this screen, you can change your name or use the file character description command to save your character status to a file. That command saves additional information, including your background, your inventory, and the contents of your house.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Check knowledge </strong>(<code>~</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command allows you to ask about the knowledge possessed by your character. Information that you can look up is:</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>objects</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Will display which objects your character is familiar with. For each type of object, allows you to change whether or not it is ignored, the representation of that type on the screen, or the inscription automatically applied to all objects of that type. Some types of objects your character will be familiar with from the start of the game. Others come in “flavors”, and your character must determine the effect of each “flavor” once for each such type of object. For a type of object with a known “flavor”, you be also be able to display a summary of what the object can do.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>runes</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Will display the “runes”, properties of enchanted objects, your character is familiar with. Allows you to change the inscription that is automatically appended to an object that has the rune. Once your character identifies a “rune” on one object, he or she will recognize that property on other objects.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>artifacts</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Will display all artifacts that your character has encountered. Normally, once an artifact is “generated” and “lost”, it can never again be found, and will become “known” to the player. With the “Lose artifacts when leaving level” option turned off, an artifact can never be “lost” until it is “known” to the player. In either case, any “known” artifacts not in the possession of the player will never again be “generated”.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>ego items</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Will display the “egos” your character has encountered. Each “ego” is a collection of enchantments that can appear on an object. “Egos” are often restricted to only a few specific types of objects.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>monsters</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Displays the kinds of monsters your current or previous characters have encountered. For each kind of monster, allows you to change its representation on the screen. Some monsters are “uniques” which can be only be killed once per game. For a “unique” that your current or previous characters have encountered, this will display whether that “unique” is still alive in this game.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>features</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Displays the types of map grids that can appear in the game. For each type, allows you to change its representation on the screen and how that representation changes depending on the amount of light present.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>traps</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Displays the types of traps that can appear in the game. For each type, allows you to change its representation on the screen and how that representation changes depending on the amount of light present.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>shapechange effects</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Provides a more detailed description of the “shapes”, magical effects from some spells and a few items which change the shape of your character’s body.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>stores and home</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Each of these will display the contents of the corresponding store or your player’s home at the time your character last visited the town. If your character is currently in town, what is displayed here will be the current contents.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>hall of fame</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Displays a list of current and past characters, sorted by how far they progressed.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>character history</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Displays a summary of what your current character has done.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>equippable comparison</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">This displays a summary of the known properties of the equippable items your character has access to, whether they are currently equipped, in your character’s pack, on the floor at your character’s current location, or in a store. Near the top of the display is a line, beginning with “@”, which summarizes the state of your character given his or her current equipment. Every line after that corresponds to an item, sorted by which equipment slot it can fill. The first character on each of those lines is the representation of that item as it would appear in the map if it was on the floor. After that is single character, “e” for equipped, “p” for pack, “f” for floor, “h” for home, and “s” for store, which indicates where the item is. The remainder of the line summarizes the properties of the object, with one property per column. In the default view, those properties are the resistances, flags, and modifiers present on the item; they appear in the same order (left to right) as they appear (top to bottom and then left to right) in the second part of the character description. You can toggle back and forth between that view and one that displays the effect of each item on your character’s key statistics by pressing ‘v’. You can use ‘c’ to cycle through which items, based on their location, are included in the display. The default is to show only the items that are equipped, in the pack, on the floor at your character’s current location, and in the home. The other options are: show only the items in stores other than the home, show all items, or show only those that equipped or in the pack. There are some additional commands, notably for filtering which items are displayed based on a particular property and for displaying the details about one or two items. To see what those additional commands are, use the ‘?’ key to bring up the in-game help for the equippable comparison.</p>\n"
+    },
+    {
+      "id": 634,
+      "status": "publish",
+      "date": "2023-05-23T03:44:25",
+      "modified": "2023-05-23T03:44:27",
+      "link": "https://angbandos.skarstech.com/wiki/message-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Message Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Repeat level feeling </strong>(‘^f’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Repeats the feeling about the monsters in the dungeon level that you got when you first entered the level. If you have explored enough of the level, you will also get a feeling about how good the treasures are.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>View previous messages </strong>(‘^p’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command shows you all the recent messages. You can scroll through them, or exit with ESCAPE.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Take notes </strong>(<code>:</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command allows you to take notes, which will then appear in your message list and your character history (prefixed with “Note:”).</p>\n"
+    },
+    {
+      "id": 632,
+      "status": "publish",
+      "date": "2023-05-23T03:43:57",
+      "modified": "2023-05-23T03:43:59",
+      "link": "https://angbandos.skarstech.com/wiki/looking-commands/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Looking Commands",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Full screen map</strong> (<code>M</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command will show a map of the entire dungeon, reduced by a factor of nine, on the screen. Only the major dungeon features will be visible because of the scale, so even some important objects may not show up on the map. This is particularly useful in locating where the stairs are relative to your current position, or for identifying unexplored areas of the dungeon.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Locate player on map </strong>(<code>L</code>) or <strong>Where is the player</strong> (<code>W</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command lets you scroll your map around, looking at all sectors of the current dungeon level, until you press escape, at which point the map will be re-centered on the player if necessary. To scroll the map around, simply press any of the “direction” keys. The top line will display the sector location, and the offset from your current sector.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Look around</strong> (<code>l</code>) or<strong> Examine things</strong> (<code>x</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command is used to look around at nearby monsters (to determine their type and health) and objects (to determine their type). It is also used to find out if a monster is currently inside a wall, and what is under the player. When you are looking at something, you may hit space for more details, or to advance to the next interesting monster or object, or minus (<code>-</code>) to go back to the previous monster or object, or a direction key to advance to the nearest interesting monster or object (if any) in that general direction, or <code>r</code> to recall information about the current monster race, or <code>q</code> or escape to stop looking around. You always start out looking at “yourself”.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Inspect an item</strong> (<code>I</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command lets you inspect an item. This will tell you things about the special powers of the object, as well as attack information for weapons. It will also tell you what resistances or abilities you have noticed for the item and if you have not yet completely identified all properties.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>List visible monsters</strong> (<code>[</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command lists all monsters that are visible to you, telling you how many there are of each kind. It also tells you whether they are asleep, and where they are (relative to you).</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>List visible items</strong> (<code>]</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command lists all items that are visible to you, telling you how of each there are and where they are on the level relative to your current location.</p>\n"
+    },
+    {
+      "id": 630,
+      "status": "publish",
+      "date": "2023-05-23T03:43:08",
+      "modified": "2023-05-23T03:43:10",
+      "link": "https://angbandos.skarstech.com/wiki/throwing-and-missile-weapons/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Throwing and Missile Weapons",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Fire an item</strong> (<code>f</code>) or <strong>Fire an item</strong> (<code>t</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This command will allow you to fire a missile from either your quiver or your inventory provided it is the appropriate ammunition for the current missile weapon you have equipped. You may not fire an item without a missile weapon equipped. Fired ammunition has a chance of breaking. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Fire default ammo at nearest</strong> (<code>h</code>) or (‘TAB’)</p>\n\n\n\n<p class=\"wp-block-paragraph\">If you have a missile weapon equipped and the appropriate ammunition in your quiver, you can use this command to fire at the nearest visible enemy. This command will cancel itself if you lack a launcher, ammunition or a visible target that is in range. The first ammunition of the correct type found in the quiver is used. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Throw an item </strong>(<code>v</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">You may throw any object carried by your character. Depending on the weight, it may travel across the room or drop down beside you. Only one object from a pile will be thrown at a time. Note that throwing an object will often cause it to break, so be careful! If you throw something at a creature, your chances of hitting it are determined by your plusses to hit, your ability at throwing, and the object’s plusses to hit. Some weapons are especially designed for throwing. Once the creature is hit, the object may or may not do any damage to it. Note that flasks of oil will do some fire damage to a monster on impact. If you are wielding a missile launcher compatible with the object you are throwing, then you automatically use the launcher to fire the missile with much higher range, accuracy, and damage, than you would get by just throwing the missile. Throw, like fire, requires a direction. Targeting mode (see the next command) can be invoked with <code>*</code> at the ‘Direction?’ prompt. This command takes some energy.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Targeting Mode </strong>(<code>*</code>)</p>\n\n\n\n<p class=\"wp-block-paragraph\">This will allow you to aim your ranged attacks at a specific monster or grid, so that you can point directly towards that monster or grid (even if this is not a “compass” direction) when you are asked for a direction. You can set a target using this command, or you can set a new target at the “Direction?” prompt when appropriate. At the targeting prompt, you have many options. First of all, targeting mode starts targeting nearby monsters which can be reached by “projectable” spells and thrown objects. In this mode, you can press&nbsp;<code>t</code>&nbsp;(or&nbsp;<code>5</code>&nbsp;or&nbsp;<code>.</code>) to select the current monster, space to advance to the next monster,&nbsp;<code>-</code>&nbsp;to back up to the previous monster, direction keys to advance to a monster more or less in that direction,&nbsp;<code>r</code>&nbsp;to “recall” the current monster,&nbsp;<code>q</code>&nbsp;to exit targeting mode, and&nbsp;<code>p</code>&nbsp;(or&nbsp;<code>o</code>) to stop targeting monsters and enter the mode for targeting a location on the floor or in a wall. Note that if there are no nearby monsters, you will automatically enter this mode. Note that hitting&nbsp;<code>o</code>&nbsp;is just like&nbsp;<code>p</code>, except that the location cursor starts on the last examined monster instead of on the player. In this mode, you use the “direction” keys to move around, and the&nbsp;<code>q</code>&nbsp;key to quit, and the&nbsp;<code>t</code>&nbsp;(or&nbsp;<code>5</code>&nbsp;or&nbsp;<code>.</code>) key to target the cursor location. Note that targeting a location is slightly “dangerous”, as the target is maintained even if you are far away. To cancel an old target, simply hit&nbsp;<code>*</code>&nbsp;and then ‘ESCAPE’ (or&nbsp;<code>q</code>). Note that when you cast a spell or throw an object at the target location, the path chosen is the “optimal” path towards that location, which may or may not be the path you want. Sometimes, by clever choice of a location on the floor for your target, you may be able to convince a thrown object or cast spell to squeeze through a hole or corridor that is blocking direct access to a different grid. Launching a ball spell or breath weapon at a location in the middle of a group of monsters can often improve the effects of that attack, since ball attacks are not stopped by interposed monsters if the ball is launched at a target.</p>\n"
+    }
+  ]
+}
