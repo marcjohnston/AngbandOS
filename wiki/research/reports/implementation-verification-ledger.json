@@ -16,7 +16,8 @@
     "implementation-verification-05.md",
     "implementation-verification-06.md",
     "implementation-verification-07.md",
-    "implementation-verification-08.md"
+    "implementation-verification-08.md",
+    "implementation-verification-09.md"
   ],
   "articles": [
     {
@@ -943,20 +944,76 @@
       "article_id": "gr/abilities",
       "section": "Game Reference",
       "title": "Abilities",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-110",
+          "claim": "Abilities implementation",
+          "result": "The power menu checks confusion, then offers a configured racial power and activatable mutations where present. It supports listing, cancel and uppercase selection confirmation. Pet dismissal is also offered but is not an ability.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs",
+              "lines": [
+                31,
+                89
+              ],
+              "symbol": "power list"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs",
+              "lines": [
+                90,
+                161
+              ],
+              "symbol": "selection and cancellation"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify individual action costs and restrictions."
       ]
     },
     {
       "article_id": "gr/ability-scores",
       "section": "Game Reference",
       "title": "Ability Scores",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-111",
+          "claim": "Ability Scores implementation",
+          "result": "The ability state holds an innate score and innate maximum, bonuses, and adjusted current and maximum scores. Core applies attribute-derived bonuses and updates lookup indexes. Do not substitute the native Angband five-score roster.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Abilities/Ability.cs",
+              "lines": [
+                45,
+                95
+              ],
+              "symbol": "ability state"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3479,
+                3511
+              ],
+              "symbol": "ability score calculation"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace drain, restore, sustain and actual rendered labels."
       ]
     },
     {
@@ -1049,10 +1106,38 @@
       "article_id": "gr/casting",
       "section": "Game Reference",
       "title": "Casting",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-112",
+          "claim": "Casting implementation",
+          "result": "Default spellbook casting checks eligibility, light and confusion, then selects a usable book and spell. An insufficient-mana attempt needs confirmation and can cause exhaustion. Success and failure have separate handlers; anti-magic is handled before class casting.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/CastScript.cs",
+              "lines": [
+                17,
+                29
+              ],
+              "symbol": "anti-magic guard"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                89,
+                179
+              ],
+              "symbol": "CastSpell"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Check mentalism and class exceptions independently."
       ]
     },
     {
@@ -1087,40 +1172,202 @@
       "article_id": "gr/character-classes",
       "section": "Game Reference",
       "title": "Character Classes",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-113",
+          "claim": "Character Classes implementation",
+          "result": "The birth selector enumerates registered classes and their attribute and skill summaries. Class attributes contribute alongside race and mutations, and class casting may override the default spellbook path.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/BirthStages/CharacterClassSelectionBirthStage.cs",
+              "lines": [
+                76,
+                129
+              ],
+              "symbol": "class selection and summaries"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3271,
+                3281
+              ],
+              "symbol": "class attributes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                80,
+                89
+              ],
+              "symbol": "casting dispatch"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify starter items and class-specific progression against current bindings."
       ]
     },
     {
       "article_id": "gr/character-creation",
       "section": "Game Reference",
       "title": "Character Creation",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-114",
+          "claim": "Character Creation implementation",
+          "result": "AngbandOS offers Choose, Random and Re-use. Choice proceeds to configured class selection; race selection checks the selected class’s realm options. New-game setup runs birth stages and initializes quests, flavor state and outfit before world creation.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/BirthStages/IntroductionBirthStage.cs",
+              "lines": [
+                60,
+                75
+              ],
+              "symbol": "creation modes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/BirthStages/IntroductionBirthStage.cs",
+              "lines": [
+                117,
+                152
+              ],
+              "symbol": "random and previous branches"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+              "lines": [
+                126,
+                165
+              ],
+              "symbol": "race and realms"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                4182,
+                4206
+              ],
+              "symbol": "game initialization"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify all confirmation, name and stat stages in a live Web birth flow."
       ]
     },
     {
       "article_id": "gr/character-status-and-information",
       "section": "Game Reference",
       "title": "Character Status and Information",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-115",
+          "claim": "Character Status and Information implementation",
+          "result": "The character overlay renders identity/history, scores, essentials and skills. It supports renaming and Escape to close. A known-attribute consistency check is distinct from what a player actually sees in Web.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/ViewCharacterScript.cs",
+              "lines": [
+                19,
+                56
+              ],
+              "symbol": "character overlay"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+              "lines": [
+                16,
+                26
+              ],
+              "symbol": "character sheet sections"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Reconcile overlay fields with always-visible status and Web rendering."
       ]
     },
     {
       "article_id": "gr/combat",
       "section": "Game Reference",
       "title": "Combat",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-116",
+          "claim": "Combat implementation",
+          "result": "Movement into a hostile occupied square invokes melee. Melee may attempt multiple hits in one turn. Melee and projectiles use separate hit checks; applying damage is a later step.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8308,
+                8345
+              ],
+              "symbol": "contact and melee dispatch"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8756,
+                8774
+              ],
+              "symbol": "main melee loop"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9050,
+                9074
+              ],
+              "symbol": "ranged hit check"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                14795,
+                14803
+              ],
+              "symbol": "damage application"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace hit, damage, fear and retreat separately."
       ]
     },
     {
@@ -1175,10 +1422,38 @@
       "article_id": "gr/damage",
       "section": "Game Reference",
       "title": "Damage",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-117",
+          "claim": "Damage implementation",
+          "result": "Player damage goes through invulnerability and timed mitigation before health is changed in the examined path. Monster damage subtracts applied damage; the attack’s hit eligibility is not equivalent to damage mitigation.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                13053,
+                13086
+              ],
+              "symbol": "player mitigation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                14795,
+                14803
+              ],
+              "symbol": "monster damage and threshold"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace elemental and armor mitigation by damage source; review one formula at a time."
       ]
     },
     {
@@ -1397,30 +1672,124 @@
       "article_id": "gr/fighting",
       "section": "Game Reference",
       "title": "Fighting",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-118",
+          "claim": "Fighting implementation",
+          "result": "Melee skill and attack bonuses feed close-combat accuracy. The melee check treats visibility and built-in hit/miss cases differently from the ranged check.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8756,
+                8774
+              ],
+              "symbol": "melee skill use"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9745,
+                9764
+              ],
+              "symbol": "melee hit resolution"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Verify class/race contributions; review the formula individually."
       ]
     },
     {
       "article_id": "gr/gods",
       "section": "Game Reference",
       "title": "Gods",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-119",
+          "claim": "Gods implementation",
+          "result": "AngbandOS persists patron and favor state. A static issue: the AddFavor loop writes the selected god in both branches, so do not describe it as reducing each rival’s favor. This does not imply a native Angband deity roster.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Singletons/God.cs",
+              "lines": [
+                9,
+                49
+              ],
+              "symbol": "favor state and adjustment"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                15990,
+                16022
+              ],
+              "symbol": "favor changes and decay"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace which actions alter favor and reproduce the loop behavior before authoring."
       ]
     },
     {
       "article_id": "gr/help",
       "section": "Game Reference",
       "title": "Help",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-120",
+          "claim": "Help implementation",
+          "result": "Core has a command-list overlay with static labels. The ShowManual method is empty at this pin even though the birth stage calls it. Do not advertise that hook as a working help manual.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs",
+              "lines": [
+                20,
+                90
+              ],
+              "symbol": "command-list overlay"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10330,
+                10332
+              ],
+              "symbol": "empty manual hook"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/BirthStages/IntroductionBirthStage.cs",
+              "lines": [
+                48,
+                55
+              ],
+              "symbol": "birth help call"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Confirm live Web help routes and match labels to registered commands."
       ]
     },
     {
@@ -1475,10 +1844,48 @@
       "article_id": "gr/input",
       "section": "Game Reference",
       "title": "Input",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-121",
+          "claim": "Input implementation",
+          "result": "Core prioritizes synthetic keystrokes when enabled, can record console input for replay, and handles count prefixes and mappings before configured dispatch.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                1540,
+                1570
+              ],
+              "symbol": "character queue and replay recording"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10240,
+                10325
+              ],
+              "symbol": "command preprocessing"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7714,
+                7730
+              ],
+              "symbol": "dispatch"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Test prompt cancellation and normalization in the Web client."
       ]
     },
     {
@@ -1845,10 +2252,48 @@
       "article_id": "gr/mutations-and-racial-powers",
       "section": "Game Reference",
       "title": "Mutations and Racial Powers",
-      "status": "pending",
-      "checks": [],
+      "status": "partial",
+      "checks": [
+        {
+          "check_id": "I-122",
+          "claim": "Mutations and Racial Powers implementation",
+          "result": "The activation list depends on race and active mutations. A racial-power dispatcher resolves race-and-class-specific configuration before a race-only fallback. Core can also trigger a starting mutation during player processing.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs",
+              "lines": [
+                48,
+                89
+              ],
+              "symbol": "activation candidates"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+              "lines": [
+                9,
+                28
+              ],
+              "symbol": "race/class override"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "cb90ca9b9e8320abe769f8932c193f8caa3b242b",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5590,
+                5597
+              ],
+              "symbol": "starting mutation"
+            }
+          ]
+        }
+      ],
       "remaining": [
-        "Implementation review not yet started."
+        "Trace acquired, lost and passive mutations separately."
       ]
     },
     {
