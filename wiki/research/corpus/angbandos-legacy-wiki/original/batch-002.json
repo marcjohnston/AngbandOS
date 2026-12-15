@@ -1,0 +1,246 @@
+{
+  "source": "production public rendered article HTML",
+  "retrieved": "2026-12-14",
+  "documents": [
+    {
+      "id": 952,
+      "status": "publish",
+      "date": "2026-06-02T16:06:39",
+      "modified": "2026-06-02T16:06:40",
+      "link": "https://angbandos.skarstech.com/wiki/character-class-abilities/",
+      "author": 1,
+      "categories": [
+        69
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Character Class Abilities",
+      "content": ""
+    },
+    {
+      "id": 950,
+      "status": "publish",
+      "date": "2026-06-02T16:06:25",
+      "modified": "2026-06-02T16:06:26",
+      "link": "https://angbandos.skarstech.com/wiki/attributes/",
+      "author": 1,
+      "categories": [
+        69
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Attributes",
+      "content": ""
+    },
+    {
+      "id": 947,
+      "status": "publish",
+      "date": "2026-06-02T16:05:41",
+      "modified": "2026-06-02T16:05:42",
+      "link": "https://angbandos.skarstech.com/wiki/attribute-filters/",
+      "author": 1,
+      "categories": [
+        69
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Attribute Filters",
+      "content": ""
+    },
+    {
+      "id": 945,
+      "status": "publish",
+      "date": "2026-06-02T16:05:18",
+      "modified": "2026-06-02T16:05:19",
+      "link": "https://angbandos.skarstech.com/wiki/attacks-2/",
+      "author": 1,
+      "categories": [
+        69
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Attacks",
+      "content": ""
+    },
+    {
+      "id": 943,
+      "status": "publish",
+      "date": "2026-06-02T16:05:08",
+      "modified": "2026-06-02T16:06:04",
+      "link": "https://angbandos.skarstech.com/wiki/artifactbiasweightedrandoms/",
+      "author": 1,
+      "categories": [
+        69
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Artifact-Bias Weighted Randoms",
+      "content": ""
+    },
+    {
+      "id": 941,
+      "status": "publish",
+      "date": "2026-06-02T16:04:50",
+      "modified": "2026-06-02T16:04:51",
+      "link": "https://angbandos.skarstech.com/wiki/animations/",
+      "author": 1,
+      "categories": [
+        69
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Animations",
+      "content": ""
+    },
+    {
+      "id": 939,
+      "status": "publish",
+      "date": "2026-06-02T16:04:26",
+      "modified": "2026-06-02T16:04:27",
+      "link": "https://angbandos.skarstech.com/wiki/activations/",
+      "author": 1,
+      "categories": [
+        69
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Activations",
+      "content": ""
+    },
+    {
+      "id": 937,
+      "status": "publish",
+      "date": "2026-06-02T16:03:32",
+      "modified": "2026-06-02T16:03:33",
+      "link": "https://angbandos.skarstech.com/wiki/dungeons/",
+      "author": 1,
+      "categories": [
+        69
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Dungeons",
+      "content": ""
+    },
+    {
+      "id": 931,
+      "status": "publish",
+      "date": "2026-06-01T14:09:15",
+      "modified": "2026-06-02T16:10:52",
+      "link": "https://angbandos.skarstech.com/wiki/developer-design-notes-and-insights/",
+      "author": 1,
+      "categories": [
+        70
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Developer Design Notes and Insights",
+      "content": "\n<p class=\"wp-block-paragraph\">Welcome to <strong>Developer Design Notes and Insights</strong>, the central hub for all things related to the development and refactoring of our game systems. Here, we share the technical details, design decisions, and behind-the-scenes processes that make the game tick.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This is a living space for development decisions, technical reasoning, and implementation details—whether it&#8217;s an optimization, a new feature, or a refactor.</p>\n\n\n\n<p class=\"wp-block-paragraph\">By centralizing these insights, we aim to create a transparent and educational view of the inner workings of the game, while also keeping a historical record of how the systems grew and improved.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Whether you are a fellow developer, a curious player, or someone interested in game architecture, <strong>Developer Design Notes and Insights</strong> will provide a clear, technical, and reproducible view into our development process.</p>\n"
+    },
+    {
+      "id": 929,
+      "status": "publish",
+      "date": "2026-06-01T13:57:51",
+      "modified": "2026-06-02T16:10:27",
+      "link": "https://angbandos.skarstech.com/wiki/random-number-generation/",
+      "author": 1,
+      "categories": [
+        70
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Random Number Generation",
+      "content": "\n<p class=\"wp-block-paragraph\"><strong>Title:</strong> Why We Switched to a Custom Xoshiro256++ RNG for Our Game</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Content:</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">In our ongoing effort to improve save/load determinism and replay reliability in our game, we recently evaluated the random number generator (RNG) system at the core of our gameplay mechanics. Here’s the detailed reasoning behind the change, what we discovered, and what we decided.</p>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n\n\n<h3 class=\"wp-block-heading\">The Problem with <code>System.Random</code></h3>\n\n\n\n<p class=\"wp-block-paragraph\">C# provides a built-in random number generator via <code>System.Random</code>. While this generator is statistically high-quality in modern .NET (using <code>xoshiro256**</code> on 64-bit systems and <code>xoshiro128**</code> on 32-bit), it has a critical limitation for our use case: <strong>its internal state is not accessible</strong>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This creates two major issues for a game like ours:</p>\n\n\n\n<ol class=\"wp-block-list\">\n<li><strong>Save/Load Determinism</strong>: To perfectly reproduce a game state after saving, we need to pause and restore the RNG exactly where it left off. With <code>System.Random</code>, there’s no way to capture or restore the internal state, so recreating the same sequence of random events becomes impossible.</li>\n\n\n\n<li><strong>Replay/Debugging</strong>: Our game requires deterministic replays for debugging and potential multiplayer lockstep simulation. Without access to the RNG state, reproducing exact sequences of events is not feasible.</li>\n</ol>\n\n\n\n<p class=\"wp-block-paragraph\">Workarounds—like generating a new seed from the RNG and reinitializing it—are possible but cumbersome, error-prone, and inefficient.</p>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n\n\n<h3 class=\"wp-block-heading\">Evaluating Alternatives</h3>\n\n\n\n<p class=\"wp-block-paragraph\">We considered several options:</p>\n\n\n\n<figure class=\"wp-block-table\"><table><thead><tr><th>RNG</th><th>Quality</th><th>Ease of Serialization</th><th>Notes</th></tr></thead><tbody><tr><td>LCG</td><td>Fair</td><td>Very easy (1 <code>ulong</code>)</td><td>Simple, but statistically weak</td></tr><tr><td>PCG32</td><td>Excellent</td><td>Easy (2 <code>ulong</code>s)</td><td>Widely used in games, very fast</td></tr><tr><td>Xoshiro256++</td><td>Excellent</td><td>Moderate (4 <code>ulong</code>s)</td><td>Extremely fast, excellent statistical properties, recommended for reproducible simulations</td></tr><tr><td>System.Random</td><td>Excellent</td><td>Not accessible</td><td>Cannot serialize or restore state, even though underlying algorithm is strong</td></tr></tbody></table></figure>\n\n\n\n<p class=\"wp-block-paragraph\">While <code>System.Random</code> is statistically solid, it fails the <strong>determinism requirement</strong>. LCGs are too weak for long-term simulations. PCG32 and Xoshiro256++ are both excellent candidates.</p>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n\n\n<h3 class=\"wp-block-heading\">Decision: Xoshiro256++</h3>\n\n\n\n<p class=\"wp-block-paragraph\">We decided to implement <strong>Xoshiro256++</strong> for several reasons:</p>\n\n\n\n<ol class=\"wp-block-list\">\n<li><strong>High Quality Randomness</strong>: Xoshiro256++ provides top-tier statistical randomness, far exceeding the needs of our game, ensuring no patterns or correlations will affect gameplay.</li>\n\n\n\n<li><strong>Deterministic State Control</strong>: The RNG state consists of four 64-bit integers (<code>ulong s0, s1, s2, s3</code>), which can be fully saved and restored. This allows us to perfectly reproduce game states during save/load or replay.</li>\n\n\n\n<li><strong>Performance</strong>: Xoshiro256++ is extremely fast—faster than PCG32 in most scenarios—making it suitable for procedural generation, combat rolls, loot drops, and AI decisions without any noticeable impact on performance.</li>\n\n\n\n<li><strong>Future-Proof</strong>: It supports “jump” and “long jump” features for independent RNG streams, useful if we want separate RNGs for world generation vs. combat vs. AI.</li>\n</ol>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n\n\n<h3 class=\"wp-block-heading\">Implementation Highlights</h3>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Seeding</strong>: We use <code>SplitMix64</code> to expand a single seed into four 64-bit state variables.</li>\n\n\n\n<li><strong>Serialization</strong>: The state can be saved to a save file and restored exactly, ensuring reproducibility.</li>\n\n\n\n<li><strong>Next Functions</strong>: The implementation supports <code>Next()</code>, <code>Next(max)</code>, <code>Next(min, max)</code>, and <code>NextDouble()</code>.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">This change ensures that every random number generated in our game is <strong>fully deterministic and reproducible</strong>, solving a critical limitation we had with <code>System.Random</code> while maintaining excellent performance and statistical quality.</p>\n\n\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n\n\n<h3 class=\"wp-block-heading\">Conclusion</h3>\n\n\n\n<p class=\"wp-block-paragraph\">While <code>System.Random</code> uses a modern xoshiro-based algorithm and is statistically excellent, the inability to access or serialize its internal state makes it unsuitable for deterministic game mechanics. By switching to a custom Xoshiro256++ RNG, we now have:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Full control over RNG state</li>\n\n\n\n<li>Perfect reproducibility for saves and replays</li>\n\n\n\n<li>High-quality randomness without compromise</li>\n\n\n\n<li>A fast, future-proof foundation for procedural generation</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">This change allows us to build more reliable and predictable gameplay experiences while maintaining high performance and statistical integrity.</p>\n"
+    },
+    {
+      "id": 888,
+      "status": "publish",
+      "date": "2023-07-09T15:14:47",
+      "modified": "2026-06-02T16:17:19",
+      "link": "https://angbandos.skarstech.com/wiki/artwork/",
+      "author": 1,
+      "categories": [
+        70
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "Artwork",
+      "content": "\n<p class=\"wp-block-paragraph\">Most artwork presented on this wiki was generated using the DALL-E 2 AI Model via https://nightcafe.studio/</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img loading=\"lazy\" decoding=\"async\" width=\"517\" height=\"659\" src=\"https://angbandos.skarstech.com/wiki/wp-content/uploads/2023/07/nightcafe.studio.png\" alt=\"\" class=\"wp-image-889\" srcset=\"https://angbandos.skarstech.com/wiki/wp-content/uploads/2023/07/nightcafe.studio.png 517w, https://angbandos.skarstech.com/wiki/wp-content/uploads/2023/07/nightcafe.studio-235x300.png 235w, https://angbandos.skarstech.com/wiki/wp-content/uploads/2023/07/nightcafe.studio-471x600.png 471w, https://angbandos.skarstech.com/wiki/wp-content/uploads/2023/07/nightcafe.studio-126x160.png 126w\" sizes=\"auto, (max-width: 517px) 100vw, 517px\" /></figure>\n"
+    },
+    {
+      "id": 840,
+      "status": "publish",
+      "date": "2023-05-25T02:18:33",
+      "modified": "2023-05-25T02:18:35",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-contribute-to-the-game/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "How do I contribute to the game?",
+      "content": "\n<p class=\"wp-block-paragraph\">You have two options:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Write your patch and submit it as a pull request on GitHub.</li>\n\n\n\n<li>Post about it on the forum.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">All contributions are accepted as dual-licenced with both the Angband and GPLv2 licences.</p>\n\n\n\n<p class=\"wp-block-paragraph\">There are contribution guidelines in CONTRIBUTING.md in the top level directory of the source code.</p>\n\n\n\n<p class=\"wp-block-paragraph\">If the patch is a bugfix, then you can reasonably expect it to be integrated into the development tree. If it’s more involved, and the feature is not one that the next version is planned to have, the patch may go through several reviews before being incorporated. It may also just be unsuitable for Angband &#8211; in which case, please don’t take rejection badly; you may just be better off writing a variant.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Non-code activities are different. Documentation can be written on the wiki, or if you’re a graphics designer (and they’re always welcome) then please talk on the mailing list about your work.</p>\n"
+    },
+    {
+      "id": 838,
+      "status": "publish",
+      "date": "2023-05-25T02:17:55",
+      "modified": "2023-05-25T02:17:56",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-compile-the-game/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "How do I compile the game?",
+      "content": "\n<p class=\"wp-block-paragraph\">Please see the compiling section of the manual.</p>\n"
+    },
+    {
+      "id": 836,
+      "status": "publish",
+      "date": "2023-05-25T02:17:40",
+      "modified": "2023-05-25T02:17:41",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-get-a-copy-of-the-source-code/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "How do I get a copy of the source code?",
+      "content": "\n<h3 class=\"wp-block-heading\">Go to the <a href=\"https://github.com/angband/angband/\">GitHub</a> page, where you can find the bleeding edge as well as all previous versions.</h3>\n"
+    },
+    {
+      "id": 834,
+      "status": "publish",
+      "date": "2023-05-25T02:17:12",
+      "modified": "2023-05-25T02:17:14",
+      "link": "https://angbandos.skarstech.com/wiki/how-do-i-suggest-an-idea-feature/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "How do I suggest an idea/feature?",
+      "content": "\n<p class=\"wp-block-paragraph\">Post it on the forums. If people think it’s a good idea, it will generally get some discussion; if they don’t, it won’t. The developers keep an eye on the forums, and ideas deemed OK will get filed for future implementation.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Sometimes a suggestion may not be right for the game, though. Some suggestions would change aspects of Angband that are essential to its nature; Angband has a long history, and so has developed a certain character over the years. Some suggestions might make a good game, perhaps even a better game than Angband, but would make a game that is not Angband. To some extent, variants exist to address this, but even so they tend to adhere to the core Angband principles.</p>\n"
+    },
+    {
+      "id": 832,
+      "status": "publish",
+      "date": "2023-05-25T02:17:00",
+      "modified": "2023-05-25T02:17:01",
+      "link": "https://angbandos.skarstech.com/wiki/what-are-the-current-plans-for-the-game/",
+      "author": 1,
+      "categories": [
+        1
+      ],
+      "tags": [],
+      "featured_media": 0,
+      "title": "What are the current plans for the game?",
+      "content": "\n<p class=\"wp-block-paragraph\">Ever-changing and subject to U-turning with public dissent. Discussion typically happens in the <a href=\"http://angband.oook.cz/forum/forumdisplay.php?f=3\">Vanilla section</a> of the forums.</p>\n"
+    }
+  ]
+}
