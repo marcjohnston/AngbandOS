@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "status": "working-draft-before-phase-1h",
+  "decisions": [
+    {
+      "id": "WIKI-RQ-001",
+      "issue_key": "WINNING-OBJECTIVES",
+      "status": "open-awaiting-phase-1h",
+      "risk": "high",
+      "affected_articles": [
+        "gs/winning-the-game",
+        "gr/quests",
+        "cat/quests",
+        "cat/monster-lore"
+      ],
+      "evidence": [
+        {
+          "passage_id": "AOS-0436:1",
+          "claim": "Distributed fixed and randomized quests are the victory condition."
+        },
+        {
+          "passage_id": "AOS-0529:1",
+          "claim": "Upstream boss ladder gates progression."
+        },
+        {
+          "passage_id": "AOS-0709:1",
+          "claim": "Two named bosses at fixed depths are required."
+        },
+        {
+          "passage_id": "AOS-0425:4",
+          "claim": "The imported welcome text emphasizes a final boss."
+        },
+        {
+          "passage_id": "ANG-0001:3",
+          "claim": "Official Angband 4.2.6 introduces a final-boss ending."
+        }
+      ],
+      "question": "Should Winning the Game explain only the default configured game, or also distinguish victory conditions for any additional supported game packs?",
+      "options": [
+        "Explain the verified default game; point separately to the registered quest and monster references.",
+        "Explain each supported, independently verified victory route in a clearly labeled subsection.",
+        "Defer the article's victory specifics until the active pack configurations and win-state code are confirmed."
+      ],
+      "recommendation": "Verify the default pack and win-state code first. Explain the default route and include another supported route only if it really ships and differs; do not adapt either contradictory legacy claim as current fact.",
+      "implementation_verification": "pending-separate-stage"
+    },
+    {
+      "id": "WIKI-RQ-002",
+      "issue_key": "LEGACY-SCORE-SCALE",
+      "status": "open-awaiting-phase-1h",
+      "risk": "high",
+      "affected_articles": [
+        "gr/ability-scores",
+        "gr/character-creation",
+        "cat/ability-scores",
+        "cat/races",
+        "cat/character-classes"
+      ],
+      "evidence": [
+        {
+          "passage_id": "AOS-0451:3",
+          "claim": "Five-score progression with 18/percentile notation."
+        },
+        {
+          "passage_id": "AOS-0057:3",
+          "claim": "Identical archive alias of AOS-0451:3, not independent corroboration."
+        },
+        {
+          "passage_id": "AOS-0061:9",
+          "claim": "Six-score model with a different absolute cap and number scale."
+        },
+        {
+          "passage_id": "AOS-0061:11",
+          "claim": "Fixed shuffled birth array."
+        },
+        {
+          "passage_id": "AOS-0465:2",
+          "claim": "Alternative point-buy birth model."
+        }
+      ],
+      "question": "If score scales or birth settings differ between supported game packs, should the Catalog show the default game's verified values alone or add pack-labeled tables?",
+      "options": [
+        "Document only the default game's verified score model and allow a verified configuration note.",
+        "Add separate, pack-labeled tables only for independently verified and supported differences.",
+        "Keep the articles conceptual until the score and birth implementation can be verified."
+      ],
+      "recommendation": "Keep the Game Reference conceptual. Show only verified values in the Catalog and add pack labels only for real supported differences; keep the old tables out of article prose.",
+      "implementation_verification": "pending-separate-stage"
+    }
+  ]
+}
