@@ -1,0 +1,4961 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 3,
+    "batch_passages": 170,
+    "cumulative_documents": 123,
+    "cumulative_passages": 982
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0434",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 434
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0434:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 394
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Top-down display and glyph categories; verify player glyph and actual client presentation."
+        },
+        {
+          "passage_id": "AOS-0434:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 398,
+            "length_utf16": 462
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/disarming",
+              "section": "Game Reference",
+              "article": "Disarming"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate movement, pickup, bump combat, terrain and entry. Verify each client binding and automatic interaction mode."
+        },
+        {
+          "passage_id": "AOS-0434:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 864,
+            "length_utf16": 336
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate use of in-game help after learning movement; verify the supported shortcut and scope."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0363",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-008.json",
+      "locator": {
+        "wordpress_id": 363
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full original table checked by book group and cell boundaries. Book/class/level/mana/effect columns kept distinct; missing or blank descriptions were not inferred as facts. Same named spell in multiple books is a separate historical row, not independent proof.",
+      "passages": [
+        {
+          "passage_id": "AOS-0363:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 116
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Beginners Handbook: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0363:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 121,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0363:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 305,
+            "length_utf16": 186
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0363:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 496,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginners Handbook, Detect Evil: historical class/level/mana entry; no substantive effect description in this row. Verify detection scope, visibility and targets, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 589,
+            "length_utf16": 94
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginners Handbook, Cure Light Wounds: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 688,
+            "length_utf16": 82
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginners Handbook, Bless: historical class/level/mana entry; no substantive effect description in this row. Verify granted bonuses, duration and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 775,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginners Handbook, Remove Fear: historical class/level/mana entry; no substantive effect description in this row. Verify control effect eligibility, duration and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 868,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginners Handbook, Call Light: historical class/level/mana entry; no substantive effect description in this row. Verify illumination scope and turn effects, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 960,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginners Handbook, Find Traps: historical class/level/mana entry; no substantive effect description in this row. Verify trap detection reach and discovery state, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1052,
+            "length_utf16": 96
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginners Handbook, Detect Doors/Stairs: historical class/level/mana entry; no substantive effect description in this row. Verify door/stair reach, creation or discovery, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1153,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Beginners Handbook, Slow Poison: historical class/level/mana entry; no substantive effect description in this row. Verify poison effects, cure or resistance duration, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1246,
+            "length_utf16": 71
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Words of Wisdom: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0363:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 1322,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0363:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 1506,
+            "length_utf16": 186
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0363:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 1697,
+            "length_utf16": 90
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Words of Wisdom, Scare Monster: historical class/level/mana entry; no substantive effect description in this row. Verify control effect eligibility, duration and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 1792,
+            "length_utf16": 83
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Words of Wisdom, Portal: historical class/level/mana entry; no substantive effect description in this row. Verify teleport range and target eligibility, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1880,
+            "length_utf16": 97
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Words of Wisdom, Cure Serious Wounds: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 1982,
+            "length_utf16": 84
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Words of Wisdom, Chant: historical class/level/mana entry; no substantive effect description in this row. Verify granted bonuses, duration and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 2071,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Words of Wisdom, Sanctuary: historical class/level/mana entry; no substantive effect description in this row. Verify control effect eligibility, duration and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 2164,
+            "length_utf16": 93
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Words of Wisdom, Satisfy Hunger: historical class/level/mana entry; no substantive effect description in this row. Verify hunger change and maximum or side effects, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 2262,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/cursed-items",
+              "section": "Game Reference",
+              "article": "Cursed Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Words of Wisdom, Remove Curse: historical class/level/mana entry; no substantive effect description in this row. Verify curse removal scope and risks, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 2358,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Words of Wisdom, Resist Heat and Cold: historical class/level/mana entry; no substantive effect description in this row. Verify resistance type, magnitude and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 2462,
+            "length_utf16": 76
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Chants and Blessings: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0363:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 2543,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0363:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 2727,
+            "length_utf16": 186
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0363:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 2918,
+            "length_utf16": 96
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Neutralize Poison: historical class/level/mana entry; no substantive effect description in this row. Verify poison effects, cure or resistance duration, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 3019,
+            "length_utf16": 94
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Orb of Draining: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 3118,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Cure Critical Wounds: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 3222,
+            "length_utf16": 95
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Sense Invisible: historical class/level/mana entry; no substantive effect description in this row. Verify invisibility and sight interactions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 3322,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Protection from Evil: historical class/level/mana entry; no substantive effect description in this row. Verify resistance type, magnitude and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 3427,
+            "length_utf16": 90
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Earthquake: historical class/level/mana entry; no substantive effect description in this row. Verify terrain eligibility and destruction radius, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 3522,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Sense Surroundings: historical class/level/mana entry; no substantive effect description in this row. Verify detection scope, visibility and targets, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 3626,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Cure Mortal Wounds: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 3730,
+            "length_utf16": 92
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Chants and Blessings, Turn Undead: historical class/level/mana entry; no substantive effect description in this row. Verify control effect eligibility, duration and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 3827,
+            "length_utf16": 79
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Exorcism and Dispelling: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0363:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 3911,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0363:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 4095,
+            "length_utf16": 186
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0363:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 4286,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Exorcism and Dispelling, Prayer: historical class/level/mana entry; no substantive effect description in this row. Verify granted bonuses, duration and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 4378,
+            "length_utf16": 94
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Exorcism and Dispelling, Dispel Undead: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 4477,
+            "length_utf16": 85
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Exorcism and Dispelling, Heal: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 4567,
+            "length_utf16": 92
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Exorcism and Dispelling, Dispel Evil: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 4664,
+            "length_utf16": 107
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Exorcism and Dispelling, Glyph of Warding: historical class/level/mana entry; no substantive effect description in this row. Verify ward placement and effect, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 4776,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Exorcism and Dispelling, Holy Word: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 4881,
+            "length_utf16": 70
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Godly Insights: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0363:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 4956,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0363:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 5140,
+            "length_utf16": 186
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0363:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 5331,
+            "length_utf16": 92
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Godly Insights, Detect Monsters: historical class/level/mana entry; no substantive effect description in this row. Verify detection scope, visibility and targets, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 5428,
+            "length_utf16": 90
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Godly Insights, Detection: historical class/level/mana entry; no substantive effect description in this row. Verify detection scope, visibility and targets, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 5523,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Godly Insights, Perception: historical class/level/mana entry; no substantive effect description in this row. Verify identification scope and observed effects, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 5619,
+            "length_utf16": 88
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Godly Insights, Probing: historical class/level/mana entry; no substantive effect description in this row. Verify information disclosed and knowledge persistence, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 5712,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Godly Insights, Clairvoyance: historical class/level/mana entry; no substantive effect description in this row. Verify detection scope, visibility and targets, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 5820,
+            "length_utf16": 81
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Purifications and Healing: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0363:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 5906,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0363:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 6090,
+            "length_utf16": 186
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0363:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 6281,
+            "length_utf16": 99
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Purifications and Healing, Cure Serious Wounds: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 6385,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Purifications and Healing, Cure Mortal Wounds: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 6488,
+            "length_utf16": 98
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Purifications and Healing, Healing: historical class/level/mana entry; no substantive effect description in this row. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 6591,
+            "length_utf16": 92
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Purifications and Healing, Restoration: historical class/level/mana entry; no substantive effect description in this row. Verify restoration scope and limits, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 6688,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/experience",
+              "section": "Game Reference",
+              "article": "Experience"
+            },
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Purifications and Healing, Remembrance: historical class/level/mana entry; no substantive effect description in this row. Verify restoration scope and limits, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 6795,
+            "length_utf16": 68
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Wrath of God: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0363:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 6868,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0363:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 7052,
+            "length_utf16": 186
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0363:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 7243,
+            "length_utf16": 93
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wrath of God, Dispel Undead: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 7341,
+            "length_utf16": 102
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wrath of God, Dispel Evil: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 7448,
+            "length_utf16": 92
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wrath of God, Banish Evil: historical class/level/mana entry; no substantive effect description in this row. Verify removal or transformation targeting and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 7545,
+            "length_utf16": 100
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wrath of God, Word of Destruction: historical class/level/mana entry; no substantive effect description in this row. Verify terrain eligibility and destruction radius, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 7650,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Wrath of God, Annihilation: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 7758,
+            "length_utf16": 70
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Holy Infusions: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0363:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 7833,
+            "length_utf16": 179
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0363:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 8017,
+            "length_utf16": 186
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0363:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 8208,
+            "length_utf16": 93
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Holy Infusions, Unbarring Ways: historical class/level/mana entry; no substantive effect description in this row. Verify door/stair reach, creation or discovery, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 8306,
+            "length_utf16": 91
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Holy Infusions, Recharging: historical class/level/mana entry; no substantive effect description in this row. Verify device compatibility, charge recovery and risk, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 8402,
+            "length_utf16": 103
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/cursed-items",
+              "section": "Game Reference",
+              "article": "Cursed Items"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Holy Infusions, Dispel Curse: historical class/level/mana entry; no substantive effect description in this row. Verify curse removal scope and risks, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 8510,
+            "length_utf16": 95
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Holy Infusions, Enchant Weapon: historical class/level/mana entry; no substantive effect description in this row. Verify eligible items, modifiers and limitations, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 8610,
+            "length_utf16": 95
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Holy Infusions, Enchant Armour: historical class/level/mana entry; no substantive effect description in this row. Verify eligible items, modifiers and limitations, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0363:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 8710,
+            "length_utf16": 87
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Holy Infusions, Elemental Brand: historical class/level/mana entry; no substantive effect description in this row. Verify eligible items, modifiers and limitations, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0361",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 361
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full original table checked by book group and cell boundaries. Book/class/level/mana/effect columns kept distinct; missing or blank descriptions were not inferred as facts. Same named spell in multiple books is a separate historical row, not independent proof.",
+      "passages": [
+        {
+          "passage_id": "AOS-0361:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 117
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Magic for Beginners: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 122,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 346,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 628,
+            "length_utf16": 164
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Magic Missile: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 797,
+            "length_utf16": 164
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Detect Monsters: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify detection scope, visibility and targets, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 966,
+            "length_utf16": 147
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Phase Door: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify teleport range and target eligibility, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1118,
+            "length_utf16": 142
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Light Area: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify illumination scope and turn effects, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1265,
+            "length_utf16": 177
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Detect Treasure: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify detection scope, visibility and targets, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 1447,
+            "length_utf16": 163
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Cure Light Wounds: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify healing and status-removal amounts and conditions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1615,
+            "length_utf16": 179
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Detect Objects: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify detection scope, visibility and targets, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 1799,
+            "length_utf16": 171
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Find Hidden Traps/Doors: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify trap detection reach and discovery state, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 1975,
+            "length_utf16": 152
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Magic for Beginners, Stinking Cloud: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2132,
+            "length_utf16": 77
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Conjurings and Tricks: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 2214,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 2438,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 2720,
+            "length_utf16": 159
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Confuse Monster: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify control effect eligibility, duration and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 2884,
+            "length_utf16": 175
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Lightning Bolt: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 3064,
+            "length_utf16": 167
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Trap/Door Destruction: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify trap detection reach and discovery state, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 3236,
+            "length_utf16": 148
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Cure Poison: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify poison effects, cure or resistance duration, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 3389,
+            "length_utf16": 162
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Sleep Monster: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify control effect eligibility, duration and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 3556,
+            "length_utf16": 152
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Teleport Self: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify teleport range and target eligibility, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 3713,
+            "length_utf16": 164
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Spear of Light: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 3882,
+            "length_utf16": 163
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Frost Bolt: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 4050,
+            "length_utf16": 136
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Conjurings and Tricks, Wonder: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify effect definition, target and prerequisites, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 4191,
+            "length_utf16": 82
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Incantations and Illusions: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 4278,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:27",
+          "ordinal": 27,
+          "locator": {
+            "start_utf16": 4502,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 4784,
+            "length_utf16": 161
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Satisfy Hunger: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify hunger change and maximum or side effects, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 4950,
+            "length_utf16": 161
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Lesser Recharging: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify device compatibility, charge recovery and risk, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:30",
+          "ordinal": 30,
+          "locator": {
+            "start_utf16": 5116,
+            "length_utf16": 161
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Turn Stone to Mud: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify terrain eligibility and destruction radius, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:31",
+          "ordinal": 31,
+          "locator": {
+            "start_utf16": 5282,
+            "length_utf16": 162
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Fire Bolt: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:32",
+          "ordinal": 32,
+          "locator": {
+            "start_utf16": 5449,
+            "length_utf16": 176
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Polymorph Other: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify removal or transformation targeting and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:33",
+          "ordinal": 33,
+          "locator": {
+            "start_utf16": 5630,
+            "length_utf16": 143
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Identify: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify identification scope and observed effects, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:34",
+          "ordinal": 34,
+          "locator": {
+            "start_utf16": 5778,
+            "length_utf16": 168
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Detect Invisible: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify invisibility and sight interactions, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:35",
+          "ordinal": 35,
+          "locator": {
+            "start_utf16": 5951,
+            "length_utf16": 163
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Acid Bolt: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:36",
+          "ordinal": 36,
+          "locator": {
+            "start_utf16": 6119,
+            "length_utf16": 162
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Incantations and Illusions, Slow Monster: historical class/level/mana entry; the legacy effect summary is present, not verified. Verify haste or slow value and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:37",
+          "ordinal": 37,
+          "locator": {
+            "start_utf16": 6286,
+            "length_utf16": 78
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Sorcery and Evocations: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:38",
+          "ordinal": 38,
+          "locator": {
+            "start_utf16": 6369,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:39",
+          "ordinal": 39,
+          "locator": {
+            "start_utf16": 6593,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:40",
+          "ordinal": 40,
+          "locator": {
+            "start_utf16": 6875,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Sorcery and Evocations, Frost Ball: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:41",
+          "ordinal": 41,
+          "locator": {
+            "start_utf16": 7003,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Sorcery and Evocations, Teleport Other: historical class/level/mana entry; no substantive effect description in this row. Verify teleport range and target eligibility, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:42",
+          "ordinal": 42,
+          "locator": {
+            "start_utf16": 7125,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/speed",
+              "section": "Game Reference",
+              "article": "Speed"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Sorcery and Evocations, Haste Self: historical class/level/mana entry; no substantive effect description in this row. Verify haste or slow value and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:43",
+          "ordinal": 43,
+          "locator": {
+            "start_utf16": 7243,
+            "length_utf16": 112
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Sorcery and Evocations, Mass Sleep: historical class/level/mana entry; no substantive effect description in this row. Verify control effect eligibility, duration and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:44",
+          "ordinal": 44,
+          "locator": {
+            "start_utf16": 7360,
+            "length_utf16": 122
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Sorcery and Evocations, Fire Ball: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:45",
+          "ordinal": 45,
+          "locator": {
+            "start_utf16": 7487,
+            "length_utf16": 121
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            },
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Sorcery and Evocations, Detect Enchantment: historical class/level/mana entry; no substantive effect description in this row. Verify identification scope and observed effects, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:46",
+          "ordinal": 46,
+          "locator": {
+            "start_utf16": 7613,
+            "length_utf16": 84
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Resistances of Scarabtarices: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:47",
+          "ordinal": 47,
+          "locator": {
+            "start_utf16": 7702,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:48",
+          "ordinal": 48,
+          "locator": {
+            "start_utf16": 7926,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:49",
+          "ordinal": 49,
+          "locator": {
+            "start_utf16": 8208,
+            "length_utf16": 112
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Resistances of Scarabtarices, Resist Cold: historical class/level/mana entry; no substantive effect description in this row. Verify resistance type, magnitude and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:50",
+          "ordinal": 50,
+          "locator": {
+            "start_utf16": 8325,
+            "length_utf16": 112
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Resistances of Scarabtarices, Resist Fire: historical class/level/mana entry; no substantive effect description in this row. Verify resistance type, magnitude and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:51",
+          "ordinal": 51,
+          "locator": {
+            "start_utf16": 8442,
+            "length_utf16": 116
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Resistances of Scarabtarices, Resist Poison: historical class/level/mana entry; no substantive effect description in this row. Verify resistance type, magnitude and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:52",
+          "ordinal": 52,
+          "locator": {
+            "start_utf16": 8563,
+            "length_utf16": 113
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/resistance",
+              "section": "Game Reference",
+              "article": "Resistance"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Resistances of Scarabtarices, Resistance: historical class/level/mana entry; no substantive effect description in this row. Verify resistance type, magnitude and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:53",
+          "ordinal": 53,
+          "locator": {
+            "start_utf16": 8681,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Resistances of Scarabtarices, Shield: historical class/level/mana entry; no substantive effect description in this row. Verify temporary armor effects, amount and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:54",
+          "ordinal": 54,
+          "locator": {
+            "start_utf16": 8795,
+            "length_utf16": 88
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Raal’s Tome of Destruction: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:55",
+          "ordinal": 55,
+          "locator": {
+            "start_utf16": 8888,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:56",
+          "ordinal": 56,
+          "locator": {
+            "start_utf16": 9112,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:57",
+          "ordinal": 57,
+          "locator": {
+            "start_utf16": 9394,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Raal’s Tome of Destruction, Shock Wave: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:58",
+          "ordinal": 58,
+          "locator": {
+            "start_utf16": 9522,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Raal’s Tome of Destruction, Explosion: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:59",
+          "ordinal": 59,
+          "locator": {
+            "start_utf16": 9659,
+            "length_utf16": 111
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Raal’s Tome of Destruction, Cloudkill: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:60",
+          "ordinal": 60,
+          "locator": {
+            "start_utf16": 9775,
+            "length_utf16": 122
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Raal’s Tome of Destruction, Acid Ball: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:61",
+          "ordinal": 61,
+          "locator": {
+            "start_utf16": 9902,
+            "length_utf16": 122
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Raal’s Tome of Destruction, Ice Storm: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:62",
+          "ordinal": 62,
+          "locator": {
+            "start_utf16": 10029,
+            "length_utf16": 125
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Raal’s Tome of Destruction, Meteor Swarm: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:63",
+          "ordinal": 63,
+          "locator": {
+            "start_utf16": 10159,
+            "length_utf16": 127
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Raal’s Tome of Destruction, Rift: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:64",
+          "ordinal": 64,
+          "locator": {
+            "start_utf16": 10291,
+            "length_utf16": 84
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Mordenkainen’s Escapes: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:65",
+          "ordinal": 65,
+          "locator": {
+            "start_utf16": 10380,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:66",
+          "ordinal": 66,
+          "locator": {
+            "start_utf16": 10604,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:67",
+          "ordinal": 67,
+          "locator": {
+            "start_utf16": 10886,
+            "length_utf16": 114
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Mordenkainen’s Escapes, Door Creation: historical class/level/mana entry; no substantive effect description in this row. Verify door/stair reach, creation or discovery, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:68",
+          "ordinal": 68,
+          "locator": {
+            "start_utf16": 11005,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Mordenkainen’s Escapes, Stair Creation: historical class/level/mana entry; no substantive effect description in this row. Verify door/stair reach, creation or discovery, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:69",
+          "ordinal": 69,
+          "locator": {
+            "start_utf16": 11127,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Mordenkainen’s Escapes, Teleport Level: historical class/level/mana entry; no substantive effect description in this row. Verify teleport range and target eligibility, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:70",
+          "ordinal": 70,
+          "locator": {
+            "start_utf16": 11249,
+            "length_utf16": 117
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Mordenkainen’s Escapes, Word of Recall: historical class/level/mana entry; no substantive effect description in this row. Verify teleport range and target eligibility, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:71",
+          "ordinal": 71,
+          "locator": {
+            "start_utf16": 11371,
+            "length_utf16": 131
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/traps",
+              "section": "Game Reference",
+              "article": "Traps"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Mordenkainen’s Escapes, Rune of Protection: historical class/level/mana entry; no substantive effect description in this row. Verify ward placement and effect, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:72",
+          "ordinal": 72,
+          "locator": {
+            "start_utf16": 11507,
+            "length_utf16": 86
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Tenser’s transformations: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:73",
+          "ordinal": 73,
+          "locator": {
+            "start_utf16": 11598,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:74",
+          "ordinal": 74,
+          "locator": {
+            "start_utf16": 11822,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:75",
+          "ordinal": 75,
+          "locator": {
+            "start_utf16": 12104,
+            "length_utf16": 120
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tenser’s transformations, Heroism: historical class/level/mana entry; no substantive effect description in this row. Verify granted bonuses, duration and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:76",
+          "ordinal": 76,
+          "locator": {
+            "start_utf16": 12229,
+            "length_utf16": 122
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tenser’s transformations, Berserker: historical class/level/mana entry; no substantive effect description in this row. Verify granted bonuses, duration and stacking, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:77",
+          "ordinal": 77,
+          "locator": {
+            "start_utf16": 12356,
+            "length_utf16": 126
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tenser’s transformations, Enchant Armor: historical class/level/mana entry; no substantive effect description in this row. Verify eligible items, modifiers and limitations, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:78",
+          "ordinal": 78,
+          "locator": {
+            "start_utf16": 12487,
+            "length_utf16": 127
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tenser’s transformations, Enchant Weapon: historical class/level/mana entry; no substantive effect description in this row. Verify eligible items, modifiers and limitations, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:79",
+          "ordinal": 79,
+          "locator": {
+            "start_utf16": 12619,
+            "length_utf16": 121
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/magical-devices",
+              "section": "Game Reference",
+              "article": "Magical Devices"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tenser’s transformations, Greater Recharging: historical class/level/mana entry; no substantive effect description in this row. Verify device compatibility, charge recovery and risk, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:80",
+          "ordinal": 80,
+          "locator": {
+            "start_utf16": 12745,
+            "length_utf16": 118
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/item-enhancements",
+              "section": "Game Reference",
+              "article": "Item Enhancements"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tenser’s transformations, Elemental Brand: historical class/level/mana entry; no substantive effect description in this row. Verify eligible items, modifiers and limitations, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:81",
+          "ordinal": 81,
+          "locator": {
+            "start_utf16": 12868,
+            "length_utf16": 87
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Kelek’s Grimoire of Power: historical book group heading."
+        },
+        {
+          "passage_id": "AOS-0361:82",
+          "ordinal": 82,
+          "locator": {
+            "start_utf16": 12960,
+            "length_utf16": 219
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Class-group and effect heading; class availability is not an AngbandOS guarantee."
+        },
+        {
+          "passage_id": "AOS-0361:83",
+          "ordinal": 83,
+          "locator": {
+            "start_utf16": 13184,
+            "length_utf16": 277
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Level and mana column header; keep historical pairs distinct by class."
+        },
+        {
+          "passage_id": "AOS-0361:84",
+          "ordinal": 84,
+          "locator": {
+            "start_utf16": 13466,
+            "length_utf16": 123
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kelek’s Grimoire of Power, Earthquake: historical class/level/mana entry; no substantive effect description in this row. Verify terrain eligibility and destruction radius, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:85",
+          "ordinal": 85,
+          "locator": {
+            "start_utf16": 13594,
+            "length_utf16": 109
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kelek’s Grimoire of Power, Bedlam: historical class/level/mana entry; no substantive effect description in this row. Verify control effect eligibility, duration and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:86",
+          "ordinal": 86,
+          "locator": {
+            "start_utf16": 13708,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kelek’s Grimoire of Power, Rend Soul: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:87",
+          "ordinal": 87,
+          "locator": {
+            "start_utf16": 13845,
+            "length_utf16": 133
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kelek’s Grimoire of Power, Banishment: historical class/level/mana entry; no substantive effect description in this row. Verify removal or transformation targeting and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:88",
+          "ordinal": 88,
+          "locator": {
+            "start_utf16": 13983,
+            "length_utf16": 132
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kelek’s Grimoire of Power, Word of Destruction: historical class/level/mana entry; no substantive effect description in this row. Verify terrain eligibility and destruction radius, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:89",
+          "ordinal": 89,
+          "locator": {
+            "start_utf16": 14120,
+            "length_utf16": 138
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kelek’s Grimoire of Power, Mass Banishment: historical class/level/mana entry; no substantive effect description in this row. Verify removal or transformation targeting and immunity, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:90",
+          "ordinal": 90,
+          "locator": {
+            "start_utf16": 14263,
+            "length_utf16": 135
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kelek’s Grimoire of Power, Chaos Strike: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        },
+        {
+          "passage_id": "AOS-0361:91",
+          "ordinal": 91,
+          "locator": {
+            "start_utf16": 14403,
+            "length_utf16": 124
+          },
+          "targets": [
+            {
+              "article_id": "cat/spells",
+              "section": "Angband Catalog",
+              "article": "Spells"
+            },
+            {
+              "article_id": "cat/books",
+              "section": "Angband Catalog",
+              "article": "Books"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Kelek’s Grimoire of Power, Mana Storm: historical class/level/mana entry; no substantive effect description in this row. Verify damage shape, targeting, scaling and resistance, book membership and class restrictions.",
+          "verification_issue_key": "SPELL-BOOK-AND-CLASS-TABLES"
+        }
+      ]
+    }
+  ]
+}
