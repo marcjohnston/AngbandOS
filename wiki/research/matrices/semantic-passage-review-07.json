@@ -1,0 +1,1540 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 10,
+    "batch_passages": 65,
+    "cumulative_documents": 70,
+    "cumulative_passages": 280
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0722",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 722
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0722:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 723
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Long exposure creates repeated risk; balance that against the danger of individual moves. Treat fast diving as one possible strategy, not a guaranteed reduction in deaths.",
+          "verification_issue_key": "DEPTH-STRATEGY"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0720",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 720
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0720:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 277
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/item-rarity",
+              "section": "Game Reference",
+              "article": "Item Rarity"
+            },
+            {
+              "article_id": "gr/item-generation",
+              "section": "Game Reference",
+              "article": "Item Generation"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Prepare a way back before the first trip. Verify a recall item is available and do not repeat an unverified numerical depth/value comparison.",
+          "verification_issue_key": "DROP-DEPTH-AND-MONSTER"
+        },
+        {
+          "passage_id": "AOS-0720:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 281,
+            "length_utf16": 68
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces the deeper-trip preparation list."
+        },
+        {
+          "passage_id": "AOS-0720:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 353,
+            "length_utf16": 43
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Escape supplies group heading."
+        },
+        {
+          "passage_id": "AOS-0720:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 407,
+            "length_utf16": 130
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Consider carrying immediate escapes; the count and example item are historical recommendations.",
+          "verification_issue_key": "ESCAPE-TIMING"
+        },
+        {
+          "passage_id": "AOS-0720:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 542,
+            "length_utf16": 17
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "cat/scrolls",
+              "section": "Angband Catalog",
+              "article": "Scrolls"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Plan a route or spell for the return trip; verify availability and delay.",
+          "verification_issue_key": "ESCAPE-TIMING"
+        },
+        {
+          "passage_id": "AOS-0720:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 584,
+            "length_utf16": 109
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Group heading; subsequent entries give mitigation examples, not a comprehensive list."
+        },
+        {
+          "passage_id": "AOS-0720:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 704,
+            "length_utf16": 157
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether the named cure clears blindness and how use reveals identity.",
+          "verification_issue_key": "CURE-AND-IDENTIFICATION"
+        },
+        {
+          "passage_id": "AOS-0720:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 866,
+            "length_utf16": 50
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            },
+            {
+              "article_id": "gr/item-identification",
+              "section": "Game Reference",
+              "article": "Item Identification"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify whether the stronger cure clears confusion and how use reveals identity.",
+          "verification_issue_key": "CURE-AND-IDENTIFICATION"
+        },
+        {
+          "passage_id": "AOS-0720:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 941,
+            "length_utf16": 52
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Group heading for temporary benefits."
+        },
+        {
+          "passage_id": "AOS-0720:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 1004,
+            "length_utf16": 151
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/timed-effects",
+              "section": "Game Reference",
+              "article": "Timed Effects"
+            },
+            {
+              "article_id": "cat/potions",
+              "section": "Angband Catalog",
+              "article": "Potions"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate temporary protection from fear; verify actual effect and item name."
+        },
+        {
+          "passage_id": "AOS-0720:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 1180,
+            "length_utf16": 89
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Ranged preparation heading."
+        },
+        {
+          "passage_id": "AOS-0720:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 1280,
+            "length_utf16": 246
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Use distance tactically; verify whether oil can be thrown, what it does, and which client command performs the action.",
+          "verification_issue_key": "THROWN-OIL-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0720:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 1531,
+            "length_utf16": 309
+          },
+          "targets": [
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish throwing ammunition from firing it and confirm recovery. Treat quantities and bindings as historical.",
+          "verification_issue_key": "RANGED-SKILL-EFFECTS"
+        },
+        {
+          "passage_id": "AOS-0720:26",
+          "ordinal": 26,
+          "locator": {
+            "start_utf16": 1865,
+            "length_utf16": 50
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Armor group heading."
+        },
+        {
+          "passage_id": "AOS-0720:28",
+          "ordinal": 28,
+          "locator": {
+            "start_utf16": 1926,
+            "length_utf16": 153
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/economy",
+              "section": "Game Reference",
+              "article": "Economy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Comparing early armor costs with other supplies is advice; do not assume armor is never worth buying."
+        },
+        {
+          "passage_id": "AOS-0720:29",
+          "ordinal": 29,
+          "locator": {
+            "start_utf16": 2083,
+            "length_utf16": 134
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Ensure enough starter food and lighting. Content of starting kits and how long they last need verification."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0718",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 718
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0718:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 252
+          },
+          "targets": [
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/fighting",
+              "section": "Game Reference",
+              "article": "Fighting"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Consider blows and damage together when choosing a starter weapon. Verify candidate weapons, availability, attack calculations and attack counts; discard the advice to restart as a universal rule.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0709",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 709
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0709:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 515
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "gr/quests",
+              "section": "Game Reference",
+              "article": "Quests"
+            },
+            {
+              "article_id": "cat/quests",
+              "section": "Angband Catalog",
+              "article": "Quests"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "The upstream pair of bosses and depth checkpoints are candidate historical comparisons only; verify AngbandOS win state and required objectives.",
+          "verification_issue_key": "WINNING-OBJECTIVES"
+        },
+        {
+          "passage_id": "AOS-0709:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 519,
+            "length_utf16": 499
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Frame visits as forays with retreat options, not mandatory full clear; leave historical exact target depth to objective verification."
+        },
+        {
+          "passage_id": "AOS-0709:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 1022,
+            "length_utf16": 483
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Skip dangerous encounters or vaults whenever game rules permit; distinguish this from required objective completion."
+        },
+        {
+          "passage_id": "AOS-0709:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1509,
+            "length_utf16": 84
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Lead-in to the summary list."
+        },
+        {
+          "passage_id": "AOS-0709:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1597,
+            "length_utf16": 58
+          },
+          "targets": [
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Stair travel is cited as the general way to progress; verify gating and alternate travel."
+        },
+        {
+          "passage_id": "AOS-0709:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1660,
+            "length_utf16": 27
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "First named upstream objective is not established as an AngbandOS requirement.",
+          "verification_issue_key": "WINNING-OBJECTIVES"
+        },
+        {
+          "passage_id": "AOS-0709:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1692,
+            "length_utf16": 29
+          },
+          "targets": [
+            {
+              "article_id": "gs/winning-the-game",
+              "section": "Getting Started",
+              "article": "Winning the Game"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Final upstream objective is not established as an AngbandOS requirement.",
+          "verification_issue_key": "WINNING-OBJECTIVES"
+        },
+        {
+          "passage_id": "AOS-0709:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1726,
+            "length_utf16": 19
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Quick-start group heading."
+        },
+        {
+          "passage_id": "AOS-0709:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 1756,
+            "length_utf16": 374
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical sample uses specific class/race choices and a point-buy target. Verify birth options, combinations and constraints before adapting.",
+          "verification_issue_key": "BIRTH-STATS"
+        },
+        {
+          "passage_id": "AOS-0709:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 2134,
+            "length_utf16": 406
+          },
+          "targets": [
+            {
+              "article_id": "gr/ability-scores",
+              "section": "Game Reference",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "cat/ability-scores",
+              "section": "Angband Catalog",
+              "article": "Ability Scores"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Qualitative tradeoff among blows, casting and health; do not reuse the stat targets or HP threshold without checks.",
+          "verification_issue_key": "COMBAT-BLOW-FACTORS"
+        },
+        {
+          "passage_id": "AOS-0709:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 2544,
+            "length_utf16": 52
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Introduces the historical character dump."
+        },
+        {
+          "passage_id": "AOS-0709:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 2600,
+            "length_utf16": 1161
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "Archived upstream version-specific character dump: useful historical context for the surrounding example, not current configuration, gameplay stats or stat-block output."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0649",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 649
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0649:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 462
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate command repetition, display and event interruptions, including what consumes time; verify current client support.",
+          "verification_issue_key": "CLIENT-COMMAND-COUNTS"
+        },
+        {
+          "passage_id": "AOS-0649:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 466,
+            "length_utf16": 323
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical count prefix/parser and movement key ambiguity; verify before documenting a key sequence.",
+          "verification_issue_key": "CLIENT-COMMAND-COUNTS"
+        },
+        {
+          "passage_id": "AOS-0649:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 793,
+            "length_utf16": 425
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate cancellation behaviors for repeat, rest and run. Do not guarantee any particular key has no action.",
+          "verification_issue_key": "CLIENT-COMMAND-COUNTS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0647",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 647
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0647:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 242
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Clients and host shortcuts can intercept key combinations; distinguish host from game bindings."
+        },
+        {
+          "passage_id": "AOS-0647:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 246,
+            "length_utf16": 684
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "Historical Unix terminal signal behavior tied to upstream compilation options; don't represent it as a current game action or recommend trying a quit/kill chain."
+        },
+        {
+          "passage_id": "AOS-0647:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 934,
+            "length_utf16": 296
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Caret as alternative notation is an upstream parser behavior, not a confirmed feature.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        },
+        {
+          "passage_id": "AOS-0647:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1234,
+            "length_utf16": 585
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Bypassing a custom keymap is a candidate feature. Upstream key sequences and direction example are not current commands until verified.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        },
+        {
+          "passage_id": "AOS-0647:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1823,
+            "length_utf16": 314
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Prefix semantics belong to current client-specific bindings, not an unconditional reserved-key list.",
+          "verification_issue_key": "CLIENT-COMMAND-BYPASS"
+        },
+        {
+          "passage_id": "AOS-0647:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 2141,
+            "length_utf16": 425
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate cancel, confirmation and message advance. Verify key binding and any quick-message preference by client."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0645",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 645
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0645:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 86
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Options command label; following body describes the facility."
+        },
+        {
+          "passage_id": "AOS-0645:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 90,
+            "length_utf16": 462
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate settings menus for panels and keymaps. Verify cheat settings, score exclusions and any separate embedded keymap heading rather than assuming upstream menu parity.",
+          "verification_issue_key": "CLIENT-OPTIONS"
+        },
+        {
+          "passage_id": "AOS-0645:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 556,
+            "length_utf16": 365
+          },
+          "targets": [
+            {
+              "article_id": "ui/keymaps",
+              "section": "User Interface",
+              "article": "Keymaps"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/macros",
+              "section": "User Interface",
+              "article": "Macros"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify persistence and whether macros exist independently. The trailing visual-menu label is structural and applies to the next passage.",
+          "verification_issue_key": "CLIENT-KEYMAP"
+        },
+        {
+          "passage_id": "AOS-0645:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 925,
+            "length_utf16": 413
+          },
+          "targets": [
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/user-preferences",
+              "section": "User Interface",
+              "article": "User Preferences"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate glyph/color persistence and redraw behavior; trailing colors-menu label is structural.",
+          "verification_issue_key": "CLIENT-VISUALS"
+        },
+        {
+          "passage_id": "AOS-0645:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1342,
+            "length_utf16": 231
+          },
+          "targets": [
+            {
+              "article_id": "ui/colors",
+              "section": "User Interface",
+              "article": "Colors"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical contrast adjustment and platform limitation. Verify current colors feature and actual accessibility settings.",
+          "verification_issue_key": "CLIENT-COLORS"
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0642",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 642
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0642:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 75
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Choice-window toggle label."
+        },
+        {
+          "passage_id": "AOS-0642:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 79,
+            "length_utf16": 157
+          },
+          "targets": [
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate panel content toggle; trailing redraw label belongs to next passage. Verify panel and binding per client.",
+          "verification_issue_key": "CLIENT-SUBWINDOWS"
+        },
+        {
+          "passage_id": "AOS-0642:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 240,
+            "length_utf16": 260
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Redraw/window refresh is a client-specific candidate; verify actual relevance after display changes.",
+          "verification_issue_key": "CLIENT-VISUALS"
+        },
+        {
+          "passage_id": "AOS-0642:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 504,
+            "length_utf16": 84
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Screen-dump command label."
+        },
+        {
+          "passage_id": "AOS-0642:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 592,
+            "length_utf16": 167
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate export of a screen snapshot; verify that feature, encoding and output availability.",
+          "verification_issue_key": "CLIENT-SCREEN-DUMP"
+        },
+        {
+          "passage_id": "AOS-0642:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 763,
+            "length_utf16": 79
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "HTML is a historical export format; verify whether current clients export it.",
+          "verification_issue_key": "CLIENT-SCREEN-DUMP"
+        },
+        {
+          "passage_id": "AOS-0642:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 847,
+            "length_utf16": 162
+          },
+          "targets": [],
+          "disposition": "historical-obsolete-for-current-game",
+          "notes": "Historical vBulletin-specific export workflow; not verified in any current client."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0640",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 640
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0640:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 69
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Help command label."
+        },
+        {
+          "passage_id": "AOS-0640:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 73,
+            "length_utf16": 399
+          },
+          "targets": [
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "In-game help and its invocation are relevant; don't import external spoiler sources or file format as current."
+        },
+        {
+          "passage_id": "AOS-0640:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 476,
+            "length_utf16": 83
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Identify symbol command label."
+        },
+        {
+          "passage_id": "AOS-0640:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 563,
+            "length_utf16": 438
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate a glyph legend from examining one creature. Verify inspection modes and whether a glyph key lists classes.",
+          "verification_issue_key": "GLYPH-LEGEND-MONSTERS"
+        },
+        {
+          "passage_id": "AOS-0640:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1005,
+            "length_utf16": 373
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical lookup shortcuts for known creatures; confirm filters and bindings independently."
+        },
+        {
+          "passage_id": "AOS-0640:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 1382,
+            "length_utf16": 501
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            },
+            {
+              "article_id": "gr/monster-knowledge",
+              "section": "Game Reference",
+              "article": "Monster Knowledge"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate monster recall presentation, sorting, and exit behavior. Client implementation and known/unknown rules need verification.",
+          "verification_issue_key": "CLIENT-MONSTER-RECALL"
+        },
+        {
+          "passage_id": "AOS-0640:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 1887,
+            "length_utf16": 80
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Game Version command label."
+        },
+        {
+          "passage_id": "AOS-0640:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 1971,
+            "length_utf16": 154
+          },
+          "targets": [
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Document where the current version is displayed or how it can be obtained; not an upstream keybinding or text-file pointer."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0638",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-005.json",
+      "locator": {
+        "wordpress_id": 638
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0638:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 72
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Save and quit command label."
+        },
+        {
+          "passage_id": "AOS-0638:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 76,
+            "length_utf16": 281
+          },
+          "targets": [
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate explicit saves, recovery after crash, and post-death reuse of preferences. None of the upstream guarantees or keybindings are verified.",
+          "verification_issue_key": "SAVE-AND-QUIT"
+        },
+        {
+          "passage_id": "AOS-0638:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 361,
+            "length_utf16": 66
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Save without exit command label."
+        },
+        {
+          "passage_id": "AOS-0638:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 431,
+            "length_utf16": 206
+          },
+          "targets": [
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify in-session saves and current control; distinguish from save-and-exit and automated saves.",
+          "verification_issue_key": "SAVE-AND-QUIT"
+        },
+        {
+          "passage_id": "AOS-0638:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 641,
+            "length_utf16": 72
+          },
+          "targets": [],
+          "disposition": "structural-heading-no-separate-mapping",
+          "notes": "Quit command label."
+        },
+        {
+          "passage_id": "AOS-0638:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 717,
+            "length_utf16": 217
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Upstream quit may destroy the character; do not document or recommend a destructive action until current quit behavior, confirmations and permanence are verified.",
+          "verification_issue_key": "SAVE-AND-QUIT"
+        }
+      ]
+    }
+  ]
+}
