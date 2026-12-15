@@ -1,0 +1,1192 @@
+{
+  "schema_version": 2,
+  "source_checkpoint": "69f43e5f06c55649219286de39c265566e70c729",
+  "scope": "Full contextual semantic review from pinned originals; provisional source-to-TOC routing, not implementation verification.",
+  "counts": {
+    "batch_documents": 4,
+    "batch_passages": 35,
+    "cumulative_documents": 135,
+    "cumulative_passages": 1155
+  },
+  "documents": [
+    {
+      "source_id": "AOS-0335",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 335
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0335:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 410
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate bump attacks from firing, devices and monster breath/casting; verify which options and action types currently apply."
+        },
+        {
+          "passage_id": "AOS-0335:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 414,
+            "length_utf16": 471
+          },
+          "targets": [
+            {
+              "article_id": "gr/line-of-sight",
+              "section": "Game Reference",
+              "article": "Line of Sight"
+            },
+            {
+              "article_id": "gr/targeting",
+              "section": "Game Reference",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/digging-and-mining",
+              "section": "Game Reference",
+              "article": "Digging and Mining"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check attack rules for wall-pass versus wall-bore creatures, projectile blocks and tool use; historical tunneling workaround isn't guaranteed.",
+          "verification_issue_key": "TARGETING-PROJECTION"
+        },
+        {
+          "passage_id": "AOS-0335:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 889,
+            "length_utf16": 182
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify wielded damage and unarmed mechanics; do not assume a single minimal punch for all configurations."
+        },
+        {
+          "passage_id": "AOS-0335:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1075,
+            "length_utf16": 646
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/attributes",
+              "section": "Game Reference",
+              "article": "Attributes"
+            },
+            {
+              "article_id": "cat/weapons",
+              "section": "Angband Catalog",
+              "article": "Weapons"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical list of wear and wield positions: verify actual containers and active attributes.",
+          "verification_issue_key": "EQUIPMENT-SLOTS"
+        },
+        {
+          "passage_id": "AOS-0335:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1725,
+            "length_utf16": 281
+          },
+          "targets": [
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/shooting",
+              "section": "Game Reference",
+              "article": "Shooting"
+            },
+            {
+              "article_id": "cat/ammunition",
+              "section": "Angband Catalog",
+              "article": "Ammunition"
+            },
+            {
+              "article_id": "cat/bows-and-launchers",
+              "section": "Angband Catalog",
+              "article": "Bows and Launchers"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate throwing ammunition from launcher use, in line with current target and attack rules.",
+          "verification_issue_key": "RANGED-AMMO-AND-QUIVER"
+        },
+        {
+          "passage_id": "AOS-0335:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 2010,
+            "length_utf16": 447
+          },
+          "targets": [
+            {
+              "article_id": "gr/armor",
+              "section": "Game Reference",
+              "article": "Armor"
+            },
+            {
+              "article_id": "gr/combat",
+              "section": "Game Reference",
+              "article": "Combat"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check hit/miss resolution, zero-damage classification and any actor-specific mitigation rather than apply rules solely by AC.",
+          "verification_issue_key": "ARMOR-CLASS-RESOLUTION"
+        },
+        {
+          "passage_id": "AOS-0335:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2461,
+            "length_utf16": 295
+          },
+          "targets": [
+            {
+              "article_id": "gr/item-knowledge",
+              "section": "Game Reference",
+              "article": "Item Knowledge"
+            },
+            {
+              "article_id": "gr/damage",
+              "section": "Game Reference",
+              "article": "Damage"
+            },
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify what inspection displays about known damage rates, blows and slays."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0333",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 333
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0333:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 354
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Short bridge between birth and exploration. Preserve orientation and distinguish controls by client instead of importing the historical help-file reference."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0331",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 331
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0331:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 322
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Introductory guidance about decisions made at birth; separate user selection from generated attributes."
+        },
+        {
+          "passage_id": "AOS-0331:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 326,
+            "length_utf16": 373
+          },
+          "targets": [
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify birth choices, settings frozen after birth, and class/race selection behavior."
+        }
+      ]
+    },
+    {
+      "source_id": "AOS-0329",
+      "archive": "wiki/research/corpus/angbandos-legacy-wiki/original/batch-009.json",
+      "locator": {
+        "wordpress_id": 329
+      },
+      "review_status": "all-extracted-passages-reviewed",
+      "boundary_review": "Full contextual original checked; no substantive omitted text detected between extracted boundaries.",
+      "passages": [
+        {
+          "passage_id": "AOS-0329:1",
+          "ordinal": 1,
+          "locator": {
+            "start_utf16": 0,
+            "length_utf16": 222
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Historical walkthrough framing. Build concise exercises adapted to the actual client, not a literal rerun."
+        },
+        {
+          "passage_id": "AOS-0329:2",
+          "ordinal": 2,
+          "locator": {
+            "start_utf16": 226,
+            "length_utf16": 690
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/subwindows",
+              "section": "User Interface",
+              "article": "Subwindows"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Tutorial depends on numeric keypad, glyphs, pane layout, defaults and historical Windows behavior; replace assumptions with verified client setup."
+        },
+        {
+          "passage_id": "AOS-0329:3",
+          "ordinal": 3,
+          "locator": {
+            "start_utf16": 920,
+            "length_utf16": 290
+          },
+          "targets": [
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify pause prompts, advance and cancellation with exact observed text and current controls."
+        },
+        {
+          "passage_id": "AOS-0329:4",
+          "ordinal": 4,
+          "locator": {
+            "start_utf16": 1214,
+            "length_utf16": 740
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "gr/character-creation",
+              "section": "Game Reference",
+              "article": "Character Creation"
+            },
+            {
+              "article_id": "cat/races",
+              "section": "Angband Catalog",
+              "article": "Races"
+            },
+            {
+              "article_id": "cat/character-classes",
+              "section": "Angband Catalog",
+              "article": "Character Classes"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Candidate simple first character; confirm availability, point allocation and the actual birth flow rather than using the recorded key sequence."
+        },
+        {
+          "passage_id": "AOS-0329:5",
+          "ordinal": 5,
+          "locator": {
+            "start_utf16": 1958,
+            "length_utf16": 718
+          },
+          "targets": [
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Explain what the map and side display show, and why reading the screen can be safe; verify glyph lookup and time gating."
+        },
+        {
+          "passage_id": "AOS-0329:6",
+          "ordinal": 6,
+          "locator": {
+            "start_utf16": 2680,
+            "length_utf16": 315
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/terrain",
+              "section": "Game Reference",
+              "article": "Terrain"
+            },
+            {
+              "article_id": "gr/wilderness",
+              "section": "Game Reference",
+              "article": "Wilderness"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check boundaries and overland exits rather than imply all game variants match the upstream world."
+        },
+        {
+          "passage_id": "AOS-0329:7",
+          "ordinal": 7,
+          "locator": {
+            "start_utf16": 2999,
+            "length_utf16": 382
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify terrain and store entrance appearance, daylight and rubble in current town layout."
+        },
+        {
+          "passage_id": "AOS-0329:8",
+          "ordinal": 8,
+          "locator": {
+            "start_utf16": 3385,
+            "length_utf16": 456
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "cat/monster-lore",
+              "section": "Angband Catalog",
+              "article": "Monster Lore"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Check town creatures and whether they are safe; avoid absolute alphabetic symbol rules."
+        },
+        {
+          "passage_id": "AOS-0329:9",
+          "ordinal": 9,
+          "locator": {
+            "start_utf16": 3845,
+            "length_utf16": 434
+          },
+          "targets": [
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Practice examination versus targeting; confirm cursor start and message interactions."
+        },
+        {
+          "passage_id": "AOS-0329:10",
+          "ordinal": 10,
+          "locator": {
+            "start_utf16": 4283,
+            "length_utf16": 539
+          },
+          "targets": [
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify initial resources, equipped defaults, optional gold start and separate inventory displays."
+        },
+        {
+          "passage_id": "AOS-0329:11",
+          "ordinal": 11,
+          "locator": {
+            "start_utf16": 4826,
+            "length_utf16": 568
+          },
+          "targets": [
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "A fitting exercise: remove and equip selected objects. Confirm filtering and valid actions in the current UI."
+        },
+        {
+          "passage_id": "AOS-0329:12",
+          "ordinal": 12,
+          "locator": {
+            "start_utf16": 5398,
+            "length_utf16": 611
+          },
+          "targets": [
+            {
+              "article_id": "gr/turn-scheduling-and-energy",
+              "section": "Game Reference",
+              "article": "Turn Scheduling and Energy"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gr/equipment",
+              "section": "Game Reference",
+              "article": "Equipment"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish free views from time-using actions. Verify which commands advance monsters rather than repeat the exact historical list."
+        },
+        {
+          "passage_id": "AOS-0329:13",
+          "ordinal": 13,
+          "locator": {
+            "start_utf16": 6013,
+            "length_utf16": 441
+          },
+          "targets": [
+            {
+              "article_id": "gr/death",
+              "section": "Game Reference",
+              "article": "Death"
+            },
+            {
+              "article_id": "gr/monster-behavior",
+              "section": "Game Reference",
+              "article": "Monster Behavior"
+            },
+            {
+              "article_id": "gs/survival-and-strategy",
+              "section": "Getting Started",
+              "article": "Survival and Strategy"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Equipment changes can expose the player if they advance turns; verify hostile town conditions and current loss rules."
+        },
+        {
+          "passage_id": "AOS-0329:14",
+          "ordinal": 14,
+          "locator": {
+            "start_utf16": 6458,
+            "length_utf16": 685
+          },
+          "targets": [
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "ui/visuals",
+              "section": "User Interface",
+              "article": "Visuals"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Directional movement and finding the first stair; verify current default keys and visuals."
+        },
+        {
+          "passage_id": "AOS-0329:15",
+          "ordinal": 15,
+          "locator": {
+            "start_utf16": 7147,
+            "length_utf16": 380
+          },
+          "targets": [
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "A first shop is a practical waypoint; verify movement, inspect/cancel and store identification."
+        },
+        {
+          "passage_id": "AOS-0329:16",
+          "ordinal": 16,
+          "locator": {
+            "start_utf16": 7531,
+            "length_utf16": 789
+          },
+          "targets": [
+            {
+              "article_id": "gr/input",
+              "section": "Game Reference",
+              "article": "Input"
+            },
+            {
+              "article_id": "gr/messages-and-notifications",
+              "section": "Game Reference",
+              "article": "Messages and Notifications"
+            },
+            {
+              "article_id": "gr/character-status-and-information",
+              "section": "Game Reference",
+              "article": "Character Status and Information"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate player choices, character action and visible feedback. Educational framing, not a feature claim."
+        },
+        {
+          "passage_id": "AOS-0329:17",
+          "ordinal": 17,
+          "locator": {
+            "start_utf16": 8324,
+            "length_utf16": 634
+          },
+          "targets": [
+            {
+              "article_id": "ui/customization",
+              "section": "User Interface",
+              "article": "Customization"
+            },
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            },
+            {
+              "article_id": "gr/perception",
+              "section": "Game Reference",
+              "article": "Perception"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Separate player settings from automatic in-world processes; exclude unverified cheat examples."
+        },
+        {
+          "passage_id": "AOS-0329:18",
+          "ordinal": 18,
+          "locator": {
+            "start_utf16": 8962,
+            "length_utf16": 703
+          },
+          "targets": [],
+          "disposition": "administrative-non-gameplay",
+          "notes": "Rhetorical illustration of player/character pronouns; no independent mechanic."
+        },
+        {
+          "passage_id": "AOS-0329:19",
+          "ordinal": 19,
+          "locator": {
+            "start_utf16": 9669,
+            "length_utf16": 1196
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Verify shop interaction, quantity, default selection and sorted inventory, plus actual stock and price prompts."
+        },
+        {
+          "passage_id": "AOS-0329:20",
+          "ordinal": 20,
+          "locator": {
+            "start_utf16": 10869,
+            "length_utf16": 807
+          },
+          "targets": [
+            {
+              "article_id": "gr/stores",
+              "section": "Game Reference",
+              "article": "Stores"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "cat/flasks-and-fuel",
+              "section": "Angband Catalog",
+              "article": "Flasks and Fuel"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gs/preparing-for-your-adventure",
+              "section": "Getting Started",
+              "article": "Preparing for Your Adventure"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Distinguish oil fuel and potential attack, and verify storage at home versus paid stores.",
+          "verification_issue_key": "THROWN-OIL-DAMAGE"
+        },
+        {
+          "passage_id": "AOS-0329:21",
+          "ordinal": 21,
+          "locator": {
+            "start_utf16": 11680,
+            "length_utf16": 777
+          },
+          "targets": [
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gr/towns",
+              "section": "Game Reference",
+              "article": "Towns"
+            },
+            {
+              "article_id": "gr/movement",
+              "section": "Game Reference",
+              "article": "Movement"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "First descent and return are useful comparisons; verify regeneration, return placement and townspeople state.",
+          "verification_issue_key": "STAIR-RECALL-BEHAVIOR"
+        },
+        {
+          "passage_id": "AOS-0329:22",
+          "ordinal": 22,
+          "locator": {
+            "start_utf16": 12461,
+            "length_utf16": 582
+          },
+          "targets": [
+            {
+              "article_id": "gr/light-and-darkness",
+              "section": "Game Reference",
+              "article": "Light and Darkness"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "gr/dungeon-generation-and-layout",
+              "section": "Game Reference",
+              "article": "Dungeon Generation and Layout"
+            },
+            {
+              "article_id": "gs/exploration-and-progression",
+              "section": "Getting Started",
+              "article": "Exploration and Progression"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Use a lit room to teach terrain only if readily accessible; verify generation and symbols without prescribing repeated stair cycling."
+        },
+        {
+          "passage_id": "AOS-0329:23",
+          "ordinal": 23,
+          "locator": {
+            "start_utf16": 13047,
+            "length_utf16": 1005
+          },
+          "targets": [
+            {
+              "article_id": "gr/melee",
+              "section": "Game Reference",
+              "article": "Melee"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "gr/doors",
+              "section": "Game Reference",
+              "article": "Doors"
+            },
+            {
+              "article_id": "ui/targeting",
+              "section": "User Interface",
+              "article": "Targeting"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Show examine, encounter, loot, and door interaction using safe verified controls and actual outcomes."
+        },
+        {
+          "passage_id": "AOS-0329:24",
+          "ordinal": 24,
+          "locator": {
+            "start_utf16": 14056,
+            "length_utf16": 1698
+          },
+          "targets": [
+            {
+              "article_id": "gr/map-knowledge",
+              "section": "Game Reference",
+              "article": "Map Knowledge"
+            },
+            {
+              "article_id": "gr/visibility",
+              "section": "Game Reference",
+              "article": "Visibility"
+            },
+            {
+              "article_id": "gr/running",
+              "section": "Game Reference",
+              "article": "Running"
+            },
+            {
+              "article_id": "gr/resting-and-recovery",
+              "section": "Game Reference",
+              "article": "Resting and Recovery"
+            },
+            {
+              "article_id": "gr/save-and-restore",
+              "section": "Game Reference",
+              "article": "Save and Restore"
+            },
+            {
+              "article_id": "gr/hunger-and-food",
+              "section": "Game Reference",
+              "article": "Hunger and Food"
+            },
+            {
+              "article_id": "gr/distance-attacks",
+              "section": "Game Reference",
+              "article": "Distance Attacks"
+            },
+            {
+              "article_id": "gr/inventory",
+              "section": "Game Reference",
+              "article": "Inventory"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "This composite exercise has distinct claims: map memory vs sight, running, rest, overview, food, throwing, dropping and saving. Verify each separately, never give the old key sequence as current."
+        },
+        {
+          "passage_id": "AOS-0329:25",
+          "ordinal": 25,
+          "locator": {
+            "start_utf16": 15758,
+            "length_utf16": 664
+          },
+          "targets": [
+            {
+              "article_id": "gr/help",
+              "section": "Game Reference",
+              "article": "Help"
+            },
+            {
+              "article_id": "gs/quick-start",
+              "section": "Getting Started",
+              "article": "Quick Start"
+            },
+            {
+              "article_id": "ui/commands",
+              "section": "User Interface",
+              "article": "Commands"
+            }
+          ],
+          "disposition": "mapped-verification-required",
+          "notes": "Point to current help and progression topics; verify catalogues, counts and links rather than claim more than fifty commands."
+        }
+      ]
+    }
+  ]
+}
