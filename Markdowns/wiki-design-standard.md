@@ -46,7 +46,7 @@ Subject matter should support the page:
 - **User Interface:** interface panels, controls, and visual customization.
 - **Game Reference:** game systems, mechanics, and rules.
 - **Angband Catalog:** creatures, equipment, gods, spells, and other game-specific subjects.
-- **Angband Variants Encyclopedia:** variant lineage, directory, comparison and dedicated variant articles.
+- **Angband Variants Encyclopedia:** one main article containing an introduction, family tree image and variant listing table, with dedicated variant articles ordered by original release date (oldest first).
 - **Game Designer:** maps, scrolls, diagrams, instruments, objects, and studies of game elements.
 - **Developer:** gears, mechanisms, architectural studies, technical diagrams, and engineering sketches.
 
