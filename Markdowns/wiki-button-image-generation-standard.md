@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Button Image Generation Standard
 
-**Status:** Governing workflow, with explicitly unresolved numeric settings below.
+**Status:** Governing workflow; approved Home hover reference establishes geometry.
 
 ## 1. Surgical construction only
 
@@ -25,7 +25,7 @@ Inspect all nine slices, dimensions, alpha and identity. Stop if missing or inco
 
 ## 4. Lettering
 
-Use Palatino Linotype at final pixel size; no substitute fonts or stretching rasterized labels. Use true black in both states, as defined in the [color standard](wiki-color-standard.md). Preserve approved Home icon and typography, baseline, alignment and spacing. Do not invent other icons. Downloads is plural. Exact font size, weight, spacing, antialiasing and icon source must be recovered from approved Home assets or confirmed. Do not introduce unapproved intermediate colors; report legacy exceptions instead of silently changing artwork.
+Use Palatino Linotype at final pixel size; no substitute fonts or stretching rasterized labels. Use true black in both states, as defined in the [color standard](wiki-color-standard.md). The approved Home reference is text-only. Preserve its typography, baseline, alignment and spacing. Do not invent icons. Downloads is plural. Use the production settings in section 9; exact historical font rasterization is not established. Do not introduce unapproved intermediate colors; report legacy exceptions instead of silently changing artwork.
 
 ## 5. Exterior transparency
 
@@ -33,11 +33,11 @@ The approximate half-brown-intensity cutoff is an asset-specific contour aid, no
 
 ## 6. Normal and hover
 
-Produce two precomposed states with identical dimensions, frame geometry, label placement and alpha. Preserve normal frame and parchment. Hover shading uses the medium graphite color explicitly assigned in the [color standard](wiki-color-standard.md) (#A2978C); lettering remains true black (#000000). The color standard is authoritative for these values. Match approved Home hover treatment; exact pixel mapping is not yet recovered. Do not invent percentage darkening, gradients, tints or alternate text colors.
+Produce two precomposed states with identical dimensions, frame geometry, label placement and alpha. Preserve normal frame and parchment. Hover shading uses the medium graphite color explicitly assigned in the [color standard](wiki-color-standard.md) (#A2978C); lettering remains true black (#000000). The color standard is authoritative for these values. Match approved Home hover treatment; use the rectangular highlight geometry in section 9. Do not invent percentage darkening, gradients, tints or alternate text colors.
 
 ## 7. Masters and publishing
 
-Save lossless RGBA PNG masters: wiki-v2-button-<label>.png and wiki-v2-button-<label>-hover.png. WebP is exclusively a final publishing derivative from approved lossless PNG masters, for file-size reduction. Prefer lossless WebP and preserve dimensions and alpha; never replace masters. Verify canonical Home filename before changing existing references. Use precomposed images for fixed-label navigation, not runtime nine-slice reconstruction. Preserve accessible link names, keyboard focus, responsive behavior, the exact Downloads permalink https://angbandos.skarstech.com/wiki/downloads/ and verified existing Play Now destination. Do not deploy until approved.
+Save lossless RGBA PNG masters: wiki-v2-button-<label>.png and wiki-v2-button-<label>-hover.png. Intentional WebP conversion is exclusively a final publishing step from approved lossless PNG masters, for file-size reduction. Platform-imposed PNG-to-WebP conversion on upload is acceptable for references. Use such references for geometric measurements when dimensions are preserved, not as exact palette authorities or replacement masters. Prefer lossless WebP and preserve dimensions and alpha; never replace masters. Verify canonical Home filename before changing existing references. Use precomposed images for fixed-label navigation, not runtime nine-slice reconstruction. Preserve accessible link names, keyboard focus, responsive behavior, the exact Downloads permalink https://angbandos.skarstech.com/wiki/downloads/ and verified existing Play Now destination. Do not deploy until approved.
 
 ## 8. Validation gate
 
@@ -50,31 +50,31 @@ Save lossless RGBA PNG masters: wiki-v2-button-<label>.png and wiki-v2-button-<l
 - Verify WebP dimensions, transparency and visual fidelity; compare decoded visible pixels for lossless derivatives.
 - Present both states for approval and record actual settings and checks. Never claim unperformed validation.
 
-## 9. Numeric typography and highlight settings
+## 9. Approved Home reference and production settings
 
-Recovered original Home instructions: double the original text padding on each axis; enlarge the original hover highlight padding by 50%. These are relative to the respective original padding values, not to each other. The original numeric baselines could not be recovered.
-
-The following are newly selected provisional implementation settings, not verified historical measurements:
+The user approved the text-only Home hover reference on December 15, 2026. It supersedes earlier provisional bold typography and padding settings.
 
 | Setting | Value |
 | --- | --- |
+| Home canvas | 151 × 53 px |
+| Home visible ink bounds | approximately 52 × 14 px |
 | Font | Palatino Linotype |
-| Font size | 24 px |
-| Font weight | Bold (700) |
-| Additional letter spacing | 0 px |
-| Horizontal text padding | 24 px per side |
-| Vertical text padding | 14 px per side |
-| Hover highlight horizontal padding | 12 px per side |
-| Hover highlight vertical padding | 6 px per side |
-| Text alignment | Center measured ink bounds in both axes |
-| Text color, both states | True black, per color standard |
-| Highlight color | Medium graphite, per color standard |
+| Font size | 20 px (reference-based estimate) |
+| Font weight | Regular (400; reference-based estimate) |
+| Additional letter spacing | 0 px (production default) |
+| Home hover rectangle | 73 × 26 px |
+| Hover horizontal padding | approximately 10–11 px per side |
+| Hover vertical padding | 6 px per side |
+| Hover corner radius | 0 px |
+| Alignment | Center label and highlight on canvas |
+| Text color | #000000 in both states |
+| Hover color | #A2978C, authoritative palette |
 
-Measure actual ink bounds of the final label (including approved icon and gap where applicable). Canvas width = ink width + 48 px; canvas height = ink height + 28 px. Highlight width = ink width + 24 px; highlight height = ink height + 12 px. Center highlight behind the label, restrict to interior parchment and preserve frame and alpha. Draw lettering last. Use native font proportions. If these dimensions conflict with the native slice geometry or approved Home reference (151 × 53), stop and reconcile before publishing. Do not claim these provisional settings reproduce the historical Home until verified.
+Use fixed 53 px canvas height and adjust width relative to the Home reference: canvas width = 151 + (new label ink width − 52) px. This preserves approximately 99 px total horizontal clearance, or 49–50 px per side; vertical ink clearance for Home is approximately 19–20 px per side. Highlight width = label ink width + 21 px; highlight height = 26 px. These derived sizing rules are production defaults based on the approved reference, not recovered historical source settings. Preserve native corners and verify fit. Draw the centered rectangular highlight before the black lettering. Normal and hover states must share identical label placement and alpha.
 
-## 10. Unresolved implementation details
+## 10. Verification limitations
 
-Verify the provisional numeric settings against the approved Home masters before production; recover icon source and exact historical hover pixel mapping. The failed Downloads attempt's substitute font, 10% darkening and assumed Home width are not approved defaults. No new images are authorized by this document alone.
+The uploaded WebP is valid for geometric reference if not resized. Compression may affect sampled colors and edge pixels; use the exact approved palette instead. Font size and weight are estimates, not recovered source metadata. Validate the actual Palatino Linotype rendering against the approved reference before publishing. No new images or deployment are authorized by this document alone.
 
 ## 11. References
 
@@ -83,4 +83,4 @@ Verify the provisional numeric settings against the approved Home masters before
 - [Visual design](wiki-design-standard.md)
 - [Publishing architecture](wiki-content-and-publishing-architecture.md)
 - [Source control](github-and-source-control-strategy.md)
-- December 15 Home and Downloads discussions and subsequent user clarifications.
+- December 15 approved Home hover reference and user clarifications.
