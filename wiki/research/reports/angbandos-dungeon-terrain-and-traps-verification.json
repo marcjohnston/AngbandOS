@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "angbandos_commit": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+  "verification_method": "Current pinned source, default tile definition lookup, five isolated translations of the OpenDoor method with mocked results, and three static trap assertions. No interactive AngbandOS session.",
+  "checks": [
+    "Level-0 door can fail the lock-pick roll",
+    "Level-1 locked tile takes the direct-open branch with the same roll",
+    "Level-7 locked tile also takes the direct-open branch",
+    "Jammed door is not processed as ordinary lock",
+    "Level-0 door can take lock-pick success path",
+    "Trap table contains 16 equal configured entries including TrapDoorTile",
+    "Quest/max-depth checks write trapType but weighted selection never reads it",
+    "Default hidden trap has both flags needed by detection and selection"
+  ],
+  "weighted_trap_names": [
+    "AcidTrapTile",
+    "FireTrapTile",
+    "StrengthDartTile",
+    "ConstitutionDartTile",
+    "DexterityDartTile",
+    "SlowDartTile",
+    "PoisonGasTile",
+    "ConfuseGasTile",
+    "SleepGasTile",
+    "BlindGasTile",
+    "SummonRuneTile",
+    "TeleportRuneTile",
+    "PitTile",
+    "SpikedPitTile",
+    "PoisonPitTile",
+    "TrapDoorTile"
+  ],
+  "fixtures": [
+    {
+      "label": "closed level-zero definition",
+      "source_basename": "LockedDoor0Tile.cs",
+      "closed": true,
+      "jammed": false,
+      "lock_level": 0
+    },
+    {
+      "label": "locked level one definition",
+      "source_basename": "LockedDoor1Tile.cs",
+      "closed": true,
+      "jammed": false,
+      "lock_level": 1
+    },
+    {
+      "label": "locked level seven definition",
+      "source_basename": "LockedDoor7Tile.cs",
+      "closed": true,
+      "jammed": false,
+      "lock_level": 7
+    },
+    {
+      "label": "jammed level-zero definition",
+      "source_basename": "JammedDoor0Tile.cs",
+      "jammed": true,
+      "lock_level": 0
+    }
+  ],
+  "follow_up": [
+    "Confirm lock-branch mismatch and retained trap-door candidate under live controlled configurations before declaring deployed bugs; no code change authorized."
+  ]
+}

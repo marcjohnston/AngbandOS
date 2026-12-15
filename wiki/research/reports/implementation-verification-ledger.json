@@ -36,7 +36,8 @@
     "implementation-verification-25.md",
     "implementation-verification-26.md",
     "implementation-verification-27.md",
-    "implementation-verification-28.md"
+    "implementation-verification-28.md",
+    "implementation-verification-29.md"
   ],
   "articles": [
     {
@@ -2429,7 +2430,7 @@
       "article_id": "gr/digging-and-mining",
       "section": "Game Reference",
       "title": "Digging and Mining",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-130",
@@ -2457,17 +2458,66 @@
               "symbol": "other terrain and post-tunnel checks"
             }
           ]
+        },
+        {
+          "check_id": "I-341",
+          "claim": "Checked current AngbandOS core behavior and concrete qualifications.",
+          "result": "The tunnel action treats trees, pillars, walls, magma/quartz, rubble, water and permanent terrain separately. Successful excavation reverts the blocking feature to its background, clears memory and queues recalculation. Treasure veins and rubble have distinct reward branches.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3529,
+                3550
+              ],
+              "symbol": "tool properties"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3695,
+                3703
+              ],
+              "symbol": "equipment contribution"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9526,
+                9659
+              ],
+              "symbol": "terrain-specific tunneling"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9814,
+                9829
+              ],
+              "symbol": "tile removal"
+            }
+          ],
+          "per_entry_report": "angbandos-dungeon-terrain-and-traps-verification.json",
+          "verification_method": "pinned-source-and-default-configuration; isolated door branch cases only"
         }
       ],
       "remaining": [
-        "Trace tool contributions, mined treasure, and non-tunnelable surfaces."
+        "No frequency, elapsed-turn, or tool comparison observed live. Keep internal values out of end product."
       ]
     },
     {
       "article_id": "gr/disarming",
       "section": "Game Reference",
       "title": "Disarming",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-131",
@@ -2505,10 +2555,39 @@
               "symbol": "chest lock check"
             }
           ]
+        },
+        {
+          "check_id": "I-342",
+          "claim": "Checked current AngbandOS core behavior and concrete qualifications.",
+          "result": "Floor trap and chest disarm take distinct difficulty paths. Floor success removes the trap and advances onto the tile; severe failure advances with trap intact. Chest success clears contained trap list; severe failure activates the chest traps without using floor movement.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8168,
+                8213
+              ],
+              "symbol": "ordinary floor traps"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8108,
+                8158
+              ],
+              "symbol": "chests"
+            }
+          ],
+          "per_entry_report": "angbandos-dungeon-terrain-and-traps-verification.json",
+          "verification_method": "pinned-source-and-default-configuration; isolated door branch cases only"
         }
       ],
       "remaining": [
-        "Check other lock types, repeat semantics and trigger cases."
+        "No trap frequency, RNG or actual UI was tested. Penalties apply to attempted checks, not as guarantees."
       ]
     },
     {
@@ -2553,7 +2632,7 @@
       "article_id": "gr/doors",
       "section": "Game Reference",
       "title": "Doors",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-132",
@@ -2601,17 +2680,66 @@
               "symbol": "close action"
             }
           ]
+        },
+        {
+          "check_id": "I-340",
+          "claim": "Checked current AngbandOS core behavior and concrete qualifications.",
+          "result": "Chests are a separate Open branch. Open, close, bash and jam do different things. Default level-zero closed door takes the skill branch while tested level-one and level-seven locked definitions take the direct-open branch. Jammed goes to the stuck path; broken cannot be closed to reset it.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9679,
+                9735
+              ],
+              "symbol": "closed and jammed branching"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7764,
+                7798
+              ],
+              "symbol": "bash outcomes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7884,
+                7900
+              ],
+              "symbol": "close outcomes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Scripts/GameCommandScripts/OpenScript.cs",
+              "lines": [
+                41,
+                105
+              ],
+              "symbol": "door versus chest command"
+            }
+          ],
+          "per_entry_report": "angbandos-dungeon-terrain-and-traps-verification.json",
+          "verification_method": "pinned-source-and-default-configuration; isolated door branch cases only"
         }
       ],
       "remaining": [
-        "Verify close, force and lock behavior for each terrain state; audit the unusual lock-level branch before documenting it."
+        "Door inversion reproduced only in a translated method/mocked tile fixture. Confirm current playable deployment before stating a live defect or changing behavior."
       ]
     },
     {
       "article_id": "gr/dungeon-feelings",
       "section": "Game Reference",
       "title": "Dungeon Feelings",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-133",
@@ -2649,17 +2777,66 @@
               "symbol": "feeling message composition"
             }
           ]
+        },
+        {
+          "check_id": "I-345",
+          "claim": "Checked current AngbandOS core behavior and concrete qualifications.",
+          "result": "Danger and treasure feelings are computed separately from generated level state, then rendered as one description. The report may be unavailable until the timing state; special/quest cases and surface context are separate. Generation also considers combined feelings while rejecting some levels.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+              "lines": [
+                1079,
+                1135
+              ],
+              "symbol": "treasure contributions"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+              "lines": [
+                2866,
+                2925
+              ],
+              "symbol": "danger, treasure and retry"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5470,
+                5474
+              ],
+              "symbol": "automatic notification timing"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/SayFeelingScript.cs",
+              "lines": [
+                18,
+                77
+              ],
+              "symbol": "display and reveal gate"
+            }
+          ],
+          "per_entry_report": "angbandos-dungeon-terrain-and-traps-verification.json",
+          "verification_method": "pinned-source-and-default-configuration; isolated door branch cases only"
         }
       ],
       "remaining": [
-        "Confirm presentation timing and whether the exact sourced fragment is rendered in Web."
+        "No live delayed reveal or text variants tested. Earlier source spelling issue remains a research annotation, not a correction here."
       ]
     },
     {
       "article_id": "gr/dungeon-generation-and-layout",
       "section": "Game Reference",
       "title": "Dungeon Generation and Layout",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-134",
@@ -2697,10 +2874,59 @@
               "symbol": "dungeon and quest checks"
             }
           ]
+        },
+        {
+          "check_id": "I-344",
+          "claim": "Checked current AngbandOS core behavior and concrete qualifications.",
+          "result": "Standard generator rebuilds grid, chooses surface or underground generation, uses room candidates and corridors in the normal underground path, with a separate cavern branch. Rewards/feeling checks or failed generation can retry, and quest guardians/stairs include specific checks.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+              "lines": [
+                85,
+                166
+              ],
+              "symbol": "tower/cavern/quest and stairs"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+              "lines": [
+                887,
+                1009
+              ],
+              "symbol": "room attempts"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+              "lines": [
+                1032,
+                1049
+              ],
+              "symbol": "corridor construction"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+              "lines": [
+                2779,
+                2933
+              ],
+              "symbol": "level creation/retry"
+            }
+          ],
+          "per_entry_report": "angbandos-dungeon-terrain-and-traps-verification.json",
+          "verification_method": "pinned-source-and-default-configuration; isolated door branch cases only"
         }
       ],
       "remaining": [
-        "Trace room and corridor construction, regeneration vs persistence, and other generators."
+        "No seeded layout/connectivity sweep, live transitions or proof of universal guarantees."
       ]
     },
     {
@@ -5004,7 +5230,7 @@
       "article_id": "gr/terrain",
       "section": "Game Reference",
       "title": "Terrain",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-141",
@@ -5042,10 +5268,69 @@
               "symbol": "projectable path"
             }
           ]
+        },
+        {
+          "check_id": "I-346",
+          "claim": "Checked current AngbandOS core behavior and concrete qualifications.",
+          "result": "Current feature and background are separate. Feature properties govern different actions (passage, LOS, door/trap flags and interaction script); visual glyph alone is not a rule. Feature changes or background reversion notify visibility/mapping paths rather than globally clearing the level.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Models/GridTile.cs",
+              "lines": [
+                27,
+                47
+              ],
+              "symbol": "background/current feature state"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                13544,
+                13566
+              ],
+              "symbol": "feature set and validity"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                13805,
+                13813
+              ],
+              "symbol": "passable check"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                14272,
+                14277
+              ],
+              "symbol": "background reversion"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                14365,
+                14368
+              ],
+              "symbol": "LOS property"
+            }
+          ],
+          "per_entry_report": "angbandos-dungeon-terrain-and-traps-verification.json",
+          "verification_method": "pinned-source-and-default-configuration; isolated door branch cases only"
         }
       ],
       "remaining": [
-        "Verify doors, water and special tiles with concrete examples."
+        "No complete terrain/player-ability matrix tested live; do not infer identical behavior from a shared glyph."
       ]
     },
     {
@@ -5138,7 +5423,7 @@
       "article_id": "gr/traps",
       "section": "Game Reference",
       "title": "Traps",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-144",
@@ -5176,10 +5461,69 @@
               "symbol": "stepped-on trap activation"
             }
           ]
+        },
+        {
+          "check_id": "I-343",
+          "claim": "Checked current AngbandOS core behavior and concrete qualifications.",
+          "result": "Panel detection marks an area and can reveal a hidden trap without disabling it. Moving onto a hidden trap can choose and immediately trigger it. Feature-specific scripts can apply different protections. Quest/max-depth changes modify an unused random variable in the selector while the weighted list still contains Trap Door.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                6593,
+                6619
+              ],
+              "symbol": "detection"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8574,
+                8592
+              ],
+              "symbol": "step trigger"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                9835,
+                9841
+              ],
+              "symbol": "feature script"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                14100,
+                14138
+              ],
+              "symbol": "trap selection"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "86e075ff97c41a27ec012032ff2e0612a66551d5",
+              "path": "AngbandOS.Core/Scripts/TrapDoorScript.cs",
+              "lines": [
+                28,
+                58
+              ],
+              "symbol": "feather fall and trap-door consequence"
+            }
+          ],
+          "per_entry_report": "angbandos-dungeon-terrain-and-traps-verification.json",
+          "verification_method": "pinned-source-and-default-configuration; isolated door branch cases only"
         }
       ],
       "remaining": [
-        "Verify individual trap triggers and player immunities; do not claim detected areas stay safe after new traps appear."
+        "Do not imply a quest/max-depth exclusion is enforced there; no trap-door generation or quest bypass observed in a live game."
       ]
     },
     {
