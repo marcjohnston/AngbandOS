@@ -65,6 +65,10 @@ Use `middle-center`, not `center`, and `center`, not `centre`. All nine position
 - Do not use SVG for Wiki image assets.
 - Slice dimensions are asset-specific and are not encoded in filenames.
 
+### Repository handoff
+
+Give each approved new or edited Wiki image its final namespace-compliant filename and commit the full-resolution, lossless PNG master to `Images/` on `dev`. Use the same asset basename for uploads and any publishing derivative. Check the file at its committed path and verify it matches the approved master. A WordPress upload alone does not archive the master. Keep discarded generations and review-only proofs out of `Images/`.
+
 ## 6. Validation
 
 Before publishing an asset, verify its lowercase filename, `wiki-` prefix, hyphen separators and correct extension. For nine-slice sets, verify that all nine uniquely named components exist and can reconstruct the original image without gaps, overlaps or pixel changes.
