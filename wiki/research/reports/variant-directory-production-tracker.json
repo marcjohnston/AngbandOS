@@ -99,7 +99,10 @@
       "disposition": "published-existing",
       "wp_id": 1707,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Iggy Hunter",
+      "author_provenance": "Owner-directed public display credit, 2026-12-16.",
+      "current_maintainer": "Marc Johnston"
     },
     {
       "name": "AngbandTK",
@@ -1153,5 +1156,24 @@
       1815
     ],
     "verification": "Verified shared pattern fields and parent/sidebar preview links. Both sort below known releases; creation history is not treated as proof of first public release. Existing AngbandOS and genealogy page untouched."
+  },
+  "presentation": {
+    "article_order": "AngbandOS first, bold; all other variants alphabetical by display name",
+    "applies_to": [
+      "QA directory parent",
+      "scoped sidebar"
+    ],
+    "sidebar_shortcuts": [
+      "Table of Contents",
+      "Genealogy Tree"
+    ],
+    "breadcrumb_final": "Current variant article title",
+    "release_dates_do_not_determine_display_order": true
+  },
+  "last_qa_verification": {
+    "index_and_sidebar_order": true,
+    "chapter_breadcrumbs": 9,
+    "angbandos_featured_media_preserved": 1711,
+    "production_unchanged": true
   }
 }
