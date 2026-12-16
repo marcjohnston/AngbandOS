@@ -44,9 +44,24 @@
     {
       "title": "Character Advancement",
       "ledger_id": "gr/character-advancement",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1781,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verified_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verification_scope": "checked cited current implementation; save runtime check is earlier same-build evidence",
+      "verified_date": "2026-12-16",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1781&preview=true",
+      "sources": [
+        {
+          "label": "Experience thresholds and highest-level rewards",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L12469-L12542"
+        },
+        {
+          "label": "Level and armor-dependent class effects",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Singletons/CharacterClass.cs#L401-L435"
+        }
+      ]
     },
     {
       "title": "Character Classes",
@@ -395,9 +410,32 @@
     {
       "title": "Save and Restore",
       "ledger_id": "gr/save-and-restore",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1782,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verified_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verification_scope": "checked cited current implementation; save runtime check is earlier same-build evidence",
+      "verified_date": "2026-12-16",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1782&preview=true",
+      "sources": [
+        {
+          "label": "Save and Quit menu",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L10221-L10243"
+        },
+        {
+          "label": "Snapshot and replay entry points",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/GameServer.cs#L199-L226"
+        },
+        {
+          "label": "Saved-object references",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/GameStateBag/RestoreGameState.cs#L374-L412"
+        },
+        {
+          "label": "Same-build runtime verification",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/wiki/research/reports/implementation-verification-39.md"
+        }
+      ]
     },
     {
       "title": "Saving Throws",
@@ -504,9 +542,32 @@
     {
       "title": "Turn Scheduling and Energy",
       "ledger_id": "gr/turn-scheduling-and-energy",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1784,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verified_commit_sha": "22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477",
+      "verification_scope": "checked cited current implementation; save runtime check is earlier same-build evidence",
+      "verified_date": "2026-12-16",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1784&preview=true",
+      "sources": [
+        {
+          "label": "The main player, monster, and world cycle",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L5427-L5470"
+        },
+        {
+          "label": "Player energy and command loop",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L5590-L5700"
+        },
+        {
+          "label": "Monster scheduling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Game.cs#L9919-L9989"
+        },
+        {
+          "label": "Shooting's energy cost",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/22bc89dfcc9ffcd8ad1cf0a29a16b4082551e477/AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs#L56-L75"
+        }
+      ]
     },
     {
       "title": "Visibility",
@@ -543,6 +604,15 @@
     "qa_drafts": [
       1748,
       1745
+    ]
+  },
+  "batch_2": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1784,
+      1782,
+      1781
     ]
   }
 }
