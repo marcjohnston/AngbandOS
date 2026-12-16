@@ -31,6 +31,15 @@ Use the shared Wiki palette and PNG artwork. Make these blocks available across 
 - **Getting Started with Angband** lists the lessons and screen reference in approved TOC order and highlights the current Page.
 - **Related Articles** optionally links to relevant articles in other Wiki sections. Hide the panel when empty.
 
+## Text wrap around floated illustrations
+
+Use **text wrap around a floated image** when a small illustration or control screenshot directly explains nearby prose. In WordPress, place the image and its related paragraphs in one group. Put the image before the text in source order and float it to one side so the lines flow alongside it and resume their full width beneath it. This is not an inline image. Right is the default for small examples; use left if it makes the reading sequence or composition clearer.
+
+- Keep the float within the related paragraph group; clear it before the next heading or unrelated block. In the Shared Titled Article template, use the `angbandos-wrap-block` group and `angbandos-float-right` or `angbandos-float-left` on the Image block. Keep an obvious gap beside the image and leave enough width for comfortable reading.
+- On narrow screens, stop floating and stack the image and text in reading order. Keep the image at its intended size where possible, never stretched or wider than the column.
+- Use a standalone figure for a wide or detailed screenshot, diagram, table, or large illustration that would leave a narrow strip of text. Preserve the approved image treatment, captions and alternative text. A screenshot of a button is an image, not an interactive button.
+- Before release, check that text actually wraps beside the image on desktop, the image stacks on a narrow viewport, and the float does not affect the next heading. Quick Start’s Play New Game example is the reference implementation.
+
 ## Approved WordPress TOC and frame rendering
 
 These requirements supersede earlier conflicting interaction or frame styling guidance. Preserve them during content-only changes, template revisions and stylesheet refactoring.
