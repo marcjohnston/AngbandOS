@@ -1,0 +1,419 @@
+{
+  "phase": "1I",
+  "subject": "AngbandOS Game Reference",
+  "source_ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+  "checks": [
+    {
+      "article_id": "gr/item-generation",
+      "check_id": "I-369",
+      "claim": "Item Generation core implementation",
+      "result": "Floor placement checks space then uses general generation; acquirement asks for good rewards and drops successful results. Chests choose item or, for some small chests, gold, and exclude containers in the normal allocation path. Shop stock uses a separate manifest/random path and rejects containers. The direct fixed-artifact selector can continue without a bound if each candidate is skipped; an isolated repeated-ineligible fixture was stopped by the harness, not by the selector.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3055,
+            3122
+          ],
+          "symbol": "general generation and direct fixed artifact selection"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3168,
+            3249
+          ],
+          "symbol": "normal allocation"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5006,
+            5037
+          ],
+          "symbol": "chest contents"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            13531,
+            13542
+          ],
+          "symbol": "acquirement"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            14162,
+            14190
+          ],
+          "symbol": "floor placement"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Store.cs",
+          "lines": [
+            245,
+            301
+          ],
+          "symbol": "shop stock creation"
+        }
+      ],
+      "remaining": "Run actual floor, chest, reward and store generation checks; confirm current configuration reachability before calling a gameplay hang."
+    },
+    {
+      "article_id": "gr/item-rarity",
+      "check_id": "I-370",
+      "claim": "Item Rarity core implementation",
+      "result": "Base factory depth and allocation weights, good/great selection, rare keyed enhancements, fixed artifacts and random artifacts are different concepts. Direct fixed-artifact selection currently skips when DisableViaRandom is false, despite that name; the compatible enchantment path instead excludes DisableViaEnchantment when true. A failed direct rarity roll returns null, rather than always trying another candidate.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5523,
+            5540
+          ],
+          "symbol": "allocation weights"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3057,
+            3095
+          ],
+          "symbol": "direct fixed gate"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            665,
+            677
+          ],
+          "symbol": "artifact identities"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            1228,
+            1228
+          ],
+          "symbol": "rare key"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            1473,
+            1507
+          ],
+          "symbol": "compatible fixed gate"
+        }
+      ],
+      "remaining": "Audit all fixed-artifact binding values and test eligible cases in a current game; do not imply probabilities or intended flag semantics from a name."
+    },
+    {
+      "article_id": "gr/item-enhancements",
+      "check_id": "I-371",
+      "claim": "Item Enhancements core implementation",
+      "result": "Factory enchantment rules run all matching scripts for chosen power and store status, except that successful compatible fixed-artifact conversion stops the path. Fixed-artifact mappings prefer exact artifact/class, then one-sided matching and finally the fallback; two matching single-axis alternatives are treated as ambiguous. Numeric summation accumulates modifiers even with repeated keys; removing a key removes all its keyed contributions.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            1393,
+            1462
+          ],
+          "symbol": "fixed mapping precedence"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            1547,
+            1586
+          ],
+          "symbol": "enchantment routing"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/SummationEffectiveAttributeValue.cs",
+          "lines": [
+            56,
+            98
+          ],
+          "symbol": "summation and key removal"
+        }
+      ],
+      "remaining": "Trace individual effective attribute types and actual multi-rule examples in play; don't generalize numeric merging to all types."
+    },
+    {
+      "article_id": "gr/economy",
+      "check_id": "I-372",
+      "claim": "Economy core implementation",
+      "result": "Item value is knowledge-sensitive: known cursed items can be valued at zero; unaware items can use base value; known discounts apply on the known path. Merchants use separate buy/sell pricing and transactions. Home storage is distinct from a priced sale, and buying a deed is a separate gold and town/ownership action.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            1252,
+            1263
+          ],
+          "symbol": "uncursed valuation"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            1353,
+            1391
+          ],
+          "symbol": "value by knowledge"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Store.cs",
+          "lines": [
+            540,
+            619
+          ],
+          "symbol": "buy and sell pricing"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Scripts/SellScript.cs",
+          "lines": [
+            78,
+            155
+          ],
+          "symbol": "sale or storage"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+          "lines": [
+            36,
+            69
+          ],
+          "symbol": "deed purchase"
+        }
+      ],
+      "remaining": "Verify merchant offers, knowledge/discount edges and deed/paid-service behavior through current Web transactions."
+    },
+    {
+      "article_id": "gr/stores",
+      "check_id": "I-373",
+      "claim": "Stores core implementation",
+      "result": "Stores using maintenance can turn over stacks and refill toward configured bounds on the world midnight route; stock creation uses configured weighted inventory or a random-level choice, not standard dungeon acquisition. Default Home disables stock maintenance and has get/drop commands. Checkout rechecks pack capacity and can update gold and stock. The outer refill loop has no visible progress guard if item creation keeps rejecting candidates; no shipped hang demonstrated.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5806,
+            5817
+          ],
+          "symbol": "midnight scheduling"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Store.cs",
+          "lines": [
+            245,
+            301
+          ],
+          "symbol": "stock creation and acceptance"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Store.cs",
+          "lines": [
+            738,
+            801
+          ],
+          "symbol": "turnover and outer refill"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs",
+          "lines": [
+            58,
+            150
+          ],
+          "symbol": "capacity, gold and inventory updates"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Store.cs",
+          "lines": [
+            469,
+            513
+          ],
+          "symbol": "home storage"
+        }
+      ],
+      "remaining": "Check real stock turnover and home transfer in Web. Test whether an infeasible configuration can stall restocking before documenting a defect."
+    },
+    {
+      "article_id": "gr/magical-devices",
+      "check_id": "I-374",
+      "claim": "Magical Devices core implementation",
+      "result": "Wands and staves use charges, but rods use a cooldown and can aim depending on effect and flavor knowledge. The wand and staff empty checks precede channeling. Wands can spend mana using the aim tuple, rods use the zap tuple and clear cooldown on successful channeling. The staff channeling branch reads the rod ZapTuple after executing a staff effect; a stock Cure Light Wounds staff declares a UseBindingTuple and no ZapBindingTuple in its class. Treat this as a checked source mismatch, not an observed exception.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/AimWandScript.cs",
+          "lines": [
+            55,
+            92
+          ],
+          "symbol": "charges and mana"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/UseStaffScript.cs",
+          "lines": [
+            28,
+            96
+          ],
+          "symbol": "staff use and suspicious tuple"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Scripts/ZapRodScript.cs",
+          "lines": [
+            63,
+            138
+          ],
+          "symbol": "rod recharge and channeling"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            247,
+            249
+          ],
+          "symbol": "separate tuples"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "101a8dfd574743f9cbeea080199d590bc0744275",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            8220,
+            8251
+          ],
+          "symbol": "mana debit path"
+        }
+      ],
+      "remaining": "Confirm the effective staff binding after factory initialization and reproduce channeler use in a disposable live game. Check rod cooldown and stack handling separately."
+    }
+  ],
+  "configuration_bindings": [
+    {
+      "file": "ChannelerCharacterClass.cs",
+      "lines": [
+        [
+          35,
+          "public override bool CanUseManaInsteadOfConsumingItem => true;"
+        ]
+      ]
+    },
+    {
+      "file": "CureLightWoundsStaffItemFactory.cs",
+      "lines": [
+        [
+          24,
+          "public override (string UseScriptBindingKey, string InitialChargesRollExpression, int PerChargeValue, int ManaEquivalent)? UseBindingTuple => (nameof(SystemScriptsEnum.RestoreHealth1d8Script), \"1d5+6\", 18, 100);"
+        ]
+      ]
+    },
+    {
+      "file": "HomeStoreFactory.cs",
+      "lines": [
+        [
+          28,
+          "public override bool MaintainsStockLevels => false;"
+        ],
+        [
+          43,
+          "public override string? AdvertisedStoreCommand1Name => nameof(GetStoreCommand);"
+        ],
+        [
+          44,
+          "public override string? AdvertisedStoreCommand2Name => nameof(DropStoreCommand);"
+        ]
+      ]
+    }
+  ],
+  "fixtures": {
+    "method": "Direct fixed-artifact selector body translated with mocked selection and fixed random inputs; harness imposed an external iteration cap. No runtime gameplay.",
+    "passed": 5,
+    "outcomes": [
+      {
+        "label": "false flag skipped",
+        "chosen": "eligible",
+        "draws": 2
+      },
+      {
+        "label": "already generated skipped",
+        "chosen": "eligible",
+        "draws": 2
+      },
+      {
+        "label": "failed rarity returns before next candidate",
+        "chosen": null,
+        "draws": 1
+      },
+      {
+        "label": "depth failure skips",
+        "chosen": "eligible",
+        "draws": 2
+      },
+      {
+        "label": "ineligible-only capped by harness",
+        "chosen": "harness-cap",
+        "draws": 4
+      }
+    ]
+  }
+}
