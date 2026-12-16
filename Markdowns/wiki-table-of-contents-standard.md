@@ -14,10 +14,10 @@ A concrete, sequential guide to vanilla Angband, from creating a character to wi
 |---:|---|---|
 | 1 | Quick Start | Gives new players a concise introduction to starting a character, understanding the interface, and taking their first meaningful actions. |
 | 2 | Preparing for Your Adventure | Covers character creation, initial preparation, starting resources, town activities, and setting out on the first adventure. |
-| 3 | Exploration and Progression | Guides players through exploring areas and levels, finding routes, gaining experience, and deciding when and where to progress. |
-| 4 | Survival and Strategy | Provides practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. |
-| 5 | Winning the Game | Explains vanilla Angband’s objective, verified milestones, and route to victory for a first-time RPG player. |
-| 6 | Reading the Angband Screen | Reference for status abbreviations, ability scores, town store numbers, and common map symbols in vanilla Angband. |
+| 3 | Reading the Angband Screen | Reference for status abbreviations, ability scores, town store numbers, and common map symbols in vanilla Angband. |
+| 4 | Exploration and Progression | Guides players through exploring areas and levels, finding routes, gaining experience, and deciding when and where to progress. |
+| 5 | Survival and Strategy | Provides practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. |
+| 6 | Winning the Game | Explains vanilla Angband’s objective, verified milestones, and route to victory for a first-time RPG player. |
 
 ### 2. History of Angband
 
