@@ -8,7 +8,7 @@ The **Table of Contents** is the master organization and naming authority for th
 
 ### 1. Getting Started with Angband
 
-A concrete, sequential guide to vanilla Angband, from creating a character to winning. Assume readers have never played an RPG or Angband. Explain terms as they come up and show what to do, why, and what to expect using verified native Angband mechanics. All five lessons use this same scope.
+A concrete, sequential guide to vanilla Angband, from creating a character to winning. Assume readers have never played an RPG or Angband. Explain terms as they come up and show what to do, why, and what to expect using verified native Angband mechanics. The five lessons and the screen reference use this same scope.
 
 | # | Article | Summary |
 |---:|---|---|
@@ -17,6 +17,7 @@ A concrete, sequential guide to vanilla Angband, from creating a character to wi
 | 3 | Exploration and Progression | Guides players through exploring areas and levels, finding routes, gaining experience, and deciding when and where to progress. |
 | 4 | Survival and Strategy | Provides practical advice for managing danger, combat, equipment, resources, retreat, and changing tactics. |
 | 5 | Winning the Game | Explains vanilla Angband’s objective, verified milestones, and route to victory for a first-time RPG player. |
+| 6 | Reading the Angband Screen | Reference for status abbreviations, ability scores, town store numbers, and common map symbols in vanilla Angband. |
 
 ### 2. History of Angband
 

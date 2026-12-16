@@ -28,7 +28,7 @@ Use the shared Wiki palette and PNG artwork. Make these blocks available across 
 ### Right pane
 
 - **On This Page** links to headings generated from the article body.
-- **Getting Started with Angband** lists all five lessons in reading order and highlights the current Page.
+- **Getting Started with Angband** lists the lessons and screen reference in approved TOC order and highlights the current Page.
 - **Related Articles** optionally links to relevant articles in other Wiki sections. Hide the panel when empty.
 
 ## Approved WordPress TOC and frame rendering

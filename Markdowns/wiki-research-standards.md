@@ -11,7 +11,7 @@ AngbandOS is an independent framework. Cthangband may be identified as a GamePac
 
 ## Approved beginner and formula scope (2026-12-15)
 
-- **Getting Started with Angband** is entirely about vanilla Angband, including **Winning the Game** and all four other lessons. Assume no prior RPG or Angband knowledge. Define terms at first use, show what the player does and what happens, and use concrete, verified mechanics and examples from the native game. Do not make the guide generic to accommodate different packs.
+- **Getting Started with Angband** is entirely about vanilla Angband, including the five lessons and **Reading the Angband Screen**. Assume no prior RPG or Angband knowledge. Define terms at first use, show what the player does and what happens, and use concrete, verified mechanics and examples from the native game. Do not make the guide generic to accommodate different packs.
 - **Angband Catalog** uses official Angband documentation and the native Angband game and upstream source. Do not use the current AngbandOS pack or implementation as authority for Catalog entries or their numerical values. For AngbandOS-specific mechanics elsewhere, verify against AngbandOS itself.
 - **Formulas:** Review each formula individually and decide its scope and placement. Do not create a shared formulas article or assume a shared formula across mechanics. The AngbandOS design target is for each mechanic to own its formula in the finished product. This is not a request to change implementation in this research phase.
 
