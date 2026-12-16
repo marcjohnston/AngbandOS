@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "source_ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "source_release": "4.2.6",
+  "evidence_pin": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+  "article_id": "gs/survival-and-strategy",
+  "test_frontend": "Native -mtest executable; actual key input and terminal frames; independent disposable user/save/scores/panic/archive directories.",
+  "refuel": {
+    "controlled_data_change": "Scratch class.txt only: replaced Warrior Wooden Torch with one Lantern and added two Flasks of oil; no change to stock binary or other data.",
+    "keys": [
+      "e",
+      "Escape",
+      "F",
+      "selection",
+      "e"
+    ],
+    "trials": [
+      {
+        "trial": 1,
+        "fuel_before_turns": 7500,
+        "fuel_after_turns": 15000,
+        "flasks_before": 2,
+        "flasks_after": 1,
+        "feedback": "You fuel your lamp. Your lamp is full. You have a Flask of oil (b)."
+      },
+      {
+        "trial": 2,
+        "fuel_before_turns": 7500,
+        "fuel_after_turns": 15000,
+        "flasks_before": 2,
+        "flasks_after": 1,
+        "feedback": "You fuel your lamp. Your lamp is full. You have a Flask of oil (b)."
+      },
+      {
+        "trial": 3,
+        "fuel_before_turns": 7500,
+        "fuel_after_turns": 15000,
+        "flasks_before": 2,
+        "flasks_after": 1,
+        "feedback": "You fuel your lamp. Your lamp is full. You have a Flask of oil (b)."
+      }
+    ]
+  },
+  "rest": {
+    "setup": "Stock gamedata; ordinary birth, movement and fighting in dungeon level one. Started rest only after no adjacent alphabetic monster glyph was visible; this is a harness heuristic, not a player safety rule.",
+    "keys": [
+      "R",
+      "&",
+      "Enter"
+    ],
+    "clean_positive_trials": [
+      {
+        "attacker": "fruit bat",
+        "hp_before_rest": 19,
+        "hp_after_rest": 20,
+        "max_hp": 20
+      },
+      {
+        "attacker": "rock lizard",
+        "hp_before_rest": 19,
+        "hp_after_rest": 20,
+        "max_hp": 20
+      }
+    ],
+    "excluded_from_clean_examples": "Other samples included level-up changing max HP. Bounded exploration also yielded no-damage trials and aborted, interrupted or unsafe rest attempts; not a success-rate estimate.",
+    "negative_observation": "In a separate ordinary-play probe, a nearby grey mushroom patch kept attacking and HP fell from 17/20 to 5/20 during repeated rest attempts before guard stopped the trial."
+  }
+}

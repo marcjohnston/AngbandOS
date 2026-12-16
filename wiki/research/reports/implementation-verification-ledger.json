@@ -44,7 +44,8 @@
     "implementation-verification-33.md",
     "implementation-verification-34.md",
     "implementation-verification-35.md",
-    "implementation-verification-36.md"
+    "implementation-verification-36.md",
+    "implementation-verification-37.md"
   ],
   "articles": [
     {
@@ -777,12 +778,80 @@
           ],
           "verification_method": "native-terminal-play",
           "per_entry_report": "native-recall-and-web-input-verification.json"
+        },
+        {
+          "check_id": "I-398",
+          "claim": "A native Lantern can be refueled with a flask of oil.",
+          "result": "In three controlled starter-loadout trials, the native refuel key F consumed one of two oil flasks, reported full, and the equipment display rose from 7,500 to 15,000 turns. Only starting equipment changed in the scratch gamedata; mechanics and binary were unmodified. This does not prove store availability or ordinary acquisition.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1008,
+                1041
+              ],
+              "symbol": "refill_lamp"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-obj.c",
+              "lines": [
+                1071,
+                1100
+              ],
+              "symbol": "do_cmd_refill"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "lib/gamedata/object.txt",
+              "lines": [
+                207,
+                231
+              ],
+              "symbol": "Lantern and Flask of oil"
+            }
+          ],
+          "verification_method": "native-runtime-controlled-loadout",
+          "per_entry_report": "native-survival-positive-verification.json"
+        },
+        {
+          "check_id": "I-399",
+          "claim": "Rest can recover HP after a fight; active danger can interrupt or outweigh recovery.",
+          "result": "With unmodified data and ordinary keys, two disposable human warriors took damage on dungeon level one, fought the nearby attacker, then went from 19/20 to 20/20 HP using the native rest command. Separate attempts near attacking monsters failed to recover or took more damage. Timing and safety are not guaranteed.",
+          "evidence": [
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/cmd-cave.c",
+              "lines": [
+                1619,
+                1660
+              ],
+              "symbol": "do_cmd_rest"
+            },
+            {
+              "repo": "angband/angband",
+              "ref": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+              "path": "src/player-util.c",
+              "lines": [
+                1495,
+                1520
+              ],
+              "symbol": "player_resting_complete_special"
+            }
+          ],
+          "verification_method": "native-runtime-unmodified-play",
+          "per_entry_report": "native-survival-positive-verification.json"
         }
       ],
       "remaining": [
-        "Native recall and torch refusal are observed. Test successful oil/lantern refueling and recovery from lost HP for a complete observed strategy; do not infer a reliable panic escape from quiet-stair trials."
+        "Do not infer a reliable panic escape from quiet-stair Recall trials. This pass did not verify ordinary Lantern acquisition or all healing and rest conditions."
       ],
-      "status": "partial"
+      "status": "verified-core-claim"
     },
     {
       "article_id": "gs/winning-the-game",
