@@ -11,8 +11,27 @@
       "title": "Ability Scores",
       "existing_sidebar_link": null,
       "ledger_id": "cat/ability-scores",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1801,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1801&preview=true",
+      "sources": [
+        {
+          "label": "Official character creation and stat guide",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst"
+        },
+        {
+          "label": "Native stat enumeration",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-stats.h"
+        },
+        {
+          "label": "Native magic realms",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt"
+        },
+        {
+          "label": "Birth and ability adjustments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-birth.c"
+        }
+      ]
     },
     {
       "title": "Ammunition",
@@ -69,8 +88,23 @@
       "title": "Books",
       "existing_sidebar_link": null,
       "ledger_id": "cat/books",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1802,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1802&preview=true",
+      "sources": [
+        {
+          "label": "Class books and spell assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        },
+        {
+          "label": "Native definitions of the four realms",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt"
+        },
+        {
+          "label": "Class-specific look-up for a physical book",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-spell.c#L237-L247"
+        }
+      ]
     },
     {
       "title": "Bows and Launchers",
@@ -150,8 +184,27 @@
       "title": "Digging Tools",
       "existing_sidebar_link": null,
       "ledger_id": "cat/digging-tools",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1806,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1806&preview=true",
+      "sources": [
+        {
+          "label": "The three native kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1369-L1404"
+        },
+        {
+          "label": "Two fixed digging artifacts",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt#L1364-L1398"
+        },
+        {
+          "label": "Best-digger selection",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-util.c#L740-L790"
+        },
+        {
+          "label": "Tunneling command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-cave.c#L523-L568"
+        }
+      ]
     },
     {
       "title": "Fixed Artifacts",
@@ -228,8 +281,23 @@
       "title": "Gold and Treasure",
       "existing_sidebar_link": null,
       "ledger_id": "cat/gold-and-treasure",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1803,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1803&preview=true",
+      "sources": [
+        {
+          "label": "Native money kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L5229-L5272"
+        },
+        {
+          "label": "Money variety and generation",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L1264-L1325"
+        },
+        {
+          "label": "Adding money to the purse",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-pickup.c#L45-L118"
+        }
+      ]
     },
     {
       "title": "Items",
@@ -303,8 +371,19 @@
       "title": "Races",
       "existing_sidebar_link": null,
       "ledger_id": "cat/races",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1805,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1805&preview=true",
+      "sources": [
+        {
+          "label": "Native playable race records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/p_race.txt"
+        },
+        {
+          "label": "Official race and character creation guide",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst"
+        }
+      ]
     },
     {
       "title": "Rare Enhancements",
@@ -352,8 +431,23 @@
       "title": "Stores",
       "existing_sidebar_link": null,
       "ledger_id": "cat/stores",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1804,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1804&preview=true",
+      "sources": [
+        {
+          "label": "Town entrance names and numerals",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/terrain.txt#L170-L243"
+        },
+        {
+          "label": "Native store stock and rules",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        },
+        {
+          "label": "Native pricing and Home logic",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/store.c"
+        }
+      ]
     },
     {
       "title": "Wands",
@@ -396,5 +490,17 @@
       1785,
       1788
     ]
+  },
+  "batch_4": {
+    "scope": "Native 4.2.6: Ability Scores, Books, Digging Tools, Gold and Treasure, Races, Stores",
+    "page_ids": [
+      1801,
+      1805,
+      1806,
+      1803,
+      1804,
+      1802
+    ],
+    "verification": "Read back six exact QA draft bodies, section index, and scoped sidebar; unchanged remainder of sidebar. No signed-in browser visual check."
   }
 }
