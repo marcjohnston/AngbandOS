@@ -1,0 +1,865 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-16",
+  "parent_page": 1677,
+  "queue_state": "in-progress",
+  "sidebar_seed_count": 115,
+  "authority": "Markdowns/wiki-angband-flavors.md and Markdowns/angband-flavors.md; source-supported identity and dates, oldest first; no unverified candidate published",
+  "roster_reconciliation": {
+    "status": "in-progress",
+    "sources": [
+      "https://nickmcconnell.github.io/AngbandPlus/",
+      "https://angband.live/ladder/",
+      "https://angband.live/forums/forum/angband/variants/9959-family-tree"
+    ],
+    "archive_or_additional_candidate_labels": [
+      "Angband",
+      "JLE patched Angband",
+      "Neoband",
+      "NewAngband",
+      "NewArtAngband",
+      "NuAngband",
+      "OmnibandTk",
+      "PCAngband",
+      "PernMangband",
+      "Ponyband",
+      "PrfnoffAngband",
+      "PrfnoffZangband",
+      "QuAngband",
+      "Questband",
+      "RobertAngband",
+      "SillyBand",
+      "Smutiband",
+      "STAngband",
+      "TeamAngband",
+      "TFork",
+      "The Iron Hells",
+      "TOband",
+      "ToME-ah",
+      "ToME-SX",
+      "Touhou Angband",
+      "Utumno",
+      "Weird",
+      "XBand",
+      "Xygos",
+      "Yin-YAngband",
+      "Zceband",
+      "Gensouband"
+    ],
+    "open_identity_checks": [
+      "PernAngband and classic ToME are successor names for the same project unless evidence warrants distinct version treatment.",
+      "Tales of Maj’Eyal is a later rewrite; record its project relationship rather than treating it as a direct fork.",
+      "Do not automatically collapse Neoband and Neo Angband, QAngband and QuAngband, or similar strings.",
+      "Resolve patch archives, alternate names, modes, baseline and out-of-scope ancestors before creating duplicate or unsupported articles.",
+      "Gensouband is the renamed Touhou Hengband; translated repo is not a separate game.",
+      "The static genealogy image is separate and must not be modified."
+    ]
+  },
+  "entries": [
+    {
+      "name": "AlexAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Angband-tr",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Angband/64",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Angband/65",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "AngbandOS",
+      "disposition": "published-existing",
+      "wp_id": 1707,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "AngbandTK",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Animeband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Anquestria",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "BAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "BEAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Beleriand",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Borgband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "CatHAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Chengband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Chocolate Angband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "CoffeeBand",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "ComPosband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Conglomoband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Craftband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Cryptband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "CthAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "CyAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "D11Angband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "DaJAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Dangband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Diabloband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Discband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "DrAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Dungeon City",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "DvEband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Easyband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Eband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Entroband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "EricAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "EyAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "FAangband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "FAangbandCE",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "FAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "FayAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "FFVIIband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Flavorband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Frazband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Friendband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "FrogComposband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "FroxComposband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "FuryBand",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Gerband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "GilAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Goingband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "GSN2band",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "GSNband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Gumband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "GWAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Halls of Mist",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Hellband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Hengband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Ingband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Iron Hells",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Ironband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Iso-PernAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "IsoAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "IsoFunband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "IsoUnangband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Jackalband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Jackband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "JLE Angband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Kamband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "KAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Kokarage",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Langband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "MAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Minimal",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "MJBand",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Multiband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "NAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "NarSil",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Neo Angband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "NPPAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "NPPMoria",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "NTAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "OAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "OAngbandTK",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Oposband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "PAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "PernAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Portralis",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "PosBand",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "PosChengband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "PsiAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "PWMAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "PziAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "QAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Quickband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Randomband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "RAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "RePosBand",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "SAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "SBFband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "sCthAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Sil",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Sil-Q",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Steamband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Tales of Maj'Eyal",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Tangaria",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Theme",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "TinyAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "ToME",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "TomeNET",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "UnAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "V4",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "XAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Z+Angband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Zaiband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "ZAngband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "ZangbandTK",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    }
+  ]
+}
