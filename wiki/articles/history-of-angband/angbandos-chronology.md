@@ -53,13 +53,17 @@ The Web code retains the recording link with an existing saved game and also wit
 
 This is not a built-in feature documented for vanilla Angband 4.2.6. It is not unique among all roguelikes, though: Brogue offers recording playback, and Dungeon Crawl Stone Soup can play back terminal recordings of online games. AngbandOS’s particular combination is input-driven reconstruction that can also produce a fresh recoverable save, alongside a separate live Watch Mode. [55], [57], [58], [59]
 
-## 2026: Desktop clients
+## June 2026: The Avalonia desktop client
 
-GitHub dates v1.0.0 to June 17, 2026. That summer also brought an early working Avalonia desktop client and Windows and Linux build profiles. A tagged release or a build profile is not evidence that every client and feature shipped. [20], [23], [24]
+On June 14 the repository gained an Avalonia desktop client; the June 15 commit marked its first working version. It gave AngbandOS another desktop interface alongside the original Windows WPF client. Avalonia handles the window, character display, and input while the shared game engine runs the dungeon. June 17 publish profiles and the v1.0.0 release notes identify Windows x64 and Linux x64 as Avalonia targets. The records do not establish a tested macOS release. [20], [23], [65], [66], [67]
 
-## 2026: The Game Designer
+The desktop client starts an existing local save when one is available. If there is no save but a local recording exists, it can reconstruct the run through Replay Mode; otherwise it starts a new game. This uses files on the computer, separate from the browser service’s replay and recovery lists. [55], [67]
 
-The Game Designer turns descriptions of the game’s configurable fields into an editor. A scaffolding tool reads annotations on C# types and produces metadata about fields, collections, and references. The Angular editor combines that metadata with configuration JSON to build its navigation tree and show the appropriate controls. Late-2026 property-editor work marks progress toward letting people design games without programming; it does not establish a complete public workflow for authoring and publishing a GamePack. [6], [25], [26], [27]
+## 2026: How C# annotations drive the Game Designer
+
+The Game Designer gets its field definitions from annotations attached to the C# configuration properties, rather than maintaining a separate list of fields in the browser. A collection annotation describes a group of records. A property annotation can supply a data type, readable title, and description. Other annotations describe categories, named members of grouped values, and references to other collections. For example, a race’s internal MeleeToHit property is labeled “Melee To-Hit” and described as a bonus or penalty to melee accuracy. Its racial power list also gives individual names and descriptions to fields such as Required Level and Short Title. [25], [68], [71]
+
+A scaffolding tool reflects over those properties, validates details such as the type description and reference targets, and generates C# metadata. The Web server sends that metadata as JSON, separate from the JSON containing the actual game settings. The Angular editor combines the two to build its navigation tree and display the controls for the selected item. That lets developers change a field description at the source and regenerate the metadata instead of editing each form by hand. It does not mean the full public workflow for authoring and publishing a GamePack is complete. [25], [26], [27], [69], [70], [71]
 
 ## 2026: Rebuilding the Wiki
 
@@ -149,6 +153,13 @@ Future announcements may cover a 3D world renderer, voice, expanded sound effect
 62. [Saving the result of a new browser game](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/PlayNewGameRunContext.cs#L34-L49)
 63. [Saving the result of a resumed browser game](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs#L40-L55)
 64. [Saved-game and recovery lists for the account](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs#L213-L257)
+65. [June 14, 2026: Avalonia project added](https://github.com/marcjohnston/AngbandOS/commit/de56d81d09c846ce33f68924739511249f284610)
+66. [June 17, 2026: Avalonia and WPF publish profiles](https://github.com/marcjohnston/AngbandOS/commit/3d3816c2e6d1407745fe8e6c0b210a65f6d21a42)
+67. [Avalonia startup, local saves, and replay selection](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Avalonia/MainWindow.axaml.cs#L48-L96)
+68. [Race configuration field and tuple annotations](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L6-L61)
+69. [Server endpoint for generated Designer metadata](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Controllers/GamesController.cs#L177-L185)
+70. [Designer loads metadata and configuration separately](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/game-designer/game-designer.component.ts#L374-L403)
+71. [Scaffolder validation, categories, and collection references](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs#L419-L503)
 
 [1]: https://angband.live/forums/forum/angband/variants/8762-announce-cthangband-6-0-20th-anniversary-edition-released
 [2]: https://github.com/marcjohnston/AngbandOS/tree/b019c12e4e88b9b08ce87d366ac8e82ee014243b
@@ -214,5 +225,12 @@ Future announcements may cover a 3D world renderer, voice, expanded sound effect
 [62]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/PlayNewGameRunContext.cs#L34-L49
 [63]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs#L40-L55
 [64]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs#L213-L257
+[65]: https://github.com/marcjohnston/AngbandOS/commit/de56d81d09c846ce33f68924739511249f284610
+[66]: https://github.com/marcjohnston/AngbandOS/commit/3d3816c2e6d1407745fe8e6c0b210a65f6d21a42
+[67]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Avalonia/MainWindow.axaml.cs#L48-L96
+[68]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs#L6-L61
+[69]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Controllers/GamesController.cs#L177-L185
+[70]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/game-designer/game-designer.component.ts#L374-L403
+[71]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs#L419-L503
 
 Last updated: December 16, 2026
