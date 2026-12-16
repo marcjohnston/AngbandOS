@@ -114,9 +114,31 @@
     {
       "title": "Distance Attacks",
       "ledger_id": "gr/distance-attacks",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1745,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
+      "verified_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
+      "verification_scope": "checked cited implementation; not runtime tested in this batch",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1745&preview=true",
+      "sources": [
+        {
+          "label": "Throw selection, distance, and action cost",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L9227-L9278"
+        },
+        {
+          "label": "Thrown object travel and outcome",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L9327-L9408"
+        },
+        {
+          "label": "Launcher behavior",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs#L19-L76"
+        },
+        {
+          "label": "Spell projectile shapes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Singletons/Projectile.cs#L166-L259"
+        }
+      ]
     },
     {
       "title": "Doors",
@@ -401,9 +423,27 @@
     {
       "title": "Shooting",
       "ledger_id": "gr/shooting",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1748,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "source_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
+      "verified_commit_sha": "89f4afe1bf86d39cc0e36271c92d82267bbc57f9",
+      "verification_scope": "checked cited implementation; not runtime tested in this batch",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1748&preview=true",
+      "sources": [
+        {
+          "label": "Firing, ammunition selection, aiming and energy",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs#L19-L76"
+        },
+        {
+          "label": "Shot impacts and final landing",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs#L125-L189"
+        },
+        {
+          "label": "Ammunition eligibility",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/GetItemProperties/CanBeFiredBooleanGetItemProperty.cs#L15-L22"
+        }
+      ]
     },
     {
       "title": "Speed",
@@ -496,5 +536,13 @@
       "Survival, economy, and saving"
     ],
     "note": "Group the eventual guided path using actual approved chapter titles; cross-link without creating duplicate articles."
+  },
+  "batch_1": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1748,
+      1745
+    ]
   }
 }
