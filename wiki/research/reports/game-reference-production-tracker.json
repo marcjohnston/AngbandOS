@@ -92,6 +92,34 @@
       "existing_sidebar_link": null
     },
     {
+      "title": "Commands",
+      "ledger_id": null,
+      "existing_sidebar_link": null,
+      "page_id": 1759,
+      "state": "qa-draft-linked",
+      "slug": "commands",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
+      "source_commit_sha": "58af7658c87c243fd412151491832c09669ab56c",
+      "verified_commit_sha": "58af7658c87c243fd412151491832c09669ab56c",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Core source paths inspected; no runtime test. Reused same QA draft ID from Web and confirmed reparenting.",
+      "sources": [
+        {
+          "label": "Default command help",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs#L23-L89"
+        },
+        {
+          "label": "Enabled command dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L7714-L7755"
+        },
+        {
+          "label": "Normal-play menu and input processing",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L10216-L10318"
+        }
+      ]
+    },
+    {
       "title": "Cursed Items",
       "ledger_id": "gr/cursed-items",
       "page_id": null,
@@ -583,9 +611,30 @@
     {
       "title": "Targeting",
       "ledger_id": "gr/targeting",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1762,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "slug": "targeting",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
+      "source_commit_sha": "58af7658c87c243fd412151491832c09669ab56c",
+      "verified_commit_sha": "58af7658c87c243fd412151491832c09669ab56c",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Core source paths inspected; no runtime test. Reused same QA draft ID from Web and confirmed reparenting.",
+      "sources": [
+        {
+          "label": "Aim prompt, reuse and confusion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L11533-L11592"
+        },
+        {
+          "label": "Target selection and cancellation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L11595-L11691"
+        },
+        {
+          "label": "Monster eligibility",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Core/Game.cs#L11796-L11815"
+        }
+      ]
     },
     {
       "title": "Terrain",
@@ -699,5 +748,11 @@
       1810
     ],
     "verification": "Exact draft, index, and scoped sidebar readback; original legacy links preserved. No signed-in browser visual check."
+  },
+  "web_scope_correction": {
+    "added_scope": "Commands",
+    "reclassified": "Targeting",
+    "approved_count": 69,
+    "linked_article_count": 10
   }
 }
