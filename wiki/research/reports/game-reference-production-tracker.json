@@ -482,5 +482,19 @@
       "state": "queued",
       "existing_sidebar_link": null
     }
-  ]
+  ],
+  "editorial_direction": "Marc’s later correction (Sentinel_e036df99d26c8191b9d7b9a75794f958) controls Game Reference: use AngbandOS dev source code and relevant configuration as authority for all mechanics; the earlier corpus/1I ledger are evidence maps and checkpoints, not a substitute for current-code verification. Do the research needed to document as much as possible: cross-check normal and edge paths, player-observable behavior and default vs configurable values; do not publish unapproved formulas. The section should read like a book: give it a guided reading path alongside the approved alphabetical reference index, with coherent chapter prose, useful examples, transitions/related topics and links between chapters. Do not treat a thin reference stub as complete.",
+  "index_presentation": {
+    "canonical_sidebar": "alphabetical, preserve stable titles and URLs",
+    "book_path": [
+      "The character",
+      "Exploring the dungeon",
+      "Time and movement",
+      "Combat and targeting",
+      "Magic and powers",
+      "Equipment and knowledge",
+      "Survival, economy, and saving"
+    ],
+    "note": "Group the eventual guided path using actual approved chapter titles; cross-link without creating duplicate articles."
+  }
 }
