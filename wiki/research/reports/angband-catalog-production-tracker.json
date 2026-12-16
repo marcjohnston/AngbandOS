@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-16",
+  "parent_page": 1679,
+  "queue_state": "in-progress",
+  "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
+  "scope": "vanilla Angband official documentation and native Angband 4.2.6 code/data only; AngbandOS’s Cthangband data is excluded. Gods remains a historical-lore/no-selectable-roster editorial decision; a fact-only draft may state the verified boundary, explicitly flagged for review.",
+  "entries": [
+    {
+      "title": "Ability Scores",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/ability-scores",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Ammunition",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/ammunition",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Amulets",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/amulets",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Armor",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/armor",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Books",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/books",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Bows and Launchers",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/bows-and-launchers",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Character Classes",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/character-classes/",
+      "ledger_id": "cat/character-classes",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Chests",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/chests",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Digging Tools",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/digging-tools",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Fixed Artifacts",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/fixed-artifacts",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Flasks and Fuel",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/flasks-and-fuel",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Food and Mushrooms",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/food-and-mushrooms",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Gods",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/gods",
+      "page_id": null,
+      "state": "editorial-review"
+    },
+    {
+      "title": "Gold and Treasure",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/gold-and-treasure",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Items",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/items/",
+      "ledger_id": "cat/items",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Light Sources",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/light-sources",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Miscellaneous Objects",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/miscellaneous-objects",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Monster Lore",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/monster-lore",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Potions",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/potions/",
+      "ledger_id": "cat/potions",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Quests",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/quests",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Races",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/races",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Rare Enhancements",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/rare-enhancements",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Rings",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/rings",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Rods",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/rods",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Scrolls",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/scrolls",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Spells",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/spells/",
+      "ledger_id": "cat/spells",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Staffs",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/staffs",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Stores",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/stores",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Wands",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/wands",
+      "page_id": null,
+      "state": "queued"
+    },
+    {
+      "title": "Weapons",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/weapons",
+      "page_id": null,
+      "state": "queued"
+    }
+  ]
+}
