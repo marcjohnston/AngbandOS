@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-16",
+  "parent_page": 1678,
+  "queue_state": "in-progress",
+  "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
+  "scope": "Game Reference",
+  "entries": [
+    {
+      "title": "Abilities",
+      "ledger_id": "gr/abilities",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Ability Scores",
+      "ledger_id": "gr/ability-scores",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Armor",
+      "ledger_id": "gr/armor",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Attributes",
+      "ledger_id": "gr/attributes",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/attributes/"
+    },
+    {
+      "title": "Casting",
+      "ledger_id": "gr/casting",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Character Advancement",
+      "ledger_id": "gr/character-advancement",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Character Classes",
+      "ledger_id": "gr/character-classes",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/character-classes/"
+    },
+    {
+      "title": "Character Creation",
+      "ledger_id": "gr/character-creation",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Character Status and Information",
+      "ledger_id": "gr/character-status-and-information",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Combat",
+      "ledger_id": "gr/combat",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Cursed Items",
+      "ledger_id": "gr/cursed-items",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Damage",
+      "ledger_id": "gr/damage",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Death",
+      "ledger_id": "gr/death",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Digging and Mining",
+      "ledger_id": "gr/digging-and-mining",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/mining/"
+    },
+    {
+      "title": "Disarming",
+      "ledger_id": "gr/disarming",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Distance Attacks",
+      "ledger_id": "gr/distance-attacks",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Doors",
+      "ledger_id": "gr/doors",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Dungeon Feelings",
+      "ledger_id": "gr/dungeon-feelings",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Dungeon Generation and Layout",
+      "ledger_id": "gr/dungeon-generation-and-layout",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Economy",
+      "ledger_id": "gr/economy",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Equipment",
+      "ledger_id": "gr/equipment",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Experience",
+      "ledger_id": "gr/experience",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Fighting",
+      "ledger_id": "gr/fighting",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Gods",
+      "ledger_id": "gr/gods",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Help",
+      "ledger_id": "gr/help",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Hunger and Food",
+      "ledger_id": "gr/hunger-and-food",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Input",
+      "ledger_id": "gr/input",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Inscriptions",
+      "ledger_id": "gr/inscriptions",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Inventory",
+      "ledger_id": "gr/inventory",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Item Enhancements",
+      "ledger_id": "gr/item-enhancements",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Item Generation",
+      "ledger_id": "gr/item-generation",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Item Identification",
+      "ledger_id": "gr/item-identification",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Item Knowledge",
+      "ledger_id": "gr/item-knowledge",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Item Rarity",
+      "ledger_id": "gr/item-rarity",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Items",
+      "ledger_id": "gr/items",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/items/"
+    },
+    {
+      "title": "Light and Darkness",
+      "ledger_id": "gr/light-and-darkness",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Line of Sight",
+      "ledger_id": "gr/line-of-sight",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Magical Devices",
+      "ledger_id": "gr/magical-devices",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Map Knowledge",
+      "ledger_id": "gr/map-knowledge",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Melee",
+      "ledger_id": "gr/melee",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Messages and Notifications",
+      "ledger_id": "gr/messages-and-notifications",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Monster Behavior",
+      "ledger_id": "gr/monster-behavior",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Monster Drops",
+      "ledger_id": "gr/monster-drops",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Monster Knowledge",
+      "ledger_id": "gr/monster-knowledge",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Movement",
+      "ledger_id": "gr/movement",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Mutations and Racial Powers",
+      "ledger_id": "gr/mutations-and-racial-powers",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Perception",
+      "ledger_id": "gr/perception",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Quests",
+      "ledger_id": "gr/quests",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Races",
+      "ledger_id": "gr/races",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Resistance",
+      "ledger_id": "gr/resistance",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Resting and Recovery",
+      "ledger_id": "gr/resting-and-recovery",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Running",
+      "ledger_id": "gr/running",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Save and Restore",
+      "ledger_id": "gr/save-and-restore",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Saving Throws",
+      "ledger_id": "gr/saving-throws",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Scent",
+      "ledger_id": "gr/scent",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Searching",
+      "ledger_id": "gr/searching",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Shooting",
+      "ledger_id": "gr/shooting",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Speed",
+      "ledger_id": "gr/speed",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Stealth",
+      "ledger_id": "gr/stealth",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Stores",
+      "ledger_id": "gr/stores",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Targeting",
+      "ledger_id": "gr/targeting",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Terrain",
+      "ledger_id": "gr/terrain",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Timed Effects",
+      "ledger_id": "gr/timed-effects",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Towns",
+      "ledger_id": "gr/towns",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Traps",
+      "ledger_id": "gr/traps",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/traps/"
+    },
+    {
+      "title": "Turn Scheduling and Energy",
+      "ledger_id": "gr/turn-scheduling-and-energy",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Visibility",
+      "ledger_id": "gr/visibility",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Wilderness",
+      "ledger_id": "gr/wilderness",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    }
+  ]
+}
