@@ -1,0 +1,599 @@
+{
+  "phase": "1I",
+  "subject": "AngbandOS Game Reference",
+  "source_ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+  "checks": [
+    {
+      "article_id": "gr/armor",
+      "check_id": "I-354",
+      "claim": "Armor core implementation",
+      "result": "The HUD uses base plus known armor. Actual armor includes unknown gear bonuses, and separately affects ordinary incoming monster hit checks and normal physical damage reduction. Dexterity, timers and conditional empty-slot bonuses can contribute to actual armor.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3445,
+            3476
+          ],
+          "symbol": "total and known armor"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            3357,
+            3369
+          ],
+          "symbol": "incoming hit check"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/AttackEffects/HurtAttackEffect.cs",
+          "lines": [
+            14,
+            26
+          ],
+          "symbol": "physical mitigation"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Singletons/CombinedArmorClassIntFunction.cs",
+          "lines": [
+            16,
+            22
+          ],
+          "symbol": "HUD armor"
+        }
+      ],
+      "remaining": "Verify a known/unknown gear swap in live play and do not generalize to non-physical effects."
+    },
+    {
+      "article_id": "gr/combat",
+      "check_id": "I-355",
+      "claim": "Combat core implementation",
+      "result": "Player fear can prevent starting melee. A visible pet can be spared when the player is not impaired. Accuracy, monster damage and monster fear are separate. A frightened monster can try to retreat, but the fear message does not guarantee an open route or successful movement.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            8711,
+            8772
+          ],
+          "symbol": "entry checks"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            14795,
+            14805
+          ],
+          "symbol": "health deduction"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            14884,
+            14910
+          ],
+          "symbol": "monster fear"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            1323,
+            1328
+          ],
+          "symbol": "blocked fear movement"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            2673,
+            2716
+          ],
+          "symbol": "retreat decisions"
+        }
+      ],
+      "remaining": "Verify interrupted/blocked retreat and pet and player-fear cases live."
+    },
+    {
+      "article_id": "gr/damage",
+      "check_id": "I-356",
+      "claim": "Damage core implementation",
+      "result": "Normal physical Hurt reduces damage using actual armor before the generic health handler. Elemental damage is delivery-specific, as separately evidenced in report 30. Generic TakeHit has invulnerability and etherealness checks before changing health. These particular player and monster death thresholds compare negative health, not zero; do not extend that claim to all causes.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/AttackEffects/HurtAttackEffect.cs",
+          "lines": [
+            14,
+            26
+          ],
+          "symbol": "physical reduction"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            13053,
+            13098
+          ],
+          "symbol": "player health and conditions"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            14795,
+            14805
+          ],
+          "symbol": "monster health"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            7098,
+            7126
+          ],
+          "symbol": "one separately implemented elemental path"
+        }
+      ],
+      "remaining": "Exercise isolated mitigation branches together in a current gameplay session and cover individual untraced effects."
+    },
+    {
+      "article_id": "gr/distance-attacks",
+      "check_id": "I-357",
+      "claim": "Distance Attacks core implementation",
+      "result": "Throwing chooses an item without ammunition matching and uses a full turn; Strength and object weight affect distance. Shooting has launcher/ammo prerequisites and its own power, trajectory limits and energy. Bolts, beams and area spells have their own projectile engine; do not generalize missile accuracy to them.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            9227,
+            9268
+          ],
+          "symbol": "throw inputs and range"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            9327,
+            9408
+          ],
+          "symbol": "throw impact, shatter and drop"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+          "lines": [
+            19,
+            75
+          ],
+          "symbol": "shooting path"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            7086,
+            7096
+          ],
+          "symbol": "bolt/beam routing"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Singletons/Projectile.cs",
+          "lines": [
+            166,
+            259
+          ],
+          "symbol": "projectile shapes and course"
+        }
+      ],
+      "remaining": "Observe throw landing, potion shatter, obstructions and representative spell shapes live."
+    },
+    {
+      "article_id": "gr/fighting",
+      "check_id": "I-358",
+      "claim": "Fighting core implementation",
+      "result": "Race and class establish melee skill, with class-dependent level scaling, while attack bonuses enter at separate points. The current melee accuracy check handles guaranteed outcomes before the nonpositive-power check. An invisible target changes the roll bound differently in melee and missile fixtures. The sheet's skill indicator is not a literal chance.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3530,
+            3568
+          ],
+          "symbol": "race/class and equipment"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3774,
+            3787
+          ],
+          "symbol": "class progression"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            8756,
+            8772
+          ],
+          "symbol": "accuracy input"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            9745,
+            9764
+          ],
+          "symbol": "melee accuracy"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+          "lines": [
+            394,
+            432
+          ],
+          "symbol": "skill ratings"
+        }
+      ],
+      "remaining": "Compare selected race, class and gear combinations live; do not merge hit chance with attack count."
+    },
+    {
+      "article_id": "gr/melee",
+      "check_id": "I-359",
+      "claim": "Melee core implementation",
+      "result": "An ordinary unarmed hit starts with a minimal damage base; martial arts can use separate maneuvers when the melee slot is empty, with impairment limiting maneuver upgrade. Armed strikes can use weapon dice, target adjustments and critical damage. Mutation strikes are separate follow-ups while a target remains.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            8664,
+            8708
+          ],
+          "symbol": "mutation strike"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            8793,
+            8889
+          ],
+          "symbol": "unarmed, martial art and armed branches"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            9023,
+            9035
+          ],
+          "symbol": "follow-up strikes"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            12076,
+            12079
+          ],
+          "symbol": "martial arts eligibility"
+        }
+      ],
+      "remaining": "Play-check the four attack forms and review weapon-specific special effects one at a time."
+    },
+    {
+      "article_id": "gr/shooting",
+      "check_id": "I-360",
+      "claim": "Shooting core implementation",
+      "result": "Default f fires; v throws. The equipped launcher must accept the selected ammunition factory: default Long Bow accepts arrows and Sling accepts shot. Aim occurs before one selected projectile is removed. Launcher/ammo bonuses and launcher multiplier affect the shot; extra shots change the energy cost. Hit and landing/breakage are distinct.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+          "lines": [
+            19,
+            76
+          ],
+          "symbol": "wielding, aim, stack and energy"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/GetItemProperties/CanBeFiredBooleanGetItemProperty.cs",
+          "lines": [
+            15,
+            22
+          ],
+          "symbol": "current launcher check"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Models/Item.cs",
+          "lines": [
+            324,
+            327
+          ],
+          "symbol": "allowed factories"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3632,
+            3651
+          ],
+          "symbol": "shot bonuses"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "02ce985c8be39cfc11bdfc4fd35b9c93768f5ecf",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+          "lines": [
+            125,
+            189
+          ],
+          "symbol": "collision and landing"
+        }
+      ],
+      "remaining": "Test launcher/ammo rejection, cancelled aim preserving the stack and actual shot rates in Web play."
+    }
+  ],
+  "default_configuration_basenames": [
+    "FireGameCommand.cs",
+    "ThrowGameCommand.cs",
+    "CanBeFiredItemFilter.cs",
+    "LongBowRangedWeaponItemFactory.cs",
+    "SlingRangedWeaponItemFactory.cs"
+  ],
+  "fixtures": {
+    "method": "Three branch bodies translated from pinned C# into JS with integer truncation and supplied random draws. Physical Hurt fixture observed a stub call with fixed incoming damage, not actual health or gameplay.",
+    "passed": 17,
+    "results": [
+      {
+        "subject": "melee",
+        "cases": [
+          {
+            "power": 0,
+            "ac": 60,
+            "visible": true,
+            "rolls": [
+              4
+            ],
+            "bounds": [
+              100
+            ],
+            "result": true
+          },
+          {
+            "power": 100,
+            "ac": 0,
+            "visible": true,
+            "rolls": [
+              5
+            ],
+            "bounds": [
+              100
+            ],
+            "result": false
+          },
+          {
+            "power": 0,
+            "ac": 0,
+            "visible": true,
+            "rolls": [
+              10
+            ],
+            "bounds": [
+              100
+            ],
+            "result": false
+          },
+          {
+            "power": 80,
+            "ac": 40,
+            "visible": true,
+            "rolls": [
+              10,
+              30
+            ],
+            "bounds": [
+              100,
+              80
+            ],
+            "result": true
+          },
+          {
+            "power": 80,
+            "ac": 40,
+            "visible": false,
+            "rolls": [
+              10,
+              29
+            ],
+            "bounds": [
+              100,
+              40
+            ],
+            "result": false
+          },
+          {
+            "power": 80,
+            "ac": 40,
+            "visible": false,
+            "rolls": [
+              10,
+              30
+            ],
+            "bounds": [
+              100,
+              40
+            ],
+            "result": true
+          }
+        ]
+      },
+      {
+        "subject": "missile",
+        "cases": [
+          {
+            "power": 0,
+            "ac": 60,
+            "visible": true,
+            "rolls": [
+              4
+            ],
+            "bounds": [
+              100
+            ],
+            "result": true
+          },
+          {
+            "power": 100,
+            "ac": 0,
+            "visible": true,
+            "rolls": [
+              5
+            ],
+            "bounds": [
+              100
+            ],
+            "result": false
+          },
+          {
+            "power": 0,
+            "ac": 0,
+            "visible": true,
+            "rolls": [
+              10
+            ],
+            "bounds": [
+              100
+            ],
+            "result": false
+          },
+          {
+            "power": 80,
+            "ac": 40,
+            "visible": true,
+            "rolls": [
+              10,
+              30
+            ],
+            "bounds": [
+              100,
+              80
+            ],
+            "result": true
+          },
+          {
+            "power": 80,
+            "ac": 40,
+            "visible": false,
+            "rolls": [
+              10,
+              29
+            ],
+            "bounds": [
+              100,
+              60
+            ],
+            "result": false
+          },
+          {
+            "power": 80,
+            "ac": 40,
+            "visible": false,
+            "rolls": [
+              10,
+              30
+            ],
+            "bounds": [
+              100,
+              60
+            ],
+            "result": true
+          }
+        ]
+      },
+      {
+        "subject": "incoming normal physical hurt",
+        "cases": [
+          {
+            "base": 0,
+            "bonus": 0,
+            "damage_dispatched": 100
+          },
+          {
+            "base": 20,
+            "bonus": 30,
+            "damage_dispatched": 80
+          },
+          {
+            "base": 0,
+            "bonus": 150,
+            "damage_dispatched": 40
+          },
+          {
+            "base": 50,
+            "bonus": 150,
+            "damage_dispatched": 40
+          },
+          {
+            "base": 30,
+            "bonus": 20,
+            "damage_dispatched": 80
+          }
+        ]
+      }
+    ]
+  }
+}
