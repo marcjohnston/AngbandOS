@@ -7,7 +7,7 @@
 
 The AngbandOS **Wiki** uses an approved muted parchment and sepia palette, inspired by an illustrated medieval fantasy codex. The separate **AngbandOS Game Site** retains its strictly grayscale visual identity; the Wiki palette must not be applied to the game site.
 
-The Wiki should feel like an illustrated medieval fantasy codex or an ancient reference compendium. Its warm paper surfaces, ink-like typography, engraved borders, ornamentation, and graphite-style illustrations create the atmosphere. This is a deliberate Wiki-only color direction.
+The Wiki should feel like an illustrated medieval fantasy codex or an ancient reference compendium. Its warm paper surfaces, ink-like typography, engraved borders, ornamentation, and pencil-and-charcoal line illustrations create the atmosphere. This is a deliberate Wiki-only color direction.
 
 All seven top-level Wiki sections share this identity:
 
@@ -29,13 +29,13 @@ Maintain readable contrast, subtle decorative textures and thin asymmetrical lin
 
 ## 3. Illustration style
 
-All custom imagery should use a **Leonardo da Vinci-inspired pencil line-drawing style**, presented in graphite, ink, and restrained sepia/earth-toned engraving.
+Custom Wiki illustrations must use **Leonardo da Vinci–inspired pencil-and-charcoal line art**. Think Renaissance field notebook: fine graphite construction lines, selective darker charcoal accents, and visible strokes rather than smooth painted shading. Use the [Master Color Standard](wiki-color-standard.md) for the approved palette and transparency. Actual gameplay screenshots are separate; preserve the interface colors and legibility.
 
 Desired characteristics:
 
-- Fine graphite-like pencil lines.
+- Fine graphite pencil outlines and construction lines, with darker charcoal marks for emphasis and shadow.
 - Detailed linework and crosshatching.
-- Discrete palette shading through pencil strokes and crosshatching.
+- Build depth with line weight, hatching and crosshatching using the approved discrete swatches. Do not use smooth gradients, broad digital shading, or photorealistic rendering.
 - Hand-drawn architectural, mechanical, anatomical, creature, and landscape studies.
 - The character of a Renaissance technical notebook or illustrated fantasy field journal.
 
@@ -52,7 +52,7 @@ Subject matter should support the page:
 
 ### Image restrictions
 
-- Images should use graphite, ink, and restrained sepia/earth-toned engraving consistent with the approved parchment palette.
+- Custom illustrations must keep the pencil-and-charcoal treatment described above; use accent lines sparingly so the image reads as a drawing, not a painting.
 - No colorful fantasy concept art, glossy 3D renders, stock-photo aesthetic, or unrelated decorative imagery.
 - Avoid images that compete with the documentation text.
 - Use illustrations purposefully; not every article needs a large image.
@@ -139,7 +139,7 @@ These are governing requirements for future Wiki design and content work:
 
 - One AngbandOS brand across all approved Wiki sections.
 - Fantasy manuscript layout with the approved warm parchment and sepia Wiki palette.
-- Leonardo da Vinci-inspired pencil line drawings and engraved illustrations.
+- Leonardo da Vinci–inspired pencil-and-charcoal line art.
 - Keep the Wiki palette separate from the strictly grayscale AngbandOS Game Site.
 - Persistent contextual left sidebar for article navigation.
 - Clean, spacious article content with restrained decoration.

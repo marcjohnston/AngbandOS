@@ -25,7 +25,7 @@ Governing principles:
 - Generated documentation is an editorial input, not automatically authoritative finished content.
 - Existing content and valuable information must be preserved during redesign and migration.
 
-All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with Leonardo da Vinci-inspired pencil illustrations, as specified in the related visual design standard. The [Wiki color standard](wiki-color-standard.md) is the sole palette authority and applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
+All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with illustrations governed by the [Visual Design Standard’s line-art requirements](wiki-design-standard.md#3-illustration-style). The [Wiki color standard](wiki-color-standard.md) is the sole palette authority and applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
 
 ## 2. Wiki sections and other site destinations
 
@@ -288,7 +288,7 @@ Write directly to the reader in a friendly, encouraging voice. Assume no prior A
 
 Plan for image-rich articles throughout the section. Authors can repeat both kinds of media anywhere in the body, with or without a featured image.
 
-- Use borderless sepia pencil illustrations to introduce a scene or mark a transition.
+- Use borderless illustrations that meet the [line-art standard](wiki-design-standard.md#3-illustration-style) to introduce a scene or mark a transition.
 - Place actual gameplay screenshots beside the instructions they illustrate. Preserve interface colors and legibility. Use a thin ornamental PNG frame and a caption that tells the reader what to look for.
 - Fit images to the reading column without distortion. Allow readers to open detailed screenshots at full size. Provide meaningful alternative text for informative images and empty alt text for purely decorative artwork.
 
@@ -362,7 +362,7 @@ The related `wiki-design-standard.md` remains authoritative for the visual ident
 
 - Warm parchment and sepia palette for the Wiki only.
 - Fantasy manuscript / illustrated codex atmosphere.
-- Leonardo da Vinci-inspired pencil line illustrations with graphite, ink, and restrained sepia tones.
+- Illustrations that follow the [Visual Design Standard](wiki-design-standard.md#3-illustration-style).
 - The separate AngbandOS Game Site remains strictly grayscale.
 - Shared AngbandOS identity across all eight Wiki sections.
 - Persistent contextual left navigation.
