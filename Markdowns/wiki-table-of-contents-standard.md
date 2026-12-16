@@ -6,6 +6,10 @@ This file owns the approved Wiki hierarchy, section order, article titles, and p
 
 The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The eight top-level **Wiki sections** are listed below in their approved order. Use *Wiki section* for these eight major areas and *article* for the individual entries within them. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
 
+In the shared Wiki navigation, put a **Table of Contents** link first under each Wiki section. Link it to the section’s parent Page, not to an additional child article. For Angband Variants Encyclopedia, the main encyclopedia article is that parent Page. Keep all child articles in their established order. Do not count the parent Page as a chapter.
+
+Getting Started with Angband and History of Angband use numbered chapters. Their parent Pages list chapters in order, and each article’s breadcrumb links to its parent and shows `Chapter N of M`.
+
 ### 1. Getting Started with Angband
 
 A concrete, sequential guide to vanilla Angband, from creating a character to winning. Assume readers have never played an RPG or Angband. Explain terms as they come up and show what to do, why, and what to expect using verified native Angband mechanics. The five lessons and the screen reference use this same scope.
