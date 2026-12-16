@@ -42,7 +42,8 @@
     "implementation-verification-31.md",
     "implementation-verification-32.md",
     "implementation-verification-33.md",
-    "implementation-verification-34.md"
+    "implementation-verification-34.md",
+    "implementation-verification-35.md"
   ],
   "articles": [
     {
@@ -1881,7 +1882,7 @@
       "article_id": "gr/abilities",
       "section": "Game Reference",
       "title": "Abilities",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-110",
@@ -1909,17 +1910,64 @@
               "symbol": "selection and cancellation"
             }
           ]
+        },
+        {
+          "check_id": "I-381",
+          "claim": "Abilities core implementation",
+          "result": "A checked active racial power can be refused for level, confusion or a declined low-health warning without paying energy/resource. When attempted, it takes energy and spends mana or dispatches HP damage before the success roll. The affordability check uses the nominal cost; the actual debit is rolled. This contract does not generalize to spells, talents, or every command.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7809,
+                7876
+              ],
+              "symbol": "racial power gates, debit and success"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/RacialPowerTest.cs",
+              "lines": [
+                64,
+                72
+              ],
+              "symbol": "configured test"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+              "lines": [
+                10,
+                26
+              ],
+              "symbol": "race and class dispatch"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                183,
+                261
+              ],
+              "symbol": "different talent path"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Verify individual action costs and restrictions."
+        "Observe sample power costs and non-racial abilities in play; keep each success/cost calculation separate."
       ]
     },
     {
       "article_id": "gr/ability-scores",
       "section": "Game Reference",
       "title": "Ability Scores",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-111",
@@ -1947,10 +1995,67 @@
               "symbol": "ability score calculation"
             }
           ]
+        },
+        {
+          "check_id": "I-382",
+          "claim": "Ability Scores core implementation",
+          "result": "AngbandOS tracks current and maximum innate scores separately, and derives current and maximum adjusted scores. The character sheet distinguishes them. An ordinary protected drain path checks sustain before loss; restoration sets current innate back to its surviving innate maximum, not a deleted permanent maximum. Direct losses can take a different path.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Abilities/Ability.cs",
+              "lines": [
+                43,
+                89
+              ],
+              "symbol": "separate scores"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12593,
+                12693
+              ],
+              "symbol": "temporary versus permanent loss"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12852,
+                12860
+              ],
+              "symbol": "restore current to maximum"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                13123,
+                13142
+              ],
+              "symbol": "sustain gate"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+              "lines": [
+                174,
+                190
+              ],
+              "symbol": "sheet values"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Trace drain, restore, sustain and actual rendered labels."
+        "Verify visible labels with drained, sustained and permanently reduced scores during actual play."
       ]
     },
     {
@@ -2052,7 +2157,7 @@
       "article_id": "gr/attributes",
       "section": "Game Reference",
       "title": "Attributes",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-072",
@@ -2080,17 +2185,64 @@
               "symbol": "MergeItemAttributeSet"
             }
           ]
+        },
+        {
+          "check_id": "I-383",
+          "claim": "Attributes core implementation",
+          "result": "The effective player set merges class, race, mutation and worn-item contributions. Derived outputs can add separate logic: ability indices feed derived tables, temporary effects can affect armor, and displayed values can exclude unknown gear or hidden modifiers. Do not use the native game's tables as AngbandOS values or present one universal attribute pipeline.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3266,
+                3330
+              ],
+              "symbol": "effective and known aggregation"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3424,
+                3476
+              ],
+              "symbol": "timed speed and armor, visible versus actual"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3479,
+                3514
+              ],
+              "symbol": "adjusted scores and index updates"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Abilities/Ability.cs",
+              "lines": [
+                303,
+                403
+              ],
+              "symbol": "selected derived tables"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Trace timed effects and derived attribute displays; do not use native numerical tables as AngbandOS values."
+        "Check linked outputs after a live equip, mutation and timer change; verify each numeric mechanic separately."
       ]
     },
     {
       "article_id": "gr/casting",
       "section": "Game Reference",
       "title": "Casting",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-112",
@@ -2118,17 +2270,64 @@
               "symbol": "CastSpell"
             }
           ]
+        },
+        {
+          "check_id": "I-384",
+          "claim": "Casting core implementation",
+          "result": "Book magic checks the availability of realms and books, sight and confusion, then known spell and mana; the Mindcrafter dispatches to talents via a separate path with no equivalent book/sight gate in the shown method, but still checks confusion and mana. The global anti-magic shell intercepts either route. First book-spell attempt can mark Tried and award experience even if the cast failed; insufficient-mana overexertion differs between book and talent paths.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/CastScript.cs",
+              "lines": [
+                17,
+                28
+              ],
+              "symbol": "class dispatch and anti-magic"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                89,
+                181
+              ],
+              "symbol": "book casting"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                183,
+                261
+              ],
+              "symbol": "mentalism"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/CharacterClasses/MindcrafterCharacterClass.cs",
+              "lines": [
+                28,
+                43
+              ],
+              "symbol": "Mindcrafter override"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Check mentalism and class exceptions independently."
+        "Use current live gameplay to check comparable casting cases, failure/overexertion, and specific class exceptions; no shared formula."
       ]
     },
     {
       "article_id": "gr/character-advancement",
       "section": "Game Reference",
       "title": "Character Advancement",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-088",
@@ -2146,17 +2345,64 @@
               "symbol": "level adjustments and conditional rewards"
             }
           ]
+        },
+        {
+          "check_id": "I-385",
+          "claim": "Character Advancement core implementation",
+          "result": "Current experience can gain or lose levels across multiple thresholds. Recovering a previously attained level does not by itself grant a fresh highest-level reward. New peak levels can trigger configured rewards or a race-specific mutation chance; class attribute sets can add effects by level and armor condition. Derived state is refreshed as levels change.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12469,
+                12542
+              ],
+              "symbol": "advance, regress and reward"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                401,
+                435
+              ],
+              "symbol": "level and armor conditions"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Scripts/GainLevelRewardScript.cs",
+              "lines": [
+                20,
+                30
+              ],
+              "symbol": "reward dispatch"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/CharacterClasses/MindcrafterCharacterClass.cs",
+              "lines": [
+                10,
+                20
+              ],
+              "symbol": "concrete level bindings"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Trace permitted rewards, class-specific unlocks and exact level handling, then verify in play."
+        "Verify actual reward eligibility and specific class level milestones in play; synthetic table does not assert production threshold values."
       ]
     },
     {
       "article_id": "gr/character-classes",
       "section": "Game Reference",
       "title": "Character Classes",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-113",
@@ -2194,17 +2440,54 @@
               "symbol": "casting dispatch"
             }
           ]
+        },
+        {
+          "check_id": "I-386",
+          "claim": "Character Classes core implementation",
+          "result": "Class choice affects effective attributes and which spell realms are offered. Initial outfit combines every applicable class/race/realm manifest, rather than one universal kit. For example, scanned Warrior manifest provides broad sword and chain mail, and Mage a dagger. Separate race-conditioned Warrior ring manifests can add different gear. Class and armor can also change later effective benefits.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                401,
+                435
+              ],
+              "symbol": "level and armor contributions"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                442,
+                454
+              ],
+              "symbol": "resolved class/realm bindings"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3989,
+                4089
+              ],
+              "symbol": "starter construction and outfit matching"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Verify starter items and class-specific progression against current bindings."
+        "Verify class/realm starting gear and specific milestones through new characters; don't make this a native catalog claim."
       ]
     },
     {
       "article_id": "gr/character-creation",
       "section": "Game Reference",
       "title": "Character Creation",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-114",
@@ -2252,10 +2535,67 @@
               "symbol": "game initialization"
             }
           ]
+        },
+        {
+          "check_id": "I-387",
+          "claim": "Character Creation core implementation",
+          "result": "Manual, random and previous selections have separate entry paths. Confirmation randomly allocates a fixed innate-score multiset, rerolls to satisfy the prime-stat floor, shows the character sheet and leads to naming; a default random race name can be edited. Confirmation-stage stat math includes duplicate or cross-stat race terms in the shown source; it also invokes bonus updates before rendering, so no visible mismatch is confirmed.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/BirthStages/IntroductionBirthStage.cs",
+              "lines": [
+                67,
+                148
+              ],
+              "symbol": "entry options and random path"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs",
+              "lines": [
+                17,
+                51
+              ],
+              "symbol": "innate allocation and preview math"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs",
+              "lines": [
+                54,
+                106
+              ],
+              "symbol": "confirmation and rendering"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/BirthStages/NamingBirthStage.cs",
+              "lines": [
+                12,
+                19
+              ],
+              "symbol": "name transition"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12742,
+                12766
+              ],
+              "symbol": "editable name"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Verify all confirmation, name and stat stages in a live Web birth flow."
+        "Verify each manual and random stage, back navigation, name handling and actual visible scores in authenticated Web birth."
       ]
     },
     {
@@ -3440,7 +3780,7 @@
       "article_id": "gr/experience",
       "section": "Game Reference",
       "title": "Experience",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-087",
@@ -3468,10 +3808,77 @@
               "symbol": "experience bounds and level checks"
             }
           ]
+        },
+        {
+          "check_id": "I-388",
+          "claim": "Experience core implementation",
+          "result": "Kills, newly learned or tried actions and other routed sources can add points. Drain can lower points and levels, separately from peak experience. Restore Level copies the recorded maximum into current points and rechecks progression. The level fixtures confirm exact threshold direction and race/class factor input without publishing the stock threshold table.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                14835,
+                14868
+              ],
+              "symbol": "monster experience dispatch"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/CharacterClass.cs",
+              "lines": [
+                140,
+                160
+              ],
+              "symbol": "first spell attempt gain"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12695,
+                12703
+              ],
+              "symbol": "point changes and record"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12769,
+                12777
+              ],
+              "symbol": "drain"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Scripts/RestoreLevelScript.cs",
+              "lines": [
+                19,
+                36
+              ],
+              "symbol": "life-level restore"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs",
+              "lines": [
+                14,
+                40
+              ],
+              "symbol": "one concrete drain source"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Check experience earnings, drains and recovery from concrete source paths and review thresholds individually."
+        "Verify gain/drain/restoration in current play, plus specific sources and protected drains independently."
       ]
     },
     {
@@ -5538,7 +5945,7 @@
       "article_id": "gr/mutations-and-racial-powers",
       "section": "Game Reference",
       "title": "Mutations and Racial Powers",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-122",
@@ -5576,10 +5983,67 @@
               "symbol": "starting mutation"
             }
           ]
+        },
+        {
+          "check_id": "I-389",
+          "claim": "Mutations and Racial Powers core implementation",
+          "result": "A gained mutation can replace another one in its group. Loss hooks and gain hooks are distinct from passive attributes merged into the player set. Racial power selection tries current race plus class before race-only. A race change is therefore different from losing mutations or using a power.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                1179,
+                1233
+              ],
+              "symbol": "group replacement and passive merge"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                1354,
+                1371
+              ],
+              "symbol": "loss hooks"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Scripts/GainMutationScript.cs",
+              "lines": [
+                20,
+                49
+              ],
+              "symbol": "mutation selection"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+              "lines": [
+                10,
+                26
+              ],
+              "symbol": "race/class specificity"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7809,
+                7876
+              ],
+              "symbol": "representative active-power gate"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Trace acquired, lost and passive mutations separately."
+        "Verify group replacement, actual power menus, and selected active/passive/random mutation cases in gameplay."
       ]
     },
     {
@@ -5788,7 +6252,7 @@
       "article_id": "gr/races",
       "section": "Game Reference",
       "title": "Races",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-162",
@@ -5816,10 +6280,67 @@
               "symbol": "race enhancement selection"
             }
           ]
+        },
+        {
+          "check_id": "I-390",
+          "claim": "Races core implementation",
+          "result": "Race contributes traits, equipment/sustenance interactions and level-gated enhancements, independently of class; current race and race at birth are separate fields. ChangeRace recalculates experience factor and bonuses. The self-polymorph branch repeats while `newRace is Race`, a type check on a value fetched as Race, not comparison to the current race. Flag as a potential no-exit branch if non-null candidates are returned, not an observed hang.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/Race.cs",
+              "lines": [
+                51,
+                66
+              ],
+              "symbol": "level-gated traits"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Singletons/Race.cs",
+              "lines": [
+                144,
+                167
+              ],
+              "symbol": "sustenance binding lookup"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                4193,
+                4203
+              ],
+              "symbol": "recorded birth race"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                12457,
+                12467
+              ],
+              "symbol": "race change"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "e72a936aa03c1a20c10bbf41c2700cd604639458",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/PolymorphSelfScript.cs",
+              "lines": [
+                33,
+                53
+              ],
+              "symbol": "self-polymorph selection"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Verify traits, race changes and interactions with class and mutations."
+        "Verify racial traits, a safe race change and actual behavior of this polymorph branch in disposable play."
       ]
     },
     {
