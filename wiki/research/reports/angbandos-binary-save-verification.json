@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source_ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+  "article_id": "gr/save-and-restore",
+  "environment": ".NET SDK 6.0.428 / .NET runtime 6.0.36, Linux; original binary serializer and game-state bag source compiled into an isolated fixture.",
+  "scope": "Tested actual serializer code with a deliberately small dictionary payload. Restore graph verification is not called; its unused methods were fixture stubs. This is not a GameServer or GridTile runtime test.",
+  "checks": [
+    {
+      "mode": "sequential",
+      "wire_tag": 9,
+      "number_of_cases": 256,
+      "observed_passes": 256,
+      "fixture": "First packed byte stored as bools, second integer ScentAge=93, actual gzip serializer then actual reader; keys reconstructed as 0, 1; requested TempFlag returns exact byte at ordinal 0 and next integer value is 93."
+    },
+    {
+      "mode": "named",
+      "wire_tag": 10,
+      "fixture": "Explicitly non-sequential dictionary; the actual reader accepts bools by name irrespective of the requested ordinal, and raises KeyNotFoundException for TempFlag."
+    }
+  ],
+  "conclusions": [
+    "GameServer uses the binary serializer by default at this source pin.",
+    "The source label discrepancy is not a confirmed defect in the default sequential path.",
+    "Historical formats and full game persistence are outside this isolated result."
+  ],
+  "tile_fixture": {
+    "actual_core_build": "Debug .NET 6, unmodified source archive",
+    "default_game_server_serializer": "BinaryGameSerializer",
+    "initial_flag_pattern": "10100101",
+    "restored_flag_pattern": "10100101",
+    "scent_age_before_and_after": 93,
+    "scent_strength_before_and_after": 41,
+    "explicit_named_mode": "throws KeyNotFoundException reporting TempFlag",
+    "test_dependency_setup": "Existing background singleton registered in restore identity map; no authored game sessions or account writes."
+  },
+  "invalid_full_probe": "Before PlayGame, GameServer initialized the rules but had zero grid rows. Saving that incomplete state failed while encoding a null string; this is not evidence of a failure in ordinary active saves."
+}

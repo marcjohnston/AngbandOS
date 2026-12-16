@@ -45,7 +45,8 @@
     "implementation-verification-34.md",
     "implementation-verification-35.md",
     "implementation-verification-36.md",
-    "implementation-verification-37.md"
+    "implementation-verification-37.md",
+    "implementation-verification-38.md"
   ],
   "articles": [
     {
@@ -7026,10 +7027,207 @@
           ],
           "verification_method": "source-trace; isolated default-table and visibility/map cases where noted",
           "per_entry_report": "angbandos-movement-visibility-energy-verification.json"
+        },
+        {
+          "check_id": "I-400",
+          "claim": "The current GameServer picks an ordinal binary writer and reader for the GridTile flags, not literal-key matching.",
+          "result": "GameServer binds BinaryGameSerializer for SaveGame and LoadExistingGame. GridTile uses an ordinary sequential dictionary with its packed flags first; the production binary path writes type 9, omits the key text, reconstructs numeric keys, and uses the same ordinal on restore. The name mismatch alone is not evidence of failure in that format.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameServer.cs",
+              "lines": [
+                21,
+                34
+              ],
+              "symbol": "serializer selection and SaveGame"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameServer.cs",
+              "lines": [
+                199,
+                212
+              ],
+              "symbol": "LoadExistingGame"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/Models/GridTile.cs",
+              "lines": [
+                37,
+                60
+              ],
+              "symbol": "SaveGame and restore constructor"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameSerializers/BinaryGameSerializer.cs",
+              "lines": [
+                105,
+                116
+              ],
+              "symbol": "serialization of dictionary modes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameSerializers/BinaryGameSerializer.cs",
+              "lines": [
+                277,
+                302
+              ],
+              "symbol": "deserialization of dictionary modes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameStateBag/DictionaryGameStateBag.cs",
+              "lines": [
+                71,
+                92
+              ],
+              "symbol": "GetByKey"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameStateBag/RestoreGameState.cs",
+              "lines": [
+                128,
+                163
+              ],
+              "symbol": "sequential index usage"
+            }
+          ],
+          "verification_method": "static-source-trace",
+          "per_entry_report": "angbandos-binary-save-verification.json"
+        },
+        {
+          "check_id": "I-401",
+          "claim": "Ordinal packed-byte round trips are reproducible; a named-only branch is materially different.",
+          "result": "The verbatim pinned C# binary serializer and game-state bags ran in an isolated .NET 6 fixture. All 256 input masks survived with the expected adjacent integer and rebuilt ordinal keys; an explicit named tag 10 dictionary recovered bools by name and rejected TempFlag. Fixture did not instantiate GridTile, GameServer or a player session.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameSerializers/BinaryGameSerializer.cs",
+              "lines": [
+                198,
+                227
+              ],
+              "symbol": "gzip bytes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameSerializers/BinaryGameSerializer.cs",
+              "lines": [
+                277,
+                302
+              ],
+              "symbol": "dictionary tags"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameStateBag/DictionaryGameStateBag.cs",
+              "lines": [
+                71,
+                92
+              ],
+              "symbol": "ordinal and named lookup"
+            }
+          ],
+          "verification_method": "isolated-actual-csharp-serializer-runtime",
+          "per_entry_report": "angbandos-binary-save-verification.json"
+        },
+        {
+          "check_id": "I-402",
+          "claim": "An actual GridTile restores its flags and adjacent state with the default binary serializer.",
+          "result": "Using the compiled unmodified core and the serializer selected by a locally initialized GameServer, an actual GridTile restored the eight flag pattern 10100101 and sentinel ScentAge/ScentStrength values 93/41. The fixture pre-registered the existing background singleton as the full loader normally would. A companion test using the explicit named dictionary mode rejected TempFlag. A separate attempt to save before playing had zero map rows and failed on a null string, so it is not evidence about a live character save.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameServer.cs",
+              "lines": [
+                21,
+                34
+              ],
+              "symbol": "serializer selection and SaveGame"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameServer.cs",
+              "lines": [
+                199,
+                212
+              ],
+              "symbol": "LoadExistingGame"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/Models/GridTile.cs",
+              "lines": [
+                37,
+                60
+              ],
+              "symbol": "SaveGame and restore constructor"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameSerializers/BinaryGameSerializer.cs",
+              "lines": [
+                105,
+                116
+              ],
+              "symbol": "serialization of dictionary modes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameSerializers/BinaryGameSerializer.cs",
+              "lines": [
+                277,
+                302
+              ],
+              "symbol": "deserialization of dictionary modes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameStateBag/DictionaryGameStateBag.cs",
+              "lines": [
+                71,
+                92
+              ],
+              "symbol": "GetByKey"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameStateBag/RestoreGameState.cs",
+              "lines": [
+                128,
+                163
+              ],
+              "symbol": "sequential index usage"
+            }
+          ],
+          "verification_method": "compiled-core-isolated-gridtile-runtime",
+          "per_entry_report": "angbandos-binary-save-verification.json"
         }
       ],
       "remaining": [
-        "Test same-format current save round trip and older formats before making a user-facing claim about map-state retention or failure."
+        "Run a disposable same-build GameServer save/load with initialized player and map to validate real map-state retention. No historical format or Web-persistence compatibility established."
       ]
     },
     {
