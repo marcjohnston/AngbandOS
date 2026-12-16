@@ -18,8 +18,27 @@
       "title": "Ammunition",
       "existing_sidebar_link": null,
       "ledger_id": "cat/ammunition",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1783,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1783&preview=true",
+      "sources": [
+        {
+          "label": "The nine native ammunition kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1249-L1360"
+        },
+        {
+          "label": "Base ammo breakage settings",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt#L24-L41"
+        },
+        {
+          "label": "Native ammunition ego rules",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt#L565-L685"
+        },
+        {
+          "label": "Native breakage logic",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-attack.c#L55-L77"
+        }
+      ]
     },
     {
       "title": "Amulets",
@@ -57,8 +76,27 @@
       "title": "Bows and Launchers",
       "existing_sidebar_link": null,
       "ledger_id": "cat/bows-and-launchers",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1780,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1780&preview=true",
+      "sources": [
+        {
+          "label": "Native launcher definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1187-L1242"
+        },
+        {
+          "label": "Fixed launcher artifacts",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt#L1280-L1362"
+        },
+        {
+          "label": "How launcher type is computed",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c#L2254-L2275"
+        },
+        {
+          "label": "Store stock definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
     },
     {
       "title": "Character Classes",
@@ -86,8 +124,27 @@
       "title": "Chests",
       "existing_sidebar_link": null,
       "ledger_id": "cat/chests",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1788,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1788&preview=true",
+      "sources": [
+        {
+          "label": "Native chest names",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L4910-L4968"
+        },
+        {
+          "label": "Native trap records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/chest_trap.txt#L30-L79"
+        },
+        {
+          "label": "Chest contents, traps, and opening",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-chest.c#L381-L411"
+        },
+        {
+          "label": "Chest opening and disarming",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-chest.c#L498-L730"
+        }
+      ]
     },
     {
       "title": "Digging Tools",
@@ -107,8 +164,31 @@
       "title": "Flasks and Fuel",
       "existing_sidebar_link": null,
       "ledger_id": "cat/flasks-and-fuel",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1785,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1785&preview=true",
+      "sources": [
+        {
+          "label": "Oil flask definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L218-L232"
+        },
+        {
+          "label": "Fuel-source eligibility",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-util.c#L741-L758"
+        },
+        {
+          "label": "Refilling and consuming a fuel source",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L1008-L1059"
+        },
+        {
+          "label": "Thrown oil handling",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-attack.c#L1288-L1304"
+        },
+        {
+          "label": "General Store stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt#L21-L48"
+        }
+      ]
     },
     {
       "title": "Food and Mushrooms",
@@ -305,6 +385,16 @@
       1773,
       1772,
       1774
+    ]
+  },
+  "batch_3": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1783,
+      1780,
+      1785,
+      1788
     ]
   }
 }
