@@ -33,7 +33,8 @@ Custom Wiki illustrations must use **Leonardo da Vinci–inspired pencil-and-cha
 
 Desired characteristics:
 
-- Fine graphite pencil outlines and construction lines, with darker charcoal marks for emphasis and shadow.
+- Define the object with clean, readable contours. Keep marks inside the object’s outline, including around openings such as a lantern handle. Remove construction lines, overshooting hatching and stray marks from the surrounding paper and open areas. Use a cast shadow only when the composition calls for one; keep it clearly separate from the contour.
+- Use a hard-pencil look with short, crisp strokes. Build dark contrast by packing short hatch marks and crosshatching more densely; retain visible linework rather than smudging, soft blending or broad fills.
 - Detailed linework and crosshatching.
 - Build depth with line weight, hatching and crosshatching using the approved discrete swatches. Do not use smooth gradients, broad digital shading, or photorealistic rendering.
 - Hand-drawn architectural, mechanical, anatomical, creature, and landscape studies.
@@ -56,6 +57,7 @@ Subject matter should support the page:
 - No colorful fantasy concept art, glossy 3D renders, stock-photo aesthetic, or unrelated decorative imagery.
 - Avoid images that compete with the documentation text.
 - Use illustrations purposefully; not every article needs a large image.
+- Before finalizing, inspect the silhouette and any open areas at 100% and at article size. Check that no unintended marks break the outline and that shadows remain defined by short strokes.
 - Technical diagrams and code-related visuals should prioritize clarity over decoration.
 
 ## 4. Layout and atmosphere
