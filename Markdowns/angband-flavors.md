@@ -57,7 +57,7 @@ Provide the approved graph, verified dates and sources to the [Variants Tree Sta
 4. Verify every parent relationship and fork version.  Expand source discovery until all identified candidates are accounted for.
 5. Research the AngbandOS lineage separately using the original Cthangband foundation, Git history, commits and architectural refactors.  Separate implemented milestones from planned capabilities and the long-term vision.
 6. Review the canonical dataset, unresolved questions, exclusions and relationship graph with the user before publication.
-7. Generate the variants table and deterministic transparent tree from the approved dataset.  Order the canonical listing and child articles by original public release date, oldest first. Unknown dates follow dated entries.
+7. Generate the variants table and deterministic transparent tree from the approved dataset.  In the canonical directory and sidebar, list AngbandOS first in bold, followed by all other variants alphabetically. Keep raw release-date precision independent from directory order and preserve the genealogy tree's historical chronology.
 8. Validate that all in-scope projects appear in both outputs, that each relationship has evidence, and that all required fields are populated or explicitly marked unknown.  Check links and image rendering.
 9. Publish to Wiki QA only after approval.  Preserve existing navigation and asset conventions.  Production promotion remains manual.
 10. Maintain the canonical dataset as new evidence arrives; regenerate both outputs together and record changes.
