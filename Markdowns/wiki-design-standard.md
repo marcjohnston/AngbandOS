@@ -60,6 +60,14 @@ Subject matter should support the page:
 - Before finalizing, inspect the silhouette and any open areas at 100% and at article size. Check that no unintended marks break the outline and that shadows remain defined by short strokes.
 - Technical diagrams and code-related visuals should prioritize clarity over decoration.
 
+### First-pass illustration brief and acceptance
+
+Write the production brief so an illustrator can complete the asset in one pass. State the subject and exact viewpoint, composition and intended on-page size, required details, and any reference to preserve. Use the approved lantern study as the line-quality reference when available: graphite-hard pencil, short clipped hatch marks, deep contrast from dense crossing strokes, and a clean, continuous silhouette. The lantern is an example of technique, not a required subject or composition.
+
+For borderless Wiki article illustrations, request a transparent PNG in the first brief. The Wiki supplies its own parchment; do not bake a paper color, texture or matte into the illustration. Empty exterior space and openings inside the subject must reveal the actual page texture. Preserve partial alpha at intentional edges and fine strokes per the [Master Color Standard](wiki-color-standard.md). Do not leave opaque white or cream fringes, stray marks, soft smudging, or loose construction lines outside the intended contour. A full-background illustration needs an explicit brief; actual interface screenshots are governed by the publishing standard.
+
+Before a batch commit or publication, check the first pass at full resolution and its intended article size over the **actual Wiki parchment**. Verify the silhouette, edge contrast, transparency and open spaces, subject readability, approved colors, and the requested crop and dimensions. Approve a first-pass image only when it meets these checks. If one fails, do not silently publish it or assume a manual cleanup step; hold it out of the batch and correct the generation brief or reference before trying again. This is a production acceptance rule, not a guarantee of first-pass success.
+
 ## 4. Layout and atmosphere
 
 Use a fantasy manuscript / medieval codex layout, adapted for a modern, readable documentation website.
