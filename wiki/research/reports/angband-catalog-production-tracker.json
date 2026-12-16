@@ -64,8 +64,23 @@
       "title": "Character Classes",
       "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/character-classes/",
       "ledger_id": "cat/character-classes",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1774,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1774&preview=true",
+      "sources": [
+        {
+          "label": "Official class guide",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst#L268-L385"
+        },
+        {
+          "label": "Native class definitions and starting equipment directives",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        },
+        {
+          "label": "Native character creation",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-birth.c"
+        }
+      ]
     },
     {
       "title": "Chests",
@@ -147,8 +162,19 @@
       "title": "Light Sources",
       "existing_sidebar_link": null,
       "ledger_id": "cat/light-sources",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1773,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1773&preview=true",
+      "sources": [
+        {
+          "label": "Native light kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native artifact light definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+        }
+      ]
     },
     {
       "title": "Miscellaneous Objects",
@@ -175,8 +201,23 @@
       "title": "Quests",
       "existing_sidebar_link": null,
       "ledger_id": "cat/quests",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1772,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1772&preview=true",
+      "sources": [
+        {
+          "label": "Native quest definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/quest.txt"
+        },
+        {
+          "label": "Native quest completion checks",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-quest.c"
+        },
+        {
+          "label": "Official guide to the endgame",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/guide.rst"
+        }
+      ]
     },
     {
       "title": "Races",
@@ -255,6 +296,15 @@
     "qa_drafts": [
       1750,
       1747
+    ]
+  },
+  "batch_2": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1773,
+      1772,
+      1774
     ]
   }
 }
