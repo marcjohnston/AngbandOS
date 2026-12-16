@@ -9,6 +9,12 @@ featured_alt: "An open scroll with a quill and inkwell"
 
 # Credits
 
+## Rogue and the terminal tools behind it
+
+Michael Toy and Glenn Wichman created the original Rogue at UC Santa Cruz. Toy wrote most of the early code, while both contributed to the design and Wichman supplied the name. Ken Arnold joined development at UC Berkeley. Jon Lane later worked with Toy to bring Rogue to the IBM PC. [9], [11]
+
+The tools deserve separate credit. Ken Arnold wrote Berkeley’s `curses` screen library. In his original documentation, Arnold credits Bill Joy for the terminal descriptions and cursor-motion routines that the library built on. [10]
+
 ## The games that came before Angband
 
 Robert Alan Koeneke created Moria, drawing inspiration from Rogue and writing the game for VMS. Jimmey Todd helped develop its character generator, and James E. Wilson adapted the game to C as Umoria. Angband inherited its starting code from Umoria, which is why the Angband project still credits both Koeneke and Wilson. [1], [2], [3]
@@ -42,6 +48,10 @@ Bug reports, testing, documentation, and the people who help other players are p
 7. [Cthangband source repository](https://github.com/Gurbintroll/Cthangband)
 8. [AngbandOS Web replay work, credited to Marc Johnston](https://github.com/marcjohnston/AngbandOS/commit/c8d36183b3c9dad1ee2eab5c109bb6544d95a9a1)
 
+9. [Glenn R. Wichman, A Brief History of Rogue](https://www.wichman.org/roguehistory.html)
+10. [Ken Arnold, Screen Updating and Cursor Movement Optimization (4BSD documentation)](https://www.tuhs.org/cgi-bin/utree.pl?file=4BSD/usr/doc/curses/intro.0)
+11. [4.2BSD documentation catalog, A Guide to the Dungeons of Doom](https://www.tuhs.org/cgi-bin/utree.pl?file=4.2BSD/usr/doc/misc/contents.t)
+
 [1]: https://umoria.org/about/
 [2]: https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/version.rst
 [3]: https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/thanks.rst
@@ -50,5 +60,8 @@ Bug reports, testing, documentation, and the people who help other players are p
 [6]: https://angband.live/forums/forum/angband/development/258099-angbandos
 [7]: https://github.com/Gurbintroll/Cthangband
 [8]: https://github.com/marcjohnston/AngbandOS/commit/c8d36183b3c9dad1ee2eab5c109bb6544d95a9a1
+[9]: https://www.wichman.org/roguehistory.html
+[10]: https://www.tuhs.org/cgi-bin/utree.pl?file=4BSD/usr/doc/curses/intro.0
+[11]: https://www.tuhs.org/cgi-bin/utree.pl?file=4.2BSD/usr/doc/misc/contents.t
 
 Last updated: December 16, 2026

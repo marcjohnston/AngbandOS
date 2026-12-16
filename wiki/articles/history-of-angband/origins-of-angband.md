@@ -9,6 +9,12 @@ featured_alt: "A stone doorway and steps descending into a dungeon"
 
 # Origins of Angband
 
+## How terminal screens made Rogue possible
+
+Around 1980, students often worked at text terminals connected to shared university computers. In an adventure game, descriptions and replies might simply scroll past. At UC Berkeley, Bill Joy’s work on a screen editor described what different terminals could do and provided routines to move the cursor efficiently. Ken Arnold reused that work in `curses`, a library that let programs place characters at specific positions and redraw just the parts of the screen that changed. [11]
+
+At UC Santa Cruz, Michael Toy and Glenn Wichman realized that ordinary letters and symbols could form a live dungeon map. Both shaped Rogue’s design; Toy did most of the original programming, and Wichman named the game. They also had the program generate a new dungeon each time, so even its creators didn’t know what was around the next corner. After Toy transferred to Berkeley, Arnold joined him in developing the game. Its inclusion with 4.2BSD Unix helped it reach other universities. [10], [12]
+
 ## From Rogue to Moria
 
 Angband began with a game that did not yet bear its name. While studying at the University of Oklahoma, Robert Alan Koeneke played Rogue and wanted a dungeon game on the VMS computers he could use. In his own account, he describes taking inspiration from Rogue, then writing Moria himself. Rogue inspired Moria; it was not the code the Warwick developers would later build on. James E. Wilson adapted Moria to C as Umoria, making it easier to run on other systems. Umoria 5.2.1 was the direct code base for Angband 1.0. [1], [2]
@@ -47,6 +53,10 @@ The main game continued alongside ports and forks. A **port** adapts a game to a
 8. [Angband 4.0.0 release archive](https://rephial.org/release/4.0.0)
 9. [Angband release archive and 4.2.6 release notes](https://rephial.org/release)
 
+10. [Glenn R. Wichman, A Brief History of Rogue](https://www.wichman.org/roguehistory.html)
+11. [Ken Arnold, Screen Updating and Cursor Movement Optimization (4BSD documentation)](https://www.tuhs.org/cgi-bin/utree.pl?file=4BSD/usr/doc/curses/intro.0)
+12. [4.2BSD documentation catalog, A Guide to the Dungeons of Doom](https://www.tuhs.org/cgi-bin/utree.pl?file=4.2BSD/usr/doc/misc/contents.t)
+
 [1]: https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/version.rst
 [2]: https://umoria.org/history/
 [3]: https://rephial.org/release/2.4.fk
@@ -56,5 +66,8 @@ The main game continued alongside ports and forks. A **port** adapts a game to a
 [7]: https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/thanks.rst
 [8]: https://rephial.org/release/4.0.0
 [9]: https://rephial.org/release
+[10]: https://www.wichman.org/roguehistory.html
+[11]: https://www.tuhs.org/cgi-bin/utree.pl?file=4BSD/usr/doc/curses/intro.0
+[12]: https://www.tuhs.org/cgi-bin/utree.pl?file=4.2BSD/usr/doc/misc/contents.t
 
 Last updated: December 16, 2026
