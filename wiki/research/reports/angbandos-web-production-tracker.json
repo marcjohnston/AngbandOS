@@ -33,6 +33,25 @@
       ]
     },
     {
+      "title": "Active Games",
+      "page_id": 1821,
+      "state": "qa-draft-linked",
+      "ledger_id": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1821&preview=true",
+      "sources": [
+        [
+          "Game lobby listings and action labels",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        ],
+        [
+          "Game lobby action routes and confirmation prompts",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L299"
+        ]
+      ],
+      "breadcrumb_final": "Active Games",
+      "breadcrumb_parent": "Game Listings"
+    },
+    {
       "title": "Colors",
       "ledger_id": "ui/colors",
       "page_id": 1751,
@@ -51,28 +70,6 @@
         {
           "label": "Account preference fields",
           "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Controllers/Accounts.cs#L533-L549"
-        }
-      ]
-    },
-    {
-      "title": "Commands",
-      "ledger_id": "ui/commands",
-      "page_id": 1759,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1759&preview=true",
-      "sources": [
-        {
-          "label": "Browser keyboard and game controls",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L79-L224"
-        },
-        {
-          "label": "Core command help",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs#L23-L88"
-        },
-        {
-          "label": "Normal-play menu in the engine",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L7714-L7755"
         }
       ]
     },
@@ -103,7 +100,25 @@
       ]
     },
     {
-      "title": "Keymaps",
+      "title": "Game Listings",
+      "page_id": 1819,
+      "state": "qa-draft-linked",
+      "ledger_id": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1819&preview=true",
+      "sources": [
+        [
+          "Game lobby listings and action labels",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        ],
+        [
+          "Game lobby action routes and confirmation prompts",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L299"
+        ]
+      ],
+      "breadcrumb_final": "Game Listings"
+    },
+    {
+      "title": "Keymap",
       "ledger_id": "ui/keymaps",
       "page_id": 1760,
       "state": "qa-draft-linked",
@@ -122,7 +137,9 @@
           "label": "Command input expansion",
           "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L10418-L10438"
         }
-      ]
+      ],
+      "slug": "keymaps",
+      "breadcrumb_final": "Keymap"
     },
     {
       "title": "Macros",
@@ -173,6 +190,29 @@
       ]
     },
     {
+      "title": "Recoverable Games",
+      "page_id": 1820,
+      "state": "qa-draft-linked",
+      "ledger_id": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1820&preview=true",
+      "sources": [
+        [
+          "Game lobby listings and action labels",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        ],
+        [
+          "Game lobby action routes and confirmation prompts",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L299"
+        ],
+        [
+          "Recovery writes a fresh game save",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/Hubs/GameHostHub/ReplayGameRunContext.cs#L25-L65"
+        ]
+      ],
+      "breadcrumb_final": "Recoverable Games",
+      "breadcrumb_parent": "Game Listings"
+    },
+    {
       "title": "Replay and Recovery",
       "ledger_id": null,
       "page_id": 1770,
@@ -217,28 +257,6 @@
         {
           "label": "Message history updates and pagination",
           "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/messages-window/messages-window.component.ts#L157-L243"
-        }
-      ]
-    },
-    {
-      "title": "Targeting",
-      "ledger_id": "ui/targeting",
-      "page_id": 1762,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1762&preview=true",
-      "sources": [
-        {
-          "label": "Browser keyboard and game controls",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L79-L224"
-        },
-        {
-          "label": "Aim prompt and target validation",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L11533-L11592"
-        },
-        {
-          "label": "Target selector controls",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L11595-L11691"
         }
       ]
     },
@@ -347,6 +365,25 @@
           "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/chat/chat.component.ts#L77-L113"
         }
       ]
+    },
+    {
+      "title": "Your Saved Games",
+      "page_id": 1822,
+      "state": "qa-draft-linked",
+      "ledger_id": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1822&preview=true",
+      "sources": [
+        [
+          "Game lobby listings and action labels",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.html"
+        ],
+        [
+          "Game lobby action routes and confirmation prompts",
+          "https://github.com/marcjohnston/AngbandOS/blob/58af7658c87c243fd412151491832c09669ab56c/AngbandOS.Web/ClientApp/src/app/home/home.component.ts#L256-L299"
+        ]
+      ],
+      "breadcrumb_final": "Your Saved Games",
+      "breadcrumb_parent": "Game Listings"
     }
   ],
   "batch_1": {
@@ -357,7 +394,7 @@
       1746
     ]
   },
-  "review_note": "All nine approved titles, five signed-in/play/spectator/replay/chat workflow articles, and UI Designer are linked from both indexes; source-checked support only, not a signed-in deployed test.",
+  "review_note": "All 17 browser articles and both TOCs verified in QA. Commands and Targeting are engine documentation under Game Reference, not Web. The front-end heading is Your Saved Games. No production changes.",
   "batch_2": {
     "date": "2026-12-16",
     "verified_sidebar_and_index": true,
@@ -376,5 +413,20 @@
       1771,
       1769
     ]
+  },
+  "editorial_correction": {
+    "moved_to_game_reference": [
+      1759,
+      1762
+    ],
+    "game_listings_ids": [
+      1819,
+      1821,
+      1822,
+      1820
+    ],
+    "all_article_breadcrumbs_include_final_title": true,
+    "keymap_title": "Keymap",
+    "existing_keymap_slug_preserved": "keymaps"
   }
 }
