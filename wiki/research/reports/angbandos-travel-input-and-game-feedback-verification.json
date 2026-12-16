@@ -1,0 +1,586 @@
+{
+  "phase": "1I",
+  "subject": "AngbandOS Game Reference",
+  "source_ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+  "checks": [
+    {
+      "article_id": "gr/towns",
+      "check_id": "I-391",
+      "claim": "Towns core implementation",
+      "result": "World setup places towns over linked dungeons. Town definitions choose shops/facilities, and entering a store requires an appropriate tile. Ordinary travel crosses the surface boundary; a separate go-to-town action sets destination and dungeon explicitly. Home and merchant actions differ. Do not promise that every town has the same shops or that walking updates town/dungeon in exactly the same manner as an explicit relocation.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5150,
+            5195
+          ],
+          "symbol": "town generation and linked dungeon"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Singletons/Town.cs",
+          "lines": [
+            95,
+            132
+          ],
+          "symbol": "configured facilities and initialization"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/EnterStoreScript.cs",
+          "lines": [
+            17,
+            40
+          ],
+          "symbol": "shop access"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            8469,
+            8509
+          ],
+          "symbol": "border town transition"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            16140,
+            16149
+          ],
+          "symbol": "explicit go-to-town"
+        }
+      ],
+      "remaining": "Verify sample generated facilities, manual town entry and a travel service in a live current game."
+    },
+    {
+      "article_id": "gr/wilderness",
+      "check_id": "I-392",
+      "claim": "Wilderness core implementation",
+      "result": "Surface region edges lead to the neighboring region for tiles reaching the border branch, placing the player just inside the opposite edge and requesting a new map. Both coordinate axes can change in the corner fixture. Passability and terrain checks precede that branch. A surface map marks visited/unvisited dungeon symbols and active quests; the underground map is a separate display. The surface renderer uses fixed 12-by-12 bounds despite configurable island dimensions elsewhere; do not infer arbitrary dimension compatibility.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5059,
+            5066
+          ],
+          "symbol": "world size properties"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5133,
+            5150
+          ],
+          "symbol": "seeded regions"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+          "lines": [
+            2581,
+            2607
+          ],
+          "symbol": "surface edge terrain"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            8347,
+            8425
+          ],
+          "symbol": "terrain gate and unlit border"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            8469,
+            8509
+          ],
+          "symbol": "visible border and repositioning"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            4359,
+            4426
+          ],
+          "symbol": "surface legend"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs",
+          "lines": [
+            21,
+            50
+          ],
+          "symbol": "surface or dungeon map"
+        }
+      ],
+      "remaining": "Exercise ordinary, blocked and coastal crossings in live gameplay, then check map behavior under any non-default world size."
+    },
+    {
+      "article_id": "gr/help",
+      "check_id": "I-393",
+      "claim": "Help core implementation",
+      "result": "Default ? opens a static command-list overlay, not a generated authoritative binding reference. Normal-play Escape opens Resume Game / Save and Quit instead of quitting immediately. The list's g pickup label disagrees with the current no-pickup binding; the comma binding requests pickup. The startup manual hook is empty; don't recommend h as a verified manual.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs",
+          "lines": [
+            17,
+            95
+          ],
+          "symbol": "static overlay"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            10220,
+            10253
+          ],
+          "symbol": "Escape popup"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            10330,
+            10332
+          ],
+          "symbol": "empty manual hook"
+        }
+      ],
+      "remaining": "Open the command list through authenticated Web play and recheck custom bindings and any separately supplied help routes."
+    },
+    {
+      "article_id": "gr/input",
+      "check_id": "I-394",
+      "claim": "Input core implementation",
+      "result": "Web keyboard forwarding requires BODY focus and a connected game hub; it converts movement/navigation and control keys before the server path, and Shift-arrows send the run prefix then a direction. Core string prompts return null on Escape, accept existing text on Enter, replace that default with the first printable input, and handle backspace and width in the checked path. Escape at a prompt is not the same as Escape at normal command entry.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Web/ClientApp/src/app/play/play.component.ts",
+          "lines": [
+            75,
+            162
+          ],
+          "symbol": "keyboard forwarding"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            1395,
+            1458
+          ],
+          "symbol": "string input"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            10240,
+            10325
+          ],
+          "symbol": "counts and mappings"
+        }
+      ],
+      "remaining": "Confirm browser focus, navigation, non-ASCII rules and cancellation through a live authorized game."
+    },
+    {
+      "article_id": "gr/messages-and-notifications",
+      "check_id": "I-395",
+      "claim": "Messages and Notifications core implementation",
+      "result": "Consecutive identical nonblank log messages aggregate; recent notifications retain individual enqueue events. The game persists the log and first queue index, and the hub serves pages. Isolated paging fixtures found the requested maximum can be exceeded by one and the trim offset is applied to a local list index, which can skip retained entries or fail range validation. No unrelated notification channels implied.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            322,
+            325
+          ],
+          "symbol": "save log and index"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            599,
+            602
+          ],
+          "symbol": "restore log and index"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            2502,
+            2562
+          ],
+          "symbol": "page indices"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            2565,
+            2649
+          ],
+          "symbol": "aggregation, batches and trimming"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Web/Hubs/GameMessagesHub/GameMessagesHub.cs",
+          "lines": [
+            26,
+            45
+          ],
+          "symbol": "Web request and monitor"
+        }
+      ],
+      "remaining": "Verify core save/reload and real Web paging after the live log rolls over; don't promise failure with every request."
+    },
+    {
+      "article_id": "gr/death",
+      "check_id": "I-396",
+      "claim": "Death core implementation",
+      "result": "Combat health below zero can reach death after protection checks. Giving up or retiring is a different confirmation path; the ordinary non-winner give-up prompt requires @. Death/retirement can proceed to tomb handling, including a separate winner presentation. Existing-game Web persistence forwards IsDead; the SQL store writes inverse IsAlive. A core scoring calculation exists, but score insertion in CloseGame is commented out; do not promise a leaderboard submission from that method.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            13053,
+            13118
+          ],
+          "symbol": "combat death"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Scripts/UniversalScripts/RetireScript.cs",
+          "lines": [
+            17,
+            60
+          ],
+          "symbol": "retire and give-up confirmation"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            834,
+            915
+          ],
+          "symbol": "winner/tomb and disabled score insertion"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            1039,
+            1055
+          ],
+          "symbol": "death callback and end"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs",
+          "lines": [
+            36,
+            55
+          ],
+          "symbol": "save death status"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs",
+          "lines": [
+            84,
+            94
+          ],
+          "symbol": "stored alive flag"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            12705,
+            12739
+          ],
+          "symbol": "core scoring calculation"
+        }
+      ],
+      "remaining": "Exercise dead-slot behavior, tomb presentation, score availability and replay in current Web without using a valuable character."
+    },
+    {
+      "article_id": "gr/gods",
+      "check_id": "I-397",
+      "claim": "Gods core implementation",
+      "result": "This AngbandOS path initializes patron and favor, and a store sacrifice calls favor adjustment. The reproduced loop writes the selected god in every iteration, not each rival. A mock roster with five entries cancels a positive change, and a six-entry example reverses it; rivals were unchanged. Decay delegates to this path. These are source-derived fixtures, not a roster claim or a native feature.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            15959,
+            16021
+          ],
+          "symbol": "patron reset, adjustment, decay"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Scripts/SacrificeItemScript.cs",
+          "lines": [
+            24,
+            77
+          ],
+          "symbol": "store sacrifice"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "9235ae3d6c69acd0c9631cafd6a42f5591f0567b",
+          "path": "AngbandOS.Core/Singletons/God.cs",
+          "lines": [
+            27,
+            64
+          ],
+          "symbol": "favor persistence and adjusted view"
+        }
+      ],
+      "remaining": "Check configured patron access, actual roster and sacrifice/decay behavior live before predicting player-facing outcomes."
+    }
+  ],
+  "default_configuration": [
+    {
+      "file": "CommandListGameCommand.cs",
+      "lines": [
+        [
+          14,
+          "public override char KeyChar => '?';"
+        ],
+        [
+          16,
+          "public override string? ExecuteScriptName => nameof(SystemScriptsEnum.ListCommandsScript);"
+        ]
+      ]
+    },
+    {
+      "file": "StayAndPickupGameCommand.cs",
+      "lines": [
+        [
+          14,
+          "public override char KeyChar => ',';"
+        ],
+        [
+          18,
+          "public override string? ExecuteScriptName => nameof(SystemScriptsEnum.StayAndPickupScript);"
+        ]
+      ]
+    },
+    {
+      "file": "StayGameCommand.cs",
+      "lines": [
+        [
+          14,
+          "public override char KeyChar => 'g';"
+        ],
+        [
+          18,
+          "public override string? ExecuteScriptName => nameof(SystemScriptsEnum.StayScript);"
+        ]
+      ]
+    },
+    {
+      "file": "WaterBorderTile.cs",
+      "lines": [
+        [
+          19,
+          "public override bool HasWater => true;"
+        ],
+        [
+          20,
+          "public override bool IsBorder => true;"
+        ]
+      ]
+    },
+    {
+      "file": "WildBorderTile.cs",
+      "lines": [
+        [
+          20,
+          "public override bool IsBorder => true;"
+        ]
+      ]
+    }
+  ],
+  "fixtures": {
+    "method": "Mechanically translated source branches with stubs; prompt uses basic ASCII inputs, pager emulates C# nullable comparisons/checked list ranges, border starts on an interior region, and favor uses synthetic god objects.",
+    "passed": 19,
+    "page": [
+      {
+        "tag": "new page maximum two",
+        "outcome": 3
+      },
+      {
+        "tag": "trimmed page skips retained first entry",
+        "outcome": 3
+      },
+      {
+        "tag": "offset larger than retained index",
+        "outcome": "range check"
+      },
+      {
+        "tag": "explicit high index",
+        "outcome": "The firstIndex refers to a message that does not exist."
+      }
+    ],
+    "favor": [
+      {
+        "rosterSize": 1,
+        "amount": 3,
+        "selectedChange": 12,
+        "rivalsChanged": 0
+      },
+      {
+        "rosterSize": 2,
+        "amount": 3,
+        "selectedChange": 9,
+        "rivalsChanged": 0
+      },
+      {
+        "rosterSize": 5,
+        "amount": 3,
+        "selectedChange": 0,
+        "rivalsChanged": 0
+      },
+      {
+        "rosterSize": 6,
+        "amount": 3,
+        "selectedChange": -3,
+        "rivalsChanged": 0
+      },
+      {
+        "rosterSize": 6,
+        "amount": -3,
+        "selectedChange": 3,
+        "rivalsChanged": 0
+      }
+    ],
+    "border": [
+      {
+        "label": "north",
+        "actual": [
+          5,
+          4,
+          3,
+          8
+        ]
+      },
+      {
+        "label": "south",
+        "actual": [
+          5,
+          6,
+          3,
+          1
+        ]
+      },
+      {
+        "label": "west",
+        "actual": [
+          4,
+          5,
+          8,
+          3
+        ]
+      },
+      {
+        "label": "east",
+        "actual": [
+          6,
+          5,
+          1,
+          3
+        ]
+      },
+      {
+        "label": "northwest",
+        "actual": [
+          4,
+          4,
+          8,
+          8
+        ]
+      }
+    ],
+    "input": [
+      {
+        "tag": "escape cancels",
+        "result": null
+      },
+      {
+        "tag": "return keeps default",
+        "result": "prior"
+      },
+      {
+        "tag": "first printable replaces default",
+        "result": "x"
+      },
+      {
+        "tag": "tab ignored and backspace removes",
+        "result": "a!"
+      },
+      {
+        "tag": "width limits input",
+        "result": "xy"
+      }
+    ]
+  }
+}
