@@ -9,9 +9,24 @@
     {
       "title": "Colors",
       "ledger_id": "ui/colors",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1751,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1751&preview=true",
+      "sources": [
+        {
+          "label": "Browser color map",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/modules/colors-map/colors-map.module.ts#L3-L39"
+        },
+        {
+          "label": "Canvas foreground and background rendering",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/modules/html-console/html-console.module.ts#L224-L234"
+        },
+        {
+          "label": "Account preference fields",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Controllers/Accounts.cs#L533-L549"
+        }
+      ]
     },
     {
       "title": "Commands",
@@ -44,9 +59,24 @@
     {
       "title": "Subwindows",
       "ledger_id": "ui/subwindows",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1746,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1746&preview=true",
+      "sources": [
+        {
+          "label": "Web play menu and visible controls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.html#L20-L34"
+        },
+        {
+          "label": "Show Messages handler",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L460-L463"
+        },
+        {
+          "label": "Message history updates and pagination",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/messages-window/messages-window.component.ts#L157-L243"
+        }
+      ]
     },
     {
       "title": "Targeting",
@@ -104,5 +134,13 @@
       "state": "queued-new-browser-coverage",
       "existing_sidebar_link": null
     }
-  ]
+  ],
+  "batch_1": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1751,
+      1746
+    ]
+  }
 }
