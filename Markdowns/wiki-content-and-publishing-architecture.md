@@ -29,7 +29,7 @@ All visual presentation on the Wiki must follow the warm parchment and sepia fan
 
 ## 2. Wiki sections and other site destinations
 
-The eight major documentation areas are called **Wiki sections**. Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
+The major documentation areas are called **Wiki sections**; see the [approved hierarchy](wiki-table-of-contents-standard.md). Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
 
 ### WordPress content structure
 
@@ -58,11 +58,11 @@ The four player-facing sections should be maintained as editorial documentation,
 
 ### History of Angband
 
-A unified historical section covering Angband and AngbandOS, including Cthangband foundations, GitHub-backed architectural evolution and the long-term vision. Article organization is deferred until research develops. Follow the canonical TOC order.
+Use the [approved History article hierarchy](wiki-table-of-contents-standard.md#2-history-of-angband) and the [history and variants cross-reference](../wiki/research/reports/history-variants-cross-reference.md). Document verified historical ancestry without treating it as current framework identity.
 
 ### Angband Variants Encyclopedia
 
-A separate top-level Wiki section for the Angband ecosystem, whose parent Page is the main article containing the introduction, family tree PNG image and Angband Variant Listing table. Create one canonical child Page per verified variant represented in the listing and tree, ordered by original release date (oldest first). Do not create separate introduction, family tree, directory or comparison Pages. Follow the [encyclopedia editorial requirements](wiki-angband-flavors.md). Directory summaries contain only two or three notable differences; detailed coverage belongs in the variant article.
+Follow the [TOC](wiki-table-of-contents-standard.md#3-angband-variants-encyclopedia) and the [Encyclopedia editorial standard](wiki-angband-flavors.md) for placement, article order and what belongs in the listing.
 
 ### 2.2 Game Designer
 
@@ -201,7 +201,7 @@ A person using the Game Designer or a tool that displays AngbandOS configuration
 WordPress publishing and Game Designer help must use the same naming rules. Derive links from the configuration type and optional property name without manually maintained URLs, documentation keys or per-article lookup tables.
 
 1. Start with `https://angbandos.skarstech.com/wiki/game-designer/`.
-2. Remove the terminal `GameConfiguration` suffix from the type name. Split PascalCase into words and apply the [Game Designer title conventions](wiki-game-play-existing-content-inventory.md#5-game-designer). Use the approved natural plural and terminology, including **Weighted Choices** for the WeightedRandom families.
+2. Remove the terminal `GameConfiguration` suffix from the type name. Split PascalCase into words and apply the [Game Designer title conventions](wiki-table-of-contents-standard.md#7-game-designer). Use the approved natural plural and terminology, including **Weighted Choices** for the WeightedRandom families.
 3. Lowercase the title and join words with single hyphens to form the article slug.
 4. For property help, split the property identifier into words, lowercase them and join them with hyphens. Preserve the property's singular or plural form. Append one hyphen and the property slug to the article slug in the same path segment.
 
@@ -272,7 +272,7 @@ The implementation may change the existing theme, menus, page templates, plugins
 
 ## 6.1 Getting Started with Angband article template
 
-**Approved for Getting Started with Angband.** All five lessons cover vanilla Angband only, including Winning the Game. Assume no RPG or Angband experience. Define terms in context and give concrete, verified instructions rather than pack-agnostic advice. Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Palatino Linotype headings and readable homepage body type. Omit bylines, publication dates and comments.
+**Approved for Getting Started with Angband.** Follow the [beginner scope](wiki-research-standards.md). Use a child WordPress Page with a conversational, blog-style body. Keep the shared Wiki header, left-hand Table of Contents, sepia palette, Palatino Linotype headings and readable homepage body type. Omit bylines, publication dates and comments.
 
 ### Article sequence
 
@@ -292,26 +292,9 @@ Plan for image-rich articles throughout the section. Authors can repeat both kin
 - Place actual gameplay screenshots beside the instructions they illustrate. Preserve interface colors and legibility. Use a thin ornamental PNG frame and a caption that tells the reader what to look for.
 - Fit images to the reading column without distortion. Allow readers to open detailed screenshots at full size. Provide meaningful alternative text for informative images and empty alt text for purely decorative artwork.
 
-### Reusable Gutenberg blocks
+### Template and presentation
 
-Use the shared Wiki palette and PNG artwork. Make these blocks available across Wiki sections. Authors can omit or repeat them as needed.
-
-| Block | Treatment |
-| --- | --- |
-| Adventurer's Tip | Pencil-drawn lantern beside practical advice |
-| Warning | Pencil-drawn skull beside a common mistake or danger |
-| Note | Quill and parchment for supporting context |
-| Example | Open book for a worked example |
-| Keyboard Command | Individually framed keycaps |
-| Screenshot | Framed gameplay image with caption |
-| Illustration | Borderless sepia pencil drawing |
-| What's Next | Short transition and a link with a decorative arrow |
-
-### Right pane
-
-- **On This Page** links to headings generated from the article body.
-- **Getting Started with Angband** lists all five lessons in reading order and highlights the current Page.
-- **Related Articles** optionally links to relevant articles in other Wiki sections. Hide the panel when empty.
+Use the optional reusable blocks and contextual right pane in [WordPress Rendering](wiki-wordpress-rendering-standard.md). Keep [article version metadata](wiki-article-versioning.md) distinct from a byline or publication date.
 
 ## 7. Implementation and migration requirements
 

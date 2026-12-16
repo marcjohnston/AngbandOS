@@ -1,0 +1,68 @@
+# AngbandOS Wiki WordPress Rendering Standard
+
+This standard owns implementation and visual regression checks for WordPress. For the design intent see [Visual Design](wiki-design-standard.md); for page types and editorial requirements see [Publishing Architecture](wiki-content-and-publishing-architecture.md); for navigation hierarchy see [the TOC](wiki-table-of-contents-standard.md). Apply changes only to the requested site and approved scope. WordPress edits and promotion are separate from standards approval.
+
+## Shared templates, navigation and component boundaries
+
+- Use shared header, footer, titled article template and template parts where specified. Preserve the approved parchment background in shared surfaces, including footer. Retain breadcrumbs, title, content, optional local headings and related navigation as applicable. Check both landing pages and child or dynamically rendered pages when a shared template changes.
+- Header buttons, in order: **Home**, **Downloads**, **Forums**, **Play Now**, **About Us**. Contact Us remains a page reached from About Us, not a sixth active header button. The artwork may be retained.
+- Use approved precomposed normal and hover images, bottom-left masthead positioning above the frame, actionable links with accessible names, and keyboard-visible focus. The [button artwork standard](wiki-button-image-generation-standard.md) owns image assembly and typography. Keep the approved Downloads and Play Now destinations from [Publishing Architecture](wiki-content-and-publishing-architecture.md); verify the applicable QA or production URL and linked page, not just markup.
+- Check Wiki search remains in its own frame above Leaderboard. Preserve left TOC, center body, and applicable right-pane cards. Preserve the approved responsive appearance; a layout change needs a separate request.
+- Preserve the approved 231 × 303 px frame-six card and 133 px top image when using that card design. The image may fit the window non-proportionally, aligns to its upper edges, and remains underneath the transparent frame. Keep card title, body and button bottom-aligned. Other article screenshots follow their own aspect-ratio requirements.
+
+### Reusable Gutenberg blocks
+
+Use the shared Wiki palette and PNG artwork. Make these blocks available across Wiki sections. Authors can omit or repeat them as needed.
+
+| Block | Treatment |
+| --- | --- |
+| Adventurer's Tip | Pencil-drawn lantern beside practical advice |
+| Warning | Pencil-drawn skull beside a common mistake or danger |
+| Note | Quill and parchment for supporting context |
+| Example | Open book for a worked example |
+| Keyboard Command | Individually framed keycaps |
+| Screenshot | Framed gameplay image with caption |
+| Illustration | Borderless sepia pencil drawing |
+| What's Next | Short transition and a link with a decorative arrow |
+
+### Right pane
+
+- **On This Page** links to headings generated from the article body.
+- **Getting Started with Angband** lists all five lessons in reading order and highlights the current Page.
+- **Related Articles** optionally links to relevant articles in other Wiki sections. Hide the panel when empty.
+
+## Approved WordPress TOC and frame rendering
+
+These requirements supersede earlier conflicting interaction or frame styling guidance. Preserve them during content-only changes, template revisions and stylesheet refactoring.
+
+### TOC interaction and geometry
+
+- Section headings use background highlighting only on hover. No hover underline, persistent selection box, selection background or mouse-focus outline. Expanded and collapsed headings use identical styling except for the disclosure arrow. Preserve keyboard-visible focus indicators and semantic navigation state.
+- Article links retain hover highlighting without underlining.
+- Preserve existing horizontal section dividers exactly, including their color, thickness, length and positioning. Do not introduce vertical borders. The approved QA implementation retains the existing divider declaration `1px solid #817A71` and hover background `#D6CBBE`. These are existing implementation values to preserve, not additions to the master artwork palette; do not silently recolor them.
+- Use 5px top and bottom padding on each TOC summary and 5px top and bottom padding on its enclosing details element. This provides equal internal highlight padding and equal unhighlighted spacing above and below collapsed headings, without changing the original total vertical spacing. Scope these rules to the TOC.
+- The TOC grows naturally when sections expand: height auto, no maximum height, visible overflow, no internal scrollbar. The enclosing decorative frame must grow with its content; text must never extend across the bottom frame.
+
+### Heavy and light frame rendering
+
+- All decorative frame containers must have transparent backgrounds so the underlying page parchment texture shows through exterior transparent pixels. Do not add solid or translucent parchment fills to the container. Preserve intentional artwork backgrounds and interactive hover fills.
+- The heavy nine-slice frame uses a 1px overlap at each adjoining edge to eliminate visible seams caused by independent browser scaling/positioning. Keep corner dimensions and positions fixed; extend horizontal and vertical edge spans by 2px total, centered, and extend the center slice by 2px in both dimensions. Preserve the existing corner-first background layer order and nonrepeating slices.
+- QA CSS reference: `--w:calc(100% - 2 * var(--c) + 2px)` and `--h:calc(100% - 2 * var(--c) + 2px)`. Preserve asset-specific corner sizes (42px for the main heavy frame, 28px for the TOC and narrow-screen heavy frames) and existing content padding.
+- The overlap is a rendering correction only; do not change, regenerate, or overlap the source PNG slices themselves. See the [asset namespace standard](wiki-asset-namespace-standard.md).
+
+### Regression checks before publishing
+
+- On QA, hover, click, expand and collapse TOC headings; check keyboard focus separately. Verify balanced spacing, unchanged dividers and no persistent mouse selection decoration or underline.
+- Expand a long TOC section and confirm the frame follows the content without clipping or internal scrolling.
+- Inspect all four corners and edges of each heavy frame at multiple viewport widths and browser zoom levels for white seams or dark overlap artifacts.
+- Inspect the exterior of heavy and light frames for uninterrupted underlying parchment texture; confirm that no container background masks transparent asset pixels.
+- Verify existing images, links, masthead, buttons, cards, colors and layout remain unchanged outside the authorized scope. Read back saved CSS and distinguish that check from actual browser visual verification. Do not promote QA changes to production without user authorization.
+
+## Additional acceptance tests
+
+| Change | Check on the affected templates |
+| --- | --- |
+| Template parts | Check representative landing, article, Downloads and Forums list/detail states. Confirm shared parts, correct links and no missing content or unwanted fallback template. |
+| Responsive styling | Check desktop and narrow widths, keyboard reachability, theme headings, readable contrast and scrollable long code blocks. |
+| Article components | Verify intentional illustration vs screenshot treatment, alt text, heading anchors, and Previous/Next eligibility. |
+| Deployment | Read back changes and state separately what was observed in a browser. Document untested states; never claim that QA or production was updated if only the files changed. |

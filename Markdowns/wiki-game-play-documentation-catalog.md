@@ -15,7 +15,7 @@ The work has two active, distinct source tracks. Game Reference verifies reusabl
 
 ## 2. Relationship to the approved Wiki sections
 
-The [canonical TOC](wiki-game-play-existing-content-inventory.md#table-of-contents) defines eight top-level sections. The discussion below explains the gameplay documentation areas, not a competing navigation order.
+The [canonical TOC](wiki-table-of-contents-standard.md#table-of-contents) defines eight top-level sections. The discussion below explains the gameplay documentation areas, not a competing navigation order.
 
 ### 2.1 Getting Started with Angband
 
@@ -57,7 +57,7 @@ The Angband Catalog is active. All 30 approved destinations are receiving resear
 
 Game Designer is a separate documentation effort. Its inventory is driven by GameConfiguration classes and properties. The Game Reference catalog may link to relevant Game Designer material, but must not become a duplicate catalog of configuration objects.
 
-The initial source inventory has been extracted from `AngbandOS.Core.Interface.Configuration` on the `dev` branch. It contains **93 concrete configuration classes**. The abstract `CompositeSingletonGameConfiguration` and `NonCompositeSingletonGameConfiguration` base classes are excluded because they are not standalone configuration articles; the supporting `IGetKeyGameConfiguration` interface is also excluded. The complete class-by-class article inventory uses readable English titles that name the family or type of configuration objects documented, rather than mechanically reproducing singular C# class names. Titles use natural, plural wording where appropriate, preserve meaningful technical terms, and avoid awkward mechanical plurals. Original source class names remain unchanged in the inventory for traceability, and entries are alphabetized by displayed article title. The five `WeightedRandom` configuration families use the approved article-title term **Weighted Choices**, describing the collections of alternatives and their relative weights that designers configure. This wording follows the Game Designer naming convention; the underlying C# class names remain unchanged in the inventory for source traceability. The inventory is maintained in [the Table of Contents and existing content inventory](wiki-game-play-existing-content-inventory.md#5-game-designer). Each class entry is intended to document its role and all applicable properties, defaults, relationships, constraints, and usage. This inventory is a source-derived baseline and should be refreshed when the project changes.
+The initial source inventory has been extracted from `AngbandOS.Core.Interface.Configuration` on the `dev` branch. It contains **93 concrete configuration classes**. The abstract `CompositeSingletonGameConfiguration` and `NonCompositeSingletonGameConfiguration` base classes are excluded because they are not standalone configuration articles; the supporting `IGetKeyGameConfiguration` interface is also excluded. The complete class-by-class article inventory uses readable English titles that name the family or type of configuration objects documented, rather than mechanically reproducing singular C# class names. Titles use natural, plural wording where appropriate, preserve meaningful technical terms, and avoid awkward mechanical plurals. Original source class names remain unchanged in the inventory for traceability, and entries are alphabetized by displayed article title. The five `WeightedRandom` configuration families use the approved article-title term **Weighted Choices**, describing the collections of alternatives and their relative weights that designers configure. This wording follows the Game Designer naming convention; the underlying C# class names remain unchanged in the inventory for source traceability. The inventory is maintained in [the Table of Contents and existing content inventory](wiki-table-of-contents-standard.md#7-game-designer). Each class entry is intended to document its role and all applicable properties, defaults, relationships, constraints, and usage. This inventory is a source-derived baseline and should be refreshed when the project changes.
 
 ### 6. AngbandOS Developer
 
@@ -72,7 +72,7 @@ AngbandOS Developer is a separate effort. The Game Reference catalog may referen
 1. **Comprehensive coverage:** Identify and document every meaningful gameplay system and mechanic implemented by AngbandOS, including inherited Angband behavior and features added or substantially changed by AngbandOS.
 2. **Implementation accuracy:** Explain current behavior based on the actual AngbandOS implementation rather than assumptions, historical descriptions, or configuration names alone.
 3. **Player-oriented explanations:** Explain concepts in terms of what players experience, what affects outcomes, and how the game behaves.
-4. **Framework/content separation:** Keep reusable mechanics separate from game-specific definitions, balance, and lore. The latter is deferred to a separate future phase.
+4. **Framework/content separation:** Keep reusable mechanics separate from game-specific definitions, balance, and lore. Native reference content is active in Angband Catalog; it is out of scope only for framework-mechanics topics.
 5. **Understandable organization:** Arrange topics into a navigable hierarchy of systems, mechanics, concepts, and reference material.
 6. **Useful cross-references:** Connect related topics and, where appropriate, link to Game Designer and Developer documentation without duplicating those areas.
 7. **Maintainability:** Keep the catalog and authored Markdown in GitHub under version control so documentation can evolve alongside the game.
@@ -136,7 +136,7 @@ Research and source mapping for the native Angband Catalog proceed alongside Gam
 
 ## 6. Sources for discovering the catalog
 
-The catalog must be compiled from multiple complementary sources. No single source is sufficient.
+Match evidence to the section’s scope. Use current framework evidence for framework behavior and native Angband sources for the native Catalog.
 
 ### 6.1 Current AngbandOS implementation
 
@@ -144,9 +144,7 @@ The current source code is the authority for what AngbandOS does now. Inspect it
 
 ### 6.2 Original Angband
 
-Original Angband is **not a current discovery or content source** for this framework-only phase. The future **Angband Catalog** phase will use vanilla Angband as its content target, after the framework refactor is complete.
-
-Do not use Cthangband as the target content baseline. AngbandOS's refactoring history from Cthangband is historical context only; it does not establish Cthangband content as in-scope.
+Native Angband is authoritative now for the Angband Catalog and Getting Started, never for claims about current AngbandOS behavior. Follow the [Research Standards](wiki-research-standards.md) for GamePack identity, historical ancestry and citation boundaries.
 
 ### 6.3 AngbandOS Git history
 
@@ -156,7 +154,7 @@ History should be analyzed for feature and behavior changes, not treated as a on
 
 ### 6.4 Reconciliation
 
-Compare discoveries from the current framework implementation and AngbandOS history. Reconcile overlapping names and concepts, identify gaps, and determine whether a candidate is a distinct mechanic, a subtopic, or an implementation detail that belongs elsewhere. Do not use original Angband or Cthangband content inventories as inputs to this phase.
+Compare discoveries from the current framework implementation and AngbandOS history. Reconcile overlapping names and concepts, identify gaps, and determine whether a candidate is a distinct mechanic, a subtopic, or an implementation detail that belongs elsewhere. Do not use a game-content inventory to infer framework behavior.
 
 ## 7. Framework/content separation
 

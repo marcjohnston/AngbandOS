@@ -77,6 +77,10 @@ Follow the [button image generation standard](wiki-button-image-generation-stand
 
 ## 8. Decorative frame transparency and rendering
 
-Preserve exterior transparency in heavy and light frame masters and every derived slice. Verify alpha in the source PNG and final published derivative. Do not replace transparent exterior pixels with parchment-colored pixels, and do not use solid or translucent CSS container backgrounds behind decorative frames.
+Preserve intended alpha in heavy and light frame masters and derived slices. Do not bake parchment into transparent exterior regions. Validate master and final derivative alpha. CSS backgrounds and seams belong to the [WordPress Rendering Standard](wiki-wordpress-rendering-standard.md).
 
-Source slices must reconstruct the original without overlaps or gaps. This asset validation is distinct from browser rendering: the approved heavy-frame CSS deliberately overlaps adjacent rendered slices by 1px to eliminate seams. Keep corners fixed and extend the centered edge and center spans as specified in the [visual design standard](wiki-design-standard.md#13-approved-wordpress-toc-and-frame-rendering-requirements-december-15-2026). Do not modify source slices to implement this overlap. Check all four corners and exterior transparency on QA before publishing.
+Source slices must reconstruct the original without overlaps or gaps. This asset validation is distinct from browser rendering: see WordPress Rendering for the deliberate browser-only overlap. Keep corners fixed and extend the centered edge and center spans as specified in the [visual design standard](wiki-design-standard.md#13-approved-wordpress-toc-and-frame-rendering-requirements-december-15-2026). Do not modify source slices to implement this overlap. Check all four corners and exterior transparency on QA before publishing.
+
+## Surgical edits and source integrity
+
+Use ChatGPT for approved image work under the [repository strategy](github-and-source-control-strategy.md). For exact preservation use deterministic raster operations or a checked mask. Keep approved masters, native dimensions, and RGB and alpha outside the authorized edit; dimensions may change only when the requested task calls for it. Do not use a lossy derivative as a color authority. Check every output for dimensions, naming, alpha and scope; use the [Master Color Standard](wiki-color-standard.md) for the palette and alpha rules.

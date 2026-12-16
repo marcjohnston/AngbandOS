@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Variants Tree Standard
 
-**Version:** 1.0
+**Version:** 1.1
 **Status:** Approved
 **Scope:** Angband Variants Encyclopedia genealogy artwork.
 
@@ -25,7 +25,7 @@ Grand upper-left fantasy title cartouche with ornamental flourishes, titled “T
 
 ## Color standard
 
-Master Color Standard v2.2 governs. Tree artwork uses the nine sepia swatches: #FDF3E8, #F6EBE0, #F2E7DC, #E9DED3, #D2C7BC, #A2978C, #797065, #595045, #40372D. True black is designated for button lettering, not required here. Use discrete pencil strokes, hatching and shading; no gradients, intermediate colors, blended shades or partial alpha. Suggested roles: light graphite annual markers, medium graphite decade markers, dark graphite connectors, deep graphite main trunk, deepest shadow labels. Transparent pixels exempt from RGB validation.
+Use the [Master Color Standard](wiki-color-standard.md) for the exact swatches, alpha and validation. Use the nine sepia artwork roles, with transparent canvas and smooth approved edges. Suggested roles: light graphite annual markers, medium graphite decade markers, dark graphite connectors, deep graphite trunk and deepest shadow labels.
 
 ## Mandatory connector routing
 
@@ -48,7 +48,7 @@ Master Color Standard v2.2 governs. Tree artwork uses the nine sepia swatches: #
 | Upward detour into ToME | Verify parent and reroute downward |
 | Orphan trunk above Gumband, DrAngband and JAngband | Verify each parent independently |
 | Duplicate or incorrect years and variants | Reconcile canonical inventory |
-| Unapproved colors and opaque background | Exact palette and binary transparency without damaging artwork |
+| Unapproved colors and opaque background | Exact source palette and preserved intended alpha without damaging artwork |
 
 Inspect the entire tree, not only reported examples.
 
@@ -59,7 +59,7 @@ Inspect the entire tree, not only reported examples.
 3. Extract and preserve mock decorative assets.
 4. Render labels and connectors deterministically; do not use AI-generated genealogy.
 5. Local repairs remove only affected connector pixels, restore transparency or underlying approved artwork, and redraw paths; preserve markers and ornaments.
-6. Quantize visible pixels to exact palette and binary alpha; avoid intermediate colors during resampling.
+6. Validate source-pixel colors and alpha under the Master Color Standard without discarding intended edge detail.
 7. Export lossless PNG master. WebP only as final derivative from validated PNG; use lossless encoding where needed.
 8. Independently validate master and derivative; retain inventory, renderer and validation results in source control.
 
@@ -72,7 +72,7 @@ Inspect the entire tree, not only reported examples.
 - [ ] No overlaps, clipping, collisions or damaged ornaments.
 - [ ] Annual dotted markers complete and aligned.
 - [ ] Grand upper-left title and decorative cartouches match mock aesthetic.
-- [ ] Every visible pixel matches approved palette; alpha only 0 or 255.
+- [ ] Nonzero-alpha source pixels match the master palette; intended exterior and empty canvas are transparent.
 - [ ] Lossless PNG master and validated publishing derivative.
 - [ ] Visual inspection at native resolution and Wiki display size.
 - [ ] Deviations disclosed and approved before publication.

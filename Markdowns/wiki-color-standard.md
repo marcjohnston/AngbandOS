@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Master Color Standard
 
-**Version:** 2.2
+**Version:** 2.3
 **Status:** Authoritative color standard
 **Scope:** WordPress Wiki only. The separate Game Site remains strictly grayscale.
 
@@ -21,11 +21,10 @@ The following ten exact RGB colors are approved. The original nine swatches deri
 
 ## Mandatory restrictions and validation
 
-- Use only the approved discrete colors for new artwork and Wiki CSS. No gradients, continuous tonal ranges or unapproved intermediate shades.
+- Use only the approved discrete colors for new artwork and Wiki CSS. No gradients, continuous tonal ranges or new intermediate source RGB shades. Preserve the documented existing TOC CSS values in the [WordPress Rendering Standard](wiki-wordpress-rendering-standard.md); these are implementation exceptions, not artwork swatches.
 - Create shading through pencil strokes, hatching and crosshatching. Button hover uses the medium graphite swatch, not arbitrary percentage darkening.
-- Anti-aliasing, opacity blending and resampling must not introduce additional colors into compliant PNG artwork. Fully transparent pixels are exempt from RGB validation; use binary alpha.
-- Preserve existing approved artwork surgically. Audit legacy source pixels and report exceptions; do not silently recolor or regenerate approved artwork to force compliance.
-- All image creation, editing, slicing and masters must use lossless PNG. Intentional WebP conversion is reserved for final publishing derivatives made from approved lossless PNG masters. Automatic platform conversion during upload is acceptable for reference images; use preserved dimensions for geometric measurements, but do not use compressed pixel samples to override the approved palette.
+- All alpha values from 0 to 255 are valid. Prefer partial transparency for new and legacy artwork where it preserves smooth edges, fine strokes or ornaments. Outside the intended artwork, where the surface should show through, the background must be fully transparent. Binary alpha remains acceptable where appropriate; do not force it onto approved artwork. Validate underlying RGB for every nonzero-alpha source pixel; alpha-zero RGB and colors produced by display compositing are exempt.
+- For surgical preservation and source formats, follow the [asset standard](wiki-asset-namespace-standard.md). Report existing unapproved source colors; do not silently recolor or degrade approved legacy artwork.
 - Validate every nontransparent master pixel against the whitelist and check alpha. Record exceptions and do not claim compliance where validation fails. Audit publishing derivatives for visual fidelity, dimensions and transparency.
 - The original Wiki mock is a layout reference, not a color authority.
 - Changes to this palette require explicit approval and a version update.

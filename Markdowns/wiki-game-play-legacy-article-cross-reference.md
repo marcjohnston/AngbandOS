@@ -1,11 +1,13 @@
 # AngbandOS Wiki — Complete Published Article Cross-Reference
 
+> **Historical record.** Retained historical migration record. Legacy article titles and former deferrals do not govern current Wiki scope. See the [canonical TOC](wiki-table-of-contents-standard.md) and [Research Standards](wiki-research-standards.md).
+
 **Branch:** `dev`  
 **Source inventory:** [wiki-game-play-existing-content-inventory.md](wiki-game-play-existing-content-inventory.md)  
 **Scope:** All 146 published Wiki posts across the legacy Game Guide category, Game Designer, and AngbandOS Developer. Each published post ID and title is checked against the live WordPress inventory; duplicate topical placement is consolidated to one row in the complete register.  
 **Purpose:** Determine whether each legacy Game Reference article has a sensible destination in the current framework-mechanics candidate list, and identify gaps.
 
-**Status note (2026-12-15):** This register preserves the original published-post audit. Its old labels and “deferred” dispositions describe that pass, not current scheduling. The Angband Catalog is active and native-only; the [latest TOC](wiki-game-play-existing-content-inventory.md#table-of-contents) and [verification ledger](../wiki/research/reports/implementation-verification-ledger.json) control current scope. Historical and variant evidence is routed in a [separate cross-reference](../wiki/research/reports/history-variants-cross-reference.md).
+**Status note (2026-12-15):** This register preserves the original published-post audit. Its old labels and “deferred” dispositions describe that pass, not current scheduling. The Angband Catalog is active and native-only; the [latest TOC](wiki-table-of-contents-standard.md#table-of-contents) and [verification ledger](../wiki/research/reports/implementation-verification-ledger.json) control current scope. Historical and variant evidence is routed in a [separate cross-reference](../wiki/research/reports/history-variants-cross-reference.md).
 
 ## 1. Conclusion
 
@@ -296,7 +298,7 @@ The fact that a legacy page maps to a candidate does not mean the old page shoul
 
 ## 5. Documentation architecture
 
-See the [canonical eight-section TOC](wiki-game-play-existing-content-inventory.md#table-of-contents). This register retains the historical scope of the 146-post audit.
+See the [canonical eight-section TOC](wiki-table-of-contents-standard.md#table-of-contents). This register retains the historical scope of the 146-post audit.
 
 This avoids treating all 146 published posts as 146 required articles. Many should be merged, split by concept, redirected, archived, or excluded.
 

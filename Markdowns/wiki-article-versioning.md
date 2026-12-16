@@ -1,8 +1,8 @@
 # Wiki Article Versioning and Verification
 
-Approved 2026-12-14. Applies to every AngbandOS Wiki article, including drafts, manually authored articles and AI-generated articles.
+Applies per article, including drafts, manually authored and AI-generated articles. Game Reference and Game Designer use two source commits. All other Wiki sections use the last substantive update date per article.
 
-## Required article metadata
+## Commit-based metadata: Game Reference and Game Designer
 
 Store structured metadata independently of article prose and presentation, using WordPress custom fields for published and draft articles.
 
@@ -12,7 +12,7 @@ Store structured metadata independently of article prose and presentation, using
 - `SourceFiles`, `SourceSymbols`: tracked source dependencies, including relevant configuration and indirect dependencies.
 - Verification status: derived from the checkpoint and target revision; record incomplete verification separately.
 
-Every article must carry these fields. Unknown or unverified values must be explicitly null, never fabricated. Non-code articles must also carry the fields and document their applicable dependencies.
+Articles in these two sections carry the fields above. Unknown or unverified values are explicitly null, never fabricated.
 
 ## Incremental verification
 
@@ -33,6 +33,10 @@ Do not advance either checkpoint after failed or incomplete verification. Commit
 
 Track development verification separately from production verification when revisions differ. Production articles must describe the deployed game, not unreleased development behavior. Promotion remains manual. Do not advance production verification merely because development was verified.
 
-Full SHAs are authoritative; any displayed SHA may be abbreviated and linked to GitHub. Visible footer presentation remains to be finalized. Article templates and authoring workflows must support the required metadata for every article, including existing replacement drafts. Historical research archives are not active articles and remain unchanged.
+Display `{last updated commit}.{last verified commit}` per article in these two sections. Store full SHAs; display may use unambiguous linked abbreviations. Leave an unknown checkpoint explicitly unavailable. Templates must support the correct section-specific model; historical research archives are not active articles.
 
 Implementation and migration are separate from approval of this standard. Do not mark an article verified until verification actually succeeds.
+
+## Date-based metadata: all other Wiki sections
+
+Store the last substantive article update as a date independently of the original publication date. Show that date per article. A verification-only pass does not change the update date. Use an explicit unknown value when necessary; do not invent one or apply commit badges to these sections.
