@@ -39,7 +39,8 @@
     "implementation-verification-28.md",
     "implementation-verification-29.md",
     "implementation-verification-30.md",
-    "implementation-verification-31.md"
+    "implementation-verification-31.md",
+    "implementation-verification-32.md"
   ],
   "articles": [
     {
@@ -2459,7 +2460,7 @@
       "article_id": "gr/cursed-items",
       "section": "Game Reference",
       "title": "Cursed Items",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-075",
@@ -2497,10 +2498,67 @@
               "symbol": "RemoveCurseAux"
             }
           ]
+        },
+        {
+          "check_id": "I-363",
+          "claim": "Cursed Items core implementation",
+          "result": "Ordinary removal checks equipped gear but excludes heavy curses; special removal also permits heavy curses. Both skip permanent curses. Removing a curse can write an uncursed label. Dread and teleport are separately gated worn-item effects.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                7689,
+                7709
+              ],
+              "symbol": "curse filtering"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/RemoveCurseScript.cs",
+              "lines": [
+                42,
+                71
+              ],
+              "symbol": "ordinary removal"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/RemoveAllCurseScript.cs",
+              "lines": [
+                17,
+                27
+              ],
+              "symbol": "heavy option"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                178,
+                190
+              ],
+              "symbol": "reset and note"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Singletons/EquipmentInventoryContainer.cs",
+              "lines": [
+                43,
+                70
+              ],
+              "symbol": "separate worn effects"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Confirm which effects expose each removal option, plus any distinct random curse side effects; do not claim all curse behavior is verified."
+        "Verify scroll consumption and effects on representative items in the running build."
       ]
     },
     {
@@ -3238,7 +3296,7 @@
       "article_id": "gr/equipment",
       "section": "Game Reference",
       "title": "Equipment",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-071",
@@ -3266,10 +3324,57 @@
               "symbol": "equipment attribute merging"
             }
           ]
+        },
+        {
+          "check_id": "I-362",
+          "claim": "Equipment core implementation",
+          "result": "Wear/Wield searches eligible containers for space. If none has room, it checks the first position in the last candidate container for replacement. Cursed equipped gear blocks removal. Wield can split the incoming stack before takeoff; Takeoff can remove the old stack before pack insertion rejects, with no rollback on those checked branches. This is a code risk, not observed loss.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/WieldScript.cs",
+              "lines": [
+                46,
+                126
+              ],
+              "symbol": "slot and curse guards"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/WieldScript.cs",
+              "lines": [
+                128,
+                163
+              ],
+              "symbol": "replacement ordering"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                513,
+                536
+              ],
+              "symbol": "takeoff before carry"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                13228,
+                13258
+              ],
+              "symbol": "carry rejection"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Check intended versus observed overflow and replacement in full containers, plus any item-specific exceptions."
+        "Try a controlled full-pack wield and takeoff in disposable live play before calling this item loss."
       ]
     },
     {
@@ -3628,7 +3733,7 @@
       "article_id": "gr/inscriptions",
       "section": "Game Reference",
       "title": "Inscriptions",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-151",
@@ -3666,17 +3771,74 @@
               "symbol": "display"
             }
           ]
+        },
+        {
+          "check_id": "I-364",
+          "claim": "Inscriptions core implementation",
+          "result": "Sensing and curse removal can write an inscription automatically. Inscriptions persist, appear in braces in item descriptions, take precedence over generated condition labels, and can prevent stacking if unequal. No player-note or command-prevention binding was found in the checked paths; do not import native note syntax.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                21,
+                60
+              ],
+              "symbol": "saved notes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                178,
+                190
+              ],
+              "symbol": "uncursed note"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                973,
+                991
+              ],
+              "symbol": "stack eligibility"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                1032,
+                1068
+              ],
+              "symbol": "display"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/SenseInventoryScript.cs",
+              "lines": [
+                38,
+                80
+              ],
+              "symbol": "sensed note"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Find any user entry point and prove which syntax, if any, affects inputs."
+        "Verify the live menu and non-default bindings before making an unrestricted statement about manual notes."
       ]
     },
     {
       "article_id": "gr/inventory",
       "section": "Game Reference",
       "title": "Inventory",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-070",
@@ -3704,10 +3866,67 @@
               "symbol": "CanAbsorb"
             }
           ]
+        },
+        {
+          "check_id": "I-361",
+          "claim": "Inventory core implementation",
+          "result": "Normal insertion uses 26 stack positions (indices 0–25); index 26 is handled separately as overflow. A compatible stack at index 25 can merge at capacity, but a new stack without a merge is refused. Gold collection ignores the pickup flag. Other items may be observed, stomped, picked up, or left without room; carrying weight can separately slow movement.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                13228,
+                13300
+              ],
+              "symbol": "pack insertion and merge"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                5644,
+                5659
+              ],
+              "symbol": "overflow check"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                8601,
+                8647
+              ],
+              "symbol": "floor and gold pickup"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                3427,
+                3436
+              ],
+              "symbol": "encumbrance"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                543,
+                562
+              ],
+              "symbol": "carry check"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Verify exact usable capacity in play, pickup rules, weight effects and overflow; do not infer capacity from the raw slot list."
+        "Check the boundary and the pickup and weight messages live."
       ]
     },
     {
@@ -3790,7 +4009,7 @@
       "article_id": "gr/item-identification",
       "section": "Game Reference",
       "title": "Item Identification",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-073",
@@ -3828,17 +4047,64 @@
               "symbol": "IdentifyFully"
             }
           ]
+        },
+        {
+          "check_id": "I-365",
+          "claim": "Item Identification core implementation",
+          "result": "Default standard and special identify scrolls bind to distinct scripts. Both identify the selected item and its flavor and report its location. Full identification also marks detailed knowledge and can display an attribute list. The ordinary auto-destroy path for stompable carried gear does not repeat the explicit cursed exclusion of the full path. No-selection returns unused; flavor learning is separately handled by the scroll reader.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/IdentifyItemScript.cs",
+              "lines": [
+                31,
+                71
+              ],
+              "symbol": "ordinary identification"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/IdentifyItemFullyScript.cs",
+              "lines": [
+                18,
+                60
+              ],
+              "symbol": "full identification"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/ReadScrollScript.cs",
+              "lines": [
+                55,
+                82
+              ],
+              "symbol": "flavor and use"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                1172,
+                1213
+              ],
+              "symbol": "attribute view"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Trace which spells or consumables call these scripts and verify actual player messages and edge cases."
+        "Confirm cancellation, auto-destruction, and full item details in actual Web play."
       ]
     },
     {
       "article_id": "gr/item-knowledge",
       "section": "Game Reference",
       "title": "Item Knowledge",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-074",
@@ -3886,10 +4152,67 @@
               "symbol": "MergeItemAttributeSet"
             }
           ]
+        },
+        {
+          "check_id": "I-366",
+          "claim": "Item Knowledge core implementation",
+          "result": "Quality sensing can write a note without identifying the item. Flavor knowledge belongs to the factory, ordinary identification to the item, and the Examine view checks detailed knowledge. Purchasing clears the transferred inscription but does not explicitly set factory flavor in that transfer. Tried and empty are separate description states.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/SenseInventoryScript.cs",
+              "lines": [
+                25,
+                82
+              ],
+              "symbol": "quality sensing"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/ExamineScript.cs",
+              "lines": [
+                17,
+                42
+              ],
+              "symbol": "details gate"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs",
+              "lines": [
+                104,
+                125
+              ],
+              "symbol": "store transfer"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                1215,
+                1227
+              ],
+              "symbol": "known test"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Models/Item.cs",
+              "lines": [
+                1032,
+                1068
+              ],
+              "symbol": "description labels"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Verify in-game display categories and what sensing, store purchase or use reveals. Do not import a native rune system as established AngbandOS behavior."
+        "Check representative use, purchase and sensing in live play; do not infer all shop knowledge from the purchase transfer."
       ]
     },
     {
@@ -3944,7 +4267,7 @@
       "article_id": "gr/items",
       "section": "Game Reference",
       "title": "Items",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-155",
@@ -3992,10 +4315,47 @@
               "symbol": "equipment and inventory totals"
             }
           ]
+        },
+        {
+          "check_id": "I-367",
+          "claim": "Items core implementation",
+          "result": "An item's class, equipment slot and use are distinct. The Brass Lantern can be equipped/refilled and a spare Brass Lantern is also accepted as fuel alongside a Flask of Oil. A Wooden Torch combines with another Wooden Torch. The refuel script consumes one accepted fuel unit and refreshes carried light. Eating follows the individual item's eat effect and sustenance handler instead.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/RefillLightSourceFromFlaskScript.cs",
+              "lines": [
+                15,
+                50
+              ],
+              "symbol": "lantern fuel transfer"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/RefillLightSourceFromTorchScript.cs",
+              "lines": [
+                15,
+                53
+              ],
+              "symbol": "torch combination"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/UniversalScripts/EatScript.cs",
+              "lines": [
+                17,
+                73
+              ],
+              "symbol": "food use"
+            }
+          ]
         }
       ],
       "remaining": [
-        "Verify player-facing examples, especially items with multiple use methods."
+        "Check spare-lantern transfer and sample context-dependent uses in actual AngbandOS play, not native Angband."
       ]
     },
     {
@@ -4085,6 +4445,23 @@
                 5805
               ],
               "symbol": "surface ambient light"
+            }
+          ]
+        },
+        {
+          "check_id": "I-368",
+          "claim": "Default lantern-fuel eligibility refinement",
+          "result": "Report 30 covered flask refill but did not enumerate all default accepted fuel: LanternFuelItemFilter.cs also allows a Brass Lantern. The refill code uses the selected fuel's remaining light, caps the target and consumes one unit. Do not say only flasks work.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "94d59ef17d2ee67d3f1edd967e1dadddfbab4996",
+              "path": "AngbandOS.Core/Scripts/RefillLightSourceFromFlaskScript.cs",
+              "lines": [
+                15,
+                50
+              ],
+              "symbol": "lantern fuel transfer"
             }
           ]
         }
