@@ -158,9 +158,37 @@
     {
       "title": "Doors",
       "ledger_id": "gr/doors",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1810,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1810&preview=true",
+      "sources": [
+        {
+          "label": "Open command dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/GameCommandScripts/OpenScript.cs#L41-L105"
+        },
+        {
+          "label": "Door opening and lockpicking",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L9679-L9735"
+        },
+        {
+          "label": "Bashing and closing",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L7764-L7798"
+        },
+        {
+          "label": "Broken door handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L7884-L7900"
+        },
+        {
+          "label": "Secret-door reveal",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs#L45-L61"
+        }
+      ],
+      "source_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "verified_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Referenced AngbandOS engine paths inspected at pinned dev revision; no runtime test in this batch."
     },
     {
       "title": "Dungeon Feelings",
@@ -221,9 +249,33 @@
     {
       "title": "Hunger and Food",
       "ledger_id": "gr/hunger-and-food",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1811,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1811&preview=true",
+      "sources": [
+        {
+          "label": "Eating, sustenance and item use",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/UniversalScripts/EatScript.cs#L14-L78"
+        },
+        {
+          "label": "Digestion, recovery and fainting",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L5894-L5958"
+        },
+        {
+          "label": "Hunger states and messages",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L12899-L13012"
+        },
+        {
+          "label": "Speed and gorging",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L3425-L3435"
+        }
+      ],
+      "source_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "verified_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Referenced AngbandOS engine paths inspected at pinned dev revision; no runtime test in this batch."
     },
     {
       "title": "Input",
@@ -454,9 +506,33 @@
     {
       "title": "Searching",
       "ledger_id": "gr/searching",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1809,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1809&preview=true",
+      "sources": [
+        {
+          "label": "The Search action, penalties, and discoveries",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs#L16-L83"
+        },
+        {
+          "label": "Search while moving",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L8548-L8574"
+        },
+        {
+          "label": "Toggle Search Mode",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Scripts/UniversalScripts/ToggleSearchScript.cs#L15-L23"
+        },
+        {
+          "label": "Speed penalty",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/f76502a8ee666dfb6565bbd06e5d5741f5082d83/AngbandOS.Core/Game.cs#L3425-L3435"
+        }
+      ],
+      "source_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "verified_commit_sha": "f76502a8ee666dfb6565bbd06e5d5741f5082d83",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Referenced AngbandOS engine paths inspected at pinned dev revision; no runtime test in this batch."
     },
     {
       "title": "Shooting",
@@ -614,5 +690,14 @@
       1782,
       1781
     ]
+  },
+  "batch_3": {
+    "scope": "Exploring the dungeon reading path: Searching, Doors, Hunger and Food",
+    "page_ids": [
+      1809,
+      1811,
+      1810
+    ],
+    "verification": "Exact draft, index, and scoped sidebar readback; original legacy links preserved. No signed-in browser visual check."
   }
 }
