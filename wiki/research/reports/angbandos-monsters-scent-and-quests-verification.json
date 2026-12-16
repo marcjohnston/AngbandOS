@@ -1,0 +1,513 @@
+{
+  "phase": "1I",
+  "subject": "AngbandOS Game Reference",
+  "source_ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+  "checks": [
+    {
+      "article_id": "gr/monster-behavior",
+      "check_id": "I-375",
+      "claim": "Monster Behavior core implementation",
+      "result": "Readiness spends energy before action, and notice is distinct from sleep and movement. Some monsters act randomly, can open doors, pass through or destroy walls, or cannot move. A frightened monster can attempt retreat without a guarantee of movement. The retreat safe-spot scan uses MapY where its X search center would be expected; this is a source finding, not a live reproduction.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            9919,
+            9993
+          ],
+          "symbol": "readiness and awareness"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            633,
+            690
+          ],
+          "symbol": "sleep and wake"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            847,
+            885
+          ],
+          "symbol": "random movement"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            956,
+            1039
+          ],
+          "symbol": "wall and door handling"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            1323,
+            1328
+          ],
+          "symbol": "blocked retreat"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            3288,
+            3326
+          ],
+          "symbol": "safe-spot coordinate usage"
+        }
+      ],
+      "remaining": "Observe pursuit, retreat and wall/door movement in a current game; confirm off-diagonal safe-spot behavior."
+    },
+    {
+      "article_id": "gr/monster-drops",
+      "check_id": "I-376",
+      "claim": "Monster Drops core implementation",
+      "result": "Carried items and stolen gold are returned before ordinary drop counting. The clone flag zeroes ordinary generated count, not those returns. The general summon placement route does not set the clone flag, so summoning alone does not invoke that suppression. The quest-guardian completion branch runs after the clone reset and can add reward attempts; a synthetic combination reaches it, but its availability in play is unverified. Generated item attempts can still fail.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            4861,
+            4928
+          ],
+          "symbol": "return and drop count sequence"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            4929,
+            4964
+          ],
+          "symbol": "generated returns and observed lore"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            15165,
+            15183
+          ],
+          "symbol": "clone marking"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            15452,
+            15496
+          ],
+          "symbol": "summoning"
+        }
+      ],
+      "remaining": "Try representative summons and clones, including any actually reachable clone/guardian configuration; review individual drop probabilities separately."
+    },
+    {
+      "article_id": "gr/monster-knowledge",
+      "check_id": "I-377",
+      "claim": "Monster Knowledge core implementation",
+      "result": "Visible observations and observed treasure update race lore; a visibility-gated look path can display the monster Knowledge view with r. Race lore is serialized with the game alongside distinct lifetime and current-character kill fields. Character-reset code only clears current-character kills in the shown race loop; this does not prove lore sharing across independent saves/accounts.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            11885,
+            11918
+          ],
+          "symbol": "visible-monster recall"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            4121,
+            4132
+          ],
+          "symbol": "current-character kill reset"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Singletons/MonsterRace.cs",
+          "lines": [
+            11,
+            25
+          ],
+          "symbol": "saved race lore"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Singletons/MonsterRace.cs",
+          "lines": [
+            544,
+            554
+          ],
+          "symbol": "restored race lore"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/MonsterKnowledge.cs",
+          "lines": [
+            32,
+            95
+          ],
+          "symbol": "saved observations and display"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/MonsterKnowledge.cs",
+          "lines": [
+            810,
+            861
+          ],
+          "symbol": "treasure report"
+        }
+      ],
+      "remaining": "Live-check look recall and restore an actual save; distinguish character reset within a game state from unrelated new saves."
+    },
+    {
+      "article_id": "gr/quests",
+      "check_id": "I-378",
+      "claim": "Quests core implementation",
+      "result": "Fixed guardian and random quests are assigned during initialization; discovery runs on entering a matching dungeon level, not through a required acceptance prompt in that path. Unknown journal entries conceal the monster name; the progress message subtracts kills, but the journal plural branch prints the original total while still more than one remains. Completion can trigger stairs or victory; no general failure rule established.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            12207,
+            12311
+          ],
+          "symbol": "quest assignment"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            5390,
+            5397
+          ],
+          "symbol": "level-entry discovery"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            12313,
+            12352
+          ],
+          "symbol": "progress and discovery messages"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Quest.cs",
+          "lines": [
+            38,
+            90
+          ],
+          "symbol": "journal wording"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            4915,
+            4928
+          ],
+          "symbol": "guardian count"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            4965,
+            4997
+          ],
+          "symbol": "completion dispatch"
+        }
+      ],
+      "remaining": "Confirm journal rendering, repeated discovery, kill progress, and off-quest guardian completion in a real run. Do not publish a universal failure/acceptance rule."
+    },
+    {
+      "article_id": "gr/scent",
+      "check_id": "I-379",
+      "claim": "Scent core implementation",
+      "result": "Scent is propagated with tile-specific blocking, falling back to line-of-sight blocking if no override exists. Range-limited current scent can admit a monster to processing. In both pursuit and avoidance helper fixtures, a neighboring scent candidate produced a different local coordinate without changing the caller's immutable coordinate. That does not disable the independent awareness gate. The player Smell Monsters power calls detection rather than drawing the scent grid.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/FlaggedActions/UpdateScentFlaggedAction.cs",
+          "lines": [
+            32,
+            101
+          ],
+          "symbol": "propagation and blocking"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            9974,
+            9987
+          ],
+          "symbol": "awareness consumer"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            2470,
+            2530
+          ],
+          "symbol": "avoidance local coordinate"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            2537,
+            2596
+          ],
+          "symbol": "pursuit local coordinate"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/GridCoordinate.cs",
+          "lines": [
+            9,
+            23
+          ],
+          "symbol": "immutable coordinate"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Scripts/SmellMonstersMutationScript.cs",
+          "lines": [
+            9,
+            16
+          ],
+          "symbol": "separate detection power"
+        }
+      ],
+      "remaining": "Test full live pathing and any non-default debug display; no scent visual overlay was established."
+    },
+    {
+      "article_id": "gr/stealth",
+      "check_id": "I-380",
+      "claim": "Stealth core implementation",
+      "result": "Character class, race, mutations and worn gear feed effective attributes; checked defaults include race and wearable stealth contributions. The bounded stealth score affects the noise used in the sleep check. Aggravation can wake a processed sleeper without the normal noise roll. Distance, visibility and scent are separate gates, so stealth does not mean unseen or automatically ignored.",
+      "evidence": [
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3266,
+            3285
+          ],
+          "symbol": "player attribute sources"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3318,
+            3330
+          ],
+          "symbol": "effective equipped merge"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            3413,
+            3421
+          ],
+          "symbol": "stealth limits"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Game.cs",
+          "lines": [
+            9919,
+            9993
+          ],
+          "symbol": "noise and awareness"
+        },
+        {
+          "repo": "marcjohnston/AngbandOS",
+          "ref": "625fd86f8e0c487551b9e5cc3c318ea0815a0eff",
+          "path": "AngbandOS.Core/Models/Monster.cs",
+          "lines": [
+            633,
+            690
+          ],
+          "symbol": "sleep response"
+        }
+      ],
+      "remaining": "Exercise quiet and aggravating cases at matching range in a running session, and review individual stealth contributors independently."
+    }
+  ],
+  "default_configuration": [
+    {
+      "file": "BootsOfStealthItemEnhancement.cs",
+      "lines": [
+        [
+          8,
+          "(nameof(StealthAttribute), \"1d3\"),"
+        ]
+      ]
+    },
+    {
+      "file": "CloakOfStealthItemEnhancement.cs",
+      "lines": [
+        [
+          9,
+          "(nameof(StealthAttribute), \"1d3\"),"
+        ]
+      ]
+    },
+    {
+      "file": "HobbitRaceItemEnhancement.cs",
+      "lines": [
+        [
+          19,
+          "(nameof(StealthAttribute), \"5\"),"
+        ]
+      ]
+    }
+  ],
+  "fixtures": {
+    "method": "Source branches mechanically translated to JavaScript with synthetic scent tiles and stubbed combat random calls. Tests observe local assignments and counts only.",
+    "passed": 10,
+    "coordinates": [
+      {
+        "kind": "pursuit",
+        "neighborWithScent": false,
+        "localChanges": 0,
+        "localTarget": [
+          1,
+          1
+        ],
+        "callerTarget": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "pursuit",
+        "neighborWithScent": true,
+        "localChanges": 1,
+        "localTarget": [
+          17,
+          1
+        ],
+        "callerTarget": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "retreat",
+        "neighborWithScent": false,
+        "localChanges": 0,
+        "localTarget": null,
+        "callerTarget": [
+          1,
+          1
+        ]
+      },
+      {
+        "kind": "retreat",
+        "neighborWithScent": true,
+        "localChanges": 1,
+        "localTarget": [
+          -1,
+          0
+        ],
+        "callerTarget": [
+          1,
+          1
+        ]
+      }
+    ],
+    "drop_counts": [
+      {
+        "tag": "normal",
+        "count": 3,
+        "kills": 0,
+        "completion": false
+      },
+      {
+        "tag": "clone",
+        "count": 0,
+        "kills": 0,
+        "completion": false
+      },
+      {
+        "tag": "ordinary final guardian",
+        "count": 5,
+        "kills": 2,
+        "completion": true
+      },
+      {
+        "tag": "clone final guardian flag",
+        "count": 2,
+        "kills": 2,
+        "completion": true
+      },
+      {
+        "tag": "non-final guardian",
+        "count": 3,
+        "kills": 1,
+        "completion": false
+      },
+      {
+        "tag": "non-guardian in quest",
+        "count": 3,
+        "kills": 1,
+        "completion": false
+      }
+    ]
+  }
+}
