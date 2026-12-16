@@ -23,6 +23,10 @@ One of the first large migrations began with the inherited CSV files: spreadshee
 
 By November 2022 the repository used the AngbandOS name. A December commit shows work on the Web home screen for mobile browsers, and the February 2023 README describes a shared game core with separate Web and Windows clients. Separating what the game does from how it is displayed let the project add interfaces without duplicating the game rules. These records do not establish the Web client’s first public day. [4], [5], [6]
 
+## 2022–2026: Watch Mode
+
+By October 27, 2022, the Web server’s merge notes recorded a working spectator mode. Watch Mode lets a browser visitor select a running game and see its live display without taking over the player’s controls. The spectator connects separately and receives updates from the game already in progress. A March 2026 change added refresh and resizing for the spectator window. This is live viewing, not a recording or a way to start watching from turn one. [46], [47], [48], [49]
+
 ## 2023–2026: Web chat
 
 Chat was already part of the browser project by January 2023, when a commit fixed how chat dates were shown. In November 2026, backscroll was updated to load the previous 50 messages, excluding deleted ones, when a reader requests more. Chat is a browser service for players to talk to each other; sending a message is not an in-game command. [7], [8]
@@ -35,13 +39,23 @@ In January 2025, work separated a parser that reads arithmetic expressions from 
 
 A GamePack is a set of rules and content. A compiled C# GamePack can build the definitions the engine needs, including named scripts and game objects. A serialized configuration is a representation of those settings, such as JSON, that can be sent to the browser or stored separately. For example, the default Web endpoint builds the Cthangband GamePack and sends its configuration as JSON. The checked endpoint does not yet serve arbitrary saved configurations by ID. Scripts moved into the pack in 2025, and the December 2026 race work continued separating content from the engine. [12], [13], [14], [44]
 
-## 2026: Save and restore
+## 2026: Rebuilding save and restore
 
-Cthangband used .NET’s BinaryFormatter to write and read saved objects. AngbandOS replaced that approach with explicit game-state records. The new system assigns IDs to saved objects and writes references by ID so that, after restore, two parts of the game that pointed to the same monster or item still point to the same object. A December fix for restoring a selected target illustrates why restoring objects and resolving their references are separate steps. The Wiki’s same-build tests verified a save and resume; they did not establish that old Cthangband saves can be imported. [15], [16], [17], [18], [19]
+Replacing Cthangband’s use of .NET’s BinaryFormatter was a rebuild of how the running game is represented on disk. It was not enough to save the character sheet: the game also had to put the dungeon, the character’s position, and the relationships between objects back together. The new system writes explicit records and gives saved objects IDs. On restore, references to the same object resolve to one restored instance, even if the reference is read before the object’s own record. Otherwise, for example, a selected target could point to a different object than the monster on the map. The April serialization changes and the December selected-target fix show how this work extended beyond swapping out a file format. [15], [16], [17], [18], [50]
 
-## 2026: Replays and desktop clients
+The verification effort went beyond checking that a save file opened. In two same-build tests, a new game server restored the character and matched all eight flags on each of 24,948 initialized tiles. A third run also verified the character’s name, position, dungeon depth, and health, then continued play and saved again. These checks establish that a live game can be saved and resumed in the tested build; they do not establish compatibility with old Cthangband saves or across AngbandOS versions. [61]
 
-The June 2026 project update described recording a starting seed and time-stamped keystrokes for replay. A replay can run through actions in sequence; a save restores the game to a particular state. GitHub dates v1.0.0 to June 17, while a June 22 commit still described Web replay as work in progress. That summer also brought an early working Avalonia desktop client and Windows and Linux build profiles. A tagged release or a build profile is not evidence that every client and feature shipped. [14], [20], [21], [22], [23], [24]
+## 2026: Replay Mode and recovery
+
+Replay is a separate engineering problem from loading a save. A save puts the game back at one point; a replay starts the engine from the recorded random seed and feeds it timestamped keystrokes in order. The engine checks the expected random-sequence seed at each replayed input so that it can detect a run that has drifted from the original. That is what lets the game reconstruct a recorded run rather than merely play a video of it. A March rework, the June Web integration, and the later separation of viewing from recovery show the work involved in turning that input log into a usable feature. [14], [21], [22], [51], [52], [53], [60]
+
+The Web code retains the recording link with an existing saved game and also with a finished game that ends in death. The player can watch their retained recording through the end of its inputs. Recover is a separate action: it runs an eligible recording and writes a fresh save with a new game ID rather than overwriting the old one. This is not a public archive of everyone’s finished games. The Web replay service currently selects the default configuration instead of looking up the original one, so compatibility with different GamePacks or builds is not established. [54], [55], [56], [62], [63], [64]
+
+This is not a built-in feature documented for vanilla Angband 4.2.6. It is not unique among all roguelikes, though: Brogue offers recording playback, and Dungeon Crawl Stone Soup can play back terminal recordings of online games. AngbandOS’s particular combination is input-driven reconstruction that can also produce a fresh recoverable save, alongside a separate live Watch Mode. [55], [57], [58], [59]
+
+## 2026: Desktop clients
+
+GitHub dates v1.0.0 to June 17, 2026. That summer also brought an early working Avalonia desktop client and Windows and Linux build profiles. A tagged release or a build profile is not evidence that every client and feature shipped. [20], [23], [24]
 
 ## 2026: The Game Designer
 
@@ -116,6 +130,25 @@ Future announcements may cover a 3D world renderer, voice, expanded sound effect
 43. [Repository census methodology and counts](https://github.com/marcjohnston/AngbandOS/blob/dev/wiki/research/reports/angbandos-chronology-code-census-2026-12-16.md)
 44. [December 2026 configurable-race definitions](https://github.com/marcjohnston/AngbandOS/commit/af5822e0ecb781e95af3b284d41f683cc0e111c7)
 45. [Configuring the client that draws the Web console](https://github.com/marcjohnston/AngbandOS/blob/fc4001c060f3e46e4cb3bfe2f6fbbb5d81e79341/AngbandOS.Web/ClientApp/src/app/modules/html-console/html-console.module.ts)
+46. [October 2022 spectator mode merge](https://github.com/marcjohnston/AngbandOS/commit/d978ed47115a0e7bcb3e75cfcc4ebca3fb2f9754)
+47. [March 2026 spectator resizing and refresh](https://github.com/marcjohnston/AngbandOS/commit/89a7021d00360b6f7e133748e332b5d5ce5f6727)
+48. [Web spectator hub](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/SpectatorHub/SpectatorHub.cs#L38-L58)
+49. [Browser Watch Mode client](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/watch/watch.component.ts)
+50. [Game-state restore and reference resolution](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/GameStateBag/RestoreGameState.cs#L370-L405)
+51. [March 2026 Web replay rework](https://github.com/marcjohnston/AngbandOS/commit/893931ca3367abcd4dfe65b242749491d35dc4c7)
+52. [Reconstructing a game from a starting seed](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L419-L437)
+53. [Replay input and random-state verification](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L1581-L1627)
+54. [Browser controls for saved and recoverable replays](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.html#L105-L146)
+55. [Web playback and recovery paths](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/ReplayGameRunContext.cs#L25-L58)
+56. [Replay configuration selection in the Web service](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Services/GameService.cs#L255-L268)
+57. [Vanilla Angband 4.2.6 command documentation](https://angband.readthedocs.io/en/stable/command.html)
+58. [Brogue author’s release notes on recording playback](https://sites.google.com/site/broguegame/home)
+59. [Dungeon Crawl Stone Soup terminal-recording playback](https://github.com/crawl/sequell/blob/master/docs/listgame.md)
+60. [Web replay save and close controls](https://github.com/marcjohnston/AngbandOS/commit/3a60ffa2dc4e97aaf2d5cfd5788857d1602395e0)
+61. [Same-build restore test and tile comparison](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/wiki/research/reports/implementation-verification-39.md)
+62. [Saving the result of a new browser game](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/PlayNewGameRunContext.cs#L34-L49)
+63. [Saving the result of a resumed browser game](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs#L40-L55)
+64. [Saved-game and recovery lists for the account](https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs#L213-L257)
 
 [1]: https://angband.live/forums/forum/angband/variants/8762-announce-cthangband-6-0-20th-anniversary-edition-released
 [2]: https://github.com/marcjohnston/AngbandOS/tree/b019c12e4e88b9b08ce87d366ac8e82ee014243b
@@ -162,5 +195,24 @@ Future announcements may cover a 3D world renderer, voice, expanded sound effect
 [43]: https://github.com/marcjohnston/AngbandOS/blob/dev/wiki/research/reports/angbandos-chronology-code-census-2026-12-16.md
 [44]: https://github.com/marcjohnston/AngbandOS/commit/af5822e0ecb781e95af3b284d41f683cc0e111c7
 [45]: https://github.com/marcjohnston/AngbandOS/blob/fc4001c060f3e46e4cb3bfe2f6fbbb5d81e79341/AngbandOS.Web/ClientApp/src/app/modules/html-console/html-console.module.ts
+[46]: https://github.com/marcjohnston/AngbandOS/commit/d978ed47115a0e7bcb3e75cfcc4ebca3fb2f9754
+[47]: https://github.com/marcjohnston/AngbandOS/commit/89a7021d00360b6f7e133748e332b5d5ce5f6727
+[48]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/SpectatorHub/SpectatorHub.cs#L38-L58
+[49]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/watch/watch.component.ts
+[50]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/GameStateBag/RestoreGameState.cs#L370-L405
+[51]: https://github.com/marcjohnston/AngbandOS/commit/893931ca3367abcd4dfe65b242749491d35dc4c7
+[52]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L419-L437
+[53]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Core/Game.cs#L1581-L1627
+[54]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/ClientApp/src/app/home/home.component.html#L105-L146
+[55]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/ReplayGameRunContext.cs#L25-L58
+[56]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Services/GameService.cs#L255-L268
+[57]: https://angband.readthedocs.io/en/stable/command.html
+[58]: https://sites.google.com/site/broguegame/home
+[59]: https://github.com/crawl/sequell/blob/master/docs/listgame.md
+[60]: https://github.com/marcjohnston/AngbandOS/commit/3a60ffa2dc4e97aaf2d5cfd5788857d1602395e0
+[61]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/wiki/research/reports/implementation-verification-39.md
+[62]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/PlayNewGameRunContext.cs#L34-L49
+[63]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs#L40-L55
+[64]: https://github.com/marcjohnston/AngbandOS/blob/89f4afe1bf86d39cc0e36271c92d82267bbc57f9/AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs#L213-L257
 
 Last updated: December 16, 2026
