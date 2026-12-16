@@ -25,8 +25,19 @@
       "title": "Amulets",
       "existing_sidebar_link": null,
       "ledger_id": "cat/amulets",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1750,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1750&preview=true",
+      "sources": [
+        {
+          "label": "Native ordinary amulet definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L2344-L2526"
+        },
+        {
+          "label": "Native fixed artifact amulets",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt#L2267-L2337"
+        }
+      ]
     },
     {
       "title": "Armor",
@@ -95,8 +106,28 @@
       "title": "Gods",
       "existing_sidebar_link": null,
       "ledger_id": "cat/gods",
-      "page_id": null,
-      "state": "editorial-review"
+      "page_id": 1747,
+      "state": "qa-draft-linked-editorial-review",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1747&preview=true",
+      "sources": [
+        {
+          "label": "Official Priest class guide",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst#L316-L328"
+        },
+        {
+          "label": "Divine realm in native data",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L9-L32"
+        },
+        {
+          "label": "Native study command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L1200-L1255"
+        },
+        {
+          "label": "Native data initializers",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/init.c#L4350-L4389"
+        }
+      ],
+      "review": "Editorial review: vanilla has no playable god roster. Keep this factual scope until Marc settles the final treatment."
     },
     {
       "title": "Gold and Treasure",
@@ -217,5 +248,13 @@
       "page_id": null,
       "state": "queued"
     }
-  ]
+  ],
+  "batch_1": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1750,
+      1747
+    ]
+  }
 }
