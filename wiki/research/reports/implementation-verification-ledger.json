@@ -46,7 +46,9 @@
     "implementation-verification-35.md",
     "implementation-verification-36.md",
     "implementation-verification-37.md",
-    "implementation-verification-38.md"
+    "implementation-verification-38.md",
+    "implementation-verification-39.md",
+    "implementation-verification-closeout.md"
   ],
   "articles": [
     {
@@ -6960,7 +6962,7 @@
       "article_id": "gr/save-and-restore",
       "section": "Game Reference",
       "title": "Save and Restore",
-      "status": "partial",
+      "status": "verified-core-claim",
       "checks": [
         {
           "check_id": "I-164",
@@ -7224,10 +7226,69 @@
           ],
           "verification_method": "compiled-core-isolated-gridtile-runtime",
           "per_entry_report": "angbandos-binary-save-verification.json"
+        },
+        {
+          "check_id": "I-403",
+          "claim": "A newly active same-build AngbandOS character can be saved and restored with initialized map state.",
+          "result": "Two disposable characters were created through the console birth flow using the unmodified build and ordinary game input, saved via the in-game Save and Quit menu, then loaded from the returned binary bytes into fresh GameServer instances with matching configuration. In both, level 1 and 100 gold matched, with 24,948 non-null map tiles and identical eight-flag sequences. A separate clean run also matched the character name, map coordinates, depth and health, then resumed, waited and saved again. Not a deployed Web or older-save test.",
+          "evidence": [
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameServer.cs",
+              "lines": [
+                21,
+                34
+              ],
+              "symbol": "default binary save path"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameServer.cs",
+              "lines": [
+                199,
+                212
+              ],
+              "symbol": "LoadExistingGame"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/GameServer.cs",
+              "lines": [
+                237,
+                253
+              ],
+              "symbol": "PlayGame returns saved bytes"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/Game.cs",
+              "lines": [
+                10221,
+                10243
+              ],
+              "symbol": "Save and Quit"
+            },
+            {
+              "repo": "marcjohnston/AngbandOS",
+              "ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+              "path": "AngbandOS.Core/Models/GridTile.cs",
+              "lines": [
+                37,
+                61
+              ],
+              "symbol": "grid tile flags"
+            }
+          ],
+          "verification_method": "compiled-current-game-sandbox-runtime",
+          "per_entry_report": "angbandos-active-save-restore-verification.json"
         }
       ],
       "remaining": [
-        "Run a disposable same-build GameServer save/load with initialized player and map to validate real map-state retention. No historical format or Web-persistence compatibility established."
+        "No deployed Web persistence, account-session behavior, cross-version migration, or old-save compatibility was tested. Do not promise these on the strength of the matching-build result."
       ]
     },
     {

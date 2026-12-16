@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "source_ref": "be3546f6617cae9e893ebe386947e7779d7cb9ed",
+  "article_id": "gr/save-and-restore",
+  "environment": ".NET 6.0.428, local build of the unmodified source, standalone disposable headless console viewport",
+  "method": "Use configured console keys for new character selection, start the game, then open the in-game menu and choose Save and Quit. Capture GameResults bytes and load with the same configuration into a new GameServer. Compare level, gold and the ordered eight-flag state for every non-null tile.",
+  "trials": [
+    {
+      "trial": 1,
+      "alive_when_saved": true,
+      "save_bytes": 614591,
+      "level": 1,
+      "gold": 100,
+      "map_tiles": 24948,
+      "all_tile_flags_equal": true
+    },
+    {
+      "trial": 2,
+      "alive_when_saved": true,
+      "save_bytes": 627903,
+      "level": 1,
+      "gold": 100,
+      "map_tiles": 24948,
+      "all_tile_flags_equal": true
+    }
+  ],
+  "extended_resume_test": {
+    "trial": 3,
+    "alive_when_saved": true,
+    "save_bytes": 611250,
+    "level": 1,
+    "gold": 100,
+    "map_tiles": 24948,
+    "matching_fields": [
+      "name",
+      "level",
+      "gold",
+      "MapX",
+      "MapY",
+      "CurrentDepth",
+      "Health",
+      "ordered eight flags per map tile"
+    ],
+    "resumed_and_saved_again": true,
+    "test_input_after_restore": "5 (wait), Escape, down, Enter"
+  },
+  "scope": "No Web, real account, historical save, or production data was used.",
+  "invalid_probes_excluded": "Concurrent debug reruns overlapped recompilation of the external harness, producing loader/metadata errors in harness enumeration before the saved-state evaluation. The recorded runs did not overlap recompilation."
+}
