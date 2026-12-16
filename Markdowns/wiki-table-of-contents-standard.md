@@ -6,7 +6,7 @@ This file owns the approved Wiki hierarchy, section order, article titles, and p
 
 The **Table of Contents** is the master organization and naming authority for the AngbandOS Wiki. The eight top-level **Wiki sections** are listed below in their approved order. Use *Wiki section* for these eight major areas and *article* for the individual entries within them. Article titles and summaries are authoritative; use these names consistently in planning, cross-references, and future Wiki work.
 
-In the shared Wiki navigation, put a **Table of Contents** link first under each Wiki section. Link it to the section’s parent Page, not to an additional child article. For Angband Variants Encyclopedia, the main encyclopedia article is that parent Page. Keep all child articles in their established order. Do not count the parent Page as a chapter.
+In the shared Wiki navigation, put a **Table of Contents** link first under each Wiki section. Link it to the section’s parent Page, not to an additional child article. For Angband Variants Encyclopedia, the main encyclopedia article is that parent Page. Keep all child articles in their established order. Do not count the parent Page as a chapter. The section contents pages may share the approved contents illustration. Regular articles use distinct, subject-specific illustrations, not the shared contents image.
 
 Getting Started with Angband and History of Angband use numbered chapters. Their parent Pages list chapters in order, and each article’s breadcrumb links to its parent and shows `Chapter N of M`.
 
@@ -37,7 +37,7 @@ Use dated milestones and primary-source references in historical coverage. Cross
 
 ### 3. Angband Variants Encyclopedia
 
-The section's parent Page is itself the main encyclopedia article, containing the introduction, comprehensive family tree as a transparent PNG image, and Angband Variant Listing table. These are components of one article, not separate TOC entries. See [encyclopedia requirements](wiki-angband-flavors.md).
+The section's parent Page is itself the main encyclopedia article, containing the introduction, comprehensive family tree as a transparent PNG image, and Angband Variant Listing table. These remain components of the main encyclopedia article. In the sidebar, add a direct **Genealogy Tree** shortcut immediately after **Table of Contents**; the shortcut does not count as a variant article or chapter. See [encyclopedia requirements](wiki-angband-flavors.md).
 
 Every verified variant represented in the listing and tree receives exactly one dedicated child article. Order child articles chronologically by original release date, oldest first, not alphabetically. Unknown dates follow dated entries pending research; use name as a tie-breaker for identical dates. The full roster is established through research.
 
