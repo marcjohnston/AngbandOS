@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-16",
+  "parent_page": 1675,
+  "queue_state": "in-progress",
+  "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
+  "scope": "AngbandOS Web",
+  "entries": [
+    {
+      "title": "Colors",
+      "ledger_id": "ui/colors",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Commands",
+      "ledger_id": "ui/commands",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Customization",
+      "ledger_id": "ui/customization",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Keymaps",
+      "ledger_id": "ui/keymaps",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Macros",
+      "ledger_id": "ui/macros",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Subwindows",
+      "ledger_id": "ui/subwindows",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Targeting",
+      "ledger_id": "ui/targeting",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "User Preferences",
+      "ledger_id": "ui/user-preferences",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Visuals",
+      "ledger_id": "ui/visuals",
+      "page_id": null,
+      "state": "queued",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Accounts and Sign-In",
+      "ledger_id": null,
+      "page_id": null,
+      "state": "queued-new-browser-coverage",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Managing Games and Saves",
+      "ledger_id": null,
+      "page_id": null,
+      "state": "queued-new-browser-coverage",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Replay and Recovery",
+      "ledger_id": null,
+      "page_id": null,
+      "state": "queued-new-browser-coverage",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Watching Live Games",
+      "ledger_id": null,
+      "page_id": null,
+      "state": "queued-new-browser-coverage",
+      "existing_sidebar_link": null
+    },
+    {
+      "title": "Web Chat",
+      "ledger_id": null,
+      "page_id": null,
+      "state": "queued-new-browser-coverage",
+      "existing_sidebar_link": null
+    }
+  ]
+}
