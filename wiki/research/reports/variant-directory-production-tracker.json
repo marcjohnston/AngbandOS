@@ -443,10 +443,30 @@
     },
     {
       "name": "Hengband",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 1744,
+      "release_date": "2000-06-19",
+      "research_files": [],
+      "verified_scope": "first public release date; field values qualified where evidence is limited",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1744&preview=true",
+      "sources": [
+        {
+          "label": "Hengband 0.1.0 project history",
+          "url": "https://hengband.github.io/history/history0.1.0.html"
+        },
+        {
+          "label": "Official lineage and project links",
+          "url": "https://hengband.github.io/link.html"
+        },
+        {
+          "label": "Early team release announcement",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/tDJbEeKqZ-c"
+        },
+        {
+          "label": "November 2026 beta release",
+          "url": "https://github.com/hengband/hengband/releases/tag/3.0.2.7-Beta"
+        }
+      ]
     },
     {
       "name": "Ingband",
@@ -751,10 +771,30 @@
     },
     {
       "name": "Sil",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 1749,
+      "release_date": "2012-01-03",
+      "research_files": [],
+      "verified_scope": "first public release date; field values qualified where evidence is limited",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1749&preview=true",
+      "sources": [
+        {
+          "label": "Sil project site and manual",
+          "url": "https://www.amirrorclear.net/flowers/game/sil/"
+        },
+        {
+          "label": "Half’s launch announcement",
+          "url": "https://angband.live/forums/forum/angband/sil/4898-sil"
+        },
+        {
+          "label": "Design collaboration discussion",
+          "url": "https://angband.live/forums/forum/angband/sil/5326-sil-1-1/page8?view=stream"
+        },
+        {
+          "label": "Archived release changelog",
+          "url": "https://github.com/sil-quirk/sil-q/blob/master/lib/docs/CHANGELOG.md"
+        }
+      ]
     },
     {
       "name": "Sil-Q",
@@ -861,5 +901,13 @@
       "release_date": null,
       "research_files": []
     }
-  ]
+  ],
+  "batch_1": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1744,
+      1749
+    ]
+  }
 }
