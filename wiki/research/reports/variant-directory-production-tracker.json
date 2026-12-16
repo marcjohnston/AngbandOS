@@ -313,10 +313,31 @@
     },
     {
       "name": "FAangband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1814,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "verified_scope": "First public release not independently verified. Original OAngband base and Angband 4.2 rebase verified; current version explicitly qualified as stable tag.",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1814&preview=true",
+      "sources": [
+        {
+          "label": "Project description and lineage",
+          "url": "https://nickmcconnell.github.io/FAangband/description.html"
+        },
+        {
+          "label": "Character creation manual",
+          "url": "https://faangband.readthedocs.io/en/latest/birth.html"
+        },
+        {
+          "label": "Stable 2.0.1 tag",
+          "url": "https://github.com/NickMcConnell/FAangband/releases/tag/2.0.1"
+        },
+        {
+          "label": "Development and stable releases",
+          "url": "https://github.com/NickMcConnell/FAangband/releases"
+        }
+      ],
+      "last_checked": "2026-12-16"
     },
     {
       "name": "FAangbandCE",
@@ -999,10 +1020,35 @@
     },
     {
       "name": "TomeNET",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1815,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "verified_scope": "Project guide dates creation around 2001; not independently verified as first public release. Official released version and 2024 date verified.",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1815&preview=true",
+      "sources": [
+        {
+          "label": "Official history",
+          "url": "https://tomenet.eu/guide.php?chapter=1.4"
+        },
+        {
+          "label": "Official guide introduction",
+          "url": "https://tomenet.eu/guide.php?chapter=1.1"
+        },
+        {
+          "label": "Project news and releases",
+          "url": "https://tomenet.eu/"
+        },
+        {
+          "label": "Client downloads",
+          "url": "https://tomenet.eu/downloads.php"
+        },
+        {
+          "label": "Development repository",
+          "url": "https://github.com/TomenetGame/tomenet"
+        }
+      ],
+      "last_checked": "2026-12-16"
     },
     {
       "name": "UnAngband",
@@ -1099,5 +1145,13 @@
       1787,
       1790
     ]
+  },
+  "batch_3": {
+    "scope": "FAangband and TomeNET",
+    "page_ids": [
+      1814,
+      1815
+    ],
+    "verification": "Verified shared pattern fields and parent/sidebar preview links. Both sort below known releases; creation history is not treated as proof of first public release. Existing AngbandOS and genealogy page untouched."
   }
 }
