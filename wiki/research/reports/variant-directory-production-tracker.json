@@ -53,6 +53,16 @@
       "Resolve patch archives, alternate names, modes, baseline and out-of-scope ancestors before creating duplicate or unsupported articles.",
       "Gensouband is the renamed Touhou Hengband; translated repo is not a separate game.",
       "The static genealogy image is separate and must not be modified."
+    ],
+    "verified_context_exclusions": [
+      {
+        "name": "Angband",
+        "basis": "vanilla comparison baseline, not a variant of itself"
+      },
+      {
+        "name": "Frog-knows",
+        "basis": "vanilla release milestone, not a separate variant"
+      }
     ]
   },
   "entries": [
@@ -359,17 +369,48 @@
     },
     {
       "name": "FrogComposband",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 1790,
+      "release_date": "2018-03-11",
+      "research_files": [],
+      "verified_scope": "dated first public release",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1790&preview=true",
+      "sources": [
+        {
+          "label": "Sideways's first public announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/8578-frogcomposband-7-0-strawberry"
+        },
+        {
+          "label": "First release tag",
+          "url": "https://github.com/sulkasormi/frogcomposband/releases/tag/v7.0.strawberry"
+        },
+        {
+          "label": "Shipped first-release changes",
+          "url": "https://github.com/sulkasormi/frogcomposband/blob/v7.0.strawberry/src/changes"
+        },
+        {
+          "label": "Developer lineage account",
+          "url": "https://angband.live/forums/forum/angband/variants/9959-family-tree"
+        },
+        {
+          "label": "Project releases",
+          "url": "https://github.com/sulkasormi/frogcomposband/releases"
+        }
+      ]
     },
     {
       "name": "FroxComposband",
-      "disposition": "candidate",
+      "disposition": "verified-identity-queued",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "classification": "separate project from FrogComposband",
+      "sources": [
+        {
+          "label": "FroxComposband developer repository",
+          "url": "https://github.com/gliktch/froxcomposband"
+        }
+      ]
     },
     {
       "name": "FuryBand",
@@ -533,10 +574,17 @@
     },
     {
       "name": "JLE Angband",
-      "disposition": "candidate",
+      "disposition": "editorial-classification-hold",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "classification": "original patch was integrated upstream; verify whether independent variant article is warranted",
+      "sources": [
+        {
+          "label": "Angband 3.0.0 official release notes",
+          "url": "https://rephial.org/release/3.0.0"
+        }
+      ]
     },
     {
       "name": "Kamband",
@@ -568,10 +616,34 @@
     },
     {
       "name": "MAngband",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 1786,
+      "release_date": "1997-03-10",
+      "research_files": [],
+      "verified_scope": "earliest public alpha announcement, not exact stable release",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1786&preview=true",
+      "sources": [
+        {
+          "label": "Keldon Jones's original alpha announcement",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/AH0Uxb21oV4"
+        },
+        {
+          "label": "Release changelog",
+          "url": "https://github.com/mangband/mangband/wiki/ReleaseChangeLog"
+        },
+        {
+          "label": "Official MAngband documentation",
+          "url": "https://mangband.org/docs"
+        },
+        {
+          "label": "Project contributor history",
+          "url": "https://mangband.org/docs/people"
+        },
+        {
+          "label": "Verified 1.5.3 release",
+          "url": "https://github.com/mangband/mangband/releases/tag/v1.5.3"
+        }
+      ]
     },
     {
       "name": "Minimal",
@@ -603,10 +675,17 @@
     },
     {
       "name": "NarSil",
-      "disposition": "candidate",
+      "disposition": "verified-identity-queued",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "classification": "rewrite combining modern Angband code with Sil's design",
+      "sources": [
+        {
+          "label": "NarSil developer repository",
+          "url": "https://github.com/NickMcConnell/NarSil"
+        }
+      ]
     },
     {
       "name": "Neo Angband",
@@ -666,10 +745,22 @@
     },
     {
       "name": "PernAngband",
-      "disposition": "candidate",
+      "disposition": "verified-alias-use-classic-tome-article",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "alias_of": "ToME",
+      "classification": "renamed/continued project",
+      "sources": [
+        {
+          "label": "Original rename notice",
+          "url": "https://pernband.sourceforge.net/"
+        },
+        {
+          "label": "ToME project history",
+          "url": "https://te4.org/wiki/Tome_history"
+        }
+      ]
     },
     {
       "name": "Portralis",
@@ -798,24 +889,71 @@
     },
     {
       "name": "Sil-Q",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 1787,
+      "release_date": "2017-10-04",
+      "research_files": [],
+      "verified_scope": "first public prerelease; official stable separately sourced",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1787&preview=true",
+      "sources": [
+        {
+          "label": "First public prerelease",
+          "url": "https://github.com/sil-quirk/sil-q/releases/tag/vBegin"
+        },
+        {
+          "label": "First official stable release",
+          "url": "https://github.com/sil-quirk/sil-q/releases/tag/v1.4"
+        },
+        {
+          "label": "Sil-Q 1.5.0 notes",
+          "url": "https://github.com/sil-quirk/sil-q/releases/tag/v1.5.0"
+        },
+        {
+          "label": "1.5.1 beta release",
+          "url": "https://github.com/sil-quirk/sil-q/releases/tag/v1.5.1-beta1"
+        }
+      ]
     },
     {
       "name": "Steamband",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 1789,
+      "release_date": "2003-01-11",
+      "research_files": [],
+      "verified_scope": "dated first public release",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1789&preview=true",
+      "sources": [
+        {
+          "label": "Original 0.1.0 announcement",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/4CNg4fFbbh4"
+        },
+        {
+          "label": "Early release archive and shipped README",
+          "url": "https://github.com/myshkin/steamband"
+        },
+        {
+          "label": "Early player-uploaded character dumps",
+          "url": "https://angband.live/ladder/ladder-browse.php?s=7&v=Steamband"
+        }
+      ]
     },
     {
       "name": "Tales of Maj'Eyal",
-      "disposition": "candidate",
+      "disposition": "verified-identity-queued",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "classification": "later rewrite/successor, not a direct Angband fork",
+      "sources": [
+        {
+          "label": "Official project history",
+          "url": "https://te4.org/wiki/Tome_history"
+        },
+        {
+          "label": "Original 1.0 announcement",
+          "url": "https://te4.org/blogs/darkgod/2012/12/tome/tales-majeyal-100-aka-and-sky-full-stars"
+        }
+      ]
     },
     {
       "name": "Tangaria",
@@ -840,10 +978,24 @@
     },
     {
       "name": "ToME",
-      "disposition": "candidate",
+      "disposition": "verified-identity-queued",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [
+        "PernAngband"
+      ],
+      "classification": "classic ToME continuation of PernAngband",
+      "sources": [
+        {
+          "label": "Original author's project",
+          "url": "https://pernband.sourceforge.net/"
+        },
+        {
+          "label": "ToME project history",
+          "url": "https://te4.org/wiki/Tome_history"
+        }
+      ]
     },
     {
       "name": "TomeNET",
@@ -861,10 +1013,17 @@
     },
     {
       "name": "V4",
-      "disposition": "candidate",
+      "disposition": "verified-identity-queued",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "classification": "experimental Angband development branch; not vanilla 4.0",
+      "sources": [
+        {
+          "label": "Upstream experimental branch repository",
+          "url": "https://github.com/angband/v4"
+        }
+      ]
     },
     {
       "name": "XAngband",
@@ -900,6 +1059,27 @@
       "wp_id": null,
       "release_date": null,
       "research_files": []
+    },
+    {
+      "name": "Gensouband",
+      "aliases": [
+        "Touhou Hengband"
+      ],
+      "disposition": "verified-identity-queued",
+      "classification": "Hengband derivative; translation does not create a separate project",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": [],
+      "sources": [
+        {
+          "label": "Official project",
+          "url": "https://gensoband.main.jp/index.html"
+        },
+        {
+          "label": "Gensouband developer repository",
+          "url": "https://github.com/asamayim/gensoband"
+        }
+      ]
     }
   ],
   "batch_1": {
@@ -908,6 +1088,16 @@
     "qa_drafts": [
       1744,
       1749
+    ]
+  },
+  "batch_2": {
+    "date": "2026-12-16",
+    "verified_sidebar_and_index": true,
+    "qa_drafts": [
+      1786,
+      1789,
+      1787,
+      1790
     ]
   }
 }
