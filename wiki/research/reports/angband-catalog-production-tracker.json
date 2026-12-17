@@ -81,8 +81,27 @@
       "title": "Armor",
       "existing_sidebar_link": null,
       "ledger_id": "cat/armor",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1876,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1876&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native body equipment slots",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/body.txt"
+        },
+        {
+          "label": "Native protection calculation",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c"
+        },
+        {
+          "label": "Native fixed artifacts",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+        }
+      ]
     },
     {
       "title": "Books",
@@ -318,8 +337,32 @@
       "title": "Items",
       "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/items/",
       "ledger_id": "cat/items",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1877,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1877&preview=true",
+      "sources": [
+        {
+          "label": "Native ordinary item records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Base families",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt"
+        },
+        {
+          "label": "Ego enhancement types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
+        },
+        {
+          "label": "Fixed artifacts and their bases",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+        },
+        {
+          "label": "Books and class registration",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        }
+      ],
+      "qa_sidebar_replacement_verified": true
     },
     {
       "title": "Light Sources",
@@ -343,8 +386,27 @@
       "title": "Miscellaneous Objects",
       "existing_sidebar_link": null,
       "ledger_id": "cat/miscellaneous-objects",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1878,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1878&preview=true",
+      "sources": [
+        {
+          "label": "Four internal kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Map pile rendering",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/ui-map.c#L211-L221"
+        },
+        {
+          "label": "Knowledge marker",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-knowledge.c#L879-L887"
+        },
+        {
+          "label": "Curse proxy and kind cache",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c"
+        }
+      ]
     },
     {
       "title": "Monster Lore",
@@ -427,8 +489,23 @@
       "title": "Rings",
       "existing_sidebar_link": null,
       "ledger_id": "cat/rings",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1875,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1875&preview=true",
+      "sources": [
+        {
+          "label": "Ordinary rings and properties",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Six fixed artifact rings",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+        },
+        {
+          "label": "Ring slots",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/body.txt"
+        }
+      ]
     },
     {
       "title": "Rods",
@@ -551,8 +628,23 @@
       "title": "Weapons",
       "existing_sidebar_link": null,
       "ledger_id": "cat/weapons",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1879,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1879&preview=true",
+      "sources": [
+        {
+          "label": "Native weapon kinds and allocation",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native fixed artifacts",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+        },
+        {
+          "label": "Native command descriptions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/command.rst"
+        }
+      ]
     }
   ],
   "batch_1": {
@@ -605,5 +697,16 @@
       1863
     ],
     "verification": "Verified QA draft bodies, index links, and scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "batch_6": {
+    "scope": "Armor, Weapons, Rings, Miscellaneous Objects, Items",
+    "page_ids": [
+      1876,
+      1879,
+      1875,
+      1878,
+      1877
+    ],
+    "verification": "QA draft bodies, index and scoped sidebar verified in WordPress; no visual browser check or production change."
   }
 }
