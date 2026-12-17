@@ -238,9 +238,37 @@
     {
       "title": "Character Status and Information",
       "ledger_id": "gr/character-status-and-information",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2052,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2052&preview=true",
+      "sources": [
+        {
+          "label": "Character overlay, rename and return",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/ViewCharacterScript.cs#L19-L53"
+        },
+        {
+          "label": "Known equipment bonuses",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L78-L100"
+        },
+        {
+          "label": "Health, mana, history and skill ratings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L347-L442"
+        },
+        {
+          "label": "Character-sheet binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/ViewCharacterGameCommand.cs"
+        },
+        {
+          "label": "Hunger display bands",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/Widgets/RangedWidgets/HungerRangedWidget.cs"
+        }
+      ],
+      "source_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "verified_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
     },
     {
       "title": "Combat",
@@ -688,9 +716,41 @@
     {
       "title": "Help",
       "ledger_id": "gr/help",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2050,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2050&preview=true",
+      "sources": [
+        {
+          "label": "Help overlay contents",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/ListCommandsScript.cs#L17-L95"
+        },
+        {
+          "label": "Question-mark binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/CommandListGameCommand.cs"
+        },
+        {
+          "label": "Wait without pickup",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/StayGameCommand.cs"
+        },
+        {
+          "label": "Pickup request",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/StayAndPickupGameCommand.cs"
+        },
+        {
+          "label": "Normal Escape handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L10220-L10253"
+        },
+        {
+          "label": "Startup manual hook",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L10330-L10332"
+        }
+      ],
+      "source_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "verified_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
     },
     {
       "title": "Hunger and Food",
@@ -726,9 +786,29 @@
     {
       "title": "Input",
       "ledger_id": "gr/input",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2051,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2051&preview=true",
+      "sources": [
+        {
+          "label": "Text input and cancellation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L1395-L1458"
+        },
+        {
+          "label": "Command entry, count and mappings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L10220-L10325"
+        },
+        {
+          "label": "Browser focus and keyboard translation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Web/ClientApp/src/app/play/play.component.ts#L75-L162"
+        }
+      ],
+      "source_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "verified_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
     },
     {
       "title": "Inscriptions",
@@ -1172,9 +1252,49 @@
     {
       "title": "Messages and Notifications",
       "ledger_id": "gr/messages-and-notifications",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2049,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2049&preview=true",
+      "sources": [
+        {
+          "label": "Message line and continuation prompt",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Singletons/GameMessageWidget.cs#L69-L128"
+        },
+        {
+          "label": "Message aggregation and trimming",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L2565-L2649"
+        },
+        {
+          "label": "Message recall controls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Scripts/UniversalScripts/MessagesScript.cs#L17-L88"
+        },
+        {
+          "label": "Single-message command",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/MessageOneGameCommand.cs"
+        },
+        {
+          "label": "Recall command binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.GamePacks.Cthangband/GameCommands/MessagesGameCommand.cs"
+        },
+        {
+          "label": "Saved history fields",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L322-L325"
+        },
+        {
+          "label": "Web history paging",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Core/Game.cs#L2502-L2562"
+        },
+        {
+          "label": "Web message subscription",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/9a08e1e4032d483fb5aec79590c3dd7801ec290b/AngbandOS.Web/Hubs/GameMessagesHub/GameMessagesHub.cs#L26-L45"
+        }
+      ],
+      "source_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "verified_commit_sha": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
     },
     {
       "title": "Monster Behavior",
@@ -2261,6 +2381,22 @@
     "notes": [
       "Game Reference uses AngbandOS implementation, not native Angband’s no-selling default or its fixed quest roster.",
       "Journal's plural entry can still show the original target count; level progress message subtracts kills.",
+      "Full commit checkpoints recorded on dev and linked in drafts; WordPress custom-field registration unverified."
+    ]
+  },
+  "batch_17": {
+    "scope": "Character Status and Information, Help, Input, Messages and Notifications",
+    "page_ids": [
+      2052,
+      2050,
+      2051,
+      2049
+    ],
+    "source_revision": "9a08e1e4032d483fb5aec79590c3dd7801ec290b",
+    "verification": "Four QA bodies, cross-links, index and scoped sidebar verified. Added Know what the game is asking reading path.",
+    "notes": [
+      "Static help labels g as pickup but the checked binding waits without pickup; comma requests pickup.",
+      "Web history paging source limitation distinguished from in-game recall. No live rollover reproduced.",
       "Full commit checkpoints recorded on dev and linked in drafts; WordPress custom-field registration unverified."
     ]
   }
