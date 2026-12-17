@@ -12,7 +12,7 @@
       "Property",
       "Description"
     ],
-    "sidebar_content_hash": "5d493737a8b5e232b8e351fce0aa296d4c450464",
+    "sidebar_content_hash": "cf66b33f9594ad0f8a120c15aeed534f7f7ce97a",
     "property_order": [
       "Character",
       "Color",
@@ -24,8 +24,8 @@
   "entries": [
     {
       "title": "Animations",
-      "wp_id": 941,
-      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/animations/",
+      "wp_id": 2602,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations/",
       "WordPressStatus": "publish",
       "SourceCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
       "VerifiedCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
@@ -42,7 +42,10 @@
         "Animation.Animate",
         "Projectile.EffectAnimationBindingKey",
         "NonCompositeSingletonGameConfiguration.GetKey"
-      ]
+      ],
+      "legacy_qa_post_id": 941,
+      "legacy_qa_url": "https://angbandos.skarstech.com/wiki-qa/animations/",
+      "WordPressTemplate": "article"
     },
     {
       "title": "Character",
@@ -162,6 +165,63 @@
       "live gameplay",
       "deployed production version",
       "native WordPress custom fields"
+    ]
+  },
+  "qa_permalink_migration": {
+    "date": "2026-12-17",
+    "legacy_posts_retained": true,
+    "qa_redirects": false,
+    "production_changed": false,
+    "canonical_family_pages": [
+      {
+        "old": "spells",
+        "oldId": 361,
+        "id": 2612,
+        "slug": "spells",
+        "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/spells/"
+      },
+      {
+        "old": "dungeons",
+        "oldId": 937,
+        "id": 2610,
+        "slug": "dungeons",
+        "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons/"
+      },
+      {
+        "old": "character-class-abilities",
+        "oldId": 952,
+        "id": 2608,
+        "slug": "character-class-abilities",
+        "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-abilities/"
+      },
+      {
+        "old": "attribute-filters",
+        "oldId": 947,
+        "id": 2607,
+        "slug": "attribute-filters",
+        "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters/"
+      },
+      {
+        "old": "attacks-2",
+        "oldId": 945,
+        "id": 2604,
+        "slug": "attacks",
+        "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/attacks/"
+      },
+      {
+        "old": "animations",
+        "oldId": 941,
+        "id": 2602,
+        "slug": "animations",
+        "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations/"
+      },
+      {
+        "old": "activations",
+        "oldId": 939,
+        "id": 2601,
+        "slug": "activations",
+        "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations/"
+      }
     ]
   }
 }
