@@ -109,17 +109,67 @@
     },
     {
       "name": "Angband/64",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2137,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [
+        "JAngband",
+        "Jurriaan’s Angband"
+      ],
+      "author": "Jurriaan Kalkman",
+      "classification": "Historical variant",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Jurriaan Kalkman",
+      "current_version": "Beta 7 release 3 (historical)",
+      "last_maintained_date": "2001-04-08",
+      "release_date_precision": "public betas documented by March 2000",
+      "parent_variant": "Early Angband source; late archive credits the 2.7–2.8.3 line",
+      "earliest_public_evidence": "The contemporary FAQ identifies JAngband as Kalkman’s earlier name for the same project. Its March 2000 revision records beta 5 release 1, and the archived beta 7 release 3 splash dates that build to April 8, 2001. The FAQ names Angband 2.7.9v6 as a base, while the late splash credits Angband development through 2.8.3. The exact starting revision and first public date were not verified. Paul Blay’s later Angband/65 has its own version record and is not another name for this build.",
+      "description": "An early Angband offshoot, originally called JAngband, with vaults spanning multiple levels and optional persistent dungeon floors.",
+      "notable_differences": [
+        "Vaults across depths - The source defines vaults with sublevels that lead up or down. A special room can therefore extend beyond the floor on which you find it.",
+        "Persistent levels - The contemporary project description lists an option to save all dungeon levels, so a return trip can revisit a previously generated layout.",
+        "Equipment and terrain - The same record describes true two-handed equipment and an extensible terrain system, rather than only adding more items and monsters."
+      ],
+      "sources": [
+        {
+          "label": "Original beta 7 release 3 splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Angband64/lib/file/news.txt"
+        },
+        {
+          "label": "Vault definitions",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Angband64/src/defines.h"
+        },
+        {
+          "label": "March 2000 FAQ and JAngband alias",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        },
+        {
+          "label": "Angband/65 prealpha splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/lib/file/news.txt"
+        }
+      ],
+      "repository_url": null,
+      "website_url": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2137&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary archive or author announcement, draft markup and scoped sidebar/index verified. No visual or gameplay test."
     },
     {
       "name": "Angband/65",
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "identity-verified-gameplay-pending",
+        "finding": "Paul Blay’s distinct prealpha, dated April 10, 2009 on the shipped splash; it credits Angband/64 separately. Source labels itself 0.0.1 and retains inherited 3.1.0 README. Need variant-specific gameplay and direct ancestry confirmation before drafting.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/lib/file/news.txt",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/src/defines.h"
+        ]
+      }
     },
     {
       "name": "AngbandOS",
@@ -784,10 +834,17 @@
     },
     {
       "name": "FAangbandCE",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "verified-port-linked-to-parent",
+      "wp_id": 1814,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "canonical_name": "FAangband",
+      "identity_research": {
+        "finding": "The original FAangband maintainer explicitly describes FAangbandCE as a Windows CE port, not a separate variant. Sidebar shortcut points to FAangband; no duplicate page.",
+        "sources": [
+          "https://angband.live/forums/forum/angband/variants/9468-angband-variants-table"
+        ]
+      }
     },
     {
       "name": "FAngband",
@@ -2955,6 +3012,51 @@
       "last_checked": "2026-12-16"
     },
     {
+      "name": "ToME-ah",
+      "research_files": [],
+      "aliases": [
+        "ToME 2.x-ah",
+        "AnonymousHero’s ToME fork"
+      ],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2136,
+      "author": "AnonymousHero",
+      "classification": "Historical variant",
+      "current_maintainer": null,
+      "last_documented_maintainer": "AnonymousHero",
+      "current_version": "2.4.0-ah (verified tagged release)",
+      "last_maintained_date": "2017-09-07",
+      "release_date": null,
+      "release_date_precision": "2.4.0-ah released in September 2017",
+      "parent_variant": "Classic ToME 2.x",
+      "earliest_public_evidence": "AnonymousHero announced the move of ToME 2.x-ah to GitHub before the 2017 tagged 2.4.0-ah release. This is a continuation of classic ToME, not Tales of Maj’Eyal or AmyBSOD’s ToME-SX. The first public build date and current maintenance status were not verified. The changes below describe the tagged 2.4.0-ah build, not every earlier version or independent fork.",
+      "description": "A separately maintained branch of classic ToME that modernized the build and revised several long-established mechanics.",
+      "notable_differences": [
+        "Character and skill changes - Version 2.4.0-ah removed the Alchemist and Runecrafter classes from the base ToME module and removed traps and their related skills.",
+        "More information while exploring - Magic Mapping covers the entire level, not just the visible panel. This build also gives players full monster knowledge.",
+        "Separate frontends - The tagged build documentation describes separate X11, SDL, and ncurses frontends and a CMake-based build."
+      ],
+      "sources": [
+        {
+          "label": "AnonymousHero’s repository move announcement",
+          "url": "https://forums.te4.org/viewtopic.php?p=208489"
+        },
+        {
+          "label": "Developer’s dated 2.4.0-ah announcement",
+          "url": "https://angband.live/forums/forum/angband/tome/8270-tome-2-4-0-ah-released"
+        },
+        {
+          "label": "Official tagged build documentation",
+          "url": "https://github.com/tome2/tome2/blob/v2.4.0-ah/README.md"
+        }
+      ],
+      "repository_url": "https://github.com/tome2/tome2",
+      "website_url": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2136&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary archive or author announcement, draft markup and scoped sidebar/index verified. No visual or gameplay test."
+    },
+    {
       "name": "TomeNET",
       "disposition": "qa-draft-linked",
       "wp_id": 1815,
@@ -3061,17 +3163,52 @@
     },
     {
       "name": "V4",
-      "disposition": "verified-identity-queued",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2138,
       "release_date": null,
       "research_files": [],
-      "classification": "experimental Angband development branch; not vanilla 4.0",
+      "classification": "Playable experimental development branch; not vanilla 4.0",
       "sources": [
         {
-          "label": "Upstream experimental branch repository",
+          "label": "Official experimental source",
           "url": "https://github.com/angband/v4"
+        },
+        {
+          "label": "Branch gameplay changelog",
+          "url": "https://github.com/angband/v4/blob/v4-master/changes.txt"
+        },
+        {
+          "label": "Official Angband 3.4.0 release history",
+          "url": "https://rephial.org/release/3.4.0"
+        },
+        {
+          "label": "Public 4.0-dev character records",
+          "url": "https://angband.live/ladder/ladder-browse.php?s=7&v=Angband-v4"
         }
-      ]
+      ],
+      "aliases": [
+        "Angband-v4",
+        "v4"
+      ],
+      "author": "Angband Dev Team",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Angband Dev Team",
+      "current_version": "4.0-dev (development label)",
+      "last_maintained_date": null,
+      "release_date_precision": "publicly played by November 2011",
+      "parent_variant": "Vanilla Angband experimental offshoot",
+      "earliest_public_evidence": "The official repository describes v4 as an experimental version, and vanilla’s 3.4.0 release history identifies it as an offshoot worked on by the same development team. Public character records show a 4.0-dev build in play by November 2011. That identifier is a development label, not evidence that this was the stable Angband 4.0 release. No first stable release was found.",
+      "description": "The Angband team’s separately playable experimental branch, not the official vanilla Angband 4.0 release.",
+      "notable_differences": [
+        "Affixes and themes - The branch replaced fixed ego templates with individual modifiers and themes that group related modifiers. Both could be browsed in the game’s knowledge menus.",
+        "Rune recognition - Once you learned a property such as fire resistance, you could recognize its rune on other equipment instead of identifying the same property from scratch.",
+        "Finesse and prowess - The combat experiments separated accuracy and attack rate from damage. Monsters likewise had evasion for avoiding hits and armor for absorbing damage."
+      ],
+      "repository_url": "https://github.com/angband/v4",
+      "website_url": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2138&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary archive or author announcement, draft markup and scoped sidebar/index verified. No visual or gameplay test."
     },
     {
       "name": "XAngband",
@@ -3396,7 +3533,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "canonical_child_pages": 68,
+    "canonical_child_pages": 71,
     "new_chapter_breadcrumbs": 3,
     "production_unchanged": true
   },
@@ -3650,6 +3787,20 @@
       "NewAngband belongs to Portralis, not a second article.",
       "GSN2band separately tracked as an evidence hold.",
       "ToME-SX forked classic ToME 2.3.5; 2024 binary does not prove debut."
+    ]
+  },
+  "batch_26": {
+    "scope": "Angband/64, ToME-ah, V4; FAangbandCE platform-port reconciliation",
+    "page_ids": [
+      2137,
+      2136,
+      2138
+    ],
+    "verification": "Three drafts and both navigation writes read back; 71 QA canonical children. AngbandOS first and bold; genealogy and production unchanged.",
+    "notes": [
+      "Angband/64 was previously JAngband; Angband/65 is independent as an identity and still needs gameplay verification.",
+      "FAangbandCE points to FAangband per maintainer.",
+      "V4 is a development branch, not a stable vanilla release."
     ]
   }
 }
