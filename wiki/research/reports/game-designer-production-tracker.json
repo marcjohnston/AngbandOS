@@ -19,7 +19,8 @@
       "Name",
       "Alternate Color",
       "Sequence"
-    ]
+    ],
+    "qa_sidebar_content_hash": "49144fe79b3323a41aea0b3fd218d25aae0ed1b5"
   },
   "entries": [
     {
@@ -527,7 +528,7 @@
       "configuration_type": "Attribute Filters"
     },
     {
-      "title": "Bitwise Or Attribute Filter Bindings",
+      "title": "Bitwise-Or Attribute Filter Bindings",
       "wp_id": 2767,
       "WordPressStatus": "draft",
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2767&preview=true",
@@ -859,6 +860,120 @@
       "VerifiedDate": "2026-12-17T23:17:46Z",
       "WordPressTemplate": "article",
       "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Character Class Abilities",
+      "wp_id": 2608,
+      "WordPressStatus": "publish",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-abilities/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAbilitiesMetadata.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameConfigurationMetadata.cs",
+        "AngbandOS.Core/CharacterClasses/WarriorCharacterClass.cs",
+        "AngbandOS.GamePacks.Cthangband/ItemEnhancements/WarriorCharacterClassItemEnhancement.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassAbilityGameConfiguration",
+        "GameConfiguration.CharacterClassAbilities",
+        "SingletonRepository.LoadFromConfiguration",
+        "CharacterClass.GetEffectiveAttributeSet"
+      ],
+      "configuration_type": "Character Class Abilities",
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:19:19Z",
+      "VerifiedDate": "2026-12-17T23:19:19Z",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bonus",
+      "wp_id": 2820,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2820&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-abilities-bonus/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAbilitiesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameConfigurationMetadata.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/CharacterClasses/WarriorCharacterClass.cs",
+        "AngbandOS.GamePacks.Cthangband/ItemEnhancements/WarriorCharacterClassItemEnhancement.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassAbilityGameConfiguration.Bonus",
+        "CharacterClassAbilityGameConfiguration.CompositeKeys",
+        "GameConfiguration.CharacterClassAbilities",
+        "CharacterClass.GetEffectiveAttributeSet"
+      ],
+      "configuration_type": "Character Class Abilities",
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:19:19Z",
+      "VerifiedDate": "2026-12-17T23:19:19Z",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Binding Key",
+      "wp_id": 2821,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2821&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-abilities-character-class-binding-key/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAbilitiesMetadata.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameConfigurationMetadata.cs",
+        "AngbandOS.Core/SingletonRepository.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassAbilityGameConfiguration.CharacterClassBindingKey",
+        "CharacterClassAbilityGameConfiguration.CompositeKeys",
+        "GameConfiguration.CharacterClassAbilities",
+        "CharacterClass.GetEffectiveAttributeSet"
+      ],
+      "configuration_type": "Character Class Abilities",
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:19:19Z",
+      "VerifiedDate": "2026-12-17T23:19:19Z",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ability Binding Key",
+      "wp_id": 2822,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2822&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-abilities-ability-binding-key/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAbilitiesMetadata.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameConfigurationMetadata.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassAbilityGameConfiguration.AbilityBindingKey",
+        "CharacterClassAbilityGameConfiguration.CompositeKeys",
+        "GameConfiguration.CharacterClassAbilities",
+        "CharacterClass.GetEffectiveAttributeSet"
+      ],
+      "configuration_type": "Character Class Abilities",
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:19:19Z",
+      "VerifiedDate": "2026-12-17T23:19:19Z",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -987,6 +1102,15 @@
         2817
       ],
       "status": "verified in QA by exact WordPress readback; property drafts pending review"
+    },
+    "Character Class Abilities": {
+      "overview": 2608,
+      "property_pages": [
+        2820,
+        2821,
+        2822
+      ],
+      "status": "verified in QA by exact WordPress readback; property drafts pending review"
     }
   },
   "verification_notes": {
@@ -1004,6 +1128,18 @@
       "Eight editor-exposed properties verified. Inherited Key is identity metadata rather than a separate property page.",
       "Bias binding is not an exclusive monster list. Shortname rendering in every client was not established; draft claims only retention/export and intended use.",
       "Source and WordPress exact readback only; no browser, live gameplay, native WordPress custom fields, or production verification."
+    ],
+    "Character Class Abilities": [
+      "Annotated schema and scaffolded metadata expose all three properties, but a full current repo reference audit found no runtime reader; the only joint-table validator reference is commented out.",
+      "The active ability score path reads attributes supplied by class enhancements and merged into the effective player set. No gameplay or browser testing; no production changes.",
+      "Canonical TOC names exactly reconcile with all 93 public concrete configuration classes in the pinned Interface.Configuration source."
     ]
+  },
+  "configuration_inventory": {
+    "verified_commit": "99e777d45363077fd188a47c88b25156b1b987af",
+    "approved_inventory_count": 93,
+    "public_concrete_types": 93,
+    "missing": [],
+    "extra": []
   }
 }
