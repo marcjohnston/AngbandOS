@@ -75,3 +75,10 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 | Responsive styling | Check desktop and narrow widths, keyboard reachability, theme headings, readable contrast and scrollable long code blocks. |
 | Article components | Verify intentional illustration vs screenshot treatment, alt text, heading anchors, and Previous/Next eligibility. |
 | Deployment | Read back changes and state separately what was observed in a browser. Document untested states; never claim that QA or production was updated if only the files changed. |
+
+## Shared article breadcrumbs
+
+- **Presentation owner:** the **Wiki Breadcrumb** template part (`wiki-breadcrumb`). Include it once in Titled Article, Blank Article, Variant Article and Catalog Detail. Maintain type, weight, spacing, separator shape and both end ornaments in this part only, not in copies of template CSS. The decorative article-title divider is separate and must not change with breadcrumb work.
+- **Trail owner:** the article's **Wiki Breadcrumb** synced pattern and its `Breadcrumb Trail` override. Keep the verified order from section through any category or chapter to the current article. Link parent crumbs, keep the current page as plain text, and preserve chapter numbers and special cross-listing placement. Do not infer the trail from page hierarchy or hard-code decorative separator graphics in article bodies.
+- The shared part enhances the existing trail in place: it styles the trail, decorates only separators between crumbs and preserves the original text and links. The authored ` › ` is the readable fallback without JavaScript or the decorative CSS. No plugin or article-body migration is required for this implementation. Do not decorate text inside links or add a separator before the first or after the last crumb.
+- Use the [approved breadcrumb artwork direction](wiki-design-standard.md#breadcrumb-ornaments). Verify a section index, a numbered chapter, a variant and a nested Catalog trail; compare desktop and narrow layouts, link destinations, sidebar state and text fallback. Preserve template/editor HTML and authoring accessibility.
