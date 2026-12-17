@@ -29,9 +29,10 @@ All visual presentation on the Wiki must follow the warm parchment and sepia fan
 
 ### Bookmark SLA by environment
 
-- **Production (`/wiki`):** A public permalink is a bookmark commitment. Keep it stable once published. If an approved migration must change it, provide a permanent HTTP 301 from the old production URL directly to the corresponding new production URL. Update internal links to the canonical destination and verify that the old URL still reaches the intended content. Do not rely on WordPress to infer a redirect for renamed or moved Pages.
+- **Production (`/wiki`), non-chapter Wiki sections only:** Once published, these public permalinks are covered by the bookmark SLA. Keep them stable. If an approved migration must change one, provide a permanent HTTP 301 from the old production URL directly to the corresponding new production URL. Update internal links to the canonical destination and verify that the old URL still reaches the intended content. Do not rely on WordPress to infer a redirect for renamed or moved Pages.
+- **Production (`/wiki`), chapter-based Wiki sections:** There is no bookmark SLA for these sections. When an approved chapter or section URL changes, update maintained internal links directly. Do not require redirects solely to preserve old chapter-section bookmarks.
 - **Non-production (`/wiki-qa` and other test/preview environments):** There is no bookmark SLA, even for pages published within QA. QA slugs may change as part of approved work. Do not create redirects solely to preserve old QA URLs or editor previews. Update the affected Table of Contents, sidebar, breadcrumbs, and other maintained links to the new QA destinations.
-- Promoting a QA page establishes the bookmark commitment at its **production** public URL; it does not turn earlier QA URLs into redirect obligations. This policy does not override specifically protected URLs (such as Downloads) or authorize a production promotion.
+- Promotion establishes a bookmark commitment only for a public production URL in a non-chapter Wiki section. It does not turn earlier QA URLs into redirect obligations. This policy does not override specifically protected URLs (such as Downloads) or authorize a production promotion.
 
 ## 2. Wiki sections and other site destinations
 
@@ -223,7 +224,7 @@ The property URL must open the documentation for **Name** within **Character Cla
 
 - Generate and check article and property paths together. Flag duplicate paths, mismatches with published titles and missing targets before exposing help links.
 - Verify each link reaches the intended published article or property. Suppress links for unpublished targets.
-- When a title or identifier changes the generated path, apply the [environment bookmark SLA](#bookmark-sla-by-environment): preserve affected production URLs with permanent redirects; QA-only URLs carry no redirect requirement.
+- When a title or identifier changes the generated path, apply the [environment bookmark SLA](#bookmark-sla-by-environment): preserve affected URLs in published production non-chapter sections with permanent redirects; QA-only URLs carry no redirect requirement.
 
 ## 5. Integrated site search
 
