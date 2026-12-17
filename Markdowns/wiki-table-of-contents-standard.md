@@ -97,49 +97,47 @@ The player-facing reference for reusable game systems and mechanics. It explains
 | 24 | Fighting | Explains the character's trained ability in close combat and how it contributes to melee attack outcomes. |
 | 25 | Gods | Explains the general role of gods and how players interact with the god system. |
 | 26 | Help | Explains how players access and use in-game help and reference information. |
-| 27 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
-| 28 | Input | Explains how player input is received and interpreted. |
-| 29 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
-| 30 | Inventory | Explains inventory containers, carrying and item management. |
-| 31 | Item Enhancements | Explains how enhancements affect items. |
-| 32 | Item Generation | Explains how items are generated. |
-| 33 | Item Identification | Explains methods and processes for identifying items. |
-| 34 | Item Knowledge | Explains known and unknown item properties and attributes. |
-| 35 | Item Rarity | Explains rarity and availability conceptually. |
-| 36 | Items | Introduces item mechanics and distinguishes generation, inventory, equipment, identification and knowledge. |
-| 37 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
-| 38 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. |
-| 39 | Magical Devices | Explains the character capability used to operate magical devices and the factors that influence successful use. |
-| 40 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
-| 41 | Melee | Explains how characters make close-range attacks against adjacent creatures. |
-| 42 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
-| 43 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
-| 44 | Monster Drops | Explains how monsters yield items and rewards. |
-| 45 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
-| 46 | Movement | Explains how characters move through the world and how movement attempts are handled. |
-| 47 | Mutations and Racial Powers | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. |
-| 48 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
-| 49 | Quests | Explains quest acceptance, progression, completion and failure. |
-| 50 | Races | Explains how a character's race influences starting traits and gameplay. |
-| 51 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
-| 52 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
-| 53 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
-| 54 | Save and Restore | Explains how a game is saved and later resumed. |
-| 55 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
-| 56 | Scent | Explains how scent information is produced and used to track or locate creatures. |
-| 57 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
-| 58 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
-| 59 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
-| 60 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
-| 61 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
-| 62 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
-| 63 | Terrain | Explains how characters interact with terrain and environmental features. |
-| 64 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
-| 65 | Towns | Explains town facilities and their role in gameplay. |
-| 66 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
-| 67 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
-| 68 | Visibility | Explains when locations and creatures are visible to the player. |
-| 69 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
+| 27 | How Items Are Generated | Follows an AngbandOS item from base-kind selection through enhancements, rarity checks, artifact creation, and floor placement or shop stock. |
+| 28 | Hunger and Food | Explains how hunger develops, how food is used, and how hunger affects characters. |
+| 29 | Input | Explains how player input is received and interpreted. |
+| 30 | Inscriptions | Explains how notes and command-related inscriptions are attached to items and how the game uses them during item selection and interaction. |
+| 31 | Inventory | Explains inventory containers, carrying and item management. |
+| 32 | Item Identification | Explains methods and processes for identifying items. |
+| 33 | Item Knowledge | Explains known and unknown item properties and attributes. |
+| 34 | Items | Introduces item mechanics and distinguishes generation, inventory, equipment, identification and knowledge. |
+| 35 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
+| 36 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. |
+| 37 | Magical Devices | Explains the character capability used to operate magical devices and the factors that influence successful use. |
+| 38 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
+| 39 | Melee | Explains how characters make close-range attacks against adjacent creatures. |
+| 40 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
+| 41 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
+| 42 | Monster Drops | Explains how monsters yield items and rewards. |
+| 43 | Monster Knowledge | Explains what information characters learn and retain about monsters, and how that knowledge is presented. |
+| 44 | Movement | Explains how characters move through the world and how movement attempts are handled. |
+| 45 | Mutations and Racial Powers | Explains how mutations and racial powers are acquired or granted, affect characters, and influence gameplay. |
+| 46 | Perception | Explains how characters notice or discover information about their surroundings and creatures. |
+| 47 | Quests | Explains quest acceptance, progression, completion and failure. |
+| 48 | Races | Explains how a character's race influences starting traits and gameplay. |
+| 49 | Resistance | Explains how characters and creatures resist or reduce attacks and other harmful effects. |
+| 50 | Resting and Recovery | Explains how characters rest, wait, and recover during play. |
+| 51 | Running | Explains how characters move quickly across explored areas and respond to obstacles and interruptions. |
+| 52 | Save and Restore | Explains how a game is saved and later resumed. |
+| 53 | Saving Throws | Explains the character's ability to resist hostile effects and how saving throws are determined. |
+| 54 | Scent | Explains how scent information is produced and used to track or locate creatures. |
+| 55 | Searching | Explains active searching, discovery of hidden features, searching capability and its distinction from passive perception. |
+| 56 | Shooting | Explains the character's ability to use ranged weapons and how it contributes to ranged attack outcomes. |
+| 57 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
+| 58 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
+| 59 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
+| 60 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
+| 61 | Terrain | Explains how characters interact with terrain and environmental features. |
+| 62 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 63 | Towns | Explains town facilities and their role in gameplay. |
+| 64 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
+| 65 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
+| 66 | Visibility | Explains when locations and creatures are visible to the player. |
+| 67 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
 
 ### 6. Angband Catalog
 
