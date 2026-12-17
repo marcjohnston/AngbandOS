@@ -837,7 +837,7 @@
     },
     {
       "name": "PernAngband",
-      "disposition": "verified-alias-use-classic-tome-article",
+      "disposition": "verified-alias-linked-no-separate-page",
       "wp_id": null,
       "release_date": null,
       "research_files": [],
@@ -852,7 +852,10 @@
           "label": "ToME project history",
           "url": "https://te4.org/wiki/Tome_history"
         }
-      ]
+      ],
+      "canonical_variant": "ToME",
+      "canonical_wp_id": 1896,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1896&preview=true"
     },
     {
       "name": "Portralis",
@@ -1070,8 +1073,8 @@
     },
     {
       "name": "ToME",
-      "disposition": "verified-identity-queued",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1896,
       "release_date": null,
       "research_files": [],
       "aliases": [
@@ -1080,14 +1083,39 @@
       "classification": "classic ToME continuation of PernAngband",
       "sources": [
         {
-          "label": "Original author's project",
+          "label": "DarkGod’s original history",
+          "url": "https://www.t-o-m-e.net/history.html"
+        },
+        {
+          "label": "Original project and rename notice",
           "url": "https://pernband.sourceforge.net/"
         },
         {
-          "label": "ToME project history",
+          "label": "Classic game FAQ",
+          "url": "https://www.t-o-m-e.net/docs/tome_faq.php?tome_current=0"
+        },
+        {
+          "label": "DarkGod’s 2.3.5 release announcement",
+          "url": "https://forums.te4.org/viewtopic.php?t=14994"
+        },
+        {
+          "label": "Project history across numbered ToME generations",
           "url": "https://te4.org/wiki/Tome_history"
+        },
+        {
+          "label": "Later ToME 2 source continuation",
+          "url": "https://github.com/tome2/tome2"
+        },
+        {
+          "label": "TomeNET history and MAngband lineage",
+          "url": "https://tomenet.eu/guide.php?chapter=1.4"
         }
-      ]
+      ],
+      "verified_scope": "Author's history and rename corroborate one classic identity. Original 2.3.5 release dated May 12, 2008; first public release unconfirmed. ToME4 and TomeNET are not duplicate aliases.",
+      "author": "DarkGod",
+      "current_version": "2.3.5 (verified original release, May 12, 2008)",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1896&preview=true",
+      "last_checked": "2026-12-16"
     },
     {
       "name": "TomeNET",
@@ -1260,7 +1288,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "chapter_breadcrumbs": 13,
+    "chapter_breadcrumbs": 14,
     "angbandos_featured_media_preserved": 1711,
     "production_unchanged": true
   },
@@ -1279,5 +1307,12 @@
       1883
     ],
     "verification": "QA draft bodies, index and scoped sidebar verified in WordPress; no visual browser check or production change."
+  },
+  "batch_6": {
+    "scope": "ToME",
+    "page_ids": [
+      1896
+    ],
+    "verification": "Read back complete QA draft bodies, index, scoped shared sidebar. Production unchanged; no signed-in browser visual check."
   }
 }
