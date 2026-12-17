@@ -27,6 +27,12 @@ Governing principles:
 
 All visual presentation on the Wiki must follow the warm parchment and sepia fantasy manuscript treatment, with illustrations governed by the [Visual Design Standard’s line-art requirements](wiki-design-standard.md#3-illustration-style). The [Wiki color standard](wiki-color-standard.md) is the sole palette authority and applies only to the Wiki. The separate AngbandOS Game Site remains strictly grayscale.
 
+### Bookmark SLA by environment
+
+- **Production (`/wiki`):** A public permalink is a bookmark commitment. Keep it stable once published. If an approved migration must change it, provide a permanent HTTP 301 from the old production URL directly to the corresponding new production URL. Update internal links to the canonical destination and verify that the old URL still reaches the intended content. Do not rely on WordPress to infer a redirect for renamed or moved Pages.
+- **Non-production (`/wiki-qa` and other test/preview environments):** There is no bookmark SLA, even for pages published within QA. QA slugs may change as part of approved work. Do not create redirects solely to preserve old QA URLs or editor previews. Update the affected Table of Contents, sidebar, breadcrumbs, and other maintained links to the new QA destinations.
+- Promoting a QA page establishes the bookmark commitment at its **production** public URL; it does not turn earlier QA URLs into redirect obligations. This policy does not override specifically protected URLs (such as Downloads) or authorize a production promotion.
+
 ## 2. Wiki sections and other site destinations
 
 The major documentation areas are called **Wiki sections**; see the [approved hierarchy](wiki-table-of-contents-standard.md). Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
@@ -217,7 +223,7 @@ The property URL must open the documentation for **Name** within **Character Cla
 
 - Generate and check article and property paths together. Flag duplicate paths, mismatches with published titles and missing targets before exposing help links.
 - Verify each link reaches the intended published article or property. Suppress links for unpublished targets.
-- When a title or identifier changes the generated path, preserve the previous URL with a permanent redirect.
+- When a title or identifier changes the generated path, apply the [environment bookmark SLA](#bookmark-sla-by-environment): preserve affected production URLs with permanent redirects; QA-only URLs carry no redirect requirement.
 
 ## 5. Integrated site search
 
