@@ -323,10 +323,36 @@
     },
     {
       "name": "Entroband",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 1955,
+      "release_date": "2005-11-01",
+      "research_files": [],
+      "release_date_precision": "First release documented by shipped changelog",
+      "author": "Brian B. (chem)",
+      "current_maintainer": null,
+      "current_version": "1.7.1 (archived source)",
+      "parent_variant": "Hengband 1.7.0 (final CVS)",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1955&preview=true",
+      "sources": [
+        {
+          "label": "Creator’s account of the fork",
+          "url": "https://angband.live/forums/forum/angband/variants/5122-chengband-entroband"
+        },
+        {
+          "label": "Entroband 1.7.0 release history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Entroband/lib/help/version.txt"
+        },
+        {
+          "label": "Archived version 1.7.1 source",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Entroband/src/defines.h"
+        },
+        {
+          "label": "Shipped guide and build notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Entroband/readme.txt"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "verified_scope": "Shipped changelog and source, author’s direct attribution, documented historical Windows and Unix support. No current maintenance or exact 1.7.1 release date verified."
     },
     {
       "name": "EricAngband",
@@ -1605,5 +1631,12 @@
       1946
     ],
     "verification": "Draft bodies, directory and scoped sidebar read back. AngbandOS unchanged. No signed-in browser check."
+  },
+  "batch_11": {
+    "scope": "Entroband",
+    "page_ids": [
+      1955
+    ],
+    "verification": "Draft, alphabetized directory, and scoped sidebar read back; no browser or production changes."
   }
 }
