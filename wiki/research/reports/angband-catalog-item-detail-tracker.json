@@ -1676,6 +1676,320 @@
       ]
     },
     {
+      "class": "Bows and Launchers",
+      "parent_id": 1780,
+      "articles": 11,
+      "state": "qa-drafts-and-links-verified",
+      "source_file": "lib/gamedata/object.txt; lib/gamedata/artifact.txt",
+      "notes": "Five ordinary launchers and six distinct fixed artifacts. Ordinary eligible enhancements are contextual, not separate launcher kinds. Fixed artifact markers appear only on the six pinned artifact records. Verified draft template, rendered structured tables, breadcrumb, class index links and sidebar preview links.",
+      "records": [
+        {
+          "identity": "bow:sling",
+          "item": "Sling",
+          "wp_id": 2727,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/sling/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2727&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1187,
+            1197
+          ],
+          "directives": [
+            "name:& Sling~",
+            "type:bow",
+            "graphics:}:u",
+            "level:1",
+            "weight:5",
+            "cost:5",
+            "alloc:20:1 to 100",
+            "flags:SHOOTS_SHOTS",
+            "pval:2",
+            "desc:A loop of leather and cords able to hurl stones or shot with",
+            "desc: tremendous velocity."
+          ]
+        },
+        {
+          "identity": "bow:short-bow",
+          "item": "Short Bow",
+          "wp_id": 2731,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/short-bow/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2731&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1199,
+            1208
+          ],
+          "directives": [
+            "name:& Short Bow~",
+            "type:bow",
+            "graphics:}:U",
+            "level:3",
+            "weight:30",
+            "cost:50",
+            "alloc:20:3 to 100",
+            "flags:SHOOTS_ARROWS",
+            "pval:2",
+            "desc:The traditional hunter's weapon, this light bow is easily drawn."
+          ]
+        },
+        {
+          "identity": "bow:long-bow",
+          "item": "Long Bow",
+          "wp_id": 2732,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/long-bow/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2732&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1210,
+            1220
+          ],
+          "directives": [
+            "name:& Long Bow~",
+            "type:bow",
+            "graphics:}:U",
+            "level:10",
+            "weight:40",
+            "cost:120",
+            "alloc:20:10 to 100",
+            "flags:SHOOTS_ARROWS",
+            "pval:3",
+            "desc:As tall as a man, the longbow can drive an arrow through the",
+            "desc: heaviest armour."
+          ]
+        },
+        {
+          "identity": "bow:light-crossbow",
+          "item": "Light Crossbow",
+          "wp_id": 2733,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/light-crossbow/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2733&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1222,
+            1232
+          ],
+          "directives": [
+            "name:& Light Crossbow~",
+            "type:bow",
+            "graphics:}:s",
+            "level:15",
+            "weight:110",
+            "cost:140",
+            "alloc:20:15 to 100",
+            "flags:SHOOTS_BOLTS",
+            "pval:3",
+            "desc:A mechanical bow made of wood, it is cocked to augment the strength",
+            "desc: of its wielder."
+          ]
+        },
+        {
+          "identity": "bow:heavy-crossbow",
+          "item": "Heavy Crossbow",
+          "wp_id": 2734,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/heavy-crossbow/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2734&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1234,
+            1243
+          ],
+          "directives": [
+            "name:& Heavy Crossbow~",
+            "type:bow",
+            "graphics:}:s",
+            "level:30",
+            "weight:200",
+            "cost:300",
+            "alloc:20:30 to 100",
+            "flags:SHOOTS_BOLTS",
+            "pval:4",
+            "desc:This arbalest is so powerful it has to be reinforced with metal and"
+          ]
+        },
+        {
+          "identity": "artifact:short-bow-of-amrod",
+          "item": "Short Bow of Amrod",
+          "wp_id": 2735,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/short-bow-of-amrod/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2735&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1280,
+            1291
+          ],
+          "directives": [
+            "name:of Amrod",
+            "base-object:bow:Short Bow",
+            "level:25",
+            "weight:30",
+            "cost:9000",
+            "alloc:10:30 to 100",
+            "attack:0d0:12:15",
+            "armor:0:0",
+            "flags:REGEN",
+            "values:STR[2] | CON[2] | MIGHT[2] | RES_FIRE[1] | RES_ELEC[1] | RES_COLD[1]",
+            "desc:One of a pair of hunting bows once belonging to Fëanor's two youngest",
+            "desc: sons.  The bows are like and yet unlike, much as the twin brothers were."
+          ]
+        },
+        {
+          "identity": "artifact:short-bow-of-amras",
+          "item": "Short Bow of Amras",
+          "wp_id": 2736,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/short-bow-of-amras/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2736&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1293,
+            1305
+          ],
+          "directives": [
+            "name:of Amras",
+            "base-object:bow:Short Bow",
+            "level:25",
+            "weight:30",
+            "cost:9000",
+            "alloc:10:30 to 80",
+            "attack:0d0:12:15",
+            "armor:0:0",
+            "flags:SLOW_DIGEST",
+            "values:INT[2] | WIS[2] | DEX[2] | SHOTS[5] | MIGHT[1] | SPEED[1]",
+            "values:RES_FIRE[1] | RES_ELEC[1] | RES_COLD[1]",
+            "desc:One of a pair of hunting bows once belonging to Fëanor's two youngest",
+            "desc: sons.  The bows are like and yet unlike, much as the twin brothers were."
+          ]
+        },
+        {
+          "identity": "artifact:long-bow-belthronding",
+          "item": "Long Bow ‘Belthronding’",
+          "wp_id": 2737,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/long-bow-belthronding/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2737&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1307,
+            1318
+          ],
+          "directives": [
+            "name:'Belthronding'",
+            "base-object:bow:Long Bow",
+            "level:40",
+            "weight:40",
+            "cost:35000",
+            "alloc:5:40 to 127",
+            "attack:0d0:20:22",
+            "armor:0:0",
+            "values:DEX[3] | SPEED[1] | STEALTH[1] | SHOTS[10] | RES_DISEN[1]",
+            "desc:The great bow of Beleg Cúthalion, the most famous archer of the Elves.",
+            "desc:  Its backbone of black yew holds strings of bear sinew, and of old, only",
+            "desc: Beleg himself could draw them."
+          ]
+        },
+        {
+          "identity": "artifact:long-bow-of-bard",
+          "item": "Long Bow of Bard",
+          "wp_id": 2738,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/long-bow-of-bard/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2738&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1320,
+            1331
+          ],
+          "directives": [
+            "name:of Bard",
+            "base-object:bow:Long Bow",
+            "level:30",
+            "weight:40",
+            "cost:20000",
+            "alloc:5:40 to 127",
+            "attack:0d0:17:19",
+            "armor:0:0",
+            "flags:FREE_ACT | ",
+            "values:MIGHT[2] | DEX[1] | SPEED[1]",
+            "desc:The great yew bow of grim-faced Bard, who shot the mightiest arrow that",
+            "desc: songs record."
+          ]
+        },
+        {
+          "identity": "artifact:light-crossbow-cubragol",
+          "item": "Light Crossbow ‘Cubragol’",
+          "wp_id": 2739,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/light-crossbow-cubragol/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2739&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1333,
+            1344
+          ],
+          "directives": [
+            "name:'Cubragol'",
+            "base-object:bow:Light Crossbow",
+            "level:50",
+            "weight:110",
+            "cost:50000",
+            "alloc:4:50 to 127",
+            "attack:0d0:10:14",
+            "armor:0:0",
+            "values:SPEED[10] | RES_FIRE[1]",
+            "brand:FIRE_3",
+            "desc:A crossbow that grants fiery speed to its finder, and imbues its bolts",
+            "desc: with flame unquenchable."
+          ]
+        },
+        {
+          "identity": "artifact:heavy-crossbow-of-umbar",
+          "item": "Heavy Crossbow of Umbar",
+          "wp_id": 2740,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/bows-and-launchers/heavy-crossbow-of-umbar/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2740&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1346,
+            1359
+          ],
+          "directives": [
+            "name:of Umbar",
+            "base-object:bow:Heavy Crossbow",
+            "level:45",
+            "weight:200",
+            "cost:35000",
+            "alloc:5:60 to 127",
+            "attack:4d1:18:18",
+            "armor:0:0",
+            "flags:AGGRAVATE | PROT_BLIND",
+            "act:ARROW",
+            "time:20+d20",
+            "values:MIGHT[2] | STR[1] | CON[1] | RES_LIGHT[1] | RES_DARK[1] | RES_ELEC[1]",
+            "desc:A great brazen arbalest with arms of gleaming steel.  It shoots quarrels",
+            "desc: with mighty power for those brave enough to risk betrayal."
+          ]
+        }
+      ]
+    },
+    {
       "class": "Hafted Weapons",
       "parent_id": 2665,
       "articles": 0,
@@ -3481,7 +3795,6 @@
     }
   ],
   "queue_next": [
-    "Bows and Launchers",
     "Digging Tools",
     "Light Sources",
     "Rings",
@@ -3503,7 +3816,7 @@
     "Character Classes, Races, Stores, Quests, and Rare Enhancements: named record pages",
     "Reconcile remaining native entries and exclusions; leave Ability Scores classification pending"
   ],
-  "verification": "Nine Ammunition detail drafts, rendered Property / Details tables and breadcrumb, class index, and scoped sidebar were verified. Monsters overview title and slug changed; other page statuses unchanged.",
+  "verification": "Bows and Launchers: 11 individual drafts and two navigations verified (five ordinary launchers, six fixed artifacts with approved markers). Class and all details remain drafts. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -3733,6 +4046,25 @@
           2656
         ],
         "individual_detail_total": 49
+      },
+      {
+        "date": "2026-12-17",
+        "category": "Bows and Launchers",
+        "added": 11,
+        "ids": [
+          2727,
+          2731,
+          2732,
+          2733,
+          2734,
+          2735,
+          2736,
+          2737,
+          2738,
+          2739,
+          2740
+        ],
+        "individual_detail_total": 60
       }
     ]
   },
