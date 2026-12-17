@@ -178,10 +178,56 @@
     },
     {
       "name": "Beleriand",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 2079,
+      "release_date": "2025-12-03",
+      "research_files": [],
+      "release_date_precision": "day; earliest confirmed public release",
+      "author": "Nick McConnell",
+      "current_maintainer": "Nick McConnell",
+      "last_documented_maintainer": "Nick McConnell",
+      "current_version": "0.1.0alpha-95 (latest verified alpha build)",
+      "last_maintained_date": "2026-09-28",
+      "classification": "NarSil variant, alpha",
+      "parent_variant": "NarSil",
+      "earliest_public_evidence": "First public tagged alpha verified December 3, 2025; no stable release checked.",
+      "repository_url": "https://github.com/NickMcConnell/Beleriand",
+      "website_url": "https://nickmcconnell.github.io/Beleriand/",
+      "description": "A NarSil offshoot that takes First Age play out of a single fortress and into an open Beleriand.",
+      "notable_differences": [
+        "Travel across the First Age - Wilderness regions have distinct terrain, danger, and monster-density settings. Forests, mountains, swamps, plains, and rivers are mapped as geography rather than being a single series of floors beneath a town.",
+        "Named fixed locations - The alpha has dedicated landmark data for places such as the Gates of Nargothrond, Gondolin, and Menegroth. Separate settlement templates supply buildings and other surface features.",
+        "A dungeon within a larger world - The alpha still defines a chain of underground Angband levels. The wilderness is an expansion of where play takes place, not evidence that dungeon exploration has been removed."
+      ],
+      "sources": [
+        {
+          "label": "First tagged public alpha",
+          "url": "https://github.com/NickMcConnell/Beleriand/releases/tag/0.1.0alpha"
+        },
+        {
+          "label": "Latest checked alpha build",
+          "url": "https://github.com/NickMcConnell/Beleriand/releases/tag/0.1.0alpha-95-gee36bd35c"
+        },
+        {
+          "label": "NarSil lineage",
+          "url": "https://github.com/NickMcConnell/Beleriand/blob/0.1.0alpha-95-gee36bd35c/README.md"
+        },
+        {
+          "label": "Regional wilderness data",
+          "url": "https://github.com/NickMcConnell/Beleriand/blob/0.1.0alpha-95-gee36bd35c/lib/gamedata/region.txt"
+        },
+        {
+          "label": "Fixed sites and settlement templates",
+          "url": "https://github.com/NickMcConnell/Beleriand/blob/0.1.0alpha-95-gee36bd35c/lib/gamedata/landmark.txt"
+        },
+        {
+          "label": "Dungeon layout data",
+          "url": "https://github.com/NickMcConnell/Beleriand/blob/0.1.0alpha-95-gee36bd35c/lib/gamedata/world.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2079&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
       "name": "Borgband",
@@ -1336,9 +1382,9 @@
     },
     {
       "name": "Neo Angband",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2078,
+      "release_date": "2026-08-16",
       "research_files": [],
       "distinct_from": [
         "Neoband"
@@ -1352,7 +1398,53 @@
           "label": "Historical Neoband 0.8.1 announcement",
           "url": "https://angband.live/forums/forum/angband/variants/6934-neoband-v0-8-1-released"
         }
-      ]
+      ],
+      "release_date_precision": "day; earliest confirmed public release",
+      "author": "neostryder",
+      "current_maintainer": "neostryder",
+      "last_documented_maintainer": "neostryder",
+      "current_version": "1.22.0 stable; 1.23.0-beta.5 prerelease",
+      "last_maintained_date": "2026-11-17",
+      "classification": "Independent faithful TypeScript port with optional mods",
+      "parent_variant": "Angband 4.2.6 (TypeScript port)",
+      "earliest_public_evidence": "Upstream changelog identifies 0.20.0 August 16, 2026 as initial public alpha; current GitHub artifact published later. Stable 1.0.0 August 26.",
+      "repository_url": "https://github.com/neostryder/neo-angband",
+      "website_url": "https://angband.rpgm.world/",
+      "description": "A TypeScript port of vanilla Angband 4.2.6 with browser and desktop builds and a separate mod system.",
+      "notable_differences": [
+        "Browser and installed play - The project offers browser play, an installable web app, self-hostable static files, and desktop builds for Windows, macOS, and Linux.",
+        "Mods without a separate fork - Optional packages can change content, graphics, or the interface. First-party examples include quality-of-life switches, tile packs, and a Borg automatic player packaged separately from the default game.",
+        "Compatibility is a design goal - The team compares behavior and generated levels with the C original. The documented parity work supports the goal of a faithful port, not a guarantee that every behavior or save format matches."
+      ],
+      "sources": [
+        {
+          "label": "Official history and initial alpha date",
+          "url": "https://github.com/neostryder/neo-angband/blob/v1.22.0/CHANGELOG.md"
+        },
+        {
+          "label": "Stable 1.0.0 release",
+          "url": "https://github.com/neostryder/neo-angband/releases/tag/v1.0.0"
+        },
+        {
+          "label": "Latest checked stable download",
+          "url": "https://github.com/neostryder/neo-angband/releases/tag/v1.22.0"
+        },
+        {
+          "label": "Latest checked numbered beta",
+          "url": "https://github.com/neostryder/neo-angband/releases/tag/v1.23.0-beta.5"
+        },
+        {
+          "label": "Distribution modes and parity scope",
+          "url": "https://github.com/neostryder/neo-angband/blob/v1.22.0/README.md"
+        },
+        {
+          "label": "Published mod catalog",
+          "url": "https://github.com/neostryder/neo-angband/blob/master/docs/MOD_LIST.md"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2078&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
       "name": "NPPAngband",
@@ -2246,10 +2338,52 @@
     },
     {
       "name": "Zaiband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2081,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "Kenneth “Bessarion” Boyd",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Kenneth “Bessarion” Boyd (last documented developer)",
+      "current_version": "3.0.9 (documented release); 3.0.10 Alpha (archived work)",
+      "last_maintained_date": null,
+      "classification": "Historical Angband variant, mothballed upstream",
+      "parent_variant": "Angband 3.0.6",
+      "earliest_public_evidence": "3.0.9 was documented in July 2008; a secondary catalog lists March 4, 2007 as debut but original announcement remains unverified.",
+      "repository_url": "https://github.com/zaimoni/zaiband",
+      "website_url": null,
+      "description": "An Angband 3.0.6 fork that changes how monsters pursue players and how shops stock useful equipment.",
+      "notable_differences": [
+        "Monsters coordinate and use terrain - In the 3.0.9 notes, a monster that sees both the player and a sleeping ally can wake it. The pathfinder also has limited awareness of cover and concealment.",
+        "More practical shopping - The Black Market can stock items such as Word of Recall and restoration potions when they’re missing elsewhere and the character lacks them. The redesign also tries to reduce uninteresting duplicate gear and unaffordable stock.",
+        "Speed is easier to read - Targeting exposes the monster’s energy recovery so players can better judge how often it can act relative to them."
+      ],
+      "sources": [
+        {
+          "label": "Upstream repository and base version",
+          "url": "https://github.com/zaimoni/zaiband"
+        },
+        {
+          "label": "Shipped changelog for AI, shop stock, and energy",
+          "url": "https://github.com/zaimoni/zaiband/blob/master/changes.txt"
+        },
+        {
+          "label": "Archived 3.0.10 Alpha developer credits",
+          "url": "https://github.com/zaimoni/zaiband/blob/master/lib/file/news.txt"
+        },
+        {
+          "label": "July 2008 release coverage",
+          "url": "https://blog.roguetemple.com/2008/07/22/releases-wire-xviii/"
+        },
+        {
+          "label": "Contemporary developer discussion of pending 3.0.10",
+          "url": "https://angband.live/forums/forum/angband/vanilla/3362-questions-regarding-vanilla-dungeon-design"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2081&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
       "name": "ZAngband",
@@ -2478,6 +2612,59 @@
       "distinct_from": [
         "Neo Angband"
       ]
+    },
+    {
+      "name": "Zceband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2080,
+      "release_date": null,
+      "release_date_precision": null,
+      "author": "Eric Bock",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Eric Bock (last documented developer)",
+      "current_version": "2.1.3 (contemporary record); 2.1.3b (archived source)",
+      "last_maintained_date": null,
+      "classification": "Historical Zangband derivative",
+      "parent_variant": "Zangband 2.1.1c",
+      "earliest_public_evidence": "Contemporary FAQ documents 2.1.3 by late 2000, but an exact first public release date is not verified. Archived title screen reads 2.1.3b.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Zceband",
+      "website_url": null,
+      "description": "An early Zangband fork with a Fiend race, new dungeon hazards, and monsters inspired by Doom.",
+      "notable_differences": [
+        "Fiends handle equipment differently - The Fiend is a playable race with special equipment handling, rather than a monster the player only encounters in the dungeon.",
+        "Crushing ceilings and barrels - The archived terrain and dungeon definitions add collapsing-ceiling features and several types of barrel to the normal dungeon features.",
+        "Doom-inspired encounters - The surviving monster catalog includes enemies such as the Cyberdemon, and firsthand historical play recollections describe other Doom influences."
+      ],
+      "sources": [
+        {
+          "label": "Archived 2.1.3b title and Eric Bock credit",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/131056d4558953dfac62d56d98774cd155d5e237/lib/file/news.txt"
+        },
+        {
+          "label": "Contemporary FAQ for base version and 2.1.3",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        },
+        {
+          "label": "Fiend inventory rules",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/131056d4558953dfac62d56d98774cd155d5e237/src/cmd3.c"
+        },
+        {
+          "label": "Ceiling and barrel terrain definitions",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/131056d4558953dfac62d56d98774cd155d5e237/src/defines.h"
+        },
+        {
+          "label": "Archived monster catalog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/131056d4558953dfac62d56d98774cd155d5e237/lib/edit/r_info.txt"
+        },
+        {
+          "label": "Firsthand recollection of playing Zceband with its creator",
+          "url": "https://angband.live/forums/forum/angband/vanilla/10016-how-to-compile-very-old-angband-versions"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2080&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     }
   ],
   "batch_1": {
@@ -2521,7 +2708,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "canonical_child_pages": 48,
+    "canonical_child_pages": 52,
     "new_chapter_breadcrumbs": 4,
     "production_unchanged": true
   },
@@ -2697,6 +2884,22 @@
       "KAngband and Kangband spellings share the archive credit chain; not Kamband.",
       "Therem Harth’s Neoband is not neostryder’s Neo Angband, which remains separately queued.",
       "XAngband 0.7.2 is a rename milestone, not the first release of the entire line."
+    ]
+  },
+  "batch_21": {
+    "scope": "Beleriand, Neo Angband, Zaiband, Zceband",
+    "page_ids": [
+      2081,
+      2078,
+      2080,
+      2079
+    ],
+    "verification": "Four exact draft bodies and scoped directory/sidebar links verified; 52 canonical child pages. AngbandOS first and bold, no genealogy or production edits.",
+    "notes": [
+      "Beleriand is based on NarSil; first tagged alpha 2025-12-03, not a stable release.",
+      "Neo Angband initial public alpha was dated in its changelog; the corresponding GitHub artifact was uploaded later. Stable and beta reported separately.",
+      "Zaiband's 3.0.10 Alpha is source evidence, not an independently verified release.",
+      "Zceband 2.1.3b is archived source; 2.1.3 is recorded in the contemporary FAQ."
     ]
   }
 }
