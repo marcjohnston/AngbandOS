@@ -4,7 +4,7 @@
   "parent_page": 1677,
   "queue_state": "in-progress",
   "sidebar_seed_count": 115,
-  "authority": "Markdowns/wiki-angband-flavors.md and Markdowns/angband-flavors.md; source-supported identity and dates, oldest first; no unverified candidate published",
+  "authority": "Markdowns/wiki-angband-flavors.md and Markdowns/angband-flavors.md; source-supported identity and dates, AngbandOS first, then other variants alphabetically by displayed name; no unverified candidate published",
   "roster_reconciliation": {
     "status": "in-progress",
     "sources": [
@@ -939,8 +939,8 @@
     },
     {
       "name": "DvEband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2701,
       "release_date": null,
       "research_files": [],
       "identity_research": {
@@ -950,7 +950,38 @@
           "https://github.com/NickMcConnell/AngbandPlus/blob/DvEband/LIB/FILE/NEWS.TXT",
           "https://github.com/NickMcConnell/AngbandPlus/blob/DvEband/README"
         ]
-      }
+      },
+      "author": "Dennis van Es",
+      "classification": "Historical Angband derivative",
+      "parent_variant": "Angband 2.8.3",
+      "current_version": "1.0.1 (archived)",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/DvEband",
+      "earliest_public_evidence": "The title screen dates its 1.0.0 copyright to 1999. A March 2000 FAQ documents public availability by then; neither is an exact first-release date.",
+      "description": "An early Angband 2.8.3 fork that adds weapon proficiency and changes how chests reward different characters.",
+      "notable_differences": [
+        "Weapon practice - The fork tracks proficiency across eight weapon groups, from swords to crossbows. The 1.0.1 notes say practice advances skills more slowly at higher levels.",
+        "Chest rewards - Chest contents can favor a character’s class, and opening a chest awards experience according to a value stored on that chest.",
+        "Stairs and spell browsing - Stairs can move a character two dungeon levels, and the 1.0.1 snapshot adds color to spell browsing."
+      ],
+      "sources": [
+        {
+          "label": "Original title screen: author, base and version",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/2e1475279972f1aac01ebd3f3e4ca0a4d7816e98/LIB/FILE/NEWS.TXT#L3-L16"
+        },
+        {
+          "label": "Original 1.0.0 and 1.0.1 change notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/2e1475279972f1aac01ebd3f3e4ca0a4d7816e98/changes.txt#L1-L27"
+        },
+        {
+          "label": "March 2000 contemporary availability record",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        }
+      ],
+      "current_maintainer": null,
+      "last_maintained_date": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2701&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Archived original changelog and title screen checked; draft content and both navigation links verified; first release date and current maintenance not verified."
     },
     {
       "name": "Easyband",
@@ -1529,8 +1560,8 @@
     },
     {
       "name": "GilAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2700,
       "release_date": null,
       "research_files": [],
       "identity_research": {
@@ -1541,7 +1572,42 @@
           "https://github.com/NickMcConnell/AngbandPlus/blob/GilAngband/lib/help/version.txt",
           "https://github.com/NickMcConnell/AngbandPlus/blob/GilAngband/lib/edit/p_class.txt"
         ]
-      }
+      },
+      "author": "Gileba",
+      "classification": "Historical Angband derivative with EyAngband material",
+      "parent_variant": "Angband 3.0.5",
+      "current_version": "0.1.0 (archived)",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/GilAngband",
+      "earliest_public_evidence": "The surviving 0.1.0 changelog identifies vanilla 3.0.5 and records which upstream changes were included; it does not establish an exact public release date.",
+      "description": "An Angband 3.0.5 fork that imports EyAngband content and patches for identifying artifacts, changing vault layouts, and managing loot.",
+      "notable_differences": [
+        "Artifact memory - Fully identified artifacts stay known across later games on the same save file. The changelog excludes randomly generated artifacts from this rule.",
+        "Vault variety - Vault layouts can be flipped horizontally or vertically, varying the orientation of familiar rooms.",
+        "Loot filtering - Players can choose kinds of items for automatic destruction, with identification or preliminary appraisal determining when some equipment can be filtered."
+      ],
+      "sources": [
+        {
+          "label": "Original title screen and Gileba credit",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/34947ad3596125c3b22e3d6d115f709135ddc9a8/lib/file/news.txt"
+        },
+        {
+          "label": "Original changelog: vanilla base and EyAngband additions",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/34947ad3596125c3b22e3d6d115f709135ddc9a8/doc/GilAngband-changes.txt#L1-L23"
+        },
+        {
+          "label": "Artifact memory and vault flipping",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/34947ad3596125c3b22e3d6d115f709135ddc9a8/doc/GilAngband-changes.txt#L30-L35"
+        },
+        {
+          "label": "Automatic loot filtering rules",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/34947ad3596125c3b22e3d6d115f709135ddc9a8/doc/GilAngband-changes.txt#L44-L52"
+        }
+      ],
+      "current_maintainer": null,
+      "last_maintained_date": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2700&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Archived original changelog and title screen checked; draft content and both navigation links verified; first release date and current maintenance not verified."
     },
     {
       "name": "Goingband",
@@ -4630,5 +4696,19 @@
       "09d8e141454d42d55d59d0b0046adea24dcb86ee",
       "f290b57226d1fca1c1a58917883c7595d6d2a0a4"
     ]
+  },
+  "batch_37": {
+    "checked_at": "2026-12-17T22:05:00Z",
+    "added": [
+      {
+        "name": "DvEband",
+        "page_id": 2701
+      },
+      {
+        "name": "GilAngband",
+        "page_id": 2700
+      }
+    ],
+    "sidebar_content_hash": "bce07adccde6cd58dc95972310c688d208563e94"
   }
 }
