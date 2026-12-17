@@ -429,7 +429,7 @@
       ]
     },
     {
-      "title": "Monster Lore",
+      "title": "Monsters",
       "existing_sidebar_link": null,
       "ledger_id": "cat/monster-lore",
       "page_id": 1890,
@@ -457,7 +457,10 @@
           "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-monster-lore-verification.json"
         }
       ],
-      "verified_table_entries": 623
+      "verified_table_entries": 623,
+      "canonical_slug": "monsters",
+      "legacy_research_label": "Monster Lore",
+      "individual_article_rollout": "623 native monster records; queued"
     },
     {
       "title": "Potions",
@@ -641,7 +644,8 @@
         }
       ],
       "qa_sidebar_replacement_verified": true,
-      "verified_table_entries": 163
+      "verified_table_entries": 163,
+      "individual_article_rollout": "163 class-specific native spell records; queued"
     },
     {
       "title": "Staffs",
