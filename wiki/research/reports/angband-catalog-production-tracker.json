@@ -133,7 +133,27 @@
           "label": "Store stock definitions",
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
         }
-      ]
+      ],
+      "individual_articles": {
+        "state": "qa-drafts-and-links-verified",
+        "count": 11,
+        "ordinary": 5,
+        "fixed_artifacts": 6,
+        "ids": [
+          2727,
+          2731,
+          2732,
+          2733,
+          2734,
+          2735,
+          2736,
+          2737,
+          2738,
+          2739,
+          2740
+        ],
+        "tracker_path": "wiki/research/reports/angband-catalog-item-detail-tracker.json"
+      }
     },
     {
       "title": "Character Classes",
