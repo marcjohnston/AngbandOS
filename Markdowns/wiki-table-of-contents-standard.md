@@ -143,6 +143,8 @@ The player-facing reference for reusable game systems and mechanics. It explains
 
 ### 6. Angband Catalog
 
+A Catalog overview is an index of identifiable, source-backed entries, not a general mechanics chapter. Give each real native entry its own canonical detail article. Spells and Monsters are catalogable entries even though they are not inventory objects: use one page per native monster and per class-specific spell record, including variant spell costs and effects rather than merging by display name. Show related cross-index links without creating duplicate articles. If a proposed overview has no identifiable native entries, treat it as a Game Reference candidate or an explicit scope note; do not invent a roster. Ability Scores placement remains under review. Game Reference remains scoped to AngbandOS implementation, so do not move vanilla data into it as if it described AngbandOS.
+
 A game-specific reference for native Angband entities, including applicable hidden, rare, disabled, inaccessible and unused entities. Use official Angband documentation and native Angband source, data and game behavior; do not use the current AngbandOS pack. Review calculations one at a time with the mechanic or entity they describe; do not assume a common formulas destination.
 
 | # | Article | Summary |
@@ -164,7 +166,7 @@ A game-specific reference for native Angband entities, including applicable hidd
 | 15 | Items | Introduces the game's item families and provides navigation to the item-class catalog. |
 | 16 | Light Sources | Lists torches, lanterns, and other light sources. |
 | 17 | Miscellaneous Objects | Lists other general object types that do not fit the main item families. |
-| 18 | Monster Lore | Catalogs native Angband monsters and their descriptions, lore, characteristics, and distinctive abilities. |
+| 18 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
 | 19 | Potions | Lists and describes the potions available in the game. |
 | 20 | Quests | Catalogs configured quests, types, objectives and rewards. |
 | 21 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
