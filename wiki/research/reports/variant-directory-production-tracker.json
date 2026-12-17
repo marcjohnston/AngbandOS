@@ -952,10 +952,38 @@
     },
     {
       "name": "Frazband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2147,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": "first public date unknown",
+      "author": "Benjamin Mann",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Benjamin Mann",
+      "current_version": "0.4.1 (archived)",
+      "last_maintained_date": null,
+      "classification": "Historical independently named variant",
+      "parent_variant": "Zangband 2.6.2",
+      "earliest_public_evidence": "Benjamin Mann is credited on the preserved 0.4.1 title screen. The game’s own history identifies Zangband 2.6.2 as its base and 0.4.0 as the first public version. The files establish that release sequence, but not the date of the first public build or a current maintainer.",
+      "description": "A Zangband fork that restores a Tolkien-centered endgame and revises magic, difficulty, and enemy behavior.",
+      "notable_differences": [
+        "A Tolkien endgame - Morgoth replaces Zangband’s final opponent. The magic reorganization is intended to spread discovery across the run instead of handing out spells in groups of eight.",
+        "Difficulty and reloading - Players can set a difficulty level separately from the ironman options. The supported reload option carries a substantial score penalty.",
+        "Casters keep their distance - Enemy mages are designed to stay back and cast against a warrior. Some monsters summon specific subordinates, while fighter classes get extra health and a way to improve armor class through melee skill."
+      ],
+      "sources": [
+        {
+          "label": "Original history and first public version",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Frazband/lib/help/version.txt#L1-L34"
+        },
+        {
+          "label": "Original 0.4.1 splash and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Frazband/lib/file/news.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2147&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved original source and exact WordPress QA draft, parent and sidebar readbacks; not runtime-tested."
     },
     {
       "name": "Friendband",
@@ -1189,14 +1217,62 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "identity-verified-gameplay-pending",
+        "finding": "Original splash credits Gileba and identifies 0.1.0. Original history confirms Angband ancestry but has largely inherited prose; race and class header lists do not themselves identify variant changes. Need gameplay delta and better release evidence.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/GilAngband/lib/file/news.txt",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/GilAngband/lib/help/version.txt",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/GilAngband/lib/edit/p_class.txt"
+        ]
+      }
     },
     {
       "name": "Goingband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2146,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": "first public date unknown",
+      "author": "Prfnoff",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Prfnoff",
+      "current_version": "2.8.3 v4 (archived)",
+      "last_maintained_date": null,
+      "classification": "Historical independently named variant",
+      "parent_variant": "Angband 2.8.3",
+      "earliest_public_evidence": "The original splash identifies this as Goingband 2.8.3 and names Prfnoff as the project contact. The archived source sets the extra version number to 4. That source establishes a v4 snapshot, not the date of its public release or the exact date of the first build. No successor maintainer is verified.",
+      "description": "A late-1990s Angband 2.8.3 fork that weakens magical invulnerability and gives some monsters speech.",
+      "notable_differences": [
+        "Invulnerability has limits - The monster spell routine temporarily suppresses player invulnerability while resolving enemy spells. A character under the effect also cannot make a normal movement-triggered melee attack.",
+        "Optional monster speech - When speech is enabled, eligible monsters in line of sight can speak. The game selects from different lines depending on whether the monster is afraid."
+      ],
+      "sources": [
+        {
+          "label": "Original Goingband splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Goingband/lib/file/news.txt"
+        },
+        {
+          "label": "Version declaration",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Goingband/src/defines.h"
+        },
+        {
+          "label": "Monster spell handling",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Goingband/src/melee2.c#L1072-L1078"
+        },
+        {
+          "label": "Optional monster speech",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Goingband/src/melee2.c#L3388-L3413"
+        },
+        {
+          "label": "Movement and melee restriction",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Goingband/src/cmd1.c#L1102-L1132"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2146&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved original source and exact WordPress QA draft, parent and sidebar readbacks; not runtime-tested."
     },
     {
       "name": "GSN2band",
@@ -3668,12 +3744,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": {
-    "index_and_sidebar_order": true,
-    "canonical_child_pages": 74,
-    "new_chapter_breadcrumbs": 3,
-    "production_unchanged": true
-  },
+  "last_qa_verification": "2026-12-17 15:35 UTC wake: 76 variant children; exact new draft, parent and scoped sidebar readback. Web 17, Game Reference 69, and baseline Catalog 30 QA category drafts remain present.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -3953,6 +4024,30 @@
       "Friendband keeps the UnAngband 0.6.6 splash; not a Friendband release number.",
       "Ponyband copyright and archive version do not establish dates of distribution.",
       "PoEband and Angband/65 gameplay evidence remain open."
+    ]
+  },
+  "batch_28": {
+    "scope": "Frazband and Goingband",
+    "page_ids": [
+      2147,
+      2146
+    ],
+    "verification": "Exact drafts and both navigation writes read back. 76 canonical child pages; published AngbandOS, genealogy, other wiki sections and production were not changed.",
+    "notes": [
+      "Frazband original history distinguishes first public 0.4.0 from archived 0.4.1; no release date verified.",
+      "Goingband source demonstrates speech and invulnerability changes; exact release date unknown.",
+      "GilAngband 0.1.0 identity and credit verified; specific gameplay changes pending."
+    ],
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "3a2c578e1247b31586b34557ff3db7d4fd65d06a",
+      "9247fa719ddfd9892a728adc39c25387e2e7fd31",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "92f1ab270326755d49f695c2207c77735354bf56"
     ]
   }
 }
