@@ -34,6 +34,24 @@ All visual presentation on the Wiki must follow the warm parchment and sepia fan
 - **Non-production (`/wiki-qa` and other test/preview environments):** There is no bookmark SLA, even for pages published within QA. QA slugs may change as part of approved work. Do not create redirects solely to preserve old QA URLs or editor previews. Update the affected Table of Contents, sidebar, breadcrumbs, and other maintained links to the new QA destinations.
 - Promotion establishes a bookmark commitment only for a public production URL in a non-chapter Wiki section. It does not turn earlier QA URLs into redirect obligations. This policy does not override specifically protected URLs (such as Downloads) or authorize a production promotion.
 
+### Canonical Wiki paths
+
+Paths below are relative to the current Wiki environment root. A section's landing page is its Table of Contents; do not append a separate `table-of-contents` path. Use lowercase slugs with hyphens between words. The chapter path segment is `chapter` followed immediately by its assigned number.
+
+| Wiki section | Index path | Article path |
+| --- | --- | --- |
+| Getting Started with Angband | `/getting-started/` | `/getting-started/chapter1/` |
+| History of Angband | `/history-of-angband/` | `/history-of-angband/chapter1/` |
+| Angband Variant Directory | `/variants/` | `/variants/<variant>/` |
+| AngbandOS Web | `/angbandos-web/` | `/angbandos-web/chapter1/` |
+| Game Reference | `/game-reference/` | `/game-reference/<topic>/` |
+| Angband Catalog | `/angband-catalog/` | `/angband-catalog/<class>/<item>/` |
+| Game Designer | `/game-designer/` | `/game-designer/<family>/` and `/game-designer/<family>-<property>/` |
+
+The Catalog class landing page is its own index (`/angband-catalog/<class>/`). Cross-indexes link to the existing canonical item and do not create duplicate item pages. Game Designer's **Overview** is a navigation label, not a separate URL suffix. Preserve the flat, source-generated family–property path. Non-chapter named slugs derive from the approved displayed titles, with documented disambiguation where a name needs it.
+
+An assigned chapter number identifies an article; do not implicitly renumber URLs when changing sidebar order. Drafts retain their intended slug and parent, but their QA editor links continue to use the page-ID preview until published. A plain QA publication never changes production or creates a bookmark SLA.
+
 ## 2. Wiki sections and other site destinations
 
 The major documentation areas are called **Wiki sections**; see the [approved hierarchy](wiki-table-of-contents-standard.md). Individual pages within a section are **articles**; the subjects covered by an article are **topics**.
