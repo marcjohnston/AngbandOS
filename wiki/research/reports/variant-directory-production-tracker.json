@@ -988,10 +988,36 @@
     },
     {
       "name": "PosChengband",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 1958,
+      "release_date": "2013-01-13",
+      "research_files": [],
+      "author": "Chris Kousky (chris)",
+      "current_maintainer": null,
+      "current_version": "7.3.5 (archived source)",
+      "parent_variant": "Chengband overhaul with Hengband code ancestry",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1958&preview=true",
+      "sources": [
+        {
+          "label": "Developer’s project introduction and influences",
+          "url": "https://sites.google.com/site/poschengband/project-updates/poschengbandisborn"
+        },
+        {
+          "label": "Original 1.0.0 release announcement",
+          "url": "https://sites.google.com/site/poschengband/project-updates/poschengband100released"
+        },
+        {
+          "label": "Archived README, gameplay and builds",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PosChengband/readme.txt"
+        },
+        {
+          "label": "Archived version constants",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PosChengband/src/defines.h"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "earliest_public_evidence": "2012-12-26 project announcement preceded downloadable 1.0.0",
+      "verified_scope": "First-party announcement and available code verify 1.0.0 date and layered Chengband/Hengband ancestry. 7.3.5 is a source snapshot; current maintenance unverified."
     },
     {
       "name": "PsiAngband",
@@ -1103,19 +1129,61 @@
     },
     {
       "name": "SAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1959,
       "release_date": null,
       "research_files": [],
       "research_followup": {
-        "known": "Leon Marrick documents the 1.0.0 stable release on May 26, 2007 and skill development/forging. Do not attribute first authorship to a later maintainer or a later GitHub mirror.",
-        "remaining": "Verify earliest creator and development ancestry. A contemporary FAQ credits Julian Lighton; corroborate source archive before assigning author.",
+        "known": "Archived Chris Petit 0.8.0 and 0.8.5 posts and later handoffs correct attribution; Lighton is a later maintainer.",
+        "remaining": "Seek original pre-0.8.0 release post and exact first code base, plus latest maintained release if verifiable.",
         "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Sangband/docs/changes-080%20to%20095.txt",
           "https://angband.live/forums/forum/angband/variants/50-skills-angband-sangband",
-          "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0",
-          "https://github.com/dennis-roof/Sangband"
+          "https://angband.live/forums/forum/angband/variants/3281-announce-sangband-1-0-1-released/page9",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Sangband/lib/help/skills.txt",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Sangband/src/credits.txt",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Sangband/src/defines.h",
+          "https://sourceforge.net/projects/sangband/files/sangband/"
         ]
-      }
+      },
+      "author": "Chris Petit (earliest verified author)",
+      "current_maintainer": null,
+      "current_version": "1.0.2b1 (AngbandPlus source snapshot; not necessarily the latest release)",
+      "parent_variant": "Angband family; early immediate base not settled here; later OAngband code and ideas",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1959&preview=true",
+      "sources": [
+        {
+          "label": "Early developer posts and maintenance handoffs",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Sangband/docs/changes-080%20to%20095.txt"
+        },
+        {
+          "label": "Marrick’s 1.0.0 announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/50-skills-angband-sangband"
+        },
+        {
+          "label": "Later 1.x maintainer thread",
+          "url": "https://angband.live/forums/forum/angband/variants/3281-announce-sangband-1-0-1-released/page9"
+        },
+        {
+          "label": "Shipped skills and oaths guide",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Sangband/lib/help/skills.txt"
+        },
+        {
+          "label": "Shipped code and idea credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Sangband/src/credits.txt"
+        },
+        {
+          "label": "Archived source version",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Sangband/src/defines.h"
+        },
+        {
+          "label": "SourceForge historical Windows download",
+          "url": "https://sourceforge.net/projects/sangband/files/sangband/"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "earliest_public_evidence": "1994-03-29: Chris Petit’s archived 0.8.0 announcement refers to prior versions",
+      "verified_scope": "Archived 1994 developer posts establish Chris Petit as earliest verified author and Julian Lighton as a later maintainer. 1.0.2b1 is the inspected source, not a ceiling on releases. Exact first public release and original immediate code base unresolved."
     },
     {
       "name": "SBFband",
@@ -1638,5 +1706,13 @@
       1955
     ],
     "verification": "Draft, alphabetized directory, and scoped sidebar read back; no browser or production changes."
+  },
+  "batch_12": {
+    "scope": "PosChengband and SAngband",
+    "page_ids": [
+      1958,
+      1959
+    ],
+    "verification": "QA draft bodies and both scoped navigation destinations read back; no authenticated browser or production change."
   }
 }
