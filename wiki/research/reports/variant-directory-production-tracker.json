@@ -741,10 +741,30 @@
     },
     {
       "name": "OAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1869,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "verified_scope": "1998–1999 copyright covers original versions 0.1.0–0.4.0; date of first public release not established. 1.1.0 README dated 2006-01-03; current active maintainer not established.",
+      "sources": [
+        {
+          "label": "Shipped OAngband 1.1.0 README",
+          "url": "https://github.com/oangband/Oangband/blob/master/readme.txt"
+        },
+        {
+          "label": "Developers' description preserved by the FAangband project",
+          "url": "https://github.com/NickMcConnell/FAangband/wiki/Description-of-Oangband"
+        },
+        {
+          "label": "FAangband author on lineage",
+          "url": "https://nickmcconnell.github.io/FAangband/description.html"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1869&preview=true",
+      "author": "Leon Marrick",
+      "current_maintainer": "Unknown (Bahman Rabii maintained 0.5.0–1.1.0)",
+      "current_version": "1.1.0 (original archived release; January 3, 2006)",
+      "last_checked": "2026-12-16"
     },
     {
       "name": "OAngbandTK",
@@ -1055,10 +1075,30 @@
     },
     {
       "name": "UnAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1870,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "verified_scope": "Official FAQ confirms Angband 2.9.2; first public release unverified. Stable 0.6.6 separate from 2018 prerelease; current development cadence unknown.",
+      "sources": [
+        {
+          "label": "Original project FAQ",
+          "url": "https://github.com/DGoldDragon28/Unangband/blob/master/faq.txt"
+        },
+        {
+          "label": "Maintainer's site and quest release notes",
+          "url": "https://dgolddragon28.github.io/Unangband/"
+        },
+        {
+          "label": "Stable and prerelease archive",
+          "url": "https://github.com/DGoldDragon28/Unangband/releases"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1870&preview=true",
+      "author": "Andrew Doull",
+      "current_maintainer": "DGoldDragon28 (documented continuation maintainer)",
+      "current_version": "0.6.6 (stable); 0.7.0-pre1 (December 25, 2018 prerelease)",
+      "last_checked": "2026-12-16"
     },
     {
       "name": "V4",
@@ -1172,8 +1212,16 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "chapter_breadcrumbs": 9,
+    "chapter_breadcrumbs": 11,
     "angbandos_featured_media_preserved": 1711,
     "production_unchanged": true
+  },
+  "batch_4": {
+    "scope": "OAngband, UnAngband",
+    "page_ids": [
+      1869,
+      1870
+    ],
+    "verification": "Verified QA draft bodies, index links, and scoped shared sidebar. Production unchanged; no signed-in browser visual check."
   }
 }
