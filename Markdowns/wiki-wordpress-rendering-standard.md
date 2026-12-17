@@ -98,6 +98,10 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 - **Marker alignment:** The faceted diamond stays in the same hanging column as the ordinary hollow bullets and aligns with the first line of the row. Move the outer and inner facets as a unit. At the reference 16px font, the current shared part uses inline start offsets of `-1.16em` for the outline and `-1.08em` for the inset. Use the original green (`#53634D`) only within the inset.
 - Classify from pinned native Angband fixed artifact source, never its displayed name, rarity, ego enhancement or generated powers. Use the marker for any cross-index link to the same verified item; a cross-index is not a second article. Leave ordinary items and category/TOC links unchanged. See [marker design](wiki-design-standard.md#fixed-artifact-table-of-contents-marker) and the [palette exception](wiki-color-standard.md#fixed-artifact-toc-marker-exception).
 
+## Shared article metadata
+
+- Use the shared **Wiki Article Metadata** template part for the divider and metadata row: Views at the left and Last updated at the right. **Welcome to AngbandOS** uses the same row on the Wiki homepage. Retain the existing non-home utility page exclusions. Use the editorial content date, not the date of a layout-only edit.
+
 ## Catalog Detail tables
 
 - **Property / Details** is the default presentation for native Angband Catalog facts. Use an editable Gutenberg Table with the two visible header cells `Property` and `Details`, and the shared class `angbandos-catalog-directives`. Group fields under meaningful article headings such as Item details, When worn, or When activated. Provide the full item reference in these tables; a trading card is optional and only summarizes it.

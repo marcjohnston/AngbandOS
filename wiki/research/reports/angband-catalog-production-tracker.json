@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "parent_page": 1679,
   "queue_state": "ready-for-editorial-review",
   "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
@@ -8,7 +8,7 @@
   "scope": "vanilla Angband official documentation and native Angband 4.2.6 code/data only; AngbandOS’s Cthangband data is excluded. Gods remains a historical-lore/no-selectable-roster editorial decision; a fact-only draft may state the verified boundary, explicitly flagged for review.",
   "entries": [
     {
-      "title": "Ability Scores",
+      "title": "Abilities",
       "existing_sidebar_link": null,
       "ledger_id": "cat/ability-scores",
       "page_id": 1801,
@@ -226,6 +226,33 @@
       ]
     },
     {
+      "title": "Ego Items",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/rare-enhancements",
+      "page_id": 1889,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1889&preview=true",
+      "sources": [
+        {
+          "label": "Native template records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
+        },
+        {
+          "label": "Native compatibility and named base kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c#L2291-L2348"
+        },
+        {
+          "label": "Native depth and weighting",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L340-L387"
+        },
+        {
+          "label": "Complete per-entry verification and native effect records",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-catalog-scope-and-ego-verification.json"
+        }
+      ],
+      "verified_table_entries": 107
+    },
+    {
       "title": "Fixed Artifacts",
       "existing_sidebar_link": null,
       "ledger_id": "cat/fixed-artifacts",
@@ -354,35 +381,21 @@
       ]
     },
     {
-      "title": "Items",
-      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/items/",
-      "ledger_id": "cat/items",
-      "page_id": 1877,
+      "page_id": 2665,
+      "title": "Hafted Weapons",
+      "source_type": "hafted",
       "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1877&preview=true",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2665&preview=true",
       "sources": [
         {
-          "label": "Native ordinary item records",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+          "label": "Native object types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L10-L15"
         },
         {
-          "label": "Base families",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt"
-        },
-        {
-          "label": "Ego enhancement types",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
-        },
-        {
-          "label": "Fixed artifacts and their bases",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
-        },
-        {
-          "label": "Books and class registration",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+          "label": "Native ordinary kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L830-L984"
         }
-      ],
-      "qa_sidebar_replacement_verified": true
+      ]
     },
     {
       "title": "Light Sources",
@@ -463,6 +476,23 @@
       "individual_article_rollout": "623 native monster records; queued"
     },
     {
+      "page_id": 2662,
+      "title": "Polearms",
+      "source_type": "polearm",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2662&preview=true",
+      "sources": [
+        {
+          "label": "Native object types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L10-L15"
+        },
+        {
+          "label": "Native ordinary kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L989-L1184"
+        }
+      ]
+    },
+    {
       "title": "Potions",
       "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/potions/",
       "ledger_id": "cat/potions",
@@ -524,33 +554,6 @@
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/birth.rst"
         }
       ]
-    },
-    {
-      "title": "Rare Enhancements",
-      "existing_sidebar_link": null,
-      "ledger_id": "cat/rare-enhancements",
-      "page_id": 1889,
-      "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1889&preview=true",
-      "sources": [
-        {
-          "label": "Native template records",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
-        },
-        {
-          "label": "Native compatibility and named base kinds",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c#L2291-L2348"
-        },
-        {
-          "label": "Native depth and weighting",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L340-L387"
-        },
-        {
-          "label": "Complete per-entry verification and native effect records",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-catalog-scope-and-ego-verification.json"
-        }
-      ],
-      "verified_table_entries": 107
     },
     {
       "title": "Rings",
@@ -692,6 +695,23 @@
       ]
     },
     {
+      "page_id": 2663,
+      "title": "Swords",
+      "source_type": "sword",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2663&preview=true",
+      "sources": [
+        {
+          "label": "Native object types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L10-L15"
+        },
+        {
+          "label": "Native ordinary kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L665-L824"
+        }
+      ]
+    },
+    {
       "title": "Wands",
       "existing_sidebar_link": null,
       "ledger_id": "cat/wands",
@@ -710,28 +730,6 @@
         {
           "label": "Native shop stock",
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
-        }
-      ]
-    },
-    {
-      "title": "Weapons",
-      "existing_sidebar_link": null,
-      "ledger_id": "cat/weapons",
-      "page_id": 1879,
-      "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1879&preview=true",
-      "sources": [
-        {
-          "label": "Native weapon kinds and allocation",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
-        },
-        {
-          "label": "Native fixed artifacts",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
-        },
-        {
-          "label": "Native command descriptions",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/command.rst"
         }
       ]
     }
@@ -809,5 +807,21 @@
     "verification": "Read back complete QA draft bodies, index, scoped shared sidebar. Production unchanged; no signed-in browser visual check."
   },
   "review_note": "All 30 native Angband 4.2.6 child drafts linked in both QA indexes. Gods remains an editorial review item: vanilla Angband has no selectable deity roster; draft explains that scope. No approval presumed, no QA drafts published, no production change.",
-  "qa_index_preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=1679&preview=true"
+  "qa_index_preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=1679&preview=true",
+  "retired_qa_drafts": [
+    {
+      "page_id": 1877,
+      "title": "Items",
+      "replacement_page": 1679
+    },
+    {
+      "page_id": 1879,
+      "title": "Weapons",
+      "replacement_pages": [
+        2665,
+        2662,
+        2663
+      ]
+    }
+  ]
 }

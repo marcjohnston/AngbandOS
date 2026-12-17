@@ -143,13 +143,13 @@ The player-facing reference for reusable game systems and mechanics. It explains
 
 ### 6. Angband Catalog
 
-A Catalog overview is an index of identifiable, source-backed entries, not a general mechanics chapter. Give each real native entry its own canonical detail article. Spells and Monsters are catalogable entries even though they are not inventory objects: use one page per native monster and per class-specific spell record, including variant spell costs and effects rather than merging by display name. Show related cross-index links without creating duplicate articles. If a proposed overview has no identifiable native entries, treat it as a Game Reference candidate or an explicit scope note; do not invent a roster. Ability Scores placement remains under review. Game Reference remains scoped to AngbandOS implementation, so do not move vanilla data into it as if it described AngbandOS.
+A Catalog overview is an index of identifiable, source-backed entries, not a general mechanics chapter. Give each real native entry its own canonical detail article. Spells and Monsters are catalogable entries even though they are not inventory objects: use one page per native monster and per class-specific spell record, including variant spell costs and effects rather than merging by display name. Show related cross-index links without creating duplicate articles. If a proposed overview has no identifiable native entries, treat it as a Game Reference candidate or an explicit scope note; do not invent a roster. **Abilities** indexes the five native stats. Keep the structure flat: section → class → entry. Do not add generic Items or Weapons parents. Swords, Polearms and Hafted Weapons sit alongside Digging Tools and Bows and Launchers. Use native base types, including axes under Polearms. Game Reference remains scoped to AngbandOS implementation, so do not move vanilla data into it as if it described AngbandOS.
 
 A game-specific reference for native Angband entities, including applicable hidden, rare, disabled, inaccessible and unused entities. Use official Angband documentation and native Angband source, data and game behavior; do not use the current AngbandOS pack. Review calculations one at a time with the mechanic or entity they describe; do not assume a common formulas destination.
 
 | # | Article | Summary |
 |---:|---|---|
-| 1 | Ability Scores | Catalogs individual ability scores and their numerical effects and tables. |
+| 1 | Abilities | Catalogs individual ability scores and their numerical effects and tables. |
 | 2 | Ammunition | Lists and describes shots, arrows, and bolts. |
 | 3 | Amulets | Lists and describes the game's amulets and their properties. |
 | 4 | Armor | Lists protective equipment, including body armor, cloaks, shields, helmets, crowns, gloves, and boots. |
@@ -158,27 +158,28 @@ A game-specific reference for native Angband entities, including applicable hidd
 | 7 | Character Classes | Lists native Angband character classes and describes their defining characteristics and game-specific abilities. |
 | 8 | Chests | Lists chests and their game-specific properties. |
 | 9 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
-| 10 | Fixed Artifacts | Lists the game's fixed artifacts, including their properties and lore. |
-| 11 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
-| 12 | Food and Mushrooms | Lists food items and mushrooms. |
-| 13 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
-| 14 | Gold and Treasure | Describes gold, gems, and other treasure objects. |
-| 15 | Items | Introduces the game's item families and provides navigation to the item-class catalog. |
-| 16 | Light Sources | Lists torches, lanterns, and other light sources. |
-| 17 | Miscellaneous Objects | Lists other general object types that do not fit the main item families. |
-| 18 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
-| 19 | Potions | Lists and describes the potions available in the game. |
-| 20 | Quests | Catalogs configured quests, types, objectives and rewards. |
-| 21 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
-| 22 | Rare Enhancements | Lists and describes rare enhancements that can appear on items, including their distinctive properties and effects. |
-| 23 | Rings | Lists the game's rings and their properties. |
-| 24 | Rods | Lists and describes the rods available in the game. |
-| 25 | Scrolls | Lists and describes the scrolls available in the game. |
-| 26 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
-| 27 | Staffs | Lists and describes the staffs available in the game. |
-| 28 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
-| 29 | Wands | Lists and describes the wands available in the game. |
-| 30 | Weapons | Lists melee weapons, including hafted weapons, polearms, and swords. |
+| 10 | Ego Items | Indexes native ego-item definitions and their eligible base kinds and effects. |
+| 11 | Fixed Artifacts | Lists the game's fixed artifacts, including their properties and lore. |
+| 12 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
+| 13 | Food and Mushrooms | Lists food items and mushrooms. |
+| 14 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
+| 15 | Gold and Treasure | Describes gold, gems, and other treasure objects. |
+| 16 | Hafted Weapons | Lists native hafted weapon kinds, including whips, flails, maces, and hammers. |
+| 17 | Light Sources | Lists torches, lanterns, and other light sources. |
+| 18 | Miscellaneous Objects | Lists other general object types that do not fit the main item families. |
+| 19 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
+| 20 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
+| 21 | Potions | Lists and describes the potions available in the game. |
+| 22 | Quests | Catalogs configured quests, types, objectives and rewards. |
+| 23 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
+| 24 | Rings | Lists the game's rings and their properties. |
+| 25 | Rods | Lists and describes the rods available in the game. |
+| 26 | Scrolls | Lists and describes the scrolls available in the game. |
+| 27 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
+| 28 | Staffs | Lists and describes the staffs available in the game. |
+| 29 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
+| 30 | Swords | Lists native sword kinds, including daggers and other blades. |
+| 31 | Wands | Lists and describes the wands available in the game. |
 
 ### 7. Game Designer
 

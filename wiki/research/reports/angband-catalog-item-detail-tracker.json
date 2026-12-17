@@ -1674,6 +1674,481 @@
         "src/player-attack.c#L54-L78",
         "lib/gamedata/ego_item.txt#L562-L688"
       ]
+    },
+    {
+      "class": "Hafted Weapons",
+      "parent_id": 2665,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "ordinary_records": [
+        {
+          "name": "Whip",
+          "source_line": 830
+        },
+        {
+          "name": "Ball-and-Chain",
+          "source_line": 842
+        },
+        {
+          "name": "Morning Star",
+          "source_line": 853
+        },
+        {
+          "name": "Flail",
+          "source_line": 865
+        },
+        {
+          "name": "Two-Handed Great Flail",
+          "source_line": 877
+        },
+        {
+          "name": "Mace",
+          "source_line": 892
+        },
+        {
+          "name": "Lead-Filled Mace",
+          "source_line": 903
+        },
+        {
+          "name": "Quarterstaff",
+          "source_line": 915
+        },
+        {
+          "name": "Throwing Hammer",
+          "source_line": 927
+        },
+        {
+          "name": "War Hammer",
+          "source_line": 939
+        },
+        {
+          "name": "Maul",
+          "source_line": 950
+        },
+        {
+          "name": "Great Hammer",
+          "source_line": 961
+        },
+        {
+          "name": "Mace of Disruption",
+          "source_line": 972
+        }
+      ],
+      "fixed_artifacts": [
+        {
+          "name": "of Gothmog",
+          "source_line": 701
+        },
+        {
+          "name": "of Fundin Bluecloak",
+          "source_line": 723
+        },
+        {
+          "name": "'Bloodspike'",
+          "source_line": 740
+        },
+        {
+          "name": "'Firestar'",
+          "source_line": 757
+        },
+        {
+          "name": "'Totila'",
+          "source_line": 772
+        },
+        {
+          "name": "'Thunderfist'",
+          "source_line": 789
+        },
+        {
+          "name": "'Taratol'",
+          "source_line": 808
+        },
+        {
+          "name": "'Nar-i-vagil'",
+          "source_line": 825
+        },
+        {
+          "name": "'Eriril'",
+          "source_line": 839
+        },
+        {
+          "name": "of Olórin",
+          "source_line": 855
+        },
+        {
+          "name": "of Aulë",
+          "source_line": 877
+        },
+        {
+          "name": "'Deathwreaker'",
+          "source_line": 898
+        },
+        {
+          "name": "'Turmil'",
+          "source_line": 1259
+        },
+        {
+          "name": "'Grond'",
+          "source_line": 2406
+        }
+      ],
+      "notes": "Mighty Hammer: internal base for Grond; source object.txt line 5279, not an ordinary drop."
+    },
+    {
+      "class": "Polearms",
+      "parent_id": 2662,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "ordinary_records": [
+        {
+          "name": "Spear",
+          "source_line": 989
+        },
+        {
+          "name": "Awl-Pike",
+          "source_line": 1002
+        },
+        {
+          "name": "Trident",
+          "source_line": 1015
+        },
+        {
+          "name": "Halberd",
+          "source_line": 1026
+        },
+        {
+          "name": "Pike",
+          "source_line": 1039
+        },
+        {
+          "name": "Throwing Axe",
+          "source_line": 1054
+        },
+        {
+          "name": "Beaked Axe",
+          "source_line": 1067
+        },
+        {
+          "name": "Broad Axe",
+          "source_line": 1078
+        },
+        {
+          "name": "Battle Axe",
+          "source_line": 1089
+        },
+        {
+          "name": "Lochaber Axe",
+          "source_line": 1100
+        },
+        {
+          "name": "Great Axe",
+          "source_line": 1111
+        },
+        {
+          "name": "Scythe",
+          "source_line": 1126
+        },
+        {
+          "name": "Glaive",
+          "source_line": 1138
+        },
+        {
+          "name": "Lance",
+          "source_line": 1150
+        },
+        {
+          "name": "Scythe of Slicing",
+          "source_line": 1161
+        },
+        {
+          "name": "Lucerne Hammer",
+          "source_line": 1173
+        }
+      ],
+      "fixed_artifacts": [
+        {
+          "name": "'Aiglos'",
+          "source_line": 924
+        },
+        {
+          "name": "of Oromë",
+          "source_line": 944
+        },
+        {
+          "name": "'Nimloth'",
+          "source_line": 963
+        },
+        {
+          "name": "of Melkor",
+          "source_line": 980
+        },
+        {
+          "name": "of Wrath",
+          "source_line": 996
+        },
+        {
+          "name": "of Ulmo",
+          "source_line": 1013
+        },
+        {
+          "name": "'Osondir'",
+          "source_line": 1031
+        },
+        {
+          "name": "'Til-i-arc'",
+          "source_line": 1047
+        },
+        {
+          "name": "of Théoden",
+          "source_line": 1065
+        },
+        {
+          "name": "of Húrin",
+          "source_line": 1081
+        },
+        {
+          "name": "'Barukkheled'",
+          "source_line": 1104
+        },
+        {
+          "name": "of Balli Stonehand",
+          "source_line": 1121
+        },
+        {
+          "name": "'Lotharang'",
+          "source_line": 1138
+        },
+        {
+          "name": "'Mundwine'",
+          "source_line": 1154
+        },
+        {
+          "name": "of Durin",
+          "source_line": 1170
+        },
+        {
+          "name": "of Eönwë",
+          "source_line": 1191
+        },
+        {
+          "name": "'Avavir'",
+          "source_line": 1212
+        },
+        {
+          "name": "of Pain",
+          "source_line": 1230
+        },
+        {
+          "name": "of the Eorlingas",
+          "source_line": 1242
+        }
+      ]
+    },
+    {
+      "class": "Swords",
+      "parent_id": 2663,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "ordinary_records": [
+        {
+          "name": "Dagger",
+          "source_line": 665
+        },
+        {
+          "name": "Main Gauche",
+          "source_line": 677
+        },
+        {
+          "name": "Rapier",
+          "source_line": 688
+        },
+        {
+          "name": "Short Sword",
+          "source_line": 699
+        },
+        {
+          "name": "Cutlass",
+          "source_line": 710
+        },
+        {
+          "name": "Tulwar",
+          "source_line": 722
+        },
+        {
+          "name": "Scimitar",
+          "source_line": 733
+        },
+        {
+          "name": "Long Sword",
+          "source_line": 744
+        },
+        {
+          "name": "Broad Sword",
+          "source_line": 756
+        },
+        {
+          "name": "Bastard Sword",
+          "source_line": 767
+        },
+        {
+          "name": "Katana",
+          "source_line": 779
+        },
+        {
+          "name": "Zweihander",
+          "source_line": 791
+        },
+        {
+          "name": "Executioner's Sword",
+          "source_line": 802
+        },
+        {
+          "name": "Blade of Chaos",
+          "source_line": 813
+        }
+      ],
+      "fixed_artifacts": [
+        {
+          "name": "'Angrist'",
+          "source_line": 180
+        },
+        {
+          "name": "'Narthanc'",
+          "source_line": 198
+        },
+        {
+          "name": "'Nimthanc'",
+          "source_line": 212
+        },
+        {
+          "name": "'Dethanc'",
+          "source_line": 226
+        },
+        {
+          "name": "of Rilia",
+          "source_line": 240
+        },
+        {
+          "name": "'Belangil'",
+          "source_line": 257
+        },
+        {
+          "name": "of Azaghâl",
+          "source_line": 273
+        },
+        {
+          "name": "of Maedhros",
+          "source_line": 290
+        },
+        {
+          "name": "'Forasgil'",
+          "source_line": 306
+        },
+        {
+          "name": "'Careth Asdriag'",
+          "source_line": 319
+        },
+        {
+          "name": "'Sting'",
+          "source_line": 336
+        },
+        {
+          "name": "'Dagmor'",
+          "source_line": 355
+        },
+        {
+          "name": "'Gondricam'",
+          "source_line": 370
+        },
+        {
+          "name": "'Haradekket'",
+          "source_line": 385
+        },
+        {
+          "name": "'Ringil'",
+          "source_line": 401
+        },
+        {
+          "name": "'Andúril'",
+          "source_line": 423
+        },
+        {
+          "name": "'Anguirel'",
+          "source_line": 444
+        },
+        {
+          "name": "'Elvagil'",
+          "source_line": 462
+        },
+        {
+          "name": "'Aranrúth'",
+          "source_line": 477
+        },
+        {
+          "name": "'Glamdring'",
+          "source_line": 495
+        },
+        {
+          "name": "'Aeglin'",
+          "source_line": 512
+        },
+        {
+          "name": "'Orcrist'",
+          "source_line": 530
+        },
+        {
+          "name": "'Calris'",
+          "source_line": 547
+        },
+        {
+          "name": "of Éowyn",
+          "source_line": 567
+        },
+        {
+          "name": "'Aglarang'",
+          "source_line": 585
+        },
+        {
+          "name": "'Gurthang'",
+          "source_line": 599
+        },
+        {
+          "name": "'Zarcuthra'",
+          "source_line": 616
+        },
+        {
+          "name": "'Mormegil'",
+          "source_line": 640
+        },
+        {
+          "name": "'Crisdurian'",
+          "source_line": 658
+        },
+        {
+          "name": "'Doomcaller'",
+          "source_line": 677
+        }
+      ]
+    },
+    {
+      "class": "Abilities",
+      "parent_id": 1801,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_records": [
+        "STR",
+        "INT",
+        "WIS",
+        "DEX",
+        "CON"
+      ]
+    },
+    {
+      "class": "Ego Items",
+      "parent_id": 1889,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_record_count": 107
     }
   ],
   "queue_next": [
