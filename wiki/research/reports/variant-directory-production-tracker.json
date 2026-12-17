@@ -914,17 +914,64 @@
     },
     {
       "name": "Easyband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2447,
       "release_date": null,
       "research_files": [],
       "identity_research": {
-        "status": "primary-archive-checked",
-        "finding": "Andres Zanzani signed the original version note June 25, 2001. The splash shows 2.3 and credits Angband 2.9.3 and GSN2Band10; check exact gameplay deltas and distinguish dated notes from distribution.",
+        "status": "verified-with-unknowns",
+        "finding": "Title screen and signed introduction verify Andres Zanzani and archived version 2.3. Ring of Tulkas and named amulets compared against native Angband 2.9.3. No immediate GSN2Band10 comparison; examples not attributed as original Easyband changes.",
         "sources": [
-          "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/help/version.txt"
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/file/news.txt#L3-L17",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/help/version.txt#L1-L24",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/edit/a_info.txt#L173-L180",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/edit/a_info.txt#L261-L282",
+          "https://github.com/angband/angband/blob/v2.9.3/lib/edit/artifact.txt",
+          "https://rephial.org/release/2.9.3"
         ]
-      }
+      },
+      "author": "Andres Zanzani",
+      "current_maintainer": null,
+      "current_version": "2.3 (archived)",
+      "last_maintained_date": null,
+      "release_date_precision": "first public release date unverified",
+      "earliest_public_evidence": "Archived 2.3 splash and June 25, 2001 author note; publication timing unknown.",
+      "parent_variant": "Credits GSN2Band10 and Angband 2.9.3; exact fork revision unknown.",
+      "classification": "Historical gameplay variant",
+      "description": "Andres Zanzani’s personal Angband variant, inspired by editing item data and changing how familiar equipment plays.",
+      "notable_differences": [
+        "Changed artifact rewards - Compared with vanilla Angband 2.9.3, the archived Ring of Tulkas is assigned to a shallower native depth and grants a speed bonus while worn, in addition to its haste activation.",
+        "More named amulets - The 2.3 archive includes the Amulet of Faramir, which can frighten a monster when activated, and the Amulet of Boromir, which can damage monsters through its activation. Neither has a record in the vanilla 2.9.3 artifact list."
+      ],
+      "sources": [
+        {
+          "label": "Original 2.3 title screen and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/file/news.txt#L3-L17"
+        },
+        {
+          "label": "Andres Zanzani’s introduction, dated June 25, 2001",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/help/version.txt#L1-L24"
+        },
+        {
+          "label": "Easyband Ring of Tulkas",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/edit/a_info.txt#L173-L180"
+        },
+        {
+          "label": "Easyband Faramir and Boromir amulets",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/edit/a_info.txt#L261-L282"
+        },
+        {
+          "label": "Vanilla Angband 2.9.3 artifact records",
+          "url": "https://github.com/angband/angband/blob/v2.9.3/lib/edit/artifact.txt"
+        },
+        {
+          "label": "Official Angband 2.9.3 release history",
+          "url": "https://rephial.org/release/2.9.3"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2447&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original credits and signed note, artifact comparisons against official tagged Angband, rendered QA draft and scoped navigation. Runtime and signed-in browser not tested."
     },
     {
       "name": "Eband",
@@ -4020,8 +4067,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 82,
-    "verified": "PAngband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged."
+    "canonical_children": 83,
+    "verified": "Easyband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -4427,6 +4474,27 @@
       2444
     ],
     "verification": "PAngband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged.",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "a753585a2ee53a5296360d25b74481ae3f8be78a",
+      "9247fa719ddfd9892a728adc39c25387e2e7fd31",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "92f1ab270326755d49f695c2207c77735354bf56",
+      "43259b19c43bfe8e85a4333c559572af556e6201",
+      "a2a75acad1d751edb46e4258981dc26ab55bec21",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ]
+  },
+  "batch_34": {
+    "scope": "Easyband",
+    "page_ids": [
+      2447
+    ],
+    "verification": "Easyband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged.",
     "owner_blobs": [
       "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
