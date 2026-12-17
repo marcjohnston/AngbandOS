@@ -810,10 +810,47 @@
     },
     {
       "name": "Gumband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2069,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Joseph William “Gumby” Dixon",
+      "current_maintainer": null,
+      "last_documented_maintainer": "R. Dan Henry (last documented maintainer)",
+      "current_version": "2.3.2 (latest verified archived version)",
+      "last_maintained_date": "2010-01-20",
+      "classification": "Distinct Angband variant, historical releases",
+      "parent_variant": "Zangband 2.1.1c",
+      "earliest_public_evidence": "Dixon uploaded 2.1.3 on March 3, 2001 and identifies an earlier 2.1.2b. Exact debut unverified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Gumband",
+      "website_url": null,
+      "description": "A Zangband fork that puts Michael Moorcock’s multiverse and its three Sword Rulers at the center of the campaign.",
+      "notable_differences": [
+        "Three Sword Rulers - The boss sequence is built around Arioch, Xiombarg, and Mabelrode rather than vanilla Angband’s endgame.",
+        "Moorcock’s worlds in the dungeon - Later updates recast creatures and gear around the Eternal Champion setting, including the Gambolt as Martian cat-folk and a new Mirror of Truth artifact.",
+        "An optional head start - Dixon’s 2.1.3 notes introduce a start with lightly enchanted gear, with a score penalty for taking it."
+      ],
+      "sources": [
+        {
+          "label": "Dixon and Henry’s shipped project history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/dc8b0c26db9aa41c7e49019af7879deefe62d8e1/lib/help/version.txt"
+        },
+        {
+          "label": "Dixon’s 2.1.3 upload announcement and quick-start details",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/LCjXQocW7-U"
+        },
+        {
+          "label": "Bosses, setting, baseline and dated changes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/dc8b0c26db9aa41c7e49019af7879deefe62d8e1/changes.txt"
+        },
+        {
+          "label": "Archived 2.3.2 version constants",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/dc8b0c26db9aa41c7e49019af7879deefe62d8e1/src/defines.h#L31-L42"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2069&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer material, archived source and contemporary records checked. Exact draft and scoped index/sidebar markup verified via WordPress readback. No signed-in visual or gameplay test."
     },
     {
       "name": "GWAngband",
@@ -1045,10 +1082,55 @@
     },
     {
       "name": "Kamband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2067,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Ivan Tkatchev",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Ivan Tkatchev (last documented original developer)",
+      "current_version": "2.1 “Combustible” (original release archive)",
+      "last_maintained_date": null,
+      "classification": "Distinct Angband variant, historical releases",
+      "parent_variant": "KAngband; early release genealogy reports 2.8.2c",
+      "earliest_public_evidence": "A contemporary discussion documents existing source in October 1998. Changelog starts at 0.1. Secondary chronology dates 0.1 to January 31, 1998; original announcement not located.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Kamband",
+      "website_url": "https://sourceforge.net/projects/kamband/files/",
+      "description": "A KAngband offshoot with equipment wear, alchemy, dungeon religions, and unusual character builds.",
+      "notable_differences": [
+        "Equipment does not last forever - Weapons can wear down or break, food can spoil, and even powerful items are not permanent. The 2.1 guide treats this churn as a reason to rely on character abilities, not just gear.",
+        "Altars, obligations, and rewards - Offerings can bind your character to a deity. Favor can fall when neglected, and the Avatar class can receive deity-specific tasks.",
+        "Recipes and allies - Alchemy combines ingredients into useful items and records learned recipes. Pets fight alongside the character and can respond to orders."
+      ],
+      "sources": [
+        {
+          "label": "Historical variant FAQ for authorship and KAngband ancestry",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        },
+        {
+          "label": "Contemporary discussion of Kamband source and developer replies",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/Yw6CSh9rECg"
+        },
+        {
+          "label": "Original release archive",
+          "url": "https://sourceforge.net/projects/kamband/files/"
+        },
+        {
+          "label": "Tkatchev’s 2.1 player guide",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e082d1de539c14cc933200cf5c12a6c45a4d497f/lib/help/kamband.txt"
+        },
+        {
+          "label": "Shipped release history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e082d1de539c14cc933200cf5c12a6c45a4d497f/README"
+        },
+        {
+          "label": "Separate Termux port",
+          "url": "https://github.com/RatScratcher/Kamband-termux"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2067&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer material, archived source and contemporary records checked. Exact draft and scoped index/sidebar markup verified via WordPress readback. No signed-in visual or gameplay test."
     },
     {
       "name": "KAngband",
@@ -1811,10 +1893,51 @@
     },
     {
       "name": "TinyAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2068,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "iks (original project); English edition credits iks and PaulBlay",
+      "current_maintainer": null,
+      "last_documented_maintainer": "iks (last documented upstream release publisher)",
+      "current_version": "1.0.1 (Japanese upstream); 0.0.3a on English project page",
+      "last_maintained_date": "2014-12-24",
+      "classification": "Distinct Angband variant, historical releases",
+      "parent_variant": "XAngband 1.3.0",
+      "earliest_public_evidence": "Upstream history names 0.0.0, not dated; recorded play of 0.0.3 by April 2009. Exact first public release unverified.",
+      "repository_url": "https://github.com/iks3/tinyangband",
+      "website_url": "https://iks3.github.io/tinyangband/index.html",
+      "description": "An XAngband fork that compresses the road to Morgoth to a 27-level dungeon.",
+      "notable_differences": [
+        "A 27-level campaign - Morgoth awaits on dungeon level 27. The project was designed to make a complete run shorter rather than simply turning the same long campaign into a harder one.",
+        "Text and optional tiles - The project offers a character display as well as tiles. Its Japanese history records 8×8 tile support in 0.0.1 and the addition of 24×24 tiles in 1.0.0.",
+        "Roguelike keys by default - The Japanese project guide sets the letter-based layout as the default and documents how to switch to the original numeric keypad layout."
+      ],
+      "sources": [
+        {
+          "label": "Original Japanese site, Windows 1.0.1, and controls",
+          "url": "https://iks3.github.io/tinyangband/index.html"
+        },
+        {
+          "label": "English edition, credits, and campaign target",
+          "url": "https://iks3.github.io/tinyangband/eng.html"
+        },
+        {
+          "label": "Shipped history identifying XAngband 1.3.0 and tile milestones",
+          "url": "https://github.com/iks3/tinyangband/blob/d221733ef495ff05d35323f0fcb775bfa2501d21/lib/help/jversion.txt"
+        },
+        {
+          "label": "Upstream version constants",
+          "url": "https://github.com/iks3/tinyangband/blob/d221733ef495ff05d35323f0fcb775bfa2501d21/src/defines.h#L20-L52"
+        },
+        {
+          "label": "Player-submitted 0.0.3 record in the April 2009 ladder listing",
+          "url": "https://angband.live/ladder-browse.php?o=314&s=3"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2068&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer material, archived source and contemporary records checked. Exact draft and scoped index/sidebar markup verified via WordPress readback. No signed-in visual or gameplay test."
     },
     {
       "name": "ToME",
@@ -2200,7 +2323,8 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "chapter_breadcrumbs": 20,
+    "canonical_child_pages": 44,
+    "new_chapter_breadcrumbs": 3,
     "angbandos_featured_media_preserved": 1711,
     "production_unchanged": true
   },
@@ -2346,6 +2470,20 @@
       "FayAngband and FAangband are distinct; 1.2 author discussion is not proof of a release.",
       "DrAngband 2.9.9c is documented in play, distinct from the archived 2.9.9 snapshot.",
       "Ironband and Quickband are different Antoine projects; first public dates not inferred from later builds."
+    ]
+  },
+  "batch_19": {
+    "scope": "Gumband, Kamband, TinyAngband",
+    "page_ids": [
+      2067,
+      2068,
+      2069
+    ],
+    "verification": "Three exact QA draft bodies and newly linked titles verified in directory and scoped sidebar; 44 canonical child pages. Existing AngbandOS author, published status and featured image confirmed; genealogy and production untouched.",
+    "notes": [
+      "Gumband’s 2.3.2 changelog update date is not asserted as its first download date.",
+      "Kamband Termux is a later port of 2.1, not a new official release.",
+      "TinyAngband’s upstream 1.0.1 and English site’s 0.0.3a are two distributions of one project; debut exact dates unverified."
     ]
   }
 }
