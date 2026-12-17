@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Game Designer build-out: verified configuration type overviews and exposed property references on Wiki QA; official production promotion is separate.",
   "status": "in progress",
-  "development_target": "560939ece6006dbfc0b29d5e796d16599544bf48",
+  "development_target": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
   "production_target": null,
   "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
   "navigation": {
@@ -12,7 +12,7 @@
       "Property",
       "Description"
     ],
-    "sidebar_content_hash": "1222c82a43684b739677297cbd656ac3af563ae1",
+    "sidebar_content_hash": "579a7ff8a8bd2a94f5fcf587355226d6cde5e1c7",
     "property_order": [
       "Character",
       "Color",
@@ -501,6 +501,151 @@
       "GeneratedDate": "2026-12-17T22:19:01.356Z",
       "VerifiedDate": "2026-12-17T22:19:01.356Z",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Attribute Filters",
+      "wp_id": 2607,
+      "WordPressStatus": "publish",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/AttributeFilter.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/AttributeFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs"
+      ],
+      "SourceSymbols": [
+        "AttributeFilterGameConfiguration",
+        "AttributeFilter.Test",
+        "AttributeFilter.Bind",
+        "ItemFilter.Test"
+      ],
+      "SourceCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "VerifiedCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "GeneratedDate": "2026-12-17T22:47:15Z",
+      "VerifiedDate": "2026-12-17T22:47:15Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Attribute Filters"
+    },
+    {
+      "title": "Bitwise Or Attribute Filter Bindings",
+      "wp_id": 2767,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2767&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters-bitwise-or-attribute-filter-bindings/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/AttributeFilter.cs",
+        "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/BitwiseOrEffectiveAttributeValue.cs",
+        "AngbandOS.GamePacks.Cthangband/AttributeFilters/CanBlessAndFalseBlessedItemFilterAttributeFilter.cs"
+      ],
+      "SourceSymbols": [
+        "AttributeFilterGameConfiguration.BitwiseOrAttributeFilterBindings",
+        "AttributeFilter.Bind",
+        "AttributeFilter.Test",
+        "AttributeFilter.ToJson"
+      ],
+      "SourceCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "VerifiedCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "GeneratedDate": "2026-12-17T22:47:15Z",
+      "VerifiedDate": "2026-12-17T22:47:15Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Attribute Filters"
+    },
+    {
+      "title": "Boolean Attribute Filter Bindings",
+      "wp_id": 2765,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2765&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters-boolean-attribute-filter-bindings/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/AttributeFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/AttributeFilter.cs"
+      ],
+      "SourceSymbols": [
+        "AttributeFilterGameConfiguration.BoolAttributeFilterBindings",
+        "AttributeFilter.Bind",
+        "AttributeFilter.Test",
+        "AttributeFilter.ToJson"
+      ],
+      "SourceCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "VerifiedCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "GeneratedDate": "2026-12-17T22:47:15Z",
+      "VerifiedDate": "2026-12-17T22:47:15Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Attribute Filters"
+    },
+    {
+      "title": "Summation Attribute Filter Bindings",
+      "wp_id": 2766,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2766&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters-summation-attribute-filter-bindings/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/AttributeFilter.cs",
+        "AngbandOS.GamePacks.Cthangband/AttributeFilters/AttacksItemIdentificationAttributeFilter.cs"
+      ],
+      "SourceSymbols": [
+        "AttributeFilterGameConfiguration.SummationAttributeFilterBindings",
+        "AttributeFilter.Bind",
+        "AttributeFilter.Test",
+        "AttributeFilter.ToJson"
+      ],
+      "SourceCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "VerifiedCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "GeneratedDate": "2026-12-17T22:47:15Z",
+      "VerifiedDate": "2026-12-17T22:47:15Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Attribute Filters"
+    },
+    {
+      "title": "Activation Attribute Non-Null",
+      "wp_id": 2769,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2769&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters-activation-attribute-non-null/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/AttributeFilter.cs",
+        "AngbandOS.GamePacks.Cthangband/AttributeFilters/ActivationItemIdentificationAttributeFilter.cs"
+      ],
+      "SourceSymbols": [
+        "AttributeFilterGameConfiguration.ActivationAttributeNonNull",
+        "AttributeFilter.Bind",
+        "AttributeFilter.Test",
+        "AttributeFilter.ToJson"
+      ],
+      "SourceCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "VerifiedCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "GeneratedDate": "2026-12-17T22:47:15Z",
+      "VerifiedDate": "2026-12-17T22:47:15Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Attribute Filters"
+    },
+    {
+      "title": "Artifact Bias Attribute Non-Null",
+      "wp_id": 2768,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2768&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/attribute-filters-artifact-bias-attribute-non-null/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AttributeFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/AttributeFilter.cs",
+        "AngbandOS.GamePacks.Cthangband/AttributeFilters/ArtifactBiasItemIdentificationAttributeFilter.cs"
+      ],
+      "SourceSymbols": [
+        "AttributeFilterGameConfiguration.ArtifactBiasAttributeNonNull",
+        "AttributeFilter.Bind",
+        "AttributeFilter.Test",
+        "AttributeFilter.ToJson"
+      ],
+      "SourceCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "VerifiedCommitSha": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+      "GeneratedDate": "2026-12-17T22:47:15Z",
+      "VerifiedDate": "2026-12-17T22:47:15Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Attribute Filters"
     }
   ],
   "verification": {
@@ -604,6 +749,17 @@
         2714
       ],
       "status": "verified in QA; property drafts pending review"
+    },
+    "Attribute Filters": {
+      "overview": 2607,
+      "property_pages": [
+        2767,
+        2765,
+        2766,
+        2769,
+        2768
+      ],
+      "status": "verified in QA by exact WordPress readback; property drafts pending review"
     }
   },
   "verification_notes": {
@@ -611,6 +767,11 @@
       "Monster-to-monster action text is formatted but the visible log does not use it.",
       "Miss-message flags differ across player and monster targets.",
       "No runtime display consumer verified for Attack.KnowledgeAction."
+    ],
+    "Attribute Filters": [
+      "Boolean Attribute Filter Bindings is exposed in configuration metadata but not copied, bound, tested, or exported in the current runtime.",
+      "Bitwise-OR describes how modifiers combine into one effective flag; separate binding rows are all required to match.",
+      "Exact WordPress content readback only; no browser, live gameplay or production verification."
     ]
   }
 }
