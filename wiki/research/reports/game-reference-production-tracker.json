@@ -1282,7 +1282,7 @@
       "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
     },
     {
-      "title": "Line of Sight",
+      "title": "Line of Sight / LOS",
       "ledger_id": "gr/line-of-sight",
       "page_id": 1950,
       "state": "qa-draft-linked",
@@ -1379,7 +1379,7 @@
       "verification_scope": "Inspected relevant pinned dev engine and display paths. No new runtime test; no formulas published."
     },
     {
-      "title": "Melee",
+      "title": "Melee Combat",
       "ledger_id": "gr/melee",
       "page_id": 1941,
       "state": "qa-draft-linked",
@@ -2182,6 +2182,49 @@
       "generated_date": "2026-12-17",
       "verified_date": "2026-12-17",
       "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
+    },
+    {
+      "title": "Sums of Products",
+      "ledger_id": null,
+      "page_id": 2726,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2726&preview=true",
+      "sources": [
+        {
+          "label": "Conditional evaluator: grouping, polarity, and any matching group",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Singletons/Conditional.cs#L83-L106"
+        },
+        {
+          "label": "Conditional scripts and widgets",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Singletons/ConditionalScript.cs#L71-L103"
+        },
+        {
+          "label": "Widget selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Singletons/ConditionalWidget.cs#L83-L102"
+        },
+        {
+          "label": "Game expression language",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs#L19-L48"
+        },
+        {
+          "label": "Dice-roll evaluation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/783e3556f4f764870a3b7d973f79609563937b37/AngbandOS.Core/Expressions/DiceRollInfixExpression.cs#L25-L65"
+        },
+        {
+          "label": "Boolean truth tables and normal forms (Cornell University)",
+          "url": "https://www.cs.cornell.edu/courses/cs3410/2025fa/lectures/06_laeufer.pdf#page=63"
+        },
+        {
+          "label": "Polynomial multiplication (OpenStax)",
+          "url": "https://openstax.org/books/college-algebra/pages/1-4-polynomials"
+        }
+      ],
+      "source_commit_sha": "783e3556f4f764870a3b7d973f79609563937b37",
+      "verified_commit_sha": "783e3556f4f764870a3b7d973f79609563937b37",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "New topic outside the original verification ledger; pinned source inspection and independent Boolean/arithmetic references. No runtime tests or specific game formulas."
     },
     {
       "title": "Targeting",

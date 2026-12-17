@@ -107,10 +107,10 @@ The player-facing reference for reusable game systems and mechanics. It explains
 | 34 | Item Knowledge | Explains known and unknown item properties and attributes. |
 | 35 | Items | Introduces item kinds, generation, rarity, and item state; links to Ego Items, Random Artifacts, and Fixed Artifacts. |
 | 36 | Light and Darkness | Explains how illumination and darkness affect what characters can see and how they explore. |
-| 37 | Line of Sight | Explains how walls, terrain, and other obstructions affect visibility. |
+| 37 | Line of Sight / LOS | Explains how walls, terrain, and other obstructions affect visibility. |
 | 38 | Magical Devices | Explains the character capability used to operate magical devices and the factors that influence successful use. |
 | 39 | Map Knowledge | Explains how explored areas and discovered information appear on the player's map. |
-| 40 | Melee | Explains how characters make close-range attacks against adjacent creatures. |
+| 40 | Melee Combat | Explains how characters make close-range attacks against adjacent creatures. |
 | 41 | Messages and Notifications | Explains how the game communicates events, warnings, and action results to the player. |
 | 42 | Monster Behavior | Explains how monsters perceive their surroundings, make decisions, move, attack, use abilities, and respond to the player and environment. |
 | 43 | Monster Drops | Explains how monsters yield items and rewards. |
@@ -132,14 +132,15 @@ The player-facing reference for reusable game systems and mechanics. It explains
 | 59 | Speed | Explains how speed affects the rate at which actors receive opportunities to act. |
 | 60 | Stealth | Explains the character's ability to move without attracting attention and how stealth affects creature awareness and encounters. |
 | 61 | Stores | Explains store mechanics, merchandise and transactions conceptually. |
-| 62 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
-| 63 | Terrain | Explains how characters interact with terrain and environmental features. |
-| 64 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
-| 65 | Towns | Explains town facilities and their role in gameplay. |
-| 66 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
-| 67 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
-| 68 | Visibility | Explains when locations and creatures are visible to the player. |
-| 69 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
+| 62 | Sums of Products | Explains Boolean groups of conditions, how AngbandOS evaluates them, and how the arithmetic meaning differs. |
+| 63 | Targeting | Explains targeting mechanics, restrictions and valid targets. |
+| 64 | Terrain | Explains how characters interact with terrain and environmental features. |
+| 65 | Timed Effects | Explains how temporary effects begin, persist, influence gameplay, and expire. |
+| 66 | Towns | Explains town facilities and their role in gameplay. |
+| 67 | Traps | Explains how traps are encountered, detected, triggered, and affect characters. |
+| 68 | Turn Scheduling and Energy | Explains the turn-based system, actor turns, action energy, and how actors receive opportunities to act. |
+| 69 | Visibility | Explains when locations and creatures are visible to the player. |
+| 70 | Wilderness | Explains how characters travel through and explore areas outside town and dungeon levels. |
 
 ### 6. Angband Catalog
 
