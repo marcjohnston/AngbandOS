@@ -1990,6 +1990,219 @@
       ]
     },
     {
+      "class": "Digging Tools",
+      "parent_id": 1806,
+      "articles": 5,
+      "state": "qa-drafts-verified-linked",
+      "source_file": "lib/gamedata/object.txt and lib/gamedata/artifact.txt",
+      "fixed_artifact_index_id": 1888,
+      "notes": "Three ordinary tools and two native fixed artifacts. No duplicate entries; both artifacts are linked from the Fixed Artifacts index. Inherited graphic and flag data are kept separate from authored bonuses. Stone to Mud is a beam; base damage only applies to susceptible monsters, and Magic Device skill can boost it.",
+      "records": [
+        {
+          "identity": "digger:shovel",
+          "item": "Shovel",
+          "wp_id": 2791,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/digging-tools/shovel/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2791&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1369,
+            1379
+          ],
+          "directives": [
+            "name:& Shovel~",
+            "type:digger",
+            "graphics:\\:s",
+            "level:1",
+            "weight:60",
+            "cost:10",
+            "alloc:20:5 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "flags:DIG_1",
+            "desc:A compact and sturdy spade."
+          ],
+          "sources": [
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1369-L1379",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt#L50-L53",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c#L1957-L1968",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L74-L97"
+          ]
+        },
+        {
+          "identity": "digger:pick",
+          "item": "Pick",
+          "wp_id": 2792,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/digging-tools/pick/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2792&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1381,
+            1392
+          ],
+          "directives": [
+            "name:& Pick~",
+            "type:digger",
+            "graphics:\\:g",
+            "level:30",
+            "weight:180",
+            "cost:300",
+            "alloc:20:30 to 100",
+            "attack:1d3:0:0",
+            "armor:0:0",
+            "flags:DIG_2",
+            "desc:A heavy mining tool with a long, slightly curved head that tapers",
+            "desc: to chisel points on both ends."
+          ],
+          "sources": [
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1381-L1392",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt#L50-L53",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c#L1957-L1968",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L74-L97"
+          ]
+        },
+        {
+          "identity": "digger:mattock",
+          "item": "Mattock",
+          "wp_id": 2793,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/digging-tools/mattock/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2793&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1394,
+            1405
+          ],
+          "directives": [
+            "name:& Mattock~",
+            "type:digger",
+            "graphics:\\:D",
+            "level:50",
+            "weight:250",
+            "cost:700",
+            "alloc:20:50 to 100",
+            "attack:1d8:0:0",
+            "armor:0:0",
+            "flags:DIG_3",
+            "desc:A digging tool with a broad horizontal blade balanced by a smaller",
+            "desc: vertical blade.  Used as a weapon of war by dwarves."
+          ],
+          "sources": [
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1394-L1405",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt#L50-L53",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c#L1957-L1968",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L74-L97"
+          ]
+        },
+        {
+          "identity": "artifact:digger:pick-of-erebor",
+          "item": "Pick of Erebor",
+          "wp_id": 2794,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/digging-tools/pick-of-erebor/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2794&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1364,
+            1380
+          ],
+          "directives": [
+            "name:of Erebor",
+            "base-object:digger:Pick",
+            "level:55",
+            "weight:180",
+            "cost:30000",
+            "alloc:20:55 to 100",
+            "attack:4d3:5:20",
+            "armor:0:0",
+            "flags:SUST_STR",
+            "values:TUNNEL[5] | STR[3] | CON[3] | LIGHT[1]",
+            "values:RES_CHAOS[1] | RES_LIGHT[1] | RES_DARK[1]",
+            "brand:ACID_3",
+            "slay:ORC_3",
+            "slay:TROLL_3",
+            "slay:DEMON_3",
+            "desc:A fine dwarven pick, good for a miner, and suitable as a weapon",
+            "desc: should the wielder ever tunnel through into a foe's stronghold."
+          ],
+          "sources": [
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt#L1364-L1380",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt#L50-L53",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c#L1957-L1968",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L74-L97",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1381-L1405",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L520-L563",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c#L2687-L2702",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/slay.txt#L49-L92",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/brand.txt#L27-L33"
+          ]
+        },
+        {
+          "identity": "artifact:digger:mattock-of-nain",
+          "item": "Mattock of Náin",
+          "wp_id": 2795,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/digging-tools/mattock-of-nain/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2795&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1382,
+            1398
+          ],
+          "directives": [
+            "name:of Náin",
+            "base-object:digger:Mattock",
+            "level:10",
+            "weight:240",
+            "cost:30000",
+            "alloc:12:60 to 100",
+            "attack:2d8:12:18",
+            "armor:0:0",
+            "act:STONE_TO_MUD",
+            "time:2",
+            "values:TUNNEL[6] | SEARCH[4] | INFRA[4] | STR[4] | RES_DARK[1] | RES_DISEN[1]",
+            "slay:ORC_3",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "slay:DRAGON_3",
+            "desc:A mighty Dwarven mattock, as good for hewing orc-necks as for hewing",
+            "desc: stone.  Náin, King of the Iron Hills, brought his mattock-wielding"
+          ],
+          "activation_directives": [
+            "name:STONE_TO_MUD",
+            "aim:1",
+            "level:5",
+            "power:6",
+            "msg:Your {kind} pulsate{s}...",
+            "effect:LINE:KILL_WALL",
+            "dice:20+1d30"
+          ],
+          "activation_source": "lib/gamedata/activation.txt#L1112-L1118",
+          "sources": [
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt#L1382-L1398",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object_base.txt#L50-L53",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c#L1957-L1968",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L74-L97",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1381-L1405",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L520-L563",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c#L2687-L2702",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/slay.txt#L49-L92",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/activation.txt#L1112-L1118",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/project-feat.c#L89-L169",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/project-mon.c#L754-L757",
+            "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/game-world.c#L197-L217"
+          ]
+        }
+      ]
+    },
+    {
       "class": "Hafted Weapons",
       "parent_id": 2665,
       "articles": 0,
@@ -3795,7 +4008,6 @@
     }
   ],
   "queue_next": [
-    "Digging Tools",
     "Light Sources",
     "Rings",
     "Weapons",
@@ -3816,7 +4028,7 @@
     "Character Classes, Races, Stores, Quests, and Rare Enhancements: named record pages",
     "Reconcile remaining native entries and exclusions; leave Ability Scores classification pending"
   ],
-  "verification": "Bows and Launchers: 11 individual drafts and two navigations verified (five ordinary launchers, six fixed artifacts with approved markers). Class and all details remain drafts. No production changes.",
+  "verification": "Digging Tools: all five native items read back as QA Catalog Detail drafts, rendered Property / Details and breadcrumb verified, class index and scoped sidebar linked with two fixed-artifact markers; both artifacts cross-linked from Fixed Artifacts. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -4090,6 +4302,28 @@
       "parent_id": 1801,
       "state": "Classification pending owner decision; native source defines five distinct stats, so a five-entry Catalog remains viable.",
       "source": "src/list-stats.h#L14-L18"
+    }
+  },
+  "last_item_detail_batch": {
+    "date": "2026-12-17",
+    "group": "Digging Tools",
+    "qa_ids": [
+      2791,
+      2792,
+      2793,
+      2794,
+      2795
+    ],
+    "count": 65,
+    "sidebar_content_hash": "036f8b471cf6a462db50e233bfce1103f9631d21",
+    "owner_blobs": {
+      "master": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "publishing": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+      "toc": "b523ec87430c400ea99acf6942be0ec387b4f1dd",
+      "versioning": "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "research": "2316baa42669519c6c1ee40e45c6bdcdedd34cff",
+      "rendering": "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+      "git": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     }
   }
 }
