@@ -720,17 +720,65 @@
     },
     {
       "name": "NPPAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1882,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "verified_scope": "Exact first public release not confirmed by reviewed first-party sources; December 2012 6.0.0 changes and August 2013 final classic 7.0.0 confirmed. Later Qt port is a separate code line.",
+      "author": "Jeff Greene (documented original project lead)",
+      "current_version": "7.0.0 (final classic release announced August 10, 2013)",
+      "current_maintainer": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1882&preview=true",
+      "sources": [
+        {
+          "label": "Maintainer’s 6.0.0 announcement and full changes",
+          "url": "https://angband.live/forums/forum/angband/variants/5470-announce-nppangband-6-0-0"
+        },
+        {
+          "label": "Final classic 7.0.0 announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/5923-final-nppmoria-and-nppangband-7-0-0-released"
+        },
+        {
+          "label": "Classic source repository",
+          "url": "https://github.com/nppangband/NPPAngband"
+        },
+        {
+          "label": "Later Qt port repository",
+          "url": "https://github.com/nppangband/NPPAngband_QT"
+        },
+        {
+          "label": "Contemporary post by Jeff Greene",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/sjBw2gG2SGY"
+        }
+      ],
+      "last_checked": "2026-12-16"
     },
     {
       "name": "NPPMoria",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1883,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "verified_scope": "Reviewed public beta and final 2013 announcement; first-ever public release date not established. Project confirms shared NPPAngband source and explicit UMoria recreation.",
+      "author": "NPPAngband project team",
+      "current_version": "7.0.0 (final release announced August 10, 2013)",
+      "current_maintainer": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1883&preview=true",
+      "sources": [
+        {
+          "label": "Maintainer’s beta announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/5839-npp-moria-and-nppangband-7-0-0-beta-3-released"
+        },
+        {
+          "label": "Final 7.0.0 announcement and port details",
+          "url": "https://angband.live/forums/forum/angband/variants/5923-final-nppmoria-and-nppangband-7-0-0-released"
+        },
+        {
+          "label": "Shared project source",
+          "url": "https://github.com/nppangband/NPPAngband"
+        }
+      ],
+      "last_checked": "2026-12-16"
     },
     {
       "name": "NTAngband",
@@ -1212,7 +1260,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "chapter_breadcrumbs": 11,
+    "chapter_breadcrumbs": 13,
     "angbandos_featured_media_preserved": 1711,
     "production_unchanged": true
   },
@@ -1223,5 +1271,13 @@
       1870
     ],
     "verification": "Verified QA draft bodies, index links, and scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "batch_5": {
+    "scope": "NPPAngband, NPPMoria",
+    "page_ids": [
+      1882,
+      1883
+    ],
+    "verification": "QA draft bodies, index and scoped sidebar verified in WordPress; no visual browser check or production change."
   }
 }
