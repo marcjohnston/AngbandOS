@@ -949,10 +949,35 @@
     },
     {
       "name": "PWMAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1930,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "verified_scope": "Maintainer confirms MAngband code base and ToME features; 1.6.2 build 3 verified. Early version 1.0.3 announcement does not establish exact first release.",
+      "author": "PowerWyrm",
+      "current_maintainer": "PowerWyrm",
+      "current_version": "1.6.2 build 3 (verified tagged release)",
+      "parent_variant": "MAngband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1930&preview=true",
+      "sources": [
+        {
+          "label": "Project and client/server source",
+          "url": "https://github.com/draconisPW/PWMAngband"
+        },
+        {
+          "label": "PowerWyrm’s 1.6.0 description and ancestry",
+          "url": "https://angband.live/forums/forum/angband/variants/10702-pwmangband-1-6-0-released"
+        },
+        {
+          "label": "PowerWyrm on the optional turn-based mode",
+          "url": "https://angband.live/forums/forum/angband/variants/7361-pwmangband-1-1-11-released"
+        },
+        {
+          "label": "Tagged 1.6.2 build 3 notes",
+          "url": "https://github.com/draconisPW/PWMAngband/releases/tag/1.6.2-build-3"
+        }
+      ],
+      "last_checked": "2026-12-16"
     },
     {
       "name": "PziAngband",
@@ -1001,7 +1026,16 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "research_followup": {
+        "known": "Leon Marrick documents the 1.0.0 stable release on May 26, 2007 and skill development/forging. Do not attribute first authorship to a later maintainer or a later GitHub mirror.",
+        "remaining": "Verify earliest creator and development ancestry. A contemporary FAQ credits Julian Lighton; corroborate source archive before assigning author.",
+        "sources": [
+          "https://angband.live/forums/forum/angband/variants/50-skills-angband-sangband",
+          "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0",
+          "https://github.com/dennis-roof/Sangband"
+        ]
+      }
     },
     {
       "name": "SBFband",
@@ -1124,10 +1158,36 @@
     },
     {
       "name": "Tangaria",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1929,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "verified_scope": "Developer described the project publicly in October 2019; first release unverified. The release repository's latest tag is a music pack, not a verified game version.",
+      "author": "Tangar (igroglaz)",
+      "current_maintainer": "Tangar (igroglaz), documented project lead",
+      "current_version": null,
+      "parent_variant": "PWMAngband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1929&preview=true",
+      "sources": [
+        {
+          "label": "Official overview and player features",
+          "url": "https://tangaria.com/about/"
+        },
+        {
+          "label": "Source and PWMAngband lineage",
+          "url": "https://github.com/igroglaz/Tangaria"
+        },
+        {
+          "label": "Tangar’s October 2019 project post",
+          "url": "https://forums.roguetemple.com/index.php?topic=5864.0"
+        },
+        {
+          "label": "Separate music package tag",
+          "url": "https://github.com/igroglaz/Tangaria_release/releases/tag/1.0"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "earliest_public_evidence": "2019-10-14: developer forum post, not confirmed first release"
     },
     {
       "name": "Theme",
@@ -1429,7 +1489,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "chapter_breadcrumbs": 18,
+    "chapter_breadcrumbs": 20,
     "angbandos_featured_media_preserved": 1711,
     "production_unchanged": true
   },
@@ -1475,5 +1535,13 @@
       1914
     ],
     "verification": "QA drafts and scoped navigation read back. No production or genealogy artwork changes; no signed-in browser visual check."
+  },
+  "batch_9": {
+    "scope": "PWMAngband, Tangaria",
+    "page_ids": [
+      1930,
+      1929
+    ],
+    "verification": "QA bodies, cross-links, and scoped navigation read back. No signed-in browser check or production change."
   }
 }
