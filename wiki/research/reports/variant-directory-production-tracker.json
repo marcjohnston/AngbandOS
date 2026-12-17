@@ -1015,17 +1015,64 @@
     },
     {
       "name": "EricAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2450,
       "release_date": null,
       "research_files": [],
       "identity_research": {
-        "status": "identity-verified-gameplay-pending",
-        "finding": "Original 2.8.3e credits Eric Bock; verify gameplay and explicit relationship to RAngband.",
+        "status": "verified-with-unknowns",
+        "finding": "Archived splash credits Eric Bock; diff against vanilla 2.8.3 verifies knowledge-menu kill count and equipment variation. No evidence to merge with or establish a relationship to RAngband.",
         "sources": [
-          "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/LIB/FILE/NEWS.TXT"
+          "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/LIB/FILE/NEWS.TXT#L3-L20",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/src/cmd4.c#L2887-L3122",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/src/object2.c#L1815-L1845",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/src/object2.c#L2214-L2243",
+          "https://github.com/angband/angband/blob/v2.8.3/src/cmd4.c#L2844-L2874",
+          "https://github.com/angband/angband/blob/v2.8.3/src/object2.c#L1738-L1765"
         ]
-      }
+      },
+      "author": "Eric Bock",
+      "current_maintainer": null,
+      "current_version": "2.8.3e (archived)",
+      "last_maintained_date": null,
+      "release_date_precision": "first public release date unverified",
+      "earliest_public_evidence": "Original archived 2.8.3e title screen; publication timing unknown.",
+      "parent_variant": "Angband 2.8.3 (credited base)",
+      "classification": "Historical gameplay variant",
+      "description": "An archived Angband 2.8.3 variant credited to Eric Bock, with a kill-count report and more variation in equipment.",
+      "notable_differences": [
+        "Kill count in the knowledge menu - A fourth menu option opens a report of enemies defeated. It gives a total and breaks down kills by monster, with slain unique monsters listed by name.",
+        "More variation in base equipment - When the weapon and armor enchantment routines run, the archived code can vary weapon damage dice and base armor class. That makes those values less predictable from the item kind alone, independently of the usual enchantment bonuses."
+      ],
+      "sources": [
+        {
+          "label": "Original Angband 2.8.3e title screen and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/LIB/FILE/NEWS.TXT#L3-L20"
+        },
+        {
+          "label": "EricAngband kill-count report and menu",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/src/cmd4.c#L2887-L3122"
+        },
+        {
+          "label": "EricAngband weapon damage variation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/src/object2.c#L1815-L1845"
+        },
+        {
+          "label": "EricAngband armor variation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/src/object2.c#L2214-L2243"
+        },
+        {
+          "label": "Vanilla Angband 2.8.3 knowledge menu",
+          "url": "https://github.com/angband/angband/blob/v2.8.3/src/cmd4.c#L2844-L2874"
+        },
+        {
+          "label": "Vanilla Angband 2.8.3 item enchantment",
+          "url": "https://github.com/angband/angband/blob/v2.8.3/src/object2.c#L1738-L1765"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2450&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original splash and source comparison with first-party vanilla tag; exact QA rendered draft and scoped navigation. Runtime and signed-in browser not tested."
     },
     {
       "name": "EyAngband",
@@ -4067,8 +4114,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 83,
-    "verified": "Easyband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged."
+    "canonical_children": 84,
+    "verified": "EricAngband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -4495,6 +4542,27 @@
       2447
     ],
     "verification": "Easyband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged.",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "a753585a2ee53a5296360d25b74481ae3f8be78a",
+      "9247fa719ddfd9892a728adc39c25387e2e7fd31",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "92f1ab270326755d49f695c2207c77735354bf56",
+      "43259b19c43bfe8e85a4333c559572af556e6201",
+      "a2a75acad1d751edb46e4258981dc26ab55bec21",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ]
+  },
+  "batch_35": {
+    "scope": "EricAngband",
+    "page_ids": [
+      2450
+    ],
+    "verification": "EricAngband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged.",
     "owner_blobs": [
       "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
