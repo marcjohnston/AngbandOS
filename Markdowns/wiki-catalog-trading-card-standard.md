@@ -41,3 +41,7 @@ Comparison set for review. The names are drawn from or adapted from the [native 
 | Tidal Aquamarine | `#79BBBE` | [Ring: Aquamarine](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L34) |
 | Wyrmlight Chartreuse | `#A7B65F` | [Potion: Chartreuse](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L350) |
 | Obsidian | `#4A4654` | [Ring: Obsidian](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L67) |
+
+## Relic Frame concept (not installed)
+
+Borrow the Wiki’s engraved twin rails, interlaced corners, and diamond divider. Give the card its own silhouette with larger elven leaf knots in the upper corners, a shallow pointed arch over the artwork, and quieter lower corner knots. Keep the rails slim, the tint separate, and the grayscale paper and art reusable. Use the fantasy palette as the direction for this prototype, without assigning colors to item classes. Test contrast and the legibility of the ornament on the compact article card. The existing site frames and synced trading-card pattern remain unchanged by this mock.
