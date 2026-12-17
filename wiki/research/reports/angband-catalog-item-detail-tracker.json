@@ -11,8 +11,526 @@
       "class": "Amulets",
       "parent_id": 1750,
       "articles": 22,
-      "state": "linked-existing; full presentation parity still to audit",
-      "notes": "17 ordinary and 5 fixed artifacts; Pendant of Ingwë (2121) is the presentation example."
+      "state": "all-22-qa-detail-articles-use-property-details",
+      "notes": "21 ordinary/fixed article upgrades plus existing Pendant of Ingwë #2121. Source directives for upgraded entries are recorded below; broader per-entry evidence reconciliation can continue independently.",
+      "records": [
+        {
+          "item": "Adornment",
+          "wp_id": 2103,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2506,
+            2513
+          ],
+          "directives": [
+            "name:Adornment",
+            "type:amulet",
+            "graphics:\":d",
+            "level:10",
+            "weight:3",
+            "cost:0",
+            "alloc:20:10 to 40",
+            "flags:EASY_KNOW"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Devotion",
+          "wp_id": 2104,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2423,
+            2431
+          ],
+          "directives": [
+            "name:Devotion",
+            "type:amulet",
+            "graphics:\":d",
+            "level:70",
+            "weight:3",
+            "cost:30000",
+            "alloc:10:70 to 100",
+            "flags:HOLD_LIFE | SUST_WIS | GOOD",
+            "values:WIS[1+M3] | LIGHT[1] | RES_DARK[1] | RES_LIGHT[1] | RES_FIRE[1]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "ESP",
+          "wp_id": 2105,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2413,
+            2421
+          ],
+          "directives": [
+            "name:ESP",
+            "type:amulet",
+            "graphics:\":d",
+            "level:50",
+            "weight:3",
+            "cost:25000",
+            "alloc:10:60 to 100",
+            "flags:TELEPATHY",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD | "
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Inertia",
+          "wp_id": 2106,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2518,
+            2526
+          ],
+          "directives": [
+            "name:Inertia",
+            "type:amulet",
+            "graphics:\":d",
+            "level:15",
+            "weight:3",
+            "cost:10",
+            "alloc:20:15 to 40",
+            "flags:FREE_ACT",
+            "values:SPEED[-3+1d2]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Infravision",
+          "wp_id": 2107,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2467,
+            2474
+          ],
+          "directives": [
+            "name:Infravision",
+            "type:amulet",
+            "graphics:\":d",
+            "level:10",
+            "weight:3",
+            "cost:200",
+            "alloc:30:10 to 70",
+            "values:INFRA[1+M5]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Regeneration",
+          "wp_id": 2108,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2458,
+            2465
+          ],
+          "directives": [
+            "name:Regeneration",
+            "type:amulet",
+            "graphics:\":d",
+            "level:30",
+            "weight:3",
+            "cost:600",
+            "alloc:20:30 to 100",
+            "flags:REGEN | EASY_KNOW"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Resist Acid",
+          "wp_id": 2109,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2366,
+            2374
+          ],
+          "directives": [
+            "name:Resist Acid",
+            "type:amulet",
+            "graphics:\":d",
+            "level:10",
+            "weight:3",
+            "cost:300",
+            "alloc:50:10 to 50",
+            "flags:IGNORE_ACID | EASY_KNOW",
+            "values:RES_ACID[1]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Resist Lightning",
+          "wp_id": 2110,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2356,
+            2364
+          ],
+          "directives": [
+            "name:Resist Lightning",
+            "type:amulet",
+            "graphics:\":d",
+            "level:10",
+            "weight:3",
+            "cost:300",
+            "alloc:50:10 to 50",
+            "flags:IGNORE_ELEC | EASY_KNOW",
+            "values:RES_ELEC[1]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Resistance",
+          "wp_id": 2111,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2376,
+            2385
+          ],
+          "directives": [
+            "name:Resistance",
+            "type:amulet",
+            "graphics:\":d",
+            "level:60",
+            "weight:3",
+            "cost:20000",
+            "alloc:10:60 to 100",
+            "flags:EASY_KNOW",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_FIRE[1] | RES_ACID[1] | RES_ELEC[1] | RES_COLD[1]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Searching",
+          "wp_id": 2112,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2476,
+            2483
+          ],
+          "directives": [
+            "name:Searching",
+            "type:amulet",
+            "graphics:\":d",
+            "level:15",
+            "weight:3",
+            "cost:600",
+            "alloc:20:10 to 40",
+            "values:SEARCH[d5M5]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Slow Digestion",
+          "wp_id": 2113,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2497,
+            2504
+          ],
+          "directives": [
+            "name:Slow Digestion",
+            "type:amulet",
+            "graphics:\":d",
+            "level:15",
+            "weight:3",
+            "cost:200",
+            "alloc:20:15 to 40",
+            "flags:SLOW_DIGEST | EASY_KNOW"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Sustenance",
+          "wp_id": 2114,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2389,
+            2398
+          ],
+          "directives": [
+            "name:Sustenance",
+            "type:amulet",
+            "graphics:\":d",
+            "level:60",
+            "weight:3",
+            "cost:20000",
+            "alloc:10:60 to 100",
+            "flags:SUST_STR | SUST_INT | SUST_WIS | SUST_DEX | SUST_CON |",
+            "flags:HOLD_LIFE | SLOW_DIGEST | EASY_KNOW | ",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Teleportation",
+          "wp_id": 2115,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2487,
+            2495
+          ],
+          "directives": [
+            "name:Teleportation",
+            "type:amulet",
+            "graphics:\":d",
+            "level:10",
+            "weight:3",
+            "cost:10",
+            "alloc:20:10 to 40",
+            "flags:EASY_KNOW",
+            "curse:teleportation:100"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "The Magi",
+          "wp_id": 2116,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2400,
+            2411
+          ],
+          "directives": [
+            "name:the Magi",
+            "type:amulet",
+            "graphics:\":d",
+            "level:70",
+            "weight:3",
+            "cost:30000",
+            "alloc:10:70 to 100",
+            "attack:0d0:0:0",
+            "armor:0:d5M5",
+            "flags:FREE_ACT | SEE_INVIS | SUST_INT | PROT_BLIND | GOOD",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:SEARCH[1+M3] | INT[1+M3]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Trickery",
+          "wp_id": 2117,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2445,
+            2454
+          ],
+          "directives": [
+            "name:Trickery",
+            "type:amulet",
+            "graphics:\":d",
+            "level:70",
+            "weight:3",
+            "cost:30000",
+            "alloc:10:70 to 100",
+            "flags:SUST_DEX | GOOD",
+            "values:DEX[1+M4] | SPEED[1+M2] | STEALTH[1+M2] | SEARCH[1+d3M3] | INFRA[1+d3M3]",
+            "values:RES_NEXUS[1] | RES_POIS[1]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Weaponmastery",
+          "wp_id": 2118,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2433,
+            2443
+          ],
+          "directives": [
+            "name:Weaponmastery",
+            "type:amulet",
+            "graphics:\":d",
+            "level:70",
+            "weight:3",
+            "cost:30000",
+            "alloc:10:70 to 100",
+            "attack:0d0:1+M4:1+M4",
+            "armor:0:0",
+            "flags:SUST_STR | SUST_CON | FREE_ACT | PROT_FEAR | GOOD",
+            "values:STR[1+M2] | RES_DISEN[1]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Wisdom",
+          "wp_id": 2119,
+          "kind": "ordinary",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2344,
+            2352
+          ],
+          "directives": [
+            "name:Wisdom",
+            "type:amulet",
+            "graphics:\":d",
+            "level:30",
+            "weight:3",
+            "cost:500",
+            "alloc:50:20 to 90",
+            "flags:SUST_WIS | ",
+            "values:WIS[1+M5]"
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Amulet of Carlammas",
+          "wp_id": 2120,
+          "kind": "fixed artifact",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2267,
+            2277
+          ],
+          "directives": [
+            "name:of Carlammas",
+            "base-object:amulet:Amulet",
+            "graphics:\":d",
+            "level:30",
+            "weight:3",
+            "cost:60000",
+            "alloc:10:50 to 100",
+            "act:PROTEVIL",
+            "time:225+d225",
+            "values:CON[3] | STR[1] | RES_FIRE[1]",
+            "desc:A fiery circle of bronze, with mighty spells to ward off and banish evil."
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Necklace of the Dwarves",
+          "wp_id": 2122,
+          "kind": "fixed artifact",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2293,
+            2306
+          ],
+          "directives": [
+            "name:of the Dwarves",
+            "base-object:amulet:Necklace",
+            "graphics:\":y",
+            "level:50",
+            "weight:3",
+            "cost:75000",
+            "alloc:2:50 to 127",
+            "flags:SEE_INVIS | FREE_ACT | REGEN | PROT_FEAR | ",
+            "values:STR[3] | CON[3] | INFRA[5] | LIGHT[1]",
+            "desc:The Nauglamír, a carcanet of gold set with a multitude of shining",
+            "desc: gems of Valinor.  The radiant Silmaril of Fëanor hangs in its midst",
+            "desc: as its crowning glory.  The sturdy spirits of Dwarvish craftsmen who",
+            "desc: labored long in mountain smithies lie within it still, and as gossamer",
+            "desc: it rests upon the bearer."
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Elfstone ‘Elessar’",
+          "wp_id": 2123,
+          "kind": "fixed artifact",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2308,
+            2323
+          ],
+          "directives": [
+            "name:'Elessar'",
+            "base-object:amulet:Elfstone",
+            "graphics:\":g",
+            "level:60",
+            "weight:3",
+            "cost:40000",
+            "alloc:2:60 to 127",
+            "attack:0d0:0:0",
+            "armor:0:10",
+            "flags:PROT_FEAR",
+            "values:STR[2] | WIS[2] | SPEED[2] | RES_FIRE[1] | RES_POIS[1]",
+            "act:HEAL1",
+            "time:200",
+            "desc:A green stone, imbued with the power of Elvendom and the light of the Sun.",
+            "desc:  Those who gaze through it see the aged and infirm as young again, and",
+            "desc: its wearer brings healing after victory in battle."
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Jewel ‘Evenstar’",
+          "wp_id": 2124,
+          "kind": "fixed artifact",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2325,
+            2337
+          ],
+          "directives": [
+            "name:'Evenstar'",
+            "base-object:amulet:Jewel",
+            "graphics:\":w",
+            "level:40",
+            "weight:3",
+            "cost:25000",
+            "alloc:2:30 to 70",
+            "flags:HOLD_LIFE | SUST_CON | SUST_WIS | REGEN",
+            "values:WIS[2] | RES_DARK[1] | RES_COLD[1] | RES_NETHER[1]",
+            "act:RESTORE_LIFE",
+            "time:150",
+            "desc:A plain white jewel, given by Queen Arwen to Frodo Baggins before his",
+            "desc: return to the Shire."
+          ],
+          "status": "draft",
+          "verified": "Catalog Detail template, breadcrumb, and rendered Property / Details; index links preserved"
+        },
+        {
+          "item": "Pendant of Ingwë",
+          "wp_id": 2121,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2279,
+            2291
+          ],
+          "verified": "Existing exemplar and trading card left unchanged"
+        }
+      ]
     },
     {
       "class": "Gold and Treasure",
@@ -393,5 +911,218 @@
     "Items index",
     "Reconcile remaining source kinds, categories, and exclusions"
   ],
-  "verification": "All 11 Gold and Treasure, six Chests, and one Flask of Oil item-detail drafts verified in WordPress view context. Their parent indexes and scoped sidebar links were read back exactly. No signed-in visual verification."
-}
+  "verification": "All 11 Gold and Treasure, six Chests, and one Flask of Oil item-detail drafts verified in WordPress view context. Their parent indexes and scoped sidebar links were read back exactly. No signed-in visual verification.",
+  "property_details_rollout": {
+    "dated": "2026-12-17",
+    "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
+    "root_and_category_pages": [
+      {
+        "id": 1679,
+        "title": "Angband Catalog",
+        "rows": 3
+      },
+      {
+        "id": 1747,
+        "title": "Gods",
+        "rows": 3
+      },
+      {
+        "id": 1750,
+        "title": "Amulets",
+        "rows": 4
+      },
+      {
+        "id": 1772,
+        "title": "Quests",
+        "rows": 3
+      },
+      {
+        "id": 1773,
+        "title": "Light Sources",
+        "rows": 5
+      },
+      {
+        "id": 1774,
+        "title": "Character Classes",
+        "rows": 4
+      },
+      {
+        "id": 1780,
+        "title": "Bows and Launchers",
+        "rows": 5
+      },
+      {
+        "id": 1783,
+        "title": "Ammunition",
+        "rows": 5
+      },
+      {
+        "id": 1785,
+        "title": "Flasks and Fuel",
+        "rows": 5
+      },
+      {
+        "id": 1788,
+        "title": "Chests",
+        "rows": 5
+      },
+      {
+        "id": 1801,
+        "title": "Ability Scores",
+        "rows": 6
+      },
+      {
+        "id": 1802,
+        "title": "Books",
+        "rows": 3
+      },
+      {
+        "id": 1803,
+        "title": "Gold and Treasure",
+        "rows": 5
+      },
+      {
+        "id": 1804,
+        "title": "Stores",
+        "rows": 4
+      },
+      {
+        "id": 1805,
+        "title": "Races",
+        "rows": 4
+      },
+      {
+        "id": 1806,
+        "title": "Digging Tools",
+        "rows": 5
+      },
+      {
+        "id": 1860,
+        "title": "Wands",
+        "rows": 5
+      },
+      {
+        "id": 1861,
+        "title": "Potions",
+        "rows": 5
+      },
+      {
+        "id": 1862,
+        "title": "Food and Mushrooms",
+        "rows": 4
+      },
+      {
+        "id": 1863,
+        "title": "Staffs",
+        "rows": 5
+      },
+      {
+        "id": 1864,
+        "title": "Rods",
+        "rows": 5
+      },
+      {
+        "id": 1865,
+        "title": "Scrolls",
+        "rows": 5
+      },
+      {
+        "id": 1875,
+        "title": "Rings",
+        "rows": 5
+      },
+      {
+        "id": 1876,
+        "title": "Armor",
+        "rows": 4
+      },
+      {
+        "id": 1877,
+        "title": "Items",
+        "rows": 5
+      },
+      {
+        "id": 1878,
+        "title": "Miscellaneous Objects",
+        "rows": 4
+      },
+      {
+        "id": 1879,
+        "title": "Weapons",
+        "rows": 4
+      },
+      {
+        "id": 1888,
+        "title": "Fixed Artifacts",
+        "rows": 4
+      },
+      {
+        "id": 1889,
+        "title": "Rare Enhancements",
+        "rows": 4
+      },
+      {
+        "id": 1890,
+        "title": "Monster Lore",
+        "rows": 4
+      },
+      {
+        "id": 1891,
+        "title": "Spells",
+        "rows": 4
+      }
+    ],
+    "details_already_structured": [
+      2486,
+      2485,
+      2484,
+      2483,
+      2482,
+      2481,
+      2480,
+      2473,
+      2472,
+      2471,
+      2470,
+      2469,
+      2468,
+      2467,
+      2466,
+      2158,
+      2464,
+      2463,
+      2121
+    ],
+    "amulet_details_converted": [
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108,
+      2109,
+      2110,
+      2111,
+      2112,
+      2113,
+      2114,
+      2115,
+      2116,
+      2117,
+      2118,
+      2119,
+      2120,
+      2122,
+      2123,
+      2124
+    ],
+    "counts": {
+      "category_articles": 30,
+      "index_pages": 1,
+      "item_details": 40,
+      "total": 71
+    },
+    "verification": "All 31 index/category pages and 21 upgraded item pages verified in rendered QA API output, 19 pre-existing item articles verified in QA edit inventory. No production changes.",
+    "remaining": "Continue source-native per-record expansion of the remaining classes under queue_next. Do not count class overview facts or legacy rosters as completion of individual articles."
+  }
+}\n
