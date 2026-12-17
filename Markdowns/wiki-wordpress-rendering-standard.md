@@ -53,6 +53,11 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 - In the shared Wiki Table of Contents part (`wiki-shared-toc`), use `.15em` of space before the first row and between rows within each section and nested Catalog class. This matches the Amulets-to-Table of Contents gap (2.4 CSS px at a 16px list font). Do not stack a second gap after a nested list; keep the existing bottom spacing and divider geometry between top-level Wiki sections.
 - The TOC grows naturally when sections expand: height auto, no maximum height, visible overflow, no internal scrollbar. The enclosing decorative frame must grow with its content; text must never extend across the bottom frame.
 
+### Full-width title flourish
+
+- The shared **Wiki Title Flourish** part is used by Titled Article, Variant Article, and Catalog Detail between title and excerpt. Its three lossless, alpha-preserving PNGs live under `Images/Wiki/Frames`. The 528 × 26 source is split left 207 px, center 154 px, and right 167 px; joining them at native size reproduces the original pixels.
+- Keep the 154 × 26 center unwarped and centered. Only the plain outer rules may change width; their 26 px height is constant. The flourish fills the space beside a floated featured image and the full article header width when no image floats. Do not stretch the whole ornament, change the breadcrumb ornaments, or replace the original source PNG.
+
 ### Heavy and light frame rendering
 
 - All decorative frame containers must have transparent backgrounds so the underlying page parchment texture shows through exterior transparent pixels. Do not add solid or translucent parchment fills to the container. Preserve intentional artwork backgrounds and interactive hover fills.
