@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "updated": "2026-12-17",
+  "scope": "Vanilla Angband Catalog item details; one canonical QA draft per item kind or fixed artifact, with exact pinned source and complete applicable structured detail.",
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "activity_id": "a522ffbbe138405822a71435672ccf4f2f5728d4ccc21b7c674bbfe01415e87c~TaskTopic_7f971098f8d481a3ab5f448b90736122",
+  "policy": "Native source only. Preserve structured directive and runtime evidence without raw technical labels in reader-facing content. No green marker until separately approved. QA drafts only; no production changes.",
+  "catalog_index": 1679,
+  "coverage": [
+    {
+      "class": "Amulets",
+      "parent_id": 1750,
+      "articles": 22,
+      "state": "linked-existing; full presentation parity still to audit",
+      "notes": "17 ordinary and 5 fixed artifacts; Pendant of Ingwë (2121) is the presentation example."
+    },
+    {
+      "class": "Gold and Treasure",
+      "parent_id": 1803,
+      "articles": 11,
+      "state": "qa-drafts-and-links-verified",
+      "fields": [
+        "name",
+        "type",
+        "graphics"
+      ],
+      "source_file": "lib/gamedata/object.txt",
+      "note": "Non-unique money kinds. Names do not imply fixed face values. Native pickup and generation behavior included in structured tables.",
+      "records": [
+        {
+          "identity": "gold:copper",
+          "item": "copper",
+          "wp_id": 2158,
+          "status": "draft",
+          "source_lines": [
+            5229,
+            5231
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Umber",
+          "color_source_line": 90
+        },
+        {
+          "identity": "gold:silver",
+          "item": "silver",
+          "wp_id": 2463,
+          "status": "draft",
+          "source_lines": [
+            5233,
+            5235
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Slate",
+          "color_source_line": 75
+        },
+        {
+          "identity": "gold:garnets",
+          "item": "garnets",
+          "wp_id": 2464,
+          "status": "draft",
+          "source_lines": [
+            5237,
+            5239
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Red",
+          "color_source_line": 81
+        },
+        {
+          "identity": "gold:gold",
+          "item": "gold",
+          "wp_id": 2468,
+          "status": "draft",
+          "source_lines": [
+            5241,
+            5243
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Yellow",
+          "color_source_line": 102
+        },
+        {
+          "identity": "gold:opals",
+          "item": "opals",
+          "wp_id": 2467,
+          "status": "draft",
+          "source_lines": [
+            5245,
+            5247
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Light Slate",
+          "color_source_line": 96
+        },
+        {
+          "identity": "gold:sapphires",
+          "item": "sapphires",
+          "wp_id": 2466,
+          "status": "draft",
+          "source_lines": [
+            5249,
+            5251
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Blue",
+          "color_source_line": 87
+        },
+        {
+          "identity": "gold:rubies",
+          "item": "rubies",
+          "wp_id": 2470,
+          "status": "draft",
+          "source_lines": [
+            5253,
+            5255
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Red",
+          "color_source_line": 81
+        },
+        {
+          "identity": "gold:diamonds",
+          "item": "diamonds",
+          "wp_id": 2471,
+          "status": "draft",
+          "source_lines": [
+            5257,
+            5259
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "White",
+          "color_source_line": 72
+        },
+        {
+          "identity": "gold:emeralds",
+          "item": "emeralds",
+          "wp_id": 2469,
+          "status": "draft",
+          "source_lines": [
+            5261,
+            5263
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Green",
+          "color_source_line": 84
+        },
+        {
+          "identity": "gold:mithril",
+          "item": "mithril",
+          "wp_id": 2473,
+          "status": "draft",
+          "source_lines": [
+            5265,
+            5267
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Light Blue",
+          "color_source_line": 111
+        },
+        {
+          "identity": "gold:adamantite",
+          "item": "adamantite",
+          "wp_id": 2472,
+          "status": "draft",
+          "source_lines": [
+            5269,
+            5271
+          ],
+          "type": "gold",
+          "symbol": "$",
+          "map_color": "Light Green",
+          "color_source_line": 108
+        }
+      ]
+    }
+  ],
+  "queue_next": [
+    "Chests",
+    "Flasks and Fuel",
+    "Ammunition",
+    "Bows and Launchers",
+    "Digging Tools",
+    "Light Sources",
+    "Rings",
+    "Weapons",
+    "Armor",
+    "Potions",
+    "Scrolls",
+    "Wands",
+    "Staffs",
+    "Rods",
+    "Books",
+    "Food and Mushrooms",
+    "Miscellaneous Objects",
+    "Fixed Artifacts cross-index",
+    "Items index",
+    "Reconcile remaining source kinds, categories, and exclusions"
+  ],
+  "verification": "All eleven detail pages returned the expected Catalog Detail template, breadcrumb, source locator and display color in WordPress rendered HTML. Parent index and scoped sidebar exactly read back. Not visually checked signed in."
+}
