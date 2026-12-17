@@ -1147,10 +1147,47 @@
     },
     {
       "name": "Ingband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2090,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "Robert Shiells (elemental)",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Robert Shiells (last documented developer)",
+      "current_version": "0.2.0 alpha (archived)",
+      "last_maintained_date": "1999-05-09",
+      "classification": "Distinct historical Angband variant",
+      "parent_variant": "Angband 2.8.2; 0.2.0 incorporates 2.8.3 updates",
+      "earliest_public_evidence": "Author’s changelog dates 0.1.0 to October 8, 1997; exact first distribution not independently verified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Ingband",
+      "website_url": null,
+      "description": "Robert Shiells’s Ironman Angband, an early descent-focused variant that limits retreat and turns the town into a set of guilds.",
+      "notable_differences": [
+        "Downward momentum - Early Ingband removes connected stairs and limits upward travel to emergencies. Even an available stair can lead only to an empty level rather than back to the floor you just left.",
+        "A town of guilds - In 0.2.0 you begin as a Citizen and use a town building to choose your class. Starting equipment is generated in your home rather than handed out when the character is created.",
+        "Druid casting - The later alpha adds a Druid class and a set of elemental spellbooks."
+      ],
+      "sources": [
+        {
+          "label": "Shiells’s original README and development history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Ingband/README"
+        },
+        {
+          "label": "Dated releases, descent rules, and guild changes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Ingband/CHANGES"
+        },
+        {
+          "label": "Contemporary variant FAQ",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2090&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original designer documentation and preserved source, with contemporary release or play records where available. Exact drafts and scoped navigation verified via WordPress readback; no signed-in visual or gameplay test.",
+      "aliases": [
+        "Ironman Angband"
+      ]
     },
     {
       "name": "Iron Hells",
@@ -1367,10 +1404,49 @@
     },
     {
       "name": "Langband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2091,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "Stig E. Sandø",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Stig E. Sandø (last documented upstream developer)",
+      "current_version": "0.1.6 (archived development release)",
+      "last_maintained_date": "2003-05-08",
+      "classification": "Independent Common Lisp rewrite of Angband",
+      "parent_variant": "Independent Common Lisp rewrite of Angband; not a C source fork",
+      "earliest_public_evidence": "SourceForge was registered in 2000; original downloads and upstream changelog establish public development versions by 2003, not the exact debut date.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Langband",
+      "website_url": "https://langband.sourceforge.net/download.html",
+      "description": "A Common Lisp rewrite that separates the engine from its game variants and preserves familiar Angband-style commands and exploration.",
+      "notable_differences": [
+        "Engine and rules in separate packages - The 0.1.6 changelog records a split between the core engine and the Lisp packages for individual game variants, including a vanilla-style ruleset.",
+        "More than a terminal interface - The project supported SDL windowed or fullscreen play and a curses interface. The release notes describe SDL mouse inspection and visual status indicators, with separate changes for the terminal display.",
+        "Vanilla features added back incrementally - The rewrite’s 0.1.6 notes list hunger, resting, rods, and Word of Recall as features still being brought up to the intended behavior. It should not be treated as complete parity with vanilla Angband."
+      ],
+      "sources": [
+        {
+          "label": "Original project registration and description",
+          "url": "https://sourceforge.net/projects/langband/"
+        },
+        {
+          "label": "Upstream download and platform notes",
+          "url": "https://langband.sourceforge.net/download.html"
+        },
+        {
+          "label": "Original 0.1.6 development release archive",
+          "url": "https://sourceforge.net/projects/langband/files/"
+        },
+        {
+          "label": "Stig Sandø’s engine and vanilla-variant changelogs",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Langband/docs/web/changelog.0.1.6.html"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2091&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original designer documentation and preserved source, with contemporary release or play records where available. Exact drafts and scoped navigation verified via WordPress readback; no signed-in visual or gameplay test.",
+      "aliases": []
     },
     {
       "name": "MAngband",
@@ -1751,10 +1827,51 @@
     },
     {
       "name": "PosBand",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2092,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "Alexander Ulyanov",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Avenger and Graham Philips (credited on later archived work)",
+      "current_version": "0.9.9 (shipped splash); 0.9.9a1 (archived README)",
+      "last_maintained_date": null,
+      "classification": "Distinct historical Angband variant",
+      "parent_variant": "Angband 3.0.3 initially; NPPAngband from 0.1.0",
+      "earliest_public_evidence": "Changelog dates initial 0.0.1 to December 29, 2003, and 0.2.0-alpha1 is documented in public play in June 2004. Exact first distribution not independently verified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Posband",
+      "website_url": null,
+      "description": "Possessor Angband makes monster bodies playable, with different equipment, movement, and powers according to the form you occupy.",
+      "notable_differences": [
+        "A monster can be the player - Rather than choosing only a conventional adventurer, you can play creatures such as dragons, hydras, or liches, with characteristics tied to the form.",
+        "Possession changes the rules - Adopting another body can change equipment slots and available attacks. Later notes describe acquiring the class abilities of certain possessed human enemies.",
+        "Different bodies need different gear - The archived 0.9.9 changes allow multiple weapons or launchers where a form has suitable slots. The equipment overhaul breaks compatibility with earlier saves."
+      ],
+      "sources": [
+        {
+          "label": "Ulyanov’s original dated version and rules history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Posband/ChangeLog.txt"
+        },
+        {
+          "label": "Shipped lineage, body mechanics, and platform notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Posband/readme.txt"
+        },
+        {
+          "label": "Later splash and continuation credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Posband/lib/file/news.txt"
+        },
+        {
+          "label": "Contemporary public alpha play records",
+          "url": "https://angband.live/ladder-browse.php?v=PosBand"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2092&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original designer documentation and preserved source, with contemporary release or play records where available. Exact drafts and scoped navigation verified via WordPress readback; no signed-in visual or gameplay test.",
+      "aliases": [
+        "Possessor Angband"
+      ]
     },
     {
       "name": "PosChengband",
@@ -1791,10 +1908,52 @@
     },
     {
       "name": "PsiAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2093,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "Aram Harrow",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Matthias Kurzke and Jonathan Ellis (last documented 1.3.0 team)",
+      "current_version": "1.3.0 (archived)",
+      "last_maintained_date": null,
+      "classification": "Distinct historical Angband variant",
+      "parent_variant": "Angband 2.8.3 originally; rebased to Angband 2.9.2 at 1.3.0",
+      "earliest_public_evidence": "Contemporary 2000 variant FAQ documents 1.0.7b; exact debut unverified. Archived source includes changes through 1.3.0.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/PsiAngband",
+      "website_url": null,
+      "description": "A vanilla Angband fork built around the Psionicist, wearable mental foci, and enemies with psychic powers.",
+      "notable_differences": [
+        "Foci instead of spellbooks - The Psionicist’s equipment enables mental disciplines. Acquiring and wearing a focus changes which powers you can use.",
+        "Psychic opponents - Enemy psionics are part of the world, not just a player class perk. The later design adds experienced psychic creatures and revisits how their abilities affect conventional characters.",
+        "Rogues can set traps - In 1.3.0 a rogue can combine a trapping kit with a device, consumable, or ammunition. Some enemies learn to disarm traps, and you can be caught by effects from your own trap."
+      ],
+      "sources": [
+        {
+          "label": "Original credit chain and 1.3.0 splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PsiAngband/lib/file/news.txt"
+        },
+        {
+          "label": "Jonathan Ellis’s first-person history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PsiAngband/lib/help/version.txt"
+        },
+        {
+          "label": "Shipped 1.3.0 play and trap changes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PsiAngband/p_changes.txt"
+        },
+        {
+          "label": "Contemporary version and feature record",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2093&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original designer documentation and preserved source, with contemporary release or play records where available. Exact drafts and scoped navigation verified via WordPress readback; no signed-in visual or gameplay test.",
+      "aliases": [
+        "Psiband",
+        "Psionic Angband"
+      ]
     },
     {
       "name": "PWMAngband",
@@ -1830,10 +1989,48 @@
     },
     {
       "name": "PziAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2094,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "Aram Harrow",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Robert Ruehlmann (named in the archived credits; current maintenance unverified)",
+      "current_version": "1.1.0 (contemporary FAQ); archive title label 2.1.0e",
+      "last_maintained_date": null,
+      "classification": "Distinct historical Angband variant",
+      "parent_variant": "Zangband 2.1.0e and PsiAngband 1.0.6",
+      "earliest_public_evidence": "Contemporary 2000 FAQ lists 1.1.0. Surviving splash labels the build 2.1.0e; that inherited numbering is not sufficient evidence of a later public release.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/PziAngband",
+      "website_url": null,
+      "description": "Psionic Zangband combines the Psionicist and its wearable foci with Zangband’s rules and setting.",
+      "notable_differences": [
+        "Wear a focus to use its powers - Foci normally use the amulet slot. A metapsionic focus permits access to foci carried in your pack, so equipment choice changes the selection of powers available.",
+        "Distinct mental disciplines - The documentation organizes powers by areas such as telepathy, psychokinesis, and clairsentience. Psionicists can use powers while blind, but not while confused.",
+        "New uses for random artifacts - The bundled manual describes random artifact ammunition, random artifact foci, and additional ego weapons as changes enabled by combining the two lines."
+      ],
+      "sources": [
+        {
+          "label": "Shipped psionics and equipment manual",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PziAngband/LIB/HELP/PSIONICS.TXT"
+        },
+        {
+          "label": "Archived version label and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PziAngband/LIB/FILE/NEWS.TXT"
+        },
+        {
+          "label": "Contemporary version and ancestry record",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2094&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original designer documentation and preserved source, with contemporary release or play records where available. Exact drafts and scoped navigation verified via WordPress readback; no signed-in visual or gameplay test.",
+      "aliases": [
+        "Pziband",
+        "Psionic Zangband"
+      ]
     },
     {
       "name": "QAngband",
@@ -2886,8 +3083,8 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "canonical_child_pages": 56,
-    "new_chapter_breadcrumbs": 4,
+    "canonical_child_pages": 61,
+    "new_chapter_breadcrumbs": 5,
     "production_unchanged": true
   },
   "batch_4": {
@@ -3095,6 +3292,23 @@
       "Multiband attribution remains unknown; the archive’s inherited vanilla credits and ladder player handle were not treated as authorship.",
       "ZMAngband confirmed as single-player descendant of Z-Angband rather than an MAngband port.",
       "CoffeeBand historical branch distinguished from Coffeebreak mode; no unsupported article added."
+    ]
+  },
+  "batch_23": {
+    "scope": "Ingband, Langband, PosBand, PsiAngband, PziAngband",
+    "page_ids": [
+      2091,
+      2093,
+      2090,
+      2094,
+      2092
+    ],
+    "verification": "Five exact draft bodies and scoped directory/sidebar links verified; 61 canonical child pages. AngbandOS first and bold; genealogy and production unchanged.",
+    "notes": [
+      "Ingband and Antoine’s Ironband are distinct ironman projects.",
+      "Langband is a rewrite; SourceForge registration is not the debut.",
+      "PosBand was initially vanilla-based, then NPPAngband-derived; archive header 0.9.9a1 and splash 0.9.9 are both recorded without asserting separate dates.",
+      "PsiAngband and its Zangband cross-fork PziAngband have separate identities; Pzi archive version numbering does not establish a later public release."
     ]
   }
 }
