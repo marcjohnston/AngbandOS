@@ -4,7 +4,7 @@
   "scope": "Vanilla Angband Catalog item details; one canonical QA draft per item kind or fixed artifact, with exact pinned source and complete applicable structured detail.",
   "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
   "activity_id": "a522ffbbe138405822a71435672ccf4f2f5728d4ccc21b7c674bbfe01415e87c~TaskTopic_7f971098f8d481a3ab5f448b90736122",
-  "policy": "Native source only. Preserve structured directive and runtime evidence without raw technical labels in reader-facing content. No green marker until separately approved. QA drafts only; no production changes.",
+  "policy": "Native source only. Preserve structured directive and runtime evidence without raw technical labels in reader-facing content. Use the approved fixed-artifact sidebar marker only on verified native fixed-artifact records. QA drafts only; no production changes.",
   "catalog_index": 1679,
   "coverage": [
     {
@@ -182,11 +182,198 @@
           "color_source_line": 108
         }
       ]
+    },
+    {
+      "class": "Chests",
+      "parent_id": 1788,
+      "articles": 6,
+      "state": "qa-drafts-and-links-verified",
+      "source_file": "lib/gamedata/object.txt",
+      "records": [
+        {
+          "identity": "chest:small-wooden-chest",
+          "item": "Small Wooden Chest",
+          "wp_id": 2480,
+          "status": "draft",
+          "source_lines": [
+            4910,
+            4918
+          ],
+          "directives": {
+            "name": "& Small wooden chest~",
+            "type": "chest",
+            "graphics": "~:s",
+            "level": 5,
+            "weight": 250,
+            "cost": 20,
+            "alloc": "15:5 to 100",
+            "attack": "2d3:0:0",
+            "armor": "0:0"
+          }
+        },
+        {
+          "identity": "chest:large-wooden-chest",
+          "item": "Large Wooden Chest",
+          "wp_id": 2481,
+          "status": "draft",
+          "source_lines": [
+            4920,
+            4928
+          ],
+          "directives": {
+            "name": "& Large wooden chest~",
+            "type": "chest",
+            "graphics": "~:s",
+            "level": 15,
+            "weight": 500,
+            "cost": 60,
+            "alloc": "10:15 to 100",
+            "attack": "2d5:0:0",
+            "armor": "0:0"
+          }
+        },
+        {
+          "identity": "chest:small-iron-chest",
+          "item": "Small Iron Chest",
+          "wp_id": 2482,
+          "status": "draft",
+          "source_lines": [
+            4930,
+            4938
+          ],
+          "directives": {
+            "name": "& Small iron chest~",
+            "type": "chest",
+            "graphics": "~:s",
+            "level": 25,
+            "weight": 300,
+            "cost": 100,
+            "alloc": "15:25 to 100",
+            "attack": "2d4:0:0",
+            "armor": "0:0"
+          }
+        },
+        {
+          "identity": "chest:large-iron-chest",
+          "item": "Large Iron Chest",
+          "wp_id": 2483,
+          "status": "draft",
+          "source_lines": [
+            4940,
+            4948
+          ],
+          "directives": {
+            "name": "& Large iron chest~",
+            "type": "chest",
+            "graphics": "~:s",
+            "level": 35,
+            "weight": 1000,
+            "cost": 150,
+            "alloc": "10:35 to 100",
+            "attack": "2d6:0:0",
+            "armor": "0:0"
+          }
+        },
+        {
+          "identity": "chest:small-steel-chest",
+          "item": "Small Steel Chest",
+          "wp_id": 2484,
+          "status": "draft",
+          "source_lines": [
+            4950,
+            4958
+          ],
+          "directives": {
+            "name": "& Small steel chest~",
+            "type": "chest",
+            "graphics": "~:s",
+            "level": 45,
+            "weight": 500,
+            "cost": 200,
+            "alloc": "15:45 to 100",
+            "attack": "2d4:0:0",
+            "armor": "0:0"
+          }
+        },
+        {
+          "identity": "chest:large-steel-chest",
+          "item": "Large Steel Chest",
+          "wp_id": 2485,
+          "status": "draft",
+          "source_lines": [
+            4960,
+            4968
+          ],
+          "directives": {
+            "name": "& Large steel chest~",
+            "type": "chest",
+            "graphics": "~:s",
+            "level": 55,
+            "weight": 1000,
+            "cost": 250,
+            "alloc": "10:55 to 100",
+            "attack": "2d6:0:0",
+            "armor": "0:0"
+          }
+        }
+      ],
+      "sources": [
+        "lib/gamedata/object_base.txt#L16-L22",
+        "lib/gamedata/chest_trap.txt#L30-L79",
+        "src/obj-chest.c#L359-L409",
+        "src/obj-chest.c#L498-L584"
+      ]
+    },
+    {
+      "class": "Flasks and Fuel",
+      "parent_id": 1785,
+      "articles": 1,
+      "state": "qa-drafts-and-links-verified",
+      "source_file": "lib/gamedata/object.txt",
+      "records": [
+        {
+          "identity": "flask:flask-of-oil",
+          "item": "Flask of Oil",
+          "wp_id": 2486,
+          "status": "draft",
+          "source_lines": [
+            218,
+            232
+          ],
+          "directives": {
+            "name": "& Flask~ of oil",
+            "type": "flask",
+            "graphics": "!:y",
+            "level": 1,
+            "weight": 20,
+            "cost": 3,
+            "alloc": "50:1 to 100",
+            "attack": "1d4:0:0",
+            "armor": "0:0",
+            "pval": 7500,
+            "flags": [
+              "EXPLODE",
+              "THROWING"
+            ],
+            "desc": [
+              "It can be used to fuel a lantern with 7500 turns of light, up to",
+              " a maximum of 15000 turns of light.",
+              "  When thrown, it is considered lit, so it does more than nominal",
+              " damage (which occurs even against creatures resistant to fire)."
+            ]
+          }
+        }
+      ],
+      "sources": [
+        "lib/gamedata/object_base.txt#L159-L164",
+        "src/cmd-obj.c#L1008-L1059",
+        "src/player-attack.c#L1278-L1299",
+        "lib/gamedata/constants.txt#L184",
+        "lib/gamedata/store.txt#L21-L39"
+      ]
     }
   ],
   "queue_next": [
-    "Chests",
-    "Flasks and Fuel",
     "Ammunition",
     "Bows and Launchers",
     "Digging Tools",
@@ -206,5 +393,5 @@
     "Items index",
     "Reconcile remaining source kinds, categories, and exclusions"
   ],
-  "verification": "All eleven detail pages returned the expected Catalog Detail template, breadcrumb, source locator and display color in WordPress rendered HTML. Parent index and scoped sidebar exactly read back. Not visually checked signed in."
+  "verification": "All 11 Gold and Treasure, six Chests, and one Flask of Oil item-detail drafts verified in WordPress view context. Their parent indexes and scoped sidebar links were read back exactly. No signed-in visual verification."
 }
