@@ -787,17 +787,44 @@
     },
     {
       "name": "NarSil",
-      "disposition": "verified-identity-queued",
-      "wp_id": null,
-      "release_date": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1974,
+      "release_date": "2023-09-02",
       "research_files": [],
       "classification": "rewrite combining modern Angband code with Sil's design",
       "sources": [
         {
-          "label": "NarSil developer repository",
+          "label": "First release and project origin",
+          "url": "https://angband.live/forums/forum/angband/sil/10693-narsil-1-3-0"
+        },
+        {
+          "label": "Official manual and maintenance credit",
+          "url": "https://narsil.readthedocs.io/en/stable/version.html"
+        },
+        {
+          "label": "Source and faithful branch",
           "url": "https://github.com/NickMcConnell/NarSil"
+        },
+        {
+          "label": "1.4.0 release",
+          "url": "https://github.com/NickMcConnell/NarSil/releases/tag/1.4.0"
+        },
+        {
+          "label": "1.4.0 changes and compatibility",
+          "url": "https://angband.live/forums/forum/angband/sil/249471-narsil-1-4-0"
         }
-      ]
+      ],
+      "author": "Nick McConnell",
+      "current_maintainer": "Nick McConnell",
+      "current_version": "1.4.0",
+      "last_maintained_date": "2024-11-23",
+      "parent_variant": "Angband 4.2 code; Sil 1.3.0 design recreation",
+      "website_url": "https://narsil.readthedocs.io/en/stable/",
+      "repository_url": "https://github.com/NickMcConnell/NarSil",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1974&preview=true",
+      "last_checked": "2026-12-16",
+      "earliest_public_evidence": "2023-09-02 first release announcement; 1.3.0",
+      "verified_scope": "Author and manual distinguish Angband 4.2 code ancestry from Sil 1.3.0 recreation. Checked latest formal release 1.4.0."
     },
     {
       "name": "Neo Angband",
@@ -1479,10 +1506,39 @@
     },
     {
       "name": "Z+Angband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1975,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Mangojuice",
+      "current_maintainer": null,
+      "current_version": "0.3.3 beta (verified historical release)",
+      "last_maintained_date": null,
+      "parent_variant": "Zangband 2.7.5-pre1 lineage",
+      "website_url": "https://sourceforge.net/projects/zplusangband/",
+      "repository_url": "https://github.com/blubaron/z-angband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1975&preview=true",
+      "sources": [
+        {
+          "label": "Mangojuice’s public 0.2.0 alpha announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/852-z-angband-0-2-0-alpha-released"
+        },
+        {
+          "label": "Author’s FAQ preserved with source",
+          "url": "https://github.com/blubaron/z-angband/blob/master/z_faq.txt"
+        },
+        {
+          "label": "Mangojuice’s 0.3.3 release discussion",
+          "url": "https://angband.live/forums/forum/angband/variants/3623-z-0-3-3-released"
+        },
+        {
+          "label": "Original project archive",
+          "url": "https://sourceforge.net/projects/zplusangband/"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "earliest_public_evidence": "2008-07-12 forum display date for publicly downloadable 0.2.0 alpha; debut and timezone-normalized calendar date not established",
+      "verified_scope": "Original public alpha and beta threads plus shipped FAQ. No current maintenance or exact first release confirmed."
     },
     {
       "name": "Zaiband",
@@ -1714,5 +1770,13 @@
       1959
     ],
     "verification": "QA draft bodies and both scoped navigation destinations read back; no authenticated browser or production change."
+  },
+  "batch_13": {
+    "scope": "NarSil and Z+Angband",
+    "page_ids": [
+      1974,
+      1975
+    ],
+    "verification": "QA drafts and both scoped indexes read back; unrelated sidebar content preserved; no production changes."
   }
 }
