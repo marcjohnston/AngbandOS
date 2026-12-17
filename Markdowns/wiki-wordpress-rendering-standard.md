@@ -114,3 +114,22 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 - FAQ shows 5–10 curated question links in editorial order. Link to stable question anchors on the FAQ page; keep answers on that page. Do not use sticky posts for FAQ.
 - Latest News lists up to three published posts from the site’s **News** category, newest by publication date, with no sticky priority. Use the target site's own News term ID when migrating. Show an empty state until the first real announcement is published. Do not include general documentation posts, drafts, or sample announcements in the live list.
 The sidebar links to the complete FAQ at `/faq/` and to a paginated news archive at `/latest-news/`. The full archive uses the same News category filter and date order as the sidebar.
+
+### Contact Us form
+
+On Wiki QA, the Contact Us page uses Contact Form 7 form `675`. The page-scoped `body.page-id-689 #aw .wpcf7` rules keep the fields in a single column inside the article, independent of the masthead search layout. Use the equivalent page ID when promoting. Keep labels above their controls, give controls visible keyboard focus, and let the message field resize vertically without expanding into the sidebar. This is presentation only; preserve the form, validation, mail recipients and delivery settings.
+
+```css
+/* Wiki QA Contact Us: separate this form from the masthead search layout. */
+body.page-id-689 #aw .wpcf7 {inline-size:100%;max-inline-size:42rem;margin:0 0 1.5rem}
+body.page-id-689 #aw .wpcf7 form.wpcf7-form {display:grid;grid-area:auto;justify-self:stretch;align-self:auto;gap:.9rem;inline-size:100%;min-inline-size:0;margin:0;z-index:auto}
+body.page-id-689 #aw .wpcf7 form.wpcf7-form > p {min-inline-size:0;margin:0;padding:0}
+body.page-id-689 #aw .wpcf7 label {display:block;color:#40372D;font-weight:600}
+body.page-id-689 #aw .wpcf7 .wpcf7-form-control-wrap {display:block;margin-block-start:.25rem}
+body.page-id-689 #aw .wpcf7 :is(input[type=text],input[type=email],textarea) {display:block;box-sizing:border-box;inline-size:100%;max-inline-size:100%;min-inline-size:0;min-block-size:2.75rem;padding:.55rem .7rem;border:1px solid #797065;border-radius:.2rem;background:#FDF3E8;color:#40372D;font:inherit;font-weight:400}
+body.page-id-689 #aw .wpcf7 textarea {min-block-size:8rem;block-size:9rem;resize:vertical}
+body.page-id-689 #aw .wpcf7 input[type=submit] {min-block-size:2.75rem;padding:.45rem 1.15rem;border:1px solid #595045;border-radius:.2rem;background:#E9DED3;color:#000;font:inherit;font-weight:600;cursor:pointer}
+body.page-id-689 #aw .wpcf7 input[type=submit]:hover {background:#A2978C}
+body.page-id-689 #aw .wpcf7 :is(input,textarea):focus-visible {outline:2px solid #40372D;outline-offset:2px}
+body.page-id-689 #aw .wpcf7 .wpcf7-response-output {margin:0;overflow-wrap:anywhere}
+```
