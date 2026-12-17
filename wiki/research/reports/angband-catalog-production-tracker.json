@@ -247,8 +247,23 @@
       "title": "Food and Mushrooms",
       "existing_sidebar_link": null,
       "ledger_id": "cat/food-and-mushrooms",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1862,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1862&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L900-L915"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
     },
     {
       "title": "Gods",
@@ -342,8 +357,24 @@
       "title": "Potions",
       "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/potions/",
       "ledger_id": "cat/potions",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1861,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1861&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L917-L936"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ],
+      "qa_sidebar_replacement_verified": true
     },
     {
       "title": "Quests",
@@ -403,15 +434,45 @@
       "title": "Rods",
       "existing_sidebar_link": null,
       "ledger_id": "cat/rods",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1864,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1864&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L832-L863"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
     },
     {
       "title": "Scrolls",
       "existing_sidebar_link": null,
       "ledger_id": "cat/scrolls",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1865,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1865&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L739-L762"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
     },
     {
       "title": "Spells",
@@ -424,8 +485,23 @@
       "title": "Staffs",
       "existing_sidebar_link": null,
       "ledger_id": "cat/staffs",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1863,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1863&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L764-L796"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
     },
     {
       "title": "Stores",
@@ -453,8 +529,23 @@
       "title": "Wands",
       "existing_sidebar_link": null,
       "ledger_id": "cat/wands",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1860,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1860&preview=true",
+      "sources": [
+        {
+          "label": "Native object kinds and effects",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Native item-use command",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-obj.c#L798-L830"
+        },
+        {
+          "label": "Native shop stock",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
     },
     {
       "title": "Weapons",
@@ -502,5 +593,17 @@
       1802
     ],
     "verification": "Read back six exact QA draft bodies, section index, and scoped sidebar; unchanged remainder of sidebar. No signed-in browser visual check."
+  },
+  "batch_5": {
+    "scope": "Food and Mushrooms, Potions, Scrolls, Wands, Rods, Staffs",
+    "page_ids": [
+      1862,
+      1861,
+      1865,
+      1860,
+      1864,
+      1863
+    ],
+    "verification": "Verified QA draft bodies, index links, and scoped shared sidebar. Production unchanged; no signed-in browser visual check."
   }
 }
