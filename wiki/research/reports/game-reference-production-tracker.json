@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-17",
   "parent_page": 1678,
-  "queue_state": "in-progress",
+  "queue_state": "qa-drafts-ready-for-editorial-review",
   "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
   "scope": "Game Reference",
   "entries": [
@@ -406,9 +406,61 @@
     {
       "title": "Death",
       "ledger_id": "gr/death",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2059,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2059&preview=true",
+      "sources": [
+        {
+          "label": "Damage, death, and warning",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L13053-L13120"
+        },
+        {
+          "label": "Tomb and victory handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L834-L915"
+        },
+        {
+          "label": "Esc menu",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L10220-L10253"
+        },
+        {
+          "label": "Give-up and retirement script",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/UniversalScripts/RetireScript.cs"
+        },
+        {
+          "label": "Default Q binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/GameCommands/RetireGameCommand.cs"
+        },
+        {
+          "label": "Existing Web run death flag",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs#L36-L55"
+        },
+        {
+          "label": "Stored alive flag",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs#L84-L94"
+        }
+      ],
+      "source_files": [
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RetireScript.cs",
+        "AngbandOS.GamePacks.Cthangband/GameCommands/RetireGameCommand.cs",
+        "AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs",
+        "AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs"
+      ],
+      "source_symbols": [
+        "TakeHit",
+        "CloseGame / PrintTomb / Kingly",
+        "RequestCommand",
+        "RetireScript.ExecuteScript",
+        "RetireGameCommand.KeyChar",
+        "PlayExistingGameRunContext",
+        "WriteGame"
+      ],
+      "source_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "verified_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
     },
     {
       "title": "Digging and Mining",
@@ -667,9 +719,72 @@
     {
       "title": "Experience",
       "ledger_id": "gr/experience",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2060,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2060&preview=true",
+      "sources": [
+        {
+          "label": "Point bounds, thresholds, and level updates",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L12469-L12538"
+        },
+        {
+          "label": "Gain and tracked maximum",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L12695-L12703"
+        },
+        {
+          "label": "Drain",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L12769-L12777"
+        },
+        {
+          "label": "Experience from defeated monsters",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L14835-L14868"
+        },
+        {
+          "label": "First spell attempt",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Singletons/CharacterClass.cs#L140-L160"
+        },
+        {
+          "label": "Experience drain and Hold Life",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/AttackEffects/ExpAttackEffect.cs#L14-L40"
+        },
+        {
+          "label": "Restore Life Levels",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/RestoreLevelScript.cs#L19-L36"
+        },
+        {
+          "label": "Potion binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/ItemFactories/PotionItemFactories/RestoreLifeLevelsPotionItemFactory.cs"
+        },
+        {
+          "label": "GamePack progression table",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/CthangbandGameConfiguration.cs#L9-L19"
+        }
+      ],
+      "source_files": [
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs",
+        "AngbandOS.Core/Scripts/RestoreLevelScript.cs",
+        "AngbandOS.GamePacks.Cthangband/ItemFactories/PotionItemFactories/RestoreLifeLevelsPotionItemFactory.cs",
+        "AngbandOS.GamePacks.Cthangband/CthangbandGameConfiguration.cs"
+      ],
+      "source_symbols": [
+        "CheckExperience",
+        "GainExperience",
+        "LoseExperience",
+        "monster death experience dispatch",
+        "spell first attempt",
+        "ExpAttackEffect.ApplyToPlayer",
+        "RestoreLevelScript.ExecuteEatOrQuaffScript",
+        "RestoreLifeLevelsPotionItemFactory.QuaffBindingTuple",
+        "RequiredExperiencePerLevel"
+      ],
+      "source_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "verified_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
     },
     {
       "title": "Fighting",
@@ -709,9 +824,73 @@
     {
       "title": "Gods",
       "ledger_id": "gr/gods",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2058,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2058&preview=true",
+      "sources": [
+        {
+          "label": "Patron initialization, favor adjustment, and decay",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L15959-L16021"
+        },
+        {
+          "label": "Favor state and persistence",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Singletons/God.cs#L9-L64"
+        },
+        {
+          "label": "GamePack deity definitions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/Gods"
+        },
+        {
+          "label": "Temple command binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/StoreCommands/SacrificeStoreCommand.cs"
+        },
+        {
+          "label": "Sacrifice prompts, item removal, and feedback",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/SacrificeItemScript.cs"
+        },
+        {
+          "label": "Fatal-hit protection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L13053-L13118"
+        },
+        {
+          "label": "Life-drain protection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/AttackEffects/ExpAttackEffect.cs#L14-L40"
+        },
+        {
+          "label": "Highest-level reward gate",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L12506-L12538"
+        },
+        {
+          "label": "Separate reward handler",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Singletons/Patron.cs"
+        }
+      ],
+      "source_files": [
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/God.cs",
+        "AngbandOS.GamePacks.Cthangband/Gods",
+        "AngbandOS.GamePacks.Cthangband/StoreCommands/SacrificeStoreCommand.cs",
+        "AngbandOS.Core/Scripts/SacrificeItemScript.cs",
+        "AngbandOS.Core/AttackEffects/ExpAttackEffect.cs",
+        "AngbandOS.Core/Singletons/Patron.cs"
+      ],
+      "source_symbols": [
+        "RefreshGods / AddFavor / DecayFavour",
+        "God.SaveGame / God.RestoreGame / AdjustedFavour",
+        "configured deity definitions",
+        "SacrificeStoreCommand",
+        "SacrificeItemScript.ExecuteStoreCommandScript",
+        "TakeHit",
+        "ExpAttackEffect.ApplyToPlayer",
+        "CheckExperience",
+        "Patron.GetReward"
+      ],
+      "source_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "verified_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
     },
     {
       "title": "Help",
@@ -1435,9 +1614,91 @@
     {
       "title": "Mutations and Racial Powers",
       "ledger_id": "gr/mutations-and-racial-powers",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2057,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2057&preview=true",
+      "sources": [
+        {
+          "label": "Powers command binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/GameCommands/MutantPowerGameCommand.cs"
+        },
+        {
+          "label": "Menu, filtering, and selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs"
+        },
+        {
+          "label": "Race and class precedence",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/UseRacialPowerScript.cs#L9-L28"
+        },
+        {
+          "label": "Dwarf configuration and detection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/Races/DwarfRace.cs"
+        },
+        {
+          "label": "Dwarf effect",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/DwarfRacialPowerScript.cs"
+        },
+        {
+          "label": "Concentration, cost, and turn",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L7809-L7876"
+        },
+        {
+          "label": "Mutation acquisition and passive effects",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L1179-L1233"
+        },
+        {
+          "label": "Initial player mutation gate",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Game.cs#L5590-L5597"
+        },
+        {
+          "label": "Random mutation selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Scripts/GainMutationScript.cs#L20-L49"
+        },
+        {
+          "label": "Blink",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Mutations/ActiveMutations/BlinkActiveMutation.cs"
+        },
+        {
+          "label": "Albino",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.Core/Mutations/PassiveMutations/AlbinoPassiveMutation.cs"
+        },
+        {
+          "label": "Random Speed world binding",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/34e53cd9a49df95d83f5bbea8c257e24814895ed/AngbandOS.GamePacks.Cthangband/ItemEnhancements/SpeedFluxRandomMutationItemEnhancement.cs"
+        }
+      ],
+      "source_files": [
+        "AngbandOS.GamePacks.Cthangband/GameCommands/MutantPowerGameCommand.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/MutantPowerScript.cs",
+        "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+        "AngbandOS.GamePacks.Cthangband/Races/DwarfRace.cs",
+        "AngbandOS.Core/Scripts/DwarfRacialPowerScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/GainMutationScript.cs",
+        "AngbandOS.Core/Mutations/ActiveMutations/BlinkActiveMutation.cs",
+        "AngbandOS.Core/Mutations/PassiveMutations/AlbinoPassiveMutation.cs",
+        "AngbandOS.GamePacks.Cthangband/ItemEnhancements/SpeedFluxRandomMutationItemEnhancement.cs"
+      ],
+      "source_symbols": [
+        "MutantPowerGameCommand.KeyChar",
+        "MutantPowerScript.ExecuteScript",
+        "UseRacialPowerScript.ExecuteScript",
+        "DwarfRace.RacialPowerDescriptionBindings",
+        "DwarfRacialPowerScript.ExecuteScript",
+        "CheckIfRacialPowerWorks",
+        "GainMutation / GetMutationsAttributeSet",
+        "ProcessPlayer",
+        "GainMutationScript.ExecuteScript",
+        "BlinkActiveMutation.ActivationBinding",
+        "AlbinoPassiveMutation",
+        "SpeedFluxRandomMutationItemEnhancement"
+      ],
+      "source_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "verified_commit_sha": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
     },
     {
       "title": "Perception",
@@ -2399,5 +2660,32 @@
       "Web history paging source limitation distinguished from in-game recall. No live rollover reproduced.",
       "Full commit checkpoints recorded on dev and linked in drafts; WordPress custom-field registration unverified."
     ]
+  },
+  "batch_18": {
+    "scope": "Death, Experience, Gods, Mutations and Racial Powers",
+    "page_ids": [
+      2059,
+      2060,
+      2058,
+      2057
+    ],
+    "source_revision": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+    "verification": "Four exact draft bodies read back; all 69 title and page-ID pairs are drafts under parent 1678 and linked in identical alphabetical order in the index and scoped shared sidebar. Added How characters change and how runs end to the guided reading path.",
+    "notes": [
+      "Gods documents the checked five-deity favor adjustment cancellation and distinguishes favor from separate patron rewards; no unapproved probability or formula.",
+      "Death distinguishes normal save/quit from permanent give-up or winner retirement.",
+      "No browser/gameplay replay exercised. Full checkpoint fields recorded on dev for this batch and abbreviated links in the QA drafts; WordPress-native custom field registration not verified. No production promotion."
+    ]
+  },
+  "qa_reconciliation": {
+    "approved_titles": 69,
+    "linked_child_drafts": 69,
+    "qa_index_page_id": 1678,
+    "verified_date": "2026-12-17",
+    "source_revision_final_batch": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+    "status": "ready-for-editorial-review",
+    "browser_rendering": "not-tested",
+    "production": "unchanged",
+    "metadata_limit": "No claim of registered/native WordPress custom field implementation."
   }
 }
