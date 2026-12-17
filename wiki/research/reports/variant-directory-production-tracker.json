@@ -113,10 +113,47 @@
     },
     {
       "name": "Animeband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2073,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Ernest Huang",
+      "current_maintainer": null,
+      "last_documented_maintainer": "PhaethonH (last documented maintainer)",
+      "current_version": "0.6.1a (latest verified official download)",
+      "last_maintained_date": "2008-04-05",
+      "classification": "Distinct Angband variant, historical releases",
+      "parent_variant": "Angband 2.9.3",
+      "earliest_public_evidence": "The original 0.5.0 changelog covers June 2002 through May 2003; no exact public debut verified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Animeband",
+      "website_url": "https://www.icculus.org/animeband/home.php",
+      "description": "A direct Angband fork that replaces much of the Tolkien cast with anime characters, classes, and abilities.",
+      "notable_differences": [
+        "A different cast and endgame - The game draws characters and techniques from several anime series. In the 0.6.0 changes, Raoh from Fist of the North Star takes over as final boss.",
+        "Classes built around anime abilities - Sentai can use mecha, while ninja techniques include Replacement Technique, which can move a character out of danger during an attack.",
+        "Spectating and saved movies - The 0.6.0 notes describe a live broadcast patch and local recording and playback of .amv movies. These are recordings of play, not evidence of deterministic game-state reconstruction."
+      ],
+      "sources": [
+        {
+          "label": "Shipped original author credit",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/93978f0aa2e0b8c535d05fa8ff67e47dba880a62/lib/file/news.txt"
+        },
+        {
+          "label": "Official project announcements",
+          "url": "https://www.icculus.org/animeband/home.php"
+        },
+        {
+          "label": "Official platform downloads",
+          "url": "https://icculus.org/projects/animeband/download.php"
+        },
+        {
+          "label": "Original version and feature history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/93978f0aa2e0b8c535d05fa8ff67e47dba880a62/changes.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2073&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer material, archived source, and dated project or play records. Exact QA draft and scoped navigation read back; no signed-in visual or gameplay test."
     },
     {
       "name": "Anquestria",
@@ -1134,10 +1171,54 @@
     },
     {
       "name": "KAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2072,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Ken Wigle",
+      "current_maintainer": null,
+      "last_documented_maintainer": "John I’anson-Holton (last documented developer; Mark Howson maintained 2.8.3j)",
+      "current_version": "2.9.3r1 (verified archive)",
+      "last_maintained_date": null,
+      "classification": "Distinct Angband variant, historical releases",
+      "parent_variant": "Early Angband fork; the 2.9.3 line rebased on vanilla Angband 2.9.3",
+      "earliest_public_evidence": "Mac package for 2.8.2c has a February 1998 archive timestamp, not an original release date.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Kangband",
+      "website_url": null,
+      "description": "An early Angband variant with wilderness, more terrain, town services, and fixed quests.",
+      "notable_differences": [
+        "Wilderness and terrain - The route was not limited to vanilla Angband’s town and dungeon. The later branch also distinguishes terrain such as chasms and tracks town lighting at night.",
+        "Town quest plots - Later releases added hand-built quests and used building and quest code from Zangband. The 2.9.3 notes explicitly discuss importing characters from KangbandTk, not a guarantee for every save.",
+        "More styles of spellcasting - Druids and Illusionists have their own books or spell lists and are distinct from the vanilla Priest and Mage."
+      ],
+      "sources": [
+        {
+          "label": "Shipped project name and continuity of maintainer credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e21c2404fd91600a406f78b0f0bcd054a4f2b5c0/lib/file/news.txt"
+        },
+        {
+          "label": "Surviving dated Macintosh package",
+          "url": "https://www.nic.funet.fi/pub/unix/games/angband/Angband-2.7.x/Variant/?C=M%3BO%3DA"
+        },
+        {
+          "label": "Contemporary variant FAQ",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        },
+        {
+          "label": "Developer’s rebasing, terrain, and quest notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e21c2404fd91600a406f78b0f0bcd054a4f2b5c0/changes.txt"
+        },
+        {
+          "label": "Shipped class guide",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e21c2404fd91600a406f78b0f0bcd054a4f2b5c0/lib/help/birth.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2072&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer material, archived source, and dated project or play records. Exact QA draft and scoped navigation read back; no signed-in visual or gameplay test.",
+      "aliases": [
+        "Kangband"
+      ]
     },
     {
       "name": "Kokarage",
@@ -1258,7 +1339,20 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "distinct_from": [
+        "Neoband"
+      ],
+      "identity_evidence": [
+        {
+          "label": "Modern port repository",
+          "url": "https://github.com/neostryder/neo-angband"
+        },
+        {
+          "label": "Historical Neoband 0.8.1 announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/6934-neoband-v0-8-1-released"
+        }
+      ]
     },
     {
       "name": "NPPAngband",
@@ -2060,10 +2154,59 @@
     },
     {
       "name": "XAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2075,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "iks and the XAngband development team",
+      "current_maintainer": null,
+      "last_documented_maintainer": "iks (last documented upstream developer)",
+      "current_version": "1.3.1 (verified archive)",
+      "last_maintained_date": "2009-03-05",
+      "classification": "Distinct Angband variant, historical releases",
+      "parent_variant": "Zangband 2.4.0",
+      "earliest_public_evidence": "Shipped history dates the change of name from KantAngband to XAngband 0.7.2 to April 3, 2003; earlier first public release is unverified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/XAngband",
+      "website_url": null,
+      "description": "A Japanese Zangband derivative with new classes and magic, a large overland map, and later English support.",
+      "notable_differences": [
+        "Overland routes and multiple dungeons - The shipped guide starts players near the Yeek cave outside Outpost and describes switching between a world map and local travel. This expands travel beyond vanilla Angband’s town and dungeon routine.",
+        "New classes and magic - The development history includes the Archaeologist, Archer, Elementalist, and Device-User, and a realm renamed Hex in 1.3.1.",
+        "Extra travel and equipment tools - The 1.3.0 history records automatic travel toward a selected destination and the Staff of Wishing. Earlier versions added shops or services for enhancing special equipment and repairing broken blades."
+      ],
+      "sources": [
+        {
+          "label": "Hengband project’s historical link and ancestry note",
+          "url": "https://hengband.github.io/link.html"
+        },
+        {
+          "label": "Japanese changelog and 2003 rename",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/a38e8fccd21ebd5d7415c2b69859f6c3e8f98d4c/lib/help/jversion.txt"
+        },
+        {
+          "label": "English changelog and dated 1.3.1 release",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/a38e8fccd21ebd5d7415c2b69859f6c3e8f98d4c/lib/help/version.txt"
+        },
+        {
+          "label": "Shipped English travel guide",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/a38e8fccd21ebd5d7415c2b69859f6c3e8f98d4c/readme_eng.txt"
+        },
+        {
+          "label": "Original project files mirror",
+          "url": "https://ftp.jaist.ac.jp/pub/sourceforge.jp/xangband/"
+        },
+        {
+          "label": "TinyAngband developer’s version history",
+          "url": "https://github.com/iks3/tinyangband/blob/master/lib/help/jversion.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2075&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer material, archived source, and dated project or play records. Exact QA draft and scoped navigation read back; no signed-in visual or gameplay test.",
+      "aliases": [
+        "KantAngband",
+        "簡単愚蛮怒"
+      ]
     },
     {
       "name": "Z+Angband",
@@ -2280,6 +2423,61 @@
       "aliases": [
         "PCAngband"
       ]
+    },
+    {
+      "name": "Neoband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2074,
+      "release_date": null,
+      "author": "Therem Harth",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Therem Harth (last documented release author)",
+      "current_version": "0.8.1 (verified release)",
+      "last_maintained_date": "2015-03-12",
+      "classification": "Distinct Angband variant, historical releases",
+      "parent_variant": "Vanilla Angband lineage; archived README is from 3.2.0, exact initial fork point unverified",
+      "earliest_public_evidence": "Therem Harth’s September 2013 character record identifies 0.4.0. Exact debut unverified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Neoband",
+      "website_url": null,
+      "description": "Therem Harth’s Angband fork, with a different class roster, bookless powers, and faster item identification.",
+      "notable_differences": [
+        "A rebuilt class roster - Pyromancers, Sappers, Reapers, Shieldmaidens, and Snipers appear alongside other classes in the 0.8.1 data.",
+        "Powers without spellbooks - The developer’s 2014 update describes a separate repeat mechanism for bookless spells, including remembering the last spell and direction.",
+        "Faster equipment recognition - Harth’s 2014 update made the first clues to item quality nearly immediate and made wielded items identify faster, to reduce the need to wait for information."
+      ],
+      "sources": [
+        {
+          "label": "Author’s 0.4.0 play record in the variant ladder",
+          "url": "https://angband.live/ladder/ladder-browse.php?s=7&v=Neoband"
+        },
+        {
+          "label": "Author’s item identification and bookless spell update",
+          "url": "https://angband.live/forums/forum/angband/variants/6752-neoband-update"
+        },
+        {
+          "label": "Author’s 0.8.1 release announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/6934-neoband-v0-8-1-released"
+        },
+        {
+          "label": "Archived class records",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/009cdd2627706e6b8350dcf8630d8ced9cd8c4ec/lib/edit/p_class.txt"
+        },
+        {
+          "label": "Archived version name and release",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/009cdd2627706e6b8350dcf8630d8ced9cd8c4ec/src/defines.h"
+        },
+        {
+          "label": "Separate Neo Angband upstream project",
+          "url": "https://github.com/neostryder/neo-angband"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2074&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer material, archived source, and dated project or play records. Exact QA draft and scoped navigation read back; no signed-in visual or gameplay test.",
+      "distinct_from": [
+        "Neo Angband"
+      ]
     }
   ],
   "batch_1": {
@@ -2323,9 +2521,8 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "canonical_child_pages": 44,
-    "new_chapter_breadcrumbs": 3,
-    "angbandos_featured_media_preserved": 1711,
+    "canonical_child_pages": 48,
+    "new_chapter_breadcrumbs": 4,
     "production_unchanged": true
   },
   "batch_4": {
@@ -2484,6 +2681,22 @@
       "Gumband’s 2.3.2 changelog update date is not asserted as its first download date.",
       "Kamband Termux is a later port of 2.1, not a new official release.",
       "TinyAngband’s upstream 1.0.1 and English site’s 0.0.3a are two distributions of one project; debut exact dates unverified."
+    ]
+  },
+  "batch_20": {
+    "scope": "Animeband, KAngband, Neoband, XAngband",
+    "page_ids": [
+      2074,
+      2075,
+      2073,
+      2072
+    ],
+    "verification": "Four exact draft bodies and scoped directory/sidebar links verified; 48 canonical child pages. AngbandOS remains first and bold; no genealogy/production edits.",
+    "notes": [
+      "Animeband’s historical .amv recordings are not deterministic engine replay.",
+      "KAngband and Kangband spellings share the archive credit chain; not Kamband.",
+      "Therem Harth’s Neoband is not neostryder’s Neo Angband, which remains separately queued.",
+      "XAngband 0.7.2 is a rename milestone, not the first release of the entire line."
     ]
   }
 }
