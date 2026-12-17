@@ -73,7 +73,7 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 - Inspect the exterior of heavy and light frames for uninterrupted underlying parchment texture; confirm that no container background masks transparent asset pixels.
 - Verify existing images, links, masthead, buttons, cards, colors and layout remain unchanged outside the authorized scope. Read back saved CSS and distinguish that check from actual browser visual verification. Do not promote QA changes to production without user authorization.
 
-- For permalink changes, follow the [bookmark SLA by environment](wiki-content-and-publishing-architecture.md#bookmark-sla-by-environment). On QA, verify that the sidebar, Table of Contents, breadcrumbs, and affected links go directly to the new URLs; old non-production bookmarks are not an acceptance test. For an approved production migration, verify the old public URL returns a 301 and lands on the intended new public article without an avoidable redirect chain.
+- For permalink changes, follow the [bookmark SLA by environment](wiki-content-and-publishing-architecture.md#bookmark-sla-by-environment). On QA, verify that the sidebar, Table of Contents, breadcrumbs, and affected links go directly to the new URLs; old non-production bookmarks are not an acceptance test. Apply the same direct-link checks when URLs in a production chapter-based section change; old chapter-section bookmarks are not an acceptance test. For an approved production migration in a non-chapter Wiki section, verify that the old public URL returns a 301 and lands on the intended new public article without an avoidable redirect chain.
 
 ## Additional acceptance tests
 
