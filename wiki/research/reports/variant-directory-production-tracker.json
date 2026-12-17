@@ -1065,14 +1065,65 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "evidence-hold",
+        "finding": "December 2000 FAQ separately documents Naskrent’s GSN2band 1.0 based on Angband 2.9.1; this is not his Zangband-derived GSNband 2.11. Amiga archive index lists a port; original source and exact earliest release not yet verified.",
+        "sources": [
+          "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0",
+          "https://www.ftp.uni-erlangen.de/aminet/game/role/"
+        ]
+      }
     },
     {
       "name": "GSNband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2127,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [],
+      "release_date_precision": "publicly played by June 1999",
+      "author": "Gwidon S. Naskrent",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Gwidon S. Naskrent",
+      "current_version": "2.11 (historical)",
+      "last_maintained_date": "2000-02-29",
+      "classification": "Historical variant",
+      "parent_variant": "Zangband (exact base varies by source and version)",
+      "earliest_public_evidence": "Naskrent’s original help identifies this as his Zangband-based variant and credits ideas from several neighboring projects, including Kamband and OAngband. The changelog marks its November 1, 1998 build as explicitly unreleased; the project’s own help records a player finishing a public build by June 2, 1999. The surviving 2.11 splash agrees with the changelog, which dates completion to February 29, 2000. The original readme names Zangband 2.2.5, whereas the December 2000 FAQ names 2.3.1. GSN2band, described separately as based on vanilla Angband 2.9.1, is not another name for this build.",
+      "repository_url": null,
+      "website_url": null,
+      "description": "A Zangband descendant that restores Tolkien’s final opponent and adds elemental magic, worship, and character alignment.",
+      "notable_differences": [
+        "Elemental spell realms - The original guide describes Fire, Air, Earth, and Water alongside Life, Death, and Arcane. Mages choose two realms at character creation, while other casting classes have more restricted choices.",
+        "Gods and sanity - The changelog describes worship and prayers, including consequences for displeasing a deity, and a sanity system borrowed from Kamband. Chaos Warriors instead have their own patrons.",
+        "Return to Morgoth - Naskrent’s help says he removed the Amber setting and returned to a Tolkien-centered ending, while keeping the fork’s expanded mechanics."
+      ],
+      "sources": [
+        {
+          "label": "Author’s changelog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/GSNband/GSN_READ.TXT"
+        },
+        {
+          "label": "Author’s history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/GSNband/LIB/HELP/VERSION.TXT"
+        },
+        {
+          "label": "Archived 2.11 splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/GSNband/LIB/FILE/NEWS.TXT"
+        },
+        {
+          "label": "Original magic guide",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/GSNband/LIB/HELP/MAGIC.TXT"
+        },
+        {
+          "label": "Contemporary FAQ on GSNband and GSN2band",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2127&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original evidence and exact QA draft, scoped sidebar and directory links verified; no signed-in visual or gameplay test."
     },
     {
       "name": "Gumband",
@@ -2046,10 +2097,59 @@
     },
     {
       "name": "Portralis",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2128,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [
+        "NewAngband",
+        "New Angband"
+      ],
+      "release_date_precision": "NewAngband 1.7.1 documented in 2005",
+      "author": "Variaz",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Variaz",
+      "current_version": "0.5.0 alpha 2.3 (archived)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "NewAngband 1.7.1, from the PernAngband/classic ToME family",
+      "earliest_public_evidence": "The Portralis splash credits Variaz and acknowledges old ToME, Zangband, and Angband. The archived NewAngband source identifies its version as 1.7.1 and retains PernAngband markers. A 2005 character dump documents play under that earlier name. The archive maintainer treats the two names as the same lineage; the later Portralis splash reports 0.5.0 alpha 2.3. A precise first public release under either name and a current maintainer were not verified.",
+      "repository_url": null,
+      "website_url": null,
+      "description": "The continuation of NewAngband, blending scripted conversations and quests with Angband-style dungeon exploration.",
+      "notable_differences": [
+        "Quests as places to visit - The dungeon records include quest destinations, and the loader can place the player inside a quest level. The design builds bespoke encounters into a dungeon-based game.",
+        "Scripted conversations and powers - The archived action code can open a dialog linked to a monster and calls Lua for scripted spell names, effects, and selected rules. Those hooks distinguish its authored encounters from a plain dungeon crawl."
+      ],
+      "sources": [
+        {
+          "label": "Portralis splash and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Portralis/lib/file/news.txt"
+        },
+        {
+          "label": "NewAngband 1.7.1 version record",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/NewAngband/src/defines.h"
+        },
+        {
+          "label": "Archived dialog and spell action code",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Portralis/src/cmd5.c"
+        },
+        {
+          "label": "Archived dungeon definitions",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Portralis/lib/edit/d_info.txt"
+        },
+        {
+          "label": "Archive maintainer’s identity note",
+          "url": "https://angband.live/forums/forum/angband/variants/5179-angband-variant-repository"
+        },
+        {
+          "label": "Contemporary NewAngband character dump",
+          "url": "https://angband.live/ladder-show.php?id=4998"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2128&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original evidence and exact QA draft, scoped sidebar and directory links verified; no signed-in visual or gameplay test."
     },
     {
       "name": "PosBand",
@@ -2887,6 +2987,52 @@
       "last_checked": "2026-12-16"
     },
     {
+      "name": "ToME-SX",
+      "research_files": [],
+      "aliases": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2129,
+      "release_date": null,
+      "release_date_precision": "Windows release documented by June 2024",
+      "author": "AmyBSOD",
+      "current_maintainer": "AmyBSOD",
+      "last_documented_maintainer": "AmyBSOD",
+      "current_version": "1.31",
+      "last_maintained_date": null,
+      "classification": "Maintained ToME descendant",
+      "parent_variant": "Classic ToME 2.3.5",
+      "earliest_public_evidence": "AmyBSOD describes ToME-SX as a fork of classic ToME 2.3.5, not of Tales of Maj’Eyal. An official Windows release is preserved under the June 23, 2024 tag; it documents public distribution but does not establish the project’s exact first release. The author announced 1.22 on January 1, 2025; the official release list marks 1.31 as latest and names AmyBSOD as the releaser.",
+      "repository_url": "https://github.com/AmyBSOD/ToME-SX",
+      "website_url": null,
+      "description": "A classic ToME 2.3.5 fork with expanded world exploration, more varied equipment, and retryable quests.",
+      "notable_differences": [
+        "A larger world map - Version 1.31 expands the world eastward. Earlier releases already added surface towns and dungeons, including dungeons reached from within other ones.",
+        "Retryable quests - The 1.22 announcement describes penalties for failures but lets the player try most quests again. Wearing the One Ring remains a permanent path choice.",
+        "Broader loot and skill choices - Random artifacts can vary more widely than in the parent game, and completing random quests can expand the skills available to a character."
+      ],
+      "sources": [
+        {
+          "label": "Author’s repository and ancestry statement",
+          "url": "https://github.com/AmyBSOD/ToME-SX"
+        },
+        {
+          "label": "June 2024 Windows release",
+          "url": "https://github.com/AmyBSOD/ToME-SX/releases/tag/tsx-230624"
+        },
+        {
+          "label": "Author’s 1.22 release announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/251407-tome-sx-1-22-released"
+        },
+        {
+          "label": "Official 1.31 release",
+          "url": "https://github.com/AmyBSOD/ToME-SX/releases/tag/tsx-1.31"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2129&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original evidence and exact QA draft, scoped sidebar and directory links verified; no signed-in visual or gameplay test."
+    },
+    {
       "name": "UnAngband",
       "disposition": "qa-draft-linked",
       "wp_id": 1870,
@@ -3250,8 +3396,8 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "canonical_child_pages": 65,
-    "new_chapter_breadcrumbs": 4,
+    "canonical_child_pages": 68,
+    "new_chapter_breadcrumbs": 3,
     "production_unchanged": true
   },
   "batch_4": {
@@ -3490,6 +3636,20 @@
     "notes": [
       "Quest Angband uses the source-backed QuAngband identity; QAngband is separately held pending identification.",
       "GWAngband stable date known only to month; v3 is alpha. SBFband exact Zangband parent version conflicts; RePosBand 0.6.3 supported by source and developer post."
+    ]
+  },
+  "batch_25": {
+    "scope": "GSNband, Portralis, ToME-SX",
+    "page_ids": [
+      2127,
+      2128,
+      2129
+    ],
+    "verification": "Three exact QA drafts and both navigation writes verified; 68 canonical children. Published AngbandOS and genealogy unchanged.",
+    "notes": [
+      "NewAngband belongs to Portralis, not a second article.",
+      "GSN2band separately tracked as an evidence hold.",
+      "ToME-SX forked classic ToME 2.3.5; 2024 binary does not prove debut."
     ]
   }
 }
