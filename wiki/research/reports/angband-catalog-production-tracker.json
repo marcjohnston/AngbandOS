@@ -78,50 +78,34 @@
       ]
     },
     {
-      "title": "Armor",
-      "existing_sidebar_link": null,
-      "ledger_id": "cat/armor",
-      "page_id": 1876,
+      "page_id": 2678,
+      "title": "Arcane Books",
       "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1876&preview=true",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2678&preview=true",
       "sources": [
         {
-          "label": "Native object kinds",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
+          "label": "Native realm definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L10-L14"
         },
         {
-          "label": "Native body equipment slots",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/body.txt"
-        },
-        {
-          "label": "Native protection calculation",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-calcs.c"
-        },
-        {
-          "label": "Native fixed artifacts",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+          "label": "Class book assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
         }
       ]
     },
     {
-      "title": "Books",
-      "existing_sidebar_link": null,
-      "ledger_id": "cat/books",
-      "page_id": 1802,
+      "page_id": 2671,
+      "title": "Boots",
       "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1802&preview=true",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2671&preview=true",
       "sources": [
         {
-          "label": "Class books and spell assignments",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
         },
         {
-          "label": "Native definitions of the four realms",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt"
-        },
-        {
-          "label": "Class-specific look-up for a physical book",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-spell.c#L237-L247"
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1412"
         }
       ]
     },
@@ -200,6 +184,38 @@
       ]
     },
     {
+      "page_id": 2676,
+      "title": "Cloaks",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2676&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1780"
+        }
+      ]
+    },
+    {
+      "page_id": 2673,
+      "title": "Crowns",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2673&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1534"
+        }
+      ]
+    },
+    {
       "title": "Digging Tools",
       "existing_sidebar_link": null,
       "ledger_id": "cat/digging-tools",
@@ -222,6 +238,38 @@
         {
           "label": "Tunneling command",
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-cave.c#L523-L568"
+        }
+      ]
+    },
+    {
+      "page_id": 2682,
+      "title": "Divine Books",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2682&preview=true",
+      "sources": [
+        {
+          "label": "Native realm definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L16-L20"
+        },
+        {
+          "label": "Class book assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        }
+      ]
+    },
+    {
+      "page_id": 2679,
+      "title": "Dragon Armor",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2679&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L4974"
         }
       ]
     },
@@ -332,6 +380,22 @@
       ]
     },
     {
+      "page_id": 2675,
+      "title": "Gloves",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2675&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1831"
+        }
+      ]
+    },
+    {
       "title": "Gods",
       "existing_sidebar_link": null,
       "ledger_id": "cat/gods",
@@ -398,6 +462,38 @@
       ]
     },
     {
+      "page_id": 2677,
+      "title": "Hard Armor",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2677&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1631"
+        }
+      ]
+    },
+    {
+      "page_id": 2674,
+      "title": "Helms",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2674&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1489"
+        }
+      ]
+    },
+    {
       "title": "Light Sources",
       "existing_sidebar_link": null,
       "ledger_id": "cat/light-sources",
@@ -412,32 +508,6 @@
         {
           "label": "Native artifact light definitions",
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
-        }
-      ]
-    },
-    {
-      "title": "Miscellaneous Objects",
-      "existing_sidebar_link": null,
-      "ledger_id": "cat/miscellaneous-objects",
-      "page_id": 1878,
-      "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1878&preview=true",
-      "sources": [
-        {
-          "label": "Four internal kinds",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt"
-        },
-        {
-          "label": "Map pile rendering",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/ui-map.c#L211-L221"
-        },
-        {
-          "label": "Knowledge marker",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-knowledge.c#L879-L887"
-        },
-        {
-          "label": "Curse proxy and kind cache",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c"
         }
       ]
     },
@@ -474,6 +544,22 @@
       "canonical_slug": "monsters",
       "legacy_research_label": "Monster Lore",
       "individual_article_rollout": "623 native monster records; queued"
+    },
+    {
+      "page_id": 2683,
+      "title": "Nature Books",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2683&preview=true",
+      "sources": [
+        {
+          "label": "Native realm definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L22-L26"
+        },
+        {
+          "label": "Class book assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        }
+      ]
     },
     {
       "page_id": 2662,
@@ -618,6 +704,54 @@
         {
           "label": "Native shop stock",
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
+        }
+      ]
+    },
+    {
+      "page_id": 2681,
+      "title": "Shadow Books",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2681&preview=true",
+      "sources": [
+        {
+          "label": "Native realm definition",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt#L28-L32"
+        },
+        {
+          "label": "Class book assignments",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        }
+      ]
+    },
+    {
+      "page_id": 2672,
+      "title": "Shields",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2672&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1908"
+        }
+      ]
+    },
+    {
+      "page_id": 2680,
+      "title": "Soft Armor",
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2680&preview=true",
+      "sources": [
+        {
+          "label": "Native armor types",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-tvals.h#L15-L24"
+        },
+        {
+          "label": "Native armor kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L1575"
         }
       ]
     },
@@ -822,6 +956,36 @@
         2662,
         2663
       ]
+    },
+    {
+      "page_id": 1876,
+      "title": "Armor",
+      "replacement_pages": [
+        2671,
+        2675,
+        2674,
+        2673,
+        2672,
+        2676,
+        2680,
+        2677,
+        2679
+      ]
+    },
+    {
+      "page_id": 1802,
+      "title": "Books",
+      "replacement_pages": [
+        2678,
+        2682,
+        2683,
+        2681
+      ]
+    },
+    {
+      "page_id": 1878,
+      "title": "Miscellaneous Objects",
+      "reason": "Four internal noncollectible records; reader-visible symbols moved to Reading the Angband Screen (#1593)."
     }
   ]
 }

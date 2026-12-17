@@ -2149,6 +2149,1189 @@
       "articles": 0,
       "state": "verified-overview-linked-detail-processing-queued",
       "native_record_count": 107
+    },
+    {
+      "class": "Boots",
+      "parent_id": 2671,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "boots",
+      "ordinary_records": [
+        {
+          "name": "& Pair~ of Leather Sandals",
+          "start": 1412,
+          "kind": "boots",
+          "end": 1422,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Pair~ of Leather Boots",
+          "start": 1424,
+          "kind": "boots",
+          "end": 1433,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Pair~ of Iron Shod Boots",
+          "start": 1435,
+          "kind": "boots",
+          "end": 1446,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Pair~ of Steel Shod Boots",
+          "start": 1448,
+          "kind": "boots",
+          "end": 1459,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Pair~ of Mithril Shod Boots",
+          "start": 1461,
+          "kind": "boots",
+          "end": 1472,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Pair~ of Ethereal Slippers",
+          "start": 1474,
+          "kind": "boots",
+          "end": 1484,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [],
+      "fixed_artifacts": [
+        {
+          "name": "of Fëanor",
+          "start": 1405,
+          "kind": "boots",
+          "base": "Pair of Leather Boots"
+        },
+        {
+          "name": "'Dal-i-thalion'",
+          "start": 1422,
+          "kind": "boots",
+          "base": "Pair of Leather Boots"
+        },
+        {
+          "name": "of Wormtongue",
+          "start": 1438,
+          "kind": "boots",
+          "base": "Pair of Leather Boots"
+        },
+        {
+          "name": "of Radagast",
+          "start": 1454,
+          "kind": "boots",
+          "base": "Pair of Leather Boots"
+        },
+        {
+          "name": "of Thrór",
+          "start": 1467,
+          "kind": "boots",
+          "base": "Pair of Steel Shod Boots"
+        },
+        {
+          "name": "'Stormwalker'",
+          "start": 1480,
+          "kind": "boots",
+          "base": "Pair of Mithril Shod Boots"
+        }
+      ]
+    },
+    {
+      "class": "Gloves",
+      "parent_id": 2675,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "gloves",
+      "ordinary_records": [
+        {
+          "name": "& Set~ of Leather Gloves",
+          "start": 1831,
+          "kind": "gloves",
+          "end": 1840,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Set~ of Gauntlets",
+          "start": 1842,
+          "kind": "gloves",
+          "end": 1851,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Set~ of Mithril Gauntlets",
+          "start": 1853,
+          "kind": "gloves",
+          "end": 1863,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Set~ of Caestus",
+          "start": 1865,
+          "kind": "gloves",
+          "end": 1875,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Set~ of Alchemist's Gloves",
+          "start": 1877,
+          "kind": "gloves",
+          "end": 1887,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [],
+      "fixed_artifacts": [
+        {
+          "name": "'Cambeleg'",
+          "start": 1917,
+          "kind": "gloves",
+          "base": "Set of Leather Gloves"
+        },
+        {
+          "name": "'Cammithrim'",
+          "start": 1929,
+          "kind": "gloves",
+          "base": "Set of Leather Gloves"
+        },
+        {
+          "name": "'Paurhach'",
+          "start": 1944,
+          "kind": "gloves",
+          "base": "Set of Gauntlets"
+        },
+        {
+          "name": "'Paurnimmen'",
+          "start": 1958,
+          "kind": "gloves",
+          "base": "Set of Gauntlets"
+        },
+        {
+          "name": "'Pauraegen'",
+          "start": 1973,
+          "kind": "gloves",
+          "base": "Set of Gauntlets"
+        },
+        {
+          "name": "'Paurnen'",
+          "start": 1986,
+          "kind": "gloves",
+          "base": "Set of Gauntlets"
+        },
+        {
+          "name": "'Camlost'",
+          "start": 2001,
+          "kind": "gloves",
+          "base": "Set of Gauntlets"
+        },
+        {
+          "name": "of Eöl",
+          "start": 2014,
+          "kind": "gloves",
+          "base": "Set of Gauntlets"
+        },
+        {
+          "name": "of Fingolfin",
+          "start": 2029,
+          "kind": "gloves",
+          "base": "Set of Caestus"
+        }
+      ]
+    },
+    {
+      "class": "Helms",
+      "parent_id": 2674,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "helm",
+      "ordinary_records": [
+        {
+          "name": "& Hard Leather Cap~",
+          "start": 1489,
+          "kind": "helm",
+          "end": 1498,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Metal Cap~",
+          "start": 1500,
+          "kind": "helm",
+          "end": 1509,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Iron Helm~",
+          "start": 1511,
+          "kind": "helm",
+          "end": 1520,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Steel Helm~",
+          "start": 1522,
+          "kind": "helm",
+          "end": 1532,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [],
+      "fixed_artifacts": [
+        {
+          "name": "of Thranduil",
+          "start": 1501,
+          "kind": "helm",
+          "base": "Hard Leather Cap"
+        },
+        {
+          "name": "of Thengel",
+          "start": 1514,
+          "kind": "helm",
+          "base": "Metal Cap"
+        },
+        {
+          "name": "of Celebrimbor",
+          "start": 1527,
+          "kind": "helm",
+          "base": "Metal Cap"
+        },
+        {
+          "name": "of Dor-Lómin",
+          "start": 1541,
+          "kind": "helm",
+          "base": "Iron Helm"
+        },
+        {
+          "name": "'Holhenneth'",
+          "start": 1558,
+          "kind": "helm",
+          "base": "Iron Helm"
+        },
+        {
+          "name": "of Gorlim",
+          "start": 1573,
+          "kind": "helm",
+          "base": "Iron Helm"
+        },
+        {
+          "name": "of Hammerhand",
+          "start": 1587,
+          "kind": "helm",
+          "base": "Steel Helm"
+        }
+      ]
+    },
+    {
+      "class": "Crowns",
+      "parent_id": 2673,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "crown",
+      "ordinary_records": [
+        {
+          "name": "& Iron Crown~",
+          "start": 1534,
+          "kind": "crown",
+          "end": 1544,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Golden Crown~",
+          "start": 1546,
+          "kind": "crown",
+          "end": 1557,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Jewel Encrusted Crown~",
+          "start": 1559,
+          "kind": "crown",
+          "end": 1570,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [
+        {
+          "name": "& Massive Iron Crown~",
+          "start": 5289,
+          "kind": "crown",
+          "end": 5297,
+          "artifactOnly": true
+        }
+      ],
+      "fixed_artifacts": [
+        {
+          "name": "of Berúthiel",
+          "start": 1603,
+          "kind": "crown",
+          "base": "Iron Crown"
+        },
+        {
+          "name": "of Gondor",
+          "start": 1617,
+          "kind": "crown",
+          "base": "Golden Crown"
+        },
+        {
+          "name": "of Númenor",
+          "start": 1634,
+          "kind": "crown",
+          "base": "Jewel Encrusted Crown"
+        },
+        {
+          "name": "of Morgoth",
+          "start": 2425,
+          "kind": "crown",
+          "base": "Massive Iron Crown"
+        }
+      ]
+    },
+    {
+      "class": "Shields",
+      "parent_id": 2672,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "shield",
+      "ordinary_records": [
+        {
+          "name": "& Wicker Shield~",
+          "start": 1908,
+          "kind": "shield",
+          "end": 1917,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Small Metal Shield~",
+          "start": 1919,
+          "kind": "shield",
+          "end": 1928,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Leather Shield~",
+          "start": 1930,
+          "kind": "shield",
+          "end": 1940,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Large Metal Shield~",
+          "start": 1942,
+          "kind": "shield",
+          "end": 1952,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Knight's Shield~",
+          "start": 1954,
+          "kind": "shield",
+          "end": 1964,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Mithril Shield~",
+          "start": 1966,
+          "kind": "shield",
+          "end": 1976,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [],
+      "fixed_artifacts": [
+        {
+          "name": "of Elros",
+          "start": 2048,
+          "kind": "shield",
+          "base": "Wicker Shield"
+        },
+        {
+          "name": "of Thorin",
+          "start": 2061,
+          "kind": "shield",
+          "base": "Small Metal Shield"
+        },
+        {
+          "name": "of Celegorm",
+          "start": 2074,
+          "kind": "shield",
+          "base": "Leather Shield"
+        },
+        {
+          "name": "of the Haradrim",
+          "start": 2089,
+          "kind": "shield",
+          "base": "Leather Shield"
+        },
+        {
+          "name": "of Anárion",
+          "start": 2105,
+          "kind": "shield",
+          "base": "Large Metal Shield"
+        },
+        {
+          "name": "of Eärendil",
+          "start": 2118,
+          "kind": "shield",
+          "base": "Knight's Shield"
+        },
+        {
+          "name": "of Gil-galad",
+          "start": 2135,
+          "kind": "shield",
+          "base": "Mithril Shield"
+        }
+      ]
+    },
+    {
+      "class": "Cloaks",
+      "parent_id": 2676,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "cloak",
+      "ordinary_records": [
+        {
+          "name": "& Cloak~",
+          "start": 1780,
+          "kind": "cloak",
+          "end": 1789,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Fur Cloak~",
+          "start": 1791,
+          "kind": "cloak",
+          "end": 1800,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Elven Cloak~",
+          "start": 1802,
+          "kind": "cloak",
+          "end": 1813,
+          "artifactOnly": false
+        },
+        {
+          "name": "& Ethereal Cloak~",
+          "start": 1815,
+          "kind": "cloak",
+          "end": 1826,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [],
+      "fixed_artifacts": [
+        {
+          "name": "'Colluin'",
+          "start": 1811,
+          "kind": "cloak",
+          "base": "Cloak"
+        },
+        {
+          "name": "'Holcolleth'",
+          "start": 1825,
+          "kind": "cloak",
+          "base": "Cloak"
+        },
+        {
+          "name": "of Thingol",
+          "start": 1840,
+          "kind": "cloak",
+          "base": "Cloak"
+        },
+        {
+          "name": "of Thorongil",
+          "start": 1855,
+          "kind": "cloak",
+          "base": "Cloak"
+        },
+        {
+          "name": "'Colannon'",
+          "start": 1869,
+          "kind": "cloak",
+          "base": "Cloak"
+        },
+        {
+          "name": "of Lúthien",
+          "start": 1883,
+          "kind": "cloak",
+          "base": "Elven Cloak"
+        },
+        {
+          "name": "of Tuor",
+          "start": 1900,
+          "kind": "cloak",
+          "base": "Ethereal Cloak"
+        }
+      ]
+    },
+    {
+      "class": "Soft Armor",
+      "parent_id": 2680,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "soft armor",
+      "ordinary_records": [
+        {
+          "name": "& Robe~",
+          "start": 1575,
+          "kind": "soft armor",
+          "end": 1584,
+          "artifactOnly": false
+        },
+        {
+          "name": "Soft Leather Armour~",
+          "start": 1586,
+          "kind": "soft armor",
+          "end": 1595,
+          "artifactOnly": false
+        },
+        {
+          "name": "Studded Leather Armour~",
+          "start": 1597,
+          "kind": "soft armor",
+          "end": 1606,
+          "artifactOnly": false
+        },
+        {
+          "name": "Hard Leather Armour~",
+          "start": 1608,
+          "kind": "soft armor",
+          "end": 1617,
+          "artifactOnly": false
+        },
+        {
+          "name": "Leather Scale Mail~",
+          "start": 1619,
+          "kind": "soft armor",
+          "end": 1629,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [],
+      "fixed_artifacts": [
+        {
+          "name": "'Hithlomir'",
+          "start": 1653,
+          "kind": "soft armour",
+          "base": "Soft Leather Armour"
+        },
+        {
+          "name": "of Himring",
+          "start": 1666,
+          "kind": "soft armour",
+          "base": "Hard Leather Armour"
+        },
+        {
+          "name": "'Thalkettoth'",
+          "start": 1681,
+          "kind": "soft armour",
+          "base": "Leather Scale Mail"
+        }
+      ]
+    },
+    {
+      "class": "Hard Armor",
+      "parent_id": 2677,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "hard armor",
+      "ordinary_records": [
+        {
+          "name": "Metal Scale Mail~",
+          "start": 1631,
+          "kind": "hard armor",
+          "end": 1641,
+          "artifactOnly": false
+        },
+        {
+          "name": "Chain Mail~",
+          "start": 1643,
+          "kind": "hard armor",
+          "end": 1653,
+          "artifactOnly": false
+        },
+        {
+          "name": "Augmented Chain Mail~",
+          "start": 1655,
+          "kind": "hard armor",
+          "end": 1666,
+          "artifactOnly": false
+        },
+        {
+          "name": "Bar Chain Mail~",
+          "start": 1668,
+          "kind": "hard armor",
+          "end": 1679,
+          "artifactOnly": false
+        },
+        {
+          "name": "Metal Brigandine Armour~",
+          "start": 1681,
+          "kind": "hard armor",
+          "end": 1692,
+          "artifactOnly": false
+        },
+        {
+          "name": "Partial Plate Armour~",
+          "start": 1694,
+          "kind": "hard armor",
+          "end": 1703,
+          "artifactOnly": false
+        },
+        {
+          "name": "Metal Lamellar Armour~",
+          "start": 1705,
+          "kind": "hard armor",
+          "end": 1715,
+          "artifactOnly": false
+        },
+        {
+          "name": "Full Plate Armour~",
+          "start": 1717,
+          "kind": "hard armor",
+          "end": 1727,
+          "artifactOnly": false
+        },
+        {
+          "name": "Ribbed Plate Armour~",
+          "start": 1729,
+          "kind": "hard armor",
+          "end": 1739,
+          "artifactOnly": false
+        },
+        {
+          "name": "Mithril Chain Mail~",
+          "start": 1741,
+          "kind": "hard armor",
+          "end": 1751,
+          "artifactOnly": false
+        },
+        {
+          "name": "Mithril Plate Mail~",
+          "start": 1753,
+          "kind": "hard armor",
+          "end": 1764,
+          "artifactOnly": false
+        },
+        {
+          "name": "Adamantite Plate Mail~",
+          "start": 1766,
+          "kind": "hard armor",
+          "end": 1776,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [],
+      "fixed_artifacts": [
+        {
+          "name": "of Arvedui",
+          "start": 1697,
+          "kind": "hard armour",
+          "base": "Chain Mail"
+        },
+        {
+          "name": "of Caspanion",
+          "start": 1711,
+          "kind": "hard armour",
+          "base": "Augmented Chain Mail"
+        },
+        {
+          "name": "of the Rohirrim",
+          "start": 1728,
+          "kind": "hard armour",
+          "base": "Metal Brigandine Armour"
+        },
+        {
+          "name": "of Isildur",
+          "start": 1743,
+          "kind": "hard armour",
+          "base": "Full Plate Armour"
+        },
+        {
+          "name": "'Belegennon'",
+          "start": 1757,
+          "kind": "hard armour",
+          "base": "Mithril Chain Mail"
+        },
+        {
+          "name": "of Celeborn",
+          "start": 1775,
+          "kind": "hard armour",
+          "base": "Mithril Plate Mail"
+        },
+        {
+          "name": "'Soulkeeper'",
+          "start": 1791,
+          "kind": "hard armour",
+          "base": "Adamantite Plate Mail"
+        }
+      ]
+    },
+    {
+      "class": "Dragon Armor",
+      "parent_id": 2679,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_type": "dragon armor",
+      "ordinary_records": [
+        {
+          "name": "Black Dragon Scale Mail~",
+          "start": 4974,
+          "kind": "dragon armor",
+          "end": 4989,
+          "artifactOnly": false
+        },
+        {
+          "name": "Blue Dragon Scale Mail~",
+          "start": 4991,
+          "kind": "dragon armor",
+          "end": 5007,
+          "artifactOnly": false
+        },
+        {
+          "name": "White Dragon Scale Mail~",
+          "start": 5009,
+          "kind": "dragon armor",
+          "end": 5025,
+          "artifactOnly": false
+        },
+        {
+          "name": "Red Dragon Scale Mail~",
+          "start": 5027,
+          "kind": "dragon armor",
+          "end": 5043,
+          "artifactOnly": false
+        },
+        {
+          "name": "Green Dragon Scale Mail~",
+          "start": 5045,
+          "kind": "dragon armor",
+          "end": 5061,
+          "artifactOnly": false
+        },
+        {
+          "name": "Multi-Hued Dragon Scale Mail~",
+          "start": 5063,
+          "kind": "dragon armor",
+          "end": 5089,
+          "artifactOnly": false
+        },
+        {
+          "name": "Shining Dragon Scale Mail~",
+          "start": 5091,
+          "kind": "dragon armor",
+          "end": 5111,
+          "artifactOnly": false
+        },
+        {
+          "name": "Law Dragon Scale Mail~",
+          "start": 5113,
+          "kind": "dragon armor",
+          "end": 5133,
+          "artifactOnly": false
+        },
+        {
+          "name": "Gold Dragon Scale Mail~",
+          "start": 5135,
+          "kind": "dragon armor",
+          "end": 5152,
+          "artifactOnly": false
+        },
+        {
+          "name": "Chaos Dragon Scale Mail~",
+          "start": 5154,
+          "kind": "dragon armor",
+          "end": 5174,
+          "artifactOnly": false
+        },
+        {
+          "name": "Balance Dragon Scale Mail~",
+          "start": 5176,
+          "kind": "dragon armor",
+          "end": 5201,
+          "artifactOnly": false
+        },
+        {
+          "name": "Power Dragon Scale Mail~",
+          "start": 5203,
+          "kind": "dragon armor",
+          "end": 5223,
+          "artifactOnly": false
+        }
+      ],
+      "special_base_records": [],
+      "fixed_artifacts": [
+        {
+          "name": "'Razorback'",
+          "start": 2354,
+          "kind": "dragon armour",
+          "base": "Multi-Hued Dragon Scale Mail"
+        },
+        {
+          "name": "'Mediator'",
+          "start": 2371,
+          "kind": "dragon armour",
+          "base": "Balance Dragon Scale Mail"
+        },
+        {
+          "name": "'Bladeturner'",
+          "start": 2386,
+          "kind": "dragon armour",
+          "base": "Power Dragon Scale Mail"
+        }
+      ]
+    },
+    {
+      "class": "Arcane Books",
+      "parent_id": 2678,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "realm": "arcane",
+      "physical_records": [
+        {
+          "name": "First Spells",
+          "assignments": [
+            {
+              "class": "Mage",
+              "place": "town",
+              "name": "First Spells",
+              "count": 7,
+              "line": 206
+            },
+            {
+              "class": "Rogue",
+              "place": "town",
+              "name": "First Spells",
+              "count": 7,
+              "line": 1411
+            }
+          ]
+        },
+        {
+          "name": "Attacks and Knowledge",
+          "assignments": [
+            {
+              "class": "Mage",
+              "place": "town",
+              "name": "Attacks and Knowledge",
+              "count": 6,
+              "line": 263
+            }
+          ]
+        },
+        {
+          "name": "Magical Defences",
+          "assignments": [
+            {
+              "class": "Mage",
+              "place": "town",
+              "name": "Magical Defences",
+              "count": 6,
+              "line": 311
+            }
+          ]
+        },
+        {
+          "name": "Arcane Control",
+          "assignments": [
+            {
+              "class": "Mage",
+              "place": "dungeon",
+              "name": "Arcane Control",
+              "count": 6,
+              "line": 352
+            },
+            {
+              "class": "Rogue",
+              "place": "dungeon",
+              "name": "Arcane Control",
+              "count": 4,
+              "line": 1454
+            }
+          ]
+        },
+        {
+          "name": "Wizard's Tome of Power",
+          "assignments": [
+            {
+              "class": "Mage",
+              "place": "dungeon",
+              "name": "Wizard's Tome of Power",
+              "count": 5,
+              "line": 406
+            }
+          ]
+        }
+      ],
+      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
+    },
+    {
+      "class": "Divine Books",
+      "parent_id": 2682,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "realm": "divine",
+      "physical_records": [
+        {
+          "name": "Novice's Handbook",
+          "assignments": [
+            {
+              "class": "Priest",
+              "place": "town",
+              "name": "Novice's Handbook",
+              "count": 6,
+              "line": 722
+            },
+            {
+              "class": "Paladin",
+              "place": "town",
+              "name": "Novice's Handbook",
+              "count": 6,
+              "line": 1249
+            }
+          ]
+        },
+        {
+          "name": "Cleansing Power",
+          "assignments": [
+            {
+              "class": "Priest",
+              "place": "town",
+              "name": "Cleansing Power",
+              "count": 6,
+              "line": 779
+            }
+          ]
+        },
+        {
+          "name": "Healing and Sanctuary",
+          "assignments": [
+            {
+              "class": "Priest",
+              "place": "dungeon",
+              "name": "Healing and Sanctuary",
+              "count": 6,
+              "line": 826
+            },
+            {
+              "class": "Paladin",
+              "place": "dungeon",
+              "name": "Healing and Sanctuary",
+              "count": 5,
+              "line": 1303
+            }
+          ]
+        },
+        {
+          "name": "Battle Blessings",
+          "assignments": [
+            {
+              "class": "Priest",
+              "place": "dungeon",
+              "name": "Battle Blessings",
+              "count": 5,
+              "line": 873
+            },
+            {
+              "class": "Paladin",
+              "place": "dungeon",
+              "name": "Battle Blessings",
+              "count": 5,
+              "line": 1346
+            }
+          ]
+        },
+        {
+          "name": "Wrath of the Valar",
+          "assignments": [
+            {
+              "class": "Priest",
+              "place": "dungeon",
+              "name": "Wrath of the Valar",
+              "count": 5,
+              "line": 907
+            }
+          ]
+        }
+      ],
+      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
+    },
+    {
+      "class": "Nature Books",
+      "parent_id": 2683,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "realm": "nature",
+      "physical_records": [
+        {
+          "name": "Lesser Charms",
+          "assignments": [
+            {
+              "class": "Druid",
+              "place": "town",
+              "name": "Lesser Charms",
+              "count": 6,
+              "line": 483
+            },
+            {
+              "class": "Ranger",
+              "place": "town",
+              "name": "Lesser Charms",
+              "count": 6,
+              "line": 1518
+            }
+          ]
+        },
+        {
+          "name": "Gifts of Nature",
+          "assignments": [
+            {
+              "class": "Druid",
+              "place": "town",
+              "name": "Gifts of Nature",
+              "count": 6,
+              "line": 521
+            }
+          ]
+        },
+        {
+          "name": "Creature Dominion",
+          "assignments": [
+            {
+              "class": "Druid",
+              "place": "dungeon",
+              "name": "Creature Dominion",
+              "count": 5,
+              "line": 566
+            }
+          ]
+        },
+        {
+          "name": "Nature Craft",
+          "assignments": [
+            {
+              "class": "Druid",
+              "place": "dungeon",
+              "name": "Nature Craft",
+              "count": 5,
+              "line": 597
+            },
+            {
+              "class": "Ranger",
+              "place": "dungeon",
+              "name": "Nature Craft",
+              "count": 5,
+              "line": 1557
+            }
+          ]
+        },
+        {
+          "name": "Wild Forces",
+          "assignments": [
+            {
+              "class": "Druid",
+              "place": "dungeon",
+              "name": "Wild Forces",
+              "count": 5,
+              "line": 640
+            }
+          ]
+        }
+      ],
+      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
+    },
+    {
+      "class": "Shadow Books",
+      "parent_id": 2681,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "realm": "shadow",
+      "physical_records": [
+        {
+          "name": "Into the Shadows",
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "place": "town",
+              "name": "Into the Shadows",
+              "count": 5,
+              "line": 989
+            },
+            {
+              "class": "Blackguard",
+              "place": "town",
+              "name": "Into the Shadows",
+              "count": 6,
+              "line": 1629
+            }
+          ]
+        },
+        {
+          "name": "Dark Rituals",
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "place": "town",
+              "name": "Dark Rituals",
+              "count": 5,
+              "line": 1028
+            }
+          ]
+        },
+        {
+          "name": "Fear and Torment",
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "place": "town",
+              "name": "Fear and Torment",
+              "count": 5,
+              "line": 1072
+            },
+            {
+              "class": "Blackguard",
+              "place": "town",
+              "name": "Fear and Torment",
+              "count": 5,
+              "line": 1678
+            }
+          ]
+        },
+        {
+          "name": "Deadly Powers",
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "place": "dungeon",
+              "name": "Deadly Powers",
+              "count": 6,
+              "line": 1108
+            },
+            {
+              "class": "Blackguard",
+              "place": "dungeon",
+              "name": "Deadly Powers",
+              "count": 4,
+              "line": 1712
+            }
+          ]
+        },
+        {
+          "name": "Corruption of Spirit",
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "place": "dungeon",
+              "name": "Corruption of Spirit",
+              "count": 5,
+              "line": 1165
+            }
+          ]
+        }
+      ],
+      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
     }
   ],
   "queue_next": [
