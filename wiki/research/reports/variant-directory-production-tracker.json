@@ -168,6 +168,11 @@
         "sources": [
           "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/lib/file/news.txt",
           "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/src/defines.h"
+        ],
+        "additional_finding": "Inherited changes.txt begins with Angband 3.1.1 development notes, while inherited readme is labeled 3.1.0. Supports a 3.1-era baseline, does not itself specify a fork commit or distinct gameplay.",
+        "additional_sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/changes.txt",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Angband65/readme.txt"
         ]
       }
     },
@@ -469,10 +474,48 @@
     },
     {
       "name": "Conglomoband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2141,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [],
+      "author": "Sleaker",
+      "classification": "Historical variant",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Sleaker and lemming",
+      "current_version": "0.0.1 (historical)",
+      "last_maintained_date": "2002-01-15",
+      "release_date_precision": "Amiga port documented by February 2002",
+      "parent_variant": "PernAngband 5.1.1",
+      "earliest_public_evidence": "Sleaker’s original help says he first tried building this project on vanilla Angband 2.9.3, then switched to PernAngband 5.1.1 for its features and racial abilities. The preserved 0.0.1 splash credits Sleaker and lemming as maintainers. Its changelog records development in January 2002, and a contemporary port announcement lists an Amiga build in February. That is evidence of distribution, not an exact first-release date.",
+      "description": "A PernAngband offshoot that mixes features and themes from earlier variants.",
+      "notable_differences": [
+        "Draconians instead of Dragonriders - The January changelog records removal of the Dragonrider option in favor of Draconians, followed by a separate balance pass for the replacement.",
+        "Material from Amber - The same changelog records the addition of Chaos Lords from Amber and removal of Maia. This was a deliberate mix of elements rather than an unmodified PernAngband port."
+      ],
+      "sources": [
+        {
+          "label": "Sleaker’s history and source ancestry",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Conglomoband/lib/help/version.txt"
+        },
+        {
+          "label": "Original 0.0.1 splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Conglomoband/lib/file/news.txt"
+        },
+        {
+          "label": "Original January 2002 changelog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Conglomoband/changes.txt"
+        },
+        {
+          "label": "Contemporary Amiga port announcement",
+          "url": "https://www.amiga-news.de/de/news/AN-2002-02-00089-DE.html"
+        }
+      ],
+      "repository_url": null,
+      "website_url": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2141&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary archive or author announcement, draft markup and scoped sidebar/index verified. No visual or gameplay test."
     },
     {
       "name": "Craftband",
@@ -916,10 +959,48 @@
     },
     {
       "name": "Friendband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2143,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [],
+      "author": "droof",
+      "classification": "Historical variant",
+      "current_maintainer": null,
+      "last_documented_maintainer": "droof",
+      "current_version": "Unnumbered fork snapshot; inherited splash says UnAngband 0.6.6",
+      "last_maintained_date": "2018-03-30",
+      "release_date_precision": "developer discussion in 2018; exact release unverified",
+      "parent_variant": "UnAngband 0.6.6 lineage",
+      "earliest_public_evidence": "The developer, posting as droof, describes Friendband as a personal branch and the way they preferred to play UnAngband in February 2018. The preserved source keeps UnAngband’s 0.6.6 splash and credits; those identify its baseline, not a separate Friendband release number. A March update describes work on another version. No first public package or current maintenance status was established.",
+      "description": "A personal UnAngband fork that experiments with town personality, creature speech and terminal presentation.",
+      "notable_differences": [
+        "More character in towns - The developer describes Friendband’s speech and town themes as material that might be reused elsewhere, distinguishing the fork’s goal from simple packaging of UnAngband.",
+        "Terminal color work - The March update reports attempts to correct terminal colors, with some inventory colors still unresolved at the time. It is evidence of ongoing development then, not proof that the fixes shipped."
+      ],
+      "sources": [
+        {
+          "label": "Developer’s account of the fork",
+          "url": "https://angband.live/forums/forum/angband/development/8554-z-angband-dev/page3?view=stream"
+        },
+        {
+          "label": "Developer’s March 2018 update",
+          "url": "https://angband.live/forums/forum/angband/development/8554-z-angband-dev/page5"
+        },
+        {
+          "label": "Speech and town-theme development discussion",
+          "url": "https://angband.live/forums/forum/angband/development/8554-z-angband-dev?view=stream"
+        },
+        {
+          "label": "Archived inherited splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Friendband/lib/file/news.txt"
+        }
+      ],
+      "repository_url": null,
+      "website_url": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2143&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary archive or author announcement, draft markup and scoped sidebar/index verified. No visual or gameplay test."
     },
     {
       "name": "FrogComposband",
@@ -2151,6 +2232,62 @@
       "canonical_variant": "ToME",
       "canonical_wp_id": 1896,
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1896&preview=true"
+    },
+    {
+      "name": "PoEband",
+      "research_files": [],
+      "identity_research": {
+        "status": "verified-project-gameplay-evidence-hold",
+        "finding": "Original README documents Poeband 0.0.1, Angband 4.2.5 and Poe inspiration. Inherited catalogs retain Morgoth and Tolkien bosses; do not infer a shipped themed overhaul or a public binary. Verify source changes against parent before drafting.",
+        "sources": [
+          "https://github.com/konijn/poeband",
+          "https://github.com/konijn/poeband/blob/master/lib/gamedata/monster.txt"
+        ]
+      }
+    },
+    {
+      "name": "Ponyband",
+      "research_files": [],
+      "aliases": [
+        "My Little Angband",
+        "My Little Pony: Dungeons are Magic"
+      ],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2142,
+      "author": "Michael Northington",
+      "classification": "Historical variant",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Michael Northington",
+      "current_version": "0.3.0 (archived source)",
+      "last_maintained_date": null,
+      "release_date": null,
+      "release_date_precision": "development credited in 2011; first release unverified",
+      "parent_variant": "FAangband lineage; Hengband and PosBand influence",
+      "earliest_public_evidence": "The original splash credits Michael Northington for versions 0.1.0 through 0.3.0 and gives a 2011 copyright. It credits FAangband in its code lineage and Hengband and PosBand for ideas and features. The archive includes a 0.3.0 splash; it does not establish when 0.1.0 was first distributed or whether the planned 1.0.0 ever shipped.",
+      "description": "An unofficial My Little Pony-themed Angband variant with a new roster of playable species and townsfolk.",
+      "notable_differences": [
+        "Playable species - The race file includes Earth Pony, Pegasus, Unicorn, Alicorn, Baby Dragon, Zebra, Diamond Dog, and Griffon, alongside options such as Human.",
+        "Themed bestiary - The original monster file identifies My Little Pony as the inspiration for many additions. Its town roster includes chatty, fearful, and untrustworthy ponies."
+      ],
+      "sources": [
+        {
+          "label": "Original 0.3.0 splash and attribution",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Ponyband/lib/file/news.txt"
+        },
+        {
+          "label": "Playable race data",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Ponyband/lib/edit/p_race.txt"
+        },
+        {
+          "label": "Themed monster data",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Ponyband/lib/edit/monster.txt"
+        }
+      ],
+      "repository_url": null,
+      "website_url": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2142&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary archive or author announcement, draft markup and scoped sidebar/index verified. No visual or gameplay test."
     },
     {
       "name": "Portralis",
@@ -3533,7 +3670,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "canonical_child_pages": 71,
+    "canonical_child_pages": 74,
     "new_chapter_breadcrumbs": 3,
     "production_unchanged": true
   },
@@ -3801,6 +3938,21 @@
       "Angband/64 was previously JAngband; Angband/65 is independent as an identity and still needs gameplay verification.",
       "FAangbandCE points to FAangband per maintainer.",
       "V4 is a development branch, not a stable vanilla release."
+    ]
+  },
+  "batch_27": {
+    "scope": "Conglomoband, Friendband, Ponyband",
+    "page_ids": [
+      2141,
+      2143,
+      2142
+    ],
+    "verification": "Three drafts and both navigation writes verified; 74 QA canonical children. AngbandOS, genealogy, production unchanged.",
+    "notes": [
+      "Conglomoband’s author says 5.1.1, not the 5.1.0 from later rosters.",
+      "Friendband keeps the UnAngband 0.6.6 splash; not a Friendband release number.",
+      "Ponyband copyright and archive version do not establish dates of distribution.",
+      "PoEband and Angband/65 gameplay evidence remain open."
     ]
   }
 }
