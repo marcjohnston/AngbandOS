@@ -423,10 +423,43 @@
     },
     {
       "name": "DrAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2046,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Aaron Mandelbaum",
+      "current_maintainer": "Andrew White (last documented maintainer)",
+      "current_version": "2.9.9 (source archive); later 2.9.9c documented in play",
+      "last_maintained_date": null,
+      "classification": "Distinct historical variant",
+      "parent_variant": "Early Angband branch; later 2.9.x series integrated additional Angband and variant code",
+      "earliest_public_evidence": "Contemporary Usenet discussion in February 1995. Original first public release not verified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/DrAngband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2046&preview=true",
+      "sources": [
+        {
+          "label": "Shipped authors and version",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/baa775e276b14801aa544799713e5455e55df98f/LIB/FILE/NEWS.TXT"
+        },
+        {
+          "label": "Shipped version and dragon design notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/baa775e276b14801aa544799713e5455e55df98f/CHANGES.TXT"
+        },
+        {
+          "label": "Contemporary Usenet discussion",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/PP5HAzt2BhA"
+        },
+        {
+          "label": "Later 2.9.9c play record",
+          "url": "https://angband.live/ladder-show.php?id=2163"
+        },
+        {
+          "label": "PosChengband creator on influences",
+          "url": "https://sites.google.com/site/poschengband/project-updates/poschengbandisborn"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer documentation, historical source archives, and contemporary release or play records. Exact QA draft and scoped navigation readback; no signed-in visual or gameplay test."
     },
     {
       "name": "Dungeon City",
@@ -588,10 +621,43 @@
     },
     {
       "name": "FayAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2044,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Mikko Lehtinen",
+      "current_maintainer": null,
+      "current_version": "1.1.0 (source archive); 1.2 discussed by the author",
+      "last_maintained_date": null,
+      "classification": "Distinct historical variant",
+      "parent_variant": "EyAngband 0.5.2; predecessor of Halls of Mist",
+      "earliest_public_evidence": "1.0.0 character record by June 2011; archived 1.1.0; author discusses a 1.2 build in November 2011 without establishing a public release.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/FayAngband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2044&preview=true",
+      "sources": [
+        {
+          "label": "Shipped title screen and ancestry",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/705fdb6089c6cdce62ee02efd35b3ebd49631537/lib/file/news.txt"
+        },
+        {
+          "label": "Developer’s proficiency and wound notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/705fdb6089c6cdce62ee02efd35b3ebd49631537/FayAngband-changes.txt"
+        },
+        {
+          "label": "Early 1.0.0 play record",
+          "url": "https://angband.live/ladder/ladder-browse.php?e=Matthias&s=1"
+        },
+        {
+          "label": "Author discusses 1.2",
+          "url": "https://angband.live/ladder-show.php?id=11978"
+        },
+        {
+          "label": "Lehtinen describes the successor",
+          "url": "https://angband.live/forums/forum/angband/variants/5346-halls-of-mist-is-here"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer documentation, historical source archives, and contemporary release or play records. Exact QA draft and scoped navigation readback; no signed-in visual or gameplay test."
     },
     {
       "name": "FFVIIband",
@@ -883,10 +949,43 @@
     },
     {
       "name": "Ironband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2045,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Antoine",
+      "current_maintainer": null,
+      "current_version": "14 Aug 2008 (archived build label)",
+      "last_maintained_date": null,
+      "classification": "Distinct historical variant",
+      "parent_variant": "NPPAngband; the exact initial baseline is not stated in the checked README",
+      "earliest_public_evidence": "November 29, 2007 contemporary play discussion; Antoine announced an updated beta January 13, 2008.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Ironband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2045&preview=true",
+      "sources": [
+        {
+          "label": "Antoine’s player guide",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b0049ef11f656dadd40333056486172ff5aadcbc/IRONBAND-README.txt"
+        },
+        {
+          "label": "Shipped development notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b0049ef11f656dadd40333056486172ff5aadcbc/Ironband-changes.txt"
+        },
+        {
+          "label": "Contemporary first-beta discussion",
+          "url": "https://angband.live/forums/forum/angband/variants/400-ironband"
+        },
+        {
+          "label": "Antoine’s January 2008 beta announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/485-ironband-new-release"
+        },
+        {
+          "label": "Dated archive build and port record",
+          "url": "https://forums.roguetemple.com/index.php?topic=2011.0"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer documentation, historical source archives, and contemporary release or play records. Exact QA draft and scoped navigation readback; no signed-in visual or gameplay test."
     },
     {
       "name": "Iso-PernAngband",
@@ -2233,6 +2332,20 @@
     "notes": [
       "Halls of Mist 1.4.0 documented in play; available archive stamps 1.3.2. Its exact release date and current maintainer were not inferred.",
       "Hellband credits Dean Anderson as original author and Konijn as last documented lead; early private builds and latest source are not equated with first and final public releases."
+    ]
+  },
+  "batch_18": {
+    "scope": "DrAngband, FayAngband, Ironband",
+    "page_ids": [
+      2046,
+      2044,
+      2045
+    ],
+    "verification": "Verified draft bodies, directory and scoped sidebar. Existing AngbandOS article, production and genealogy artwork unchanged.",
+    "notes": [
+      "FayAngband and FAangband are distinct; 1.2 author discussion is not proof of a release.",
+      "DrAngband 2.9.9c is documented in play, distinct from the archived 2.9.9 snapshot.",
+      "Ironband and Quickband are different Antoine projects; first public dates not inferred from later builds."
     ]
   }
 }
