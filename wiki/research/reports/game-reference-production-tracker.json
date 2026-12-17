@@ -150,9 +150,29 @@
     {
       "title": "Disarming",
       "ledger_id": "gr/disarming",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1893,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1893&preview=true",
+      "sources": [
+        {
+          "label": "Chest disarm and trap activation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L8108-L8158"
+        },
+        {
+          "label": "Floor disarm and movement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L8168-L8213"
+        },
+        {
+          "label": "Movement toward a revealed trap",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L8345-L8357"
+        }
+      ],
+      "source_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "verified_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned dev source, cited engine and command paths; no runtime test or formulas."
     },
     {
       "title": "Distance Attacks",
@@ -488,9 +508,33 @@
     {
       "title": "Perception",
       "ledger_id": "gr/perception",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1894,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1894&preview=true",
+      "sources": [
+        {
+          "label": "Passive perception trigger",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L1080-L1087"
+        },
+        {
+          "label": "Moving and Search Mode",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L8564-L8571"
+        },
+        {
+          "label": "Search checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Scripts/UniversalScripts/SearchScript.cs#L20-L82"
+        },
+        {
+          "label": "Monster awareness gates",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L9965-L9987"
+        }
+      ],
+      "source_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "verified_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned dev source, cited engine and command paths; no runtime test or formulas."
     },
     {
       "title": "Quests",
@@ -516,9 +560,33 @@
     {
       "title": "Resting and Recovery",
       "ledger_id": "gr/resting-and-recovery",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1895,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1895&preview=true",
+      "sources": [
+        {
+          "label": "Rest choices",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Scripts/GameCommandScripts/RestInPlaceScript.cs#L23-L70"
+        },
+        {
+          "label": "Rest completion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L5608-L5627"
+        },
+        {
+          "label": "Mana and health paths",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L5951-L6003"
+        },
+        {
+          "label": "Disturbance rules",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/AngbandOS.Core/Game.cs#L4433-L4454"
+        }
+      ],
+      "source_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "verified_commit_sha": "2648ea7511b066893ed4ff0a238f29bb95b701e2",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned dev source, cited engine and command paths; no runtime test or formulas."
     },
     {
       "title": "Running",
@@ -866,7 +934,7 @@
     "added_scope": "Commands",
     "reclassified": "Targeting",
     "approved_count": 69,
-    "linked_article_count": 15
+    "linked_article_count": 18
   },
   "batch_4": {
     "scope": "Movement, Running, Traps",
@@ -884,5 +952,14 @@
       1880
     ],
     "verification": "QA draft bodies, index and scoped sidebar verified in WordPress; no visual browser check or production change."
+  },
+  "batch_6": {
+    "scope": "Disarming, Perception, Resting and Recovery",
+    "page_ids": [
+      1893,
+      1894,
+      1895
+    ],
+    "verification": "Read back complete QA draft bodies, index, scoped shared sidebar. Production unchanged; no signed-in browser visual check."
   }
 }
