@@ -113,3 +113,4 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 
 - FAQ shows 5–10 curated question links in editorial order. Link to stable question anchors on the FAQ page; keep answers on that page. Do not use sticky posts for FAQ.
 - Latest News lists up to three published posts from the site’s **News** category, newest by publication date, with no sticky priority. Use the target site's own News term ID when migrating. Show an empty state until the first real announcement is published. Do not include general documentation posts, drafts, or sample announcements in the live list.
+The sidebar links to the complete FAQ at `/faq/` and to a paginated news archive at `/latest-news/`. The full archive uses the same News category filter and date order as the sidebar.
