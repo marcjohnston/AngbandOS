@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "scope": "Game Designer Animations pilot; WordPress QA only. The shared nav for other families has not been migrated.",
-  "status": "QA available for review",
-  "development_target": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+  "scope": "Game Designer build-out: verified configuration type overviews and exposed property references on Wiki QA; official production promotion is separate.",
+  "status": "in progress",
+  "development_target": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
   "production_target": null,
   "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
   "navigation": {
@@ -12,7 +12,7 @@
       "Property",
       "Description"
     ],
-    "sidebar_content_hash": "cf66b33f9594ad0f8a120c15aeed534f7f7ce97a",
+    "sidebar_content_hash": "14bbec3c245af68d6dfd62650f076e1ad4c199ae",
     "property_order": [
       "Character",
       "Color",
@@ -157,6 +157,147 @@
       ],
       "GeneratedDate": "2026-12-17T21:13:07Z",
       "VerifiedDate": "2026-12-17T21:13:07Z"
+    },
+    {
+      "title": "Activations",
+      "wp_id": 2601,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations/",
+      "WordPressStatus": "publish",
+      "SourceCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "VerifiedCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "GeneratedDate": "2026-12-17T22:04:48.881Z",
+      "VerifiedDate": "2026-12-17T22:04:48.881Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Activation.cs",
+        "AngbandOS.GamePacks.Cthangband/Activations/AlchemyEvery500Activation.cs"
+      ],
+      "WordPressTemplate": "article",
+      "SourceSymbols": [
+        "ActivationGameConfiguration",
+        "Activation.Activate",
+        "Activation.Bind"
+      ]
+    },
+    {
+      "title": "Name",
+      "configuration_type": "Activations",
+      "wp_id": 2693,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations-name/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2693&preview=true",
+      "WordPressStatus": "draft",
+      "SourceCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "VerifiedCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "GeneratedDate": "2026-12-17T22:04:48.881Z",
+      "VerifiedDate": "2026-12-17T22:04:48.881Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Activation.cs",
+        "AngbandOS.GamePacks.Cthangband/Activations/AlchemyEvery500Activation.cs"
+      ],
+      "WordPressTemplate": "article",
+      "SourceSymbols": [
+        "ActivationGameConfiguration.Name",
+        "Activation.Name",
+        "Activation.Activate",
+        "Activation.Bind"
+      ]
+    },
+    {
+      "title": "Pre-Activation Message",
+      "configuration_type": "Activations",
+      "wp_id": 2696,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations-pre-activation-message/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2696&preview=true",
+      "WordPressStatus": "draft",
+      "SourceCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "VerifiedCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "GeneratedDate": "2026-12-17T22:04:48.881Z",
+      "VerifiedDate": "2026-12-17T22:04:48.881Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Activation.cs",
+        "AngbandOS.GamePacks.Cthangband/Activations/AlchemyEvery500Activation.cs"
+      ],
+      "WordPressTemplate": "article",
+      "SourceSymbols": [
+        "ActivationGameConfiguration.PreActivationMessage",
+        "Activation.PreActivationMessage",
+        "Activation.Activate",
+        "Activation.Bind"
+      ]
+    },
+    {
+      "title": "Value",
+      "configuration_type": "Activations",
+      "wp_id": 2695,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations-value/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2695&preview=true",
+      "WordPressStatus": "draft",
+      "SourceCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "VerifiedCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "GeneratedDate": "2026-12-17T22:04:48.881Z",
+      "VerifiedDate": "2026-12-17T22:04:48.881Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Activation.cs",
+        "AngbandOS.GamePacks.Cthangband/Activations/AlchemyEvery500Activation.cs"
+      ],
+      "WordPressTemplate": "article",
+      "SourceSymbols": [
+        "ActivationGameConfiguration.Value",
+        "Activation.Value",
+        "Activation.Activate",
+        "Activation.Bind"
+      ]
+    },
+    {
+      "title": "Recharge Time Roll Expression",
+      "configuration_type": "Activations",
+      "wp_id": 2697,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations-recharge-time-roll-expression/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2697&preview=true",
+      "WordPressStatus": "draft",
+      "SourceCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "VerifiedCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "GeneratedDate": "2026-12-17T22:04:48.881Z",
+      "VerifiedDate": "2026-12-17T22:04:48.881Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Activation.cs",
+        "AngbandOS.GamePacks.Cthangband/Activations/AlchemyEvery500Activation.cs"
+      ],
+      "WordPressTemplate": "article",
+      "SourceSymbols": [
+        "ActivationGameConfiguration.RechargeTimeRollExpression",
+        "Activation.RechargeTimeRollExpression",
+        "Activation.Activate",
+        "Activation.Bind"
+      ]
+    },
+    {
+      "title": "Activation Cancellable Script Item Binding Key",
+      "configuration_type": "Activations",
+      "wp_id": 2694,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations-activation-cancellable-script-item-binding-key/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2694&preview=true",
+      "WordPressStatus": "draft",
+      "SourceCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "VerifiedCommitSha": "8ed2e34f8f5846987728fc64d4f0892117c21eb4",
+      "GeneratedDate": "2026-12-17T22:04:48.881Z",
+      "VerifiedDate": "2026-12-17T22:04:48.881Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Activation.cs",
+        "AngbandOS.GamePacks.Cthangband/Activations/AlchemyEvery500Activation.cs"
+      ],
+      "WordPressTemplate": "article",
+      "SourceSymbols": [
+        "ActivationGameConfiguration.ActivationCancellableScriptItemBindingKey",
+        "Activation.ActivationCancellableScriptItemBindingKey",
+        "Activation.Activate",
+        "Activation.Bind"
+      ]
     }
   ],
   "verification": {
@@ -223,5 +364,29 @@
         "newUrl": "https://angbandos.skarstech.com/wiki-qa/game-designer/activations/"
       }
     ]
+  },
+  "configuration_types": {
+    "Animations": {
+      "overview": 2602,
+      "property_pages": [
+        2554,
+        2555,
+        2556,
+        2557,
+        2558
+      ],
+      "status": "verified QA pilot at recorded revision"
+    },
+    "Activations": {
+      "overview": 2601,
+      "property_pages": [
+        2693,
+        2696,
+        2695,
+        2697,
+        2694
+      ],
+      "status": "verified QA source content; property drafts pending editorial review"
+    }
   }
 }
