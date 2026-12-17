@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "scope": "Game Designer Animations pilot; WordPress QA only. The shared nav for other families has not been migrated.",
+  "status": "QA available for review",
+  "development_target": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+  "production_target": null,
+  "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
+  "navigation": {
+    "section_id": 1742,
+    "overview_label": "Overview",
+    "headers": [
+      "Property",
+      "Description"
+    ],
+    "sidebar_content_hash": "5d493737a8b5e232b8e351fce0aa296d4c450464",
+    "property_order": [
+      "Character",
+      "Color",
+      "Name",
+      "Alternate Color",
+      "Sequence"
+    ]
+  },
+  "entries": [
+    {
+      "title": "Animations",
+      "wp_id": 941,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/animations/",
+      "WordPressStatus": "publish",
+      "SourceCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "VerifiedCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "GeneratedDate": "2026-12-17T21:13:07Z",
+      "VerifiedDate": "2026-12-17T21:13:07Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Animation.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "AnimationGameConfiguration",
+        "Animation.Animate",
+        "Projectile.EffectAnimationBindingKey",
+        "NonCompositeSingletonGameConfiguration.GetKey"
+      ]
+    },
+    {
+      "title": "Character",
+      "wp_id": 2554,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-character/",
+      "WordPressStatus": "publish",
+      "SourceCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "VerifiedCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+        "AngbandOS.GamePacks.Cthangband/Animations/RedExpandAnimation.cs",
+        "AngbandOS.Core/Singletons/Animation.cs"
+      ],
+      "SourceSymbols": [
+        "AnimationGameConfiguration.Character",
+        "Animation.Character",
+        "Animation.ToJson",
+        "Animation.Animate"
+      ],
+      "GeneratedDate": "2026-12-17T21:13:07Z",
+      "VerifiedDate": "2026-12-17T21:13:07Z"
+    },
+    {
+      "title": "Color",
+      "wp_id": 2555,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-color/",
+      "WordPressStatus": "publish",
+      "SourceCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "VerifiedCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+        "AngbandOS.GamePacks.Cthangband/Animations/RedExpandAnimation.cs",
+        "AngbandOS.Core/Singletons/Animation.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs"
+      ],
+      "SourceSymbols": [
+        "AnimationGameConfiguration.Color",
+        "Animation.Color",
+        "Animation.Animate",
+        "ColorEnum"
+      ],
+      "GeneratedDate": "2026-12-17T21:13:07Z",
+      "VerifiedDate": "2026-12-17T21:13:07Z"
+    },
+    {
+      "title": "Name",
+      "wp_id": 2556,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-name/",
+      "WordPressStatus": "publish",
+      "SourceCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "VerifiedCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+        "AngbandOS.GamePacks.Cthangband/Animations/RedExpandAnimation.cs",
+        "AngbandOS.Core/Singletons/Animation.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs"
+      ],
+      "SourceSymbols": [
+        "AnimationGameConfiguration.Name",
+        "Animation.Name",
+        "NonCompositeSingletonGameConfiguration.Key",
+        "NonCompositeSingletonGameConfiguration.GetKey",
+        "Projectile.Bind"
+      ],
+      "GeneratedDate": "2026-12-17T21:13:07Z",
+      "VerifiedDate": "2026-12-17T21:13:07Z"
+    },
+    {
+      "title": "Alternate Color",
+      "wp_id": 2557,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-alternate-color/",
+      "WordPressStatus": "publish",
+      "SourceCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "VerifiedCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+        "AngbandOS.GamePacks.Cthangband/Animations/RedExpandAnimation.cs",
+        "AngbandOS.Core/Singletons/Animation.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs"
+      ],
+      "SourceSymbols": [
+        "AnimationGameConfiguration.AlternateColor",
+        "Animation.AlternateColor",
+        "Animation.Animate",
+        "ColorEnum"
+      ],
+      "GeneratedDate": "2026-12-17T21:13:07Z",
+      "VerifiedDate": "2026-12-17T21:13:07Z"
+    },
+    {
+      "title": "Sequence",
+      "wp_id": 2558,
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/animations-sequence/",
+      "WordPressStatus": "publish",
+      "SourceCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "VerifiedCommitSha": "8eefd524f904f087f8b0837c1a87a6b78b71a9ad",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+        "AngbandOS.GamePacks.Cthangband/Animations/RedExpandAnimation.cs",
+        "AngbandOS.Core/Singletons/Animation.cs",
+        "AngbandOS.GamePacks.Cthangband/Animations/BlueSparkleAnimation.cs"
+      ],
+      "SourceSymbols": [
+        "AnimationGameConfiguration.Sequence",
+        "Animation.Sequence",
+        "Animation.Animate",
+        "Constants.DelayFactorInMilliseconds"
+      ],
+      "GeneratedDate": "2026-12-17T21:13:07Z",
+      "VerifiedDate": "2026-12-17T21:13:07Z"
+    }
+  ],
+  "verification": {
+    "scope": "Source-reviewed against the pinned development tree, published URLs and each native block rendered in QA, Overview exact readback, scope-limited sidebar exact readback.",
+    "excluded": [
+      "live gameplay",
+      "deployed production version",
+      "native WordPress custom fields"
+    ]
+  }
+}
