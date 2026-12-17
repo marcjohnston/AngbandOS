@@ -740,17 +740,59 @@
     },
     {
       "name": "Diabloband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2441,
       "release_date": null,
       "research_files": [],
       "identity_research": {
-        "status": "primary-archive-checked",
-        "finding": "Original 0.0.3 splash and monster records with Andariel, Mephisto and Diablo verified; author and initial publication unverified.",
+        "status": "verified-with-unknowns",
+        "finding": "Original 0.0.3 title screen and version constants; roster and quest flags confirmed in archived records. Exact fork point, author and dates unverified.",
         "sources": [
-          "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/file/news.txt"
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/file/news.txt",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/src/defines.h#L43-L55",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/edit/r_info.txt#L3476-L3501",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/edit/r_info.txt#L3590-L3659",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/edit/r_info.txt#L3660-L3674"
         ]
-      }
+      },
+      "author": null,
+      "current_maintainer": null,
+      "current_version": "0.0.3 (archived)",
+      "last_maintained_date": null,
+      "release_date_precision": "first public release date unverified",
+      "parent_variant": "Angband 2.9.2-era lineage (exact fork point unverified)",
+      "classification": "Historical Diablo II-themed gameplay variant",
+      "earliest_public_evidence": "Archived 0.0.3 title screen; original publication timing unknown.",
+      "description": "An early Angband variant whose archived bestiary brings Diablo II enemies and act bosses into an Angband dungeon.",
+      "notable_differences": [
+        "Diablo II act bosses - The archived monster data marks Andariel, Duriel, Mephisto, Diablo, and Baal as unique quest monsters, matching the five acts named in the source notes.",
+        "Themed encounters - Blood Raven is a unique with escorts, and Hell Bovine is a separate monster entry after Baal in the data. The Cow King is mentioned only as planned work in that file, not as a verified encounter."
+      ],
+      "sources": [
+        {
+          "label": "Archived 0.0.3 title screen and upstream credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/file/news.txt"
+        },
+        {
+          "label": "Variant name and version constants",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/src/defines.h#L43-L55"
+        },
+        {
+          "label": "Blood Raven and other unique monsters",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/edit/r_info.txt#L3476-L3501"
+        },
+        {
+          "label": "Five act boss records and quest flags",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/edit/r_info.txt#L3590-L3659"
+        },
+        {
+          "label": "Hell Bovine record and planned Cow King note",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/edit/r_info.txt#L3660-L3674"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2441&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Archived version, upstream credits, act-boss flags and other entries; exact QA draft and scoped navigation readbacks. Runtime and progression not tested."
     },
     {
       "name": "Discband",
@@ -3924,7 +3966,11 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-17 17:05 UTC wake: 80 variants; 17 Web, 69 Game Reference and 30 baseline Catalog children checked.",
+  "last_qa_verification": {
+    "date": "2026-12-17",
+    "canonical_children": 81,
+    "verified": "Diabloband draft rendered via WordPress; directory index and sidebar read back exactly. Existing published AngbandOS, genealogy and nonscoped template contents preserved. No signed-in browser or runtime test."
+  },
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -4296,6 +4342,27 @@
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
       "2168bced24fc0a626a5d43dbd1cb62e65833231f",
       "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "92f1ab270326755d49f695c2207c77735354bf56",
+      "43259b19c43bfe8e85a4333c559572af556e6201",
+      "a2a75acad1d751edb46e4258981dc26ab55bec21",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ]
+  },
+  "batch_32": {
+    "scope": "Diabloband",
+    "page_ids": [
+      2441
+    ],
+    "verification": "Diabloband draft rendered via WordPress; directory index and sidebar read back exactly. Existing published AngbandOS, genealogy and nonscoped template contents preserved. No signed-in browser or runtime test.",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "a753585a2ee53a5296360d25b74481ae3f8be78a",
+      "9247fa719ddfd9892a728adc39c25387e2e7fd31",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
       "92f1ab270326755d49f695c2207c77735354bf56",
       "43259b19c43bfe8e85a4333c559572af556e6201",
       "a2a75acad1d751edb46e4258981dc26ab55bec21",
