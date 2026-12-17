@@ -392,9 +392,29 @@
     {
       "title": "Map Knowledge",
       "ledger_id": "gr/map-knowledge",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1880,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1880&preview=true",
+      "sources": [
+        {
+          "label": "Observation, object notice, and remembered terrain",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Game.cs#L14047-L14093"
+        },
+        {
+          "label": "Zoomed-out map display priority",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs#L85-L119"
+        },
+        {
+          "label": "Fresh level grid",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L2779-L2811"
+        }
+      ],
+      "source_commit_sha": "8e8bd9af72cc589df2c1329461df48bc36fdfa7a",
+      "verified_commit_sha": "8e8bd9af72cc589df2c1329461df48bc36fdfa7a",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Inspected relevant pinned dev engine and display paths. No new runtime test; no formulas published."
     },
     {
       "title": "Melee",
@@ -630,9 +650,33 @@
     {
       "title": "Speed",
       "ledger_id": "gr/speed",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1881,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1881&preview=true",
+      "sources": [
+        {
+          "label": "Effective and visible speed",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Game.cs#L3424-L3442"
+        },
+        {
+          "label": "Energy scheduling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/Game.cs#L5598-L5606"
+        },
+        {
+          "label": "Fast and Slow display",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core/FlaggedActions/RedrawSpeedFlaggedAction.cs#L14-L34"
+        },
+        {
+          "label": "Default energy configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/8e8bd9af72cc589df2c1329461df48bc36fdfa7a/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L998-L1023"
+        }
+      ],
+      "source_commit_sha": "8e8bd9af72cc589df2c1329461df48bc36fdfa7a",
+      "verified_commit_sha": "8e8bd9af72cc589df2c1329461df48bc36fdfa7a",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Inspected relevant pinned dev engine and display paths. No new runtime test; no formulas published."
     },
     {
       "title": "Stealth",
@@ -822,7 +866,7 @@
     "added_scope": "Commands",
     "reclassified": "Targeting",
     "approved_count": 69,
-    "linked_article_count": 13
+    "linked_article_count": 15
   },
   "batch_4": {
     "scope": "Movement, Running, Traps",
@@ -832,5 +876,13 @@
       1866
     ],
     "verification": "Verified QA draft bodies, index links, and scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "batch_5": {
+    "scope": "Speed, Map Knowledge",
+    "page_ids": [
+      1881,
+      1880
+    ],
+    "verification": "QA draft bodies, index and scoped sidebar verified in WordPress; no visual browser check or production change."
   }
 }
