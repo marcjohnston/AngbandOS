@@ -16,3 +16,28 @@ A trading card gives readers an at-a-glance view of a Catalog record. The struct
 ## Review gate
 
 Compare the neutral swatch and candidate hues using the same Pendant of Ingwë artwork and layout. Check that the title and key facts remain readable on a phone, that classification stays explicit in text, and that the old card remains unchanged until a replacement is approved. Approve final hue values, the master asset and its resolution, the layout, and the WordPress implementation separately.
+
+## Fantasy palette candidates
+
+Comparison set for review. The names are drawn from or adapted from the [native Angband 4.2.6 flavor records](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt). The hex values are design choices, not upstream game colors. Neither the original swatches nor the fantasy options are assigned to item classes.
+
+| Fantasy tint | Proposed hex | Native flavor inspiration |
+| --- | --- | --- |
+| Rune-Engraved Gold | `#D8B16B` | [Rod: Engraved Gold](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L283) |
+| Mistletoe Jade | `#829B77` | [Staff: Mistletoe](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L180) |
+| Mithril Blue | `#8FA9BF` | [Amulet: Mithril](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L122) |
+| Bloodstone | `#A65350` | [Ring: Bloodstone](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L37) |
+| Vespertine Plum | `#956982` | [Potion: Vespertine](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L362) |
+| Dragon Tooth | `#EEE1BD` | [Amulet: Dragon Tooth](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L120) |
+| Spellbound Amber | `#E0A33F` | [Ring: Amber](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L69) |
+| Rune-Etched Copper | `#B7734D` | [Wand: Runed; Wand: Copper](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L240) |
+| Ember Carnelian | `#C66B46` | [Ring: Carnelian](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L39) |
+| Rhodonite Rose | `#CF8F9F` | [Ring: Rhodonite](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L57) |
+| Amethyst Ink | `#65456F` | [Ring: Amethyst](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L33) |
+| Shimmering Lavender | `#AB92C9` | [Potion: Shimmering; Potion: Lavender](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L395) |
+| Lapis Lazuli | `#40598F` | [Ring: Lapis Lazuli](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L48) |
+| Cerulean Mist | `#A4CCD9` | [Potion: Cerulean; Potion: Misty](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L345) |
+| Malachite Rune | `#3E7A60` | [Ring: Malachite](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L49) |
+| Tidal Aquamarine | `#79BBBE` | [Ring: Aquamarine](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L34) |
+| Wyrmlight Chartreuse | `#A7B65F` | [Potion: Chartreuse](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L350) |
+| Obsidian | `#4A4654` | [Ring: Obsidian](https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/flavor.txt#L67) |
