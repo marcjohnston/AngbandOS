@@ -108,13 +108,6 @@
       "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
-      "name": "Angband-tr",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
-    },
-    {
       "name": "Angband/64",
       "disposition": "candidate",
       "wp_id": null,
@@ -140,6 +133,13 @@
     },
     {
       "name": "AngbandTK",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Angband-tr",
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
@@ -430,6 +430,50 @@
       "wp_id": null,
       "release_date": null,
       "research_files": []
+    },
+    {
+      "name": "CrawlBand",
+      "release_date": null,
+      "research_files": [],
+      "wp_id": 1902,
+      "disposition": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1902&preview=true",
+      "author": "MattyGPT",
+      "current_maintainer": "MattyGPT",
+      "current_version": "1.4.0 (verified tagged release)",
+      "parent_variant": "FroxComposband",
+      "parent_version": "7.3.2",
+      "verified_scope": "Direct FroxComposband 7.3.2 code parent verified; DCSS cited as design and asset influence only. v1.4.0 publication is distinct from first release, unverified.",
+      "sources": [
+        {
+          "label": "CrawlBand v1.4.0 release",
+          "url": "https://github.com/MattyGPT/crawlband/releases/tag/v1.4.0"
+        },
+        {
+          "label": "Feature summary and browser saves",
+          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/README.md"
+        },
+        {
+          "label": "Source lineage and external credits",
+          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/docs/WHAT_IS_CRAWLBAND.md"
+        },
+        {
+          "label": "Short scenarios",
+          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/docs/SPRINTS.md"
+        },
+        {
+          "label": "Earlier verified version 1.0.0 (not proof of first release)",
+          "url": "https://github.com/MattyGPT/crawlband/releases/tag/v1.0.0"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "earliest_verified_tag": "v1.0.0",
+      "influences": [
+        {
+          "name": "Dungeon Crawl Stone Soup",
+          "role": "design and asset influence; not code parent"
+        }
+      ]
     },
     {
       "name": "Cryptband",
@@ -949,6 +993,53 @@
       "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
+      "name": "Gensouband",
+      "aliases": [
+        "Touhou Hengband",
+        "Hengband Touhou Katteban",
+        "Gensoband",
+        "幻想蛮怒"
+      ],
+      "disposition": "qa-draft-linked",
+      "classification": "Hengband derivative; translation does not create a separate project",
+      "wp_id": 2014,
+      "release_date": null,
+      "research_files": [],
+      "sources": [
+        {
+          "label": "Official website and releases",
+          "url": "https://gensoband.main.jp/index.html"
+        },
+        {
+          "label": "Developer’s design changes",
+          "url": "https://github.com/asamayim/gensoband/blob/v2.1.7/change.txt"
+        },
+        {
+          "label": "Developer’s version history and rename",
+          "url": "https://github.com/asamayim/gensoband/blob/v2.1.7/change2.txt"
+        },
+        {
+          "label": "2.1.7 upstream release",
+          "url": "https://github.com/asamayim/gensoband/releases/tag/v2.1.7"
+        },
+        {
+          "label": "English localization repository",
+          "url": "https://github.com/Cryomaniac13/hengband-touhou-katteban-en"
+        }
+      ],
+      "author": "asamayim (upstream developer handle)",
+      "current_maintainer": "asamayim (upstream release publisher)",
+      "current_version": "2.1.7",
+      "last_maintained_date": "2026-10-31",
+      "parent_variant": "Hengband; exact initial base revision unverified",
+      "earliest_public_evidence": "Upstream changelog 1.0.2 on 2014-08-15 references earlier 0.01; title and executable changed in 2.0 on 2022-08-27.",
+      "website_url": "https://gensoband.main.jp/index.html",
+      "repository_url": "https://github.com/asamayim/gensoband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2014&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original project release records, shipped files, and historical credits checked; exact first release unknown. QA draft and both indexes read back; no runtime or signed-in visual verification."
+    },
+    {
       "name": "Gerband",
       "disposition": "candidate",
       "wp_id": null,
@@ -1029,10 +1120,47 @@
     },
     {
       "name": "GWAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2097,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [
+        "GW-Angband"
+      ],
+      "release_date_precision": "public release documented by March 1998",
+      "author": "Greg Wooledge",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Greg Wooledge",
+      "current_version": "2.8.3v1 (stable); 2.8.3v3 (alpha)",
+      "last_maintained_date": "1999-06-18",
+      "classification": "Historical variant",
+      "parent_variant": "Angband 2.7.9v6 initially; rebased onto Angband 2.8.3",
+      "earliest_public_evidence": "Wooledge traces his work back to Angband 2.7.9v6; he then carried his changes forward to Angband 2.8.1 and 2.8.3. The original project site dates the stable 2.8.3v1 bug-fix release to March 1998, but does not date the earlier 2.8.1 releases. The latest author-dated gameplay release found is the 2.8.3v3 alpha, June 18, 1999. The 2001 site cleanup was not a game release.",
+      "repository_url": null,
+      "website_url": "https://wooledge.org/~greg/angband.html",
+      "description": "Greg Wooledge’s variant helped bring random artifacts into Angband and later experimented with the energy cost of individual blows and shots.",
+      "notable_differences": [
+        "Random artifacts - Wooledge packaged his random artifact generator with the 2.8.3 branch. The official Angband manual separately credits his variant as the origin of the generator adopted in vanilla Angband 2.9.0.",
+        "Per-attack energy - In the 2.8.3v2 alpha, melee blows and shots each have their own energy cost. Players can choose to batch several melee blows in one command; if the first swing kills the monster, the game charges only for the swing actually taken.",
+        "Class and spell balance - Early changes weakened mages’ and priests’ close combat; the later alphas revised the mage spell list rather than merely inheriting the vanilla one."
+      ],
+      "sources": [
+        {
+          "label": "Greg Wooledge’s original release history",
+          "url": "https://wooledge.org/~greg/angband.html"
+        },
+        {
+          "label": "Archived combat rules",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/GWAngband/README.combat"
+        },
+        {
+          "label": "Official Angband version history",
+          "url": "https://angband.readthedocs.io/en/latest/version.html"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2097&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary source or release evidence and exact QA drafts and links verified; no signed-in visual or gameplay test."
     },
     {
       "name": "Halls of Mist",
@@ -1190,13 +1318,6 @@
       ]
     },
     {
-      "name": "Iron Hells",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
-    },
-    {
       "name": "Ironband",
       "disposition": "qa-draft-linked",
       "wp_id": 2045,
@@ -1237,7 +1358,7 @@
       "verified_scope": "Original developer documentation, historical source archives, and contemporary release or play records. Exact QA draft and scoped navigation readback; no signed-in visual or gameplay test."
     },
     {
-      "name": "Iso-PernAngband",
+      "name": "Iron Hells",
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
@@ -1252,6 +1373,13 @@
     },
     {
       "name": "IsoFunband",
+      "disposition": "candidate",
+      "wp_id": null,
+      "release_date": null,
+      "research_files": []
+    },
+    {
+      "name": "Iso-PernAngband",
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
@@ -1653,6 +1781,61 @@
       "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
+      "name": "Neoband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2074,
+      "release_date": null,
+      "author": "Therem Harth",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Therem Harth (last documented release author)",
+      "current_version": "0.8.1 (verified release)",
+      "last_maintained_date": "2015-03-12",
+      "classification": "Distinct Angband variant, historical releases",
+      "parent_variant": "Vanilla Angband lineage; archived README is from 3.2.0, exact initial fork point unverified",
+      "earliest_public_evidence": "Therem Harth’s September 2013 character record identifies 0.4.0. Exact debut unverified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Neoband",
+      "website_url": null,
+      "description": "Therem Harth’s Angband fork, with a different class roster, bookless powers, and faster item identification.",
+      "notable_differences": [
+        "A rebuilt class roster - Pyromancers, Sappers, Reapers, Shieldmaidens, and Snipers appear alongside other classes in the 0.8.1 data.",
+        "Powers without spellbooks - The developer’s 2014 update describes a separate repeat mechanism for bookless spells, including remembering the last spell and direction.",
+        "Faster equipment recognition - Harth’s 2014 update made the first clues to item quality nearly immediate and made wielded items identify faster, to reduce the need to wait for information."
+      ],
+      "sources": [
+        {
+          "label": "Author’s 0.4.0 play record in the variant ladder",
+          "url": "https://angband.live/ladder/ladder-browse.php?s=7&v=Neoband"
+        },
+        {
+          "label": "Author’s item identification and bookless spell update",
+          "url": "https://angband.live/forums/forum/angband/variants/6752-neoband-update"
+        },
+        {
+          "label": "Author’s 0.8.1 release announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/6934-neoband-v0-8-1-released"
+        },
+        {
+          "label": "Archived class records",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/009cdd2627706e6b8350dcf8630d8ced9cd8c4ec/lib/edit/p_class.txt"
+        },
+        {
+          "label": "Archived version name and release",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/009cdd2627706e6b8350dcf8630d8ced9cd8c4ec/src/defines.h"
+        },
+        {
+          "label": "Separate Neo Angband upstream project",
+          "url": "https://github.com/neostryder/neo-angband"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2074&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original developer material, archived source, and dated project or play records. Exact QA draft and scoped navigation read back; no signed-in visual or gameplay test.",
+      "distinct_from": [
+        "Neo Angband"
+      ]
+    },
+    {
       "name": "NPPAngband",
       "disposition": "qa-draft-linked",
       "wp_id": 1882,
@@ -1795,6 +1978,49 @@
       "wp_id": null,
       "release_date": null,
       "research_files": []
+    },
+    {
+      "name": "PC Angband",
+      "release_date": null,
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2013,
+      "author": "Charles Teague",
+      "current_maintainer": null,
+      "current_version": "1.4 (final Teague release)",
+      "last_maintained_date": "1994-03-07",
+      "parent_variant": "Angband 2.4.frog-knows; later incorporated selected Angband 2.5-series changes",
+      "earliest_public_evidence": "Official Frog-knows history reports a near-simultaneous DOS port around the UNIX release on 1993-04-11; 1.2 is dated 1993-05-20.",
+      "website_url": "https://rephial.org/release/pcangband-1.4",
+      "repository_url": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2013&preview=true",
+      "sources": [
+        {
+          "label": "Official Frog-knows and DOS history",
+          "url": "https://rephial.org/release/2.4.fk"
+        },
+        {
+          "label": "Official 1.2 notes",
+          "url": "https://rephial.org/release/pcangband-1.2"
+        },
+        {
+          "label": "Official 1.3 notes",
+          "url": "https://rephial.org/release/pcangband-1.3"
+        },
+        {
+          "label": "Final 1.4 notes and original downloads",
+          "url": "https://rephial.org/release/pcangband-1.4"
+        },
+        {
+          "label": "Mainline 2.6.0 merge notes",
+          "url": "https://rephial.org/release/2.6.0"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original project release records, shipped files, and historical credits checked; exact first release unknown. QA draft and both indexes read back; no runtime or signed-in visual verification.",
+      "aliases": [
+        "PCAngband"
+      ]
     },
     {
       "name": "PernAngband",
@@ -2037,7 +2263,59 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "evidence-hold",
+        "finding": "AngbandPlus QAngband README is signed by Charles F. Teague II and describes an older DOS source/build distribution; no distinctive gameplay or label relationship confirmed. Do not alias it to the independently verified Quest Angband (QuAngband) by Heino Vander Sanden based on similar name.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/QAngband/README",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/QuAngband/LIB/FILE/NEWS.TXT"
+        ]
+      }
+    },
+    {
+      "name": "Quest Angband",
+      "research_files": [],
+      "aliases": [
+        "QuAngband",
+        "Quangband"
+      ],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2098,
+      "release_date": null,
+      "release_date_precision": "first release date unverified",
+      "author": "Heino Vander Sanden",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Heino Vander Sanden",
+      "current_version": "2.8.2b (contemporary FAQ); preserved splash reads 2.8.2",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Angband 2.8.2",
+      "earliest_public_evidence": "The archived Quest Angband splash credits Heino Vander Sanden, and the random quest source carries his name. The contemporary FAQ calls the project Quangband and lists 2.8.2b; the preserved splash says 2.8.2 without the suffix. Neither identifies a verified first download date. A separately indexed QAngband archive contains a DOS build README signed by Charles Teague, so the similar label alone does not justify merging them.",
+      "repository_url": null,
+      "website_url": null,
+      "description": "A historical Angband branch that adds randomly assigned monster hunts at particular dungeon depths.",
+      "notable_differences": [
+        "Random hunts - Quest records identify a target monster and the number required at a particular dungeon depth. The goal is a hunt for a specific kind of monster, not simply to reach the next staircase.",
+        "Quest rewards - According to the contemporary FAQ, completing a hunt earns a reward. The same record describes spellcasters as weaker in melee but given improved spells; it does not establish exact balance values."
+      ],
+      "sources": [
+        {
+          "label": "Original quest implementation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/QuAngband/SRC/QUEST.C"
+        },
+        {
+          "label": "Original project splash and author credit",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/QuAngband/LIB/FILE/NEWS.TXT"
+        },
+        {
+          "label": "Contemporary FAQ entry for Quangband",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2098&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary source or release evidence and exact QA drafts and links verified; no signed-in visual or gameplay test."
     },
     {
       "name": "Quickband",
@@ -2089,10 +2367,49 @@
     },
     {
       "name": "RePosBand",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2099,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [],
+      "release_date_precision": "public releases documented by January 2011",
+      "author": "pampl",
+      "current_maintainer": null,
+      "last_documented_maintainer": "pampl",
+      "current_version": "0.6.3 (historical)",
+      "last_maintained_date": "2011-01-19",
+      "classification": "Historical variant",
+      "parent_variant": "Angband 3.2-era development code; inspired by PosBand",
+      "earliest_public_evidence": "The developer posted as pampl. RePosBand returned to Angband’s 3.2-era code for its playable monsters rather than simply releasing a new PosBand build; its developer also notes borrowing individual monsters from PosBand and NPPAngband. The first release date is unverified, but the developer announced 0.6 in January 2011 and announced a 0.6.3 fix later that month. The surviving source also identifies itself as 0.6.3.",
+      "repository_url": null,
+      "website_url": null,
+      "description": "A separate Angband fork that lets you begin as a dungeon monster and evolve instead of selecting a conventional character class.",
+      "notable_differences": [
+        "Evolving monster forms - A young red dragon can grow through several forms, and a hydra can gain heads as it levels. The form changes natural powers and other traits rather than advancing a conventional class.",
+        "Species champions - Some unique monsters are standard bearers. Defeating one as a member of its species can confer lasting blessings as well as a special reward.",
+        "Equipment follows form - Monster bodies use different equipment layouts, so slots and usable items can change the way a run develops."
+      ],
+      "sources": [
+        {
+          "label": "Developer’s 0.6 announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/3630-reposband-play-as-a-monster-in-angbad-3-2/page10?view=stream"
+        },
+        {
+          "label": "Developer’s January 19, 2011 update",
+          "url": "https://angband.live/forums/forum/angband/variants/3630-reposband-play-as-a-monster-in-angbad-3-2/page5?view=stream"
+        },
+        {
+          "label": "Archived change notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/RePosband/changes.txt"
+        },
+        {
+          "label": "Archived version identifier",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/RePosband/src/defines.h"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2099&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary source or release evidence and exact QA drafts and links verified; no signed-in visual or gameplay test."
     },
     {
       "name": "SAngband",
@@ -2154,10 +2471,49 @@
     },
     {
       "name": "SBFband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2100,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [],
+      "release_date_precision": "first release date unverified",
+      "author": "Steve Fisher",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Steve Fisher",
+      "current_version": "0.2.2 (historical)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Zangband; exact point not verified",
+      "earliest_public_evidence": "Fisher’s original help file explains that he chose Zangband for its existing features and stability after rereading the Belgariad, Malloreon, Elenium and Tamuli. The splash credits Fisher and identifies version 0.2.2. The contemporary FAQ and later secondary roster disagree about the exact Zangband base; Fisher’s account confirms the parent, not the exact version. The date in his help describes when he returned to playing Angband, not when he first released SBFband.",
+      "repository_url": null,
+      "website_url": null,
+      "description": "Steve Fisher’s Zangband fork introduces material inspired by David Eddings and borrows monsters from neighboring roguelikes.",
+      "notable_differences": [
+        "Recast high-level enemies - The monster data documents removal of the Amberites and reuse of their special curse mechanic for Dúnedain and deities instead.",
+        "Borrowed encounters - The archived bestiary credits other variants for monsters including Bill Ferny from GSNband and Eöl from OAngband. Fisher mixed those contributions with his own theme instead of replacing the entire inherited roster.",
+        "Character and town changes - The contemporary FAQ reports that some classes improve in stealth with experience and that a character buys a house rather than receiving it automatically."
+      ],
+      "sources": [
+        {
+          "label": "Fisher’s original design history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/SBFband/LIB/HELP/VERSION.TXT"
+        },
+        {
+          "label": "Archived 0.2.2 splash and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/SBFband/LIB/FILE/NEWS.TXT"
+        },
+        {
+          "label": "Original monster records and provenance notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/SBFband/LIB/EDIT/R_INFO.TXT"
+        },
+        {
+          "label": "Contemporary FAQ entry for SBFband",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2100&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Primary source or release evidence and exact QA drafts and links verified; no signed-in visual or gameplay test."
     },
     {
       "name": "sCthAngband",
@@ -2752,195 +3108,6 @@
       "research_files": []
     },
     {
-      "name": "Gensouband",
-      "aliases": [
-        "Touhou Hengband",
-        "Hengband Touhou Katteban",
-        "Gensoband",
-        "幻想蛮怒"
-      ],
-      "disposition": "qa-draft-linked",
-      "classification": "Hengband derivative; translation does not create a separate project",
-      "wp_id": 2014,
-      "release_date": null,
-      "research_files": [],
-      "sources": [
-        {
-          "label": "Official website and releases",
-          "url": "https://gensoband.main.jp/index.html"
-        },
-        {
-          "label": "Developer’s design changes",
-          "url": "https://github.com/asamayim/gensoband/blob/v2.1.7/change.txt"
-        },
-        {
-          "label": "Developer’s version history and rename",
-          "url": "https://github.com/asamayim/gensoband/blob/v2.1.7/change2.txt"
-        },
-        {
-          "label": "2.1.7 upstream release",
-          "url": "https://github.com/asamayim/gensoband/releases/tag/v2.1.7"
-        },
-        {
-          "label": "English localization repository",
-          "url": "https://github.com/Cryomaniac13/hengband-touhou-katteban-en"
-        }
-      ],
-      "author": "asamayim (upstream developer handle)",
-      "current_maintainer": "asamayim (upstream release publisher)",
-      "current_version": "2.1.7",
-      "last_maintained_date": "2026-10-31",
-      "parent_variant": "Hengband; exact initial base revision unverified",
-      "earliest_public_evidence": "Upstream changelog 1.0.2 on 2014-08-15 references earlier 0.01; title and executable changed in 2.0 on 2022-08-27.",
-      "website_url": "https://gensoband.main.jp/index.html",
-      "repository_url": "https://github.com/asamayim/gensoband",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2014&preview=true",
-      "last_checked": "2026-12-17",
-      "verified_scope": "Original project release records, shipped files, and historical credits checked; exact first release unknown. QA draft and both indexes read back; no runtime or signed-in visual verification."
-    },
-    {
-      "name": "CrawlBand",
-      "release_date": null,
-      "research_files": [],
-      "wp_id": 1902,
-      "disposition": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1902&preview=true",
-      "author": "MattyGPT",
-      "current_maintainer": "MattyGPT",
-      "current_version": "1.4.0 (verified tagged release)",
-      "parent_variant": "FroxComposband",
-      "parent_version": "7.3.2",
-      "verified_scope": "Direct FroxComposband 7.3.2 code parent verified; DCSS cited as design and asset influence only. v1.4.0 publication is distinct from first release, unverified.",
-      "sources": [
-        {
-          "label": "CrawlBand v1.4.0 release",
-          "url": "https://github.com/MattyGPT/crawlband/releases/tag/v1.4.0"
-        },
-        {
-          "label": "Feature summary and browser saves",
-          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/README.md"
-        },
-        {
-          "label": "Source lineage and external credits",
-          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/docs/WHAT_IS_CRAWLBAND.md"
-        },
-        {
-          "label": "Short scenarios",
-          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/docs/SPRINTS.md"
-        },
-        {
-          "label": "Earlier verified version 1.0.0 (not proof of first release)",
-          "url": "https://github.com/MattyGPT/crawlband/releases/tag/v1.0.0"
-        }
-      ],
-      "last_checked": "2026-12-16",
-      "earliest_verified_tag": "v1.0.0",
-      "influences": [
-        {
-          "name": "Dungeon Crawl Stone Soup",
-          "role": "design and asset influence; not code parent"
-        }
-      ]
-    },
-    {
-      "name": "PC Angband",
-      "release_date": null,
-      "research_files": [],
-      "disposition": "qa-draft-linked",
-      "wp_id": 2013,
-      "author": "Charles Teague",
-      "current_maintainer": null,
-      "current_version": "1.4 (final Teague release)",
-      "last_maintained_date": "1994-03-07",
-      "parent_variant": "Angband 2.4.frog-knows; later incorporated selected Angband 2.5-series changes",
-      "earliest_public_evidence": "Official Frog-knows history reports a near-simultaneous DOS port around the UNIX release on 1993-04-11; 1.2 is dated 1993-05-20.",
-      "website_url": "https://rephial.org/release/pcangband-1.4",
-      "repository_url": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2013&preview=true",
-      "sources": [
-        {
-          "label": "Official Frog-knows and DOS history",
-          "url": "https://rephial.org/release/2.4.fk"
-        },
-        {
-          "label": "Official 1.2 notes",
-          "url": "https://rephial.org/release/pcangband-1.2"
-        },
-        {
-          "label": "Official 1.3 notes",
-          "url": "https://rephial.org/release/pcangband-1.3"
-        },
-        {
-          "label": "Final 1.4 notes and original downloads",
-          "url": "https://rephial.org/release/pcangband-1.4"
-        },
-        {
-          "label": "Mainline 2.6.0 merge notes",
-          "url": "https://rephial.org/release/2.6.0"
-        }
-      ],
-      "last_checked": "2026-12-17",
-      "verified_scope": "Original project release records, shipped files, and historical credits checked; exact first release unknown. QA draft and both indexes read back; no runtime or signed-in visual verification.",
-      "aliases": [
-        "PCAngband"
-      ]
-    },
-    {
-      "name": "Neoband",
-      "research_files": [],
-      "disposition": "qa-draft-linked",
-      "wp_id": 2074,
-      "release_date": null,
-      "author": "Therem Harth",
-      "current_maintainer": null,
-      "last_documented_maintainer": "Therem Harth (last documented release author)",
-      "current_version": "0.8.1 (verified release)",
-      "last_maintained_date": "2015-03-12",
-      "classification": "Distinct Angband variant, historical releases",
-      "parent_variant": "Vanilla Angband lineage; archived README is from 3.2.0, exact initial fork point unverified",
-      "earliest_public_evidence": "Therem Harth’s September 2013 character record identifies 0.4.0. Exact debut unverified.",
-      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Neoband",
-      "website_url": null,
-      "description": "Therem Harth’s Angband fork, with a different class roster, bookless powers, and faster item identification.",
-      "notable_differences": [
-        "A rebuilt class roster - Pyromancers, Sappers, Reapers, Shieldmaidens, and Snipers appear alongside other classes in the 0.8.1 data.",
-        "Powers without spellbooks - The developer’s 2014 update describes a separate repeat mechanism for bookless spells, including remembering the last spell and direction.",
-        "Faster equipment recognition - Harth’s 2014 update made the first clues to item quality nearly immediate and made wielded items identify faster, to reduce the need to wait for information."
-      ],
-      "sources": [
-        {
-          "label": "Author’s 0.4.0 play record in the variant ladder",
-          "url": "https://angband.live/ladder/ladder-browse.php?s=7&v=Neoband"
-        },
-        {
-          "label": "Author’s item identification and bookless spell update",
-          "url": "https://angband.live/forums/forum/angband/variants/6752-neoband-update"
-        },
-        {
-          "label": "Author’s 0.8.1 release announcement",
-          "url": "https://angband.live/forums/forum/angband/variants/6934-neoband-v0-8-1-released"
-        },
-        {
-          "label": "Archived class records",
-          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/009cdd2627706e6b8350dcf8630d8ced9cd8c4ec/lib/edit/p_class.txt"
-        },
-        {
-          "label": "Archived version name and release",
-          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/009cdd2627706e6b8350dcf8630d8ced9cd8c4ec/src/defines.h"
-        },
-        {
-          "label": "Separate Neo Angband upstream project",
-          "url": "https://github.com/neostryder/neo-angband"
-        }
-      ],
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2074&preview=true",
-      "last_checked": "2026-12-17",
-      "verified_scope": "Original developer material, archived source, and dated project or play records. Exact QA draft and scoped navigation read back; no signed-in visual or gameplay test.",
-      "distinct_from": [
-        "Neo Angband"
-      ]
-    },
-    {
       "name": "Zceband",
       "research_files": [],
       "disposition": "qa-draft-linked",
@@ -3083,8 +3250,8 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "canonical_child_pages": 61,
-    "new_chapter_breadcrumbs": 5,
+    "canonical_child_pages": 65,
+    "new_chapter_breadcrumbs": 4,
     "production_unchanged": true
   },
   "batch_4": {
@@ -3309,6 +3476,20 @@
       "Langband is a rewrite; SourceForge registration is not the debut.",
       "PosBand was initially vanilla-based, then NPPAngband-derived; archive header 0.9.9a1 and splash 0.9.9 are both recorded without asserting separate dates.",
       "PsiAngband and its Zangband cross-fork PziAngband have separate identities; Pzi archive version numbering does not establish a later public release."
+    ]
+  },
+  "batch_24": {
+    "scope": "GWAngband, Quest Angband, RePosBand, SBFband",
+    "page_ids": [
+      2097,
+      2098,
+      2099,
+      2100
+    ],
+    "verification": "Four draft bodies, directory and targeted sidebar read back; 65 QA variant child pages. AngbandOS remains first and bold, and genealogy and production are unchanged.",
+    "notes": [
+      "Quest Angband uses the source-backed QuAngband identity; QAngband is separately held pending identification.",
+      "GWAngband stable date known only to month; v3 is alpha. SBFband exact Zangband parent version conflicts; RePosBand 0.6.3 supported by source and developer post."
     ]
   }
 }
