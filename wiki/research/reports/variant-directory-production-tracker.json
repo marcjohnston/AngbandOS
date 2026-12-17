@@ -192,10 +192,48 @@
     },
     {
       "name": "Chengband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1999,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "Chengband",
+      "first_stable_release_date": null,
+      "author": "Chris Kousky",
+      "current_maintainer": null,
+      "current_version": "0.0.130 (archived source)",
+      "last_maintained_date": null,
+      "maintenance_date_evidence": null,
+      "website_url": "https://code.google.com/archive/p/chengband/",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Chengband",
+      "repository_kind": "historical archive",
+      "parent_variant": "Hengband; exact initial code revision unverified",
+      "classification": "Direct Hengband offshoot; historical predecessor to PosChengband",
+      "earliest_public_evidence": "2010-11-11 dated downloadable 0.0.7 beta; 2010-11-08 developer’s own ladder entry predates that announcement.",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1999&preview=true",
+      "sources": [
+        {
+          "label": "Kousky’s Hengband fork discussion",
+          "url": "https://angband.live/forums/forum/angband/variants/3429-forking-hengband"
+        },
+        {
+          "label": "Developer release announcement and contributor discussion",
+          "url": "https://groups.google.com/g/chengband-discussion/c/-U0Ua9XLwd4"
+        },
+        {
+          "label": "Developer’s November 2010 ladder post",
+          "url": "https://angband.live/ladder/ladder-show.php?id=10758"
+        },
+        {
+          "label": "Archived source version",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/0ac6c07e0bde89cba2ca65cf927195f0407bdcd2/src/defines.h"
+        },
+        {
+          "label": "Creator’s PosChengband introduction",
+          "url": "https://sites.google.com/site/poschengband/project-updates/poschengbandisborn"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Project sources and historical evidence checked; draft body and scoped indexes read back. Exact initial release date not established; no signed-in visual or runtime test."
     },
     {
       "name": "Chocolate Angband",
@@ -1285,10 +1323,60 @@
     },
     {
       "name": "sCthAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2000,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "sCthangband",
+      "first_stable_release_date": null,
+      "author": "Kieron Dunbar",
+      "current_maintainer": null,
+      "current_version": "1.0.20 (archived source stamp; release unverified)",
+      "last_maintained_date": null,
+      "maintenance_date_evidence": null,
+      "website_url": null,
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/sCthangband",
+      "repository_kind": "historical archive",
+      "parent_variant": "Cthangband 4.1.0b and Zangband 2.1.0e (shipped change history)",
+      "classification": "Historical code branch of Cthangband; distinct from later Cthangband and AngbandOS",
+      "earliest_public_evidence": "Contemporary 1.0.12 and 1.0.13 ladder records in 2003; shipped credits confirm 1.0.0 but not its date.",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2000&preview=true",
+      "sources": [
+        {
+          "label": "Shipped branch history and changes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/172614c7f770199d9af423e431e3241363238879/lib/help/update.txt"
+        },
+        {
+          "label": "Shipped version credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/172614c7f770199d9af423e431e3241363238879/lib/file/news.txt"
+        },
+        {
+          "label": "README and historical platforms",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/172614c7f770199d9af423e431e3241363238879/readme.txt"
+        },
+        {
+          "label": "Archive version stamp",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/172614c7f770199d9af423e431e3241363238879/src/defines.h"
+        },
+        {
+          "label": "Skill and X11 manuals",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/172614c7f770199d9af423e431e3241363238879/lib/help/skills.txt"
+        },
+        {
+          "label": "X11 mouse behavior",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/172614c7f770199d9af423e431e3241363238879/lib/help/help-x11.txt"
+        },
+        {
+          "label": "Vanilla Angband 3.0.4 release notes",
+          "url": "https://rephial.org/release/3.0.4"
+        },
+        {
+          "label": "Contemporary play records",
+          "url": "https://angband.live/ladder/ladder-browse.php?v=sCthangband"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Project sources and historical evidence checked; draft body and scoped indexes read back. Exact initial release date not established; no signed-in visual or runtime test."
     },
     {
       "name": "Sil",
@@ -1379,21 +1467,64 @@
     },
     {
       "name": "Tales of Maj'Eyal",
-      "disposition": "verified-identity-queued",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1998,
       "release_date": null,
       "research_files": [],
-      "classification": "later rewrite/successor, not a direct Angband fork",
+      "classification": "New-engine successor to classic ToME",
       "sources": [
         {
-          "label": "Official project history",
+          "label": "Project history",
           "url": "https://te4.org/wiki/Tome_history"
         },
         {
-          "label": "Original 1.0 announcement",
+          "label": "Contemporary beta discussion",
+          "url": "https://forums.te4.org/viewtopic.php?t=21637"
+        },
+        {
+          "label": "Developer’s 1.0 release announcement",
           "url": "https://te4.org/blogs/darkgod/2012/12/tome/tales-majeyal-100-aka-and-sky-full-stars"
+        },
+        {
+          "label": "Credits and project overview",
+          "url": "https://te4.org/press/"
+        },
+        {
+          "label": "Talent and category point documentation",
+          "url": "https://te4.org/wiki/Talents"
+        },
+        {
+          "label": "Death settings",
+          "url": "https://te4.org/wiki/Permadeath"
+        },
+        {
+          "label": "Official downloads",
+          "url": "https://te4.org/download"
+        },
+        {
+          "label": "Stable 1.7.6 announcement",
+          "url": "https://te4.org/blogs/darkgod/2023/06/news/tales-majeyal-176-woops-released"
+        },
+        {
+          "label": "Developer’s source repository announcement",
+          "url": "https://forums.te4.org/viewtopic.php?t=43329"
         }
-      ]
+      ],
+      "display_name": "Tales of Maj'Eyal",
+      "first_stable_release_date": "2012-12-31",
+      "author": "Nicolas Casalini (DarkGod)",
+      "current_maintainer": "Nicolas Casalini (DarkGod), Netcore Games",
+      "current_version": "1.7.6",
+      "last_maintained_date": "2023-06-30",
+      "maintenance_date_evidence": "June 30, 2023 (latest stable release verified)",
+      "website_url": "https://te4.org/",
+      "repository_url": "https://git.net-core.org/tome/t-engine4",
+      "repository_kind": "official Git service, documented",
+      "parent_variant": "Classic ToME/PernAngband project lineage; standalone T-Engine 4 rewrite, not direct Angband source fork",
+      "earliest_public_evidence": "The developer’s May 24, 2010 forum post discusses earlier public betas; exact first-beta date unverified. First stable version 1.0: 2012-12-31.",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1998&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Project sources and historical evidence checked; draft body and scoped indexes read back. Exact initial release date not established; no signed-in visual or runtime test."
     },
     {
       "name": "Tangaria",
@@ -1850,5 +1981,19 @@
       1985
     ],
     "verification": "QA draft content and scoped navigation read back. Existing AngbandOS entry unchanged; no production change."
+  },
+  "batch_15": {
+    "scope": "Chengband, sCthangband, Tales of Maj’Eyal",
+    "page_ids": [
+      1999,
+      2000,
+      1998
+    ],
+    "verification": "Exact QA drafts, parent index, and sidebar content verified. AngbandOS remains first and bold, existing variants and genealogy artwork unchanged.",
+    "notes": [
+      "sCthangband’s archive distinguishes Dunbar’s 1.0.0–1.0.18, Martineau’s 1.0.19 and an undated 1.0.20 source stamp; no inferred 1.0.20 release.",
+      "Chengband 0.0.130 is preserved and was played by September 2012; the 2010 lead does not prove the first release date.",
+      "Tales of Maj’Eyal is a successor/rewrite, not an alias of classic ToME or a direct Angband fork; stable debut is not its public beta debut."
+    ]
   }
 }
