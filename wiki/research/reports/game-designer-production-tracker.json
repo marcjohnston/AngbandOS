@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Game Designer build-out: verified configuration type overviews and exposed property references on Wiki QA; official production promotion is separate.",
   "status": "in progress",
-  "development_target": "f56114b20b95a738112cd5c5d304e77350f9cfe1",
+  "development_target": "f013f1bcd98c8b6bc3b117b627e00606a58086b8",
   "production_target": null,
   "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
   "navigation": {
@@ -12,7 +12,7 @@
       "Property",
       "Description"
     ],
-    "sidebar_content_hash": "9426facca5e0827b3ef98b975e8445af41160ceb",
+    "sidebar_content_hash": "1f33eb9e27fe825c17d9becb70cab65da9c79baf",
     "property_order": [
       "Character",
       "Color",
@@ -974,6 +974,76 @@
       "GeneratedDate": "2026-12-17T23:19:19Z",
       "VerifiedDate": "2026-12-17T23:19:19Z",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Spells",
+      "wp_id": 2612,
+      "WordPressStatus": "publish",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/spells/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SpellGameConfiguration",
+        "Spell.GetMappedSpellScripts",
+        "Spell.Initialize",
+        "Spell.Title"
+      ],
+      "legacy_content_archive": "wiki/research/reports/legacy-game-designer-spells-qa-2612.html",
+      "SourceCommitSha": "f013f1bcd98c8b6bc3b117b627e00606a58086b8",
+      "VerifiedCommitSha": "f013f1bcd98c8b6bc3b117b627e00606a58086b8",
+      "GeneratedDate": "2026-12-17T23:45:17Z",
+      "VerifiedDate": "2026-12-17T23:45:17Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Spells"
+    },
+    {
+      "title": "Name",
+      "wp_id": 2885,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2885&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/spells-name/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Spell.cs"
+      ],
+      "SourceSymbols": [
+        "SpellGameConfiguration.Name",
+        "Spell.Name",
+        "Spell.Title",
+        "Spell.ToJson"
+      ],
+      "SourceCommitSha": "f013f1bcd98c8b6bc3b117b627e00606a58086b8",
+      "VerifiedCommitSha": "f013f1bcd98c8b6bc3b117b627e00606a58086b8",
+      "GeneratedDate": "2026-12-17T23:45:17Z",
+      "VerifiedDate": "2026-12-17T23:45:17Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Spells"
+    },
+    {
+      "title": "Learned Details",
+      "wp_id": 2886,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2886&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/spells-learned-details/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Spell.cs"
+      ],
+      "SourceSymbols": [
+        "SpellGameConfiguration.LearnedDetails",
+        "Spell.LearnedDetails",
+        "Spell.Title",
+        "Spell.ToJson"
+      ],
+      "SourceCommitSha": "f013f1bcd98c8b6bc3b117b627e00606a58086b8",
+      "VerifiedCommitSha": "f013f1bcd98c8b6bc3b117b627e00606a58086b8",
+      "GeneratedDate": "2026-12-17T23:45:17Z",
+      "VerifiedDate": "2026-12-17T23:45:17Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Spells"
     }
   ],
   "verification": {
@@ -1111,6 +1181,14 @@
         2822
       ],
       "status": "verified in QA by exact WordPress readback; property drafts pending review"
+    },
+    "Spells": {
+      "overview": 2612,
+      "property_pages": [
+        2885,
+        2886
+      ],
+      "status": "verified in QA by exact WordPress readback; property drafts pending review"
     }
   },
   "verification_notes": {
@@ -1133,6 +1211,11 @@
       "Annotated schema and scaffolded metadata expose all three properties, but a full current repo reference audit found no runtime reader; the only joint-table validator reference is commented out.",
       "The active ability score path reads attributes supplied by class enhancements and merged into the effective player set. No gameplay or browser testing; no production changes.",
       "Canonical TOC names exactly reconcile with all 93 public concrete configuration classes in the pinned Interface.Configuration source."
+    ],
+    "Spells": [
+      "Two editor-exposed properties verified; cost, eligibility, book membership and effects belong to separate configuration.",
+      "Preserved former QA roster exactly as internal research evidence before replacing it with pack-neutral framework documentation. Reader-facing pages use only source-pinned framework links and an invented example.",
+      "Source and WordPress exact readback only; no browser, live gameplay, native WordPress custom fields, or production verification."
     ]
   },
   "configuration_inventory": {
