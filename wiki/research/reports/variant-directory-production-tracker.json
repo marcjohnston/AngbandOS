@@ -269,10 +269,55 @@
     },
     {
       "name": "Anquestria",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2833,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Natron77",
+      "current_maintainer": null,
+      "current_version": "0.12 (documented historical version)",
+      "last_maintained_date": null,
+      "release_date_precision": "Playable by June 2011",
+      "classification": "Historical Angband fork",
+      "parent_variant": "Vanilla Angband 3.2.0",
+      "earliest_public_evidence": "A playable test build was public by June 30, 2011, when coverage named Natron77 and pointed players to the project’s development blog. The surviving title screen identifies Angband 3.2.0 as its base. A later 2011 release roundup lists version 0.12; neither the first release date nor the last maintained version is established. The July 2011 play report describes a Windows build and separately available source. Anquestria and Ponyband are documented separately; a shared setting does not establish a code relationship.",
+      "description": "A standalone Angband 3.2.0 fork that rethemes dungeon adventuring around My Little Pony: Friendship Is Magic.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/00a4a9f9f6f32dfd8bad39fc1d38e321a30abf18",
+      "website_url": null,
+      "notable_differences": [
+        "Six themed races - The archived definitions include Earth Pony, Pegasus, Unicorn, Dragonling, Diamond Dog, and Griffon. Each has its own abilities and class choices.",
+        "Familiar classes, different pairings - The class list still has Warrior, Mage, Priest, Rogue, Ranger, and Paladin. A Pegasus can become a Mage or Ranger; the listed Unicorn pairings include Priest and Paladin but not Ranger.",
+        "Distinct starting traits - A Pegasus has feather falling and free action, while a Unicorn has innate resistance to darkness. These are examples from the archived build, not claims about other pony-themed variants."
+      ],
+      "sources": [
+        {
+          "label": "Archived title screen and Angband base",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/00a4a9f9f6f32dfd8bad39fc1d38e321a30abf18/lib/file/news.txt#L9-L16"
+        },
+        {
+          "label": "Player-race powers and class pairings",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/00a4a9f9f6f32dfd8bad39fc1d38e321a30abf18/lib/edit/p_race.txt#L56-L116"
+        },
+        {
+          "label": "Archived class roster",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/00a4a9f9f6f32dfd8bad39fc1d38e321a30abf18/lib/edit/p_class.txt#L64-L92"
+        },
+        {
+          "label": "June 2011 test-build notice and attribution",
+          "url": "https://www.equestriadaily.com/2011/06/nightly-roundup-22.html"
+        },
+        {
+          "label": "July 2011 Windows play report",
+          "url": "https://www.equestriagaming.net/2011/07/anquestria.html"
+        },
+        {
+          "label": "Contemporary report of 0.12",
+          "url": "https://blog.roguetemple.com/2011/11/06/roguelike-round-up-aug-oct-2011/"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2833&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Versioned source and contemporary evidence, rendered QA article and exact scoped index/sidebar readback; no signed-in visual or gameplay test."
     },
     {
       "name": "BAngband",
@@ -480,7 +525,19 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Archived splash identifies Chocolate Angband 2.8.3 and explicitly notes NTAngband contributions. Internal version constants still read 2.8.2. Author attribution and substantive gameplay differences require corroboration; leave unlinked.",
+      "sources": [
+        {
+          "label": "Archived title screen",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ffb1aced4db649dc0acc03e059c5b07894f12703/lib/file/news.txt#L3-L18"
+        },
+        {
+          "label": "Internal version constants",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ffb1aced4db649dc0acc03e059c5b07894f12703/src/defines.h#L42-L46"
+        }
+      ]
     },
     {
       "name": "CoffeeBand",
@@ -3678,10 +3735,47 @@
     },
     {
       "name": "Theme",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2834,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "furiosity",
+      "current_maintainer": null,
+      "current_version": "1.2.0 (preserved module metadata)",
+      "last_maintained_date": null,
+      "release_date_precision": "Module documented by 2004",
+      "classification": "Historical playable ToME campaign module",
+      "parent_variant": "Classic ToME 2.x (playable module; not a standalone engine fork)",
+      "earliest_public_evidence": "The author discussed Theme’s changes in the ToME forums in 2004. The surviving package declares version 1.2.0 and identifies itself as a ToME module, not a standalone game or a later Tales of Maj’Eyal add-on. The author describes it as a return to Tolkien’s setting, not a claim of strict canon. The preserved version does not establish the first release date or who last maintained it.",
+      "description": "A Tolkien-focused campaign module for classic ToME 2.x with an altered wilderness and character options. It runs under ToME rather than as a separate engine.",
+      "repository_url": "https://github.com/tome2/theme",
+      "website_url": null,
+      "notable_differences": [
+        "A relocated Gondolin - The author moved Gondolin to a location better suited to the revised wilderness. The quest stayed the same, but reaching it now involves a route through a hidden valley.",
+        "Themed class options - The Stonewright is a warrior-priest of Aulë with axe and prayer skills. The archive also defines priests devoted to Varda, Ulmo, and Mandos.",
+        "A separate campaign layout - The module declares its own save-file namespace and data directories. Its dungeon roster includes Orodruin and the Paths of the Dead, reflecting the campaign’s emphasis on Middle-earth."
+      ],
+      "sources": [
+        {
+          "label": "Preserved module metadata and version",
+          "url": "https://github.com/tome2/theme/blob/6928f2dceae195e891d88adb9454c45792caada8/module.lua#L1-L50"
+        },
+        {
+          "label": "Author’s account of Gondolin’s relocation",
+          "url": "https://forums.te4.org/viewtopic.php?f=10&start=15&t=5509"
+        },
+        {
+          "label": "Archived classes and skills",
+          "url": "https://github.com/tome2/theme/blob/6928f2dceae195e891d88adb9454c45792caada8/edit/p_info.txt#L972-L1005"
+        },
+        {
+          "label": "Archived campaign locations",
+          "url": "https://github.com/tome2/theme/blob/6928f2dceae195e891d88adb9454c45792caada8/edit/d_info.txt#L71-L254"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2834&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Versioned source and contemporary evidence, rendered QA article and exact scoped index/sidebar readback; no signed-in visual or gameplay test."
     },
     {
       "name": "TinyAngband",
@@ -4299,8 +4393,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 89,
-    "verified": "89 distinct QA children match the tracker, parent list and sidebar link targets; two sidebar alias links preserve existing canonical destinations. AngbandOS first/bold and genealogy untouched; production unchanged."
+    "canonical_children": 91,
+    "verified": "Anquestria and Theme are linked in QA directory and scoped sidebar. AngbandOS remains first and bold and genealogy untouched."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -4816,5 +4910,20 @@
       "BAngband 5.2.1 is an internal archived source version; 1995 is contemporaneous public documentation, not first-release date.",
       "RandomBand 0.4.1 is dated in the original changelog; the older splash and planned random monster feature are not asserted as released features."
     ]
+  },
+  "batch_39": {
+    "checked_at": "2026-12-17T23:38:01.878Z",
+    "added": [
+      {
+        "name": "Theme",
+        "id": 2834
+      },
+      {
+        "name": "Anquestria",
+        "id": 2833
+      }
+    ],
+    "sidebar_content_hash": "d024866ca7287c6be530434d0ad77eb1967e9660",
+    "study": "Theme is a playable classic ToME module rather than a standalone engine fork; Anquestria and Ponyband remain separate identities."
   }
 }
