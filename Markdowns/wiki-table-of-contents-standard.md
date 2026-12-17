@@ -215,7 +215,7 @@ The five configuration families containing `WeightedRandom` use the approved art
 | Artifact Bias Weighted Choices | `ArtifactBiasWeightedRandomGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Attacks | `AttackGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Attribute Filters | `AttributeFilterGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
-| Bitwise Or Attributes | `BitwiseOrAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
+| Bitwise-Or Attributes | `BitwiseOrAttributeGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Cause Wounds Monster Spells | `CauseWoundsMonsterSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Character Class Abilities | `CharacterClassAbilityGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
 | Character Class Spells | `CharacterClassSpellGameConfiguration` | Documents the role and property contract of this configuration type, including applicable defaults, relationships, constraints, and usage. |
