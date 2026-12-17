@@ -747,8 +747,8 @@
     },
     {
       "name": "Discband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2154,
       "release_date": null,
       "research_files": [],
       "identity_research": {
@@ -757,7 +757,49 @@
         "sources": [
           "https://github.com/NickMcConnell/AngbandPlus/blob/Discband/lib/file/news.txt"
         ]
-      }
+      },
+      "author": "Joel Kleitman",
+      "current_maintainer": null,
+      "current_version": "0.0.0 (archived)",
+      "last_maintained_date": null,
+      "release_date_precision": "first public release date unverified",
+      "parent_variant": "Zangband (exact fork point unverified)",
+      "classification": "Historical Discworld-themed gameplay variant",
+      "earliest_public_evidence": "Original archived 0.0.0 title screen; exact publication timing unverified.",
+      "description": "An early Zangband-derived variant that brings Terry Pratchett’s Discworld characters into the game.",
+      "notable_differences": [
+        "Discworld characters in the bestiary - The archive includes Rincewind, Commander Samuel Vimes and Granny Weatherwax alongside monsters and characters inherited from Zangband.",
+        "Friendly encounters and hostile surprises - Rincewind and Vimes are marked friendly in the original data. The Luggage is a deep-dungeon unique creature, not merely a chest to open."
+      ],
+      "sources": [
+        {
+          "label": "Original title screen and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Discband/lib/file/news.txt"
+        },
+        {
+          "label": "Version and lineage markers",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Discband/src/defines.h#L35-L60"
+        },
+        {
+          "label": "Rincewind",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Discband/lib/edit/r_info.txt#L374-L387"
+        },
+        {
+          "label": "Commander Samuel Vimes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Discband/lib/edit/r_info.txt#L2462-L2473"
+        },
+        {
+          "label": "Granny Weatherwax",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Discband/lib/edit/r_info.txt#L8369-L8388"
+        },
+        {
+          "label": "The Luggage",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Discband/lib/edit/r_info.txt#L12517-L12532"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2154&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original splash, version markers and monster records verified; exact QA draft and both navigation readbacks; no runtime test."
     },
     {
       "name": "DrAngband",
@@ -3827,7 +3869,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-17 16:05 UTC wake: 78 variant children; exact batch and navigation readbacks. Web 17, Game Reference 69 and Catalog 30 baseline children present.",
+  "last_qa_verification": "2026-12-17 16:35 UTC wake: 79 variant children; other saved queues still show 17 Web, 69 Game Reference and 30 baseline Catalog children.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -4144,6 +4186,30 @@
       "Angband-tr is a named playable patch for vanilla 4.1.0; original author signed the README.",
       "Craftband 0.1 and 0.2 release sequence is documented but first date and original author are not verified from primary evidence.",
       "Original splash/README evidence logged for D11Angband, DvEband, Discband, and EricAngband."
+    ],
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "3a2c578e1247b31586b34557ff3db7d4fd65d06a",
+      "9247fa719ddfd9892a728adc39c25387e2e7fd31",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "92f1ab270326755d49f695c2207c77735354bf56",
+      "43259b19c43bfe8e85a4333c559572af556e6201",
+      "a2a75acad1d751edb46e4258981dc26ab55bec21",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ]
+  },
+  "batch_30": {
+    "scope": "Discband",
+    "page_ids": [
+      2154
+    ],
+    "verification": "79 variant children; exact draft/index/sidebar readbacks; other sections and production unchanged.",
+    "notes": [
+      "Primary monster data establishes Discworld NPCs and encounters. Neither an exact parent revision nor the release date was inferred from inherited defines."
     ],
     "owner_blobs": [
       "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
