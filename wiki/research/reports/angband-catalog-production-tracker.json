@@ -345,7 +345,16 @@
           "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-fixed-artifacts-verification.json"
         }
       ],
-      "verified_table_entries": 138
+      "verified_table_entries": 138,
+      "cross_linked_light_source_artifacts": {
+        "state": "qa-links-verified",
+        "count": 3,
+        "ids": [
+          2829,
+          2830,
+          2831
+        ]
+      }
     },
     {
       "title": "Flasks and Fuel",
@@ -529,7 +538,21 @@
           "label": "Native artifact light definitions",
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
         }
-      ]
+      ],
+      "individual_articles": {
+        "state": "qa-drafts-and-links-verified",
+        "count": 5,
+        "ordinary": 2,
+        "fixed_artifacts": 3,
+        "ids": [
+          2827,
+          2828,
+          2829,
+          2830,
+          2831
+        ],
+        "tracker_path": "wiki/research/reports/angband-catalog-item-detail-tracker.json"
+      }
     },
     {
       "title": "Monsters",
