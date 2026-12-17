@@ -188,6 +188,8 @@ The current source inventory is taken from the `AngbandOS.Core.Interface.Configu
 
 Article titles name the **family or type of configuration objects** documented by the article, rather than mechanically reproducing the singular C# class name. Use natural, readable English and plural nouns when the article covers a family of configuration objects. Preserve meaningful technical terms from the source type, but do not add a plural ending if it makes the title awkward or changes the term's meaning. The displayed title should communicate the subject clearly; the original C# class name remains unchanged in the inventory for traceability. Alphabetize entries by their displayed article titles.
 
+For a documented configuration family, use an expandable sidebar heading with **Overview** first and one link for each documented designer property underneath. **Table of Contents** remains the section-level index label. The family overview uses **Property / Description** with links to the individual property articles, using the annotated editor titles and order. Use the stable family-property permalinks in the [Publishing Architecture](wiki-content-and-publishing-architecture.md#4-game-designer-permalink-and-source-metadata-integration). Animations is the first QA implementation; this does not imply that the other families have been migrated.
+
 The five configuration families containing `WeightedRandom` use the approved article-title term **Weighted Choices**. This describes the collection of alternatives and their relative weights that the designer configures. It is a natural plural phrase consistent with the naming convention; the underlying C# class names remain unchanged for source traceability.
 
 | Article title | Source class | Documentation scope |
