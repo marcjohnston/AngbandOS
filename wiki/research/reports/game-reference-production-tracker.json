@@ -1047,9 +1047,41 @@
     {
       "title": "Magical Devices",
       "ledger_id": "gr/magical-devices",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2020,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2020&preview=true",
+      "sources": [
+        {
+          "label": "Wand aim and skill check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Scripts/UniversalScripts/AimWandScript.cs#L21-L57"
+        },
+        {
+          "label": "Wand charge and channeling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Scripts/UniversalScripts/AimWandScript.cs#L55-L92"
+        },
+        {
+          "label": "Staff skill, charges, use and channeling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Scripts/UniversalScripts/UseStaffScript.cs#L28-L96"
+        },
+        {
+          "label": "Rod aiming and cooldown",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Scripts/ZapRodScript.cs#L63-L138"
+        },
+        {
+          "label": "Mana debit",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L8220-L8251"
+        },
+        {
+          "label": "Staff example in checked GamePack",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.GamePacks.Cthangband/ItemFactories/StaffItemFactories/CureLightWoundsStaffItemFactory.cs"
+        }
+      ],
+      "source_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "verified_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and relevant GamePack configuration checked; exact QA body and scoped navigation read back. No signed-in browser or live gameplay test."
     },
     {
       "title": "Map Knowledge",
@@ -1339,9 +1371,41 @@
     {
       "title": "Resistance",
       "ledger_id": "gr/resistance",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2021,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2021&preview=true",
+      "sources": [
+        {
+          "label": "Resistance and immunity flags",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L3358-L3392"
+        },
+        {
+          "label": "Acid damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L6159-L6191"
+        },
+        {
+          "label": "Cold damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L6367-L6395"
+        },
+        {
+          "label": "Lightning damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L6912-L6940"
+        },
+        {
+          "label": "Fire damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L7098-L7126"
+        },
+        {
+          "label": "Poison on melee impact",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/AttackEffects/PoisonAttackEffect.cs#L14-L32"
+        }
+      ],
+      "source_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "verified_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and relevant GamePack configuration checked; exact QA body and scoped navigation read back. No signed-in browser or live gameplay test."
     },
     {
       "title": "Resting and Recovery",
@@ -1434,9 +1498,33 @@
     {
       "title": "Saving Throws",
       "ledger_id": "gr/saving-throws",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2018,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2018&preview=true",
+      "sources": [
+        {
+          "label": "Saving Throw assembly",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L3406-L3409"
+        },
+        {
+          "label": "Nexus effect branches",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L6325-L6363"
+        },
+        {
+          "label": "Free Action and save after melee impact",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/AttackEffects/ParalyzeAttackEffect.cs#L14-L36"
+        },
+        {
+          "label": "Blind melee resistance",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/AttackEffects/BlindAttackEffect.cs#L14-L26"
+        }
+      ],
+      "source_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "verified_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and relevant GamePack configuration checked; exact QA body and scoped navigation read back. No signed-in browser or live gameplay test."
     },
     {
       "title": "Scent",
@@ -1676,9 +1764,37 @@
     {
       "title": "Timed Effects",
       "ledger_id": "gr/timed-effects",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2019,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2019&preview=true",
+      "sources": [
+        {
+          "label": "Timer transitions and periodic countdown",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Singletons/Timer.cs#L89-L199"
+        },
+        {
+          "label": "World timer dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Game.cs#L5985-L6015"
+        },
+        {
+          "label": "Haste messages",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Timers/HasteTimer.cs#L11-L24"
+        },
+        {
+          "label": "Poison recovery",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Timers/PoisoningTimer.cs#L11-L28"
+        },
+        {
+          "label": "Bleeding severity and recovery",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/0c9cdc526368a7ee78b52baa3921c0ccafa29c04/AngbandOS.Core/Timers/BleedingTimer.cs#L11-L121"
+        }
+      ],
+      "source_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "verified_commit_sha": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and relevant GamePack configuration checked; exact QA body and scoped navigation read back. No signed-in browser or live gameplay test."
     },
     {
       "title": "Towns",
@@ -1952,6 +2068,23 @@
       "Potential retreat coordinate issue noted in 1I ledger was not characterized as player behavior; no runtime reproduction.",
       "The synthetic clone-plus-guardian case is not represented as reachable during play.",
       "Full commit metadata recorded in tracker and displayed on QA pages; not verified as registered native WordPress custom fields."
+    ]
+  },
+  "batch_15": {
+    "scope": "Magical Devices, Resistance, Saving Throws, Timed Effects",
+    "page_ids": [
+      2021,
+      2018,
+      2019,
+      2020
+    ],
+    "source_revision": "0c9cdc526368a7ee78b52baa3921c0ccafa29c04",
+    "verification": "Four drafts, cross-links and both QA TOCs verified exactly. Added Magic, protection, and recovery guided path.",
+    "notes": [
+      "Staff channeling still reads ZapTuple after staff use even for the checked Cure Light Wounds staff; no claim about a live failure.",
+      "Acid, fire and lightning temporary-only paths differ from cold; no numeric formula published.",
+      "Anti-magic floor from the 1I ledger not represented as established player behavior.",
+      "Full commit checkpoints tracked in dev and shown in drafts; native WordPress custom fields not verified."
     ]
   }
 }
