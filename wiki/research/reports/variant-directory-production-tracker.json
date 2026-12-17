@@ -743,7 +743,14 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "primary-archive-checked",
+        "finding": "Original 0.0.3 splash and monster records with Andariel, Mephisto and Diablo verified; author and initial publication unverified.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Diabloband/lib/file/news.txt"
+        ]
+      }
     },
     {
       "name": "Discband",
@@ -868,7 +875,14 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "primary-archive-checked",
+        "finding": "Andres Zanzani signed the original version note June 25, 2001. The splash shows 2.3 and credits Angband 2.9.3 and GSN2Band10; check exact gameplay deltas and distinguish dated notes from distribution.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Easyband/lib/help/version.txt"
+        ]
+      }
     },
     {
       "name": "Eband",
@@ -2289,10 +2303,44 @@
     },
     {
       "name": "NTAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2166,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "James Banks",
+      "current_maintainer": null,
+      "current_version": "10 (archived)",
+      "release_date_precision": "first public release date unverified",
+      "last_maintained_date": null,
+      "classification": "Historical PernAngband descendant",
+      "parent_variant": "PernAngband (author references 5.0.1, exact fork commit unknown)",
+      "earliest_public_evidence": "Original archived release 10 splash; 2002 reference does not give a release date.",
+      "description": "A PernAngband descendant by James Banks that experiments with a comic, non-Tolkienian take on familiar dungeon exploration.",
+      "notable_differences": [
+        "A deliberately non-Tolkienian direction - Banks’s notes describe splitting his work into a comic, non-Tolkienian setting and a more serious Tolkienian counterpart. The version 10 archive still lists places such as Moria and Mount Doom, so the non-Tolkienian direction does not mean every Tolkien reference was removed.",
+        "Graceland alongside familiar dungeons - The archived dungeon list includes Graceland, recorded with a depth range of 40 to 70, alongside the likes of Cirith Ungol and the Old Forest."
+      ],
+      "sources": [
+        {
+          "label": "James Banks’s original project history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/NTAngband/lib/help/version.txt#L1-L33"
+        },
+        {
+          "label": "Version 10 title screen and credit",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/NTAngband/lib/file/news.txt#L1-L20"
+        },
+        {
+          "label": "Graceland dungeon record",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/NTAngband/lib/edit/d_info.txt#L199-L216"
+        },
+        {
+          "label": "Other preserved dungeon entries",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/NTAngband/lib/edit/d_info.txt#L35-L199"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2166&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original author history and dungeon data, exact WordPress QA article, directory, and scoped sidebar verified."
     },
     {
       "name": "OAngband",
@@ -2367,7 +2415,14 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "primary-archive-checked",
+        "finding": "Original 0.1.1 splash credits Keldon Jones and labels it Programmable Angband. Need actual programming feature evidence and exact release timing; copyright year is not release date.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/lib/file/news.txt"
+        ]
+      }
     },
     {
       "name": "PC Angband",
@@ -3869,7 +3924,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-17 16:35 UTC wake: 79 variant children; other saved queues still show 17 Web, 69 Game Reference and 30 baseline Catalog children.",
+  "last_qa_verification": "2026-12-17 17:05 UTC wake: 80 variants; 17 Web, 69 Game Reference and 30 baseline Catalog children checked.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -4211,6 +4266,27 @@
     "notes": [
       "Primary monster data establishes Discworld NPCs and encounters. Neither an exact parent revision nor the release date was inferred from inherited defines."
     ],
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "3a2c578e1247b31586b34557ff3db7d4fd65d06a",
+      "9247fa719ddfd9892a728adc39c25387e2e7fd31",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "92f1ab270326755d49f695c2207c77735354bf56",
+      "43259b19c43bfe8e85a4333c559572af556e6201",
+      "a2a75acad1d751edb46e4258981dc26ab55bec21",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ]
+  },
+  "batch_31": {
+    "scope": "NTAngband",
+    "page_ids": [
+      2166
+    ],
+    "verification": "Exact draft/index/sidebar readbacks; 80 variant children. Catalog hierarchy preserved. Production not changed.",
     "owner_blobs": [
       "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
       "a8f359030ec4b33d87d224c7938d23957d780c48",
