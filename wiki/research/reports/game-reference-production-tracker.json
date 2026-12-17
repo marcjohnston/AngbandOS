@@ -681,16 +681,76 @@
     {
       "title": "Light and Darkness",
       "ledger_id": "gr/light-and-darkness",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1949,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1949&preview=true",
+      "sources": [
+        {
+          "label": "Equipment light and glow",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/FlaggedActions/UpdateTorchRadiusFlaggedAction.cs#L29-L58"
+        },
+        {
+          "label": "Light around the player",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/FlaggedActions/UpdateLightFlaggedAction.cs#L18-L96"
+        },
+        {
+          "label": "Fuel use and warnings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/EquipmentInventoryContainers/LightsourceEquipmentInventoryContainer.cs#L29-L69"
+        },
+        {
+          "label": "Lantern fuel filter",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.GamePacks.Cthangband/ItemFilters/LanternFuelItemFilter.cs#L9-L15"
+        },
+        {
+          "label": "Lantern refill",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Scripts/RefillLightSourceFromFlaskScript.cs#L15-L53"
+        },
+        {
+          "label": "Torch refill",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Scripts/RefillLightSourceFromTorchScript.cs#L15-L54"
+        },
+        {
+          "label": "Town daylight",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L5771-L5805"
+        }
+      ],
+      "source_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "verified_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
     },
     {
       "title": "Line of Sight",
       "ledger_id": "gr/line-of-sight",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1950,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1950&preview=true",
+      "sources": [
+        {
+          "label": "Terrain line traversal",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L13840-L14005"
+        },
+        {
+          "label": "Terrain sight-blocking property",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L14365-L14369"
+        },
+        {
+          "label": "Sight and projectile tests",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L14205-L14256"
+        },
+        {
+          "label": "Monster targetability",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L11796-L11814"
+        }
+      ],
+      "source_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "verified_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
     },
     {
       "title": "Magical Devices",
@@ -1001,9 +1061,37 @@
     {
       "title": "Scent",
       "ledger_id": "gr/scent",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1952,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1952&preview=true",
+      "sources": [
+        {
+          "label": "Terrain and scent propagation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/FlaggedActions/UpdateScentFlaggedAction.cs#L31-L100"
+        },
+        {
+          "label": "Notice and processing gate",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L9961-L9988"
+        },
+        {
+          "label": "Scent avoidance helper",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Models/Monster.cs#L2470-L2530"
+        },
+        {
+          "label": "Scent pursuit helper",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Models/Monster.cs#L2537-L2596"
+        },
+        {
+          "label": "Smell Monsters power",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Scripts/SmellMonstersMutationScript.cs#L9-L17"
+        }
+      ],
+      "source_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "verified_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
     },
     {
       "title": "Searching",
@@ -1224,9 +1312,29 @@
     {
       "title": "Visibility",
       "ledger_id": "gr/visibility",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1951,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1951&preview=true",
+      "sources": [
+        {
+          "label": "Current tile sight and projectile reach",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L14205-L14256"
+        },
+        {
+          "label": "Monster targeting checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/Game.cs#L11796-L11814"
+        },
+        {
+          "label": "Personal lighting",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ff62fc3378ae019e156bef6a639c916eca8f9c7f/AngbandOS.Core/FlaggedActions/UpdateLightFlaggedAction.cs#L18-L96"
+        }
+      ],
+      "source_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "verified_commit_sha": "ff62fc3378ae019e156bef6a639c916eca8f9c7f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine and applicable GamePack inspection. QA drafts and scoped navigation read back. No live runtime or authenticated browser test, no production changes."
     },
     {
       "title": "Wilderness",
@@ -1339,5 +1447,15 @@
       1938
     ],
     "verification": "Pinned implementation checked; added Fighting up close reading path and verified both QA indexes. No runtime or signed-in browser test."
+  },
+  "batch_10": {
+    "scope": "Light and Darkness, Line of Sight, Visibility and Scent",
+    "page_ids": [
+      1949,
+      1950,
+      1951,
+      1952
+    ],
+    "verification": "Verified implementation sources, scoped indexes, and Seeing and being noticed reading path. No runtime or signed-in browser test."
   }
 }
