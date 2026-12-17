@@ -183,26 +183,38 @@
     },
     {
       "name": "ComPosband",
-      "disposition": "verified-identity-queued",
-      "wp_id": null,
-      "release_date": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1913,
+      "release_date": "2017-12-27",
       "research_files": [],
       "author": "Gwarl",
-      "verified_scope": "Earlier unnumbered elliposchengband-derived server build; first numbered 7.0.3 derived from PosChengband 7.0.2. Later 7.1.0 rebased on FrogComposband 7.0.strawberry. Same canonical project across both bases; first server availability still undated.",
+      "verified_scope": "First numbered 7.0.3; prior unnumbered public server play undated. 7.1.0 rebase verified as later event.",
       "sources": [
         {
-          "label": "Sideways's first-hand explanation, post 14",
-          "url": "https://angband.live/forums/forum/angband/variants/9959-family-tree"
-        },
-        {
-          "label": "First numbered release 7.0.3",
+          "label": "Initial numbered release 7.0.3 and feature notes",
           "url": "https://github.com/OwenGHB/composband/releases/tag/v7.0.3"
         },
         {
-          "label": "Later 7.1.3 archived tag",
+          "label": "First-release tagged commit",
+          "url": "https://github.com/OwenGHB/composband/commit/0e00ac2a63c7672664af2f485b3979991a8321e2"
+        },
+        {
+          "label": "Sideways's version-by-version account",
+          "url": "https://angband.live/forums/forum/angband/variants/9959-family-tree"
+        },
+        {
+          "label": "Gwarl's 7.1.0 release announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/8759-announce-composband-7-1-0-released"
+        },
+        {
+          "label": "Archived 7.1.3 release changes",
           "url": "https://github.com/OwenGHB/composband/releases/tag/v7.1.3"
         }
-      ]
+      ],
+      "release_date_precision": "First numbered public release; earlier public server play undated",
+      "current_version": "7.1.3 (verified archived tag)",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1913&preview=true",
+      "last_checked": "2026-12-16"
     },
     {
       "name": "Conglomoband",
@@ -1273,10 +1285,35 @@
     },
     {
       "name": "ZAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1914,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": "Unknown first public release",
+      "verified_scope": "First public release unconfirmed; developer history verifies PC roots, 2.x portable rebase and the maintainer handover.",
+      "author": "Topi Ylinen",
+      "current_version": "2.7.5-pre1 (archived preview)",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1914&preview=true",
+      "sources": [
+        {
+          "label": "Topi Ylinen and Robert Ruehlmann’s history preserved in the Hengband manual",
+          "url": "https://nikheizen.github.io/pages/help/version.html"
+        },
+        {
+          "label": "Zangband developer source release archive",
+          "url": "https://sourceforge.net/projects/zangband/files/zangband-src/"
+        },
+        {
+          "label": "DarkGod’s account of basing PernAngband on Zangband 2.2.0",
+          "url": "https://www.t-o-m-e.net/history.html"
+        },
+        {
+          "label": "Hengband lineage links",
+          "url": "https://hengband.github.io/link.html"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "display_name": "Zangband"
     },
     {
       "name": "ZangbandTK",
@@ -1392,7 +1429,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "chapter_breadcrumbs": 16,
+    "chapter_breadcrumbs": 18,
     "angbandos_featured_media_preserved": 1711,
     "production_unchanged": true
   },
@@ -1430,5 +1467,13 @@
       1790
     ],
     "verification": "Version-qualified parent edges verified from repository or creator statements. QA articles, previews, and scoped navigation read back. Genealogy tree untouched; browser gameplay not tested."
+  },
+  "batch_8": {
+    "scope": "ComPosband, Zangband",
+    "page_ids": [
+      1913,
+      1914
+    ],
+    "verification": "QA drafts and scoped navigation read back. No production or genealogy artwork changes; no signed-in browser visual check."
   }
 }
