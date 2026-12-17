@@ -183,10 +183,26 @@
     },
     {
       "name": "ComPosband",
-      "disposition": "candidate",
+      "disposition": "verified-identity-queued",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Gwarl",
+      "verified_scope": "Earlier unnumbered elliposchengband-derived server build; first numbered 7.0.3 derived from PosChengband 7.0.2. Later 7.1.0 rebased on FrogComposband 7.0.strawberry. Same canonical project across both bases; first server availability still undated.",
+      "sources": [
+        {
+          "label": "Sideways's first-hand explanation, post 14",
+          "url": "https://angband.live/forums/forum/angband/variants/9959-family-tree"
+        },
+        {
+          "label": "First numbered release 7.0.3",
+          "url": "https://github.com/OwenGHB/composband/releases/tag/v7.0.3"
+        },
+        {
+          "label": "Later 7.1.3 archived tag",
+          "url": "https://github.com/OwenGHB/composband/releases/tag/v7.1.3"
+        }
+      ]
     },
     {
       "name": "Conglomoband",
@@ -420,21 +436,55 @@
           "label": "Project releases",
           "url": "https://github.com/sulkasormi/frogcomposband/releases"
         }
-      ]
+      ],
+      "parent_variant": "ComPosband",
+      "parent_version": "7.0.3",
+      "version_qualified_edges": [
+        {
+          "from": "ComPosband 7.0.3",
+          "to": "FrogComposband 7.0.strawberry",
+          "kind": "code fork"
+        },
+        {
+          "from": "FrogComposband 7.0.strawberry",
+          "to": "Composband 7.1.0",
+          "kind": "code rebase"
+        }
+      ],
+      "lineage_verification": {
+        "label": "Sideways's first-hand explanation, post 14",
+        "url": "https://angband.live/forums/forum/angband/variants/9959-family-tree"
+      }
     },
     {
       "name": "FroxComposband",
-      "disposition": "verified-identity-queued",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1901,
       "release_date": null,
       "research_files": [],
       "classification": "separate project from FrogComposband",
       "sources": [
         {
-          "label": "FroxComposband developer repository",
-          "url": "https://github.com/gliktch/froxcomposband"
+          "label": "Tagged FroxComposband README",
+          "url": "https://github.com/Gliktch/froxcomposband/blob/v7.3.2/README.md"
+        },
+        {
+          "label": "FroxComposband release 7.3.2",
+          "url": "https://github.com/Gliktch/froxcomposband/releases/tag/v7.3.2"
+        },
+        {
+          "label": "CrawlBand’s downstream attribution",
+          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/docs/WHAT_IS_CRAWLBAND.md"
         }
-      ]
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1901&preview=true",
+      "author": "Gliktch",
+      "current_maintainer": "Gliktch",
+      "current_version": "7.3.2 (verified tagged release)",
+      "parent_variant": "FrogComposband",
+      "parent_version": null,
+      "verified_scope": "Verified FrogComposband direct parent, version 7.3.2 packages, and documented older save import. Exact first public release remains unverified.",
+      "last_checked": "2026-12-16"
     },
     {
       "name": "FuryBand",
@@ -979,8 +1029,18 @@
         {
           "label": "Archived release changelog",
           "url": "https://github.com/sil-quirk/sil-q/blob/master/lib/docs/CHANGELOG.md"
+        },
+        {
+          "label": "Half's first-hand confirmation of the NPPAngband 0.4.1 base, post 9",
+          "url": "https://angband.live/forums/forum/angband/variants/5470-announce-nppangband-6-0-0"
         }
-      ]
+      ],
+      "parent_variant": "NPPAngband",
+      "parent_version": "0.4.1",
+      "lineage_verification": {
+        "label": "Half's first-hand confirmation of the NPPAngband 0.4.1 base, post 9",
+        "url": "https://angband.live/forums/forum/angband/variants/5470-announce-nppangband-6-0-0"
+      }
     },
     {
       "name": "Sil-Q",
@@ -1245,6 +1305,50 @@
           "url": "https://github.com/asamayim/gensoband"
         }
       ]
+    },
+    {
+      "name": "CrawlBand",
+      "release_date": null,
+      "research_files": [],
+      "wp_id": 1902,
+      "disposition": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1902&preview=true",
+      "author": "MattyGPT",
+      "current_maintainer": "MattyGPT",
+      "current_version": "1.4.0 (verified tagged release)",
+      "parent_variant": "FroxComposband",
+      "parent_version": "7.3.2",
+      "verified_scope": "Direct FroxComposband 7.3.2 code parent verified; DCSS cited as design and asset influence only. v1.4.0 publication is distinct from first release, unverified.",
+      "sources": [
+        {
+          "label": "CrawlBand v1.4.0 release",
+          "url": "https://github.com/MattyGPT/crawlband/releases/tag/v1.4.0"
+        },
+        {
+          "label": "Feature summary and browser saves",
+          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/README.md"
+        },
+        {
+          "label": "Source lineage and external credits",
+          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/docs/WHAT_IS_CRAWLBAND.md"
+        },
+        {
+          "label": "Short scenarios",
+          "url": "https://github.com/MattyGPT/crawlband/blob/v1.4.0/docs/SPRINTS.md"
+        },
+        {
+          "label": "Earlier verified version 1.0.0 (not proof of first release)",
+          "url": "https://github.com/MattyGPT/crawlband/releases/tag/v1.0.0"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "earliest_verified_tag": "v1.0.0",
+      "influences": [
+        {
+          "name": "Dungeon Crawl Stone Soup",
+          "role": "design and asset influence; not code parent"
+        }
+      ]
     }
   ],
   "batch_1": {
@@ -1288,7 +1392,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "chapter_breadcrumbs": 14,
+    "chapter_breadcrumbs": 16,
     "angbandos_featured_media_preserved": 1711,
     "production_unchanged": true
   },
@@ -1314,5 +1418,17 @@
       1896
     ],
     "verification": "Read back complete QA draft bodies, index, scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "batch_7": {
+    "scope": "FroxComposband and CrawlBand profiles; Sil and FrogComposband lineage improvements",
+    "page_ids": [
+      1901,
+      1902
+    ],
+    "updated_existing_page_ids": [
+      1749,
+      1790
+    ],
+    "verification": "Version-qualified parent edges verified from repository or creator statements. QA articles, previews, and scoped navigation read back. Genealogy tree untouched; browser gameplay not tested."
   }
 }
