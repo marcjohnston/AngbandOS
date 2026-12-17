@@ -9,16 +9,68 @@
     {
       "title": "Abilities",
       "ledger_id": "gr/abilities",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1910,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1910&preview=true",
+      "sources": [
+        {
+          "label": "Racial power gate, resource use, and success check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L7809-L7876"
+        },
+        {
+          "label": "Racial power test dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Singletons/RacialPowerTest.cs#L64-L72"
+        },
+        {
+          "label": "Use racial power",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Scripts/UseRacialPowerScript.cs#L10-L26"
+        }
+      ],
+      "source_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "verified_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine inspection, no runtime tests or formulas."
     },
     {
       "title": "Ability Scores",
       "ledger_id": "gr/ability-scores",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1909,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1909&preview=true",
+      "sources": [
+        {
+          "label": "Innate and adjusted score values",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Abilities/Ability.cs#L43-L89"
+        },
+        {
+          "label": "Bonuses and adjusted scores",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L3479-L3514"
+        },
+        {
+          "label": "Drain and permanent loss",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L12593-L12693"
+        },
+        {
+          "label": "Restoring the current value",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L12852-L12860"
+        },
+        {
+          "label": "Ordinary sustain check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L13123-L13142"
+        },
+        {
+          "label": "Character sheet rendering",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L174-L190"
+        }
+      ],
+      "source_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "verified_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine inspection, no runtime tests or formulas."
     },
     {
       "title": "Armor",
@@ -30,16 +82,61 @@
     {
       "title": "Attributes",
       "ledger_id": "gr/attributes",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/attributes/"
+      "page_id": 1911,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/attributes/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1911&preview=true",
+      "sources": [
+        {
+          "label": "Player, equipment, inventory, and known sets",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L3266-L3330"
+        },
+        {
+          "label": "Additional speed, timer, and armor handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L3424-L3476"
+        },
+        {
+          "label": "Ability bonuses and derived values",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Game.cs#L3479-L3514"
+        }
+      ],
+      "source_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "verified_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine inspection, no runtime tests or formulas.",
+      "qa_sidebar_replacement_verified": true
     },
     {
       "title": "Casting",
       "ledger_id": "gr/casting",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1912,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1912&preview=true",
+      "sources": [
+        {
+          "label": "Cast entry and anti-magic shell",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Scripts/UniversalScripts/CastScript.cs#L17-L28"
+        },
+        {
+          "label": "Book checks, selection, and resource use",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Singletons/CharacterClass.cs#L89-L181"
+        },
+        {
+          "label": "Talent checks and resource use",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/Singletons/CharacterClass.cs#L183-L261"
+        },
+        {
+          "label": "Mindcrafter dispatch",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/7ece36f439f6b8a5678469974dda6f70e4178c34/AngbandOS.Core/CharacterClasses/MindcrafterCharacterClass.cs#L28-L43"
+        }
+      ],
+      "source_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "verified_commit_sha": "7ece36f439f6b8a5678469974dda6f70e4178c34",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine inspection, no runtime tests or formulas."
     },
     {
       "title": "Character Advancement",
@@ -934,7 +1031,7 @@
     "added_scope": "Commands",
     "reclassified": "Targeting",
     "approved_count": 69,
-    "linked_article_count": 18
+    "linked_article_count": 22
   },
   "batch_4": {
     "scope": "Movement, Running, Traps",
@@ -961,5 +1058,15 @@
       1895
     ],
     "verification": "Read back complete QA draft bodies, index, scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "batch_7": {
+    "scope": "Ability Scores, Attributes, Abilities, Casting",
+    "page_ids": [
+      1909,
+      1911,
+      1910,
+      1912
+    ],
+    "verification": "QA drafts and scoped navigation read back. No production or genealogy artwork changes; no signed-in browser visual check."
   }
 }
