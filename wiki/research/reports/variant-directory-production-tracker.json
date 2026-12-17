@@ -195,10 +195,33 @@
     },
     {
       "name": "Angband-tr",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2151,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": "first public date unknown",
+      "author": "James Banks",
+      "current_maintainer": null,
+      "last_documented_maintainer": null,
+      "current_version": "0.1 (archived)",
+      "last_maintained_date": null,
+      "classification": "Named gameplay patch",
+      "parent_variant": "Angband 4.1.0",
+      "earliest_public_evidence": "James Banks’s signed README presents Angband-tr as a patch for Angband 4.1.0 and labels the preserved snapshot 0.1. It keeps Morgoth as the final adversary but asks the player to weigh the cost of killing other creatures. The exact first public release date and any later maintainer are not established by the archive.",
+      "description": "An Angband 4.1.0 gameplay patch that adds a cost to killing monsters and makes driving them off an alternative.",
+      "notable_differences": [
+        "Sorrow after kills - Killing monsters builds apparent sorrow, shown as AS. The character needs time away from monsters to recover. A separate hidden sorrow can continue building while AS remains above zero; ignored warnings can lead to burnout and end the run.",
+        "Frighten rather than kill - A sufficiently hard hit or low monster health can trigger deep terror. A deeply terrified monster runs away and stops casting spells or firing projectiles, giving the player an alternative to finishing the fight."
+      ],
+      "sources": [
+        {
+          "label": "James Banks’s original README and game rules",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Angband-tr/readme.txt#L1-L30"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2151&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved original documentation, exact QA draft/index/sidebar readbacks; not runtime-tested."
     },
     {
       "name": "Animeband",
@@ -519,10 +542,41 @@
     },
     {
       "name": "Craftband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2150,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": "first public date unknown",
+      "author": null,
+      "current_maintainer": null,
+      "last_documented_maintainer": null,
+      "current_version": "0.2 (archived)",
+      "last_maintained_date": null,
+      "classification": "Historical gameplay fork",
+      "parent_variant": "Angband 3.1.0-era source",
+      "earliest_public_evidence": "The preserved changelog provides separate entries for Craftband 0.1 and 0.2, above the inherited Angband 3.1.0 notes. The first entry introduces crafting; the second expands it with material quality. The source examined does not establish an exact first public release date or verify the original author. The README mentions future ideas such as an Artisan class, but does not describe them as part of 0.2.",
+      "description": "An Angband fork that lets players break down items and reuse their materials to craft equipment.",
+      "notable_differences": [
+        "Salvage and recipes - Players can dismantle some items to recover components, then combine components using a small recipe list in a dedicated crafting menu.",
+        "Material quality matters - In 0.2, higher-level items yield better materials. Using better components can give the finished item better, randomly selected properties."
+      ],
+      "sources": [
+        {
+          "label": "Original notes for versions 0.1 and 0.2",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Craftband/changes.txt#L1-L17"
+        },
+        {
+          "label": "Original 0.2 README and planned features",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Craftband/readme.txt#L1-L20"
+        },
+        {
+          "label": "Original version splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Craftband/lib/file/news.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2150&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved original documentation, exact QA draft/index/sidebar readbacks; not runtime-tested."
     },
     {
       "name": "CrawlBand",
@@ -628,7 +682,14 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "identity-verified-gameplay-pending",
+        "finding": "Original D11-Angband 1.1 splash names Stefan ‘Dunkelelf’ Jurisch, 2001 copyright, and vanilla 2.9.3; verify gameplay and first release.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/D11Angband/LIB/FILE/NEWS.TXT"
+        ]
+      }
     },
     {
       "name": "DaJAngband",
@@ -689,7 +750,14 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "identity-verified-gameplay-pending",
+        "finding": "Original 0.0.0 credits Joel Kleitman and Zangband DevTeam; verify exact base and gameplay delta.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/Discband/lib/file/news.txt"
+        ]
+      }
     },
     {
       "name": "DrAngband",
@@ -743,7 +811,15 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "identity-verified-gameplay-pending",
+        "finding": "DOS splash 1.0.1 credits Dennis van Es, 1999; README title 3.0.0 but inherited 2.8.3 prose. Verify version relationship and delta.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/DvEband/LIB/FILE/NEWS.TXT",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/DvEband/README"
+        ]
+      }
     },
     {
       "name": "Easyband",
@@ -797,7 +873,14 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "identity-verified-gameplay-pending",
+        "finding": "Original 2.8.3e credits Eric Bock; verify gameplay and explicit relationship to RAngband.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/EricAngband/LIB/FILE/NEWS.TXT"
+        ]
+      }
     },
     {
       "name": "EyAngband",
@@ -3744,7 +3827,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "2026-12-17 15:35 UTC wake: 76 variant children; exact new draft, parent and scoped sidebar readback. Web 17, Game Reference 69, and baseline Catalog 30 QA category drafts remain present.",
+  "last_qa_verification": "2026-12-17 16:05 UTC wake: 78 variant children; exact batch and navigation readbacks. Web 17, Game Reference 69 and Catalog 30 baseline children present.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -4048,6 +4131,33 @@
       "2168bced24fc0a626a5d43dbd1cb62e65833231f",
       "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
       "92f1ab270326755d49f695c2207c77735354bf56"
+    ]
+  },
+  "batch_29": {
+    "scope": "Angband-tr and Craftband",
+    "page_ids": [
+      2151,
+      2150
+    ],
+    "verification": "Exact QA drafts and navigation verified; 78 child pages; published AngbandOS and production unchanged.",
+    "notes": [
+      "Angband-tr is a named playable patch for vanilla 4.1.0; original author signed the README.",
+      "Craftband 0.1 and 0.2 release sequence is documented but first date and original author are not verified from primary evidence.",
+      "Original splash/README evidence logged for D11Angband, DvEband, Discband, and EricAngband."
+    ],
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "3a2c578e1247b31586b34557ff3db7d4fd65d06a",
+      "9247fa719ddfd9892a728adc39c25387e2e7fd31",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "92f1ab270326755d49f695c2207c77735354bf56",
+      "43259b19c43bfe8e85a4333c559572af556e6201",
+      "a2a75acad1d751edb46e4258981dc26ab55bec21",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
     ]
   }
 }
