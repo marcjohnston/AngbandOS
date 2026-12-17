@@ -385,9 +385,37 @@
     {
       "title": "Digging and Mining",
       "ledger_id": "gr/digging-and-mining",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/mining/"
+      "page_id": 1988,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/mining/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1988&preview=true",
+      "sources": [
+        {
+          "label": "Target selection and command exceptions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Scripts/GameCommandScripts/TunnelScript.cs#L23-L52"
+        },
+        {
+          "label": "Equipment contributions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L3518-L3552"
+        },
+        {
+          "label": "Weight contributions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L3695-L3703"
+        },
+        {
+          "label": "Terrain branches, energy and rewards",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L9526-L9659"
+        },
+        {
+          "label": "Remove obstacle and refresh the map",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L9814-L9829"
+        }
+      ],
+      "source_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
     },
     {
       "title": "Disarming",
@@ -483,16 +511,68 @@
     {
       "title": "Dungeon Feelings",
       "ledger_id": "gr/dungeon-feelings",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1990,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1990&preview=true",
+      "sources": [
+        {
+          "label": "Treasure assessment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L1077-L1137"
+        },
+        {
+          "label": "Danger and combined level assessment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L2866-L2925"
+        },
+        {
+          "label": "Message composition and underground check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Scripts/UniversalScripts/SayFeelingScript.cs#L19-L77"
+        },
+        {
+          "label": "Level-entry clock and reveal threshold",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L10534-L10568"
+        },
+        {
+          "label": "Automatic announcement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L5463-L5478"
+        }
+      ],
+      "source_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
     },
     {
       "title": "Dungeon Generation and Layout",
       "ledger_id": "gr/dungeon-generation-and-layout",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1991,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1991&preview=true",
+      "sources": [
+        {
+          "label": "Surface dispatch, grid reset and retry",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L2779-L2933"
+        },
+        {
+          "label": "Dungeons, towers, caverns, guardians",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L85-L166"
+        },
+        {
+          "label": "Stair placement restrictions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L470-L491"
+        },
+        {
+          "label": "Room and corridor construction",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L887-L1049"
+        }
+      ],
+      "source_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
     },
     {
       "title": "Economy",
@@ -1437,9 +1517,41 @@
     {
       "title": "Terrain",
       "ledger_id": "gr/terrain",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1989,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1989&preview=true",
+      "sources": [
+        {
+          "label": "Current feature and background",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Models/GridTile.cs#L19-L47"
+        },
+        {
+          "label": "Passability and occupancy",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L13805-L13813"
+        },
+        {
+          "label": "Attack path and terrain reversion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L14238-L14277"
+        },
+        {
+          "label": "Sight blocking",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.Core/Game.cs#L14365-L14368"
+        },
+        {
+          "label": "Ordinary wall configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.GamePacks.Cthangband/Tiles/WallBasicTile.cs"
+        },
+        {
+          "label": "Permanent wall configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/766bdf7d33f82c8303855775b0cb9adc5ace2ea6/AngbandOS.GamePacks.Cthangband/Tiles/WallPermentSolidTile.cs"
+        }
+      ],
+      "source_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "verified_commit_sha": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS source inspected. Exact QA page and navigation content read back; no browser rendering, live gameplay, or production verification."
     },
     {
       "title": "Timed Effects",
@@ -1689,5 +1801,21 @@
       1979
     ],
     "verification": "New Items draft verified before redirecting the QA index and sidebar link; legacy page not edited. Added Where items come from guided path."
+  },
+  "batch_13": {
+    "scope": "Dungeon Generation and Layout, Dungeon Feelings, Terrain, Digging and Mining",
+    "page_ids": [
+      1991,
+      1990,
+      1989,
+      1988
+    ],
+    "verification": "Pinned implementation and selected GamePack terrain checked; all four drafts and both scoped QA indexes read back exactly. Added Reading the dungeon itself guided path. Replaced QA navigation pointer for Digging and Mining without editing the legacy page.",
+    "source_revision": "766bdf7d33f82c8303855775b0cb9adc5ace2ea6",
+    "notes": [
+      "Pillar-specific tunneling is supported in the engine, but the checked GamePack PillarTile does not set IsPillar; no promise about pillar tunneling in the draft.",
+      "The archived meagre message spelling is still present in current source. Article paraphrases in American English.",
+      "Full commit checkpoints recorded in tracker and linked from each QA draft; native custom-field registration remains unverified."
+    ]
   }
 }
