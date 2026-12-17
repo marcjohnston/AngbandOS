@@ -498,10 +498,51 @@
     },
     {
       "name": "EyAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2029,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Eytan Zweig",
+      "current_maintainer": null,
+      "current_version": "0.5.2 (official archive)",
+      "last_maintained_date": null,
+      "parent_variant": "Angband 2.9 series; 0.5.2 credits the upstream line through 2.9.3",
+      "earliest_public_evidence": "Contemporary 2000 variant FAQ; developer’s final 0.3.0 release post on 2001-03-31; original 0.5.2 package uploaded January 2003.",
+      "website_url": "https://sourceforge.net/projects/eyangband/files/",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/EyAngband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2029&preview=true",
+      "sources": [
+        {
+          "label": "Shipped title screen and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/1ce0a1114c58d161ba78c6f584112fd6f9343d2b/lib/file/news.txt"
+        },
+        {
+          "label": "Shipped 0.5.2 change notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/1ce0a1114c58d161ba78c6f584112fd6f9343d2b/eychanges5.txt"
+        },
+        {
+          "label": "Shipped character creation help",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/1ce0a1114c58d161ba78c6f584112fd6f9343d2b/lib/help/birth.txt"
+        },
+        {
+          "label": "Contemporary variant FAQ",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        },
+        {
+          "label": "Developer’s release announcement",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/reE64q5E5ms"
+        },
+        {
+          "label": "Original release archive",
+          "url": "https://sourceforge.net/projects/eyangband/files/"
+        },
+        {
+          "label": "Creator confirms FayAngband lineage",
+          "url": "https://angband.live/forums/forum/angband/variants/5346-halls-of-mist-is-here"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Verified original announcements, project credits, source snapshots and contemporary historical evidence; exact QA body and both scoped indexes read back. No signed-in visual or runtime test."
     },
     {
       "name": "FAangband",
@@ -717,17 +758,87 @@
     },
     {
       "name": "Halls of Mist",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 2027,
+      "release_date": "2012-09-13",
+      "research_files": [],
+      "author": "Mikko Lehtinen",
+      "current_maintainer": null,
+      "current_version": "1.4.0 (documented in play; source archive is 1.3.2)",
+      "last_maintained_date": null,
+      "parent_variant": "FayAngband, itself based on EyAngband",
+      "earliest_public_evidence": "Author gives 2012-09-13 as first public release and 2012-09-16 as ARRP announcement of updated 1.2.1.",
+      "website_url": null,
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/HallsOfMist",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2027&preview=true",
+      "sources": [
+        {
+          "label": "Developer’s first announcement and feature guides",
+          "url": "https://angband.live/forums/forum/angband/variants/5346-halls-of-mist-is-here"
+        },
+        {
+          "label": "Developer confirms platforms and release context",
+          "url": "https://forums.roguetemple.com/index.php?topic=2686.0"
+        },
+        {
+          "label": "Shipped setting introduction",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/426e5d1b69adfff0701b27429576ae4419da78b9/lib/file/news.txt"
+        },
+        {
+          "label": "Version in the surviving source",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/426e5d1b69adfff0701b27429576ae4419da78b9/src/defines.h"
+        },
+        {
+          "label": "Contemporary 1.4.0 character records",
+          "url": "https://angband.live/ladder-browse.php?o=288"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Verified original announcements, project credits, source snapshots and contemporary historical evidence; exact QA body and both scoped indexes read back. No signed-in visual or runtime test."
     },
     {
       "name": "Hellband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2028,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Dean Anderson",
+      "current_maintainer": "Konijn (last documented project lead)",
+      "current_version": "0.8.8 (upstream source)",
+      "last_maintained_date": null,
+      "parent_variant": "Cthangband 3.1.2, incorporating selected changes from 4.0.0/4.0.1",
+      "earliest_public_evidence": "December 2004 archived AmigaOS4 port; 1.0.0 private and 1.0.1 friends-only per original author; exact public debut unverified.",
+      "website_url": "https://konijn.github.io/hellband/",
+      "repository_url": "https://github.com/konijn/hellband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2028&preview=true",
+      "sources": [
+        {
+          "label": "Anderson’s original account and Konijn’s handoff notes",
+          "url": "https://github.com/konijn/hellband/blob/949d56e72e864929d5a7143a943c6a3ea6bf6d5e/lib/help/history.txt"
+        },
+        {
+          "label": "Original packaged AmigaOS4 port",
+          "url": "https://www.os4depot.net/?file=game%2Froleplaying%2Fhellband.lha&function=showfile"
+        },
+        {
+          "label": "Konijn’s 0.8.7 release announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/2481-release-hellband-0-8-7"
+        },
+        {
+          "label": "Game changes",
+          "url": "https://github.com/konijn/hellband/blob/949d56e72e864929d5a7143a943c6a3ea6bf6d5e/changes.txt"
+        },
+        {
+          "label": "Upstream version constants",
+          "url": "https://github.com/konijn/hellband/blob/949d56e72e864929d5a7143a943c6a3ea6bf6d5e/src/defines.h"
+        },
+        {
+          "label": "Upstream C builds and JavaScript status",
+          "url": "https://github.com/konijn/hellband/blob/949d56e72e864929d5a7143a943c6a3ea6bf6d5e/README.md"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Verified original announcements, project credits, source snapshots and contemporary historical evidence; exact QA body and both scoped indexes read back. No signed-in visual or runtime test."
     },
     {
       "name": "Hengband",
@@ -2109,6 +2220,19 @@
     "roster_changes": [
       "Added PC Angband, a DOS branch with substantial gameplay changes, based on the official Angband release archive; not an alias for PAngband or modern Windows Angband.",
       "Added verified aliases to Gensouband; English localization not counted as independent."
+    ]
+  },
+  "batch_17": {
+    "scope": "EyAngband, Halls of Mist, Hellband",
+    "page_ids": [
+      2029,
+      2027,
+      2028
+    ],
+    "verification": "All three QA draft bodies, the directory and scoped sidebar read back exactly. AngbandOS and genealogy artwork unchanged.",
+    "notes": [
+      "Halls of Mist 1.4.0 documented in play; available archive stamps 1.3.2. Its exact release date and current maintainer were not inferred.",
+      "Hellband credits Dean Anderson as original author and Konijn as last documented lead; early private builds and latest source are not equated with first and final public releases."
     ]
   }
 }
