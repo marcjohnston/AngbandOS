@@ -1123,23 +1123,111 @@
     {
       "title": "Monster Behavior",
       "ledger_id": "gr/monster-behavior",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2003,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2003&preview=true",
+      "sources": [
+        {
+          "label": "Readiness and awareness",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L9919-L9993"
+        },
+        {
+          "label": "Sleep and waking",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L633-L691"
+        },
+        {
+          "label": "Erratic movement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L847-L885"
+        },
+        {
+          "label": "Doors and walls",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L956-L1039"
+        },
+        {
+          "label": "Cornered monsters",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L1323-L1333"
+        },
+        {
+          "label": "Spell selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L3209-L3250"
+        }
+      ],
+      "source_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "verified_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev implementation and relevant equipment configuration checked; exact QA bodies and scoped navigation read back. No signed-in browser, live gameplay or production verification."
     },
     {
       "title": "Monster Drops",
       "ledger_id": "gr/monster-drops",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2004,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2004&preview=true",
+      "sources": [
+        {
+          "label": "Carried property and generated reward counts",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L4834-L4928"
+        },
+        {
+          "label": "Generation and observed lore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L4929-L4964"
+        },
+        {
+          "label": "Clone flag",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L15165-L15183"
+        },
+        {
+          "label": "Normal summon placement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L15452-L15496"
+        }
+      ],
+      "source_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "verified_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev implementation and relevant equipment configuration checked; exact QA bodies and scoped navigation read back. No signed-in browser, live gameplay or production verification."
     },
     {
       "title": "Monster Knowledge",
       "ledger_id": "gr/monster-knowledge",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2005,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2005&preview=true",
+      "sources": [
+        {
+          "label": "Visible-monster look and recall",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L11885-L11923"
+        },
+        {
+          "label": "Lore storage and restore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/MonsterKnowledge.cs#L32-L94"
+        },
+        {
+          "label": "Race saves lore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Singletons/MonsterRace.cs#L11-L25"
+        },
+        {
+          "label": "Race restores lore",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Singletons/MonsterRace.cs#L544-L554"
+        },
+        {
+          "label": "Lore observation when waking",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L655-L683"
+        },
+        {
+          "label": "Treasure description",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/MonsterKnowledge.cs#L810-L861"
+        }
+      ],
+      "source_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "verified_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev implementation and relevant equipment configuration checked; exact QA bodies and scoped navigation read back. No signed-in browser, live gameplay or production verification."
     },
     {
       "title": "Movement",
@@ -1475,9 +1563,41 @@
     {
       "title": "Stealth",
       "ledger_id": "gr/stealth",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2006,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2006&preview=true",
+      "sources": [
+        {
+          "label": "Character and equipment attributes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L3266-L3329"
+        },
+        {
+          "label": "Stealth bounds",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L3413-L3422"
+        },
+        {
+          "label": "Noise and awareness filters",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Game.cs#L9919-L9993"
+        },
+        {
+          "label": "Sleep and aggravation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.Core/Models/Monster.cs#L633-L690"
+        },
+        {
+          "label": "Boots configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.GamePacks.Cthangband/ItemEnhancements/BootsOfStealthItemEnhancement.cs"
+        },
+        {
+          "label": "Ring configuration",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/1da1c567c6839e60666f7d1b7045a6920ab6716c/AngbandOS.GamePacks.Cthangband/ItemEnhancements/AggravateMonsterRingItemFactoryItemEnhancement.cs"
+        }
+      ],
+      "source_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "verified_commit_sha": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS dev implementation and relevant equipment configuration checked; exact QA bodies and scoped navigation read back. No signed-in browser, live gameplay or production verification."
     },
     {
       "title": "Stores",
@@ -1816,6 +1936,22 @@
       "Pillar-specific tunneling is supported in the engine, but the checked GamePack PillarTile does not set IsPillar; no promise about pillar tunneling in the draft.",
       "The archived meagre message spelling is still present in current source. Article paraphrases in American English.",
       "Full commit checkpoints recorded in tracker and linked from each QA draft; native custom-field registration remains unverified."
+    ]
+  },
+  "batch_14": {
+    "scope": "Monster Behavior, Monster Drops, Monster Knowledge, Stealth",
+    "page_ids": [
+      2003,
+      2004,
+      2005,
+      2006
+    ],
+    "source_revision": "1da1c567c6839e60666f7d1b7045a6920ab6716c",
+    "verification": "Verified four interlinked drafts and both QA TOCs. Added Monsters and what you learn from them guided path. No production changes.",
+    "notes": [
+      "Potential retreat coordinate issue noted in 1I ledger was not characterized as player behavior; no runtime reproduction.",
+      "The synthetic clone-plus-guardian case is not represented as reachable during play.",
+      "Full commit metadata recorded in tracker and displayed on QA pages; not verified as registered native WordPress custom fields."
     ]
   }
 }
