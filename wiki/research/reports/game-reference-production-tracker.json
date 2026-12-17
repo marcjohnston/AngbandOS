@@ -577,9 +577,33 @@
     {
       "title": "Economy",
       "ledger_id": "gr/economy",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2032,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2032&preview=true",
+      "sources": [
+        {
+          "label": "Knowledge-sensitive item value",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Item.cs#L1353-L1391"
+        },
+        {
+          "label": "Merchant buy and sell price paths",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Store.cs#L540-L619"
+        },
+        {
+          "label": "Sales and storage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/SellScript.cs#L78-L155"
+        },
+        {
+          "label": "House deed transaction",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/BuyHouseScript.cs#L36-L69"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
     },
     {
       "title": "Equipment",
@@ -1329,9 +1353,41 @@
     {
       "title": "Quests",
       "ledger_id": "gr/quests",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2033,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2033&preview=true",
+      "sources": [
+        {
+          "label": "Configured and random quest assignment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L12207-L12311"
+        },
+        {
+          "label": "Discovery on entry",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L5390-L5397"
+        },
+        {
+          "label": "Progress and discovery messages",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L12313-L12352"
+        },
+        {
+          "label": "Journal description",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Quest.cs#L38-L90"
+        },
+        {
+          "label": "Guardian counts and rewards",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L4915-L4928"
+        },
+        {
+          "label": "Stairs and victory",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L4965-L4997"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
     },
     {
       "title": "Races",
@@ -1690,9 +1746,45 @@
     {
       "title": "Stores",
       "ledger_id": "gr/stores",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2035,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2035&preview=true",
+      "sources": [
+        {
+          "label": "Entering and locked doors",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/UniversalScripts/EnterStoreScript.cs#L17-L40"
+        },
+        {
+          "label": "Checkout, gold and pack checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L58-L150"
+        },
+        {
+          "label": "Sale and transfer",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/SellScript.cs#L78-L155"
+        },
+        {
+          "label": "Store-generated items",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Store.cs#L245-L301"
+        },
+        {
+          "label": "Stock maintenance",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/Store.cs#L738-L801"
+        },
+        {
+          "label": "Midnight scheduling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L5806-L5817"
+        },
+        {
+          "label": "Configured home",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.GamePacks.Cthangband/StoreFactories/HomeStoreFactory.cs"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
     },
     {
       "title": "Targeting",
@@ -1799,9 +1891,45 @@
     {
       "title": "Towns",
       "ledger_id": "gr/towns",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2034,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2034&preview=true",
+      "sources": [
+        {
+          "label": "Surface setup and town positions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L5150-L5195"
+        },
+        {
+          "label": "Town facilities and linked dungeon",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Singletons/Town.cs#L95-L132"
+        },
+        {
+          "label": "Shop entrance",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/UniversalScripts/EnterStoreScript.cs#L17-L40"
+        },
+        {
+          "label": "Walking across a town boundary",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L8469-L8509"
+        },
+        {
+          "label": "Explicit relocation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L16140-L16149"
+        },
+        {
+          "label": "Ulthar example",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.GamePacks.Cthangband/Towns/UltharTown.cs"
+        },
+        {
+          "label": "Nir example",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.GamePacks.Cthangband/Towns/NirTown.cs"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
     },
     {
       "title": "Traps",
@@ -1899,9 +2027,41 @@
     {
       "title": "Wilderness",
       "ledger_id": "gr/wilderness",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 2036,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2036&preview=true",
+      "sources": [
+        {
+          "label": "World setup and terrain regions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L5133-L5150"
+        },
+        {
+          "label": "Surface edge generation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Models/StandardDungeonGenerator.cs#L2581-L2607"
+        },
+        {
+          "label": "Movement and border gate",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L8347-L8425"
+        },
+        {
+          "label": "Region crossing and arrival",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L8469-L8509"
+        },
+        {
+          "label": "Island legend and quest colors",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Game.cs#L4359-L4426"
+        },
+        {
+          "label": "Map selection and cursor",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d/AngbandOS.Core/Scripts/UniversalScripts/ViewMapScript.cs#L21-L50"
+        }
+      ],
+      "source_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "verified_commit_sha": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
     }
   ],
   "editorial_direction": "Marc’s later correction (Sentinel_e036df99d26c8191b9d7b9a75794f958) controls Game Reference: use AngbandOS dev source code and relevant configuration as authority for all mechanics; the earlier corpus/1I ledger are evidence maps and checkpoints, not a substitute for current-code verification. Do the research needed to document as much as possible: cross-check normal and edge paths, player-observable behavior and default vs configurable values; do not publish unapproved formulas. The section should read like a book: give it a guided reading path alongside the approved alphabetical reference index, with coherent chapter prose, useful examples, transitions/related topics and links between chapters. Do not treat a thin reference stub as complete.",
@@ -2085,6 +2245,23 @@
       "Acid, fire and lightning temporary-only paths differ from cold; no numeric formula published.",
       "Anti-magic floor from the 1I ledger not represented as established player behavior.",
       "Full commit checkpoints tracked in dev and shown in drafts; native WordPress custom fields not verified."
+    ]
+  },
+  "batch_16": {
+    "scope": "Economy, Stores, Towns, Wilderness, Quests",
+    "page_ids": [
+      2032,
+      2035,
+      2034,
+      2036,
+      2033
+    ],
+    "source_revision": "b5976c5a279d6cc5ab1c575a24fd8b93f027ad7d",
+    "verification": "Five draft bodies, cross-links, index and scoped sidebar verified. Added Travel, trade, and quests reading path.",
+    "notes": [
+      "Game Reference uses AngbandOS implementation, not native Angband’s no-selling default or its fixed quest roster.",
+      "Journal's plural entry can still show the original target count; level progress message subtracts kills.",
+      "Full commit checkpoints recorded on dev and linked in drafts; WordPress custom-field registration unverified."
     ]
   }
 }
