@@ -885,10 +885,37 @@
     },
     {
       "name": "Oposband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1945,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Christopher Reid (EpicMan)",
+      "current_maintainer": null,
+      "current_version": "0.3.6",
+      "parent_variant": "FrogComposband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1945&preview=true",
+      "sources": [
+        {
+          "label": "EpicMan’s announcement and 0.2 changes",
+          "url": "https://angband.live/forums/forum/angband/variants/9368-oposband-0-2-release"
+        },
+        {
+          "label": "Reid’s GitHub profile",
+          "url": "https://github.com/EpicMan"
+        },
+        {
+          "label": "Project source and build notes",
+          "url": "https://github.com/EpicMan/Oposband"
+        },
+        {
+          "label": "0.3.6 release notes",
+          "url": "https://github.com/EpicMan/Oposband/releases/tag/0.3.6"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "earliest_public_evidence": "2020-01-30: developer announces version 0.2; notes refer to earlier 0.1.x builds",
+      "last_maintained_date": "2020-06-04",
+      "verified_scope": "Primary developer release thread and source. Latest tagged release checked; no first release or current maintenance inferred."
     },
     {
       "name": "PAngband",
@@ -995,10 +1022,37 @@
     },
     {
       "name": "Quickband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1946,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Antoine",
+      "current_maintainer": null,
+      "current_version": "2.0.6 (archived source)",
+      "parent_variant": "NPPAngband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1946&preview=true",
+      "sources": [
+        {
+          "label": "Antoine’s v1.03 release announcement",
+          "url": "https://forums.tomshardware.com/threads/quickband-v1-03-out.131015/"
+        },
+        {
+          "label": "Antoine on v1.05, the goal and its lineage",
+          "url": "https://forums.tomshardware.com/threads/quickband-v1-05-released.126597/"
+        },
+        {
+          "label": "AngbandPlus source archive",
+          "url": "https://nickmcconnell.github.io/AngbandPlus/quickband.html"
+        },
+        {
+          "label": "Version in the archived source",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Quickband/src/defines.h"
+        }
+      ],
+      "last_checked": "2026-12-16",
+      "earliest_public_evidence": "2005-07-25: developer announces version 1.03, not first confirmed release",
+      "last_maintained_date": null,
+      "verified_scope": "Antoine’s release posts and archived 2.0.6 source. No precise first release or current maintenance confirmed."
     },
     {
       "name": "Randomband",
@@ -1543,5 +1597,13 @@
       1929
     ],
     "verification": "QA bodies, cross-links, and scoped navigation read back. No signed-in browser check or production change."
+  },
+  "batch_10": {
+    "scope": "Oposband and Quickband",
+    "page_ids": [
+      1945,
+      1946
+    ],
+    "verification": "Draft bodies, directory and scoped sidebar read back. AngbandOS unchanged. No signed-in browser check."
   }
 }
