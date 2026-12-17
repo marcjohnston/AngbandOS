@@ -304,9 +304,41 @@
     {
       "title": "Cursed Items",
       "ledger_id": "gr/cursed-items",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1965,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1965&preview=true",
+      "sources": [
+        {
+          "label": "Take Off checks curse",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/UniversalScripts/TakeOffScript.cs#L18-L42"
+        },
+        {
+          "label": "Wielding and replacement checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/WieldScript.cs#L103-L126"
+        },
+        {
+          "label": "Equipped removal eligibility",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Game.cs#L7689-L7709"
+        },
+        {
+          "label": "Ordinary removal",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/RemoveCurseScript.cs#L45-L71"
+        },
+        {
+          "label": "Heavy curse removal",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/RemoveAllCurseScript.cs#L17-L27"
+        },
+        {
+          "label": "Uncursed inscription",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L178-L190"
+        }
+      ],
+      "source_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "verified_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned engine scripts and item model checked; drafts and scoped navigation read back. No live gameplay, authenticated browser display, or production validation."
     },
     {
       "title": "Damage",
@@ -639,9 +671,29 @@
     {
       "title": "Item Enhancements",
       "ledger_id": "gr/item-enhancements",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1964,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1964&preview=true",
+      "sources": [
+        {
+          "label": "Configured attributes and activations",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Singletons/ItemEnhancement.cs#L53-L127"
+        },
+        {
+          "label": "Fixed artifact mappings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L1393-L1462"
+        },
+        {
+          "label": "Factory enchantment and early exit",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L1547-L1586"
+        }
+      ],
+      "source_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "verified_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned engine scripts and item model checked; drafts and scoped navigation read back. No live gameplay, authenticated browser display, or production validation."
     },
     {
       "title": "Item Generation",
@@ -653,16 +705,72 @@
     {
       "title": "Item Identification",
       "ledger_id": "gr/item-identification",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1963,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1963&preview=true",
+      "sources": [
+        {
+          "label": "Standard identification",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/IdentifyItemScript.cs#L30-L67"
+        },
+        {
+          "label": "Full identification",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/IdentifyItemFullyScript.cs#L18-L60"
+        },
+        {
+          "label": "Item Attributes display",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L1172-L1213"
+        },
+        {
+          "label": "Scroll reading and consumption",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/UniversalScripts/ReadScrollScript.cs#L54-L83"
+        },
+        {
+          "label": "Review learned attributes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/UniversalScripts/ExamineScript.cs#L17-L43"
+        }
+      ],
+      "source_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "verified_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned engine scripts and item model checked; drafts and scoped navigation read back. No live gameplay, authenticated browser display, or production validation."
     },
     {
       "title": "Item Knowledge",
       "ledger_id": "gr/item-knowledge",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1962,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1962&preview=true",
+      "sources": [
+        {
+          "label": "Individual knowledge and Easy Know",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Models/Item.cs#L1215-L1227"
+        },
+        {
+          "label": "Sensing quality",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/SenseInventoryScript.cs#L25-L82"
+        },
+        {
+          "label": "Known and effective gear",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Game.cs#L3297-L3321"
+        },
+        {
+          "label": "Unknown-item display rules",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs#L114-L126"
+        },
+        {
+          "label": "Examine",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/ad3dbe64464e649b4c6e131ec89e007c3040ffd7/AngbandOS.Core/Scripts/UniversalScripts/ExamineScript.cs#L17-L43"
+        }
+      ],
+      "source_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "verified_commit_sha": "ad3dbe64464e649b4c6e131ec89e007c3040ffd7",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned engine scripts and item model checked; drafts and scoped navigation read back. No live gameplay, authenticated browser display, or production validation."
     },
     {
       "title": "Item Rarity",
@@ -1457,5 +1565,15 @@
       1952
     ],
     "verification": "Verified implementation sources, scoped indexes, and Seeing and being noticed reading path. No runtime or signed-in browser test."
+  },
+  "batch_11": {
+    "scope": "Item Knowledge, Item Identification, Cursed Items and Item Enhancements",
+    "page_ids": [
+      1962,
+      1963,
+      1965,
+      1964
+    ],
+    "verification": "Pinned implementation checked and Recognizing and improving gear reading path verified in QA."
   }
 }
