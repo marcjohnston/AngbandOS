@@ -68,10 +68,44 @@
   "entries": [
     {
       "name": "AlexAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2084,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "Alexander Pirozhkov",
+      "current_maintainer": null,
+      "last_documented_maintainer": null,
+      "current_version": "0.9.0 (archived)",
+      "last_maintained_date": null,
+      "classification": "Distinct historical variant",
+      "parent_variant": "Angband 3.0.0",
+      "earliest_public_evidence": "Surviving AAngband 0.9.0 source and signed changes; secondary catalog places public availability in 2003, exact date unverified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/AlexAngband",
+      "website_url": null,
+      "description": "An Angband 3.0.0 variant with shared world memory across characters, equipment crafting, and faster access to belt items.",
+      "notable_differences": [
+        "Successive characters share a world - The home, knowledge, and other state are recorded separately from the character. An adventurer’s lost inventory can reappear at the depth where they died, carried by a monster.",
+        "Crafting at an experience cost - Certain spells create ego items or artifacts in exchange for experience levels, with some choice over an artifact’s properties.",
+        "What you carry ready matters - A dedicated belt lets you use potions, scrolls, and devices faster than retrieving them from a pack. Holding a spellbook also changes how quickly you can cast from it."
+      ],
+      "sources": [
+        {
+          "label": "0.9.0 title screen, author, and base version",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/c66bec0150228b8c77a00b8ca4c8aac4bc3bb7e6/lib/file/news.txt"
+        },
+        {
+          "label": "Pirozhkov’s original feature notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/c66bec0150228b8c77a00b8ca4c8aac4bc3bb7e6/AlexAngband-09%20Changes.txt"
+        },
+        {
+          "label": "Historical release summary",
+          "url": "https://www.roguebasin.com/index.php/Alex_Angband"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2084&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
       "name": "Angband-tr",
@@ -330,7 +364,23 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "last_checked": "2026-12-17",
+      "identity_research": {
+        "status": "evidence-hold",
+        "finding": "Wobbly posted a distinct vanilla-based coffeeband source branch and combat design plans in February/April 2019. The named GitHub branch no longer resolves. This is not evidence that the separate branch is a rename of FrogComposband’s Coffeebreak mode, nor proof of a standalone public build.",
+        "sources": [
+          {
+            "label": "Wobbly’s original branch and changelog discussion",
+            "url": "https://angband.live/forums/forum/angband/vanilla/8920-fix-weapon-weights/page2"
+          },
+          {
+            "label": "Separate FrogComposband Coffeebreak mode discussion",
+            "url": "https://angband.live/forums/forum/angband/variants/8606-frogcomposband-7-0-peppermint/page2"
+          }
+        ],
+        "next": "Locate archived branch commits, a playable distribution, or additional developer documentation before adding the article."
+      }
     },
     {
       "name": "ComPosband",
@@ -851,10 +901,52 @@
     },
     {
       "name": "FuryBand",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2085,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "The GP Fury",
+      "current_maintainer": null,
+      "last_documented_maintainer": "The GP Fury (original release author); Zop maintained a separate adaptation",
+      "current_version": "5.0 Gold (formal release); 5.1 beta line survives",
+      "last_maintained_date": null,
+      "classification": "Distinct historical variant",
+      "parent_variant": "Classic ToME 2",
+      "earliest_public_evidence": "FuryBand 2.0.0 appears in a November 2005 play record. The developer announced 5.0 Gold December 1, 2007; exact debut unverified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/FuryBand",
+      "website_url": null,
+      "description": "A classic ToME 2 offshoot with more character builds, unusual body types, and alternate campaign modules.",
+      "notable_differences": [
+        "More unusual builds - Jedi use Force powers and lightsabers, and other options include multi-armed characters and hydras with their own natural combat.",
+        "A configurable campaign - The 5.0 Gold announcement introduced an optional FuryBand G module with one dungeon and no towns. The 5.1 change notes remove that module and instead include a one-town birth option.",
+        "Body shape changes combat - Gold’s engine changes let multi-armed characters attack with all their wielded weapons, making equipment slots a real part of choosing a build."
+      ],
+      "sources": [
+        {
+          "label": "Original author’s 5.0 Gold release notes",
+          "url": "https://angband.live/forums/forum/angband/variants/402-furyband-5-0-gold-released"
+        },
+        {
+          "label": "Surviving 2005 play record of 2.0.0",
+          "url": "https://angband.live/ladder/ladder-browse.php?e=+&o=96&s=3"
+        },
+        {
+          "label": "Shipped 5.1 and earlier changelog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/a06c54fdf59df34cff431dbb9827ec59ac9150be/changes.txt"
+        },
+        {
+          "label": "5.0.3 character dump",
+          "url": "https://angband.live/ladder-show.php?id=12823"
+        },
+        {
+          "label": "Zop’s later source adaptation and ancestry",
+          "url": "https://github.com/Geozop/Furyband"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2085&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
       "name": "Gerband",
@@ -1327,10 +1419,48 @@
     },
     {
       "name": "Multiband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2086,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": null,
+      "current_maintainer": null,
+      "last_documented_maintainer": null,
+      "current_version": "1.1.4 (archived source), with a 1.1.4b fix documented",
+      "last_maintained_date": null,
+      "classification": "Distinct historical variant",
+      "parent_variant": "Angband 2.9.2",
+      "earliest_public_evidence": "A December 22, 2003 character record documents 1.1.0. Original 1.0.0 notes and later 1.1.4b changes survive without an authenticated debut announcement or a verified author credit.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Multiband",
+      "website_url": null,
+      "description": "An Angband 2.9.2 fork that lets one character advance in multiple classes.",
+      "notable_differences": [
+        "Several classes, one character - Later builds let you select multiple classes when creating a character. Experience is shared, and races and class pairings affect which combinations are available.",
+        "More class roles - The variant adds roles including the Berserker, who gains combat bonuses while raging, and the Crusader, who can maintain both an offensive and a defensive power.",
+        "Alternate starts and challenges - Early notes describe enhanced starting supplies in Easy mode, unusually dangerous monsters and stairs in Nightmare mode, and an Astral start deep in the dungeon with a route back to the surface."
+      ],
+      "sources": [
+        {
+          "label": "Original Multiband 1.0.0 changes from vanilla 2.9.2",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b273d34e998e524eac31f7e8ce36c022d4dc69dc/multichanges-old.txt"
+        },
+        {
+          "label": "Later rules and 1.1.4b changelog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b273d34e998e524eac31f7e8ce36c022d4dc69dc/multichanges-new.txt"
+        },
+        {
+          "label": "Archived version identifier",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b273d34e998e524eac31f7e8ce36c022d4dc69dc/src/defines.h"
+        },
+        {
+          "label": "Dated play record for 1.1.0",
+          "url": "https://angband.live/ladder-browse.php?o=229&s=7"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2086&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
       "name": "NAngband",
@@ -2665,6 +2795,54 @@
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2080&preview=true",
       "last_checked": "2026-12-17",
       "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
+    },
+    {
+      "name": "ZMAngband",
+      "aliases": [
+        "ZMAngband Machete Edition"
+      ],
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 2087,
+      "release_date": "2025-04",
+      "release_date_precision": "month; original author retrospective",
+      "author": "Jose Machete",
+      "current_maintainer": "Jose Machete",
+      "last_documented_maintainer": "Jose Machete",
+      "current_version": "XII.13",
+      "last_maintained_date": "2026-12-13",
+      "classification": "Active Z-Angband descendant",
+      "parent_variant": "Blubaron’s Z-Angband, derived from Z+Angband and Zangband 2.7.5",
+      "earliest_public_evidence": "Developer’s November 2025 announcement dates initial release to April 2025. Exact day not verified from a contemporary first-party notice.",
+      "repository_url": null,
+      "website_url": "https://jose-machete.itch.io/zmangband-med",
+      "description": "A single-player Z-Angband fork with a broader bestiary, a no-wilderness option, and distinctive text-mode artwork.",
+      "notable_differences": [
+        "Choose wilderness or a town-and-dungeon run - Zangnilla is the no-wilderness option; later updates give its town a generated name and more buildings and shops.",
+        "New classes and encounters - Update XI.22 introduced the Satai, a melee class inspired by Wolfgang Hohlbein’s Enwor novels. The bestiary and inventory have continued to expand in subsequent releases.",
+        "A richer character display - An early overhaul added a 256-color text palette and reworked screens and atmosphere while retaining symbol-based play."
+      ],
+      "sources": [
+        {
+          "label": "Developer’s origin, lineage and public release account",
+          "url": "https://angband.live/forums/forum/angband/variants/257796-presenting-zmangband-machete-edition"
+        },
+        {
+          "label": "Official game page",
+          "url": "https://jose-machete.itch.io/zmangband-med"
+        },
+        {
+          "label": "XI.22 class and town changes",
+          "url": "https://jose-machete.itch.io/zmangband-med/devlog/1798490/current-version-xi22"
+        },
+        {
+          "label": "XII.13 original release notes",
+          "url": "https://jose-machete.itch.io/zmangband-med/devlog/1858340/current-version-xii13"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2087&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     }
   ],
   "batch_1": {
@@ -2708,7 +2886,7 @@
   },
   "last_qa_verification": {
     "index_and_sidebar_order": true,
-    "canonical_child_pages": 52,
+    "canonical_child_pages": 56,
     "new_chapter_breadcrumbs": 4,
     "production_unchanged": true
   },
@@ -2900,6 +3078,23 @@
       "Neo Angband initial public alpha was dated in its changelog; the corresponding GitHub artifact was uploaded later. Stable and beta reported separately.",
       "Zaiband's 3.0.10 Alpha is source evidence, not an independently verified release.",
       "Zceband 2.1.3b is archived source; 2.1.3 is recorded in the contemporary FAQ."
+    ]
+  },
+  "batch_22": {
+    "scope": "AlexAngband, FuryBand, Multiband, ZMAngband; CoffeeBand identity research",
+    "page_ids": [
+      2085,
+      2086,
+      2084,
+      2087
+    ],
+    "verification": "Four exact draft bodies and scoped directory/sidebar links verified; 56 canonical child pages. AngbandOS first and bold, no genealogy or production edits.",
+    "notes": [
+      "AlexAngband’s shipped title is AAngband.",
+      "FuryBand original stable, beta, and Zop adaptation distinguished.",
+      "Multiband attribution remains unknown; the archive’s inherited vanilla credits and ladder player handle were not treated as authorship.",
+      "ZMAngband confirmed as single-player descendant of Z-Angband rather than an MAngband port.",
+      "CoffeeBand historical branch distinguished from Coffeebreak mode; no unsupported article added."
     ]
   }
 }
