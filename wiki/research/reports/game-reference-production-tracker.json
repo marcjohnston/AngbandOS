@@ -686,6 +686,33 @@
       "verification_scope": "Pinned dev implementation and GamePack home/town examples checked. Exact QA draft and scoped navigation readback. No browser visual or gameplay test."
     },
     {
+      "title": "Ego Items",
+      "ledger_id": "gr/item-enhancements",
+      "page_id": 2431,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2431&preview=true",
+      "sources": [
+        {
+          "label": "Rare enhancement marker",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1225-L1231"
+        },
+        {
+          "label": "Applying and removing a rare enhancement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1760-L1793"
+        },
+        {
+          "label": "Properties an enhancement can add",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemEnhancement.cs#L53-L127"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test."
+    },
+    {
       "title": "Equipment",
       "ledger_id": "gr/equipment",
       "page_id": 1928,
@@ -822,6 +849,37 @@
       "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
     },
     {
+      "title": "Fixed Artifacts",
+      "ledger_id": "gr/item-rarity",
+      "page_id": 2429,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2429&preview=true",
+      "sources": [
+        {
+          "label": "Fixed artifact identity and base kind",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/FixedArtifact.cs#L43-L66"
+        },
+        {
+          "label": "Creation tracking and class mapping",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1393-L1462"
+        },
+        {
+          "label": "Direct generation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3057-L3095"
+        },
+        {
+          "label": "Compatible conversion and enchantment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1473-L1586"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test."
+    },
+    {
       "title": "Gods",
       "ledger_id": "gr/gods",
       "page_id": 2058,
@@ -930,62 +988,6 @@
       "generated_date": "2026-12-17",
       "verified_date": "2026-12-17",
       "verification_scope": "Pinned dev implementation and matched GamePack bindings. Exact QA draft and navigation readback; no signed-in browser or gameplay test."
-    },
-    {
-      "title": "How Items Are Generated",
-      "ledger_id": "gr/item-generation",
-      "page_id": 1980,
-      "state": "qa-draft-linked",
-      "existing_sidebar_link": null,
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1980&preview=true",
-      "sources": [
-        {
-          "label": "Allocation and selection",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L5482-L5540"
-        },
-        {
-          "label": "Main generation and direct artifacts",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3055-L3122"
-        },
-        {
-          "label": "Enhancement properties",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemEnhancement.cs#L53-L127"
-        },
-        {
-          "label": "Rare enhancement marker",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1225-L1231"
-        },
-        {
-          "label": "Fixed-artifact mappings",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1393-L1462"
-        },
-        {
-          "label": "Compatible artifacts and enchantment",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1473-L1586"
-        },
-        {
-          "label": "Random artifact conversion",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1598-L1633"
-        },
-        {
-          "label": "Floor placement",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L14162-L14190"
-        },
-        {
-          "label": "Shop stock",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Store.cs#L245-L301"
-        }
-      ],
-      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
-      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
-      "generated_date": "2026-12-17",
-      "verified_date": "2026-12-17",
-      "verification_scope": "Pinned AngbandOS engine source checked, QA rendered chapter and exact scoped index/sidebar readback; no runtime or production validation.",
-      "ledger_ids": [
-        "gr/item-enhancements",
-        "gr/item-generation",
-        "gr/item-rarity"
-      ]
     },
     {
       "title": "Hunger and Food",
@@ -1212,6 +1214,22 @@
         {
           "label": "Eating and nutrition",
           "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Scripts/UniversalScripts/EatScript.cs#L17-L73"
+        },
+        {
+          "label": "Base-kind allocation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L5482-L5540"
+        },
+        {
+          "label": "Item generation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3055-L3122"
+        },
+        {
+          "label": "Floor placement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L14162-L14190"
+        },
+        {
+          "label": "Shop stock",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Store.cs#L245-L301"
         }
       ],
       "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
@@ -1771,6 +1789,37 @@
       "generated_date": "2026-12-16",
       "verified_date": "2026-12-16",
       "verification_scope": "Pinned current engine and command source; no live test or formula publication."
+    },
+    {
+      "title": "Random Artifacts",
+      "ledger_id": "gr/item-generation",
+      "page_id": 2430,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2430&preview=true",
+      "sources": [
+        {
+          "label": "Artifact identity",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L665-L677"
+        },
+        {
+          "label": "Conversion, naming, and identification",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1598-L1633"
+        },
+        {
+          "label": "Generated attributes and theme",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemFactory.cs#L967-L1004"
+        },
+        {
+          "label": "Possible drawbacks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemFactory.cs#L1180-L1210"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "AngbandOS source behavior checked; QA rendering, cross-links, index, and sidebar verified. No live gameplay or production test."
     },
     {
       "title": "Resistance",
@@ -2645,8 +2694,8 @@
     ]
   },
   "qa_reconciliation": {
-    "approved_titles": 67,
-    "linked_child_drafts": 67,
+    "approved_titles": 69,
+    "linked_child_drafts": 69,
     "qa_index_page_id": 1678,
     "verified_date": "2026-12-17",
     "source_revision_final_batch": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
@@ -2655,8 +2704,9 @@
     "production": "unchanged",
     "metadata_limit": "No claim of registered/native WordPress custom field implementation.",
     "retired_draft_pointers": [
+      1964,
       1978,
-      1964
+      1980
     ]
   },
   "item_chapter_consolidation": {
@@ -2758,5 +2808,76 @@
         "verification_scope": "Pinned engine scripts, allocation, and item model inspected. QA draft and scoped indexes read back; no signed-in browser, gameplay, or production test."
       }
     ]
+  },
+  "item_chapter_split": {
+    "approved_message": "Sentinel_b61d99dcadf0819183d5cc57b44e0fad",
+    "canonical_overview": 1981,
+    "topic_ids": {
+      "Ego Items": 2431,
+      "Random Artifacts": 2430,
+      "Fixed Artifacts": 2429
+    },
+    "retired_page_ids": [
+      1964,
+      1978,
+      1980
+    ],
+    "previous_consolidated_entry": {
+      "title": "How Items Are Generated",
+      "ledger_id": "gr/item-generation",
+      "page_id": 1980,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1980&preview=true",
+      "sources": [
+        {
+          "label": "Allocation and selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L5482-L5540"
+        },
+        {
+          "label": "Main generation and direct artifacts",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L3055-L3122"
+        },
+        {
+          "label": "Enhancement properties",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Singletons/ItemEnhancement.cs#L53-L127"
+        },
+        {
+          "label": "Rare enhancement marker",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1225-L1231"
+        },
+        {
+          "label": "Fixed-artifact mappings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1393-L1462"
+        },
+        {
+          "label": "Compatible artifacts and enchantment",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1473-L1586"
+        },
+        {
+          "label": "Random artifact conversion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Item.cs#L1598-L1633"
+        },
+        {
+          "label": "Floor placement",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Game.cs#L14162-L14190"
+        },
+        {
+          "label": "Shop stock",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c/AngbandOS.Core/Models/Store.cs#L245-L301"
+        }
+      ],
+      "source_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "verified_commit_sha": "2eed4770cf71a781b8e9d3bdcf3f77f0dff3e98c",
+      "generated_date": "2026-12-17",
+      "verified_date": "2026-12-17",
+      "verification_scope": "Pinned AngbandOS engine source checked, QA rendered chapter and exact scoped index/sidebar readback; no runtime or production validation.",
+      "ledger_ids": [
+        "gr/item-enhancements",
+        "gr/item-generation",
+        "gr/item-rarity"
+      ]
+    },
+    "archive_path": "wiki/research/reports/game-reference-item-chapter-consolidation-2026-12-17.json"
   }
 }
