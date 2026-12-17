@@ -165,7 +165,7 @@ Angband Catalog is the public name for the AngbandOS Default Configuration Catal
 | 14 | Ego Items | Indexes native ego-item definitions and their eligible base kinds and effects. |
 | 15 | Fixed Artifacts | Lists the game's fixed artifacts, including their properties and lore. |
 | 16 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
-| 17 | Food and Mushrooms | Lists food items and mushrooms. |
+| 17 | Food | Indexes native food kinds and their distinct source-backed entries. |
 | 18 | Gloves | Indexes native gloves and their distinct source-backed entries. |
 | 19 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
 | 20 | Gold and Treasure | Describes gold, gems, and other treasure objects. |
@@ -174,22 +174,23 @@ Angband Catalog is the public name for the AngbandOS Default Configuration Catal
 | 23 | Helms | Indexes native helms and their distinct source-backed entries. |
 | 24 | Light Sources | Lists torches, lanterns, and other light sources. |
 | 25 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
-| 26 | Nature Books | Indexes physical books of the native nature realm, preserving each class assignment. |
-| 27 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
-| 28 | Potions | Lists and describes the potions available in the game. |
-| 29 | Quests | Catalogs configured quests, types, objectives and rewards. |
-| 30 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
-| 31 | Rings | Lists the game's rings and their properties. |
-| 32 | Rods | Lists and describes the rods available in the game. |
-| 33 | Scrolls | Lists and describes the scrolls available in the game. |
-| 34 | Shadow Books | Indexes physical books of the native shadow realm, preserving each class assignment. |
-| 35 | Shields | Indexes native shields and their distinct source-backed entries. |
-| 36 | Soft Armor | Indexes native soft armor and their distinct source-backed entries. |
-| 37 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
-| 38 | Staffs | Lists and describes the staffs available in the game. |
-| 39 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
-| 40 | Swords | Lists native sword kinds, including daggers and other blades. |
-| 41 | Wands | Lists and describes the wands available in the game. |
+| 26 | Mushrooms | Indexes native mushroom kinds and their distinct source-backed entries. |
+| 27 | Nature Books | Indexes physical books of the native nature realm, preserving each class assignment. |
+| 28 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
+| 29 | Potions | Lists and describes the potions available in the game. |
+| 30 | Quests | Catalogs configured quests, types, objectives and rewards. |
+| 31 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
+| 32 | Rings | Lists the game's rings and their properties. |
+| 33 | Rods | Lists and describes the rods available in the game. |
+| 34 | Scrolls | Lists and describes the scrolls available in the game. |
+| 35 | Shadow Books | Indexes physical books of the native shadow realm, preserving each class assignment. |
+| 36 | Shields | Indexes native shields and their distinct source-backed entries. |
+| 37 | Soft Armor | Indexes native soft armor and their distinct source-backed entries. |
+| 38 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
+| 39 | Staffs | Lists and describes the staffs available in the game. |
+| 40 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
+| 41 | Swords | Lists native sword kinds, including daggers and other blades. |
+| 42 | Wands | Lists and describes the wands available in the game. |
 
 ### 7. Game Designer
 

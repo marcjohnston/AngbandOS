@@ -3332,6 +3332,152 @@
         }
       ],
       "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
+    },
+    {
+      "class": "Food",
+      "parent_id": 1862,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_records": [
+        {
+          "name": "& Hard Biscuit~",
+          "line": 238,
+          "type": "food"
+        },
+        {
+          "name": "& Apple~",
+          "line": 250,
+          "type": "food"
+        },
+        {
+          "name": "& Handful~ of Dried Fruits",
+          "line": 264,
+          "type": "food"
+        },
+        {
+          "name": "& Slime Mold~",
+          "line": 278,
+          "type": "food"
+        },
+        {
+          "name": "& Ration~ of Food",
+          "line": 293,
+          "type": "food"
+        },
+        {
+          "name": "& Scrap~ of Flesh",
+          "line": 309,
+          "type": "food"
+        },
+        {
+          "name": "& Slice~ of Meat",
+          "line": 335,
+          "type": "food"
+        },
+        {
+          "name": "& Honey-cake~",
+          "line": 350,
+          "type": "food"
+        },
+        {
+          "name": "& Piece~ of Elvish Waybread",
+          "line": 366,
+          "type": "food"
+        },
+        {
+          "name": "& Flask~ of Whisky",
+          "line": 384,
+          "type": "food"
+        },
+        {
+          "name": "& Pint~ of Fine Wine",
+          "line": 398,
+          "type": "food"
+        },
+        {
+          "name": "& Sip~ of Miruvor",
+          "line": 412,
+          "type": "food"
+        },
+        {
+          "name": "& Swig~ of Orcish Liquor",
+          "line": 428,
+          "type": "food"
+        },
+        {
+          "name": "& Draught~ of the Ents",
+          "line": 446,
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "class": "Mushrooms",
+      "parent_id": 2689,
+      "articles": 0,
+      "state": "verified-overview-linked-detail-processing-queued",
+      "native_records": [
+        {
+          "name": "Second Sight",
+          "line": 466,
+          "type": "mushroom"
+        },
+        {
+          "name": "Fast Recovery",
+          "line": 481,
+          "type": "mushroom"
+        },
+        {
+          "name": "Vigor",
+          "line": 499,
+          "type": "mushroom"
+        },
+        {
+          "name": "Clear Mind",
+          "line": 516,
+          "type": "mushroom"
+        },
+        {
+          "name": "Emergency",
+          "line": 535,
+          "type": "mushroom"
+        },
+        {
+          "name": "Terror",
+          "line": 555,
+          "type": "mushroom"
+        },
+        {
+          "name": "Stoneskin",
+          "line": 570,
+          "type": "mushroom"
+        },
+        {
+          "name": "Turbulence",
+          "line": 585,
+          "type": "mushroom"
+        },
+        {
+          "name": "Debility",
+          "line": 596,
+          "type": "mushroom"
+        },
+        {
+          "name": "Sprinting",
+          "line": 613,
+          "type": "mushroom"
+        },
+        {
+          "name": "Purging",
+          "line": 628,
+          "type": "mushroom"
+        },
+        {
+          "name": "Shadows",
+          "line": 645,
+          "type": "mushroom"
+        }
+      ]
     }
   ],
   "queue_next": [
@@ -3347,7 +3493,8 @@
     "Staffs",
     "Rods",
     "Books",
-    "Food and Mushrooms",
+    "Food",
+    "Mushrooms",
     "Miscellaneous Objects",
     "Fixed Artifacts cross-index",
     "Items index",

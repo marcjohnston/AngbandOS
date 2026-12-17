@@ -358,7 +358,7 @@
       ]
     },
     {
-      "title": "Food and Mushrooms",
+      "title": "Food",
       "existing_sidebar_link": null,
       "ledger_id": "cat/food-and-mushrooms",
       "page_id": 1862,
@@ -544,6 +544,18 @@
       "canonical_slug": "monsters",
       "legacy_research_label": "Monster Lore",
       "individual_article_rollout": "623 native monster records; queued"
+    },
+    {
+      "title": "Mushrooms",
+      "page_id": 2689,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2689&preview=true",
+      "sources": [
+        {
+          "label": "Native mushroom kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L466-L664"
+        }
+      ]
     },
     {
       "page_id": 2683,
