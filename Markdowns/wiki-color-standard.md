@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Master Color Standard
 
-**Version:** 2.5
+**Version:** 2.6
 **Status:** Authoritative color standard
 **Scope:** WordPress Wiki only. The separate Game Site remains strictly grayscale.
 
@@ -21,7 +21,9 @@ The following ten exact RGB colors are approved for general Wiki use. The origin
 
 ## Fixed-artifact TOC marker exception
 
-**Artifact inset green:** `#53634D` (83, 99, 77), approved December 17, 2026. Use this color only for the small faceted inset and the hover background of verified fixed-artifact links in the Angband Catalog table of contents. Use existing pale parchment (`#F2E7DC`) for the hovered link text. The outline and pale facets use the existing palette. This is not a general accent color and does not apply to other navigation, body text, backgrounds, the Game Site, or illustration palettes. The only background exception is the fixed-artifact link hover described above.
+**Artifact inset green:** `#53634D` (83, 99, 77). Use only in the small faceted inset of a verified fixed-artifact bullet in the Angband Catalog table of contents. The outline and pale facets use the existing palette.
+
+**Fixed-artifact hover sage:** `#B5BEAB` (181, 190, 171). Approved December 17, 2026 for the fixed-artifact link’s hover background only. Retain the link’s ordinary dark text; do not invert it. Neither green is a general Wiki accent, an illustration color, a trading-card color, or a Game Site color.
 
 ## Mandatory restrictions and validation
 
