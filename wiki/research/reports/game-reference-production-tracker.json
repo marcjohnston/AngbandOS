@@ -434,9 +434,29 @@
     {
       "title": "Movement",
       "ledger_id": "gr/movement",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1868,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1868&preview=true",
+      "sources": [
+        {
+          "label": "Movement, enemy contact, and auto-disarm",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8285-L8356"
+        },
+        {
+          "label": "Terrain obstruction checks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8356-L8528"
+        },
+        {
+          "label": "What happens after entering a square",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8549-L8592"
+        }
+      ],
+      "source_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "verified_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Checked current cited engine paths at pinned dev revision. No runtime test for movement, running, or traps in this batch; no unapproved formulas."
     },
     {
       "title": "Mutations and Racial Powers",
@@ -483,9 +503,29 @@
     {
       "title": "Running",
       "ledger_id": "gr/running",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1867,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1867&preview=true",
+      "sources": [
+        {
+          "label": "Start, continue, and charge a running step",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L9115-L9148"
+        },
+        {
+          "label": "Navigation and reasons to stop",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L2804-L2928"
+        },
+        {
+          "label": "Detection-boundary stop",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8531-L8547"
+        }
+      ],
+      "source_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "verified_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Checked current cited engine paths at pinned dev revision. No runtime test for movement, running, or traps in this batch; no unapproved formulas."
     },
     {
       "title": "Save and Restore",
@@ -660,9 +700,38 @@
     {
       "title": "Traps",
       "ledger_id": "gr/traps",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/traps/"
+      "page_id": 1866,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/traps/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1866&preview=true",
+      "sources": [
+        {
+          "label": "Panel detection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L6593-L6619"
+        },
+        {
+          "label": "Disarm attempt and outcomes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8168-L8205"
+        },
+        {
+          "label": "Discovering and triggering traps while moving",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L8574-L8592"
+        },
+        {
+          "label": "Native AngbandOS trap selection",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Game.cs#L14100-L14138"
+        },
+        {
+          "label": "Trap door and Feather Fall",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/42999a14b719632b1e5ad92834b5de21af2d41c9/AngbandOS.Core/Scripts/TrapDoorScript.cs#L28-L58"
+        }
+      ],
+      "source_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "verified_commit_sha": "42999a14b719632b1e5ad92834b5de21af2d41c9",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Checked current cited engine paths at pinned dev revision. No runtime test for movement, running, or traps in this batch; no unapproved formulas.",
+      "qa_sidebar_replacement_verified": true
     },
     {
       "title": "Turn Scheduling and Energy",
@@ -753,6 +822,15 @@
     "added_scope": "Commands",
     "reclassified": "Targeting",
     "approved_count": 69,
-    "linked_article_count": 10
+    "linked_article_count": 13
+  },
+  "batch_4": {
+    "scope": "Movement, Running, Traps",
+    "page_ids": [
+      1868,
+      1867,
+      1866
+    ],
+    "verification": "Verified QA draft bodies, index links, and scoped shared sidebar. Production unchanged; no signed-in browser visual check."
   }
 }
