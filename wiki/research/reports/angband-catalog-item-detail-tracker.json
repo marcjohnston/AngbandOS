@@ -2203,6 +2203,187 @@
       ]
     },
     {
+      "class": "Light Sources",
+      "parent_id": 1773,
+      "articles": 5,
+      "state": "qa-drafts-and-links-verified",
+      "source_file": "lib/gamedata/object.txt; lib/gamedata/artifact.txt",
+      "notes": "Two ordinary object kinds and three canonical fixed artifacts. Phial, Star, and Arkenstone are artifact-only backing kinds, not standalone pages; the commented-out Palantir record is not an active native artifact.",
+      "excluded_records": [
+        {
+          "records": [
+            "Phial",
+            "Star",
+            "Arkenstone"
+          ],
+          "reason": "Artifact-only base kinds",
+          "source": [
+            "lib/gamedata/artifact.txt#L108-L154",
+            "src/obj-init.c#L2704-L2725"
+          ]
+        },
+        {
+          "record": "Palantir of Westernesse",
+          "reason": "Commented-out native record",
+          "source": [
+            "lib/gamedata/artifact.txt#L156-L160"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "identity": "light:wooden-torch",
+          "item": "Wooden Torch",
+          "wp_id": 2827,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/light-sources/wooden-torch/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2827&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            196,
+            205
+          ],
+          "directives": [
+            "name:& Wooden Torch~",
+            "type:light",
+            "graphics:~:u",
+            "level:1",
+            "weight:22",
+            "cost:2",
+            "alloc:70:1 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:BURNS_OUT | LIGHT_2 | EASY_KNOW"
+          ]
+        },
+        {
+          "identity": "light:lantern",
+          "item": "Lantern",
+          "wp_id": 2828,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/light-sources/lantern/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2828&preview=true",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            207,
+            216
+          ],
+          "directives": [
+            "name:& Lantern~",
+            "type:light",
+            "graphics:~:U",
+            "level:3",
+            "weight:50",
+            "cost:35",
+            "alloc:70:5 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:TAKES_FUEL | EASY_KNOW | LIGHT_3 | IGNORE_FIRE"
+          ]
+        },
+        {
+          "identity": "artifact:phial-of-galadriel",
+          "item": "Phial of Galadriel",
+          "wp_id": 2829,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/light-sources/phial-of-galadriel/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2829&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            108,
+            122
+          ],
+          "directives": [
+            "name:of Galadriel",
+            "base-object:light:Phial",
+            "graphics:~:y",
+            "level:5",
+            "weight:10",
+            "cost:10000",
+            "alloc:40:5 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:NO_FUEL",
+            "values:LIGHT[4]",
+            "act:ILLUMINATION",
+            "time:10+d10",
+            "desc:A small crystal phial containing the light of Eärendil's Star.",
+            "desc:  Its light is imperishable, and near it darkness cannot endure."
+          ]
+        },
+        {
+          "identity": "artifact:star-of-elendil",
+          "item": "Star of Elendil",
+          "wp_id": 2830,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/light-sources/star-of-elendil/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2830&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            124,
+            137
+          ],
+          "directives": [
+            "name:of Elendil",
+            "base-object:light:Star",
+            "graphics:~:y",
+            "level:30",
+            "weight:5",
+            "cost:30000",
+            "alloc:4:30 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:SEE_INVIS | NO_FUEL",
+            "values:LIGHT[4]",
+            "act:MAPPING",
+            "time:50+d50",
+            "desc:The shining Star of the North, a treasured heirloom of Elendil's house."
+          ]
+        },
+        {
+          "identity": "artifact:arkenstone-of-thrain",
+          "item": "Arkenstone of Thráin",
+          "wp_id": 2831,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/light-sources/arkenstone-of-thrain/",
+          "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2831&preview=true",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            139,
+            154
+          ],
+          "directives": [
+            "name:of Thráin",
+            "base-object:light:Arkenstone",
+            "graphics:~:y",
+            "level:50",
+            "weight:5",
+            "cost:50000",
+            "alloc:2:50 to 127",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:SEE_INVIS | HOLD_LIFE | NO_FUEL",
+            "values:LIGHT[4] | RES_LIGHT[1] | RES_DARK[1]",
+            "act:CLAIRVOYANCE",
+            "time:50+d50",
+            "desc:A great globe seemingly filled with moonlight, the famed Heart of the",
+            "desc: Mountain.  It splinters the light that falls upon it into ten thousand",
+            "desc: sparks of white radiance shot with glints of the rainbow."
+          ]
+        }
+      ],
+      "linked_from": [
+        "Light Sources #1773",
+        "Wiki shared TOC Light Sources branch",
+        "Fixed Artifacts #1888 (three fixed artifacts only)"
+      ]
+    },
+    {
       "class": "Hafted Weapons",
       "parent_id": 2665,
       "articles": 0,
@@ -4008,7 +4189,6 @@
     }
   ],
   "queue_next": [
-    "Light Sources",
     "Rings",
     "Weapons",
     "Armor",
@@ -4028,7 +4208,7 @@
     "Character Classes, Races, Stores, Quests, and Rare Enhancements: named record pages",
     "Reconcile remaining native entries and exclusions; leave Ability Scores classification pending"
   ],
-  "verification": "Digging Tools: all five native items read back as QA Catalog Detail drafts, rendered Property / Details and breadcrumb verified, class index and scoped sidebar linked with two fixed-artifact markers; both artifacts cross-linked from Fixed Artifacts. No production changes.",
+  "verification": "Light Sources: all five individual draft pages read back through rendered QA REST views with Catalog Detail template, breadcrumbs and Property / Details. Class index, shared sidebar, and Fixed Artifacts cross-index verified. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -4277,6 +4457,19 @@
           2740
         ],
         "individual_detail_total": 60
+      },
+      {
+        "date": "2026-12-17",
+        "category": "Light Sources",
+        "added": 5,
+        "ids": [
+          2827,
+          2828,
+          2829,
+          2830,
+          2831
+        ],
+        "individual_detail_total": 70
       }
     ]
   },
@@ -4306,16 +4499,16 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-17",
-    "group": "Digging Tools",
+    "group": "Light Sources",
     "qa_ids": [
-      2791,
-      2792,
-      2793,
-      2794,
-      2795
+      2827,
+      2828,
+      2829,
+      2830,
+      2831
     ],
-    "count": 65,
-    "sidebar_content_hash": "036f8b471cf6a462db50e233bfce1103f9631d21",
+    "count": 70,
+    "sidebar_content_hash": "5378accccb5285e873e0e78359d608c2aada2389",
     "owner_blobs": {
       "master": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
       "publishing": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
@@ -4325,5 +4518,28 @@
       "rendering": "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
       "git": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     }
-  }
+  },
+  "qa_editorial_corrections": [
+    {
+      "date": "2026-12-17",
+      "scope": "Bows and Launchers and Digging Tools fixed artifact item durability only",
+      "qa_ids": [
+        2735,
+        2736,
+        2737,
+        2738,
+        2739,
+        2740,
+        2794,
+        2795
+      ],
+      "correction": "The native artifact parser's range ends immediately before poison; report acid, lightning, fire, and cold item protection, with wearer resistances separate.",
+      "pinned_source": [
+        "src/obj-init.c#L2687-L2702",
+        "src/object.h#L29-L31",
+        "src/list-elements.h#L5-L9"
+      ],
+      "verification": "Surgical CAS edits; each draft read back with exact single wording replacement and otherwise identical markup."
+    }
+  ]
 }
