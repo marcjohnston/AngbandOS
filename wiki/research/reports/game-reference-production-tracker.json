@@ -163,16 +163,57 @@
     {
       "title": "Character Classes",
       "ledger_id": "gr/character-classes",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/character-classes/"
+      "page_id": 1924,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/character-classes/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1924&preview=true",
+      "sources": [
+        {
+          "label": "Class attribute contributions",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Singletons/CharacterClass.cs#L401-L435"
+        },
+        {
+          "label": "Eligible spell realms",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Singletons/CharacterClass.cs#L442-L454"
+        },
+        {
+          "label": "Starting items and outfit matches",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L3989-L4089"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication.",
+      "qa_sidebar_replacement_verified": true
     },
     {
       "title": "Character Creation",
       "ledger_id": "gr/character-creation",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1925,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1925&preview=true",
+      "sources": [
+        {
+          "label": "Manual, random, and previous-character options",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/BirthStages/IntroductionBirthStage.cs#L67-L148"
+        },
+        {
+          "label": "Score generation and confirmation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs#L17-L106"
+        },
+        {
+          "label": "Editable name",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/BirthStages/NamingBirthStage.cs#L12-L25"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication."
     },
     {
       "title": "Character Status and Information",
@@ -359,9 +400,33 @@
     {
       "title": "Equipment",
       "ledger_id": "gr/equipment",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1928,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1928&preview=true",
+      "sources": [
+        {
+          "label": "Choose an eligible container and find space",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Scripts/WieldScript.cs#L46-L109"
+        },
+        {
+          "label": "Curse gates and moving equipped items",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Scripts/WieldScript.cs#L110-L163"
+        },
+        {
+          "label": "Takeoff to inventory",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Models/Item.cs#L513-L536"
+        },
+        {
+          "label": "Pack insertion",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L13228-L13258"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication."
     },
     {
       "title": "Experience",
@@ -439,9 +504,37 @@
     {
       "title": "Inventory",
       "ledger_id": "gr/inventory",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1927,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1927&preview=true",
+      "sources": [
+        {
+          "label": "Pack capacity and merge order",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L13228-L13300"
+        },
+        {
+          "label": "Overflow handling",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L5644-L5659"
+        },
+        {
+          "label": "Gold and ordinary pickup",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L8601-L8647"
+        },
+        {
+          "label": "Weight and speed",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L3427-L3436"
+        },
+        {
+          "label": "Item carrying check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Models/Item.cs#L543-L562"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication."
     },
     {
       "title": "Item Enhancements",
@@ -643,9 +736,37 @@
     {
       "title": "Races",
       "ledger_id": "gr/races",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1926,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1926&preview=true",
+      "sources": [
+        {
+          "label": "Level-gated racial enhancements",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Singletons/Race.cs#L51-L66"
+        },
+        {
+          "label": "Race-specific sustenance",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Singletons/Race.cs#L144-L167"
+        },
+        {
+          "label": "Birth race record",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L4193-L4203"
+        },
+        {
+          "label": "Current race changes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L12457-L12467"
+        },
+        {
+          "label": "Outfit criteria",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/cdbe98655d4979c655cfa930bc545136bcd772f6/AngbandOS.Core/Game.cs#L3989-L4061"
+        }
+      ],
+      "source_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "verified_commit_sha": "cdbe98655d4979c655cfa930bc545136bcd772f6",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Pinned current engine and command source; no live test or formula publication."
     },
     {
       "title": "Resistance",
@@ -1031,7 +1152,7 @@
     "added_scope": "Commands",
     "reclassified": "Targeting",
     "approved_count": 69,
-    "linked_article_count": 22
+    "linked_article_count": 27
   },
   "batch_4": {
     "scope": "Movement, Running, Traps",
@@ -1068,5 +1189,16 @@
       1912
     ],
     "verification": "QA drafts and scoped navigation read back. No production or genealogy artwork changes; no signed-in browser visual check."
+  },
+  "batch_8": {
+    "scope": "Character Creation, Character Classes, Races, Inventory, Equipment",
+    "page_ids": [
+      1925,
+      1924,
+      1926,
+      1927,
+      1928
+    ],
+    "verification": "QA bodies, cross-links, and scoped navigation read back. No signed-in browser check or production change."
   }
 }
