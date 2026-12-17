@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "parent_page": 1677,
   "queue_state": "in-progress",
   "sidebar_seed_count": 115,
@@ -155,10 +155,40 @@
     },
     {
       "name": "CatHAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1984,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "CatH-Angband",
+      "author": "neko",
+      "current_maintainer": null,
+      "current_version": "3.0.3 (documented historical release)",
+      "last_maintained_date": "2003-10-24",
+      "parent_variant": "Angband; documented rebases to 2.9.1 and 3.0.3",
+      "website_url": "https://cath-angband.sourceforge.net/",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/CatHAngband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1984&preview=true",
+      "sources": [
+        {
+          "label": "Project introduction and author credits",
+          "url": "https://cath-angband.sourceforge.net/"
+        },
+        {
+          "label": "Original feature list",
+          "url": "https://cath-angband.sourceforge.net/features.html"
+        },
+        {
+          "label": "Release and port announcements",
+          "url": "https://cath-angband.sourceforge.net/news.html"
+        },
+        {
+          "label": "Preserved 3.0.3 source branch",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/tree/CatHAngband"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "earliest_public_evidence": "Project reports 1997 origin and 2000 rebase; 3.0.3 announcement September 12, 2003 (not debut).",
+      "verified_scope": "Official project credits distinguish neko and the later maintainer Evan Jenkins; project is distinct from Cthangband. Current maintenance unverified."
     },
     {
       "name": "Chengband",
@@ -239,10 +269,44 @@
     },
     {
       "name": "CthAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 1985,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "Cthangband",
+      "author": "Dean Anderson",
+      "current_maintainer": "Dean Anderson (documented project lead)",
+      "current_version": "7.0.hotfix4",
+      "last_maintained_date": "2026-12-03",
+      "parent_variant": "Zangband 2.1.0",
+      "website_url": "https://gurbintrollgames.wordpress.com/cthangband/",
+      "repository_url": "https://github.com/Gurbintroll/Cthangband",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1985&preview=true",
+      "sources": [
+        {
+          "label": "Anderson’s project history",
+          "url": "https://gurbintrollgames.wordpress.com/cthangband/"
+        },
+        {
+          "label": "Early developer history preserved by sCthangband",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/sCthangband/lib/help/history.txt"
+        },
+        {
+          "label": "Developer’s 6.x announcements",
+          "url": "https://forums.roguetemple.com/index.php?topic=4595.0"
+        },
+        {
+          "label": "Official repository",
+          "url": "https://github.com/Gurbintroll/Cthangband"
+        },
+        {
+          "label": "7.0.hotfix4 release notes",
+          "url": "https://github.com/Gurbintroll/Cthangband/releases/tag/7.0.hotfix4"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "earliest_public_evidence": "Author dates origin to 1998; shipped history documents 2.1.0 debut, exact date unverified.",
+      "verified_scope": "Author’s project history and original repo releases verify lineage and development eras. This variant profile is not a source for the vanilla Catalog."
     },
     {
       "name": "CyAngband",
@@ -1778,5 +1842,13 @@
       1975
     ],
     "verification": "QA drafts and both scoped indexes read back; unrelated sidebar content preserved; no production changes."
+  },
+  "batch_14": {
+    "scope": "CatH-Angband and Cthangband",
+    "page_ids": [
+      1984,
+      1985
+    ],
+    "verification": "QA draft content and scoped navigation read back. Existing AngbandOS entry unchanged; no production change."
   }
 }
