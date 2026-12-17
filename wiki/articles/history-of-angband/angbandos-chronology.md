@@ -31,13 +31,33 @@ The server merge introduced both the browser Watch client and its spectator conn
 
 The same server merge included the browser chat component and a dedicated chat hub. A January 2023 commit fixed how chat dates were shown. In November 2026, backscroll was updated to load the previous 50 messages, excluding deleted ones, when a reader requests more. Chat is a browser service for players to talk to each other; sending a message is not an in-game command. [7], [8], [85]
 
+## February 2023: MySQL persistence drivers
+
+A MySQL storage driver was added alongside the existing SQL Server route. This was an experiment in making persistent storage interchangeable, not a switch that lasted: the Web service later went back to SQL Server after trouble saving large game states through MySQL. [89], [34], [36]
+
 ## February 2023: The first Game Designer commit
 
 The first commit added a Game Designer route and configuration groundwork. The browser page was still a placeholder; a November 2023 commit shows an editor in progress. By October 2024 it could fetch the default game configuration from the server. [74], [84], [76]
 
-## January 2024: GamePacks and serialized configurations
+## July 2023: Pop-out game messages
+
+The browser gained a separate window for the game’s message log. Keeping the log in its own window let players read what happened without covering the dungeon display. This was the game’s record of events, not the chat players use to talk to one another. The first window and the follow-up that filled it with game messages were committed in the same month. [90], [91]
+
+## January 2024: GamePacks
 
 The first Cthangband GamePack project was committed in January 2024. A GamePack is a set of rules and content. A compiled C# GamePack can build the definitions the engine needs, including named scripts and game objects. A serialized configuration is a representation of those settings, such as JSON, that can be sent to the browser or stored separately. For example, the default Web endpoint builds the Cthangband GamePack and sends its configuration as JSON. The checked endpoint does not yet serve arbitrary saved configurations by ID. Scripts moved into the pack in 2025, and the December 2026 race work continued separating content from the engine. [12], [13], [14], [44], [75], [76]
+
+## March 2024: Widgets for the game display
+
+The interface began drawing status values through small widgets backed by separate game properties and formatters. Gold was an early example: the game tracked the value while the widget decided how to display it. Health and mana widgets followed in the same month, moving more of the status display away from hand-written redraw code. [92]
+
+## May 2024: The expression parser
+
+The earliest verified parser commit added `ParseRoll` and used parsed roll expressions for starting gold. In June 2024, item activation recharge times were moved to the same approach: the configuration supplies the roll, and the engine evaluates it. The standalone, more general expression parser followed in January 2025. By May 2026, monster attacks could use expressions that refer to a creature’s health or level. [93], [94], [9], [11]
+
+## October 2024: A draft of the Web Game Designer
+
+The Web editor advanced from its early route and prototype to a draft that requested the default configuration from the game server. That let developers work with real game definitions in the browser. It was a development milestone, not an announcement that players could publish their own GamePacks. [95], [76]
 
 ## November 2024: Replay Mode
 
@@ -47,9 +67,13 @@ The Web code retains the recording link with an existing saved game and also wit
 
 This is not a built-in feature documented for vanilla Angband 4.2.6. It is not unique among all roguelikes, though: Brogue offers recording playback, and Dungeon Crawl Stone Soup can play back terminal recordings of online games. AngbandOS’s particular combination is input-driven reconstruction that can also produce a fresh recoverable save, alongside a separate live Watch Mode. [55], [57], [58], [59]
 
-## January 2025: The expression parser and calculator
+## February 2025: Vault layouts added to GamePacks
 
-The first standalone expression parser and desktop test tool were committed together in January 2025. Expression evaluation and sample identifier input were added that month. Earlier roll expressions were a separate precursor. This lets a designer express a rule in terms of game values rather than embedding its arithmetic directly in each feature. By May 2026, several monster attacks were using expressions that could refer to a creature’s health or level. The calculator is a desktop development tool, not a feature announced for the public browser game. [9], [10], [11], [87]
+The Cthangband GamePack gained the vault layouts that had been built into the core. Vaults are predesigned dungeon rooms; moving their definitions meant a GamePack could supply its own room layouts while the shared engine continued to place and run them. [96]
+
+## December 2025: Angular upgrades
+
+The Web client’s Angular upgrade advanced through several major versions in one month, with Angular 21 working in the repository by the end of the sequence. This was a browser-client framework upgrade, separate from changes to the game’s rules. [97]
 
 ## March 2026: Rebuilding save and restore
 
@@ -185,5 +209,14 @@ Future announcements may cover a 3D world renderer, voice, expanded sound effect
 [86]: https://github.com/marcjohnston/AngbandOS/blob/d978ed47115a0e7bcb3e75cfcc4ebca3fb2f9754/AngbandOS.Web/ClientApp/src/app/watch/watch.component.ts
 [87]: https://github.com/marcjohnston/AngbandOS/commit/fc8b7de51c421b88b8883838a2ce0fdf99634ae4
 [88]: https://github.com/marcjohnston/AngbandOS/commit/259722c332982a8cb97a9fe8a78b686028e7133a
+[89]: https://github.com/marcjohnston/AngbandOS/commit/8f355b73d3722217e13c649eb0b99ac856f3c13a
+[90]: https://github.com/marcjohnston/AngbandOS/commit/d5a7b941cea5e3a80bb990cb34be15f0a76edf75
+[91]: https://github.com/marcjohnston/AngbandOS/commit/fcafb90207856f74f2ed778cb47ae261468d948a
+[92]: https://github.com/marcjohnston/AngbandOS/commit/6f214fdd7c6a4da0292a5521be41480959065f4d
+[93]: https://github.com/marcjohnston/AngbandOS/commit/42313d33956af69f0a180e9f07213df6e246d220
+[94]: https://github.com/marcjohnston/AngbandOS/commit/90118e81fb8243a28f906c8aa67d7700bfc75fc0
+[95]: https://github.com/marcjohnston/AngbandOS/commit/39115d40432e0ec24b5732fa9cd551de94f78634
+[96]: https://github.com/marcjohnston/AngbandOS/commit/00e392b0ae45d3e338ffa093c9b2947e9e6eaf0b
+[97]: https://github.com/marcjohnston/AngbandOS/commit/24eab52f53998a2d5af60804981347f0d47b5ee7
 
 Last updated: December 2026
