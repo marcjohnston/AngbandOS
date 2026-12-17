@@ -12,7 +12,7 @@
       "Property",
       "Description"
     ],
-    "sidebar_content_hash": "579a7ff8a8bd2a94f5fcf587355226d6cde5e1c7",
+    "sidebar_content_hash": "9426facca5e0827b3ef98b975e8445af41160ceb",
     "property_order": [
       "Character",
       "Color",
@@ -646,6 +646,219 @@
       "VerifiedDate": "2026-12-17T22:47:15Z",
       "WordPressTemplate": "article",
       "configuration_type": "Attribute Filters"
+    },
+    {
+      "title": "Dungeons",
+      "wp_id": 2610,
+      "WordPressStatus": "publish",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Dungeon.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration",
+        "Dungeon.Bind",
+        "Dungeon.ToJson",
+        "Dungeon.RandomizeOffset",
+        "Dungeon.SaveGame"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Base Offset",
+      "wp_id": 2810,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2810&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons-base-offset/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Dungeon.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration.BaseOffset",
+        "Dungeon.BaseOffset",
+        "Dungeon.ToJson"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Bias Monster Filter Name",
+      "wp_id": 2811,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2811&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons-bias-monster-filter-name/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Dungeon.cs",
+        "AngbandOS.Core/Singletons/MonsterRaceFilter.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration.BiasMonsterFilterName",
+        "Dungeon.BiasMonsterFilterName",
+        "Dungeon.ToJson"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Dungeon Guardian Names",
+      "wp_id": 2813,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2813&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons-dungeon-guardian-names/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Dungeon.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/DungeonGuardian.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration.DungeonGuardianNames",
+        "Dungeon.DungeonGuardianNames",
+        "Dungeon.ToJson"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Map Symbol",
+      "wp_id": 2812,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2812&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons-map-symbol/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration.MapSymbol",
+        "Dungeon.MapSymbol",
+        "Dungeon.ToJson"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Max Level",
+      "wp_id": 2816,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2816&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons-max-level/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/GoUpStairsScript.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/GoDownStairsScript.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration.MaxLevel",
+        "Dungeon.MaxLevel",
+        "Dungeon.ToJson"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Name",
+      "wp_id": 2815,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2815&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons-name/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/GoUpStairsScript.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/GoDownStairsScript.cs",
+        "AngbandOS.Core/Singletons/Dungeon.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration.Name",
+        "Dungeon.Name",
+        "Dungeon.ToJson"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Shortname",
+      "wp_id": 2814,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2814&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons-shortname/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Dungeon.cs",
+        "AngbandOS.Core/Singletons/Dungeon.cs",
+        "AngbandOS.GamePacks.Cthangband/Dungeons/DragonLairDungeon.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration.Shortname",
+        "Dungeon.Shortname",
+        "Dungeon.ToJson"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
+    },
+    {
+      "title": "Tower",
+      "wp_id": 2817,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2817&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeons-tower/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/GoUpStairsScript.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/GoDownStairsScript.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGameConfiguration.Tower",
+        "Dungeon.Tower",
+        "Dungeon.ToJson"
+      ],
+      "SourceCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "VerifiedCommitSha": "99e777d45363077fd188a47c88b25156b1b987af",
+      "GeneratedDate": "2026-12-17T23:17:46Z",
+      "VerifiedDate": "2026-12-17T23:17:46Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeons"
     }
   ],
   "verification": {
@@ -760,6 +973,20 @@
         2768
       ],
       "status": "verified in QA by exact WordPress readback; property drafts pending review"
+    },
+    "Dungeons": {
+      "overview": 2610,
+      "property_pages": [
+        2810,
+        2811,
+        2813,
+        2812,
+        2816,
+        2815,
+        2814,
+        2817
+      ],
+      "status": "verified in QA by exact WordPress readback; property drafts pending review"
     }
   },
   "verification_notes": {
@@ -772,6 +999,11 @@
       "Boolean Attribute Filter Bindings is exposed in configuration metadata but not copied, bound, tested, or exported in the current runtime.",
       "Bitwise-OR describes how modifiers combine into one effective flag; separate binding rows are all required to match.",
       "Exact WordPress content readback only; no browser, live gameplay or production verification."
+    ],
+    "Dungeons": [
+      "Eight editor-exposed properties verified. Inherited Key is identity metadata rather than a separate property page.",
+      "Bias binding is not an exclusive monster list. Shortname rendering in every client was not established; draft claims only retention/export and intended use.",
+      "Source and WordPress exact readback only; no browser, live gameplay, native WordPress custom fields, or production verification."
     ]
   }
 }
