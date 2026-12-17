@@ -679,17 +679,57 @@
     },
     {
       "name": "D11Angband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2551,
       "release_date": null,
       "research_files": [],
       "identity_research": {
-        "status": "identity-verified-gameplay-pending",
-        "finding": "Original D11-Angband 1.1 splash names Stefan ‘Dunkelelf’ Jurisch, 2001 copyright, and vanilla 2.9.3; verify gameplay and first release.",
-        "sources": [
-          "https://github.com/NickMcConnell/AngbandPlus/blob/D11Angband/LIB/FILE/NEWS.TXT"
-        ]
-      }
+        "status": "verified",
+        "finding": "Gameplay evidence now verified from preserved original change notes and item/race/class definitions."
+      },
+      "aliases": [
+        "D11-Angband"
+      ],
+      "release_date_precision": "Public Amiga port documented by 2002-02-09; original debut unknown.",
+      "author": "Stefan “Dunkelelf” Jurisch",
+      "current_maintainer": null,
+      "current_version": "1.1.0 (archived; title screen 1.1)",
+      "last_maintained_date": null,
+      "parent_variant": "Vanilla Angband 2.9.3",
+      "classification": "Historical standalone variant",
+      "earliest_public_evidence": "The original credits carry a 2001 copyright; contemporary porter announced the 1.1.0 Amiga port on February 9, 2002. Neither proves an original debut date.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/cb20f821a818f3eca26d5afc2d300af7e4ce4fc2",
+      "website_url": null,
+      "description": "Drow- and Drider-centered Angband 2.9.3 variant with attribute training and quick spells.",
+      "notable_differences": [
+        "A Drow’s Adventure — two playable races and a revised set of four classes, with attribute training and Drow powers in original change notes.",
+        "Quick spells and backpack — original notes document nine memorized-spell shortcuts; preserved artifact data defines a backpack activation."
+      ],
+      "sources": [
+        {
+          "label": "Original title screen",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/cb20f821a818f3eca26d5afc2d300af7e4ce4fc2/LIB/FILE/NEWS.TXT#L1-L7"
+        },
+        {
+          "label": "Original change notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/cb20f821a818f3eca26d5afc2d300af7e4ce4fc2/CHANGES.TXT#L1-L16"
+        },
+        {
+          "label": "Native race records",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/cb20f821a818f3eca26d5afc2d300af7e4ce4fc2/LIB/EDIT/P_race.txt#L55-L74"
+        },
+        {
+          "label": "Backpack artifact",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/cb20f821a818f3eca26d5afc2d300af7e4ce4fc2/LIB/EDIT/Artifact.txt#L541-L557"
+        },
+        {
+          "label": "Contemporary Amiga port notice",
+          "url": "https://www.amiga-news.de/de/news/AN-2002-02-00089-DE.html"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2551&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved text and data inspected. QA draft rendered; both scoped nav links exact-readback verified. No gameplay test."
     },
     {
       "name": "DaJAngband",
@@ -4114,8 +4154,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 84,
-    "verified": "EricAngband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged."
+    "canonical_children": 85,
+    "verified": "D11Angband verified via original archive and contemporary port notice; QA draft, index and sidebar read back. Production unchanged."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -4576,6 +4616,19 @@
       "43259b19c43bfe8e85a4333c559572af556e6201",
       "a2a75acad1d751edb46e4258981dc26ab55bec21",
       "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ]
+  },
+  "batch_36": {
+    "scope": "D11Angband",
+    "page_ids": [
+      2551
+    ],
+    "verification": "D11Angband verified via original archive and contemporary port notice; QA draft, index and sidebar read back. Production unchanged.",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "09d8e141454d42d55d59d0b0046adea24dcb86ee",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4"
     ]
   }
 }
