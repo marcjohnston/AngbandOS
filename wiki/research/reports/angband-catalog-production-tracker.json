@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-16",
   "parent_page": 1679,
-  "queue_state": "in-progress",
+  "queue_state": "ready-for-editorial-review",
   "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
   "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
   "scope": "vanilla Angband official documentation and native Angband 4.2.6 code/data only; AngbandOS’s Cthangband data is excluded. Gods remains a historical-lore/no-selectable-roster editorial decision; a fact-only draft may state the verified boundary, explicitly flagged for review.",
@@ -229,8 +229,28 @@
       "title": "Fixed Artifacts",
       "existing_sidebar_link": null,
       "ledger_id": "cat/fixed-artifacts",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1888,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1888&preview=true",
+      "sources": [
+        {
+          "label": "Native artifact definitions",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+        },
+        {
+          "label": "Native allocation and special artifact logic",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L573-L684"
+        },
+        {
+          "label": "Chosen drops",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L794-L823"
+        },
+        {
+          "label": "Complete per-entry verification and native effect records",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-fixed-artifacts-verification.json"
+        }
+      ],
+      "verified_table_entries": 138
     },
     {
       "title": "Flasks and Fuel",
@@ -412,8 +432,32 @@
       "title": "Monster Lore",
       "existing_sidebar_link": null,
       "ledger_id": "cat/monster-lore",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1890,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1890&preview=true",
+      "sources": [
+        {
+          "label": "Native monster records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt"
+        },
+        {
+          "label": "Monster base families",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt"
+        },
+        {
+          "label": "Normal allocation and its rarity gate",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L71-L115"
+        },
+        {
+          "label": "Observation and lore",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-lore.c#L303-L358"
+        },
+        {
+          "label": "Complete per-entry verification and native effect records",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-monster-lore-verification.json"
+        }
+      ],
+      "verified_table_entries": 623
     },
     {
       "title": "Potions",
@@ -482,8 +526,28 @@
       "title": "Rare Enhancements",
       "existing_sidebar_link": null,
       "ledger_id": "cat/rare-enhancements",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1889,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1889&preview=true",
+      "sources": [
+        {
+          "label": "Native template records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
+        },
+        {
+          "label": "Native compatibility and named base kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c#L2291-L2348"
+        },
+        {
+          "label": "Native depth and weighting",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L340-L387"
+        },
+        {
+          "label": "Complete per-entry verification and native effect records",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-catalog-scope-and-ego-verification.json"
+        }
+      ],
+      "verified_table_entries": 107
     },
     {
       "title": "Rings",
@@ -555,8 +619,29 @@
       "title": "Spells",
       "existing_sidebar_link": "https://angbandos.skarstech.com/wiki-qa/spells/",
       "ledger_id": "cat/spells",
-      "page_id": null,
-      "state": "queued"
+      "page_id": 1891,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1891&preview=true",
+      "sources": [
+        {
+          "label": "Native class books and spell records",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/class.txt"
+        },
+        {
+          "label": "Realm definitions and casting scores",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/realm.txt"
+        },
+        {
+          "label": "Native spell learning and casting",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/player-spell.c"
+        },
+        {
+          "label": "Complete per-entry verification and native effect records",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-character-books-spells-verification.json"
+        }
+      ],
+      "qa_sidebar_replacement_verified": true,
+      "verified_table_entries": 163
     },
     {
       "title": "Staffs",
@@ -708,5 +793,17 @@
       1877
     ],
     "verification": "QA draft bodies, index and scoped sidebar verified in WordPress; no visual browser check or production change."
-  }
+  },
+  "batch_7": {
+    "scope": "Fixed Artifacts, Monster Lore, Rare Enhancements, Spells",
+    "page_ids": [
+      1888,
+      1890,
+      1889,
+      1891
+    ],
+    "verification": "Read back complete QA draft bodies, index, scoped shared sidebar. Production unchanged; no signed-in browser visual check."
+  },
+  "review_note": "All 30 native Angband 4.2.6 child drafts linked in both QA indexes. Gods remains an editorial review item: vanilla Angband has no selectable deity roster; draft explains that scope. No approval presumed, no QA drafts published, no production change.",
+  "qa_index_preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=1679&preview=true"
 }
