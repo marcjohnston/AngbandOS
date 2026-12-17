@@ -75,9 +75,29 @@
     {
       "title": "Armor",
       "ledger_id": "gr/armor",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1942,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1942&preview=true",
+      "sources": [
+        {
+          "label": "Base, effective and known armor",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L3440-L3477"
+        },
+        {
+          "label": "Monster hit check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Models/Monster.cs#L3353-L3370"
+        },
+        {
+          "label": "Normal physical damage effect",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/AttackEffects/HurtAttackEffect.cs#L15-L29"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
     },
     {
       "title": "Attributes",
@@ -225,9 +245,33 @@
     {
       "title": "Combat",
       "ledger_id": "gr/combat",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1938,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1938&preview=true",
+      "sources": [
+        {
+          "label": "Movement versus melee",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8306-L8344"
+        },
+        {
+          "label": "Attack gates and round",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8720-L8774"
+        },
+        {
+          "label": "Monster attack sequence",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Models/Monster.cs#L2716-L2805"
+        },
+        {
+          "label": "Survivor fear",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L14882-L14908"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
     },
     {
       "title": "Commands",
@@ -267,9 +311,37 @@
     {
       "title": "Damage",
       "ledger_id": "gr/damage",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1940,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1940&preview=true",
+      "sources": [
+        {
+          "label": "Weapon damage and cap at zero",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8857-L8917"
+        },
+        {
+          "label": "Physical mitigation",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/AttackEffects/HurtAttackEffect.cs#L15-L29"
+        },
+        {
+          "label": "Player health and warnings",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L13052-L13119"
+        },
+        {
+          "label": "Monster health",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L14793-L14809"
+        },
+        {
+          "label": "Monster fear after damage",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L14882-L14908"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
     },
     {
       "title": "Death",
@@ -438,9 +510,37 @@
     {
       "title": "Fighting",
       "ledger_id": "gr/fighting",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1939,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1939&preview=true",
+      "sources": [
+        {
+          "label": "Melee skill sources",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L3530-L3568"
+        },
+        {
+          "label": "Timed bonuses and stun",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L3571-L3597"
+        },
+        {
+          "label": "Skill progression",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L3772-L3780"
+        },
+        {
+          "label": "Fighting and damage display",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs#L389-L432"
+        },
+        {
+          "label": "Target-specific accuracy",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L9745-L9763"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
     },
     {
       "title": "Gods",
@@ -629,9 +729,37 @@
     {
       "title": "Melee",
       "ledger_id": "gr/melee",
-      "page_id": null,
-      "state": "queued",
-      "existing_sidebar_link": null
+      "page_id": 1941,
+      "state": "qa-draft-linked",
+      "existing_sidebar_link": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1941&preview=true",
+      "sources": [
+        {
+          "label": "Attack gates and blows",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8708-L8784"
+        },
+        {
+          "label": "Weapon damage and martial arts",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8784-L8917"
+        },
+        {
+          "label": "Contact and extra attacks",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L8918-L8933"
+        },
+        {
+          "label": "Natural attack follow-through",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L9022-L9035"
+        },
+        {
+          "label": "Accuracy check",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f/AngbandOS.Core/Game.cs#L9745-L9763"
+        }
+      ],
+      "source_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "verified_commit_sha": "e4d901be4d6ca7f9663f3a4eb0de7684a8e86a3f",
+      "generated_date": "2026-12-16",
+      "verified_date": "2026-12-16",
+      "verification_scope": "Current dev engine source, attack effects, armor, and character display inspected. WordPress QA article and navigation read back; no runtime or signed-in browser test, no formulas, no production change."
     },
     {
       "title": "Messages and Notifications",
@@ -1200,5 +1328,16 @@
       1928
     ],
     "verification": "QA bodies, cross-links, and scoped navigation read back. No signed-in browser check or production change."
+  },
+  "batch_9": {
+    "scope": "Combat, Melee, Fighting, Armor and Damage",
+    "page_ids": [
+      1942,
+      1941,
+      1939,
+      1940,
+      1938
+    ],
+    "verification": "Pinned implementation checked; added Fighting up close reading path and verified both QA indexes. No runtime or signed-in browser test."
   }
 }
