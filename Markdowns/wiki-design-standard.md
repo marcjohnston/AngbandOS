@@ -175,6 +175,6 @@ The [AngbandOS Wiki Asset Namespace Standard](wiki-asset-namespace-standard.md) 
 
 ### Breadcrumb ornaments
 
-- Use matched long, tapered rules with hollow diamonds nearest the breadcrumb text. On the left the tail points outward to the left; on the right it points outward to the right. Keep the linework fine but visible at reading size. Use deep graphite (`#595045`) from the master palette.
+- Use matched long, tapered rules with hollow diamonds nearest the breadcrumb text. On the left the tail points outward to the left; on the right it points outward to the right. Use moderately weighted, deepest-shadow ink (`#40372D`) for the ornaments. Keep the diamonds hollow and use semibold breadcrumb lettering so the trail stands apart from article prose.
 - Between crumbs use the approved calligraphic arrowhead: a compact, right-facing tapered ink point, with no shaft, curl or extra mark. Keep the separators visually quieter than the outer diamonds.
 - Keep the two outer ornaments distinct from the existing long flourish above the breadcrumb. Verify legibility over the actual parchment and allow the trail to wrap on narrow screens; shorten only the on-screen scale of the end ornaments when room is tight. Presentation lives in the [shared WordPress template part](wiki-wordpress-rendering-standard.md#shared-article-breadcrumbs).
