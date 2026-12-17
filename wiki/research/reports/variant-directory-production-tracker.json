@@ -2454,17 +2454,69 @@
     },
     {
       "name": "PAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2444,
       "release_date": null,
       "research_files": [],
       "identity_research": {
-        "status": "primary-archive-checked",
-        "finding": "Original 0.1.1 splash credits Keldon Jones and labels it Programmable Angband. Need actual programming feature evidence and exact release timing; copyright year is not release date.",
+        "status": "verified-with-unknowns",
+        "finding": "Original title screen credits Jones; Python startup, event constants, command and study triggers verified. March 2000 FAQ establishes availability by then, not debut.",
         "sources": [
-          "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/lib/file/news.txt"
+          "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/lib/file/news.txt#L3-L19",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/src/init2.c#L4296-L4329",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/src/defines.h#L305-L361",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/src/dungeon.c#L1753-L1762",
+          "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/src/cmd5.c#L404-L415",
+          "https://groups.google.com/g/rec.games.roguelike.angband/c/Zjr7zRy1ZvA/m/_sSv0mwbJWcJ",
+          "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
         ]
-      }
+      },
+      "author": "Keldon Jones",
+      "current_maintainer": null,
+      "current_version": "0.1.1 (archived)",
+      "last_maintained_date": null,
+      "release_date_precision": "first public release unknown; available by March 2000",
+      "earliest_public_evidence": "Julian Lighton’s March 2000 Variant FAQ lists 0.1.1 as downloadable; source copyright is 1999.",
+      "parent_variant": "Angband 2.8.3 (credited base)",
+      "classification": "Historical Python-scriptable Angband variant",
+      "description": "Keldon Jones’s Programmable Angband lets Python scripts change what happens when the game performs an action.",
+      "notable_differences": [
+        "Python scripting built in - The game starts a Python interpreter and gives scripts access to game systems such as the player, monsters, items, dungeon, and spells.",
+        "Scripts can respond to game events - For example, an otherwise unrecognized key can trigger a new command, and a script can stop the normal study-book action before it continues. Jones also describes using a monster’s death to trigger a summon as an example of what a script could do."
+      ],
+      "sources": [
+        {
+          "label": "Original 0.1.1 title screen and credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/lib/file/news.txt#L3-L19"
+        },
+        {
+          "label": "Python startup and game modules",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/src/init2.c#L4296-L4329"
+        },
+        {
+          "label": "Events available to scripts",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/src/defines.h#L305-L361"
+        },
+        {
+          "label": "Command fallback",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/src/dungeon.c#L1753-L1762"
+        },
+        {
+          "label": "Study-book event",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/PAngband/src/cmd5.c#L404-L415"
+        },
+        {
+          "label": "Keldon Jones’s explanation of the implementation, March 20, 2002",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/Zjr7zRy1ZvA/m/_sSv0mwbJWcJ"
+        },
+        {
+          "label": "March 2000 Angband Variant FAQ, section 3.17 (release availability)",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2444&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original source and author account, with contemporary FAQ only for dated availability. QA draft renders and both navigation writes exact; no runtime or signed-in browser check."
     },
     {
       "name": "PC Angband",
@@ -3968,8 +4020,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 81,
-    "verified": "Diabloband draft rendered via WordPress; directory index and sidebar read back exactly. Existing published AngbandOS, genealogy and nonscoped template contents preserved. No signed-in browser or runtime test."
+    "canonical_children": 82,
+    "verified": "PAngband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -4354,6 +4406,27 @@
       2441
     ],
     "verification": "Diabloband draft rendered via WordPress; directory index and sidebar read back exactly. Existing published AngbandOS, genealogy and nonscoped template contents preserved. No signed-in browser or runtime test.",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "a8f359030ec4b33d87d224c7938d23957d780c48",
+      "a753585a2ee53a5296360d25b74481ae3f8be78a",
+      "9247fa719ddfd9892a728adc39c25387e2e7fd31",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "92f1ab270326755d49f695c2207c77735354bf56",
+      "43259b19c43bfe8e85a4333c559572af556e6201",
+      "a2a75acad1d751edb46e4258981dc26ab55bec21",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ]
+  },
+  "batch_33": {
+    "scope": "PAngband",
+    "page_ids": [
+      2444
+    ],
+    "verification": "PAngband draft rendered through WordPress connector. Exact directory index and scoped sidebar readbacks. AngbandOS remains published; other sections, genealogy and production unchanged.",
     "owner_blobs": [
       "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
       "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
