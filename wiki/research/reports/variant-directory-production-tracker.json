@@ -276,10 +276,55 @@
     },
     {
       "name": "BAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2799,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "BAngband",
+      "release_date_precision": "Exact first public release unknown",
+      "author": "Chris Petit",
+      "current_maintainer": null,
+      "current_version": "5.2.1 (archived source constants)",
+      "last_maintained_date": null,
+      "classification": "Historical variant; current maintenance unverified",
+      "parent_variant": "Early PC Angband lineage",
+      "earliest_public_evidence": "FTP availability reported December 15, 1995. Exact debut unknown.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/BAngband",
+      "website_url": null,
+      "description": "An early Angband variant that makes a Monk's unarmed techniques and a Dragon's natural attacks alternatives to conventional equipment.",
+      "notable_differences": [
+        "Monk techniques - The Monk fights effectively without a weapon and has its own techniques; the archived attack logic gives Monks many unarmed blows and no weapon damage.",
+        "Playable Dragon - The Dragon attacks with claws and has a natural armor bonus but cannot wear conventional armor or wield weapons."
+      ],
+      "sources": [
+        {
+          "label": "Contemporary December 1995 FTP and gameplay record",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/ilom9z2rnGY"
+        },
+        {
+          "label": "Variant FAQ: creator and early base",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        },
+        {
+          "label": "Archived player classes and techniques",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/BAngband/src/player.c"
+        },
+        {
+          "label": "Archived melee logic",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/BAngband/src/moria2.c"
+        },
+        {
+          "label": "Archived equipment and armor logic",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/BAngband/src/moria1.c"
+        },
+        {
+          "label": "Archived version constants",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/BAngband/src/constant.h"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2799&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Archived original sources checked; exact QA draft, rendered article, directory and scoped sidebar confirmed. No signed-in visual or gameplay test."
     },
     {
       "name": "BEAngband",
@@ -3197,10 +3242,44 @@
     },
     {
       "name": "Randomband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2797,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "RandomBand",
+      "release_date_precision": "Exact first public release unknown",
+      "author": "Kenneth Strom",
+      "current_maintainer": null,
+      "current_version": "0.4.1 (dated archived build)",
+      "last_maintained_date": "2005-03-22",
+      "classification": "Historical variant; current maintenance unverified",
+      "parent_variant": "Zangband lineage; archive credits Zangband through 2.6.2",
+      "earliest_public_evidence": "Developer changelog dates 0.3.0 to March 13, 2003; earliest public distribution not independently verified.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/RandomBand",
+      "website_url": null,
+      "description": "A Zangband derivative that makes artifacts procedurally generated, experiments with a new magic class, and changes dungeon size with depth.",
+      "notable_differences": [
+        "Generated artifacts - The developer's notes describe replacing the fixed artifact roster with generated artifacts and adding glowstones so artifact lights could appear.",
+        "Chi Warrior - An experimental fighting class uses its own Chi Magic, rather than sharing the normal spell progression of the inherited classes.",
+        "Depth-based floor sizes - The notes describe smaller floors near the surface that grow larger deeper in the dungeon."
+      ],
+      "sources": [
+        {
+          "label": "Original developer's description and dated changelog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/RandomBand/randomband.txt"
+        },
+        {
+          "label": "Archived splash screen and original credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/RandomBand/lib/file/news.txt"
+        },
+        {
+          "label": "Version 0.4.1 source header",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/RandomBand/src/defines.h"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2797&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Archived original sources checked; exact QA draft, rendered article, directory and scoped sidebar confirmed. No signed-in visual or gameplay test."
     },
     {
       "name": "RAngband",
@@ -4220,8 +4299,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 85,
-    "verified": "D11Angband verified via original archive and contemporary port notice; QA draft, index and sidebar read back. Production unchanged."
+    "canonical_children": 89,
+    "verified": "89 distinct QA children match the tracker, parent list and sidebar link targets; two sidebar alias links preserve existing canonical destinations. AngbandOS first/bold and genealogy untouched; production unchanged."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -4710,5 +4789,32 @@
       }
     ],
     "sidebar_content_hash": "bce07adccde6cd58dc95972310c688d208563e94"
+  },
+  "batch_38": {
+    "scope": "BAngband and RandomBand",
+    "page_ids": [
+      2799,
+      2797
+    ],
+    "sidebar_content_hash_at_write": "8b2a063e04e91d7e43c54ba84b85fb3f34ce32ef",
+    "verification": "Rendered connector readbacks and exact raw drafts; QA directory and scoped sidebar link targets reconcile to 89 distinct live child IDs. No signed-in visual or runtime test.",
+    "owner_blobs": [
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "2316baa42669519c6c1ee40e45c6bdcdedd34cff",
+      "b523ec87430c400ea99acf6942be0ec387b4f1dd",
+      "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+      "daa71a5a11a789beaa26b6c365f600398fea117c",
+      "fcd2d607469c2601d85a00478c14f9c22c2cf979",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ],
+    "notes": [
+      "Replaces stale 85-child count: 87 prior canonical child IDs, two additions.",
+      "BAngband 5.2.1 is an internal archived source version; 1995 is contemporaneous public documentation, not first-release date.",
+      "RandomBand 0.4.1 is dated in the original changelog; the older splash and planned random monster feature are not asserted as released features."
+    ]
   }
 }
