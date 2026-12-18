@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T06:05:46.722Z",
+  "updated": "2026-12-18",
   "scope": "Vanilla Angband Catalog item details; one canonical QA draft per item kind or fixed artifact, with exact pinned source and complete applicable structured detail.",
   "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
   "activity_id": "a522ffbbe138405822a71435672ccf4f2f5728d4ccc21b7c674bbfe01415e87c~TaskTopic_7f971098f8d481a3ab5f448b90736122",
@@ -8889,8 +8889,8 @@
     {
       "class": "Dragon Armor",
       "parent_id": 2679,
-      "articles": 7,
-      "state": "partial-qa-drafts-and-links-verified",
+      "articles": 15,
+      "state": "all-qa-drafts-and-links-verified",
       "native_type": "dragon armor",
       "ordinary_records": [
         {
@@ -9329,6 +9329,136 @@
           "illustration_dev_commit": "82b261fbca04339f3c51d4bc003309c303f62c33"
         },
         {
+          "item": "Shining Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3390,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/shining-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5091,
+            5111
+          ],
+          "directives": [
+            "name:Shining Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:o",
+            "level:37",
+            "weight:200",
+            "cost:60000",
+            "alloc:6:75 to 100",
+            "attack:2d4:-2:0",
+            "armor:32:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_LIGHT[1] | RES_DARK[1]",
+            "power:21",
+            "effect:SELECT",
+            "dice:2",
+            "effect:BREATH:LIGHT:0:20",
+            "dice:200",
+            "effect:BREATH:DARK:0:20",
+            "dice:200",
+            "time:50",
+            "desc:A suit of scales shining like a beacon of Light even as it greedily sucks",
+            "desc: the energy away from everything that glows into Dark insatiate."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5091-L5111",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168",
+            "src/effects.c#L401-L465"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Resistance",
+            "Elvenkind",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "elements": [
+              "Light",
+              "Darkness"
+            ],
+            "damage_at_source": 200,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 21
+          }
+        },
+        {
+          "item": "Law Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3388,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/law-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5113,
+            5133
+          ],
+          "directives": [
+            "name:Law Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:B",
+            "level:45",
+            "weight:220",
+            "cost:80000",
+            "alloc:6:80 to 100",
+            "attack:2d4:-2:0",
+            "armor:36:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_SOUND[1] | RES_SHARD[1]",
+            "power:23",
+            "effect:SELECT",
+            "dice:2",
+            "effect:BREATH:SOUND:0:20",
+            "dice:230",
+            "effect:BREATH:SHARD:0:20",
+            "dice:230",
+            "time:50",
+            "desc:A suit of scales in stern blue and silver.  You feel the slightest tremor",
+            "desc: as you touch it, like massed trumpets heard and cyclones felt from afar."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5113-L5133",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168",
+            "src/effects.c#L401-L465"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Resistance",
+            "Elvenkind",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "elements": [
+              "Sound",
+              "Shards"
+            ],
+            "damage_at_source": 230,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 23
+          }
+        },
+        {
           "item": "Gold Dragon Scale Mail",
           "kind": "ordinary",
           "wp_id": 3352,
@@ -9385,9 +9515,390 @@
             "recharge_ticks": 50,
             "effect_power": 19
           }
+        },
+        {
+          "item": "Chaos Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3389,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/chaos-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5154,
+            5174
+          ],
+          "directives": [
+            "name:Chaos Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:v",
+            "level:45",
+            "weight:240",
+            "cost:80000",
+            "alloc:5:85 to 100",
+            "attack:2d4:-2:0",
+            "armor:40:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_CHAOS[1] | RES_DISEN[1]",
+            "power:23",
+            "effect:SELECT",
+            "dice:2",
+            "effect:BREATH:CHAOS:0:20",
+            "dice:220",
+            "effect:BREATH:DISEN:0:20",
+            "dice:220",
+            "time:50",
+            "desc:A suit of scales that ripples and twists through every color and shape",
+            "desc: imaginable as you stare in fascination."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5154-L5174",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168",
+            "src/effects.c#L401-L465"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Resistance",
+            "Elvenkind",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "elements": [
+              "Chaos",
+              "Disenchantment"
+            ],
+            "damage_at_source": 220,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 23
+          }
+        },
+        {
+          "item": "Balance Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3392,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/balance-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5176,
+            5201
+          ],
+          "directives": [
+            "name:Balance Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:v",
+            "level:52",
+            "weight:280",
+            "cost:100000",
+            "alloc:3:95 to 100",
+            "attack:2d4:-2:0",
+            "armor:50:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_SOUND[1] | RES_SHARD[1] | RES_CHAOS[1] | RES_DISEN[1]",
+            "power:24",
+            "effect:SELECT",
+            "dice:4",
+            "effect:BREATH:SOUND:0:20",
+            "dice:250",
+            "effect:BREATH:SHARD:0:20",
+            "dice:250",
+            "effect:BREATH:CHAOS:0:20",
+            "dice:250",
+            "effect:BREATH:DISEN:0:20",
+            "dice:250",
+            "time:50",
+            "desc:A suit of scales.  Featureless grey to casual inspection, yet a closer",
+            "desc: look reveals patterns within patterns of iridescence that throb with",
+            "desc: leashed energies bound as though by chains of adamant."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5176-L5201",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168",
+            "src/effects.c#L401-L465"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Resistance",
+            "Elvenkind",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "elements": [
+              "Sound",
+              "Shards",
+              "Chaos",
+              "Disenchantment"
+            ],
+            "damage_at_source": 250,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 24
+          }
+        },
+        {
+          "item": "Power Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3387,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/power-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5203,
+            5223
+          ],
+          "directives": [
+            "name:Power Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:v",
+            "level:57",
+            "weight:300",
+            "cost:300000",
+            "alloc:1:100 to 100",
+            "attack:2d4:-3:0",
+            "armor:60:15",
+            "flags:PROT_CONF",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_ACID[1] | RES_FIRE[1] | RES_COLD[1] | RES_ELEC[1] | RES_POIS[1]",
+            "values:RES_DISEN[1] | RES_SOUND[1] | RES_SHARD[1]",
+            "values:RES_LIGHT[1] | RES_DARK[1] | RES_CHAOS[1]",
+            "power:25",
+            "effect:BREATH:MISSILE:0:20",
+            "dice:300",
+            "time:50",
+            "desc:A suit with scales of every color, surrounded in a nimbus of perfectly",
+            "desc: untrammelled yet inextricably intermingled and utterly mastered powers",
+            "desc: elemental and ethereal."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5203-L5223",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168",
+            "lib/gamedata/projection.txt#L419-L429"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "elements": [
+              "Magic missiles"
+            ],
+            "damage_at_source": 300,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 25
+          }
+        },
+        {
+          "item": "Multi-Hued Dragon Scale Mail ‘Razorback’",
+          "kind": "fixed-artifact",
+          "wp_id": 3393,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/razorback/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2354,
+            2369
+          ],
+          "directives": [
+            "name:'Razorback'",
+            "base-object:dragon armour:Multi-Hued Dragon Scale Mail",
+            "level:60",
+            "weight:200",
+            "cost:400000",
+            "alloc:11:90 to 127",
+            "attack:2d4:-4:0",
+            "armor:50:25",
+            "flags:FREE_ACT | SEE_INVIS | AGGRAVATE",
+            "values:LIGHT[1] | RES_ELEC[3] | RES_DISEN[1] | RES_ACID[1] | RES_FIRE[1]",
+            "values:RES_COLD[1] | RES_POIS[1] | RES_LIGHT[1] | RES_DARK[1]",
+            "act:STAR_BALL",
+            "time:50",
+            "desc:A massive suit of heavy dragon scales deeply saturated with many colors.",
+            "desc:  It throbs with angry energies, and you feel the raw elemental might of",
+            "desc: untamed Lightning as you put it on."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2354-L2369",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L5063-L5089",
+            "lib/gamedata/activation.txt#L835-L841",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "src/obj-util.c#L884-L893",
+            "src/effect-handler-attack.c#L1057-L1082",
+            "src/cmd-obj.c#L415-L545"
+          ],
+          "base_kind": "Multi-Hued Dragon Scale Mail",
+          "activation": {
+            "name": "STAR_BALL",
+            "aimed": false,
+            "recharge_ticks": 50,
+            "directives": [
+              "name:STAR_BALL",
+              "aim:0",
+              "level:60",
+              "power:18",
+              "msg:Lightning surrounds your {kind}!",
+              "effect:STAR_BALL:ELEC:3",
+              "dice:150"
+            ]
+          }
+        },
+        {
+          "item": "Balance Dragon Scale Mail ‘Mediator’",
+          "kind": "fixed-artifact",
+          "wp_id": 3391,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/mediator/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2371,
+            2384
+          ],
+          "directives": [
+            "name:'Mediator'",
+            "base-object:dragon armour:Balance Dragon Scale Mail",
+            "level:60",
+            "weight:250",
+            "cost:400000",
+            "alloc:8:95 to 127",
+            "attack:2d4:-4:0",
+            "armor:60:25",
+            "flags:FREE_ACT | SLOW_DIGEST | REGEN | ",
+            "values:RES_CHAOS[1] | RES_DISEN[1] | RES_SHARD[1] | RES_SOUND[1] | RES_NEXUS[1]",
+            "act:STAR_BALL",
+            "time:50",
+            "desc:A great suit of dragon hide, set with scales of many hues.  Even the",
+            "desc: mightiest wyrms of Law and Chaos fear the judgement of its wearer."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2371-L2384",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L5176-L5201",
+            "lib/gamedata/activation.txt#L835-L841",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "src/obj-util.c#L884-L893",
+            "src/effect-handler-attack.c#L1057-L1082",
+            "src/cmd-obj.c#L415-L545"
+          ],
+          "base_kind": "Balance Dragon Scale Mail",
+          "activation": {
+            "name": "STAR_BALL",
+            "aimed": false,
+            "recharge_ticks": 50,
+            "directives": [
+              "name:STAR_BALL",
+              "aim:0",
+              "level:60",
+              "power:18",
+              "msg:Lightning surrounds your {kind}!",
+              "effect:STAR_BALL:ELEC:3",
+              "dice:150"
+            ]
+          }
+        },
+        {
+          "item": "Power Dragon Scale Mail ‘Bladeturner’",
+          "kind": "fixed-artifact",
+          "wp_id": 3394,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/bladeturner/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2386,
+            2401
+          ],
+          "directives": [
+            "name:'Bladeturner'",
+            "base-object:dragon armour:Power Dragon Scale Mail",
+            "level:55",
+            "weight:250",
+            "cost:500000",
+            "alloc:6:100 to 127",
+            "attack:2d4:-8:0",
+            "armor:80:35",
+            "flags:HOLD_LIFE | REGEN | PROT_FEAR | PROT_BLIND | PROT_CONF ",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+            "values:RES_LIGHT[1] | RES_DARK[1] | RES_SOUND[1] | RES_SHARD[1] | RES_NETHER[1]",
+            "values:RES_NEXUS[1] | RES_CHAOS[1] | RES_DISEN[1]",
+            "act:RAGE_BLESS_RESIST",
+            "time:50",
+            "desc:An adamant suit with scales of every color.  Untrammelled powers elemental",
+            "desc: and ethereal swirl around it in an inextricably intermingled nimbus."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2386-L2401",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/object.txt#L5203-L5223",
+            "lib/gamedata/activation.txt#L843-L862",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "src/obj-util.c#L884-L893",
+            "src/effect-handler-general.c#L3601-L3621",
+            "src/cmd-obj.c#L415-L545",
+            "src/obj-util.c#L1116-L1176"
+          ],
+          "base_kind": "Power Dragon Scale Mail",
+          "activation": {
+            "name": "RAGE_BLESS_RESIST",
+            "aimed": false,
+            "recharge_ticks": 50,
+            "directives": [
+              "name:RAGE_BLESS_RESIST",
+              "aim:0",
+              "level:50",
+              "power:21",
+              "msg:{name} glow{s} many colors...",
+              "effect:HEAL_HP",
+              "dice:30",
+              "effect:CURE:AFRAID",
+              "effect:SET_VALUE",
+              "dice:50+1d50",
+              "effect:TIMED_INC:SHERO",
+              "effect:TIMED_INC:BLESSED",
+              "effect:TIMED_INC:OPP_ACID",
+              "effect:TIMED_INC:OPP_ELEC",
+              "effect:TIMED_INC:OPP_FIRE",
+              "effect:TIMED_INC:OPP_COLD",
+              "effect:TIMED_INC:OPP_POIS",
+              "effect:CLEAR_VALUE",
+              "desc:bestows upon you berserk rage, bless, and resistance"
+            ]
+          }
         }
       ],
-      "remaining": "5 ordinary kinds and 3 fixed artifacts. The approved Blue and Multi-Hued illustrations are already installed in QA; the five new articles have no commissioned artwork."
+      "remaining": "None for native record coverage. Two approved featured illustrations are already installed; no other Dragon Armor illustration has been commissioned in this batch."
     },
     {
       "class": "Arcane Books",
@@ -9982,7 +10493,7 @@
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Gloves, Helms, Shields, Hard Armor, and Dragon Armor",
+    "Gloves, Helms, Shields, and Hard Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Food and Mushrooms",
@@ -9992,7 +10503,7 @@
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "Five additional Dragon Armor drafts verified against native records. Rendered Property / Details, breadcrumbs, and class-only sidebar read back. No browser layout test or publication.",
+  "verification": "Dragon Armor has 12 ordinary base kinds and three fixed artifacts verified in Wiki QA: source directives, Property / Details, breadcrumbs, class index, and green-marker navigation read back. No signed-in layout or hover interaction test.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -10396,6 +10907,22 @@
           3194
         ],
         "individual_detail_total": 156
+      },
+      {
+        "date": "2026-12-18",
+        "category": "Dragon Armor (remaining ordinary kinds and all fixed artifacts)",
+        "added": 8,
+        "ids": [
+          3390,
+          3388,
+          3389,
+          3392,
+          3387,
+          3393,
+          3391,
+          3394
+        ],
+        "individual_detail_total": 179
       }
     ],
     "historical_snapshot": true
@@ -10426,16 +10953,19 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-18",
-    "group": "Dragon Armor: Black, White, Red, Green and Gold base kinds",
-    "count": 171,
+    "group": "Completed Dragon Armor: five ordinary kinds and all three fixed artifacts",
+    "count": 179,
     "qa_ids": [
-      3351,
-      3349,
-      3348,
-      3350,
-      3352
+      3390,
+      3388,
+      3389,
+      3392,
+      3387,
+      3393,
+      3391,
+      3394
     ],
-    "sidebar_content_hash": "b798ee08bc1df4c9d80dd9cccab2661e6a0814e1",
+    "sidebar_content_hash": "ddfe68d98483013e6db83d4880e95638d08ebccf",
     "standards": [
       {
         "path": "Markdowns/angbandos-master-standards-index.md",
