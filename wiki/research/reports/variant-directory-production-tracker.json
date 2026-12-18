@@ -1642,7 +1642,9 @@
       "disposition": "qa-draft-linked",
       "wp_id": 1814,
       "release_date": null,
-      "research_files": [],
+      "research_files": [
+        "wiki/research/reports/variant-directory-rvip-port-reconciliation-2026-12-18.md"
+      ],
       "verified_scope": "First public release not independently verified. Original OAngband base and Angband 4.2 rebase verified; current version explicitly qualified as stable tag.",
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1814&preview=true",
       "sources": [
@@ -1661,9 +1663,18 @@
         {
           "label": "Development and stable releases",
           "url": "https://github.com/NickMcConnell/FAangband/releases"
+        },
+        {
+          "url": "https://github.com/roguelikes/faangband/blob/63f2c55c3d83104a79215de7566f4a421e3347d8/README.md",
+          "label": "Browser-port source, upstream pin and changes"
+        },
+        {
+          "url": "https://ruzzoli.de/roguelikes/faangband/help.html",
+          "label": "Browser controls and save behavior"
         }
       ],
-      "last_checked": "2026-12-16"
+      "last_checked": "2026-12-18",
+      "browser_port": "https://ruzzoli.de/roguelikes/faangband/"
     },
     {
       "name": "FAangbandCE",
@@ -5243,11 +5254,13 @@
       "disposition": "qa-draft-linked",
       "wp_id": 1914,
       "release_date": null,
-      "research_files": [],
+      "research_files": [
+        "wiki/research/reports/variant-directory-rvip-port-reconciliation-2026-12-18.md"
+      ],
       "release_date_precision": "Unknown first public release",
       "verified_scope": "First public release unconfirmed; developer history verifies PC roots, 2.x portable rebase and the maintainer handover.",
       "author": "Topi Ylinen",
-      "current_version": "2.7.5-pre1 (archived preview)",
+      "current_version": "2.7.6 (JJ Mifsud continuation); 2.7.5-pre1 original archive preview",
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1914&preview=true",
       "sources": [
         {
@@ -5265,10 +5278,23 @@
         {
           "label": "Hengband lineage links",
           "url": "https://hengband.github.io/link.html"
+        },
+        {
+          "url": "https://github.com/jjnoo/Zangband/commit/d09b2b8d8e870ecaa5971fdb56ab243a70af8955",
+          "label": "JJ Mifsud’s preserved 2.7.6 source"
+        },
+        {
+          "url": "https://github.com/roguelikes/zangband/blob/fa4cbcd1d618bf32653766bbf3f5119864a88ad9/README.md",
+          "label": "RVIP browser port source and changes"
+        },
+        {
+          "url": "https://ruzzoli.de/roguelikes/zangband/help.html",
+          "label": "Browser controls, saves and author credits"
         }
       ],
-      "last_checked": "2026-12-16",
-      "display_name": "Zangband"
+      "last_checked": "2026-12-18",
+      "display_name": "Zangband",
+      "browser_port": "https://ruzzoli.de/roguelikes/zangband/"
     },
     {
       "name": "ZangbandTK",
@@ -6231,6 +6257,104 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4975&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "JLE Patched Angband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 5266,
+      "author": "Jonathan Ellis",
+      "current_maintainer": "Unknown; historical patch incorporated into vanilla Angband",
+      "current_version": "Patched Angband 2.9.3 (archived; no separate patch version verified)",
+      "release_date": null,
+      "release_date_precision": "By November 2001; first standalone date unknown",
+      "last_maintained_date": null,
+      "last_maintenance_evidence": "2002-01-26 (author discussion; not a release date)",
+      "classification": "Separately distributed gameplay data patch; later integrated upstream",
+      "parent_variant": "Vanilla Angband 2.9.3; official integration in the 2.9.4 alpha series and 3.0.0 stable",
+      "official_website": "https://nickmcconnell.github.io/AngbandPlus/jlepatchedangband.html",
+      "source_commit": "b793e7303988a905297663ef2637cb38fa04efbd",
+      "description": "Jonathan Ellis’s Angband 2.9.3 data overhaul changed what players could encounter and find. It was later folded into vanilla Angband.",
+      "notable_differences": [
+        "New contents and balance - The patch changed which monsters, items and artifacts appeared, their rarity, and their abilities. The integrated release credit includes new layouts, monsters, ego items and the playable Kobold race.",
+        "Clearer roles for priests and paladins - Ellis explained that his later 2.9.3 patch lowered priests’ maximum melee blows and removed several priest spells from the paladin roster. He wanted the two classes to play differently.",
+        "A data patch, not a new engine - The original package was a way to play a substantially different version of 2.9.3. Do not attribute the separate GWAngband mage, rogue and ranger spell-list changes in vanilla 3.0.0 to this patch."
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b793e7303988a905297663ef2637cb38fa04efbd/lib/file/news.txt#L4-L16",
+          "label": "Preserved startup screen and patch author"
+        },
+        {
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b793e7303988a905297663ef2637cb38fa04efbd/src/defines.h#L43-L53",
+          "label": "Unchanged base version identifier"
+        },
+        {
+          "url": "https://rephial.org/release/3.0.0",
+          "label": "Official integration and feature history"
+        },
+        {
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/7GP669Zsppw",
+          "label": "Jonathan Ellis on paladin and priest changes"
+        },
+        {
+          "url": "https://sources.debian.org/data/main/a/angband-doc/3.0.3.4/Help-Page/angfaq1.html#10c",
+          "label": "Contemporary shipped FAQ on the standalone patch"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/jle-patched-angband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5266&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "RobertAngband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 5265,
+      "author": "Robert Rühlmann (patch integrator); Tim Baker, Greg Wooledge and Keldon Jones (major patches)",
+      "current_maintainer": "Unknown; historical branch",
+      "current_version": "Angband 2.8.3h (preserved unofficial build)",
+      "release_date": null,
+      "release_date_precision": "April 8, 1999 (preserved 2.8.3h); first earlier DOS revision unknown",
+      "last_maintained_date": "1999-04-08",
+      "last_maintenance_evidence": "1999-04-08 (dated 2.8.3h record)",
+      "classification": "Unofficial separately distributed Angband gameplay and frontend patch bundle",
+      "parent_variant": "Vanilla Angband 2.8.3; related upstream adoption in 2.8.5 beta and 2.9.0",
+      "official_website": "https://nickmcconnell.github.io/AngbandPlus/robertangband.html",
+      "source_commit": "cedaa5da6cdf6b5c35db1fee41b08583c19ef93a",
+      "description": "Robert Rühlmann’s unofficial Angband 2.8.3h build bundled optional gameplay patches, a Borg player, and updated graphics and sound.",
+      "notable_differences": [
+        "Optional gameplay patches - Bundles Wooledge’s random-artifact generator, Baker’s easier door and trap controls, and Jones’s improved monster AI. Rühlmann’s change notes explain that players could switch the additions off.",
+        "Automatic player - Integrates Jones’s revision of the Ben-Borg alongside the other patches. The archived notes say the Borg switches off graphics mode when it runs.",
+        "Graphics and audio - DOS and Windows gain Adam Bolt tiles with transparency and lighting. The DOS build also adds configurable sound events and a MIDI music player."
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/cedaa5da6cdf6b5c35db1fee41b08583c19ef93a/changes.txt",
+          "label": "Rühlmann’s dated release notes and feature credits"
+        },
+        {
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/cedaa5da6cdf6b5c35db1fee41b08583c19ef93a/readme",
+          "label": "Inherited 2.8.3 source base and legacy platforms"
+        },
+        {
+          "url": "https://rephial.org/release/2.9.0",
+          "label": "Official account of DOS predecessors and upstream transition"
+        },
+        {
+          "url": "https://angband.readthedocs.io/en/latest/version.html",
+          "label": "Manual history of the unofficial 2.8.3h build"
+        },
+        {
+          "url": "https://wooledge.org/~greg/angband.html",
+          "label": "Separate GWAngband project and random-artifact lineage"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/robertangband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5265&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -6272,7 +6396,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "138 linked profiles including AngbandOS, with both new drafts and scoped navigation verified.",
+  "last_qa_verification": "140 linked profiles including AngbandOS, with two new drafts and both browser-edition notes verified. Existing aliases and separate genealogy preserved.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -7196,6 +7320,30 @@
       "name": "Zangband browser port by memmaker",
       "source": "https://ruzzoli.de/roguelikes/zangband/help.html",
       "basis": "First-party help credits independently changed auto-exploration and command/item menus; verify repository pin/deployment, whether current Zangband profile already covers it and appropriate treatment of port vs variant."
+    }
+  },
+  "batch_61": {
+    "scope": "JLE Patched Angband and RobertAngband; RVIP continuity in two canonical variant articles",
+    "page_ids": [
+      5266,
+      5265
+    ],
+    "updated_existing": [
+      1914,
+      1814
+    ],
+    "sidebar_content_hash_at_write": "c5c97e4bd1ab168f28eaf05fe6a42153616de68c",
+    "verification": "Exact editable and rendered draft checks; 140 canonical preview links, alphabetical insertion and two preserved sidebar aliases. No genealogy or production changes.",
+    "unresolved_evidence": {
+      "CoffeeBand": "Wobbly posted source in April 2019 and reported compiling it. The branch is no longer available at that URL, and a distinct packaged release is still unverified.",
+      "Dangband": "The author's design thread does not establish a released build; distinct from Deskull's D’angband.",
+      "FFVIIband": "Name appears in AngbandPlus without a surviving linked build; renewed searches did not substantiate the distribution.",
+      "Flavorband": "Name appears in AngbandPlus without a surviving linked build; renewed searches did not substantiate the distribution.",
+      "Smutiband": "Listed without a surviving link on the project archive and not corroborated by the searches examined; no profile created."
+    },
+    "next_lead": {
+      "name": "Angband-- and MacAngband",
+      "basis": "Search for the original author-released build or notes; separate the PC precursor and divergent Macintosh series from later vanilla ports."
     }
   }
 }
