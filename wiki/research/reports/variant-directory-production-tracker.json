@@ -5382,6 +5382,120 @@
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3467&preview=true",
       "last_checked": "2026-12-18",
       "earliest_dated_archived_change": "2003-08-25"
+    },
+    {
+      "name": "NuAngband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3541,
+      "description": "A historical Angband 3.0.0 fork that changes ranged combat, magic and the monster roster.",
+      "author": null,
+      "current_version": "1.0.1 (preserved build)",
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "last_maintained_date": null,
+      "parent_variant": "Vanilla Angband 3.0.0",
+      "classification": "Historical variant",
+      "archive_commit": "638fee070e4b0bb219ab682a42b8d2e99439694f",
+      "notable_differences": [
+        "Crossbow reloads - Crossbows hit harder, but reloading takes time. A shot's greater power comes at the cost of slower follow-up shots.",
+        "Law and Invulnerability - The fork introduces Law as a damage element and restores Globe of Invulnerability with a mana cost when the caster takes damage.",
+        "Monster roster - The 1.0 notes describe a broad overhaul of the bestiary, rather than just a few extra monsters."
+      ],
+      "sources": [
+        {
+          "label": "Version and vanilla base",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/638fee070e4b0bb219ab682a42b8d2e99439694f/Source/defines.h"
+        },
+        {
+          "label": "NuAngband 1.0 changes and follow-up build fixes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/638fee070e4b0bb219ab682a42b8d2e99439694f/changes.txt"
+        }
+      ],
+      "current_maintainer": null,
+      "author_credit_note": "Unknown; release notes use the handle NBrown0",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3541&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "TOband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3542,
+      "description": "A Japanese Hengband variant that takes dungeon exploration into the Tactics Ogre setting, with Valeria, changing classes and a different final dungeon.",
+      "author": "macband",
+      "current_version": "TOband2 PR10 (preserved build)",
+      "release_date": null,
+      "release_date_precision": "The preserved changelog records pre-1.0 work in 2002–03; first public release date unverified",
+      "last_maintained_date": null,
+      "parent_variant": "Hengband",
+      "classification": "Historical variant",
+      "archive_commit": "896bb411fda7a63b2e5214d0e8aabc6ef8f5a18b",
+      "notable_differences": [
+        "Travel through Valeria - Leave towns via the overview map and travel among multiple dungeons, with roads and grassland described as safer than lava or open sea.",
+        "A new final dungeon - The Palace of the Dead, in northwest Valeria, takes the place of Angband as the main destination. Dorgalua is its final adversary.",
+        "Class changes - Change class at home. The development history distinguishes class progression from race progression and records changes to how each class earns skills."
+      ],
+      "sources": [
+        {
+          "label": "Original player guide and project address",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/896bb411fda7a63b2e5214d0e8aabc6ef8f5a18b/readme.txt"
+        },
+        {
+          "label": "TOband2 credits and ancestry",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/896bb411fda7a63b2e5214d0e8aabc6ef8f5a18b/lib/file/news_j.txt"
+        },
+        {
+          "label": "TOband and TOband2 development history",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/896bb411fda7a63b2e5214d0e8aabc6ef8f5a18b/lib/help/jversion.txt"
+        }
+      ],
+      "current_maintainer": null,
+      "author_credit_note": "macband; TOband2 credits the TOband committee",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3542&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Xygos",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3540,
+      "description": "A science-fiction and post-apocalyptic conversion of modern Angband, featuring cybergear, quests and multiple dungeon sites.",
+      "author": "Mike (msearle5)",
+      "current_version": "0.1.1-237-g094b0b45a (GitHub prerelease)",
+      "release_date": "2021-03-28",
+      "release_date_precision": "First announced release, 0.0.2",
+      "last_maintained_date": null,
+      "parent_variant": "Vanilla Angband 4.2.1, with most of 4.2.2 incorporated before first announcement",
+      "classification": "Science-fiction total conversion",
+      "archive_commit": "094b0b45a126b4d2743e59a202e80925823bb524",
+      "notable_differences": [
+        "Science-fiction equipment - Cyberlegs and brain chips have a place alongside space suits, transforming how characters equip themselves and improve.",
+        "A quest-driven descent - Progress through the Fortress and the Space Station by defeating bosses at key depths. Town quests also include clearing prior occupants out of homes.",
+        "Layered character and item traits - Personalities add tradeoffs in skills, stats or abilities. Some items can have two ego enhancements rather than one."
+      ],
+      "sources": [
+        {
+          "label": "Developer’s first public announcement (0.0.2)",
+          "url": "https://angband.live/forums/forum/angband/variants/9973-xygos-0-0-2-chuckie-egg-released"
+        },
+        {
+          "label": "Developer’s 0.1.1 announcement",
+          "url": "https://angband.live/forums/forum/angband/variants/10145-xygos-0-1-1-centipede-released"
+        },
+        {
+          "label": "Versioned Xygos change notes",
+          "url": "https://github.com/msearle5/xygos/blob/094b0b45a126b4d2743e59a202e80925823bb524/CHANGES"
+        },
+        {
+          "label": "GitHub prerelease listing",
+          "url": "https://github.com/msearle5/xygos/releases"
+        }
+      ],
+      "current_maintainer": null,
+      "official_repository": "https://github.com/msearle5/xygos",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3540&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -5425,10 +5539,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 120,
-    "linked_profiles": 120,
-    "latest_batch": "batch_51",
-    "verified": "120 linked Wiki QA profiles, including five newly documented historical variants. Raw and rendered drafts and exact directory and sidebar links verified; archive binaries, signed-in browser layout and production not tested."
+    "canonical_children": 123,
+    "linked_profiles": 123,
+    "latest_batch": "batch_52",
+    "verified": "123 linked Wiki QA profiles. Verified raw and rendered new drafts, full breadcrumb, and exact directory/sidebar edits. Signed-in browser layout, archived executables, and production not tested."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -6203,5 +6317,20 @@
     ],
     "sidebar_content_hash_at_write": "1b4bd20b9176f11b81a6eea350b5a266036134e1",
     "verification": "120 linked Wiki QA profiles, including five newly documented historical variants. Raw and rendered drafts and exact directory and sidebar links verified; archive binaries, signed-in browser layout and production not tested."
+  },
+  "batch_52": {
+    "scope": "NuAngband, TOband, Xygos",
+    "page_ids": [
+      3542,
+      3541,
+      3540
+    ],
+    "sidebar_content_hash_at_write": "3d421cf26dc8daa0e99fdf0c3370ad538a704c37",
+    "verification": "123 linked Wiki QA profiles. Verified raw and rendered new drafts, full breadcrumb, and exact directory/sidebar edits. Signed-in browser layout, archived executables, and production not tested.",
+    "open_followups": [
+      "TOband: Amended project and archive notes give earlier 0.0.x history than secondary 1.0 dates; first public release not established. Investigate original TOband release archives and distinguish the current PR10 continuation.",
+      "NuAngband: Author handle from original notes; first public date and full author name not confirmed.",
+      "Xygos: First announced 0.0.2 verified; GitHub prerelease listing is not evidence of a current maintainer."
+    ]
   }
 }
