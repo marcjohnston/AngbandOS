@@ -98,6 +98,12 @@
         "canonical": "Prfnoff’s Angband",
         "basis": "Archive branch label maps to verified QA profile #3628.",
         "source": "https://github.com/NickMcConnell/AngbandPlus/tree/6a7271f7f974624a20fad22a1f4a439090997f7f"
+      },
+      {
+        "alias": "Kokarage",
+        "canonical": "Kokaband",
+        "basis": "Historic roster labels the project with the author’s blog name. Koka identifies the game itself as Kokaband.",
+        "source": "https://kokarage.hatenadiary.org/archive/2023/12"
       }
     ]
   },
@@ -5926,10 +5932,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 130,
+    "canonical_children": 131,
     "linked_profiles": 131,
-    "latest_batch": "batch_54",
-    "verified": "130 linked Wiki QA profiles. Three new raw and rendered drafts, full breadcrumb and exact directory/sidebar links verified. The Weird archive was reconciled to vanilla Angband 2.9.1 by blob comparison. No signed-in browser, archived binary or production testing."
+    "latest_batch": "batch_55",
+    "verified": "131 linked Wiki QA profiles. Kokaband draft exact raw, rendered breadcrumb/fields and exact scoped parent/sidebar links verified. No browser, released executable, or production testing."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
