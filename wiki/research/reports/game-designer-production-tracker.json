@@ -2098,6 +2098,211 @@
       ],
       "configuration_type": "Projectiles",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Flavors",
+      "wp_id": 3145,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3145&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-flavors/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemFlavor.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFlavorsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFlavorGameConfiguration",
+        "ItemFlavorGameConfiguration.SymbolName",
+        "ItemFlavorGameConfiguration.Color",
+        "ItemFlavorGameConfiguration.Name",
+        "ItemFlavorGameConfiguration.CanBeAssigned"
+      ],
+      "configuration_type": "Item Flavors",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Symbol Name",
+      "wp_id": 3146,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3146&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-flavors-symbol-name/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemFlavor.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFlavorsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFlavorGameConfiguration.SymbolName"
+      ],
+      "configuration_type": "Item Flavors",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3148,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3148&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-flavors-color/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemFlavor.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFlavorsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFlavorGameConfiguration.Color"
+      ],
+      "configuration_type": "Item Flavors",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name",
+      "wp_id": 3151,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3151&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-flavors-name/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemFlavor.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFlavorsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFlavorGameConfiguration.Name"
+      ],
+      "configuration_type": "Item Flavors",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Assigned",
+      "wp_id": 3152,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3152&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-flavors-can-be-assigned/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFlavorGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemFlavor.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFlavorsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFlavorGameConfiguration.CanBeAssigned"
+      ],
+      "configuration_type": "Item Flavors",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Identifications",
+      "wp_id": 3144,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3144&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-identifications/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemIdentification.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemIdentificationsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ItemIdentificationGameConfiguration",
+        "ItemIdentificationGameConfiguration.AttributeFilterBindingKey",
+        "ItemIdentificationGameConfiguration.InterpolationExpressionAttributeNames",
+        "ItemIdentificationGameConfiguration.EffectDescription"
+      ],
+      "configuration_type": "Item Identifications",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Attribute Filter Binding Key",
+      "wp_id": 3147,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3147&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-identifications-attribute-filter-binding-key/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemIdentification.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemIdentificationsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ItemIdentificationGameConfiguration.AttributeFilterBindingKey"
+      ],
+      "configuration_type": "Item Identifications",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Interpolation Expression Attribute Names",
+      "wp_id": 3150,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3150&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-identifications-interpolation-expression-attribute-names/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemIdentification.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemIdentificationsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ItemIdentificationGameConfiguration.InterpolationExpressionAttributeNames"
+      ],
+      "configuration_type": "Item Identifications",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Effect Description",
+      "wp_id": 3149,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3149&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-identifications-effect-description/",
+      "SourceCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "VerifiedCommitSha": "715ca5786306bcfb8084e981c7fa27f5c8a8cfe1",
+      "GeneratedDate": "2026-12-18T02:18:38.227Z",
+      "VerifiedDate": "2026-12-18T02:18:38.227Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemIdentificationGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemIdentificationsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemIdentification.cs",
+        "AngbandOS.Core/Models/Item.cs"
+      ],
+      "SourceSymbols": [
+        "ItemIdentificationGameConfiguration.EffectDescription"
+      ],
+      "configuration_type": "Item Identifications",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -2107,21 +2312,23 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T01:48:52.096Z",
+    "last_checked": "2026-12-18T02:18:38.227Z",
     "latest_batch": {
       "types": [
-        "Talents",
-        "Projectile Graphics",
-        "Projectiles"
+        "Item Flavors",
+        "Item Identifications"
       ],
-      "article_count": 18,
-      "sidebar_hash": "4cf605e72d2bf42e2d23e76a363f7d9e86c8dc6e",
-      "scope": "exact saved drafts, rendered breadcrumbs and structured tables; QA index and scoped navigation verified; not gameplay or signed-in visual testing",
-      "reader_facing_pack_rule": "Visible content and source hrefs use framework code; illustrative examples are invented and pack-neutral.",
+      "article_count": 9,
+      "sidebar_hash": "1daf2ffddd2affcc1fc2e6e00c545c0c66529cf7",
+      "scope": "Exact saved content and WordPress render; source-confirmed contracted behavior only, no live play or browser editor tests.",
+      "notes": [
+        "CanBeAssigned is retained but is not consulted by the inspected new-game assignment loop.",
+        "EffectDescription is a C# string[] but the generated editor metadata identifies it as a string; mismatch disclosed, no editor-behavior claim."
+      ],
       "owner_blobs": {
         "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
-        "wiki-table-of-contents-standard": "b523ec87430c400ea99acf6942be0ec387b4f1dd",
-        "wiki-content-and-publishing-architecture": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+        "wiki-table-of-contents-standard": "c2794e95a98e6d5335e7b79a1667f818c1dce5be",
+        "wiki-content-and-publishing-architecture": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da",
         "wiki-article-versioning": "35e189bb12f6d12c35725515f014c0b76d621db3",
         "github-and-source-control-strategy": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
         "wiki-research-standards": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
@@ -2131,8 +2338,8 @@
         "wiki-asset-namespace-standard": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
       }
     },
-    "type_count": 18,
-    "property_count": 66
+    "type_count": 20,
+    "property_count": 73
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -2416,6 +2623,36 @@
         "Bolt Projectile Graphic Binding Key",
         "Effect Animation Binding Key",
         "Impact Projectile Graphic Binding Key"
+      ]
+    },
+    "Item Flavors": {
+      "overview": 3145,
+      "property_pages": [
+        3146,
+        3148,
+        3151,
+        3152
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Symbol Name",
+        "Color",
+        "Name",
+        "Can Be Assigned"
+      ]
+    },
+    "Item Identifications": {
+      "overview": 3144,
+      "property_pages": [
+        3147,
+        3150,
+        3149
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Attribute Filter Binding Key",
+        "Interpolation Expression Attribute Names",
+        "Effect Description"
       ]
     }
   },
