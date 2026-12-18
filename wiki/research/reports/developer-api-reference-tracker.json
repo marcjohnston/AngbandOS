@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T19:44:55.825Z",
+  "verified_at": "2026-12-18T20:13:52.769Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "4aaf888c90ca3edcf418aa9b8a0ac6ffc56594f4",
+    "sidebar_hash": "08166efbec924a7c27231e5aa5f3b95171a5c582",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "4aaf888c90ca3edcf418aa9b8a0ac6ffc56594f4"
+    "sidebar_content_hash": "08166efbec924a7c27231e5aa5f3b95171a5c582"
   },
   "legacy_templates": {
     "888": "article",
@@ -649,6 +649,127 @@
           "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCategoryAttribute.cs",
           "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs"
         ]
+      },
+      {
+        "title": "GameDetails",
+        "slug": "game-details",
+        "wp_id": 5054,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5054&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/viewport-cues-and-converters-api.json",
+        "SourceCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "VerifiedCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "source_files": [
+          "AngbandOS.Interface/GameDetails.cs"
+        ]
+      },
+      {
+        "title": "BackgroundImageEnum",
+        "slug": "background-image-enum",
+        "wp_id": 5056,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5056&preview=true",
+        "status": "draft",
+        "members": 12,
+        "source_artifact": "wiki/api-reference/viewport-cues-and-converters-api.json",
+        "SourceCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "VerifiedCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "source_files": [
+          "AngbandOS.Interface/BackgroundImageEnum.cs",
+          "AngbandOS.Interface/IViewPort.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
+      },
+      {
+        "title": "MusicTrackEnum",
+        "slug": "music-track-enum",
+        "wp_id": 5055,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5055&preview=true",
+        "status": "draft",
+        "members": 9,
+        "source_artifact": "wiki/api-reference/viewport-cues-and-converters-api.json",
+        "SourceCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "VerifiedCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "source_files": [
+          "AngbandOS.Interface/MusicTrackEnum.cs",
+          "AngbandOS.Interface/IViewPort.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
+      },
+      {
+        "title": "SoundEffectEnum",
+        "slug": "sound-effect-enum",
+        "wp_id": 5057,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5057&preview=true",
+        "status": "draft",
+        "members": 126,
+        "source_artifact": "wiki/api-reference/viewport-cues-and-converters-api.json",
+        "SourceCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "VerifiedCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "source_files": [
+          "AngbandOS.Interface/SoundEffectEnum.cs",
+          "AngbandOS.Interface/IViewPort.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
+      },
+      {
+        "title": "NonDirectionalProjectileModeEnum",
+        "slug": "non-directional-projectile-mode-enum",
+        "wp_id": 5058,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5058&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/viewport-cues-and-converters-api.json",
+        "SourceCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "VerifiedCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "source_files": [
+          "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+          "AngbandOS.Core/Singletons/ProjectileScript.cs"
+        ]
+      },
+      {
+        "title": "IntegerToDecimalExpressionTypeConverter",
+        "slug": "integer-to-decimal-expression-type-converter",
+        "wp_id": 5059,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5059&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/viewport-cues-and-converters-api.json",
+        "SourceCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "VerifiedCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "source_files": [
+          "AngbandOS.Core.Expressions/IntegerToDecimalExpressionTypeConverter.cs",
+          "AngbandOS.Core.Expressions/Expression.cs"
+        ]
+      },
+      {
+        "title": "DecimalToIntegerExpressionTypeConverter",
+        "slug": "decimal-to-integer-expression-type-converter",
+        "wp_id": 5060,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5060&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/viewport-cues-and-converters-api.json",
+        "SourceCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "VerifiedCommitSha": "c7ee6b21751692985d719575a824b33fcbda818d",
+        "source_files": [
+          "AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs",
+          "AngbandOS.Core.Expressions/Expression.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -657,13 +778,14 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "GameDetails",
-      "BackgroundImageEnum",
-      "MusicTrackEnum",
-      "SoundEffectEnum",
-      "NonDirectionalProjectileModeEnum",
-      "IntegerToDecimalExpressionTypeConverter",
-      "DecimalToIntegerExpressionTypeConverter"
+      "ReplayVerificationFailureException",
+      "InvalidStepSeedReplayVerificationFailureException",
+      "ColorEnum",
+      "JustificationsEnum",
+      "IntegerFactorParser",
+      "DecimalFactorParser",
+      "BooleanFactorParser",
+      "ParenthesisFactorParser"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -675,16 +797,17 @@
       "wiki/api-reference/host-contracts-api.json",
       "wiki/api-reference/grammar-and-metadata-api.json",
       "wiki/api-reference/expression-nodes-and-annotations-api.json",
-      "wiki/api-reference/game-configuration-and-support-api.json"
+      "wiki/api-reference/game-configuration-and-support-api.json",
+      "wiki/api-reference/viewport-cues-and-converters-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/game-configuration-and-support-api.json",
-      "verified_at": "2026-12-18T19:44:55.825Z",
-      "new_types": 5,
-      "new_members": 136,
-      "type_count": 31,
-      "member_count": 267,
-      "scope": "GameConfiguration: 120 properties and four constructor/method declarations on one QA type page; four supporting types completed. Exact content and rendered checks, linked index and sidebar. No runtime execution or production changes."
+      "source": "wiki/api-reference/viewport-cues-and-converters-api.json",
+      "verified_at": "2026-12-18T20:13:52.769Z",
+      "new_types": 7,
+      "new_members": 163,
+      "type_count": 38,
+      "member_count": 430,
+      "scope": "GameDetails, viewport and projectile mode enums including 126 exact sound identifiers, plus two expression converters. Exact drafts and render, linked type index and sidebar verified. No media playback or runtime execution."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
