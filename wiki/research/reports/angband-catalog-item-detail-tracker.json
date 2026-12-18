@@ -3953,8 +3953,8 @@
     {
       "class": "Swords",
       "parent_id": 2663,
-      "articles": 14,
-      "state": "all-ordinary-swords-verified-and-linked-fixed-artifacts-pending",
+      "articles": 44,
+      "state": "all-ordinary-and-fixed-sword-detail-drafts-verified-and-linked",
       "ordinary_records": [
         {
           "name": "Dagger",
@@ -4015,124 +4015,154 @@
       ],
       "fixed_artifacts": [
         {
-          "name": "'Angrist'",
-          "source_line": 180
-        },
-        {
-          "name": "'Narthanc'",
-          "source_line": 198
-        },
-        {
-          "name": "'Nimthanc'",
-          "source_line": 212
-        },
-        {
-          "name": "'Dethanc'",
-          "source_line": 226
-        },
-        {
-          "name": "of Rilia",
-          "source_line": 240
-        },
-        {
-          "name": "'Belangil'",
-          "source_line": 257
-        },
-        {
-          "name": "of Azaghâl",
-          "source_line": 273
-        },
-        {
-          "name": "of Maedhros",
-          "source_line": 290
-        },
-        {
-          "name": "'Forasgil'",
-          "source_line": 306
-        },
-        {
-          "name": "'Careth Asdriag'",
-          "source_line": 319
-        },
-        {
-          "name": "'Sting'",
-          "source_line": 336
-        },
-        {
-          "name": "'Dagmor'",
-          "source_line": 355
-        },
-        {
-          "name": "'Gondricam'",
-          "source_line": 370
-        },
-        {
-          "name": "'Haradekket'",
-          "source_line": 385
-        },
-        {
-          "name": "'Ringil'",
-          "source_line": 401
-        },
-        {
-          "name": "'Andúril'",
-          "source_line": 423
-        },
-        {
-          "name": "'Anguirel'",
-          "source_line": 444
-        },
-        {
-          "name": "'Elvagil'",
-          "source_line": 462
-        },
-        {
-          "name": "'Aranrúth'",
-          "source_line": 477
-        },
-        {
-          "name": "'Glamdring'",
-          "source_line": 495
-        },
-        {
-          "name": "'Aeglin'",
-          "source_line": 512
-        },
-        {
-          "name": "'Orcrist'",
-          "source_line": 530
-        },
-        {
-          "name": "'Calris'",
+          "title": "Bastard Sword ‘Calris’",
+          "id": 4853,
           "source_line": 547
         },
         {
-          "name": "of Éowyn",
+          "title": "Bastard Sword of Éowyn",
+          "id": 4856,
           "source_line": 567
         },
         {
-          "name": "'Aglarang'",
-          "source_line": 585
+          "title": "Blade of Chaos ‘Doomcaller’",
+          "id": 4858,
+          "source_line": 677
         },
         {
-          "name": "'Gurthang'",
-          "source_line": 599
+          "title": "Broad Sword ‘Aeglin’",
+          "id": 4852,
+          "source_line": 512
         },
         {
-          "name": "'Zarcuthra'",
-          "source_line": 616
+          "title": "Broad Sword ‘Aranrúth’",
+          "id": 4850,
+          "source_line": 477
         },
         {
-          "name": "'Mormegil'",
-          "source_line": 640
+          "title": "Broad Sword ‘Glamdring’",
+          "id": 4849,
+          "source_line": 495
         },
         {
-          "name": "'Crisdurian'",
+          "title": "Broad Sword ‘Orcrist’",
+          "id": 4854,
+          "source_line": 530
+        },
+        {
+          "title": "Cutlass ‘Gondricam’",
+          "id": 4846,
+          "source_line": 370
+        },
+        {
+          "title": "Dagger ‘Angrist’",
+          "id": 4832,
+          "source_line": 180
+        },
+        {
+          "title": "Dagger ‘Belangil’",
+          "id": 4837,
+          "source_line": 257
+        },
+        {
+          "title": "Dagger ‘Dethanc’",
+          "id": 4835,
+          "source_line": 226
+        },
+        {
+          "title": "Dagger ‘Narthanc’",
+          "id": 4833,
+          "source_line": 198
+        },
+        {
+          "title": "Dagger ‘Nimthanc’",
+          "id": 4836,
+          "source_line": 212
+        },
+        {
+          "title": "Dagger of Rilia",
+          "id": 4834,
+          "source_line": 240
+        },
+        {
+          "title": "Executioner's Sword ‘Crisdurian’",
+          "id": 4860,
           "source_line": 658
         },
         {
-          "name": "'Doomcaller'",
-          "source_line": 677
+          "title": "Katana ‘Aglarang’",
+          "id": 4855,
+          "source_line": 585
+        },
+        {
+          "title": "Long Sword ‘Andúril’",
+          "id": 4848,
+          "source_line": 423
+        },
+        {
+          "title": "Long Sword ‘Anguirel’",
+          "id": 4847,
+          "source_line": 444
+        },
+        {
+          "title": "Long Sword ‘Elvagil’",
+          "id": 4851,
+          "source_line": 462
+        },
+        {
+          "title": "Long Sword ‘Ringil’",
+          "id": 4843,
+          "source_line": 401
+        },
+        {
+          "title": "Main Gauche of Azaghâl",
+          "id": 4839,
+          "source_line": 273
+        },
+        {
+          "title": "Main Gauche of Maedhros",
+          "id": 4841,
+          "source_line": 290
+        },
+        {
+          "title": "Rapier ‘Careth Asdriag’",
+          "id": 4838,
+          "source_line": 319
+        },
+        {
+          "title": "Rapier ‘Forasgil’",
+          "id": 4840,
+          "source_line": 306
+        },
+        {
+          "title": "Scimitar ‘Haradekket’",
+          "id": 4844,
+          "source_line": 385
+        },
+        {
+          "title": "Short Sword ‘Dagmor’",
+          "id": 4845,
+          "source_line": 355
+        },
+        {
+          "title": "Short Sword ‘Sting’",
+          "id": 4842,
+          "source_line": 336
+        },
+        {
+          "title": "Zweihander ‘Gurthang’",
+          "id": 4857,
+          "source_line": 599
+        },
+        {
+          "title": "Zweihander ‘Mormegil’",
+          "id": 4861,
+          "source_line": 640
+        },
+        {
+          "title": "Zweihander ‘Zarcuthra’",
+          "id": 4859,
+          "source_line": 616
         }
       ],
       "ordinary_count": 14,
@@ -6610,7 +6640,1416 @@
             ]
           ],
           "planned_path": "/angband-catalog/swords/blade-of-chaos/"
+        },
+        {
+          "identity": "artifact:sword:calris",
+          "item": "Bastard Sword ‘Calris’",
+          "wp_id": 4853,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            547,
+            565
+          ],
+          "directives": [
+            "name:'Calris'",
+            "base-object:sword:Bastard Sword",
+            "level:30",
+            "weight:140",
+            "cost:100000",
+            "alloc:7:30 to 127",
+            "attack:3d7:0:20",
+            "armor:0:0",
+            "flags:AGGRAVATE",
+            "values:CON[5] | RES_DISEN[1]",
+            "slay:DRAGON_5",
+            "slay:EVIL_2",
+            "slay:DEMON_3",
+            "slay:TROLL_3",
+            "curse:air swing:30",
+            "desc:This sword has runes of power incused on its ornate hilt, and a single",
+            "desc: blood channel that gleams coldly blue as you grasp this mighty weapon of",
+            "desc: peril."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L547-L565",
+            "lib/gamedata/object.txt#L767-L777",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L112-L119",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L76-L83",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/curse.txt#L388-L394"
+          ],
+          "planned_path": "/angband-catalog/swords/calris/",
+          "base_kind": "Bastard Sword"
+        },
+        {
+          "identity": "artifact:sword:eowyn",
+          "item": "Bastard Sword of Éowyn",
+          "wp_id": 4856,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            567,
+            583
+          ],
+          "directives": [
+            "name:of Éowyn",
+            "base-object:sword:Bastard Sword",
+            "level:30",
+            "weight:140",
+            "cost:120000",
+            "alloc:3:30 to 127",
+            "attack:4d4:12:16",
+            "armor:0:0",
+            "flags:PROT_FEAR",
+            "values:STR[4] | STEALTH[2] | RES_NETHER[1] | RES_DARK[1] | RES_COLD[1]",
+            "slay:EVIL_2",
+            "slay:UNDEAD_5",
+            "slay:GIANT_3",
+            "slay:ANIMAL_2",
+            "desc:The blade of the legendary Shieldmaiden of Rohan, who slew the foul",
+            "desc: steed of the Morgul-lord before striking down the mighty Witch-king",
+            "desc: himself, whom no mortal man could hinder."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L567-L583",
+            "lib/gamedata/object.txt#L767-L777",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L31-L38",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L121-L128",
+            "lib/gamedata/slay.txt#L67-L74",
+            "lib/gamedata/slay.txt#L40-L47"
+          ],
+          "planned_path": "/angband-catalog/swords/eowyn/",
+          "base_kind": "Bastard Sword"
+        },
+        {
+          "identity": "artifact:sword:doomcaller",
+          "item": "Blade of Chaos ‘Doomcaller’",
+          "wp_id": 4858,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            677,
+            696
+          ],
+          "directives": [
+            "name:'Doomcaller'",
+            "base-object:sword:Blade of Chaos",
+            "level:70",
+            "weight:180",
+            "cost:200000",
+            "alloc:4:70 to 127",
+            "attack:4d7:18:28",
+            "armor:0:-50",
+            "flags:FREE_ACT | SEE_INVIS | TELEPATHY | AGGRAVATE",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_CHAOS[1]",
+            "brand:COLD_3",
+            "slay:ANIMAL_2",
+            "slay:DRAGON_5",
+            "slay:EVIL_2",
+            "slay:TROLL_3",
+            "slay:DEMON_3",
+            "desc:This weapon of wrath, wrought by a desperate berserker gang, dives hungrily",
+            "desc: into the yielding flesh of your enemies.  You yourself fall under the",
+            "desc: shadow of death even as you inflict wounds that will not heal."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L677-L696",
+            "lib/gamedata/object.txt#L813-L824",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L52-L59",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L40-L47",
+            "lib/gamedata/slay.txt#L112-L119",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/slay.txt#L76-L83"
+          ],
+          "planned_path": "/angband-catalog/swords/doomcaller/",
+          "base_kind": "Blade of Chaos"
+        },
+        {
+          "identity": "artifact:sword:aeglin",
+          "item": "Broad Sword ‘Aeglin’",
+          "wp_id": 4852,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            512,
+            528
+          ],
+          "directives": [
+            "name:'Aeglin'",
+            "base-object:sword:Broad Sword",
+            "level:20",
+            "weight:150",
+            "cost:45000",
+            "alloc:3:20 to 100",
+            "attack:2d5:12:16",
+            "armor:0:0",
+            "flags:BLESSED | PROT_BLIND | SLOW_DIGEST",
+            "values:SEARCH[1] | LIGHT[1] | RES_ELEC[1]",
+            "brand:ELEC_3",
+            "slay:ORC_3",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "desc:Companion to Orcrist and Glamdring, and like them long lost, this sword is",
+            "desc: continually covered in tiny arcs of captive lightning that flash and dance",
+            "desc: eerily in the globes of light they create."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L512-L528",
+            "lib/gamedata/object.txt#L756-L765",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L35-L41",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L49-L56",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/slay.txt#L67-L74"
+          ],
+          "planned_path": "/angband-catalog/swords/aeglin/",
+          "base_kind": "Broad Sword"
+        },
+        {
+          "identity": "artifact:sword:aranruth",
+          "item": "Broad Sword ‘Aranrúth’",
+          "wp_id": 4850,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            477,
+            493
+          ],
+          "directives": [
+            "name:'Aranrúth'",
+            "base-object:sword:Broad Sword",
+            "level:20",
+            "weight:150",
+            "cost:50000",
+            "alloc:2:20 to 100",
+            "attack:3d5:20:12",
+            "armor:0:0",
+            "flags:FREE_ACT | FEATHER | SLOW_DIGEST",
+            "values:DEX[4] | RES_COLD[1]",
+            "slay:DEMON_3",
+            "slay:ORC_3",
+            "act:COLD_BOLT2",
+            "time:50",
+            "desc:The beautiful sword of Thingol, justly named \"King's Ire\".  It glistens",
+            "desc: icy enough to freeze the hearts of demons, and you feel supple and",
+            "desc: lightfooted as you clasp its hilt of gold and silver inlay."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L477-L493",
+            "lib/gamedata/object.txt#L756-L765",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L76-L83",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L49-L56",
+            "lib/gamedata/activation.txt#L948-L954",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/effect-handler-attack.c#L594-L674",
+            "src/cmd-obj.c#L872-L898",
+            "src/obj-util.c#L1113-L1182"
+          ],
+          "planned_path": "/angband-catalog/swords/aranruth/",
+          "base_kind": "Broad Sword"
+        },
+        {
+          "identity": "artifact:sword:glamdring",
+          "item": "Broad Sword ‘Glamdring’",
+          "wp_id": 4849,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            495,
+            510
+          ],
+          "directives": [
+            "name:'Glamdring'",
+            "base-object:sword:Broad Sword",
+            "level:20",
+            "weight:150",
+            "cost:40000",
+            "alloc:5:20 to 80",
+            "attack:2d5:10:15",
+            "armor:0:0",
+            "flags:BLESSED | SLOW_DIGEST",
+            "values:SEARCH[1] | LIGHT[1] | RES_FIRE[1] | RES_LIGHT[1]",
+            "brand:FIRE_3",
+            "slay:ORC_3",
+            "slay:DEMON_3",
+            "slay:EVIL_2",
+            "desc:This fiery, shining blade, mate to Orcrist, earned its sobriquet \"Beater\"",
+            "desc: from dying orcs who dared to behold hidden Gondolin."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L495-L510",
+            "lib/gamedata/object.txt#L756-L765",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L43-L50",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L49-L56",
+            "lib/gamedata/slay.txt#L76-L83",
+            "lib/gamedata/slay.txt#L31-L38"
+          ],
+          "planned_path": "/angband-catalog/swords/glamdring/",
+          "base_kind": "Broad Sword"
+        },
+        {
+          "identity": "artifact:sword:orcrist",
+          "item": "Broad Sword ‘Orcrist’",
+          "wp_id": 4854,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            530,
+            545
+          ],
+          "directives": [
+            "name:'Orcrist'",
+            "base-object:sword:Broad Sword",
+            "level:20",
+            "weight:150",
+            "cost:40000",
+            "alloc:5:20 to 80",
+            "attack:2d5:10:15",
+            "armor:0:0",
+            "flags:BLESSED | SLOW_DIGEST",
+            "values:SEARCH[1] | LIGHT[1] | RES_COLD[1] | RES_DARK[1]",
+            "brand:COLD_3",
+            "slay:EVIL_2",
+            "slay:ORC_3",
+            "slay:DRAGON_3",
+            "desc:This coldly gleaming blade, mate to Glamdring, is called simply \"Biter\"",
+            "desc: by orcs who came to know its power all too well."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L530-L545",
+            "lib/gamedata/object.txt#L756-L765",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L52-L59",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L49-L56",
+            "lib/gamedata/slay.txt#L85-L92"
+          ],
+          "planned_path": "/angband-catalog/swords/orcrist/",
+          "base_kind": "Broad Sword"
+        },
+        {
+          "identity": "artifact:sword:gondricam",
+          "item": "Cutlass ‘Gondricam’",
+          "wp_id": 4846,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            370,
+            383
+          ],
+          "directives": [
+            "name:'Gondricam'",
+            "base-object:sword:Cutlass",
+            "level:20",
+            "weight:110",
+            "cost:28000",
+            "alloc:12:20 to 65",
+            "attack:1d8:10:11",
+            "armor:0:50",
+            "flags:FEATHER | SEE_INVIS | REGEN | FREE_ACT",
+            "values:DEX[4] | STEALTH[2]",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "desc:Famed sea-defender of Lebennin.  A short, slightly curved chopping blade",
+            "desc: with a perfect edge shining cleanly in the sun, an object of hate to the",
+            "desc: men of Umbar who met it in combat."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L370-L383",
+            "lib/gamedata/object.txt#L710-L720",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125"
+          ],
+          "planned_path": "/angband-catalog/swords/gondricam/",
+          "base_kind": "Cutlass"
+        },
+        {
+          "identity": "artifact:sword:angrist",
+          "item": "Dagger ‘Angrist’",
+          "wp_id": 4832,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            180,
+            196
+          ],
+          "directives": [
+            "name:'Angrist'",
+            "base-object:sword:Dagger",
+            "level:20",
+            "weight:12",
+            "cost:100000",
+            "alloc:2:60 to 100",
+            "attack:2d7:18:16",
+            "armor:0:5",
+            "flags:FREE_ACT | SUST_DEX",
+            "values:DEX[4] | RES_ACID[1] | RES_DARK[1]",
+            "brand:ACID_3",
+            "slay:EVIL_2",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:Forged by Telchar, greatest of Dwarven smiths, and used by Beren to gouge",
+            "desc: a Silmaril out of Morgoth's crown, this long chopping dagger slices",
+            "desc: through ordinary metal as easily as its name, \"Iron Cleaver\", suggests."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L180-L196",
+            "lib/gamedata/object.txt#L665-L675",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "src/player-attack.c#L64-L77",
+            "lib/gamedata/brand.txt#L27-L33",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/slay.txt#L49-L56"
+          ],
+          "planned_path": "/angband-catalog/swords/angrist/",
+          "base_kind": "Dagger"
+        },
+        {
+          "identity": "artifact:sword:belangil",
+          "item": "Dagger ‘Belangil’",
+          "wp_id": 4837,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            257,
+            271
+          ],
+          "directives": [
+            "name:'Belangil'",
+            "base-object:sword:Dagger",
+            "level:10",
+            "weight:12",
+            "cost:40000",
+            "alloc:2:10 to 80",
+            "attack:3d4:16:14",
+            "armor:0:0",
+            "flags:SEE_INVIS | SLOW_DIGEST | REGEN",
+            "values:DEX[2] | RES_COLD[1]",
+            "brand:COLD_3",
+            "act:COLD_BALL50",
+            "time:5+d5",
+            "desc:A frosty dagger wreathed in a nimbus of ice with a hilt of elk horn and",
+            "desc: an edge to wound the wind."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L257-L271",
+            "lib/gamedata/object.txt#L665-L675",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "src/player-attack.c#L64-L77",
+            "lib/gamedata/brand.txt#L52-L59",
+            "src/obj-slays.c",
+            "lib/gamedata/activation.txt#L963-L969",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/effect-handler-attack.c#L594-L674",
+            "src/cmd-obj.c#L872-L898",
+            "src/obj-util.c#L1113-L1182"
+          ],
+          "planned_path": "/angband-catalog/swords/belangil/",
+          "base_kind": "Dagger"
+        },
+        {
+          "identity": "artifact:sword:dethanc",
+          "item": "Dagger ‘Dethanc’",
+          "wp_id": 4835,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            226,
+            238
+          ],
+          "directives": [
+            "name:'Dethanc'",
+            "base-object:sword:Dagger",
+            "level:1",
+            "weight:12",
+            "cost:13000",
+            "alloc:40:1 to 50",
+            "attack:1d4:9:12",
+            "armor:0:10",
+            "values:RES_ELEC[1]",
+            "brand:ELEC_3",
+            "act:ELEC_BOLT",
+            "time:6+d6",
+            "desc:In this dagger is bound the very force of lightning."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L226-L238",
+            "lib/gamedata/object.txt#L665-L675",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "src/player-attack.c#L64-L77",
+            "lib/gamedata/brand.txt#L35-L41",
+            "src/obj-slays.c",
+            "lib/gamedata/activation.txt#L1015-L1021",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/effect-handler-attack.c#L594-L674",
+            "src/cmd-obj.c#L872-L898",
+            "src/obj-util.c#L1113-L1182"
+          ],
+          "planned_path": "/angband-catalog/swords/dethanc/",
+          "base_kind": "Dagger"
+        },
+        {
+          "identity": "artifact:sword:narthanc",
+          "item": "Dagger ‘Narthanc’",
+          "wp_id": 4833,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            198,
+            210
+          ],
+          "directives": [
+            "name:'Narthanc'",
+            "base-object:sword:Dagger",
+            "level:1",
+            "weight:12",
+            "cost:12000",
+            "alloc:40:1 to 50",
+            "attack:1d4:9:12",
+            "armor:0:10",
+            "values:RES_FIRE[1]",
+            "brand:FIRE_3",
+            "act:FIRE_BOLT",
+            "time:8+d8",
+            "desc:Instead of a blade, a flame seems to emerge from this dagger's hilt."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L198-L210",
+            "lib/gamedata/object.txt#L665-L675",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "src/player-attack.c#L64-L77",
+            "lib/gamedata/brand.txt#L43-L50",
+            "src/obj-slays.c",
+            "lib/gamedata/activation.txt#L888-L894",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/effect-handler-attack.c#L594-L674",
+            "src/cmd-obj.c#L872-L898",
+            "src/obj-util.c#L1113-L1182"
+          ],
+          "planned_path": "/angband-catalog/swords/narthanc/",
+          "base_kind": "Dagger"
+        },
+        {
+          "identity": "artifact:sword:nimthanc",
+          "item": "Dagger ‘Nimthanc’",
+          "wp_id": 4836,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            212,
+            224
+          ],
+          "directives": [
+            "name:'Nimthanc'",
+            "base-object:sword:Dagger",
+            "level:1",
+            "weight:12",
+            "cost:11000",
+            "alloc:40:1 to 50",
+            "attack:1d4:9:12",
+            "armor:0:10",
+            "values:RES_COLD[1]",
+            "brand:COLD_3",
+            "act:COLD_BOLT",
+            "time:7+d8",
+            "desc:From the hilt of this dagger springs not so much a blade as an icicle."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L212-L224",
+            "lib/gamedata/object.txt#L665-L675",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "src/player-attack.c#L64-L77",
+            "lib/gamedata/brand.txt#L52-L59",
+            "src/obj-slays.c",
+            "lib/gamedata/activation.txt#L940-L946",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/effect-handler-attack.c#L594-L674",
+            "src/cmd-obj.c#L872-L898",
+            "src/obj-util.c#L1113-L1182"
+          ],
+          "planned_path": "/angband-catalog/swords/nimthanc/",
+          "base_kind": "Dagger"
+        },
+        {
+          "identity": "artifact:sword:rilia",
+          "item": "Dagger of Rilia",
+          "wp_id": 4834,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            240,
+            255
+          ],
+          "directives": [
+            "name:of Rilia",
+            "base-object:sword:Dagger",
+            "level:5",
+            "weight:12",
+            "cost:15000",
+            "alloc:5:5 to 75",
+            "attack:2d4:14:13",
+            "armor:0:0",
+            "values:RES_POIS[1] | RES_DISEN[1]",
+            "slay:ORC_3",
+            "slay:TROLL_3",
+            "brand:POIS_3",
+            "act:STINKING_CLOUD",
+            "time:4+d4",
+            "desc:A large stiletto dagger that glistens with odorless poison, to which the",
+            "desc: wearer seems oddly immune."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L240-L255",
+            "lib/gamedata/object.txt#L665-L675",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "src/player-attack.c#L64-L77",
+            "lib/gamedata/brand.txt#L61-L67",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L49-L56",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/activation.txt#L1104-L1110",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/effect-handler-attack.c#L594-L674",
+            "src/cmd-obj.c#L872-L898",
+            "src/obj-util.c#L1113-L1182"
+          ],
+          "planned_path": "/angband-catalog/swords/rilia/",
+          "base_kind": "Dagger"
+        },
+        {
+          "identity": "artifact:sword:crisdurian",
+          "item": "Executioner's Sword ‘Crisdurian’",
+          "wp_id": 4860,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            658,
+            675
+          ],
+          "directives": [
+            "name:'Crisdurian'",
+            "base-object:sword:Executioner's Sword",
+            "level:40",
+            "weight:260",
+            "cost:100000",
+            "alloc:4:40 to 127",
+            "attack:4d6:18:19",
+            "armor:0:0",
+            "flags:SEE_INVIS",
+            "slay:DRAGON_3",
+            "slay:EVIL_2",
+            "slay:UNDEAD_3",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "slay:ORC_3",
+            "desc:A giant's weapon, with a long blade tall and straight thrusting out from a",
+            "desc: massive double-pronged hilt.  On its blade are written doomspells against",
+            "desc: both the living and undead."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L658-L675",
+            "lib/gamedata/object.txt#L802-L811",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L85-L92",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L94-L101",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/slay.txt#L67-L74",
+            "lib/gamedata/slay.txt#L49-L56"
+          ],
+          "planned_path": "/angband-catalog/swords/crisdurian/",
+          "base_kind": "Executioner's Sword"
+        },
+        {
+          "identity": "artifact:sword:aglarang",
+          "item": "Katana ‘Aglarang’",
+          "wp_id": 4855,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            585,
+            597
+          ],
+          "directives": [
+            "name:'Aglarang'",
+            "base-object:sword:Katana",
+            "level:30",
+            "weight:50",
+            "cost:40000",
+            "alloc:4:30 to 100",
+            "attack:6d6:10:10",
+            "armor:0:0",
+            "flags:SUST_DEX",
+            "values:SPEED[5] | DEX[5] | BLOWS[1]",
+            "desc:An utterly perfect, cleanly chiseled sword, with an edge that effortlessly",
+            "desc: slices rock and bone, and spells to render the wearer lithe and nimble.",
+            "desc:  It is combat incarnate."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L585-L597",
+            "lib/gamedata/object.txt#L779-L789",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125"
+          ],
+          "planned_path": "/angband-catalog/swords/aglarang/",
+          "base_kind": "Katana"
+        },
+        {
+          "identity": "artifact:sword:anduril",
+          "item": "Long Sword ‘Andúril’",
+          "wp_id": 4848,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            423,
+            442
+          ],
+          "directives": [
+            "name:'Andúril'",
+            "base-object:sword:Long Sword",
+            "level:35",
+            "weight:130",
+            "cost:80000",
+            "alloc:3:20 to 127",
+            "attack:3d5:10:15",
+            "armor:0:10",
+            "flags:PROT_FEAR | FREE_ACT | BLESSED | SUST_STR | SUST_DEX | SEE_INVIS",
+            "values:STR[4] | DEX[4] | RES_FIRE[1] | RES_DISEN[1]",
+            "brand:FIRE_3",
+            "slay:EVIL_2",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "slay:UNDEAD_3",
+            "act:FIRE_BALL72",
+            "time:40",
+            "desc:The famed \"Flame of the West\", the Sword that was Broken and is forged",
+            "desc: again.  It glows with the essence of fire, its wearer is mighty in combat,",
+            "desc: and no creature of Sauron can withstand it."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L423-L442",
+            "lib/gamedata/object.txt#L744-L754",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L43-L50",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/slay.txt#L49-L56",
+            "lib/gamedata/slay.txt#L94-L101",
+            "lib/gamedata/activation.txt#L910-L916",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/effect-handler-attack.c#L594-L674",
+            "src/cmd-obj.c#L872-L898",
+            "src/obj-util.c#L1113-L1182"
+          ],
+          "planned_path": "/angband-catalog/swords/anduril/",
+          "base_kind": "Long Sword"
+        },
+        {
+          "identity": "artifact:sword:anguirel",
+          "item": "Long Sword ‘Anguirel’",
+          "wp_id": 4847,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            444,
+            460
+          ],
+          "directives": [
+            "name:'Anguirel'",
+            "base-object:sword:Long Sword",
+            "level:20",
+            "weight:130",
+            "cost:40000",
+            "alloc:3:20 to 127",
+            "attack:2d5:10:12",
+            "armor:0:0",
+            "flags:AGGRAVATE | FREE_ACT | SEE_INVIS",
+            "values:SPEED[3] | STR[2] | CON[2] | BLOWS[1] | LIGHT[1] | ",
+            "values:RES_ELEC[1] | RES_LIGHT[1] | RES_DARK[1]",
+            "brand:POIS_3",
+            "slay:EVIL_2",
+            "slay:DEMON_3",
+            "desc:This black blade was forged of meteoric iron by Eöl the Dark Elf.  It is",
+            "desc: imbued with the malice of its maker; as dangerous to its wielder as it is",
+            "desc: deadly to his foes."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L444-L460",
+            "lib/gamedata/object.txt#L744-L754",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L61-L67",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L76-L83"
+          ],
+          "planned_path": "/angband-catalog/swords/anguirel/",
+          "base_kind": "Long Sword"
+        },
+        {
+          "identity": "artifact:sword:elvagil",
+          "item": "Long Sword ‘Elvagil’",
+          "wp_id": 4851,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            462,
+            475
+          ],
+          "directives": [
+            "name:'Elvagil'",
+            "base-object:sword:Long Sword",
+            "level:1",
+            "weight:130",
+            "cost:30000",
+            "alloc:50:10 to 50",
+            "attack:2d5:12:12",
+            "armor:0:0",
+            "flags:FEATHER | SEE_INVIS",
+            "values:DEX[2] | STEALTH[2]",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:The \"Singing Blade\", whose wearer can slay Orcs and Trolls in the hidden",
+            "desc: and secret places of the earth."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L462-L475",
+            "lib/gamedata/object.txt#L744-L754",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L58-L65",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L49-L56"
+          ],
+          "planned_path": "/angband-catalog/swords/elvagil/",
+          "base_kind": "Long Sword"
+        },
+        {
+          "identity": "artifact:sword:ringil",
+          "item": "Long Sword ‘Ringil’",
+          "wp_id": 4843,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            401,
+            421
+          ],
+          "directives": [
+            "name:'Ringil'",
+            "base-object:sword:Long Sword",
+            "level:40",
+            "weight:130",
+            "cost:300000",
+            "alloc:1:20 to 127",
+            "attack:4d5:22:25",
+            "armor:0:0",
+            "flags:PROT_FEAR | BLESSED | FREE_ACT | SEE_INVIS | SLOW_DIGEST | REGEN",
+            "values:SPEED[10] | LIGHT[1] | RES_COLD[1] | RES_LIGHT[1]",
+            "brand:COLD_3",
+            "slay:EVIL_2",
+            "slay:UNDEAD_3",
+            "slay:TROLL_3",
+            "slay:DEMON_5",
+            "act:COLD_BALL100",
+            "time:40",
+            "desc:The weapon of Fingolfin, High King of the Noldor; it shines like a column",
+            "desc: of ice lit by light unquenchable.  Morgoth came but unwillingly to meet it",
+            "desc: of old; his lame foot will remind him of its might should he face it",
+            "desc: again."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L401-L421",
+            "lib/gamedata/object.txt#L744-L754",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L52-L59",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L94-L101",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/slay.txt#L103-L110",
+            "lib/gamedata/activation.txt#L971-L977",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/effect-handler-attack.c#L594-L674",
+            "src/cmd-obj.c#L872-L898",
+            "src/obj-util.c#L1113-L1182"
+          ],
+          "planned_path": "/angband-catalog/swords/ringil/",
+          "base_kind": "Long Sword"
+        },
+        {
+          "identity": "artifact:sword:azaghal",
+          "item": "Main Gauche of Azaghâl",
+          "wp_id": 4839,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            273,
+            288
+          ],
+          "directives": [
+            "name:of Azaghâl",
+            "base-object:sword:Main Gauche",
+            "level:18",
+            "weight:30",
+            "cost:50000",
+            "alloc:3:18 to 100",
+            "attack:2d5:12:14",
+            "armor:0:0",
+            "flags:PROT_FEAR",
+            "values:RES_FIRE[3] | RES_ACID[1]",
+            "slay:DRAGON_5",
+            "desc:Azaghâl, Dwarf-king of Belegost, fell before Glaurung in the Battle",
+            "desc: of Unnumbered Tears.  With his final breath, Azaghâl plunged this",
+            "desc: blade into Glaurung's belly with such a blow that the Father of Dragons",
+            "desc: fled the field with all his kin, and was at first believed to be mortally",
+            "desc: wounded."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L273-L288",
+            "lib/gamedata/object.txt#L677-L686",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L112-L119",
+            "src/obj-slays.c"
+          ],
+          "planned_path": "/angband-catalog/swords/azaghal/",
+          "base_kind": "Main Gauche"
+        },
+        {
+          "identity": "artifact:sword:maedhros",
+          "item": "Main Gauche of Maedhros",
+          "wp_id": 4841,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            290,
+            304
+          ],
+          "directives": [
+            "name:of Maedhros",
+            "base-object:sword:Main Gauche",
+            "level:15",
+            "weight:30",
+            "cost:20000",
+            "alloc:3:15 to 65",
+            "attack:2d6:12:15",
+            "armor:0:0",
+            "flags:FREE_ACT | SEE_INVIS",
+            "values:INT[3] | DEX[3]",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "desc:A short thrusting blade with a large guard worn by the eldest son of",
+            "desc: Fëanor, Maedhros the Tall, who lost his right hand while escaping",
+            "desc: from Angband."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L290-L304",
+            "lib/gamedata/object.txt#L677-L686",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L58-L65",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L67-L74"
+          ],
+          "planned_path": "/angband-catalog/swords/maedhros/",
+          "base_kind": "Main Gauche"
+        },
+        {
+          "identity": "artifact:sword:careth-asdriag",
+          "item": "Rapier ‘Careth Asdriag’",
+          "wp_id": 4838,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            319,
+            334
+          ],
+          "directives": [
+            "name:'Careth Asdriag'",
+            "base-object:sword:Rapier",
+            "level:15",
+            "weight:40",
+            "cost:25000",
+            "alloc:10:15 to 80",
+            "attack:2d6:16:12",
+            "armor:0:0",
+            "values:BLOWS[1] | STR[2] | DEX[2] | CON[2]",
+            "slay:DRAGON_3",
+            "slay:ANIMAL_2",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "slay:ORC_3",
+            "desc:An heirloom of the dauntless Lords of Rhûn far to the east, and a name",
+            "desc: of dismay to creatures natural and unnatural."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L319-L334",
+            "lib/gamedata/object.txt#L688-L697",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L85-L92",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L40-L47",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/slay.txt#L67-L74",
+            "lib/gamedata/slay.txt#L49-L56"
+          ],
+          "planned_path": "/angband-catalog/swords/careth-asdriag/",
+          "base_kind": "Rapier"
+        },
+        {
+          "identity": "artifact:sword:forasgil",
+          "item": "Rapier ‘Forasgil’",
+          "wp_id": 4840,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            306,
+            317
+          ],
+          "directives": [
+            "name:'Forasgil'",
+            "base-object:sword:Rapier",
+            "level:1",
+            "weight:40",
+            "cost:15000",
+            "alloc:38:5 to 50",
+            "attack:1d12:12:19",
+            "armor:0:0",
+            "values:LIGHT[1] | RES_COLD[1] | RES_LIGHT[1]",
+            "brand:COLD_3",
+            "slay:ANIMAL_2",
+            "desc:A slender, tapered needle of ice that coldly grips its impaled prey."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L306-L317",
+            "lib/gamedata/object.txt#L688-L697",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L52-L59",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L40-L47"
+          ],
+          "planned_path": "/angband-catalog/swords/forasgil/",
+          "base_kind": "Rapier"
+        },
+        {
+          "identity": "artifact:sword:haradekket",
+          "item": "Scimitar ‘Haradekket’",
+          "wp_id": 4844,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            385,
+            399
+          ],
+          "directives": [
+            "name:'Haradekket'",
+            "base-object:sword:Scimitar",
+            "level:20",
+            "weight:130",
+            "cost:30000",
+            "alloc:7:20 to 80",
+            "attack:4d2:9:11",
+            "armor:0:0",
+            "flags:SEE_INVIS",
+            "values:DEX[2] | BLOWS[2]",
+            "slay:ANIMAL_2",
+            "slay:EVIL_2",
+            "slay:UNDEAD_3",
+            "desc:A damascened scimitar that hefts with wondrous ease.  Famed in song",
+            "desc: as the \"Sickle of Harad\", and a deadly foe to the undead."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L385-L399",
+            "lib/gamedata/object.txt#L733-L742",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L40-L47",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L94-L101"
+          ],
+          "planned_path": "/angband-catalog/swords/haradekket/",
+          "base_kind": "Scimitar"
+        },
+        {
+          "identity": "artifact:sword:dagmor",
+          "item": "Short Sword ‘Dagmor’",
+          "wp_id": 4845,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            355,
+            368
+          ],
+          "directives": [
+            "name:'Dagmor'",
+            "base-object:sword:Short Sword",
+            "level:20",
+            "weight:80",
+            "cost:15000",
+            "alloc:12:20 to 80",
+            "attack:1d7:13:11",
+            "armor:0:0",
+            "flags:SLOW_DIGEST | REGEN",
+            "values:BLOWS[2]",
+            "brand:POIS_3",
+            "slay:ANIMAL_2",
+            "desc:A stubby blade worn by Beren, whose horn sounded of old in the glades of",
+            "desc: Brethil."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L355-L368",
+            "lib/gamedata/object.txt#L699-L708",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L61-L67",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L40-L47"
+          ],
+          "planned_path": "/angband-catalog/swords/dagmor/",
+          "base_kind": "Short Sword"
+        },
+        {
+          "identity": "artifact:sword:sting",
+          "item": "Short Sword ‘Sting’",
+          "wp_id": 4842,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            336,
+            353
+          ],
+          "directives": [
+            "name:'Sting'",
+            "base-object:sword:Short Sword",
+            "level:20",
+            "weight:75",
+            "cost:100000",
+            "alloc:6:20 to 100",
+            "attack:1d7:7:8",
+            "armor:0:0",
+            "flags:PROT_FEAR | FREE_ACT | SEE_INVIS",
+            "values:SPEED[3] | BLOWS[2] | STR[1] | DEX[1] | CON[1] | LIGHT[1] | RES_LIGHT[1]",
+            "slay:EVIL_2",
+            "slay:UNDEAD_3",
+            "slay:ORC_3",
+            "slay:ANIMAL_2",
+            "desc:\"I will give you a name, and I shall call you Sting.\"  The perfect size",
+            "desc: for Bilbo, and stamped forever by the courage he found in Mirkwood, this",
+            "desc: sturdy little blade grants the wearer combat prowess and survival",
+            "desc: abilities he did not know he had."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L336-L353",
+            "lib/gamedata/object.txt#L699-L708",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/slay.txt#L31-L38",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L94-L101",
+            "lib/gamedata/slay.txt#L49-L56",
+            "lib/gamedata/slay.txt#L40-L47"
+          ],
+          "planned_path": "/angband-catalog/swords/sting/",
+          "base_kind": "Short Sword"
+        },
+        {
+          "identity": "artifact:sword:gurthang",
+          "item": "Zweihander ‘Gurthang’",
+          "wp_id": 4857,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            599,
+            614
+          ],
+          "directives": [
+            "name:'Gurthang'",
+            "base-object:sword:Zweihander",
+            "level:30",
+            "weight:200",
+            "cost:100000",
+            "alloc:3:30 to 100",
+            "attack:3d6:13:17",
+            "armor:0:0",
+            "flags:FREE_ACT | SLOW_DIGEST | REGEN",
+            "values:STR[2] | RES_FIRE[1] | RES_POIS[1]",
+            "brand:POIS_3",
+            "brand:FIRE_3",
+            "slay:DRAGON_5",
+            "desc:A giant sword once wielded by mighty Túrin, and an even greater",
+            "desc: dragonbane; for what worm could stand against the blade that bathed in",
+            "desc: Glaurung's blood?"
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L599-L614",
+            "lib/gamedata/object.txt#L791-L800",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L61-L67",
+            "src/obj-slays.c",
+            "lib/gamedata/brand.txt#L43-L50",
+            "lib/gamedata/slay.txt#L112-L119"
+          ],
+          "planned_path": "/angband-catalog/swords/gurthang/",
+          "base_kind": "Zweihander"
+        },
+        {
+          "identity": "artifact:sword:mormegil",
+          "item": "Zweihander ‘Mormegil’",
+          "wp_id": 4861,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            640,
+            656
+          ],
+          "directives": [
+            "name:'Mormegil'",
+            "base-object:sword:Zweihander",
+            "level:30",
+            "weight:250",
+            "cost:10000",
+            "alloc:7:30 to 100",
+            "attack:3d6:-15:-15",
+            "armor:0:-10",
+            "flags: SEE_INVIS | HOLD_LIFE | AGGRAVATE | DRAIN_EXP",
+            "values:SPEED[-10]",
+            "brand:POIS_3",
+            "slay:DRAGON_5",
+            "slay:UNDEAD_3",
+            "desc:A foul, twisted sword with blackened spines and knobs, its very name is",
+            "desc: a curse upon the lips of Elves and Men.  It is said that it will drink the",
+            "desc: very lifeblood of its wielder."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L640-L656",
+            "lib/gamedata/object.txt#L791-L800",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L61-L67",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L112-L119",
+            "lib/gamedata/slay.txt#L94-L101"
+          ],
+          "planned_path": "/angband-catalog/swords/mormegil/",
+          "base_kind": "Zweihander"
+        },
+        {
+          "identity": "artifact:sword:zarcuthra",
+          "item": "Zweihander ‘Zarcuthra’",
+          "wp_id": 4859,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            616,
+            638
+          ],
+          "directives": [
+            "name:'Zarcuthra'",
+            "base-object:sword:Zweihander",
+            "level:30",
+            "weight:240",
+            "cost:200000",
+            "alloc:1:30 to 127",
+            "attack:3d8:19:21",
+            "armor:0:0",
+            "flags:FREE_ACT | SEE_INVIS | AGGRAVATE",
+            "values:STR[4] | INFRA[2] | RES_FIRE[1] | RES_CHAOS[1]",
+            "brand:FIRE_3",
+            "slay:DRAGON_5",
+            "slay:ANIMAL_2",
+            "slay:EVIL_2",
+            "slay:UNDEAD_3",
+            "slay:DEMON_3",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "slay:ORC_3",
+            "desc:Runes dark and deadly stand stark against the naked steel of this awesome",
+            "desc: weapon, and you feel a wrathful power of slaying and rending as you",
+            "desc: slowly approach."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L616-L638",
+            "lib/gamedata/object.txt#L791-L800",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L565",
+            "src/obj-init.c#L2687-L2704",
+            "src/z-color.c#L66-L125",
+            "lib/gamedata/brand.txt#L43-L50",
+            "src/obj-slays.c",
+            "lib/gamedata/slay.txt#L112-L119",
+            "lib/gamedata/slay.txt#L40-L47",
+            "lib/gamedata/slay.txt#L31-L38",
+            "lib/gamedata/slay.txt#L94-L101",
+            "lib/gamedata/slay.txt#L76-L83",
+            "lib/gamedata/slay.txt#L58-L65",
+            "lib/gamedata/slay.txt#L67-L74",
+            "lib/gamedata/slay.txt#L49-L56"
+          ],
+          "planned_path": "/angband-catalog/swords/zarcuthra/",
+          "base_kind": "Zweihander"
         }
+      ],
+      "fixed_count": 30,
+      "remaining": 0,
+      "verification_notes": [
+        "All 14 ordinary roster links preserved. All 30 fixed entries linked alphabetically underneath, with verified green-marked sidebar rows.",
+        "Dethanc fires a beam. Calris carries the Air swing curse. Shared artifact item durability kept distinct from wielder resistances."
       ]
     },
     {
@@ -28065,14 +29504,14 @@
     }
   ],
   "queue_next": [
-    "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
+    "Hafted Weapons and Polearms",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "24 native staff details verified in WordPress QA edit and rendered contexts, with an alphabetical overview roster and a scoped sidebar read back. Cumulative native details: 448; separate approved enhancement tracked independently. No gameplay or production changes.",
+  "verification": "Thirty fixed Swords drafts verified in WordPress QA edit and rendered contexts, with a source-backed overview and scoped sidebar. Cumulative native details: 478; separate approved enhancement tracked independently. No gameplay or production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -29180,21 +30619,10 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Staffs",
-    "linked_drafts": 24,
-    "sidebar_content_hash": "a1861bfa8e80204f5c0270c53234a205516e8b68",
+    "title": "Fixed Swords",
+    "linked_drafts": 30,
+    "sidebar_content_hash": "0cd6d4cf1c47d2d9dff5e56d9f904b0af36bdbd4",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "sources": [
-      "lib/gamedata/object.txt",
-      "src/effect-handler-general.c",
-      "lib/gamedata/object_base.txt",
-      "lib/gamedata/flavor.txt",
-      "src/cmd-obj.c",
-      "src/obj-make.c",
-      "src/effect-handler-attack.c",
-      "src/project-mon.c",
-      "lib/gamedata/projection.txt"
-    ],
     "dated": "2026-12-18"
   },
   "qa_editorial_corrections": [
