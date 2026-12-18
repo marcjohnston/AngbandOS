@@ -1294,10 +1294,124 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "One isolated fantasy encyclopedia spot illustration for Chests. Two old dungeon treasure chests grouped as one balanced focal cluster, a low latched wooden travel chest at left partially behind a compact small riveted closed metal coffer at right, distinct material textures. No treasure outside, no glow and no surface below. Original Renaissance-style sepia pencil-and-charcoal line art. Match the attached lantern as a mark-making reference only, not subject: short hard-pencil strokes, strong but restrained crosshatch, clean and precise silhouette, subtle grain, no soft smudge, no stray marks or cast shadow. Center with generous margins and all edges fully visible. Only restrained warm neutral graphite sepia palette, with no hues, no text, no frame, no parchment, no floor. True alpha outside silhouette and through open spaces."
       }
+    },
+    {
+      "title": "Large Iron Chest",
+      "page_id": 2483,
+      "media_id": 5260,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-large-iron-chest.png",
+      "master_commit": "bc1398e9d9b7acddd377357a880c4a58c9e7cc44",
+      "master_sha256": "3fc833a95d56636f03df48139469bbd6e2160b56f2a4392c61ca639516fa8d2f",
+      "master_blob": "680fa50e8930b3b5a926aa2c8268fe514b33ecbb",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "One single catalog illustration of a Large Iron Chest, subject only: A broad dark hand-forged rectangular iron strongbox with a softly rounded lid, low solid feet, robust blacksmith hammered texture, regular round rivets across the sides, a simple circular ring over a flat centered old latch. Viewed obliquely from the left. Dark iron with strong contrast and roughened edges. Original antique bestiary catalog prop in Leonardo da Vinci-inspired hard sepia pencil and charcoal, using attached lantern ONLY for tonal range and fine mark-making. Tight short crisp pencil hatch and crossed strokes, clean predictable outline, no smudges, no pencil marks outside contour, avoid photographic smoothness. One closed chest, no merchandise, writing, labels, framing, floor, backdrop, or cast shadow. Maintain a clean readable silhouette at 210px, four fully visible sides of the canvas with ample open margin around the one focal object, and true alpha around every edge, no baked parchment or matte. All visible tones warm-neutral sepia graphite, no accent hue."
+      }
+    },
+    {
+      "title": "Large Steel Chest",
+      "page_id": 2485,
+      "media_id": 5255,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-large-steel-chest.png",
+      "master_commit": "bc1398e9d9b7acddd377357a880c4a58c9e7cc44",
+      "master_sha256": "55e00dfbc9c357e38c062f9fec05883b366ad5bfd9eb7335dd6587c53134e59e",
+      "master_blob": "562022f852a3a4d788d17e3f6dca0d7e4e7c448b",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "One single catalog illustration of a Large Steel Chest, subject only: A large high-status fantasy steel coffer in three-quarter view from the right, polished satin steel but pencil textured, ridged sloped architectural lid, evenly spaced small studs and a double bordered faceplate framing a diamond-shaped clasp. Rounded corners of the box are distinct from its angled lid. Leave the steel visibly pale relative to old iron. Original antique bestiary catalog prop in Leonardo da Vinci-inspired hard sepia pencil and charcoal, using attached lantern ONLY for tonal range and fine mark-making. Tight short crisp pencil hatch and crossed strokes, clean predictable outline, no smudges, no pencil marks outside contour, avoid photographic smoothness. One closed chest, no merchandise, writing, labels, framing, floor, backdrop, or cast shadow. Maintain a clean readable silhouette at 210px, four fully visible sides of the canvas with ample open margin around the one focal object, and true alpha around every edge, no baked parchment or matte. All visible tones warm-neutral sepia graphite, no accent hue."
+      }
+    },
+    {
+      "title": "Large Wooden Chest",
+      "page_id": 2481,
+      "media_id": 5258,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-large-wooden-chest.png",
+      "master_commit": "bc1398e9d9b7acddd377357a880c4a58c9e7cc44",
+      "master_sha256": "92835cecc770af2ce95d6f68a246768b0778349369929f470ff9ece19874aecc",
+      "master_blob": "28caf830fd2e8c2d6c95a0bf19c348ae7f8808ae",
+      "width": 1383,
+      "height": 1137,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "One single catalog illustration of a Large Wooden Chest, subject only: A large tall wooden treasure chest closed, curved barrel lid with readable broad plank seams, rustic broad carved timber boards with knots, narrow hammered straps bending over the end, a large old rectangular hasp. View from slightly above and left so the broad front and one end are visible. Original antique bestiary catalog prop in Leonardo da Vinci-inspired hard sepia pencil and charcoal, using attached lantern ONLY for tonal range and fine mark-making. Tight short crisp pencil hatch and crossed strokes, clean predictable outline, no smudges, no pencil marks outside contour, avoid photographic smoothness. One closed chest, no merchandise, writing, labels, framing, floor, backdrop, or cast shadow. Maintain a clean readable silhouette at 210px, four fully visible sides of the canvas with ample open margin around the one focal object, and true alpha around every edge, no baked parchment or matte. All visible tones warm-neutral sepia graphite, no accent hue."
+      }
+    },
+    {
+      "title": "Small Iron Chest",
+      "page_id": 2482,
+      "media_id": 5253,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-small-iron-chest.png",
+      "master_commit": "bc1398e9d9b7acddd377357a880c4a58c9e7cc44",
+      "master_sha256": "5a0331b6f7bf599c010f0cba4eebd9d0cad19df0a01558f73e14ffc423aefafe",
+      "master_blob": "a88bcd927001f516106bdfd1ea82e3968672d7c3",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "One single catalog illustration of a Small Iron Chest, subject only: A short compact old iron cashbox, squat and low profile, curved corners and flat lid, a hinged swinging ring carry handle folded flat above the lid, rough pockmarked metal and a small simple worn latch. Low three-quarter perspective from the right. Original antique bestiary catalog prop in Leonardo da Vinci-inspired hard sepia pencil and charcoal, using attached lantern ONLY for tonal range and fine mark-making. Tight short crisp pencil hatch and crossed strokes, clean predictable outline, no smudges, no pencil marks outside contour, avoid photographic smoothness. One closed chest, no merchandise, writing, labels, framing, floor, backdrop, or cast shadow. Maintain a clean readable silhouette at 210px, four fully visible sides of the canvas with ample open margin around the one focal object, and true alpha around every edge, no baked parchment or matte. All visible tones warm-neutral sepia graphite, no accent hue."
+      }
+    },
+    {
+      "title": "Small Steel Chest",
+      "page_id": 2484,
+      "media_id": 5254,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-small-steel-chest.png",
+      "master_commit": "bc1398e9d9b7acddd377357a880c4a58c9e7cc44",
+      "master_sha256": "9b1c62926386d811c8cbac616ee1d7c488c4bf4291055fe00dc468f41979e618",
+      "master_blob": "9c4e1d6f00026381ee88634ad321073c33f3b4b3",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "One single catalog illustration of a Small Steel Chest, subject only: A small ornate polished steel keepsake box alone, chunky and roughly square, double beveled rim and shallow gable lid, clean crisscross incised lines on the metal and a small unusual scalloped latch escutcheon. High three-quarter angle from the left. Bright neutral highlights and crisp pencil grain. Original antique bestiary catalog prop in Leonardo da Vinci-inspired hard sepia pencil and charcoal, using attached lantern ONLY for tonal range and fine mark-making. Tight short crisp pencil hatch and crossed strokes, clean predictable outline, no smudges, no pencil marks outside contour, avoid photographic smoothness. One closed chest, no merchandise, writing, labels, framing, floor, backdrop, or cast shadow. Maintain a clean readable silhouette at 210px, four fully visible sides of the canvas with ample open margin around the one focal object, and true alpha around every edge, no baked parchment or matte. All visible tones warm-neutral sepia graphite, no accent hue."
+      }
+    },
+    {
+      "title": "Small Wooden Chest",
+      "page_id": 2480,
+      "media_id": 5256,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-small-wooden-chest.png",
+      "master_commit": "bc1398e9d9b7acddd377357a880c4a58c9e7cc44",
+      "master_sha256": "801472f8164f1b3f14359ab266c5879f30ea7d2b2cd6a9d5ddd09ae0af83e5e1",
+      "master_blob": "230d3f83218bcaccf1cf4f3e26ab5e36b927b943",
+      "width": 1448,
+      "height": 1086,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "One single catalog illustration of a Small Wooden Chest, subject only: A small rustic wooden coffer with a simple flat overhanging lid, corners shown in hand-cut dovetail joinery, carved side handle notch and small aged brass-toned (rendered neutral graphite sepia) clasp, mostly wood with lightly worn edges. Compact proportions, viewed from slightly above and right. Original antique bestiary catalog prop in Leonardo da Vinci-inspired hard sepia pencil and charcoal, using attached lantern ONLY for tonal range and fine mark-making. Tight short crisp pencil hatch and crossed strokes, clean predictable outline, no smudges, no pencil marks outside contour, avoid photographic smoothness. One closed chest, no merchandise, writing, labels, framing, floor, backdrop, or cast shadow. Maintain a clean readable silhouette at 210px, four fully visible sides of the canvas with ample open margin around the one focal object, and true alpha around every edge, no baked parchment or matte. All visible tones warm-neutral sepia graphite, no accent hue."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Continue Chests detail pages in TOC order. Five launcher articles are on hold for an approved existing or alternative illustration.",
+  "next_in_order": "Start Cloaks in the live TOC after confirming all six Chests details have featured images; previously recorded launcher holds remain unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
