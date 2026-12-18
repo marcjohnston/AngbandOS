@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "71ea3b05e77c77a3920bef6b307ecb13f076d26d"
+    "qa_sidebar_content_hash": "14df9af0545761b704c5cf6b3474d780f8fb1508"
   },
   "entries": [
     {
@@ -5184,6 +5184,208 @@
       ],
       "configuration_type": "Plurals",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bitwise-Or Attributes",
+      "wp_id": 3401,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3401&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/bitwise-or-attributes/",
+      "SourceCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "VerifiedCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "GeneratedDate": "2026-12-18T07:16:07.963Z",
+      "VerifiedDate": "2026-12-18T07:16:07.963Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/BitwiseOrAttributeGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/OrAttributesMetadata.cs",
+        "AngbandOS.Core/Attributes/BitwiseOrAttribute.cs",
+        "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/BitwiseOrEffectiveAttributeValue.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "BitwiseOrAttributeGameConfiguration"
+      ],
+      "configuration_type": "Bitwise-Or Attributes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color Enum Attributes",
+      "wp_id": 3398,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3398&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/color-enum-attributes/",
+      "SourceCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "VerifiedCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "GeneratedDate": "2026-12-18T07:16:07.963Z",
+      "VerifiedDate": "2026-12-18T07:16:07.963Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ColorEnumAttributeGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ColorEnumAttributesMetadata.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ColorEnumAttributeGameConfiguration"
+      ],
+      "configuration_type": "Color Enum Attributes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summation Attributes",
+      "wp_id": 3399,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3399&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summation-attributes/",
+      "SourceCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "VerifiedCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "GeneratedDate": "2026-12-18T07:16:07.963Z",
+      "VerifiedDate": "2026-12-18T07:16:07.963Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummationAttributeGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SumAttributesMetadata.cs",
+        "AngbandOS.Core/Attributes/SummationAttribute.cs",
+        "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/SummationEffectiveAttributeValue.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/AttributeSets/EffectiveAttributeSet.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummationAttributeGameConfiguration"
+      ],
+      "configuration_type": "Summation Attributes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ranged Weapon Bonuses",
+      "wp_id": 3400,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3400&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-weapon-bonuses/",
+      "SourceCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "VerifiedCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "GeneratedDate": "2026-12-18T07:16:07.963Z",
+      "VerifiedDate": "2026-12-18T07:16:07.963Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RangedWeaponBonus.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWeaponBonusesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWeaponBonusGameConfiguration"
+      ],
+      "configuration_type": "Ranged Weapon Bonuses",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Class Binding Key",
+      "wp_id": 3405,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3405&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-weapon-bonuses-item-class-binding-key/",
+      "SourceCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "VerifiedCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "GeneratedDate": "2026-12-18T07:16:07.963Z",
+      "VerifiedDate": "2026-12-18T07:16:07.963Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RangedWeaponBonus.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWeaponBonusesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWeaponBonusGameConfiguration.ItemClassBindingKey"
+      ],
+      "configuration_type": "Ranged Weapon Bonuses",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Binding Key",
+      "wp_id": 3404,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3404&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-weapon-bonuses-character-class-binding-key/",
+      "SourceCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "VerifiedCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "GeneratedDate": "2026-12-18T07:16:07.963Z",
+      "VerifiedDate": "2026-12-18T07:16:07.963Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RangedWeaponBonus.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWeaponBonusesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWeaponBonusGameConfiguration.CharacterClassBindingKey"
+      ],
+      "configuration_type": "Ranged Weapon Bonuses",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Experience Level",
+      "wp_id": 3403,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3403&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-weapon-bonuses-experience-level/",
+      "SourceCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "VerifiedCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "GeneratedDate": "2026-12-18T07:16:07.963Z",
+      "VerifiedDate": "2026-12-18T07:16:07.963Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RangedWeaponBonus.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWeaponBonusesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWeaponBonusGameConfiguration.ExperienceLevel"
+      ],
+      "configuration_type": "Ranged Weapon Bonuses",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bonus Missile Attacks Per Round",
+      "wp_id": 3402,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3402&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-weapon-bonuses-bonus-missile-attacks-per-round/",
+      "SourceCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "VerifiedCommitSha": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "GeneratedDate": "2026-12-18T07:16:07.963Z",
+      "VerifiedDate": "2026-12-18T07:16:07.963Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWeaponBonusGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RangedWeaponBonus.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/FireItemScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWeaponBonusesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWeaponBonusGameConfiguration.BonusMissileAttacksPerRound"
+      ],
+      "configuration_type": "Ranged Weapon Bonuses",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -5193,15 +5395,17 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T06:47:52.581Z",
+    "last_checked": "2026-12-18T07:16:07.963Z",
     "latest_batch": {
       "types": [
-        "Conditional Scripts",
-        "Plurals"
+        "Bitwise-Or Attributes",
+        "Color Enum Attributes",
+        "Summation Attributes",
+        "Ranged Weapon Bonuses"
       ],
-      "article_count": 6,
-      "sidebar_hash": "71ea3b05e77c77a3920bef6b307ecb13f076d26d",
-      "source_commit": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "article_count": 8,
+      "sidebar_hash": "14df9af0545761b704c5cf6b3474d780f8fb1508",
+      "source_commit": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -5226,12 +5430,16 @@
         {
           "path": "Markdowns/wiki-research-standards.md",
           "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
+        },
+        {
+          "path": "Markdowns/wiki-wordpress-rendering-standard.md",
+          "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
         }
       ],
-      "scope": "QA draft parent/template/slug and raw/rendered readback, exact scope-limited navigation. No live engine, signed-in browser layout, or WordPress custom metadata verification."
+      "scope": "QA draft parent/template/slug and exact raw/rendered readback; exact scope-limited navigation. Three type overviews have no annotated editor fields, with Summation's code-only property documented separately in its overview. No live engine, signed-in browser layout, or WordPress custom metadata verification."
     },
-    "type_count": 41,
-    "property_count": 167
+    "type_count": 45,
+    "property_count": 171
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -5902,6 +6110,43 @@
       "editor_order": [
         "Plural Form"
       ]
+    },
+    "Bitwise-Or Attributes": {
+      "overview": 3401,
+      "property_pages": [],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [],
+      "no_editor_properties": "This type has no separately annotated fields. Its inherited Key is the registration identifier; it falls back to the configuration class name when not supplied in a code-backed definition."
+    },
+    "Color Enum Attributes": {
+      "overview": 3398,
+      "property_pages": [],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [],
+      "no_editor_properties": "No independently annotated properties. The inherited Key is an identifier, not a color value."
+    },
+    "Summation Attributes": {
+      "overview": 3399,
+      "property_pages": [],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [],
+      "no_editor_properties": "No independently annotated designer fields. The inherited Key identifies the attribute. The code and serialized configuration also expose MergeWhenItemUnknown, a Boolean defaulting to true, but it is not in the editor metadata. It controls whether an unidentified equipped item contributes this attribute to the known attribute set, not whether the equipment contributes to the actual total. The runtime export shown in the pinned source writes the Key without this option, so do not assume export preserves an explicit false."
+    },
+    "Ranged Weapon Bonuses": {
+      "overview": 3400,
+      "property_pages": [
+        3405,
+        3404,
+        3403,
+        3402
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Item Class Binding Key",
+        "Character Class Binding Key",
+        "Experience Level",
+        "Bonus Missile Attacks Per Round"
+      ]
     }
   },
   "verification_notes": {
@@ -6031,7 +6276,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+    "last_compared_pin": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
