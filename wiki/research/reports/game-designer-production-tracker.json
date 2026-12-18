@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "6462ae520559165723625973380a8a46b56414c4"
+    "qa_sidebar_content_hash": "1b016ecb62936513c4338211dc50065639730ce8"
   },
   "entries": [
     {
@@ -16549,6 +16549,1078 @@
       ],
       "configuration_type": "Races",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Factories",
+      "wp_id": 4135,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4135&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Empty Lot",
+      "wp_id": 4136,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4136&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-is-empty-lot/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.IsEmptyLot"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Buildings Made From Permanent Rock",
+      "wp_id": 4137,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4137&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-buildings-made-from-permanent-rock/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.BuildingsMadeFromPermanentRock"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Entrance Doors Are Blown Off",
+      "wp_id": 4140,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4140&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-entrance-doors-are-blown-off/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreEntranceDoorsAreBlownOff"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Page Size",
+      "wp_id": 4139,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4139&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-page-size/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.PageSize"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Use Home Carry",
+      "wp_id": 4138,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4138&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-use-home-carry/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.UseHomeCarry"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Filter Names",
+      "wp_id": 4142,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4142&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-item-filter-names/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.ItemFilterNames"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Home That Can Be Bought",
+      "wp_id": 4141,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4141&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-is-home-that-can-be-bought/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.IsHomeThatCanBeBought"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Maintains Stock Levels",
+      "wp_id": 4145,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4145&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-maintains-stock-levels/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.MaintainsStockLevels"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Maximum Inventory",
+      "wp_id": 4144,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4144&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-max-inventory/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.MaxInventory"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Minimum Inventory",
+      "wp_id": 4143,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4143&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-min-inventory/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.MinInventory"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Turnover",
+      "wp_id": 4146,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4146&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-turnover/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreTurnover"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Stock Manifest Definitions",
+      "wp_id": 4147,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4147&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-stock-manifest-definitions/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreStockManifestDefinitions"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Shuffles Owners And Pricing",
+      "wp_id": 4148,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4148&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-shuffles-owners-and-pricing/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.ShufflesOwnersAndPricing"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Shopkeeper Names",
+      "wp_id": 4149,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4149&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-shopkeeper-names/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.ShopkeeperNames"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Advertised Store Command 1 Name",
+      "wp_id": 4150,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4150&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-advertised-store-command1-name/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.AdvertisedStoreCommand1Name"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Advertised Store Command 2 Name",
+      "wp_id": 4151,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4151&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-advertised-store-command2-name/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.AdvertisedStoreCommand2Name"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Advertised Store Command 3 Name",
+      "wp_id": 4155,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4155&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-advertised-store-command3-name/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.AdvertisedStoreCommand3Name"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Advertised Store Command 4 Name",
+      "wp_id": 4154,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4154&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-advertised-store-command4-name/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.AdvertisedStoreCommand4Name"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Advertised Store Command 5 Name",
+      "wp_id": 4152,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4152&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-advertised-store-command5-name/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.AdvertisedStoreCommand5Name"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width Of Description Column",
+      "wp_id": 4153,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4153&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-width-of-description-column/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.WidthOfDescriptionColumn"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Render Weight Unit Of Measurement",
+      "wp_id": 4156,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4156&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-render-weight-unit-of-measurement/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.RenderWeightUnitOfMeasurement"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Tile Name",
+      "wp_id": 4159,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4159&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-tile-name/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.TileName"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Items Render Flavor Aware",
+      "wp_id": 4160,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4160&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-items-render-flavor-aware/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.ItemsRenderFlavorAware"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Owner Name",
+      "wp_id": 4158,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4158&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-owner-name/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.OwnerName"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Title",
+      "wp_id": 4157,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4157&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-title/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.Title"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Maintains Inventory",
+      "wp_id": 4161,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4161&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-maintains-inventory/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreMaintainsInventory"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Show Item Pricing",
+      "wp_id": 4164,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4164&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-show-item-pricing/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.ShowItemPricing"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Markup Rate",
+      "wp_id": 4165,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4165&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-markup-rate/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.MarkupRate"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Markdown Rate",
+      "wp_id": 4163,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4163&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-markdown-rate/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.MarkdownRate"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Performs Maintenance When Resting",
+      "wp_id": 4162,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4162&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-performs-maintenance-when-resting/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.PerformsMaintenanceWhenResting"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Level For Random Item Creation",
+      "wp_id": 4167,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4167&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-level-for-random-item-creation/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.LevelForRandomItemCreation"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Minimum Item Value",
+      "wp_id": 4166,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4166&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-minimum-item-value/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.MinimumItemValue"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "No Stock Message",
+      "wp_id": 4168,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4168&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-no-stock-message/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.NoStockMessage"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Purchase Message",
+      "wp_id": 4170,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4170&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-purchase-message/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.PurchaseMessage"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Sells Items",
+      "wp_id": 4169,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4169&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-sells-items/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreSellsItems"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bought Message As Bought Back",
+      "wp_id": 4171,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4171&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-bought-message-as-bought-back/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.BoughtMessageAsBoughtBack"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Sell Prompt",
+      "wp_id": 4174,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4174&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-sell-prompt/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.SellPrompt"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Full Message",
+      "wp_id": 4172,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4172&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-full-message/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreFullMessage"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Maintains Inscription",
+      "wp_id": 4173,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4173&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-maintains-inscription/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreMaintainsInscription"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Buys Items",
+      "wp_id": 4175,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4175&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-buys-items/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreBuysItems"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bought Verb",
+      "wp_id": 4177,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4177&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-bought-verb/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.BoughtVerb"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Identifies Items",
+      "wp_id": 4176,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4176&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-identifies-items/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreIdentifiesItems"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Analyzes Purchases",
+      "wp_id": 4178,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4178&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-factories-store-analyzes-purchases/",
+      "SourceCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "VerifiedCommitSha": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
+      "GeneratedDate": "2026-12-18T15:18:26.476Z",
+      "VerifiedDate": "2026-12-18T15:18:26.476Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreFactoryGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs"
+      ],
+      "SourceSymbols": [
+        "StoreFactoryGameConfiguration",
+        "StoreFactoryGameConfiguration.StoreAnalyzesPurchases"
+      ],
+      "configuration_type": "Store Factories",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -16558,42 +17630,22 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T14:48:10.590Z",
+    "last_checked": "2026-12-18T15:18:26.476Z",
     "latest_batch": {
       "types": [
-        "Races"
+        "Store Factories"
       ],
-      "article_count": 30,
-      "sidebar_hash": "6462ae520559165723625973380a8a46b56414c4",
-      "source_commit": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "article_count": 44,
+      "sidebar_hash": "1b016ecb62936513c4338211dc50065639730ce8",
+      "source_commit": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
           "blob": "c522d4fc128cb66899096940590eecae63975886"
         },
         {
-          "path": "Markdowns/github-and-source-control-strategy.md",
-          "blob": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
-        },
-        {
-          "path": "Markdowns/wiki-asset-namespace-standard.md",
-          "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
-        },
-        {
-          "path": "Markdowns/wiki-color-standard.md",
-          "blob": "0b7c7eee215ebd1a852ee739036fae8407f16c65"
-        },
-        {
-          "path": "Markdowns/wiki-design-standard.md",
-          "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
-        },
-        {
-          "path": "Markdowns/wiki-research-standards.md",
-          "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
-        },
-        {
           "path": "Markdowns/wiki-table-of-contents-standard.md",
-          "blob": "9a2480d666c45a6ce61aec1ed97c8689cc331b9c"
+          "blob": "9bf1594b7a0fc1fe8660105ac77f6e2ee64db49e"
         },
         {
           "path": "Markdowns/wiki-content-and-publishing-architecture.md",
@@ -16604,14 +17656,18 @@
           "blob": "796f49f4d4b6588c3cdccac12c743364465161d0"
         },
         {
-          "path": "Markdowns/wiki-wordpress-rendering-standard.md",
-          "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+          "path": "Markdowns/github-and-source-control-strategy.md",
+          "blob": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+        },
+        {
+          "path": "Markdowns/wiki-research-standards.md",
+          "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
         }
       ],
       "scope": "Exact raw and REST-rendered QA readback, parent and sidebar verification. No signed-in browser, live engine test, WordPress custom field write or production verification."
     },
-    "type_count": 88,
-    "property_count": 563
+    "type_count": 89,
+    "property_count": 606
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -18473,6 +19529,105 @@
         "Racial power action uses Race Power composite keys, not the legacy race script field. Stun immunity is not verified from its exposed flag.",
         "Darkness zero-damage branch requires resistance; the misleading nether healing field affects incoming nether player effects."
       ]
+    },
+    "Store Factories": {
+      "overview": 4135,
+      "property_pages": [
+        4136,
+        4137,
+        4140,
+        4139,
+        4138,
+        4142,
+        4141,
+        4145,
+        4144,
+        4143,
+        4146,
+        4147,
+        4148,
+        4149,
+        4150,
+        4151,
+        4155,
+        4154,
+        4152,
+        4153,
+        4156,
+        4159,
+        4160,
+        4158,
+        4157,
+        4161,
+        4164,
+        4165,
+        4163,
+        4162,
+        4167,
+        4166,
+        4168,
+        4170,
+        4169,
+        4171,
+        4174,
+        4172,
+        4173,
+        4175,
+        4177,
+        4176,
+        4178
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Is Empty Lot",
+        "Buildings Made From Permanent Rock",
+        "Store Entrance Doors Are Blown Off",
+        "Page Size",
+        "Use Home Carry",
+        "Item Filter Names",
+        "Is Home That Can Be Bought",
+        "Maintains Stock Levels",
+        "Maximum Inventory",
+        "Minimum Inventory",
+        "Store Turnover",
+        "Store Stock Manifest Definitions",
+        "Shuffles Owners And Pricing",
+        "Shopkeeper Names",
+        "Advertised Store Command 1 Name",
+        "Advertised Store Command 2 Name",
+        "Advertised Store Command 3 Name",
+        "Advertised Store Command 4 Name",
+        "Advertised Store Command 5 Name",
+        "Width Of Description Column",
+        "Render Weight Unit Of Measurement",
+        "Tile Name",
+        "Items Render Flavor Aware",
+        "Owner Name",
+        "Title",
+        "Store Maintains Inventory",
+        "Show Item Pricing",
+        "Markup Rate",
+        "Markdown Rate",
+        "Performs Maintenance When Resting",
+        "Level For Random Item Creation",
+        "Minimum Item Value",
+        "No Stock Message",
+        "Purchase Message",
+        "Store Sells Items",
+        "Bought Message As Bought Back",
+        "Sell Prompt",
+        "Store Full Message",
+        "Store Maintains Inscription",
+        "Store Buys Items",
+        "Bought Verb",
+        "Store Identifies Items",
+        "Store Analyzes Purchases"
+      ],
+      "source_notes": [
+        "Advertised commands only draw labels; command enablement and execution are separate.",
+        "Owner Name is retained but does not override the current store header. Flavor-aware configuration is retained but its effect was not verified in the inspected renderer.",
+        "Stock manifest uses positive relative weights. Date/time refresh and stock maintenance have independent switches; fixed prices do not imply haggling."
+      ]
     }
   },
   "verification_notes": {
@@ -18671,7 +19826,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+    "last_compared_pin": "7a275a943d2ac0f3aefbf9a4205fad7f73ae13d2",
     "comparison": "Compared from the 93-concrete-type inventory to the verified source pin; no changes in configuration schema."
   }
 }
