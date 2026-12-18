@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "efb3ea4847adb8f63574a4cf18e5c5c38c0aa153"
+    "qa_sidebar_content_hash": "de10c570196e868ff8da82a7856629db39bd8478"
   },
   "entries": [
     {
@@ -3977,6 +3977,150 @@
       ],
       "configuration_type": "Text Widgets",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Symbols",
+      "wp_id": 3274,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3274&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/symbols/",
+      "SourceCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "VerifiedCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "GeneratedDate": "2026-12-18T04:18:01.600Z",
+      "VerifiedDate": "2026-12-18T04:18:01.600Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Symbol.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SymbolsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs"
+      ],
+      "SourceSymbols": [
+        "SymbolGameConfiguration",
+        "SymbolGameConfiguration.Character",
+        "SymbolGameConfiguration.QueryCharacter",
+        "SymbolGameConfiguration.Name"
+      ],
+      "configuration_type": "Symbols",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character",
+      "wp_id": 3275,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3275&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/symbols-character/",
+      "SourceCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "VerifiedCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "GeneratedDate": "2026-12-18T04:18:01.600Z",
+      "VerifiedDate": "2026-12-18T04:18:01.600Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Symbol.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SymbolsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs"
+      ],
+      "SourceSymbols": [
+        "SymbolGameConfiguration.Character"
+      ],
+      "configuration_type": "Symbols",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Query Character",
+      "wp_id": 3276,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3276&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/symbols-query-character/",
+      "SourceCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "VerifiedCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "GeneratedDate": "2026-12-18T04:18:01.600Z",
+      "VerifiedDate": "2026-12-18T04:18:01.600Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Symbol.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SymbolsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs"
+      ],
+      "SourceSymbols": [
+        "SymbolGameConfiguration.QueryCharacter"
+      ],
+      "configuration_type": "Symbols",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name",
+      "wp_id": 3277,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3277&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/symbols-name/",
+      "SourceCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "VerifiedCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "GeneratedDate": "2026-12-18T04:18:01.600Z",
+      "VerifiedDate": "2026-12-18T04:18:01.600Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SymbolGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Symbol.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SymbolsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/QuerySymbolScript.cs"
+      ],
+      "SourceSymbols": [
+        "SymbolGameConfiguration.Name"
+      ],
+      "configuration_type": "Symbols",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Views",
+      "wp_id": 3279,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3279&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/views/",
+      "SourceCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "VerifiedCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "GeneratedDate": "2026-12-18T04:18:01.600Z",
+      "VerifiedDate": "2026-12-18T04:18:01.600Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ViewsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/Singletons/Widget.cs"
+      ],
+      "SourceSymbols": [
+        "ViewGameConfiguration",
+        "ViewGameConfiguration.WidgetNames"
+      ],
+      "configuration_type": "Views",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Widget Names",
+      "wp_id": 3280,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3280&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/views-widget-names/",
+      "SourceCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "VerifiedCommitSha": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "GeneratedDate": "2026-12-18T04:18:01.600Z",
+      "VerifiedDate": "2026-12-18T04:18:01.600Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ViewGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ViewsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/Singletons/Widget.cs"
+      ],
+      "SourceSymbols": [
+        "ViewGameConfiguration.WidgetNames"
+      ],
+      "configuration_type": "Views",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -3986,37 +4130,19 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T03:50:08.069Z",
+    "last_checked": "2026-12-18T04:18:01.600Z",
     "latest_batch": {
       "types": [
-        "Int Widgets",
-        "String Widgets",
-        "Text Widgets"
+        "Symbols",
+        "Views"
       ],
-      "article_count": 26,
-      "sidebar_hash": "efb3ea4847adb8f63574a4cf18e5c5c38c0aa153",
-      "source_commit": "9d66c48642180013b3b1b7e1ba80082bbec00370",
-      "owner_blobs": {
-        "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
-        "wiki-table-of-contents-standard": "c2794e95a98e6d5335e7b79a1667f818c1dce5be",
-        "wiki-content-and-publishing-architecture": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da",
-        "wiki-article-versioning": "796f49f4d4b6588c3cdccac12c743364465161d0",
-        "github-and-source-control-strategy": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
-        "wiki-research-standards": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
-        "wiki-wordpress-rendering-standard": "7992ccd34f474aead5d37234a1aaf49fb89b057c",
-        "wiki-design-standard": "b3fa7049703aa393588acd6aae7610b213b1e65f",
-        "wiki-color-standard": "c9bba189eb28f9c7d5608fd24df2bf548d48ac0d",
-        "wiki-asset-namespace-standard": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
-      },
-      "scope": "Verified editable and rendered REST, hierarchy, slugs and draft status for all 26 new articles; exact index and scope-limited sidebar readbacks. No deployment, browser or native WP metadata verification.",
-      "notes": [
-        "Int and Text default to Background; String explicitly defaults to White.",
-        "Text Widgets uses ITextValue and explicit dimensions. TextWidget.ToJson omits Width and Height.",
-        "Existing QA property links using label-derived slugs were not changed; review historical slug differences before publishing generated help links."
-      ]
+      "article_count": 6,
+      "sidebar_hash": "de10c570196e868ff8da82a7856629db39bd8478",
+      "source_commit": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+      "scope": "Verified raw and rendered drafts, template, full breadcrumb, index and scoped sidebar. No production or runtime test."
     },
-    "type_count": 29,
-    "property_count": 129
+    "type_count": 31,
+    "property_count": 133
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -4515,6 +4641,30 @@
         "Alignment Name",
         "Change Tracker Names"
       ]
+    },
+    "Symbols": {
+      "overview": 3274,
+      "property_pages": [
+        3275,
+        3276,
+        3277
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Character",
+        "Query Character",
+        "Name"
+      ]
+    },
+    "Views": {
+      "overview": 3279,
+      "property_pages": [
+        3280
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Widget Names"
+      ]
     }
   },
   "verification_notes": {
@@ -4595,6 +4745,14 @@
       "The metadata collection label is Nullable Strings Text Area Widgets; the approved wiki title is Text Widgets.",
       "Width and Height are non-null configured dimensions; the current TextWidget.ToJson does not include either. No export round-trip or live rendering test was run.",
       "Property slugs follow the source identifier according to the publishing standard; display titles match the editor annotations. No deployed help-link behavior is claimed."
+    ],
+    "Symbols": [
+      "Runtime matches either display glyph or query alias and reports every match; alias is optional and does not change rendering.",
+      "Shared inherited Key is unannotated and documented in Overview. REST exact and rendered checks passed; no gameplay or signed-in visual test."
+    ],
+    "Views": [
+      "The metadata references Widgets without embedding them. Repository lookup preserves array order and the View updates bound widgets in that order.",
+      "Shared inherited Key is unannotated and documented in Overview. REST exact and rendered checks passed; no gameplay or signed-in visual test."
     ]
   },
   "configuration_inventory": {
@@ -4603,7 +4761,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+    "last_compared_pin": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
