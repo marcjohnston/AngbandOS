@@ -25877,18 +25877,1182 @@
         }
       ],
       "notes": "All 30 native ordinary kinds; no native fixed-artifact wands. Lightning Bolts uses a beam. Dragon’s Breath permits player selection or random choice. Charges are separated from rod timeouts and configured base damage from final resolved damage."
+    },
+    {
+      "class": "Rods",
+      "parent_id": 1864,
+      "articles": 25,
+      "state": "all-native-record-detail-drafts-verified",
+      "native_type": "rod",
+      "remaining": 0,
+      "native_records": [
+        {
+          "name": "Acid Balls",
+          "line": 4685,
+          "type": "rod"
+        },
+        {
+          "name": "Acid Bolts",
+          "line": 4625,
+          "type": "rod"
+        },
+        {
+          "name": "Cold Balls",
+          "line": 4656,
+          "type": "rod"
+        },
+        {
+          "name": "Curing",
+          "line": 4733,
+          "type": "rod"
+        },
+        {
+          "name": "Detection",
+          "line": 4530,
+          "type": "rod"
+        },
+        {
+          "name": "Disable Traps",
+          "line": 4833,
+          "type": "rod"
+        },
+        {
+          "name": "Drain Life",
+          "line": 4804,
+          "type": "rod"
+        },
+        {
+          "name": "Fire Balls",
+          "line": 4642,
+          "type": "rod"
+        },
+        {
+          "name": "Fire Bolts",
+          "line": 4583,
+          "type": "rod"
+        },
+        {
+          "name": "Frost Bolts",
+          "line": 4597,
+          "type": "rod"
+        },
+        {
+          "name": "Healing",
+          "line": 4750,
+          "type": "rod"
+        },
+        {
+          "name": "Hold Monster",
+          "line": 4716,
+          "type": "rod"
+        },
+        {
+          "name": "Illumination",
+          "line": 4861,
+          "type": "rod"
+        },
+        {
+          "name": "Light",
+          "line": 4846,
+          "type": "rod"
+        },
+        {
+          "name": "Lightning Balls",
+          "line": 4670,
+          "type": "rod"
+        },
+        {
+          "name": "Lightning Bolts",
+          "line": 4611,
+          "type": "rod"
+        },
+        {
+          "name": "Magic Mapping",
+          "line": 4553,
+          "type": "rod"
+        },
+        {
+          "name": "Polymorph",
+          "line": 4789,
+          "type": "rod"
+        },
+        {
+          "name": "Probing",
+          "line": 4567,
+          "type": "rod"
+        },
+        {
+          "name": "Recall",
+          "line": 4876,
+          "type": "rod"
+        },
+        {
+          "name": "Restoration",
+          "line": 4767,
+          "type": "rod"
+        },
+        {
+          "name": "Slow Monster",
+          "line": 4702,
+          "type": "rod"
+        },
+        {
+          "name": "Speed",
+          "line": 4890,
+          "type": "rod"
+        },
+        {
+          "name": "Teleport Other",
+          "line": 4818,
+          "type": "rod"
+        },
+        {
+          "name": "Treasure Location",
+          "line": 4514,
+          "type": "rod"
+        }
+      ],
+      "records": [
+        {
+          "item": "Rod of Acid Balls",
+          "kind": "ordinary",
+          "wp_id": 4771,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/acid-balls/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4685,
+            4697
+          ],
+          "directives": [
+            "name:Acid Balls",
+            "type:rod",
+            "graphics:-:d",
+            "level:70",
+            "weight:15",
+            "cost:5500",
+            "alloc:20:70 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:11",
+            "effect:BALL:ACID:2",
+            "dice:120",
+            "time:27"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4685-L4697",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Acid Bolts",
+          "kind": "ordinary",
+          "wp_id": 4766,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/acid-bolts/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4625,
+            4637
+          ],
+          "directives": [
+            "name:Acid Bolts",
+            "type:rod",
+            "graphics:-:d",
+            "level:40",
+            "weight:15",
+            "cost:3500",
+            "alloc:20:40 to 80",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:7",
+            "effect:BOLT_OR_BEAM:ACID",
+            "dice:12d8",
+            "time:12"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4625-L4637",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/cmd-obj.c#L109-L122",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Cold Balls",
+          "kind": "ordinary",
+          "wp_id": 4767,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/cold-balls/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4656,
+            4668
+          ],
+          "directives": [
+            "name:Cold Balls",
+            "type:rod",
+            "graphics:-:d",
+            "level:60",
+            "weight:15",
+            "cost:4500",
+            "alloc:20:60 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:10",
+            "effect:BALL:COLD:2",
+            "dice:100",
+            "time:25"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4656-L4668",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Curing",
+          "kind": "ordinary",
+          "wp_id": 4772,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/curing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4733,
+            4748
+          ],
+          "directives": [
+            "name:Curing",
+            "type:rod",
+            "graphics:-:d",
+            "level:40",
+            "weight:15",
+            "cost:1000",
+            "alloc:20:10 to 80",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:9",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:POISONED",
+            "effect:CURE:STUN",
+            "effect:CURE:CONFUSED",
+            "time:100"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4733-L4748",
+            "src/effect-handler-general.c#L548-L559",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Detection",
+          "kind": "ordinary",
+          "wp_id": 4761,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/detection/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4530,
+            4551
+          ],
+          "directives": [
+            "name:Detection",
+            "type:rod",
+            "graphics:-:d",
+            "level:30",
+            "weight:15",
+            "cost:3000",
+            "alloc:30:50 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:IGNORE_ELEC",
+            "power:10",
+            "effect:DETECT_ORE",
+            "effect-yx:22:40",
+            "effect:SENSE_GOLD",
+            "effect-yx:22:40",
+            "effect:SENSE_OBJECTS",
+            "effect-yx:22:40",
+            "effect:DETECT_INVISIBLE_MONSTERS",
+            "effect-yx:22:40",
+            "effect:DETECT_VISIBLE_MONSTERS",
+            "effect-yx:22:40",
+            "time:100"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4530-L4551",
+            "src/effect-handler-general.c#L1518-L1562",
+            "src/effect-handler-general.c#L1623-L1695",
+            "src/effect-handler-general.c#L1623-L1741",
+            "src/effect-handler-general.c#L1874-L1889",
+            "src/effect-handler-general.c#L1854-L1869",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Disable Traps",
+          "kind": "ordinary",
+          "wp_id": 4781,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/disable-traps/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4833,
+            4844
+          ],
+          "directives": [
+            "name:Disable Traps",
+            "type:rod",
+            "graphics:-:d",
+            "level:35",
+            "weight:15",
+            "cost:2100",
+            "alloc:10:10 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:7",
+            "effect:ALTER:KILL_TRAP",
+            "time:30"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4833-L4844",
+            "src/effect-handler-attack.c#L183-L193",
+            "src/project-feat.c#L215-L248",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Drain Life",
+          "kind": "ordinary",
+          "wp_id": 4780,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/drain-life/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4804,
+            4816
+          ],
+          "directives": [
+            "name:Drain Life",
+            "type:rod",
+            "graphics:-:d",
+            "level:75",
+            "weight:15",
+            "cost:3600",
+            "alloc:20:75 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:11",
+            "effect:BOLT_STATUS_DAM:MON_DRAIN",
+            "dice:150",
+            "time:23"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4804-L4816",
+            "src/effect-handler-attack.c#L381-L393",
+            "src/project-mon.c#L986-L998",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Fire Balls",
+          "kind": "ordinary",
+          "wp_id": 4768,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/fire-balls/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4642,
+            4654
+          ],
+          "directives": [
+            "name:Fire Balls",
+            "type:rod",
+            "graphics:-:d",
+            "level:75",
+            "weight:15",
+            "cost:5000",
+            "alloc:20:75 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:11",
+            "effect:BALL:FIRE:2",
+            "dice:144",
+            "time:30"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4642-L4654",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Fire Bolts",
+          "kind": "ordinary",
+          "wp_id": 4762,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/fire-bolts/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4583,
+            4595
+          ],
+          "directives": [
+            "name:Fire Bolts",
+            "type:rod",
+            "graphics:-:d",
+            "level:35",
+            "weight:15",
+            "cost:3000",
+            "alloc:20:30 to 80",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:7",
+            "effect:BOLT_OR_BEAM:FIRE",
+            "dice:12d8",
+            "time:15"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4583-L4595",
+            "src/effect-handler-attack.c#L127-L169",
+            "src/cmd-obj.c#L109-L122",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Frost Bolts",
+          "kind": "ordinary",
+          "wp_id": 4765,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/frost-bolts/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4597,
+            4609
+          ],
+          "directives": [
+            "name:Frost Bolts",
+            "type:rod",
+            "graphics:-:d",
+            "level:25",
+            "weight:15",
+            "cost:2500",
+            "alloc:20:25 to 80",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:7",
+            "effect:BOLT:COLD",
+            "dice:12d8",
+            "time:13"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4597-L4609",
+            "src/effect-handler-attack.c#L127-L139",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Healing",
+          "kind": "ordinary",
+          "wp_id": 4775,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/healing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4750,
+            4765
+          ],
+          "directives": [
+            "name:Healing",
+            "type:rod",
+            "graphics:-:d",
+            "level:80",
+            "weight:15",
+            "cost:20000",
+            "alloc:20:80 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:IGNORE_ELEC",
+            "power:14",
+            "effect:HEAL_HP",
+            "dice:500",
+            "effect:CURE:CUT",
+            "effect:CURE:STUN",
+            "time:1000"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4750-L4765",
+            "src/effect-handler-attack.c#L201-L238",
+            "src/effect-handler-general.c#L548-L559",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Hold Monster",
+          "kind": "ordinary",
+          "wp_id": 4774,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/hold-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4716,
+            4728
+          ],
+          "directives": [
+            "name:Hold Monster",
+            "type:rod",
+            "graphics:-:d",
+            "level:30",
+            "weight:15",
+            "cost:1500",
+            "alloc:20:30 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:3",
+            "effect:BOLT_AWARE:MON_HOLD",
+            "dice:3+1d5",
+            "time:40"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4716-L4728",
+            "src/effect-handler-attack.c#L393-L411",
+            "src/project-mon.c#L946-L974",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Illumination",
+          "kind": "ordinary",
+          "wp_id": 4785,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/illumination/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4861,
+            4874
+          ],
+          "directives": [
+            "name:Illumination",
+            "type:rod",
+            "graphics:-:d",
+            "level:20",
+            "weight:15",
+            "cost:1000",
+            "alloc:20:10 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:4",
+            "effect:LIGHT_AREA",
+            "effect:SPHERE:LIGHT_WEAK:2",
+            "dice:2d8",
+            "time:30"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4861-L4874",
+            "src/effect-handler-general.c#L3022-L3051",
+            "src/effect-handler-attack.c#L571-L586",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Light",
+          "kind": "ordinary",
+          "wp_id": 4784,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/light/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4846,
+            4859
+          ],
+          "directives": [
+            "name:Light",
+            "type:rod",
+            "graphics:-:d",
+            "level:10",
+            "weight:15",
+            "cost:500",
+            "alloc:30:5 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "vis-msg:A line of shimmering blue light appears.",
+            "power:6",
+            "effect:LINE:LIGHT_WEAK",
+            "dice:6d8",
+            "time:9"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4846-L4859",
+            "src/effect-handler-attack.c#L171-L182",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Lightning Balls",
+          "kind": "ordinary",
+          "wp_id": 4770,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/lightning-balls/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4670,
+            4683
+          ],
+          "directives": [
+            "name:Lightning Balls",
+            "type:rod",
+            "graphics:-:d",
+            "level:55",
+            "weight:15",
+            "cost:4000",
+            "alloc:20:55 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:IGNORE_ELEC",
+            "power:9",
+            "effect:BALL:ELEC:2",
+            "dice:64",
+            "time:23"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4670-L4683",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Lightning Bolts",
+          "kind": "ordinary",
+          "wp_id": 4769,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/lightning-bolts/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4611,
+            4623
+          ],
+          "directives": [
+            "name:Lightning Bolts",
+            "type:rod",
+            "graphics:-:d",
+            "level:20",
+            "weight:15",
+            "cost:2000",
+            "alloc:20:20 to 80",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:5",
+            "effect:BEAM:ELEC",
+            "dice:6d6",
+            "time:11"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4611-L4623",
+            "src/effect-handler-attack.c#L142-L154",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Magic Mapping",
+          "kind": "ordinary",
+          "wp_id": 4764,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/magic-mapping/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4553,
+            4565
+          ],
+          "directives": [
+            "name:Magic Mapping",
+            "type:rod",
+            "graphics:-:d",
+            "level:35",
+            "weight:15",
+            "cost:2000",
+            "alloc:30:35 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:10",
+            "effect:MAP_AREA",
+            "effect-yx:33:55",
+            "time:100"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4553-L4565",
+            "src/effect-handler-general.c#L1200-L1249",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Polymorph",
+          "kind": "ordinary",
+          "wp_id": 4777,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/polymorph/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4789,
+            4802
+          ],
+          "directives": [
+            "name:Polymorph",
+            "type:rod",
+            "graphics:-:d",
+            "level:35",
+            "weight:15",
+            "cost:1200",
+            "alloc:20:35 to 80",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:7",
+            "effect:BOLT_STATUS:MON_POLY",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:+ 0",
+            "time:25"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4789-L4802",
+            "src/project-mon.c#L906-L919",
+            "src/project-mon.c#L1189-L1225",
+            "src/effects.c#L337",
+            "src/effect-handler-attack.c#L368-L377",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Probing",
+          "kind": "ordinary",
+          "wp_id": 4763,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/probing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4567,
+            4578
+          ],
+          "directives": [
+            "name:Probing",
+            "type:rod",
+            "graphics:-:d",
+            "level:30",
+            "weight:15",
+            "cost:1000",
+            "alloc:20:35 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:8",
+            "effect:PROBE",
+            "time:100"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4567-L4578",
+            "src/effect-handler-general.c#L2450-L2504",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Recall",
+          "kind": "ordinary",
+          "wp_id": 4783,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/recall/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4876,
+            4888
+          ],
+          "directives": [
+            "name:Recall",
+            "type:rod",
+            "graphics:-:d",
+            "level:30",
+            "weight:15",
+            "cost:4000",
+            "alloc:10:30 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:IGNORE_ELEC",
+            "power:15",
+            "effect:RECALL",
+            "time:60"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4876-L4888",
+            "src/effect-handler-general.c#L1092-L1155",
+            "src/game-world.c#L752-L812",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Restoration",
+          "kind": "ordinary",
+          "wp_id": 4778,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/restoration/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4767,
+            4784
+          ],
+          "directives": [
+            "name:Restoration",
+            "type:rod",
+            "graphics:-:d",
+            "level:80",
+            "weight:15",
+            "cost:25000",
+            "alloc:10:80 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:IGNORE_ELEC",
+            "power:17",
+            "effect:RESTORE_STAT:STR",
+            "effect:RESTORE_STAT:INT",
+            "effect:RESTORE_STAT:WIS",
+            "effect:RESTORE_STAT:DEX",
+            "effect:RESTORE_STAT:CON",
+            "effect:RESTORE_EXP",
+            "time:1000"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4767-L4784",
+            "src/effect-handler-general.c#L772-L801",
+            "src/effect-handler-general.c#L892-L911",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Slow Monster",
+          "kind": "ordinary",
+          "wp_id": 4773,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/slow-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4702,
+            4714
+          ],
+          "directives": [
+            "name:Slow Monster",
+            "type:rod",
+            "graphics:-:d",
+            "level:40",
+            "weight:15",
+            "cost:1500",
+            "alloc:20:30 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:3",
+            "effect:BOLT_AWARE:MON_SLOW",
+            "dice:10+1d20",
+            "time:40"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4702-L4714",
+            "src/effect-handler-attack.c#L393-L411",
+            "src/project-mon.c#L946-L974",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Speed",
+          "kind": "ordinary",
+          "wp_id": 4782,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/speed/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4890,
+            4903
+          ],
+          "directives": [
+            "name:Speed",
+            "type:rod",
+            "graphics:-:d",
+            "level:55",
+            "weight:15",
+            "cost:25000",
+            "alloc:10:80 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:IGNORE_ELEC",
+            "power:10",
+            "effect:TIMED_INC:FAST:0:5",
+            "dice:20+2d10",
+            "time:100"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4890-L4903",
+            "src/effect-handler-general.c#L575-L638",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Teleport Other",
+          "kind": "ordinary",
+          "wp_id": 4779,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/teleport-other/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4818,
+            4831
+          ],
+          "directives": [
+            "name:Teleport Other",
+            "type:rod",
+            "graphics:-:d",
+            "level:35",
+            "weight:15",
+            "cost:5000",
+            "alloc:20:45 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:11",
+            "effect:BOLT_STATUS:AWAY_ALL",
+            "dice:$B",
+            "expr:B:MAX_SIGHT:* 5",
+            "time:25"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4818-L4831",
+            "src/project-mon.c#L802-L818",
+            "src/effects.c#L339",
+            "lib/gamedata/constants.txt#L195",
+            "src/effect-handler-attack.c#L368-L377",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        },
+        {
+          "item": "Rod of Treasure Location",
+          "kind": "ordinary",
+          "wp_id": 4760,
+          "status": "draft",
+          "planned_path": "/angband-catalog/rods/treasure-location/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4514,
+            4528
+          ],
+          "directives": [
+            "name:Treasure Location",
+            "type:rod",
+            "graphics:-:d",
+            "level:10",
+            "weight:15",
+            "cost:1000",
+            "alloc:30:8 to 75",
+            "power:6",
+            "effect:DETECT_ORE",
+            "effect-yx:22:40",
+            "effect:SENSE_GOLD",
+            "effect-yx:22:40",
+            "effect:SENSE_OBJECTS",
+            "effect-yx:22:40",
+            "time:50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4514-L4528",
+            "src/effect-handler-general.c#L1518-L1562",
+            "src/effect-handler-general.c#L1623-L1695",
+            "src/effect-handler-general.c#L1623-L1741",
+            "lib/gamedata/object_base.txt#L142-L145",
+            "lib/gamedata/flavor.txt#L262",
+            "src/cmd-obj.c#L832-L861",
+            "src/cmd-obj.c#L490-L508",
+            "src/cmd-obj.c#L658-L666",
+            "src/obj-util.c#L1018-L1060",
+            "src/game-world.c#L197-L252",
+            "src/list-effects.h"
+          ]
+        }
+      ],
+      "verification_notes": [
+        "25 native rod records; no fixed artifacts use a rod base.",
+        "Lightning Bolts is a beam. Fire Bolts and Acid Bolts have the rod’s 10% base beam chance. Detection senses objects rather than identifying them. Speed adds 5 while haste is already active. Word of Recall countdown is distinct from rod recharge."
+      ]
     }
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Staffs and Rods",
+    "Staffs",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "Thirty native wand details verified in WordPress QA edit and rendered contexts, with an alphabetical overview roster and a scoped sidebar read back. Cumulative native details: 399; separate approved enhancement tracked independently. No gameplay or production changes.",
+  "verification": "25 native rod details verified in WordPress QA edit and rendered contexts, with an alphabetical overview roster and a scoped sidebar read back. Cumulative native details: 424; separate approved enhancement tracked independently. No gameplay or production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -26996,21 +28160,24 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Wands",
-    "linked_drafts": 30,
-    "sidebar_content_hash": "433506c30451ce072509f9e9cf6d94a9ad6093a3",
+    "title": "Rods",
+    "linked_drafts": 25,
+    "sidebar_content_hash": "e71d40fed766237459b1e92f30f96e77b9210518",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "sources": [
       "lib/gamedata/object.txt",
-      "lib/gamedata/artifact.txt",
+      "src/effect-handler-attack.c",
       "lib/gamedata/object_base.txt",
       "lib/gamedata/flavor.txt",
       "src/cmd-obj.c",
-      "src/obj-make.c",
-      "src/effects.c",
-      "src/effect-handler-attack.c",
+      "src/obj-util.c",
+      "src/game-world.c",
+      "src/list-effects.h",
+      "src/effect-handler-general.c",
+      "src/project-feat.c",
       "src/project-mon.c",
-      "src/project-feat.c"
+      "src/effects.c",
+      "lib/gamedata/constants.txt"
     ],
     "dated": "2026-12-18"
   },
