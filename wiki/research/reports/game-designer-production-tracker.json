@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Game Designer build-out: verified configuration type overviews and exposed property references on Wiki QA; official production promotion is separate.",
   "status": "in progress",
-  "development_target": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+  "development_target": "fe1fcce922860ff9572496fa60dfc2b06dece810",
   "production_target": null,
   "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
   "navigation": {
@@ -4541,6 +4541,211 @@
       ],
       "configuration_type": "Map Widgets",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Timer Scripts",
+      "wp_id": 3337,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3337&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/timer-scripts/",
+      "SourceCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "VerifiedCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "GeneratedDate": "2026-12-18T05:47:32.673Z",
+      "VerifiedDate": "2026-12-18T05:47:32.673Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/TimerScript.cs",
+        "AngbandOS.Core/Singletons/Timer.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TimerScriptGameConfiguration",
+        "TimerScript.ExecuteEatOrQuaffScript",
+        "TimerScript.LearnedDetails",
+        "EatOrQuaffUniversalScript.UsesItem",
+        "Timer.SetTimer",
+        "Timer.SetValue"
+      ],
+      "configuration_type": "Timer Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Used",
+      "wp_id": 3344,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3344&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/timer-scripts-used/",
+      "SourceCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "VerifiedCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "GeneratedDate": "2026-12-18T05:47:32.673Z",
+      "VerifiedDate": "2026-12-18T05:47:32.673Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/TimerScript.cs",
+        "AngbandOS.Core/Singletons/Timer.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TimerScriptGameConfiguration.Used"
+      ],
+      "configuration_type": "Timer Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Value Expression",
+      "wp_id": 3339,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3339&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/timer-scripts-value-expression/",
+      "SourceCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "VerifiedCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "GeneratedDate": "2026-12-18T05:47:32.673Z",
+      "VerifiedDate": "2026-12-18T05:47:32.673Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/TimerScript.cs",
+        "AngbandOS.Core/Singletons/Timer.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TimerScriptGameConfiguration.ValueExpression"
+      ],
+      "configuration_type": "Timer Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Timer Binding Key",
+      "wp_id": 3338,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3338&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/timer-scripts-timer-binding-key/",
+      "SourceCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "VerifiedCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "GeneratedDate": "2026-12-18T05:47:32.673Z",
+      "VerifiedDate": "2026-12-18T05:47:32.673Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/TimerScript.cs",
+        "AngbandOS.Core/Singletons/Timer.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TimerScriptGameConfiguration.TimerBindingKey"
+      ],
+      "configuration_type": "Timer Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Custom Learned Details",
+      "wp_id": 3340,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3340&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/timer-scripts-custom-learned-details/",
+      "SourceCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "VerifiedCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "GeneratedDate": "2026-12-18T05:47:32.673Z",
+      "VerifiedDate": "2026-12-18T05:47:32.673Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/TimerScript.cs",
+        "AngbandOS.Core/Singletons/Timer.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TimerScriptGameConfiguration.CustomLearnedDetails"
+      ],
+      "configuration_type": "Timer Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Quiet",
+      "wp_id": 3342,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3342&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/timer-scripts-quiet/",
+      "SourceCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "VerifiedCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "GeneratedDate": "2026-12-18T05:47:32.673Z",
+      "VerifiedDate": "2026-12-18T05:47:32.673Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/TimerScript.cs",
+        "AngbandOS.Core/Singletons/Timer.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TimerScriptGameConfiguration.Quiet"
+      ],
+      "configuration_type": "Timer Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Pre-Message",
+      "wp_id": 3343,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3343&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/timer-scripts-pre-message/",
+      "SourceCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "VerifiedCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "GeneratedDate": "2026-12-18T05:47:32.673Z",
+      "VerifiedDate": "2026-12-18T05:47:32.673Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/TimerScript.cs",
+        "AngbandOS.Core/Singletons/Timer.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TimerScriptGameConfiguration.PreMessage"
+      ],
+      "configuration_type": "Timer Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Enabled Boolean Positive Function Binding Key",
+      "wp_id": 3341,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3341&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/timer-scripts-enabled-bool-pos-function-binding-key/",
+      "SourceCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "VerifiedCommitSha": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "GeneratedDate": "2026-12-18T05:47:32.673Z",
+      "VerifiedDate": "2026-12-18T05:47:32.673Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimerScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimerScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/TimerScript.cs",
+        "AngbandOS.Core/Singletons/Timer.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TimerScriptGameConfiguration.EnabledBoolPosFunctionBindingKey"
+      ],
+      "configuration_type": "Timer Scripts",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -4550,19 +4755,18 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T05:17:59.980Z",
+    "last_checked": "2026-12-18T05:47:32.673Z",
     "latest_batch": {
       "types": [
-        "Help Groups",
-        "Map Widgets"
+        "Timer Scripts"
       ],
-      "article_count": 7,
-      "sidebar_hash": "f34895a4117a845faeee012da3c596379463a3b2",
-      "source_commit": "82b261fbca04339f3c51d4bc003309c303f62c33",
-      "scope": "Index and scoped TOC, raw and rendered drafts verified. No deployment or runtime test."
+      "article_count": 8,
+      "sidebar_hash": "325ebc291464985b66fe09c9a32a8ff95d3efa74",
+      "source_commit": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "scope": "Drafts, rendered breadcrumbs and tables, published QA index, and isolated sidebar write verified. Runtime and deployment not tested."
     },
-    "type_count": 36,
-    "property_count": 146
+    "type_count": 37,
+    "property_count": 153
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -5151,6 +5355,28 @@
         "Y",
         "Change Tracker Names"
       ]
+    },
+    "Timer Scripts": {
+      "overview": 3337,
+      "property_pages": [
+        3344,
+        3339,
+        3338,
+        3340,
+        3342,
+        3343,
+        3341
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Used",
+        "Value Expression",
+        "Timer Binding Key",
+        "Custom Learned Details",
+        "Quiet",
+        "Pre-Message",
+        "Enabled Boolean Positive Function Binding Key"
+      ]
     }
   },
   "verification_notes": {
@@ -5262,7 +5488,12 @@
     "Map Widgets": [
       "X/Y position the first displayed panel cells. Change trackers govern invalidation, separate from incremental view redraws.",
       "Annotation and generated metadata match. Exact draft and render readback; no signed-in gameplay or production verification."
-    ]
+    ],
+    "timer_scripts": {
+      "type": "Timer Scripts",
+      "source_commit": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+      "scope": "Used is persisted/exported but not read by TimerScript execution and does not override UsesItem in adapters. Quiet applies raw timer values without normal clamp/notice; PreMessage is printed before the optional Conditional check. No claim about effect on other item-use callers beyond documented adapters."
+    }
   },
   "configuration_inventory": {
     "verified_commit": "99e777d45363077fd188a47c88b25156b1b987af",
@@ -5270,7 +5501,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "82b261fbca04339f3c51d4bc003309c303f62c33",
+    "last_compared_pin": "fe1fcce922860ff9572496fa60dfc2b06dece810",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
