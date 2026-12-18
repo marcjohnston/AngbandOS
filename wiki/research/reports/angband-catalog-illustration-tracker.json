@@ -762,8 +762,122 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "original heirloom of Ingwë: carefully refined near-triangular openwork setting in a historical symmetric metalworking pattern based on two curving arches, graceful granulated pinwork, a teardrop cabochon wrapped by the metal and a short integral visible chain. Singular antique crafted object; it is not a trading card and should have no frame"
       }
+    },
+    {
+      "title": "Arcane Books",
+      "page_id": 2678,
+      "media_id": 4902,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-arcane-books.png",
+      "master_commit": "4d38b85f6cc673ad699ab389aa021998ee49744e",
+      "master_sha256": "5ac95c7d411a4c6f9791c19078138f07f66e695df7010ecac40830b6a3dc62b1",
+      "master_blob": "28bd310f33271998b55ddb7a6860bdd157e59674",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New independent original illustration of Arcane Books for AngbandOS Wiki. A small, unified group of three historic spellbooks: one slender folio held open on a thicker pair of staggered closed volumes, hand-drawn geometric figure on the open page and a few abstract strokes. The open volume is the silhouette, not a wall of upright books. This is the Arcane Books category page, so the collection should read at a glance. The attached approved lantern is used STRICTLY for the crisp hard pencil line quality and Renaissance da Vinci notebook shading, not for composition or subject; do not draw a lantern. In matched dark warm sepia and palest warm parchment highlights, tightly controlled very short hard pencil crosshatching, no broad charcoal smudge, crisp anchored light and dark contours and clean readable silhouette as a 220px article figure. No saturated color or cold gray. One self contained isolated drawing, full subject and generous clear square padding, true transparent PNG around silhouette. No paper, off-white matte, outer frame, lettering, generated title, props under it, drop shadow, dust, floating sparkles, or stray strokes outside the silhouette. Inside page diagrams no legible lettering. Warm subdued graphite and material, not glossy, not painterly."
+      }
+    },
+    {
+      "title": "Arcane Control",
+      "page_id": 3983,
+      "media_id": 4903,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-arcane-control.png",
+      "master_commit": "4d38b85f6cc673ad699ab389aa021998ee49744e",
+      "master_sha256": "15bfc35d248495e8e9700fc1315ad8b3cce743949b2c70a888f9ae7c5189237d",
+      "master_blob": "25d2e71e090c4ef3e5fc506e5f25881ad0027238",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New independent original illustration of Arcane Control for AngbandOS Wiki. One advanced, compact dark codex closed in three-quarter view, cover with a distinctive pointed arch doorway and two inset concentric arc rings engraved around it, small tidy belt clasp. The doorway motif alludes to Door Creation and Dimension Door without showing an actual portal. The attached approved lantern is used STRICTLY for the crisp hard pencil line quality and Renaissance da Vinci notebook shading, not for composition or subject; do not draw a lantern. In matched dark warm sepia and palest warm parchment highlights, tightly controlled very short hard pencil crosshatching, no broad charcoal smudge, crisp anchored light and dark contours and clean readable silhouette as a 220px article figure. No saturated color or cold gray. One self contained isolated drawing, full subject and generous clear square padding, true transparent PNG around silhouette. No paper, off-white matte, outer frame, lettering, generated title, props under it, drop shadow, dust, floating sparkles, or stray strokes outside the silhouette. Inside page diagrams no legible lettering. Warm subdued graphite and material, not glossy, not painterly."
+      }
+    },
+    {
+      "title": "Attacks and Knowledge",
+      "page_id": 3980,
+      "media_id": 4905,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-attacks-and-knowledge.png",
+      "master_commit": "4d38b85f6cc673ad699ab389aa021998ee49744e",
+      "master_sha256": "435f2d859f7a2855acef51d856e103f607ef7c0d2b31d081b124239f5062c568",
+      "master_blob": "e004f040fefe23a9c9bafddb2c132c45fa2a59c7",
+      "width": 1278,
+      "height": 1230,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New independent original illustration of Attacks and Knowledge for AngbandOS Wiki. One practical medium-weight spellbook, opened on left with several hand-ruled index leaves visible and right page with a single clean radial starburst and a runic study diagram in restrained tiny marks. Strong page edge and a distinctive stitched exposed spine, with leather cover under pages. Alludes to Identify Rune and Frost Bolt. Keep graphics flat in ink on page, not magical effects. The attached approved lantern is used STRICTLY for the crisp hard pencil line quality and Renaissance da Vinci notebook shading, not for composition or subject; do not draw a lantern. In matched dark warm sepia and palest warm parchment highlights, tightly controlled very short hard pencil crosshatching, no broad charcoal smudge, crisp anchored light and dark contours and clean readable silhouette as a 220px article figure. No saturated color or cold gray. One self contained isolated drawing, full subject and generous clear square padding, true transparent PNG around silhouette. No paper, off-white matte, outer frame, lettering, generated title, props under it, drop shadow, dust, floating sparkles, or stray strokes outside the silhouette. Inside page diagrams no legible lettering. Warm subdued graphite and material, not glossy, not painterly."
+      }
+    },
+    {
+      "title": "First Spells",
+      "page_id": 3982,
+      "media_id": 4901,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-first-spells.png",
+      "master_commit": "4d38b85f6cc673ad699ab389aa021998ee49744e",
+      "master_sha256": "f229cbd1bf38d2182d732b2560f5830f69ee8228e521a64fe34b2fed8f680241",
+      "master_blob": "43dfd37765eeb92a12f447a20bc3fb97d82493aa",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New independent original illustration of First Spells for AngbandOS Wiki. A single very small novice's leather primer, closed, three-quarter view, soft rounded worn corners, simple wrapped cord, front with an unmistakable small four-point star stamped as a maker's emblem. One tiny compact pale page tab tucked into fore-edge. Elegant but very plain next to the other books. The attached approved lantern is used STRICTLY for the crisp hard pencil line quality and Renaissance da Vinci notebook shading, not for composition or subject; do not draw a lantern. In matched dark warm sepia and palest warm parchment highlights, tightly controlled very short hard pencil crosshatching, no broad charcoal smudge, crisp anchored light and dark contours and clean readable silhouette as a 220px article figure. No saturated color or cold gray. One self contained isolated drawing, full subject and generous clear square padding, true transparent PNG around silhouette. No paper, off-white matte, outer frame, lettering, generated title, props under it, drop shadow, dust, floating sparkles, or stray strokes outside the silhouette. Inside page diagrams no legible lettering. Warm subdued graphite and material, not glossy, not painterly."
+      }
+    },
+    {
+      "title": "Magical Defences",
+      "page_id": 3984,
+      "media_id": 4904,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-magical-defences.png",
+      "master_commit": "4d38b85f6cc673ad699ab389aa021998ee49744e",
+      "master_sha256": "eaf8244e9c5f07dbd8c187d277497d97a701dbb4039d27d8eaf34868601759a8",
+      "master_blob": "fc35388d8e9cb02f77e8de46260adc6c1f84b9f7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New independent original illustration of Magical Defences for AngbandOS Wiki. Single upright angled closed tome in three-quarter view, heavy embossed pointed shield medallion in center, distinctive plain metal corner guards and wraparound two thin straps; shield and straps confined to the volume itself. No extra book or props. Slight wear around the shield shows pale short hatching. The attached approved lantern is used STRICTLY for the crisp hard pencil line quality and Renaissance da Vinci notebook shading, not for composition or subject; do not draw a lantern. In matched dark warm sepia and palest warm parchment highlights, tightly controlled very short hard pencil crosshatching, no broad charcoal smudge, crisp anchored light and dark contours and clean readable silhouette as a 220px article figure. No saturated color or cold gray. One self contained isolated drawing, full subject and generous clear square padding, true transparent PNG around silhouette. No paper, off-white matte, outer frame, lettering, generated title, props under it, drop shadow, dust, floating sparkles, or stray strokes outside the silhouette. Inside page diagrams no legible lettering. Warm subdued graphite and material, not glossy, not painterly."
+      }
+    },
+    {
+      "title": "Wizard's Tome of Power",
+      "page_id": 3981,
+      "media_id": 4906,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-wizards-tome-of-power.png",
+      "master_commit": "4d38b85f6cc673ad699ab389aa021998ee49744e",
+      "master_sha256": "563aeb424d57ad2e4ef134b508809adbdc6f7340d7303a40e91e5c32e32a3718",
+      "master_blob": "5486f48ea190c20841df0988fc5d42f6964d0a0e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New independent original illustration of Wizard's Tome of Power for AngbandOS Wiki. A single substantial tall antique closed grimoire with thick folio edges, four deeply ribbed bands on spine, one inset engraved whirl of tight nested arcs in a central oval medallion symbolizing Mana Storm, two elegant side clasps. Deep contrast in the rubbed leather, truly substantial and imposing. No magical effects outside the book. The attached approved lantern is used STRICTLY for the crisp hard pencil line quality and Renaissance da Vinci notebook shading, not for composition or subject; do not draw a lantern. In matched dark warm sepia and palest warm parchment highlights, tightly controlled very short hard pencil crosshatching, no broad charcoal smudge, crisp anchored light and dark contours and clean readable silhouette as a 220px article figure. No saturated color or cold gray. One self contained isolated drawing, full subject and generous clear square padding, true transparent PNG around silhouette. No paper, off-white matte, outer frame, lettering, generated title, props under it, drop shadow, dust, floating sparkles, or stray strokes outside the silhouette. Inside page diagrams no legible lettering. Warm subdued graphite and material, not glossy, not painterly."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Arcane Books class index and its linked books, in current catalog order"
+  "next_in_order": "Boots category and its first entries, in Catalog TOC order."
 }
