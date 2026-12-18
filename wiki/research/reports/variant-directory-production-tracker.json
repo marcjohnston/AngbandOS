@@ -1056,10 +1056,45 @@
     },
     {
       "name": "Dungeon City",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3025,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "release_date_precision": null,
+      "author": "copx",
+      "current_version": "0.1.0 (archived source)",
+      "current_maintainer": null,
+      "last_maintained_date": null,
+      "classification": "Historical Angband derivative; exact base release unknown",
+      "parent_variant": "Angband, specific version unverified",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/DungeonCity",
+      "website_url": null,
+      "description": "A Dungeons & Dragons-inspired Angband variant with a revised class and race roster.",
+      "notable_differences": [
+        "Dungeons & Dragons-inspired classes - The six playable classes include Fighter, Wizard, and Cleric in place of Angband’s Warrior, Mage, and Priest labels.",
+        "Goblin and Drow player races - The Goblin has innate poison resistance; the Drow has innate darkness resistance. The archived character roster defines nine races."
+      ],
+      "sources": [
+        {
+          "label": "Original title screen and author credit",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b288e5edd66478b36e9eff4550c4a226e81b2b19/lib/file/news.txt#L3-L11"
+        },
+        {
+          "label": "Source version 0.1.0",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b288e5edd66478b36e9eff4550c4a226e81b2b19/src/defines.h#L55-L58"
+        },
+        {
+          "label": "Six playable classes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b288e5edd66478b36e9eff4550c4a226e81b2b19/lib/edit/p_class.txt#L69-L391"
+        },
+        {
+          "label": "Goblin and Drow definitions",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b288e5edd66478b36e9eff4550c4a226e81b2b19/lib/edit/p_race.txt#L123-L140"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3025&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Pinned original title and playable class/race data; raw QA draft, rendered fields and breadcrumb, and two navigation surfaces confirmed. No game execution or signed-in visual check."
     },
     {
       "name": "DvEband",
@@ -2304,15 +2339,19 @@
     },
     {
       "name": "JLE Angband",
-      "disposition": "editorial-classification-hold",
+      "disposition": "historical-data-patch-integrated-upstream",
       "wp_id": null,
       "release_date": null,
       "research_files": [],
-      "classification": "original patch was integrated upstream; verify whether independent variant article is warranted",
+      "classification": "Jonathan Ellis data and help-file patch, not a separate game; integrated in vanilla by Angband 3.0.0",
       "sources": [
         {
-          "label": "Angband 3.0.0 official release notes",
+          "label": "Angband 3.0.0 official release archive and change log",
           "url": "https://rephial.org/release/3.0.0"
+        },
+        {
+          "label": "Contemporary Angband FAQ, §10c",
+          "url": "https://sources.debian.org/src/angband-doc/3.0.3.5/Help-Page/angfaq1.html#10c"
         }
       ]
     },
@@ -3090,13 +3129,13 @@
       "name": "PoEband",
       "research_files": [],
       "identity_research": {
-        "status": "verified-project-gameplay-evidence-hold",
-        "finding": "Original README documents Poeband 0.0.1, Angband 4.2.5 and Poe inspiration. Inherited catalogs retain Morgoth and Tolkien bosses; do not infer a shipped themed overhaul or a public binary. Verify source changes against parent before drafting.",
+        "status": "verified-source-experiment-no-gameplay-fork-yet",
+        "finding": "Visible master changes only the README against merged upstream; reviewed alternate branches have no commits ahead of that upstream. Retain identity/evidence and reconsider if a distinct playable release or gameplay branch is recovered.",
         "sources": [
-          "https://github.com/konijn/poeband",
-          "https://github.com/konijn/poeband/blob/master/lib/gamedata/monster.txt"
+          "https://github.com/konijn/poeband/compare/51cff7818871d1237b08bafbf1a46cec1ec387ab...0e6efa8199282f8d8185574ab4cf8a51831cf7c2"
         ]
-      }
+      },
+      "disposition": "verified-source-experiment-no-gameplay-fork-yet"
     },
     {
       "name": "Ponyband",
@@ -4631,8 +4670,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 97,
-    "verified": "97 distinct QA variants reconcile across the tracker, directory and scoped sidebar. Other sidebar sections, genealogy and production untouched."
+    "canonical_children": 98,
+    "verified": "98 exact native WordPress QA child pages. Dungeon City draft, canonical index and scoped sidebar verified. Removed exact duplicate plain labels for existing linked profiles and JLE standalone placeholder; genealogy and other sections unchanged."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5245,5 +5284,28 @@
       "GSN2band 1.0 separate from GSNband 2.x, corroborated by the Amiga distribution archive; exact debut and source unverified.",
       "Jackalband 0.1.1 is a documented source version; February 2020 Git history does not establish first public artifact release."
     ]
+  },
+  "batch_43": {
+    "scope": "Dungeon City; JLE Angband and PoEband classifications",
+    "page_ids": [
+      3025
+    ],
+    "source_archive_sha": "b288e5edd66478b36e9eff4550c4a226e81b2b19",
+    "sidebar_content_hash_at_write": "cbe441c966626d5c7e78c2992ef8e737820552ac",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+      "b523ec87430c400ea99acf6942be0ec387b4f1dd",
+      "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+      "daa71a5a11a789beaa26b6c365f600398fea117c",
+      "fcd2d607469c2601d85a00478c14f9c22c2cf979",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ],
+    "verification": "98 exact native WordPress QA child pages. Dungeon City draft, canonical index and scoped sidebar verified. Removed exact duplicate plain labels for existing linked profiles and JLE standalone placeholder; genealogy and other sections unchanged."
   }
 }
