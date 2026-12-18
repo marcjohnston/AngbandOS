@@ -6355,6 +6355,106 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5265&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Angband--",
+      "disposition": "qa-draft-linked",
+      "wp_id": 5451,
+      "slug": "angband-minus-minus",
+      "author": "Topi Ylinen",
+      "current_maintainer": "Historical project; no current maintainer verified",
+      "current_version": "No surviving standalone build verified",
+      "release_date": null,
+      "release_date_precision": "Unknown; predates PC Zangband 1.0",
+      "last_maintained_date": null,
+      "last_maintenance_evidence": "Not verified",
+      "parent_variant": "PC Angband 1.3.1",
+      "classification": "Distinct DOS gameplay precursor to Zangband",
+      "official_website": null,
+      "source_commit": null,
+      "description": "Topi Ylinen’s early PC Angband variant introduced an Amber-inspired setting and new monsters. Many of those monsters carried forward into Zangband.",
+      "notable_differences": [
+        "New monsters - Ylinen set out to replace some familiar Angband encounters with new ones. His history says most of these creations survived into PC Zangband 1.0; it does not supply a complete Angband-- roster.",
+        "The Amber setting - The variant took its setting from Roger Zelazny’s Amber novels instead of using the standard Angband setting.",
+        "What came later - Ylinen credits early PC Zangband with font-based graphics and credits later Zangband with the redesigned magic system. Neither is established as a feature of Angband-- itself."
+      ],
+      "sources": [
+        {
+          "label": "Topi Ylinen’s first-person Zangband history, preserved in classic ToME",
+          "url": "https://www.t-o-m-e.net/docs/version.php?tome_current=0"
+        },
+        {
+          "label": "ToME project’s parallel preservation of the lineage account",
+          "url": "https://www.t-o-m-e.net/history.html"
+        },
+        {
+          "label": "Official PCAngband source and release lineage",
+          "url": "https://rephial.org/release/pcangband-1.3"
+        },
+        {
+          "label": "Contemporary Zangband spoilers crediting Ylinen",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/kCPKL5dsA50"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/angband-minus-minus.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5451&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "MacAngband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 5450,
+      "slug": "macangband",
+      "author": "Keith Randall (documented 2.6.1 port); earlier builds not attributed here",
+      "current_maintainer": "Historical Macintosh line; no current maintainer verified",
+      "current_version": "MacAngband 2.6.1 (latest separately identified version covered here)",
+      "release_date": null,
+      "release_date_precision": "Unknown; 2.0.3 publicly circulated by June 1994",
+      "last_maintained_date": null,
+      "last_maintenance_evidence": "Unknown; documented separately through the MacAngband 2.6.1 line",
+      "parent_variant": "Early Angband Macintosh line; 2.6.1 based on vanilla Angband 2.6.1",
+      "classification": "Historical separately versioned Macintosh line and upstream frontend source",
+      "official_website": null,
+      "source_commit": null,
+      "description": "The early separately distributed Macintosh Angband line added interface features that later fed into vanilla Angband. This entry covers that historical line, not every subsequent Mac build.",
+      "notable_differences": [
+        "Macintosh interface - Randall’s 2.6.1 port added color support. The shipped contributor credits distinguish Randall’s initial Macintosh frontend from Harrison’s later rewrite and graphics work.",
+        "Independent distribution and saves - The early line circulated as its own Macintosh package; the official 2.7.9v6 notes distinguish the 1.0 and 2.0.3 save formats when describing compatibility work.",
+        "Feed back into vanilla - Harrison used the later Macintosh 2.6.1 code to begin a structural rewrite. The separate historical profile stops at that handoff, rather than treating later standard Angband releases for Mac as additional variants."
+      ],
+      "sources": [
+        {
+          "label": "June 1994 Info-Mac digest with the original 2.0.3 redistribution notice",
+          "url": "https://info-mac.org/viewtopic.php?t=14353"
+        },
+        {
+          "label": "Shipped contributor credits for Randall’s original Macintosh frontend and Harrison’s rewrite",
+          "url": "https://sources.debian.org/data/main/a/angband-doc/3.0.3.4/Help-Page/email.html"
+        },
+        {
+          "label": "Official Angband 2.6.1 release history",
+          "url": "https://rephial.org/release/2.6.1"
+        },
+        {
+          "label": "Official Angband 2.7.0 account of Harrison’s Macintosh code base",
+          "url": "https://rephial.org/release/2.7.0"
+        },
+        {
+          "label": "Official 2.7.9v6 changelog identifying older MacAngband saves",
+          "url": "https://rephial.org/release/2.7.9v6"
+        },
+        {
+          "label": "Angband manual history documenting the Mac 2.6.1 color port",
+          "url": "https://angband.readthedocs.io/en/latest/version.html"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/macangband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=5450&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -6396,7 +6496,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": "140 linked profiles including AngbandOS, with two new drafts and both browser-edition notes verified. Existing aliases and separate genealogy preserved.",
+  "last_qa_verification": "142 canonical linked profiles including AngbandOS. Two new historical profiles, both sidebar aliases, and separate genealogy verified; no promotion.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -7344,6 +7444,28 @@
     "next_lead": {
       "name": "Angband-- and MacAngband",
       "basis": "Search for the original author-released build or notes; separate the PC precursor and divergent Macintosh series from later vanilla ports."
+    }
+  },
+  "batch_62": {
+    "scope": "Two historical pre-2.7 lines: Topi Ylinen’s Angband-- and early MacAngband through the 2.6.1 Macintosh source handoff.",
+    "page_ids": [
+      5451,
+      5450
+    ],
+    "sidebar_content_hash_at_write": "75845d085aded3a73c5f2c26dd33cba0ba170d31",
+    "verification": "142 canonical linked profiles including AngbandOS. Two new historical profiles, both sidebar aliases, and separate genealogy verified; no promotion.",
+    "unresolved_evidence": {
+      "CoffeeBand": "Wobbly posted source in April 2019 and reported compiling it. The branch is no longer available at that URL, and a distinct packaged release is still unverified.",
+      "Dangband": "The author's design thread does not establish a released build; distinct from Deskull's D’angband.",
+      "FFVIIband": "Name appears in AngbandPlus without a surviving linked build; renewed searches did not substantiate the distribution.",
+      "Flavorband": "Name appears in AngbandPlus without a surviving linked build; renewed searches did not substantiate the distribution.",
+      "Smutiband": "Listed without a surviving link on the project archive and not corroborated by the searches examined; no profile created.",
+      "Angband-- release date": "Original independent package or announcement not verified; first-person evidence supports separate identity and features, not version/date.",
+      "MacAngband early authorship and date": "June 1994 notice proves redistribution of 2.0.3; Keith Randall is securely credited only for the later Mac 2.6.1 port."
+    },
+    "next_lead": {
+      "name": "NewAngband, OmnibandTk, and PrfnoffZangband",
+      "basis": "Reconcile archive-listed names against signed author notes and existing project articles; do not turn renames or frontend-only releases without separate identity into duplicates."
     }
   }
 }
