@@ -31727,7 +31727,7 @@
     {
       "class": "Spells",
       "parent_id": 1891,
-      "articles": 121,
+      "articles": 137,
       "records": [
         {
           "identity": "Druid:Creature Dominion:Bear Form",
@@ -33422,6 +33422,230 @@
           "kind": "spell",
           "status": "draft",
           "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Novice's Handbook:Bless",
+          "item": "Bless (Paladin)",
+          "wp_id": 5205,
+          "slug": "paladin-novices-handbook-bless",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1251,
+            1257
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Novice's Handbook:Detect Evil",
+          "item": "Detect Evil (Paladin)",
+          "wp_id": 5206,
+          "slug": "paladin-novices-handbook-detect-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1259,
+            1263
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Novice's Handbook:Call Light",
+          "item": "Call Light (Paladin)",
+          "wp_id": 5210,
+          "slug": "paladin-novices-handbook-call-light",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1265,
+            1272
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Novice's Handbook:Minor Healing",
+          "item": "Minor Healing (Paladin)",
+          "wp_id": 5207,
+          "slug": "paladin-novices-handbook-minor-healing",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1274,
+            1284
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Novice's Handbook:Sense Invisible",
+          "item": "Sense Invisible (Paladin)",
+          "wp_id": 5212,
+          "slug": "paladin-novices-handbook-sense-invisible",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1286,
+            1289
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Novice's Handbook:Heroism",
+          "item": "Heroism (Paladin)",
+          "wp_id": 5209,
+          "slug": "paladin-novices-handbook-heroism",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1291,
+            1301
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Healing and Sanctuary:Protection from Evil",
+          "item": "Protection from Evil (Paladin)",
+          "wp_id": 5211,
+          "slug": "paladin-healing-and-sanctuary-protection-from-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1305,
+            1311
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Healing and Sanctuary:Remove Curse",
+          "item": "Remove Curse (Paladin)",
+          "wp_id": 5208,
+          "slug": "paladin-healing-and-sanctuary-remove-curse",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1313,
+            1319
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Healing and Sanctuary:Word of Recall",
+          "item": "Word of Recall (Paladin)",
+          "wp_id": 5213,
+          "slug": "paladin-healing-and-sanctuary-word-of-recall",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1321,
+            1329
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Healing and Sanctuary:Healing",
+          "item": "Healing (Paladin)",
+          "wp_id": 5214,
+          "slug": "paladin-healing-and-sanctuary-healing",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1331,
+            1339
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Healing and Sanctuary:Clairvoyance",
+          "item": "Clairvoyance (Paladin)",
+          "wp_id": 5215,
+          "slug": "paladin-healing-and-sanctuary-clairvoyance",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1341,
+            1344
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Battle Blessings:Smite Evil",
+          "item": "Smite Evil (Paladin)",
+          "wp_id": 5216,
+          "slug": "paladin-battle-blessings-smite-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1348,
+            1351
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Battle Blessings:Demon Bane",
+          "item": "Demon Bane (Paladin)",
+          "wp_id": 5220,
+          "slug": "paladin-battle-blessings-demon-bane",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1353,
+            1356
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Battle Blessings:Enchant Weapon",
+          "item": "Enchant Weapon (Paladin)",
+          "wp_id": 5219,
+          "slug": "paladin-battle-blessings-enchant-weapon",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1358,
+            1361
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Battle Blessings:Enchant Armour",
+          "item": "Enchant Armour (Paladin)",
+          "wp_id": 5218,
+          "slug": "paladin-battle-blessings-enchant-armour",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1363,
+            1366
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Paladin:Battle Blessings:Single Combat",
+          "item": "Single Combat (Paladin)",
+          "wp_id": 5217,
+          "slug": "paladin-battle-blessings-single-combat",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1368,
+            1371
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
         }
       ],
       "batches": [
@@ -33430,20 +33654,21 @@
         "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json",
-        "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
       ],
       "state": "partially-linked-source-verified-drafts",
       "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (42 remaining class-specific records; continue with Paladin, Ranger and Blackguard)",
+    "Spells (26 remaining class-specific records; finish the remaining verified class slices)",
     "Monsters (601 remaining native records; start ordinary dungeon races at depth 1)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "16 depth-zero monster drafts verified in QA edit and rendering; 22 linked native Monster details. Cumulative native details: 677. No promotion.",
+  "verification": "16 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 693. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -34049,9 +34274,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "121 linked native Spell details; remaining class records queued.",
-      "linked_detail_drafts": 121,
-      "remaining_detail_drafts": 42
+      "state": "137 linked native Spell details; remaining class records queued.",
+      "linked_detail_drafts": 137,
+      "remaining_detail_drafts": 26
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -34555,12 +34780,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Town monster records",
+    "title": "Paladin spell details",
     "linked_drafts": 16,
-    "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json",
+    "sidebar_content_hash": "f96e6dafdabc4ff865363ff12bb5293ec913845a",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "sidebar_content_hash": "9da4ebaa1ee1c3ebd5dd5f6608b64d14357b5b24",
-    "dated": "2026-12-18"
+    "dated": "2026-12-18",
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
