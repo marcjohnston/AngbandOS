@@ -363,8 +363,122 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Unique transparent illustration for an Angband fantasy wiki catalog, legible at 220 px. The furnished lantern is only a guide to line quality. Renaissance hard-pencil / dark charcoal object study with closely spaced short, crisp warm sepia hatch strokes, precise defined outside contour, no smudge, no paper, no framing, no labels, no floor, no ground shadow, no gloss, no loose marks, no haze. Transparent surroundings and true transparent interior gaps. Leave generous outer margins, nothing clipped. A simple purely decorative antique pendant, one oblong cabochon in a scalloped petal-like surround hanging from a fine smoothly curved necklace, with whimsy but no magical aura or signs. Only sepia tones."
       }
+    },
+    {
+      "title": "Devotion",
+      "page_id": 2104,
+      "media_id": 4557,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-devotion.png",
+      "master_commit": "2c9a52119ed0e4ffcd8b8daa06cd388249f37197",
+      "master_sha256": "f7b3e0b71b2772e179bee9b2bedb89b90a56b4f3dbc7ad498b7b6b3aa4aa9df3",
+      "master_blob": "678caabab4e490855f7d668aa241834ac4085f18",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique collectible depiction for the Angband Catalog at 220px. Reference lantern for pencil character only, not subject or background. Renaissance hard pencil and dark charcoal; short dense disciplined etched hatch strokes, crisp defined edge and genuine transparent gaps, smooth clean contour, no smudging or stray marks. Original single object silhouette, entirely visible with generous edge margins. Sepia graphite palette only, no true black, no canvas, no parchment, no ground or shadow, no outline frame, no labels. An oval medieval pendant bearing a finely engraved rising sun above two symmetrical open palms; short gathered braided cord at its bail, curling organically. Shape and detail only, no glow or extraneous religious emblems."
+      }
+    },
+    {
+      "title": "ESP",
+      "page_id": 2105,
+      "media_id": 4556,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-esp.png",
+      "master_commit": "2c9a52119ed0e4ffcd8b8daa06cd388249f37197",
+      "master_sha256": "4765ec20d2fcccd2d0d5e6981aaaa0c21e336f5524c46597d6b60ccabec5e60e",
+      "master_blob": "26d6aac675df6fb62a2946f5a79e1d1d914790d8",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique collectible depiction for the Angband Catalog at 220px. Reference lantern for pencil character only, not subject or background. Renaissance hard pencil and dark charcoal; short dense disciplined etched hatch strokes, crisp defined edge and genuine transparent gaps, smooth clean contour, no smudging or stray marks. Original single object silhouette, entirely visible with generous edge margins. Sepia graphite palette only, no true black, no canvas, no parchment, no ground or shadow, no outline frame, no labels. A pointed archaic amulet with a deep incised open eye framed by fine concentric arcs integrated into the face of the pendant, a small ring and a fine chain receding above. Clear jewel silhouette. No magic rays, aura or extra decorative marks outside it."
+      }
+    },
+    {
+      "title": "Inertia",
+      "page_id": 2106,
+      "media_id": 4558,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-inertia.png",
+      "master_commit": "2c9a52119ed0e4ffcd8b8daa06cd388249f37197",
+      "master_sha256": "6c64370431b5c5dc58b4238efeb7ea60ffaeabedea96a78dc5f15d51df677edb",
+      "master_blob": "8052f9022a3540f589c1ebd123b55d4b57406da1",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique collectible depiction for the Angband Catalog at 220px. Reference lantern for pencil character only, not subject or background. Renaissance hard pencil and dark charcoal; short dense disciplined etched hatch strokes, crisp defined edge and genuine transparent gaps, smooth clean contour, no smudging or stray marks. Original single object silhouette, entirely visible with generous edge margins. Sepia graphite palette only, no true black, no canvas, no parchment, no ground or shadow, no outline frame, no labels. A heavy-looking square bevelled dark stone nested in a thick old amulet mounting with an open sturdy chain. The weighted stone and broad sidewalls are the focus. No writing, weights, additional jewelry, or floor."
+      }
+    },
+    {
+      "title": "Infravision",
+      "page_id": 2107,
+      "media_id": 4559,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-infravision.png",
+      "master_commit": "2c9a52119ed0e4ffcd8b8daa06cd388249f37197",
+      "master_sha256": "014a1084d9ef2ddb8642ae251a986f521b7389d424f9ecf398d28e061ccd4d7b",
+      "master_blob": "856c1b92a23d2626b1d9f3e8f32c79d60fb345a9",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique collectible depiction for the Angband Catalog at 220px. Reference lantern for pencil character only, not subject or background. Renaissance hard pencil and dark charcoal; short dense disciplined etched hatch strokes, crisp defined edge and genuine transparent gaps, smooth clean contour, no smudging or stray marks. Original single object silhouette, entirely visible with generous edge margins. Sepia graphite palette only, no true black, no canvas, no parchment, no ground or shadow, no outline frame, no labels. A single bronze crescent amulet framing a deep faceted dark lens held in a few subtle prongs; show its convex curved side in slight three-quarter perspective. Use graphite reflections and sepia only, no red, flame, light beam or radiance."
+      }
+    },
+    {
+      "title": "Regeneration",
+      "page_id": 2108,
+      "media_id": 4554,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-regeneration.png",
+      "master_commit": "2c9a52119ed0e4ffcd8b8daa06cd388249f37197",
+      "master_sha256": "54c791e2af6d5502162981ae044905d4eb25b69cf486be824438156b2c57f2f7",
+      "master_blob": "5338cda95fd42f4e85ffbd17d0bae18c85c1d6d4",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique collectible depiction for the Angband Catalog at 220px. Reference lantern for pencil character only, not subject or background. Renaissance hard pencil and dark charcoal; short dense disciplined etched hatch strokes, crisp defined edge and genuine transparent gaps, smooth clean contour, no smudging or stray marks. Original single object silhouette, entirely visible with generous edge margins. Sepia graphite palette only, no true black, no canvas, no parchment, no ground or shadow, no outline frame, no labels. A round ancient stone-set amulet with an indoor spiral figure of unfolding fern fronds carved into the metal face, fine plant-detail in the engraving only; thin cord freely curls above it. No green, no actual loose fern, no glow."
+      }
+    },
+    {
+      "title": "Resist Acid",
+      "page_id": 2109,
+      "media_id": 4555,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-resist-acid.png",
+      "master_commit": "2c9a52119ed0e4ffcd8b8daa06cd388249f37197",
+      "master_sha256": "90f01040b38d6c39939d78725516bedc222af8ee02c4dcc0ddc20ae672d9163c",
+      "master_blob": "0cfd74cfc77ad7e94e86e794e90fd991bbec324f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique collectible depiction for the Angband Catalog at 220px. Reference lantern for pencil character only, not subject or background. Renaissance hard pencil and dark charcoal; short dense disciplined etched hatch strokes, crisp defined edge and genuine transparent gaps, smooth clean contour, no smudging or stray marks. Original single object silhouette, entirely visible with generous edge margins. Sepia graphite palette only, no true black, no canvas, no parchment, no ground or shadow, no outline frame, no labels. An antique shield-shaped pendant with a tiny engraved falling droplet behind a nested shield ridge, hammered surface with a little deliberate wear and a short neat looped chain. No active liquid, splatter, glow, or color accent."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Amulets: Devotion #2104, then remaining missing featured images in verified TOC order"
+  "next_in_order": "Amulets: Resistance #2111, then Resist Lightning #2110 and remaining unillustrated entries in TOC order"
 }
