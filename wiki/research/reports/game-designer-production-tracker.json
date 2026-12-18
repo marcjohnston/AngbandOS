@@ -7438,6 +7438,630 @@
       ],
       "configuration_type": "Recharge Item Scripts",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Martial Arts Attacks",
+      "wp_id": 3596,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3596&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/martial-arts-attacks/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+        "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+        "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MartialArtsAttackGameConfiguration"
+      ],
+      "configuration_type": "Martial Arts Attacks",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Chance",
+      "wp_id": 3601,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3601&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/martial-arts-attacks-chance/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+        "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+        "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MartialArtsAttackGameConfiguration",
+        "MartialArtsAttackGameConfiguration.Chance"
+      ],
+      "configuration_type": "Martial Arts Attacks",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Damage Dice",
+      "wp_id": 3600,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3600&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/martial-arts-attacks-dd/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+        "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+        "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MartialArtsAttackGameConfiguration",
+        "MartialArtsAttackGameConfiguration.Dd"
+      ],
+      "configuration_type": "Martial Arts Attacks",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Description",
+      "wp_id": 3606,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3606&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/martial-arts-attacks-desc/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+        "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+        "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MartialArtsAttackGameConfiguration",
+        "MartialArtsAttackGameConfiguration.Desc"
+      ],
+      "configuration_type": "Martial Arts Attacks",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Damage Sides",
+      "wp_id": 3602,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3602&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/martial-arts-attacks-ds/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+        "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+        "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MartialArtsAttackGameConfiguration",
+        "MartialArtsAttackGameConfiguration.Ds"
+      ],
+      "configuration_type": "Martial Arts Attacks",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Martial Arts Effect Binding Key",
+      "wp_id": 3604,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3604&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/martial-arts-attacks-martial-arts-effect-binding-key/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+        "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+        "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MartialArtsAttackGameConfiguration",
+        "MartialArtsAttackGameConfiguration.MartialArtsEffectBindingKey"
+      ],
+      "configuration_type": "Martial Arts Attacks",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Minimum Level",
+      "wp_id": 3603,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3603&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/martial-arts-attacks-min-level/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+        "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+        "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MartialArtsAttackGameConfiguration",
+        "MartialArtsAttackGameConfiguration.MinLevel"
+      ],
+      "configuration_type": "Martial Arts Attacks",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Default",
+      "wp_id": 3605,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3605&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/martial-arts-attacks-is-default/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MartialArtsAttackGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MartialArtsAttacksMetadata.cs",
+        "AngbandOS.Core/Singletons/MartialArtsAttack.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Singletons/MartialArtsEffect.cs",
+        "AngbandOS.Core/MartialArtsEffects/Stun0MartialArtsEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MartialArtsAttackGameConfiguration",
+        "MartialArtsAttackGameConfiguration.IsDefault"
+      ],
+      "configuration_type": "Martial Arts Attacks",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Abilities",
+      "wp_id": 3595,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3595&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-abilities/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceAbilitiesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceAbilityGameConfiguration"
+      ],
+      "configuration_type": "Race Abilities",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bonus",
+      "wp_id": 3608,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3608&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-abilities-bonus/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceAbilitiesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceAbilityGameConfiguration",
+        "RaceAbilityGameConfiguration.Bonus"
+      ],
+      "configuration_type": "Race Abilities",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Binding Key",
+      "wp_id": 3609,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3609&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-abilities-race-binding-key/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceAbilitiesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceAbilityGameConfiguration",
+        "RaceAbilityGameConfiguration.RaceBindingKey"
+      ],
+      "configuration_type": "Race Abilities",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ability Binding Key",
+      "wp_id": 3611,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3611&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-abilities-ability-binding-key/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceAbilitiesMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceAbilityGameConfiguration",
+        "RaceAbilityGameConfiguration.AbilityBindingKey"
+      ],
+      "configuration_type": "Race Abilities",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Powers",
+      "wp_id": 3598,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3598&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-powers/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowersMetadata.cs",
+        "AngbandOS.Core/Singletons/RacePower.cs",
+        "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacePowerGameConfiguration"
+      ],
+      "configuration_type": "Race Powers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Script Binding Key",
+      "wp_id": 3607,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3607&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-powers-script-binding-key/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowersMetadata.cs",
+        "AngbandOS.Core/Singletons/RacePower.cs",
+        "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacePowerGameConfiguration",
+        "RacePowerGameConfiguration.ScriptBindingKey"
+      ],
+      "configuration_type": "Race Powers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Binding Key",
+      "wp_id": 3612,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3612&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-powers-race-binding-key/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowersMetadata.cs",
+        "AngbandOS.Core/Singletons/RacePower.cs",
+        "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacePowerGameConfiguration",
+        "RacePowerGameConfiguration.RaceBindingKey"
+      ],
+      "configuration_type": "Race Powers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Binding Key",
+      "wp_id": 3610,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3610&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-powers-character-class-binding-key/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowersMetadata.cs",
+        "AngbandOS.Core/Singletons/RacePower.cs",
+        "AngbandOS.Core/Scripts/UseRacialPowerScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacePowerGameConfiguration",
+        "RacePowerGameConfiguration.CharacterClassBindingKey"
+      ],
+      "configuration_type": "Race Powers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Racial Power Tests",
+      "wp_id": 3599,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3599&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/racial-power-tests/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowerTestsMetadata.cs",
+        "AngbandOS.Core/Singletons/RacialPowerTest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Abilities/Ability.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacialPowerTestGameConfiguration"
+      ],
+      "configuration_type": "Racial Power Tests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Minimum Level",
+      "wp_id": 3613,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3613&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/racial-power-tests-min-level/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowerTestsMetadata.cs",
+        "AngbandOS.Core/Singletons/RacialPowerTest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Abilities/Ability.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacialPowerTestGameConfiguration",
+        "RacialPowerTestGameConfiguration.MinLevel"
+      ],
+      "configuration_type": "Racial Power Tests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Cost Expression",
+      "wp_id": 3614,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3614&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/racial-power-tests-cost-expression/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowerTestsMetadata.cs",
+        "AngbandOS.Core/Singletons/RacialPowerTest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Abilities/Ability.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacialPowerTestGameConfiguration",
+        "RacialPowerTestGameConfiguration.CostExpression"
+      ],
+      "configuration_type": "Racial Power Tests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Use Ability Binding Key",
+      "wp_id": 3619,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3619&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/racial-power-tests-use-ability-binding-key/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowerTestsMetadata.cs",
+        "AngbandOS.Core/Singletons/RacialPowerTest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Abilities/Ability.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacialPowerTestGameConfiguration",
+        "RacialPowerTestGameConfiguration.UseAbilityBindingKey"
+      ],
+      "configuration_type": "Racial Power Tests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Difficulty",
+      "wp_id": 3618,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3618&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/racial-power-tests-difficulty/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacialPowerTestsMetadata.cs",
+        "AngbandOS.Core/Singletons/RacialPowerTest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Abilities/Ability.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RacialPowerTestGameConfiguration",
+        "RacialPowerTestGameConfiguration.Difficulty"
+      ],
+      "configuration_type": "Racial Power Tests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Render Message Scripts",
+      "wp_id": 3597,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3597&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/render-message-scripts/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RenderMessageScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RenderMessageScript.cs",
+        "AngbandOS.Core/Singletons/UniversalScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RenderMessageScriptGameConfiguration"
+      ],
+      "configuration_type": "Render Message Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Message",
+      "wp_id": 3617,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3617&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/render-message-scripts-message/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RenderMessageScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RenderMessageScript.cs",
+        "AngbandOS.Core/Singletons/UniversalScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RenderMessageScriptGameConfiguration",
+        "RenderMessageScriptGameConfiguration.Message"
+      ],
+      "configuration_type": "Render Message Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Item",
+      "wp_id": 3616,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3616&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/render-message-scripts-uses-item/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RenderMessageScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RenderMessageScript.cs",
+        "AngbandOS.Core/Singletons/UniversalScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RenderMessageScriptGameConfiguration",
+        "RenderMessageScriptGameConfiguration.UsesItem"
+      ],
+      "configuration_type": "Render Message Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Identifies Item",
+      "wp_id": 3615,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3615&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/render-message-scripts-identifies-item/",
+      "SourceCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "VerifiedCommitSha": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "GeneratedDate": "2026-12-18T10:17:58.694Z",
+      "VerifiedDate": "2026-12-18T10:17:58.694Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RenderMessageScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RenderMessageScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RenderMessageScript.cs",
+        "AngbandOS.Core/Singletons/UniversalScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RenderMessageScriptGameConfiguration",
+        "RenderMessageScriptGameConfiguration.IdentifiesItem"
+      ],
+      "configuration_type": "Render Message Scripts",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -7447,17 +8071,18 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T09:48:03.817Z",
+    "last_checked": "2026-12-18T10:17:58.694Z",
     "latest_batch": {
       "types": [
-        "Innate Totals",
-        "Max Ranged Widgets",
-        "Ranged Widgets",
-        "Recharge Item Scripts"
+        "Martial Arts Attacks",
+        "Race Abilities",
+        "Race Powers",
+        "Racial Power Tests",
+        "Render Message Scripts"
       ],
-      "article_count": 29,
-      "sidebar_hash": "2ca7e4684e016f29540d4bb043abc8ff82ae15f9",
-      "source_commit": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "article_count": 25,
+      "sidebar_hash": "74d2be4388b2c0c75725e36030ed7091dcffbbf4",
+      "source_commit": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -7502,8 +8127,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, scoped index and sidebar verification; no signed-in browser, live engine, native WordPress custom-field or production verification."
     },
-    "type_count": 64,
-    "property_count": 236
+    "type_count": 69,
+    "property_count": 256
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -8490,6 +9115,86 @@
         "Non-Rechargeable Item Message",
         "Nothing Rechargeable Message"
       ]
+    },
+    "Martial Arts Attacks": {
+      "overview": 3596,
+      "property_pages": [
+        3601,
+        3600,
+        3606,
+        3602,
+        3604,
+        3603,
+        3605
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Chance",
+        "Damage Dice",
+        "Description",
+        "Damage Sides",
+        "Martial Arts Effect Binding Key",
+        "Minimum Level",
+        "Is Default"
+      ]
+    },
+    "Race Abilities": {
+      "overview": 3595,
+      "property_pages": [
+        3608,
+        3609,
+        3611
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Bonus",
+        "Race Binding Key",
+        "Ability Binding Key"
+      ]
+    },
+    "Race Powers": {
+      "overview": 3598,
+      "property_pages": [
+        3607,
+        3612,
+        3610
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Script Binding Key",
+        "Race Binding Key",
+        "Character Class Binding Key"
+      ]
+    },
+    "Racial Power Tests": {
+      "overview": 3599,
+      "property_pages": [
+        3613,
+        3614,
+        3619,
+        3618
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Minimum Level",
+        "Cost Expression",
+        "Use Ability Binding Key",
+        "Difficulty"
+      ]
+    },
+    "Render Message Scripts": {
+      "overview": 3597,
+      "property_pages": [
+        3617,
+        3616,
+        3615
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Message",
+        "Uses Item",
+        "Identifies Item"
+      ]
     }
   },
   "verification_notes": {
@@ -8623,6 +9328,21 @@
     ],
     "Recharge Item Scripts": [
       "Selection uses carried items and the current tile; no-candidate and cancelled paths are distinct. Computed integer delegates to the item's recharge behavior, not a guaranteed wait or outcome."
+    ],
+    "Martial Arts Attacks": [
+      "Chance is a rejection threshold for a level-sized roll, independent of initial uniform draws. Exactly one default; fallback survives confusion and stun. Generic effect uses the configured dice and formats the monster as slot 0, specialized effects can override output."
+    ],
+    "Race Abilities": [
+      "Collection is editor-visible but is not loaded into the active game state at this source pin. No claim that the pair independently changes a player score."
+    ],
+    "Race Powers": [
+      "A matching race-and-class record is tried first; race-only fallback only when the exact record does not exist. Invocation itself does not require a Racial Power Test."
+    ],
+    "Racial Power Tests": [
+      "Effect is not executed by the test. Cost entails full mana-or-health selection followed by randomized payment before success check. The comparison uses the innate rating."
+    ],
+    "Render Message Scripts": [
+      "Uses Item and Identifies Item are result flags consumed by specific adapters, not side effects directly performed by the message script."
     ]
   },
   "configuration_inventory": {
@@ -8631,7 +9351,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+    "last_compared_pin": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
     "comparison": "GitHub compare from the 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
