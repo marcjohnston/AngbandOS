@@ -572,8 +572,122 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Unique restrained sepia hard-pencil amulet: a bell-shaped everyday pendant with a low relief of three wheat heads above a simple bowl, hanging from a knotted cord, no surrounding objects. Transparent exterior; no tint."
       }
+    },
+    {
+      "title": "Teleportation",
+      "page_id": 2115,
+      "media_id": 4748,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-teleportation.png",
+      "master_commit": "808e2f997ffa59864e92e65e2826ed91e6e541e4",
+      "master_sha256": "3a8b34b67657da807d36949ce2ad354955ec8dfeef33663f44f492cd2875fd65",
+      "master_blob": "01c68ba215ff9b14bca0e153434d7c728c96a158",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "a peculiar compact talisman: overlapping arcs forming a twisted open keyhole in a metal ring, with a single clasp loop. The shape hints at space warping with no surrounding emanations. Compose the complete object centered with vast blank transparent margins on every edge"
+      }
+    },
+    {
+      "title": "The Magi",
+      "page_id": 2116,
+      "media_id": 4752,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-the-magi.png",
+      "master_commit": "808e2f997ffa59864e92e65e2826ed91e6e541e4",
+      "master_sha256": "f6774351730d7cea3b7d72406e78ff01e207a7f1c9fde4bbd43c73f9f9153f02",
+      "master_blob": "705980f5a5941c17157b91cea3904e34bc6d5315",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "an unusually refined seven-sided filigree amulet with an intricate many-faceted pale central stone, geometric concentric engraving on the metal, and a completely visible short chain; no magical effects"
+      }
+    },
+    {
+      "title": "Trickery",
+      "page_id": 2117,
+      "media_id": 4749,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-trickery.png",
+      "master_commit": "808e2f997ffa59864e92e65e2826ed91e6e541e4",
+      "master_sha256": "5783e4956427f96d80dce5b208da08e90e84c0f379eb92776cfb42838f178453",
+      "master_blob": "d4a4ac47ad851fd616faf77c1df1a4a47a92e44a",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "a sly asymmetrical pendant made of two offset interlocking crescent plates, one shaped like a subtle mask, with a tiny hidden hinge and a loop. Intricate readable crafted silhouette"
+      }
+    },
+    {
+      "title": "Weaponmastery",
+      "page_id": 2118,
+      "media_id": 4750,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-weaponmastery.png",
+      "master_commit": "808e2f997ffa59864e92e65e2826ed91e6e541e4",
+      "master_sha256": "1448c5f9a72f396f6fc83c3444b9cfba7f39607d3a4dd0409f9990355f3ec889",
+      "master_blob": "afc2d0928e791f456c9895c620f20f02b1ff40f8",
+      "width": 1112,
+      "height": 1415,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "a burly shield-shaped metal pendant engraved with two crossed sword shapes as shallow decoration, worn ridges and riveted bail, short interlocking chain. The subject is the necklace alone, not actual swords"
+      }
+    },
+    {
+      "title": "Wisdom",
+      "page_id": 2119,
+      "media_id": 4753,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-wisdom.png",
+      "master_commit": "808e2f997ffa59864e92e65e2826ed91e6e541e4",
+      "master_sha256": "a8d02b9e069e267d2763a6556d930cfc5d0be31b5c4308a121164e63b11bc275",
+      "master_blob": "be1349905bf5d7bb7a99b29f9c7440b938329654",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "an oval pendant with an open book carved in relief, a beaded border and a graceful short woven loop. Give the book delicate unlettered page lines"
+      }
+    },
+    {
+      "title": "Amulet of Carlammas",
+      "page_id": 2120,
+      "media_id": 4751,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-amulet-of-carlammas.png",
+      "master_commit": "808e2f997ffa59864e92e65e2826ed91e6e541e4",
+      "master_sha256": "e921ef5569dc0a7fb5d937143269aaabf479caabe42c2cb5cde3d2a0e1e781ff",
+      "master_blob": "0159176eda21dfb7d221e8578ad0acd28938b298",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "the Amulet of Carlammas: a single thick weathered bronze circle with a balanced flamelike engraving curling around its open inner edge and a plain period suspension loop; bronze shown in the standard sepia inks only, no colored flame or glow"
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Amulets: Teleportation, then The Magi, Trickery, Weaponmastery, and Wisdom"
+  "next_in_order": "Amulets: Elfstone ‘Elessar’, Jewel ‘Evenstar’, Necklace of the Dwarves, and Pendant of Ingwë"
 }
