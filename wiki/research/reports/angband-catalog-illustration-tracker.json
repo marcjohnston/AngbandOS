@@ -1484,10 +1484,105 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Generate a NEW standalone decorative antique fantasy codex specimen on transparent background. The attached lantern is ONLY a line quality and tonal style reference; do not depict a lantern. One heavy medieval fur cloak with a thick dense shaggy collar, clearly turned-back edge showing leather lining, sturdy cords and a broad heavy taper down to its fur hem. Three-quarter view. No visible person or animal head. Leonardo da Vinci–inspired hard sepia pencil and charcoal with tight short crisp hatching and crossed strokes; clean sharply defined outer edges, crisp cloth details. Use contrast from short strokes rather than smudges, digital fills, airbrush or shine. No construction marks outside subject, no lettering, labels, figure, border, floor or backdrop, no cast shadow. Warm neutral sepia only. Ample space on all 4 sides, contoured silhouette reads at 210 px, transparent exterior and no matte. Portrait or square composition, high-resolution original raster."
       }
+    },
+    {
+      "title": "Elven Cloak",
+      "page_id": 3162,
+      "media_id": 5318,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-elven-cloak.png",
+      "master_commit": "bd100c86f048d06d8a257d23473bc51f43a0eab9",
+      "master_sha256": "72e6ce4132bea002e29b0bb54fe0507b1beb08c97b62f01b8310b7119be10fb5",
+      "master_blob": "da83b13ec48c2176ac2e72ca3f4354871b7ad459",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone inventory specimen for an antique fantasy Wiki codex, NOT a photo. The attached lantern is a reference for sharp pencil textures only; ignore the subject and any stray marks visible in that attached image. A featherweight Elven Cloak of woven silk, suspended from an invisible support. Rounded elven hood, a small leaf-shaped clasp, soft floral-shaped surface weaving integrated in the cloth and broad asymmetric folds shifting gently to the left. Draw in Leonardo da Vinci–inspired warm-neutral sepia hard pencil, strong dark crisp short hatch marks, clear clean outlined edges, restrained crosshatching, no digital gloss or charcoal smudge. Sepia monochrome only: lore colors do not qualify for a named item tint. No backdrop, no baked paper, no writing or labels, no scene, floor or cast shadow. Keep the complete silhouette in the central 78% of the canvas with ample exterior margin. The entire blank margin and all four corners must be completely transparent (true zero alpha) with no dust, halo, speckles, residual shader noise, or stray strokes. Preserve intentional translucent cloth only within its shape where applicable. Item centered, clearly legible at 210px. Full-resolution portrait/square PNG."
+      }
+    },
+    {
+      "title": "Cloak ‘Colluin’",
+      "page_id": 3189,
+      "media_id": 5320,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cloak-colluin.png",
+      "master_commit": "bd100c86f048d06d8a257d23473bc51f43a0eab9",
+      "master_sha256": "0e56a13f3c223dade8d09975ae373a134c19847df11ecb4f87dd54c75c7038ae",
+      "master_blob": "2b2830494047d409881a54471aa9fc5d499ff37d",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone inventory specimen for an antique fantasy Wiki codex, NOT a photo. The attached lantern is a reference for sharp pencil textures only; ignore the subject and any stray marks visible in that attached image. A single stately medieval cape belonging to a traveler from Valinor. Upright and quietly symmetrical, pale turned-back collar, distinctive small circular brooch, fabric doubled at the edges and subtly woven chevrons along the bottom. No person or insignia. Draw in Leonardo da Vinci–inspired warm-neutral sepia hard pencil, strong dark crisp short hatch marks, clear clean outlined edges, restrained crosshatching, no digital gloss or charcoal smudge. Sepia monochrome only: lore colors do not qualify for a named item tint. No backdrop, no baked paper, no writing or labels, no scene, floor or cast shadow. Keep the complete silhouette in the central 78% of the canvas with ample exterior margin. The entire blank margin and all four corners must be completely transparent (true zero alpha) with no dust, halo, speckles, residual shader noise, or stray strokes. Preserve intentional translucent cloth only within its shape where applicable. Item centered, clearly legible at 210px. Full-resolution portrait/square PNG."
+      }
+    },
+    {
+      "title": "Cloak ‘Holcolleth’",
+      "page_id": 3190,
+      "media_id": 5322,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cloak-holcolleth.png",
+      "master_commit": "bd100c86f048d06d8a257d23473bc51f43a0eab9",
+      "master_sha256": "da7e53917a6d907174bbc50962f342cd38fac6a3f7500155c173b996d0139ce0",
+      "master_blob": "fc9376af0d608d6829c32e3ed367f8a14484dfcc",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone inventory specimen for an antique fantasy Wiki codex, NOT a photo. The attached lantern is a reference for sharp pencil textures only; ignore the subject and any stray marks visible in that attached image. Holcolleth, a hooded woodland mantle for stealth: low fold-over concealed fastening, a matte coarse nearly textureless exterior with finest understated graphite weave, a complex overlapping wrap at shoulders, narrowly layered diagonal hem. No figure or mannequin. Draw in Leonardo da Vinci–inspired warm-neutral sepia hard pencil, strong dark crisp short hatch marks, clear clean outlined edges, restrained crosshatching, no digital gloss or charcoal smudge. Sepia monochrome only: lore colors do not qualify for a named item tint. No backdrop, no baked paper, no writing or labels, no scene, floor or cast shadow. Keep the complete silhouette in the central 78% of the canvas with ample exterior margin. The entire blank margin and all four corners must be completely transparent (true zero alpha) with no dust, halo, speckles, residual shader noise, or stray strokes. Preserve intentional translucent cloth only within its shape where applicable. Item centered, clearly legible at 210px. Full-resolution portrait/square PNG."
+      }
+    },
+    {
+      "title": "Cloak of Thingol",
+      "page_id": 3191,
+      "media_id": 5321,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cloak-of-thingol.png",
+      "master_commit": "bd100c86f048d06d8a257d23473bc51f43a0eab9",
+      "master_sha256": "8accd3b44270a86d8feb3830f711b106bedc7539330554a8fabd3e93cfef09ee",
+      "master_blob": "df796fc836f8cc6ea8255f94d210a9b48aedbf5a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone inventory specimen for an antique fantasy Wiki codex, NOT a photo. The attached lantern is a reference for sharp pencil textures only; ignore the subject and any stray marks visible in that attached image. Cloak of Thingol, one translucent pearl-like high fantasy mantle, an open narrow collar and long dropping train, the trim incorporating neat LIGHT TONE invented angular rune-like ornamental stitch patterns sparingly along the hem, without modern text. Use real small areas of alpha through gauzy folds; not an effect outside the silhouette. Draw in Leonardo da Vinci–inspired warm-neutral sepia hard pencil, strong dark crisp short hatch marks, clear clean outlined edges, restrained crosshatching, no digital gloss or charcoal smudge. Sepia monochrome only: lore colors do not qualify for a named item tint. No backdrop, no baked paper, no writing or labels, no scene, floor or cast shadow. Keep the complete silhouette in the central 78% of the canvas with ample exterior margin. The entire blank margin and all four corners must be completely transparent (true zero alpha) with no dust, halo, speckles, residual shader noise, or stray strokes. Preserve intentional translucent cloth only within its shape where applicable. Item centered, clearly legible at 210px. Full-resolution portrait/square PNG."
+      }
+    },
+    {
+      "title": "Cloak of Thorongil",
+      "page_id": 3188,
+      "media_id": 5319,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cloak-of-thorongil.png",
+      "master_commit": "bd100c86f048d06d8a257d23473bc51f43a0eab9",
+      "master_sha256": "3628e7d6d8b7ccb2813a5a119190fb2946709aec4dfe494e778c80def31a0874",
+      "master_blob": "3e015b484c31170b39a1fb38ace9b1f181a3ee88",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone inventory specimen for an antique fantasy Wiki codex, NOT a photo. The attached lantern is a reference for sharp pencil textures only; ignore the subject and any stray marks visible in that attached image. Cloak of Thorongil, one sturdy roving captain’s ankle-length wrapped cape of practical wool, rough shoulder capelet, very distinct simple star-shaped clasp (small), wind-tossed folded back shoulder and visible patchwork hem repairs. No person. Draw in Leonardo da Vinci–inspired warm-neutral sepia hard pencil, strong dark crisp short hatch marks, clear clean outlined edges, restrained crosshatching, no digital gloss or charcoal smudge. Sepia monochrome only: lore colors do not qualify for a named item tint. No backdrop, no baked paper, no writing or labels, no scene, floor or cast shadow. Keep the complete silhouette in the central 78% of the canvas with ample exterior margin. The entire blank margin and all four corners must be completely transparent (true zero alpha) with no dust, halo, speckles, residual shader noise, or stray strokes. Preserve intentional translucent cloth only within its shape where applicable. Item centered, clearly legible at 210px. Full-resolution portrait/square PNG."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Continue Cloaks with Elven Cloak and Cloak ‘Colannon’ (first renders had nonzero exterior alpha); remaining fixed artifacts in current TOC order. Previously recorded launcher holds are unchanged.",
+  "next_in_order": "Complete Cloaks: Colannon still needs a fully transparent exterior; Elven Cloak of Lúthien and Ethereal Cloak of Tuor are next, then Crowns in live TOC order. Launcher holds unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
