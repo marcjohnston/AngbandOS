@@ -1,0 +1,551 @@
+{
+  "source_commit": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+  "verified_commit": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+  "scope": "Six accessible, pack-neutral utility and result types: tuple products, use/identification results, expiring keys, and string formatting.",
+  "exclusions": [
+    {
+      "symbol": "AngbandOS.Core.SaveGameState.DeepComparer",
+      "path": "AngbandOS.Core/DeepComparer.cs",
+      "lines": [
+        13,
+        17
+      ],
+      "containing_type": "AngbandOS.Core.SaveGameState",
+      "reason": "The nested declaration is public within an internal containing type, so it is not accessible outside the assembly as part of the public API.",
+      "support": "AngbandOS.Core/GameStateBag/SaveGameState.cs#L14"
+    }
+  ],
+  "wordpress_parent": 4613,
+  "verification": "Exact QA edit block markup and rendered declarations/source links; matching hierarchy, template and draft status; index and scoped sidebar verified. No runtime execution.",
+  "types": [
+    {
+      "title": "CartesianProduct",
+      "slug": "cartesian-product",
+      "source": "AngbandOS.Core/CartesianProduct.cs",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "target": "net6.0",
+      "project": "AngbandOS.Core/AngbandOS.Core.csproj",
+      "source_blob": "306e3b4309fd570db29805e7eb97021565f2b62f",
+      "at": "AngbandOS.Core/CartesianProduct.cs#L11",
+      "decl": "public static class CartesianProduct",
+      "summary": "Generates tuples containing one value from each of two to five input sequences.",
+      "remarks": "The inputs are fully materialized when enumeration starts. The output tuples are produced one at a time, but input sequences should be finite. The current implementation does not return an empty product for an empty input.",
+      "refs": [
+        [
+          "AngbandOS.Core/CartesianProduct.cs#L45-L86",
+          "Product enumeration implementation"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Generate (arity 2)",
+          "line": 13,
+          "signature": "public static IEnumerable<(T1, T2)> Generate<T1, T2>(IEnumerable<T1> t1Collection, IEnumerable<T2> t2Collection)",
+          "description": "Enumerates the product of 2 source sequences. The last input changes fastest.",
+          "parameters": "t1Collection: values for tuple position 1 (type T1). t2Collection: values for tuple position 2 (type T2).",
+          "returns": "A deferred sequence of tuples in input enumeration order.",
+          "exceptions": "ArgumentNullException if an input sequence is null; IndexOutOfRangeException if any materialized input is empty. These occur during enumeration.",
+          "anchor": "generate-arity-2-1"
+        },
+        {
+          "title": "Generate (arity 3)",
+          "line": 21,
+          "signature": "public static IEnumerable<(T1, T2, T3)> Generate<T1, T2, T3>(IEnumerable<T1> t1Collection, IEnumerable<T2> t2Collection, IEnumerable<T3> t3Collection)",
+          "description": "Enumerates the product of 3 source sequences. The last input changes fastest.",
+          "parameters": "t1Collection: values for tuple position 1 (type T1). t2Collection: values for tuple position 2 (type T2). t3Collection: values for tuple position 3 (type T3).",
+          "returns": "A deferred sequence of tuples in input enumeration order.",
+          "exceptions": "ArgumentNullException if an input sequence is null; IndexOutOfRangeException if any materialized input is empty. These occur during enumeration.",
+          "anchor": "generate-arity-3-2"
+        },
+        {
+          "title": "Generate (arity 4)",
+          "line": 29,
+          "signature": "public static IEnumerable<(T1, T2, T3, T4)> Generate<T1, T2, T3, T4>(IEnumerable<T1> t1Collection, IEnumerable<T2> t2Collection, IEnumerable<T3> t3Collection, IEnumerable<T4> t4Collection)",
+          "description": "Enumerates the product of 4 source sequences. The last input changes fastest.",
+          "parameters": "t1Collection: values for tuple position 1 (type T1). t2Collection: values for tuple position 2 (type T2). t3Collection: values for tuple position 3 (type T3). t4Collection: values for tuple position 4 (type T4).",
+          "returns": "A deferred sequence of tuples in input enumeration order.",
+          "exceptions": "ArgumentNullException if an input sequence is null; IndexOutOfRangeException if any materialized input is empty. These occur during enumeration.",
+          "anchor": "generate-arity-4-3"
+        },
+        {
+          "title": "Generate (arity 5)",
+          "line": 37,
+          "signature": "public static IEnumerable<(T1, T2, T3, T4, T5)> Generate<T1, T2, T3, T4, T5>(IEnumerable<T1> t1Collection, IEnumerable<T2> t2Collection, IEnumerable<T3> t3Collection, IEnumerable<T4> t4Collection, IEnumerable<T5> t5Collection)",
+          "description": "Enumerates the product of 5 source sequences. The last input changes fastest.",
+          "parameters": "t1Collection: values for tuple position 1 (type T1). t2Collection: values for tuple position 2 (type T2). t3Collection: values for tuple position 3 (type T3). t4Collection: values for tuple position 4 (type T4). t5Collection: values for tuple position 5 (type T5).",
+          "returns": "A deferred sequence of tuples in input enumeration order.",
+          "exceptions": "ArgumentNullException if an input sequence is null; IndexOutOfRangeException if any materialized input is empty. These occur during enumeration.",
+          "anchor": "generate-arity-5-4"
+        }
+      ],
+      "example": "var pairs = CartesianProduct.Generate(new[] { \"a\", \"b\" }, new[] { 1, 2 });\n// (\"a\", 1), (\"a\", 2), (\"b\", 1), (\"b\", 2)",
+      "kind": "Static class",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › CartesianProduct\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Generates tuples containing one value from each of two to five input sequences.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static class CartesianProduct</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Static class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#generate-arity-2-1\">Generate (arity 2)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#generate-arity-3-2\">Generate (arity 3)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#generate-arity-4-3\">Generate (arity 4)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#generate-arity-5-4\">Generate (arity 5)</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"generate-arity-2-1\"} -->\n<h3 class=\"wp-block-heading\" id=\"generate-arity-2-1\">Generate (arity 2)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static IEnumerable&lt;(T1, T2)&gt; Generate&lt;T1, T2&gt;(IEnumerable&lt;T1&gt; t1Collection, IEnumerable&lt;T2&gt; t2Collection)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enumerates the product of 2 source sequences. The last input changes fastest.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>t1Collection: values for tuple position 1 (type T1). t2Collection: values for tuple position 2 (type T2).</td></tr><tr><td>Returns</td><td>A deferred sequence of tuples in input enumeration order.</td></tr><tr><td>Exceptions</td><td>ArgumentNullException if an input sequence is null; IndexOutOfRangeException if any materialized input is empty. These occur during enumeration.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/CartesianProduct.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"generate-arity-3-2\"} -->\n<h3 class=\"wp-block-heading\" id=\"generate-arity-3-2\">Generate (arity 3)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static IEnumerable&lt;(T1, T2, T3)&gt; Generate&lt;T1, T2, T3&gt;(IEnumerable&lt;T1&gt; t1Collection, IEnumerable&lt;T2&gt; t2Collection, IEnumerable&lt;T3&gt; t3Collection)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enumerates the product of 3 source sequences. The last input changes fastest.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>t1Collection: values for tuple position 1 (type T1). t2Collection: values for tuple position 2 (type T2). t3Collection: values for tuple position 3 (type T3).</td></tr><tr><td>Returns</td><td>A deferred sequence of tuples in input enumeration order.</td></tr><tr><td>Exceptions</td><td>ArgumentNullException if an input sequence is null; IndexOutOfRangeException if any materialized input is empty. These occur during enumeration.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/CartesianProduct.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"generate-arity-4-3\"} -->\n<h3 class=\"wp-block-heading\" id=\"generate-arity-4-3\">Generate (arity 4)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static IEnumerable&lt;(T1, T2, T3, T4)&gt; Generate&lt;T1, T2, T3, T4&gt;(IEnumerable&lt;T1&gt; t1Collection, IEnumerable&lt;T2&gt; t2Collection, IEnumerable&lt;T3&gt; t3Collection, IEnumerable&lt;T4&gt; t4Collection)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enumerates the product of 4 source sequences. The last input changes fastest.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>t1Collection: values for tuple position 1 (type T1). t2Collection: values for tuple position 2 (type T2). t3Collection: values for tuple position 3 (type T3). t4Collection: values for tuple position 4 (type T4).</td></tr><tr><td>Returns</td><td>A deferred sequence of tuples in input enumeration order.</td></tr><tr><td>Exceptions</td><td>ArgumentNullException if an input sequence is null; IndexOutOfRangeException if any materialized input is empty. These occur during enumeration.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/CartesianProduct.cs#L29\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"generate-arity-5-4\"} -->\n<h3 class=\"wp-block-heading\" id=\"generate-arity-5-4\">Generate (arity 5)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static IEnumerable&lt;(T1, T2, T3, T4, T5)&gt; Generate&lt;T1, T2, T3, T4, T5&gt;(IEnumerable&lt;T1&gt; t1Collection, IEnumerable&lt;T2&gt; t2Collection, IEnumerable&lt;T3&gt; t3Collection, IEnumerable&lt;T4&gt; t4Collection, IEnumerable&lt;T5&gt; t5Collection)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Enumerates the product of 5 source sequences. The last input changes fastest.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>t1Collection: values for tuple position 1 (type T1). t2Collection: values for tuple position 2 (type T2). t3Collection: values for tuple position 3 (type T3). t4Collection: values for tuple position 4 (type T4). t5Collection: values for tuple position 5 (type T5).</td></tr><tr><td>Returns</td><td>A deferred sequence of tuples in input enumeration order.</td></tr><tr><td>Exceptions</td><td>ArgumentNullException if an input sequence is null; IndexOutOfRangeException if any materialized input is empty. These occur during enumeration.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/CartesianProduct.cs#L37\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The inputs are fully materialized when enumeration starts. The output tuples are produced one at a time, but input sequences should be finite. The current implementation does not return an empty product for an empty input.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>var pairs = CartesianProduct.Generate(new[] { &quot;a&quot;, &quot;b&quot; }, new[] { 1, 2 });\n// (&quot;a&quot;, 1), (&quot;a&quot;, 2), (&quot;b&quot;, 1), (&quot;b&quot;, 2)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/CartesianProduct.cs#L11\">CartesianProduct declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/CartesianProduct.cs#L45-L86\">Product enumeration implementation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/AngbandOS.Core.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ce45351558f7fe2d1db4aec8bb057d7799b683c9\">ce45351</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5310,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "IdentifiedAndUsedResult",
+      "slug": "identified-and-used-result",
+      "source": "AngbandOS.Core/IdentifiedAndUsedResult.cs",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "target": "net6.0",
+      "project": "AngbandOS.Core/AngbandOS.Core.csproj",
+      "source_blob": "2ba3fe8a5b1998691f033ebd91400c52d4814ba7",
+      "at": "AngbandOS.Core/IdentifiedAndUsedResult.cs#L9",
+      "decl": "public class IdentifiedAndUsedResult",
+      "summary": "Carries two independent outcomes: whether an action or item was noticed, and whether the item was used.",
+      "remarks": "The Boolean properties compare enum members explicitly; they are not tests for a nonzero numeric value.",
+      "refs": [
+        [
+          "AngbandOS.Core/Enums/IdentifiedResultEnum.cs#L9-L23",
+          "Identification outcomes"
+        ],
+        [
+          "AngbandOS.Core/Enums/UsedResultEnum.cs#L9-L23",
+          "Use outcomes"
+        ]
+      ],
+      "members": [
+        {
+          "title": "IsIdentified",
+          "line": 11,
+          "signature": "public bool IsIdentified { get; }",
+          "description": "True only if IdentifiedResult equals IdentifiedResultEnum.True.",
+          "anchor": "isidentified-1"
+        },
+        {
+          "title": "IsUsed",
+          "line": 12,
+          "signature": "public bool IsUsed { get; }",
+          "description": "True only if UsedResult equals UsedResultEnum.True.",
+          "anchor": "isused-2"
+        },
+        {
+          "title": "UsedResult",
+          "line": 13,
+          "signature": "public UsedResultEnum UsedResult { get; }",
+          "description": "The stored use result; kept separate from identification.",
+          "anchor": "usedresult-3"
+        },
+        {
+          "title": "IdentifiedResult",
+          "line": 14,
+          "signature": "public IdentifiedResultEnum IdentifiedResult { get; }",
+          "description": "The stored identification result.",
+          "anchor": "identifiedresult-4"
+        },
+        {
+          "title": "Constructor (Boolean, Boolean)",
+          "line": 15,
+          "signature": "public IdentifiedAndUsedResult(bool isIdentified, bool isUsed)",
+          "description": "Converts both Booleans to their matching enum alternatives.",
+          "parameters": "isIdentified: whether it was noticed. isUsed: whether it was used.",
+          "anchor": "constructor-boolean-boolean-5"
+        },
+        {
+          "title": "Constructor (identification enum, Boolean)",
+          "line": 20,
+          "signature": "public IdentifiedAndUsedResult(IdentifiedResultEnum identifiedResult, bool isUsed)",
+          "description": "Stores the identification enum and converts the Boolean use result.",
+          "parameters": "identifiedResult: stored outcome. isUsed: converted use outcome.",
+          "anchor": "constructor-identification-enum-boolean-6"
+        },
+        {
+          "title": "Constructor (Boolean, use enum)",
+          "line": 25,
+          "signature": "public IdentifiedAndUsedResult(bool isIdentified, UsedResultEnum usedResult)",
+          "description": "Converts the Boolean identification result and stores the use enum.",
+          "parameters": "isIdentified: converted identification outcome. usedResult: stored use outcome.",
+          "anchor": "constructor-boolean-use-enum-7"
+        },
+        {
+          "title": "Constructor (identification enum, use enum)",
+          "line": 31,
+          "signature": "public IdentifiedAndUsedResult(IdentifiedResultEnum identifiedResult, UsedResultEnum usedResult)",
+          "description": "Stores both values as supplied, without validation.",
+          "parameters": "identifiedResult: stored notice outcome. usedResult: stored use outcome.",
+          "anchor": "constructor-identification-enum-use-enum-8"
+        }
+      ],
+      "example": "var result = new IdentifiedAndUsedResult(isIdentified: true, isUsed: false);\n// result.IsIdentified is true; result.IsUsed is false.",
+      "kind": "Class",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › IdentifiedAndUsedResult\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Carries two independent outcomes: whether an action or item was noticed, and whether the item was used.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class IdentifiedAndUsedResult</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#isidentified-1\">IsIdentified</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isused-2\">IsUsed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#usedresult-3\">UsedResult</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#identifiedresult-4\">IdentifiedResult</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#constructor-boolean-boolean-5\">Constructor (Boolean, Boolean)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#constructor-identification-enum-boolean-6\">Constructor (identification enum, Boolean)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#constructor-boolean-use-enum-7\">Constructor (Boolean, use enum)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#constructor-identification-enum-use-enum-8\">Constructor (identification enum, use enum)</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isidentified-1\"} -->\n<h3 class=\"wp-block-heading\" id=\"isidentified-1\">IsIdentified</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public bool IsIdentified { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>True only if IdentifiedResult equals IdentifiedResultEnum.True.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L11\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isused-2\"} -->\n<h3 class=\"wp-block-heading\" id=\"isused-2\">IsUsed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public bool IsUsed { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>True only if UsedResult equals UsedResultEnum.True.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"usedresult-3\"} -->\n<h3 class=\"wp-block-heading\" id=\"usedresult-3\">UsedResult</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public UsedResultEnum UsedResult { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The stored use result; kept separate from identification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"identifiedresult-4\"} -->\n<h3 class=\"wp-block-heading\" id=\"identifiedresult-4\">IdentifiedResult</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public IdentifiedResultEnum IdentifiedResult { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The stored identification result.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L14\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor-boolean-boolean-5\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor-boolean-boolean-5\">Constructor (Boolean, Boolean)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public IdentifiedAndUsedResult(bool isIdentified, bool isUsed)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Converts both Booleans to their matching enum alternatives.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>isIdentified: whether it was noticed. isUsed: whether it was used.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor-identification-enum-boolean-6\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor-identification-enum-boolean-6\">Constructor (identification enum, Boolean)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public IdentifiedAndUsedResult(IdentifiedResultEnum identifiedResult, bool isUsed)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stores the identification enum and converts the Boolean use result.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>identifiedResult: stored outcome. isUsed: converted use outcome.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor-boolean-use-enum-7\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor-boolean-use-enum-7\">Constructor (Boolean, use enum)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public IdentifiedAndUsedResult(bool isIdentified, UsedResultEnum usedResult)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Converts the Boolean identification result and stores the use enum.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>isIdentified: converted identification outcome. usedResult: stored use outcome.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor-identification-enum-use-enum-8\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor-identification-enum-use-enum-8\">Constructor (identification enum, use enum)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public IdentifiedAndUsedResult(IdentifiedResultEnum identifiedResult, UsedResultEnum usedResult)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stores both values as supplied, without validation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>identifiedResult: stored notice outcome. usedResult: stored use outcome.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L31\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The Boolean properties compare enum members explicitly; they are not tests for a nonzero numeric value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>var result = new IdentifiedAndUsedResult(isIdentified: true, isUsed: false);\n// result.IsIdentified is true; result.IsUsed is false.</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L9\">IdentifiedAndUsedResult declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/Enums/IdentifiedResultEnum.cs#L9-L23\">Identification outcomes</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/Enums/UsedResultEnum.cs#L9-L23\">Use outcomes</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/AngbandOS.Core.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ce45351558f7fe2d1db4aec8bb057d7799b683c9\">ce45351</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5312,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "IdentifiedResultEnum",
+      "slug": "identified-result-enum",
+      "source": "AngbandOS.Core/Enums/IdentifiedResultEnum.cs",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "target": "net6.0",
+      "project": "AngbandOS.Core/AngbandOS.Core.csproj",
+      "source_blob": "ae75014af0ba6382245ec62fb9aa13dfd06242c2",
+      "at": "AngbandOS.Core/Enums/IdentifiedResultEnum.cs#L12",
+      "decl": "public enum IdentifiedResultEnum",
+      "summary": "Identifies whether the action or item was noticed.",
+      "remarks": "The default enum value is True because it is declared first; do not interpret the enum as a Boolean or assume zero means false.",
+      "refs": [
+        [
+          "AngbandOS.Core/IdentifiedAndUsedResult.cs#L9-L35",
+          "Combined result usage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "True",
+          "line": 17,
+          "signature": "True",
+          "description": "Implicit value 0. The action or item was noticed.",
+          "anchor": "true-1"
+        },
+        {
+          "title": "False",
+          "line": 22,
+          "signature": "False",
+          "description": "Implicit value 1. The action or item was not noticed.",
+          "anchor": "false-2"
+        }
+      ],
+      "kind": "Enum",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › IdentifiedResultEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Identifies whether the action or item was noticed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum IdentifiedResultEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Enum</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#true-1\">True</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#false-2\">False</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"true-1\"} -->\n<h3 class=\"wp-block-heading\" id=\"true-1\">True</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>True</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Implicit value 0. The action or item was noticed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/Enums/IdentifiedResultEnum.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"false-2\"} -->\n<h3 class=\"wp-block-heading\" id=\"false-2\">False</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>False</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Implicit value 1. The action or item was not noticed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/Enums/IdentifiedResultEnum.cs#L22\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The default enum value is True because it is declared first; do not interpret the enum as a Boolean or assume zero means false.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/Enums/IdentifiedResultEnum.cs#L12\">IdentifiedResultEnum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L9-L35\">Combined result usage</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/AngbandOS.Core.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ce45351558f7fe2d1db4aec8bb057d7799b683c9\">ce45351</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5314,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "UsedResultEnum",
+      "slug": "used-result-enum",
+      "source": "AngbandOS.Core/Enums/UsedResultEnum.cs",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core",
+      "target": "net6.0",
+      "project": "AngbandOS.Core/AngbandOS.Core.csproj",
+      "source_blob": "a1009e9509b3167506034fe985d3770d93c8bf13",
+      "at": "AngbandOS.Core/Enums/UsedResultEnum.cs#L12",
+      "decl": "public enum UsedResultEnum",
+      "summary": "Identifies whether an action was cancelled or its item was actually used.",
+      "remarks": "The default enum value is True because it is declared first; do not interpret the enum as a Boolean or assume zero means false.",
+      "refs": [
+        [
+          "AngbandOS.Core/IdentifiedAndUsedResult.cs#L9-L35",
+          "Combined result usage"
+        ]
+      ],
+      "members": [
+        {
+          "title": "True",
+          "line": 17,
+          "signature": "True",
+          "description": "Implicit value 0. The action was not cancelled and the item was used.",
+          "anchor": "true-1"
+        },
+        {
+          "title": "False",
+          "line": 22,
+          "signature": "False",
+          "description": "Implicit value 1. The action was cancelled or the item was not used.",
+          "anchor": "false-2"
+        }
+      ],
+      "kind": "Enum",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › UsedResultEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Identifies whether an action was cancelled or its item was actually used.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum UsedResultEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Enum</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#true-1\">True</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#false-2\">False</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"true-1\"} -->\n<h3 class=\"wp-block-heading\" id=\"true-1\">True</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>True</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Implicit value 0. The action was not cancelled and the item was used.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/Enums/UsedResultEnum.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"false-2\"} -->\n<h3 class=\"wp-block-heading\" id=\"false-2\">False</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>False</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Implicit value 1. The action was cancelled or the item was not used.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/Enums/UsedResultEnum.cs#L22\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The default enum value is True because it is declared first; do not interpret the enum as a Boolean or assume zero means false.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/Enums/UsedResultEnum.cs#L12\">UsedResultEnum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/IdentifiedAndUsedResult.cs#L9-L35\">Combined result usage</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core/AngbandOS.Core.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ce45351558f7fe2d1db4aec8bb057d7799b683c9\">ce45351</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5311,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "ExpiringDictionary",
+      "slug": "expiring-dictionary",
+      "source": "AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs",
+      "namespace": "AngbandOS.Core.ExpiringDictionary",
+      "assembly": "AngbandOS.Core.ExpiringDictionary",
+      "target": "netstandard2.1",
+      "project": "AngbandOS.Core.ExpiringDictionary/AngbandOS.Core.ExpiringDictionary.csproj",
+      "source_blob": "e9dd71dd86fd596059b89be84588b446cba31674",
+      "at": "AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L16",
+      "decl": "public sealed class ExpiringDictionary<TKey, TValue> : IDisposable where TKey : notnull",
+      "summary": "Stores values with a time to live and schedules expired entries for removal.",
+      "remarks": "A lookup refreshes to the default TTL even if Set used a custom lifetime. The implementation schedules the next expiration rather than using a configurable fixed cleanup interval. Under concurrent changes, do not use Count or TryGet as a guarantee of the entry’s state after the call.",
+      "refs": [
+        [
+          "AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L39-L73",
+          "Cleanup timer scheduling"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Constructor",
+          "line": 28,
+          "signature": "public ExpiringDictionary(TimeSpan defaultTimeToLive)",
+          "description": "Creates an empty dictionary with a one-shot cleanup timer, initially inactive.",
+          "parameters": "defaultTimeToLive: positive fallback lifetime and the lifetime used for successful reads.",
+          "returns": "",
+          "exceptions": "ArgumentOutOfRangeException for a zero or negative default lifetime.",
+          "anchor": "constructor-1"
+        },
+        {
+          "title": "Set",
+          "line": 78,
+          "signature": "public DateTimeOffset Set(TKey key, TValue value, TimeSpan? ttl = null)",
+          "description": "Adds or replaces a key and schedules cleanup. A positive ttl overrides the default for this write; null, zero and negative values use the default.",
+          "parameters": "key: non-null key. value: stored value. ttl: optional first lifetime.",
+          "returns": "The assigned UTC expiration.",
+          "exceptions": "ArgumentNullException for a null reference key; ArgumentOutOfRangeException if the computed expiration is out of range.",
+          "anchor": "set-2"
+        },
+        {
+          "title": "TryGet",
+          "line": 100,
+          "signature": "public bool TryGet(TKey key, out TValue value, bool allowExpired = false)",
+          "description": "Gets an entry and extends its expiration using the default lifetime. With allowExpired, a still-stored expired entry can be refreshed; a removed entry cannot.",
+          "parameters": "key: key to find. value: found value or default on a miss. allowExpired: permits an expired entry that has not been removed.",
+          "returns": "True on success; false for a missing key or a disallowed expired entry.",
+          "exceptions": "ArgumentNullException for a null reference key; ArgumentOutOfRangeException if the refreshed expiration is out of range.",
+          "anchor": "tryget-3"
+        },
+        {
+          "title": "Remove",
+          "line": 143,
+          "signature": "public bool Remove(TKey key)",
+          "description": "Removes the stored entry without checking expiration.",
+          "parameters": "key: non-null key.",
+          "returns": "True if it removed an entry, even if it had expired.",
+          "exceptions": "ArgumentNullException for a null reference key.",
+          "anchor": "remove-4"
+        },
+        {
+          "title": "ContainsKey",
+          "line": 159,
+          "signature": "public bool ContainsKey(TKey key)",
+          "description": "Calls TryGet with its defaults. This is not a read-only check: a hit extends the expiration.",
+          "parameters": "key: non-null key.",
+          "returns": "True if TryGet finds the entry and it is not expired at the time checked.",
+          "exceptions": "Same lookup exceptions as TryGet.",
+          "anchor": "containskey-5"
+        },
+        {
+          "title": "Count",
+          "line": 167,
+          "signature": "public int Count { get; }",
+          "description": "Counts all entries currently stored, including expired entries that cleanup has not yet removed.",
+          "anchor": "count-6"
+        },
+        {
+          "title": "CollectExpired",
+          "line": 183,
+          "signature": "public void CollectExpired()",
+          "description": "Collects entries whose expiry is at or before the UTC check time and reschedules the cleanup timer.",
+          "anchor": "collectexpired-7"
+        },
+        {
+          "title": "Dispose",
+          "line": 222,
+          "signature": "public void Dispose()",
+          "description": "Stops the timer and waits for its callbacks. Do not use the instance after disposal.",
+          "anchor": "dispose-8"
+        }
+      ],
+      "example": "using var cache = new ExpiringDictionary<string, int>(TimeSpan.FromMinutes(5));\ncache.Set(\"sample\", 42, TimeSpan.FromSeconds(30));\nif (cache.TryGet(\"sample\", out int value))\n{\n    Console.WriteLine(value); // A hit refreshes the entry to the five-minute default.\n}",
+      "kind": "Sealed class",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ExpiringDictionary\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Stores values with a time to live and schedules expired entries for removal.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public sealed class ExpiringDictionary&lt;TKey, TValue&gt; : IDisposable where TKey : notnull</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Sealed class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.ExpiringDictionary</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.ExpiringDictionary.dll</code></td></tr><tr><td>Target framework</td><td><code>netstandard2.1</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#constructor-1\">Constructor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#set-2\">Set</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#tryget-3\">TryGet</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#remove-4\">Remove</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#containskey-5\">ContainsKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#count-6\">Count</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#collectexpired-7\">CollectExpired</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#dispose-8\">Dispose</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"constructor-1\"} -->\n<h3 class=\"wp-block-heading\" id=\"constructor-1\">Constructor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public ExpiringDictionary(TimeSpan defaultTimeToLive)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Creates an empty dictionary with a one-shot cleanup timer, initially inactive.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>defaultTimeToLive: positive fallback lifetime and the lifetime used for successful reads.</td></tr><tr><td>Exceptions</td><td>ArgumentOutOfRangeException for a zero or negative default lifetime.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L28\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"set-2\"} -->\n<h3 class=\"wp-block-heading\" id=\"set-2\">Set</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public DateTimeOffset Set(TKey key, TValue value, TimeSpan? ttl = null)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds or replaces a key and schedules cleanup. A positive ttl overrides the default for this write; null, zero and negative values use the default.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>key: non-null key. value: stored value. ttl: optional first lifetime.</td></tr><tr><td>Returns</td><td>The assigned UTC expiration.</td></tr><tr><td>Exceptions</td><td>ArgumentNullException for a null reference key; ArgumentOutOfRangeException if the computed expiration is out of range.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L78\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"tryget-3\"} -->\n<h3 class=\"wp-block-heading\" id=\"tryget-3\">TryGet</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public bool TryGet(TKey key, out TValue value, bool allowExpired = false)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Gets an entry and extends its expiration using the default lifetime. With allowExpired, a still-stored expired entry can be refreshed; a removed entry cannot.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>key: key to find. value: found value or default on a miss. allowExpired: permits an expired entry that has not been removed.</td></tr><tr><td>Returns</td><td>True on success; false for a missing key or a disallowed expired entry.</td></tr><tr><td>Exceptions</td><td>ArgumentNullException for a null reference key; ArgumentOutOfRangeException if the refreshed expiration is out of range.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L100\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"remove-4\"} -->\n<h3 class=\"wp-block-heading\" id=\"remove-4\">Remove</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public bool Remove(TKey key)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Removes the stored entry without checking expiration.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>key: non-null key.</td></tr><tr><td>Returns</td><td>True if it removed an entry, even if it had expired.</td></tr><tr><td>Exceptions</td><td>ArgumentNullException for a null reference key.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L143\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"containskey-5\"} -->\n<h3 class=\"wp-block-heading\" id=\"containskey-5\">ContainsKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public bool ContainsKey(TKey key)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Calls TryGet with its defaults. This is not a read-only check: a hit extends the expiration.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>key: non-null key.</td></tr><tr><td>Returns</td><td>True if TryGet finds the entry and it is not expired at the time checked.</td></tr><tr><td>Exceptions</td><td>Same lookup exceptions as TryGet.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L159\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"count-6\"} -->\n<h3 class=\"wp-block-heading\" id=\"count-6\">Count</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public int Count { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Counts all entries currently stored, including expired entries that cleanup has not yet removed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L167\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"collectexpired-7\"} -->\n<h3 class=\"wp-block-heading\" id=\"collectexpired-7\">CollectExpired</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public void CollectExpired()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Collects entries whose expiry is at or before the UTC check time and reschedules the cleanup timer.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L183\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dispose-8\"} -->\n<h3 class=\"wp-block-heading\" id=\"dispose-8\">Dispose</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public void Dispose()</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stops the timer and waits for its callbacks. Do not use the instance after disposal.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L222\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A lookup refreshes to the default TTL even if Set used a custom lifetime. The implementation schedules the next expiration rather than using a configurable fixed cleanup interval. Under concurrent changes, do not use Count or TryGet as a guarantee of the entry’s state after the call.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>using var cache = new ExpiringDictionary&lt;string, int&gt;(TimeSpan.FromMinutes(5));\ncache.Set(&quot;sample&quot;, 42, TimeSpan.FromSeconds(30));\nif (cache.TryGet(&quot;sample&quot;, out int value))\n{\n    Console.WriteLine(value); // A hit refreshes the entry to the five-minute default.\n}</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L16\">ExpiringDictionary declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs#L39-L73\">Cleanup timer scheduling</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.ExpiringDictionary/AngbandOS.Core.ExpiringDictionary.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ce45351558f7fe2d1db4aec8bb057d7799b683c9\">ce45351</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5313,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "StringLibrary",
+      "slug": "string-library",
+      "source": "AngbandOS.Core.StringLibrary/StringLibrary.cs",
+      "namespace": "AngbandOS.Core",
+      "assembly": "AngbandOS.Core.StringLibrary",
+      "target": "netstandard2.1",
+      "project": "AngbandOS.Core.StringLibrary/AngbandOS.Core.StringLibrary.csproj",
+      "source_blob": "9f3017a0e011814a54ee587aee13f114ce0e5bd2",
+      "at": "AngbandOS.Core.StringLibrary/StringLibrary.cs#L7",
+      "decl": "public static class StringLibrary",
+      "summary": "Formats optional string fragments, lists, padding, Roman numerals and a few simple English text conventions.",
+      "remarks": "These methods implement character-by-character formatting rules, not general-purpose language or localization rules.",
+      "refs": [],
+      "members": [
+        {
+          "title": "DelimitIf (string delimiter, string suffix)",
+          "line": 16,
+          "signature": "public static string DelimitIf(string? prefix, string delimiter, string? suffix)",
+          "description": "Separates the two fragments only when neither is null or empty.",
+          "parameters": "prefix and suffix: optional fragments. delimiter: text inserted between present fragments.",
+          "returns": "The fragments, with conditional separator; absent strings contribute no characters.",
+          "anchor": "delimitif-string-delimiter-string-suffix-1"
+        },
+        {
+          "title": "DelimitIf (char delimiter, nullable char suffix)",
+          "line": 25,
+          "signature": "public static string DelimitIf(string? prefix, char delimiter, char? suffix)",
+          "description": "Uses the separator only when prefix is nonempty and suffix has a value.",
+          "parameters": "prefix: optional text. delimiter: separator character. suffix: optional character.",
+          "returns": "The combined text; a null suffix contributes no character.",
+          "anchor": "delimitif-char-delimiter-nullable-char-suffix-2"
+        },
+        {
+          "title": "DelimitIf (char delimiter, string suffix)",
+          "line": 34,
+          "signature": "public static string DelimitIf(string? prefix, char delimiter, string? suffix)",
+          "description": "Like the string-delimiter overload but uses a single character.",
+          "parameters": "prefix and suffix: optional fragments. delimiter: separator character.",
+          "returns": "The combined text with the separator only when both are nonempty.",
+          "anchor": "delimitif-char-delimiter-string-suffix-3"
+        },
+        {
+          "title": "SurroundIf",
+          "line": 36,
+          "signature": "public static string SurroundIf(string? prefix, string? content, string? suffix)",
+          "description": "Wraps nonempty content; when content is missing, still returns prefix followed by suffix.",
+          "parameters": "prefix, content and suffix: optional text fragments.",
+          "returns": "The concatenation, skipping null or empty content.",
+          "anchor": "surroundif-4"
+        },
+        {
+          "title": "PrefixIf",
+          "line": 37,
+          "signature": "public static string PrefixIf(string? prefix, string? content)",
+          "description": "Adds a prefix only when the content is nonempty.",
+          "parameters": "prefix: optional prefix. content: optional content.",
+          "returns": "Prefix plus content, or an empty string if content is missing.",
+          "anchor": "prefixif-5"
+        },
+        {
+          "title": "SuffixIf",
+          "line": 38,
+          "signature": "public static string SuffixIf(string? content, string? suffix)",
+          "description": "Adds a suffix only when the content is nonempty.",
+          "parameters": "content: optional content. suffix: optional suffix.",
+          "returns": "Content plus suffix, or an empty string if content is missing.",
+          "anchor": "suffixif-6"
+        },
+        {
+          "title": "BuildList",
+          "line": 41,
+          "signature": "public static string BuildList(string[] items, string continuingDelimiter = \", \", string finalDelimiter = \" or \")",
+          "description": "Joins two or more items with a separate final delimiter. The current implementation returns an empty string for both zero and one item.",
+          "parameters": "items: strings in their original order. continuingDelimiter: separator between nonfinal items. finalDelimiter: separator before the last item.",
+          "returns": "The formatted list.",
+          "exceptions": "NullReferenceException if items is null.",
+          "anchor": "buildlist-7"
+        },
+        {
+          "title": "IsVowel",
+          "line": 64,
+          "signature": "public static bool IsVowel(this char ch)",
+          "description": "Recognizes A, E, I, O, U in either case. Does not test accented characters or Y.",
+          "parameters": "ch: character to test.",
+          "returns": "True for the five ASCII vowel letters.",
+          "anchor": "isvowel-8"
+        },
+        {
+          "title": "PadCenter",
+          "line": 90,
+          "signature": "public static string PadCenter(this string source, int totalWidth, char paddingChar = ' ')",
+          "description": "Pads a string to its requested length without truncating. An odd extra character of padding goes on the right.",
+          "parameters": "source: original string. totalWidth: target character length. paddingChar: fill character.",
+          "returns": "The existing or padded string.",
+          "exceptions": "NullReferenceException for a null source; ArgumentOutOfRangeException for a negative width.",
+          "anchor": "padcenter-9"
+        },
+        {
+          "title": "ToRoman",
+          "line": 103,
+          "signature": "public static string ToRoman(this int number)",
+          "description": "Builds Roman notation using the method’s descending symbol table. Nonpositive input returns an empty string; larger values can repeat M.",
+          "parameters": "number: integer to format.",
+          "returns": "Roman text or an empty string.",
+          "anchor": "toroman-10"
+        },
+        {
+          "title": "GetSignedValue",
+          "line": 143,
+          "signature": "public static string GetSignedValue(int value)",
+          "description": "Explicitly prefixes plus for nonnegative values, including zero. Negative values use ordinary numeric formatting.",
+          "parameters": "value: integer to format.",
+          "returns": "Signed string, such as +0.",
+          "anchor": "getsignedvalue-11"
+        },
+        {
+          "title": "IndefiniteArticle",
+          "line": 157,
+          "signature": "public static string IndefiniteArticle(string title)",
+          "description": "Returns an for an initial ASCII vowel, otherwise a. It does not consider pronunciation or trim leading whitespace.",
+          "parameters": "title: nonempty input.",
+          "returns": "Either a or an.",
+          "exceptions": "NullReferenceException for null; IndexOutOfRangeException for an empty string.",
+          "anchor": "indefinitearticle-12"
+        }
+      ],
+      "example": "StringLibrary.DelimitIf(\"north\", '/', \"gate\");  // \"north/gate\"\nStringLibrary.BuildList(new[] { \"torch\", \"lantern\" });  // \"torch or lantern\"\nStringLibrary.BuildList(new[] { \"torch\" });  // \"\" at this revision",
+      "kind": "Static class",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › StringLibrary\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Formats optional string fragments, lists, padding, Roman numerals and a few simple English text conventions.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static class StringLibrary</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Static class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.StringLibrary.dll</code></td></tr><tr><td>Target framework</td><td><code>netstandard2.1</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#delimitif-string-delimiter-string-suffix-1\">DelimitIf (string delimiter, string suffix)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#delimitif-char-delimiter-nullable-char-suffix-2\">DelimitIf (char delimiter, nullable char suffix)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#delimitif-char-delimiter-string-suffix-3\">DelimitIf (char delimiter, string suffix)</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#surroundif-4\">SurroundIf</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#prefixif-5\">PrefixIf</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#suffixif-6\">SuffixIf</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#buildlist-7\">BuildList</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#isvowel-8\">IsVowel</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#padcenter-9\">PadCenter</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#toroman-10\">ToRoman</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#getsignedvalue-11\">GetSignedValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#indefinitearticle-12\">IndefiniteArticle</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"delimitif-string-delimiter-string-suffix-1\"} -->\n<h3 class=\"wp-block-heading\" id=\"delimitif-string-delimiter-string-suffix-1\">DelimitIf (string delimiter, string suffix)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string DelimitIf(string? prefix, string delimiter, string? suffix)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Separates the two fragments only when neither is null or empty.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>prefix and suffix: optional fragments. delimiter: text inserted between present fragments.</td></tr><tr><td>Returns</td><td>The fragments, with conditional separator; absent strings contribute no characters.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L16\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"delimitif-char-delimiter-nullable-char-suffix-2\"} -->\n<h3 class=\"wp-block-heading\" id=\"delimitif-char-delimiter-nullable-char-suffix-2\">DelimitIf (char delimiter, nullable char suffix)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string DelimitIf(string? prefix, char delimiter, char? suffix)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Uses the separator only when prefix is nonempty and suffix has a value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>prefix: optional text. delimiter: separator character. suffix: optional character.</td></tr><tr><td>Returns</td><td>The combined text; a null suffix contributes no character.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"delimitif-char-delimiter-string-suffix-3\"} -->\n<h3 class=\"wp-block-heading\" id=\"delimitif-char-delimiter-string-suffix-3\">DelimitIf (char delimiter, string suffix)</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string DelimitIf(string? prefix, char delimiter, string? suffix)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Like the string-delimiter overload but uses a single character.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>prefix and suffix: optional fragments. delimiter: separator character.</td></tr><tr><td>Returns</td><td>The combined text with the separator only when both are nonempty.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L34\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"surroundif-4\"} -->\n<h3 class=\"wp-block-heading\" id=\"surroundif-4\">SurroundIf</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string SurroundIf(string? prefix, string? content, string? suffix)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Wraps nonempty content; when content is missing, still returns prefix followed by suffix.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>prefix, content and suffix: optional text fragments.</td></tr><tr><td>Returns</td><td>The concatenation, skipping null or empty content.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L36\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"prefixif-5\"} -->\n<h3 class=\"wp-block-heading\" id=\"prefixif-5\">PrefixIf</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string PrefixIf(string? prefix, string? content)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds a prefix only when the content is nonempty.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>prefix: optional prefix. content: optional content.</td></tr><tr><td>Returns</td><td>Prefix plus content, or an empty string if content is missing.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L37\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"suffixif-6\"} -->\n<h3 class=\"wp-block-heading\" id=\"suffixif-6\">SuffixIf</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string SuffixIf(string? content, string? suffix)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Adds a suffix only when the content is nonempty.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>content: optional content. suffix: optional suffix.</td></tr><tr><td>Returns</td><td>Content plus suffix, or an empty string if content is missing.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L38\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"buildlist-7\"} -->\n<h3 class=\"wp-block-heading\" id=\"buildlist-7\">BuildList</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string BuildList(string[] items, string continuingDelimiter = &quot;, &quot;, string finalDelimiter = &quot; or &quot;)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Joins two or more items with a separate final delimiter. The current implementation returns an empty string for both zero and one item.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>items: strings in their original order. continuingDelimiter: separator between nonfinal items. finalDelimiter: separator before the last item.</td></tr><tr><td>Returns</td><td>The formatted list.</td></tr><tr><td>Exceptions</td><td>NullReferenceException if items is null.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L41\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"isvowel-8\"} -->\n<h3 class=\"wp-block-heading\" id=\"isvowel-8\">IsVowel</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static bool IsVowel(this char ch)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Recognizes A, E, I, O, U in either case. Does not test accented characters or Y.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>ch: character to test.</td></tr><tr><td>Returns</td><td>True for the five ASCII vowel letters.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L64\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"padcenter-9\"} -->\n<h3 class=\"wp-block-heading\" id=\"padcenter-9\">PadCenter</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string PadCenter(this string source, int totalWidth, char paddingChar = ' ')</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Pads a string to its requested length without truncating. An odd extra character of padding goes on the right.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>source: original string. totalWidth: target character length. paddingChar: fill character.</td></tr><tr><td>Returns</td><td>The existing or padded string.</td></tr><tr><td>Exceptions</td><td>NullReferenceException for a null source; ArgumentOutOfRangeException for a negative width.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L90\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"toroman-10\"} -->\n<h3 class=\"wp-block-heading\" id=\"toroman-10\">ToRoman</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string ToRoman(this int number)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Builds Roman notation using the method’s descending symbol table. Nonpositive input returns an empty string; larger values can repeat M.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>number: integer to format.</td></tr><tr><td>Returns</td><td>Roman text or an empty string.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L103\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"getsignedvalue-11\"} -->\n<h3 class=\"wp-block-heading\" id=\"getsignedvalue-11\">GetSignedValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string GetSignedValue(int value)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Explicitly prefixes plus for nonnegative values, including zero. Negative values use ordinary numeric formatting.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>value: integer to format.</td></tr><tr><td>Returns</td><td>Signed string, such as +0.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L143\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"indefinitearticle-12\"} -->\n<h3 class=\"wp-block-heading\" id=\"indefinitearticle-12\">IndefiniteArticle</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public static string IndefiniteArticle(string title)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns an for an initial ASCII vowel, otherwise a. It does not consider pronunciation or trim leading whitespace.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>title: nonempty input.</td></tr><tr><td>Returns</td><td>Either a or an.</td></tr><tr><td>Exceptions</td><td>NullReferenceException for null; IndexOutOfRangeException for an empty string.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L157\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>These methods implement character-by-character formatting rules, not general-purpose language or localization rules.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>StringLibrary.DelimitIf(&quot;north&quot;, '/', &quot;gate&quot;);  // &quot;north/gate&quot;\nStringLibrary.BuildList(new[] { &quot;torch&quot;, &quot;lantern&quot; });  // &quot;torch or lantern&quot;\nStringLibrary.BuildList(new[] { &quot;torch&quot; });  // &quot;&quot; at this revision</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/StringLibrary.cs#L7\">StringLibrary declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/ce45351558f7fe2d1db4aec8bb057d7799b683c9/AngbandOS.Core.StringLibrary/AngbandOS.Core.StringLibrary.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/ce45351558f7fe2d1db4aec8bb057d7799b683c9\">ce45351</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5315,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    }
+  ]
+}
