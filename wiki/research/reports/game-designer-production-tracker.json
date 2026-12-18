@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "de10c570196e868ff8da82a7856629db39bd8478"
+    "qa_sidebar_content_hash": "709ffebb29d9204b790a9d367e684278c554279b"
   },
   "entries": [
     {
@@ -4121,6 +4121,256 @@
       ],
       "configuration_type": "Views",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Sustenance Scripts",
+      "wp_id": 3288,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3288&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/sustenance-scripts/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SustenanceScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SustenanceScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SustenanceScriptGameConfiguration",
+        "SustenanceScriptGameConfiguration.NutritionalValuePercentage",
+        "SustenanceScriptGameConfiguration.Message",
+        "SustenanceScriptGameConfiguration.AlertMessage",
+        "SustenanceScriptGameConfiguration.PreserveAfterConsumptionMessage"
+      ],
+      "configuration_type": "Sustenance Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Nutritional Value Percentage",
+      "wp_id": 3290,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3290&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/sustenance-scripts-nutritional-value-percentage/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SustenanceScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SustenanceScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SustenanceScriptGameConfiguration.NutritionalValuePercentage"
+      ],
+      "configuration_type": "Sustenance Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Message",
+      "wp_id": 3292,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3292&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/sustenance-scripts-message/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SustenanceScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SustenanceScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SustenanceScriptGameConfiguration.Message"
+      ],
+      "configuration_type": "Sustenance Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Alert Message",
+      "wp_id": 3291,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3291&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/sustenance-scripts-alert-message/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SustenanceScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SustenanceScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SustenanceScriptGameConfiguration.AlertMessage"
+      ],
+      "configuration_type": "Sustenance Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Preserve After Consumption Message",
+      "wp_id": 3289,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3289&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/sustenance-scripts-preserve-after-consumption-message/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SustenanceScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SustenanceScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SustenanceScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SustenanceScriptGameConfiguration.PreserveAfterConsumptionMessage"
+      ],
+      "configuration_type": "Sustenance Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Syllable Sets",
+      "wp_id": 3294,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3294&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/syllable-sets/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SyllableSetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SyllableSet.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SyllableSetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SyllableSetGameConfiguration",
+        "SyllableSetGameConfiguration.BeginningSyllables",
+        "SyllableSetGameConfiguration.MiddleSyllables",
+        "SyllableSetGameConfiguration.EndingSyllables"
+      ],
+      "configuration_type": "Syllable Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Beginning Syllables",
+      "wp_id": 3295,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3295&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/syllable-sets-beginning-syllables/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SyllableSetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SyllableSet.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SyllableSetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SyllableSetGameConfiguration.BeginningSyllables"
+      ],
+      "configuration_type": "Syllable Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Middle Syllables",
+      "wp_id": 3297,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3297&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/syllable-sets-middle-syllables/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SyllableSetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SyllableSet.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SyllableSetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SyllableSetGameConfiguration.MiddleSyllables"
+      ],
+      "configuration_type": "Syllable Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ending Syllables",
+      "wp_id": 3296,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3296&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/syllable-sets-ending-syllables/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SyllableSetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SyllableSet.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SyllableSetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SyllableSetGameConfiguration.EndingSyllables"
+      ],
+      "configuration_type": "Syllable Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Teleport Self Scripts",
+      "wp_id": 3299,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3299&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/teleport-self-scripts/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TeleportSelfScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TeleportSelfScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TeleportSelfScriptGameConfiguration",
+        "TeleportSelfScriptGameConfiguration.DistanceExpression"
+      ],
+      "configuration_type": "Teleport Self Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Distance Expression",
+      "wp_id": 3300,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3300&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/teleport-self-scripts-distance-expression/",
+      "SourceCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "VerifiedCommitSha": "ae379126fef2bac6e845a389d71440476843520b",
+      "GeneratedDate": "2026-12-18T04:48:11.838Z",
+      "VerifiedDate": "2026-12-18T04:48:11.838Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TeleportSelfScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TeleportSelfScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TeleportSelfScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TeleportSelfScriptGameConfiguration.DistanceExpression"
+      ],
+      "configuration_type": "Teleport Self Scripts",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -4130,19 +4380,20 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T04:18:01.600Z",
+    "last_checked": "2026-12-18T04:48:11.838Z",
     "latest_batch": {
       "types": [
-        "Symbols",
-        "Views"
+        "Sustenance Scripts",
+        "Syllable Sets",
+        "Teleport Self Scripts"
       ],
-      "article_count": 6,
-      "sidebar_hash": "de10c570196e868ff8da82a7856629db39bd8478",
-      "source_commit": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
-      "scope": "Verified raw and rendered drafts, template, full breadcrumb, index and scoped sidebar. No production or runtime test."
+      "article_count": 11,
+      "sidebar_hash": "709ffebb29d9204b790a9d367e684278c554279b",
+      "source_commit": "ae379126fef2bac6e845a389d71440476843520b",
+      "scope": "Source/annotation, editable drafts, rendered breadcrumbs and tables, indexes, no deployment or runtime play test."
     },
-    "type_count": 31,
-    "property_count": 133
+    "type_count": 34,
+    "property_count": 141
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -4665,6 +4916,46 @@
       "editor_order": [
         "Widget Names"
       ]
+    },
+    "Sustenance Scripts": {
+      "overview": 3288,
+      "property_pages": [
+        3290,
+        3292,
+        3291,
+        3289
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Nutritional Value Percentage",
+        "Message",
+        "Alert Message",
+        "Preserve After Consumption Message"
+      ]
+    },
+    "Syllable Sets": {
+      "overview": 3294,
+      "property_pages": [
+        3295,
+        3297,
+        3296
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Beginning Syllables",
+        "Middle Syllables",
+        "Ending Syllables"
+      ]
+    },
+    "Teleport Self Scripts": {
+      "overview": 3299,
+      "property_pages": [
+        3300
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Distance Expression"
+      ]
     }
   },
   "verification_notes": {
@@ -4753,6 +5044,21 @@
     "Views": [
       "The metadata references Widgets without embedding them. Repository lookup preserves array order and the View updates bound widgets in that order.",
       "Shared inherited Key is unannotated and documented in Overview. REST exact and rendered checks passed; no gameplay or signed-in visual test."
+    ],
+    "Sustenance Scripts": [
+      "Integer percentage division verified from runtime. Non-null preservation text drives a replacement drop; the alert uses the resulting food amount.",
+      "Annotation and generated field order matched; the unannotated inherited Key is documented in Overview.",
+      "Exact editable and rendered drafts, index and scope-limited sidebar verified. No production, gameplay or native WordPress custom metadata test."
+    ],
+    "Syllable Sets": [
+      "One fragment per list is concatenated as written. Results longer than 12 characters are discarded. No private pack example used.",
+      "Annotation and generated field order matched; the unannotated inherited Key is documented in Overview.",
+      "Exact editable and rendered drafts, index and scope-limited sidebar verified. No production, gameplay or native WordPress custom metadata test."
+    ],
+    "Teleport Self Scripts": [
+      "Distance is parsed at binding and computed at use. Destination selection can widen the initial search; the number is not an exact destination. No gameplay test.",
+      "Annotation and generated field order matched; the unannotated inherited Key is documented in Overview.",
+      "Exact editable and rendered drafts, index and scope-limited sidebar verified. No production, gameplay or native WordPress custom metadata test."
     ]
   },
   "configuration_inventory": {
@@ -4761,7 +5067,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "a7f818474c8fe3f53c41d73d68e6866bf0b5ce62",
+    "last_compared_pin": "ae379126fef2bac6e845a389d71440476843520b",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
