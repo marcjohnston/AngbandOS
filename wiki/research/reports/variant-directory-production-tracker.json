@@ -1232,10 +1232,52 @@
     },
     {
       "name": "Eband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3195,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Eddie Grove",
+      "current_maintainer": null,
+      "description": "A playable patch series for Angband 3.0.9 that changes shop refunds, device use, and how unwanted items are handled.",
+      "current_version": "3.0.9ef2 (archived); ef3 also documented",
+      "release_date_precision": null,
+      "last_maintained_date": null,
+      "earliest_public_evidence": "3.0.9ef2 documented in play by August 2008",
+      "parent_variant": "Angband 3.0.9",
+      "classification": "Historical independently playable Angband patch series",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3195&preview=true",
+      "notable_differences": [
+        "Shop refunds instead of ordinary selling - Shops pay nothing for found goods. They can pay a refund for a tracked quantity of goods previously bought from a shop.",
+        "Magic-device success - The archived code uses device skill and item or artifact level to calculate the chance of success. Confusion impairs the check used when attempting to use a staff."
+      ],
+      "sources": [
+        {
+          "label": "Archived 3.0.9ef2 version and build flag",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/5e1274fedf266afa9c5fe4699c77e8eb82def5db/src/defines.h#L1-L46"
+        },
+        {
+          "label": "Shop refund implementation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/5e1274fedf266afa9c5fe4699c77e8eb82def5db/src/store.c#L2318-L2347"
+        },
+        {
+          "label": "Magic-device success and staff use",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/5e1274fedf266afa9c5fe4699c77e8eb82def5db/src/use-obj.c#L1039-L1104"
+        },
+        {
+          "label": "Contemporary 3.0.9ef2 player dump",
+          "url": "https://angband.live/ladder-show.php?id=8001"
+        },
+        {
+          "label": "Later ladder entries including ef3",
+          "url": "https://angband.live/ladder-browse.php?e=PowerDiver"
+        },
+        {
+          "label": "Angband maintainer’s attribution",
+          "url": "https://angband.live/forums/forum/angband/vanilla/1969-angband-3-1-1-released"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Exact original distribution date and maintenance unverified. The original 3.0.9ef2 tree survives; player dumps also report ef3, not verified from the same archive."
     },
     {
       "name": "Entroband",
@@ -2266,11 +2308,48 @@
       "verified_scope": "Original developer documentation, historical source archives, and contemporary release or play records. Exact QA draft and scoped navigation readback; no signed-in visual or gameplay test."
     },
     {
-      "name": "Iron Hells",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "name": "The Iron Hells",
+      "disposition": "qa-draft-linked",
+      "wp_id": 3196,
+      "release_date": "2003-03-07",
+      "research_files": [],
+      "aliases": [
+        "Iron Hells"
+      ],
+      "author": "Paul Schifferer",
+      "current_maintainer": null,
+      "description": "A graphical Angband variant with 3D and isometric renderer code, a graphical interface, and sound and music support.",
+      "current_version": "1.0a6 (latest listed release)",
+      "release_date_precision": "earliest dated official archived release; not absolute debut",
+      "last_maintained_date": null,
+      "earliest_public_evidence": "official alpha builds documented March–April 2003",
+      "parent_variant": "Angband; exact baseline revision unverified",
+      "classification": "Released historical graphical Angband variant",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3196&preview=true",
+      "notable_differences": [
+        "Graphical dungeon views - The official project describes 3D graphics using OGRE. The preserved code includes separate 3D and isometric renderer implementations; this does not establish that both ran on every release or platform.",
+        "Graphical interface and audio - The official project describes Crazy Eddie’s GUI for the interface and FMOD for sound and music, a change from a conventional text-terminal presentation."
+      ],
+      "sources": [
+        {
+          "label": "Official project description",
+          "url": "https://sourceforge.net/projects/ironhells/"
+        },
+        {
+          "label": "Official alpha release archive",
+          "url": "https://sourceforge.net/projects/ironhells/files/ironhells/"
+        },
+        {
+          "label": "Project account and Paul Schifferer credit",
+          "url": "https://sourceforge.net/u/cipher/profile/"
+        },
+        {
+          "label": "Preserved 1.0a6 source and renderer code",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/commit/304c424a870233bb11de12290266597b16b5581a"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Separate renderer code verified. No claim of combat changes, multiplayer, or exact original Angband revision. No game execution performed."
     },
     {
       "name": "IsoAngband",
@@ -4736,8 +4815,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 100,
-    "verified": "100 distinct Wiki QA child pages. Angband/65 and MJBand added to the main directory and scoped sidebar, with historic debut dates explicitly unknown."
+    "canonical_children": 102,
+    "verified": "102 Wiki QA children. Eband and The Iron Hells drafts, rendered fields and breadcrumb, scoped sidebar and directory index checked. No production changes."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5386,5 +5465,14 @@
       "Angband/65 uses Angband 3.1.1 SVN development code and adapts Angband/64 content; these are two different lineage relationships.",
       "MJBand has preserved Elementalist and bookstore definitions; FAQ gives 2.8.3h within the 2.8.3 line shown in the source."
     ]
+  },
+  "batch_45": {
+    "scope": "Eband and The Iron Hells",
+    "page_ids": [
+      3195,
+      3196
+    ],
+    "sidebar_content_hash_at_write": "9c7ed3d92d89895df53e527ded6f1af8458b89a8",
+    "verification": "102 Wiki QA children. Eband and The Iron Hells drafts, rendered fields and breadcrumb, scoped sidebar and directory index checked. No production changes."
   }
 }

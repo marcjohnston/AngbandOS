@@ -7833,8 +7833,8 @@
     {
       "class": "Cloaks",
       "parent_id": 2676,
-      "articles": 4,
-      "state": "all-four-ordinary-cloaks-linked; seven-fixed-artifacts-queued",
+      "articles": 11,
+      "state": "four-ordinary-and-seven-fixed-artifact-qa-drafts-linked",
       "native_type": "cloak",
       "ordinary_records": [
         {
@@ -8063,6 +8063,308 @@
             "of Stealth",
             "of Aman",
             "of the Magi"
+          ]
+        },
+        {
+          "item": "Cloak ‘Colluin’",
+          "wp_id": 3189,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/cloak-colluin/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1811,
+            1823
+          ],
+          "directives": [
+            "name:'Colluin'",
+            "base-object:cloak:Cloak",
+            "level:12",
+            "weight:10",
+            "cost:50000",
+            "alloc:2:5 to 100",
+            "attack:0d0:0:0",
+            "armor:1:15",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+            "act:RESIST_ALL",
+            "time:111",
+            "desc:A cape worn by a hero from Valinor, a land utterly beyond the strife",
+            "desc: of Elements."
+          ],
+          "base_wp_id": 3164,
+          "base_source_lines": [
+            1780,
+            1789
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1811-L1823",
+            "lib/gamedata/object.txt#L1780-L1789",
+            "src/z-color.c#L66-L104",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702",
+            "lib/gamedata/activation.txt#L424-L438",
+            "src/cmd-obj.c#L415-L511"
+          ]
+        },
+        {
+          "item": "Cloak ‘Holcolleth’",
+          "wp_id": 3190,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/cloak-holcolleth/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1825,
+            1838
+          ],
+          "directives": [
+            "name:'Holcolleth'",
+            "base-object:cloak:Cloak",
+            "level:13",
+            "weight:10",
+            "cost:18000",
+            "alloc:5:5 to 100",
+            "attack:0d0:0:0",
+            "armor:1:4",
+            "values:STEALTH[3] | INT[2] | WIS[2] | RES_ACID[1]",
+            "act:SLEEPII",
+            "time:55",
+            "desc:This elven-grey mantle possesses great powers of tranquility and",
+            "desc: concealment, and grants the wearer the knowledge and understanding of",
+            "desc: the Sindar."
+          ],
+          "base_wp_id": 3164,
+          "base_source_lines": [
+            1780,
+            1789
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1825-L1838",
+            "lib/gamedata/object.txt#L1780-L1789",
+            "src/z-color.c#L66-L104",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702",
+            "lib/gamedata/activation.txt#L825-L833",
+            "src/cmd-obj.c#L415-L511"
+          ]
+        },
+        {
+          "item": "Cloak of Thingol",
+          "wp_id": 3191,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/cloak-of-thingol/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1840,
+            1853
+          ],
+          "directives": [
+            "name:of Thingol",
+            "base-object:cloak:Cloak",
+            "level:62",
+            "weight:10",
+            "cost:35000",
+            "alloc:5:5 to 100",
+            "attack:0d0:0:0",
+            "armor:1:18",
+            "flags:FREE_ACT",
+            "values:DEX[3] | RES_ACID[1] | RES_FIRE[1] | RES_COLD[1]",
+            "act:RECHARGE",
+            "time:70",
+            "desc:A translucent cloak of pearly grey with glowing, energized Elven runes",
+            "desc: showing calm and clear as moonlight on still water."
+          ],
+          "base_wp_id": 3164,
+          "base_source_lines": [
+            1780,
+            1789
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1840-L1853",
+            "lib/gamedata/object.txt#L1780-L1789",
+            "src/z-color.c#L66-L104",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702",
+            "lib/gamedata/activation.txt#L614-L621",
+            "src/cmd-obj.c#L415-L511"
+          ]
+        },
+        {
+          "item": "Cloak of Thorongil",
+          "wp_id": 3188,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/cloak-of-thorongil/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1855,
+            1867
+          ],
+          "directives": [
+            "name:of Thorongil",
+            "base-object:cloak:Cloak",
+            "level:5",
+            "weight:10",
+            "cost:8000",
+            "alloc:10:5 to 75",
+            "attack:0d0:0:0",
+            "armor:1:10",
+            "flags:FREE_ACT | PROT_FEAR | SEE_INVIS",
+            "values:RES_ACID[1]",
+            "desc:This shimmering cloak of greens and browns was once worn by the young",
+            "desc: Aragorn, a keen-eyed captain of Rohan and Gondor, valiant on both land",
+            "desc: and sea."
+          ],
+          "base_wp_id": 3164,
+          "base_source_lines": [
+            1780,
+            1789
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1855-L1867",
+            "lib/gamedata/object.txt#L1780-L1789",
+            "src/z-color.c#L66-L104",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702"
+          ]
+        },
+        {
+          "item": "Cloak ‘Colannon’",
+          "wp_id": 3192,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/cloak-colannon/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1869,
+            1881
+          ],
+          "directives": [
+            "name:'Colannon'",
+            "base-object:cloak:Cloak",
+            "level:26",
+            "weight:10",
+            "cost:20000",
+            "alloc:5:5 to 100",
+            "attack:0d0:0:0",
+            "armor:1:15",
+            "values:STEALTH[2] | SPEED[2] | RES_NEXUS[1]",
+            "act:TELE_LONG",
+            "time:45",
+            "desc:A crystal-blue cape of fine silk worn by a silent messenger of the forces",
+            "desc: of Law.  Seldom will its wearer be diverted from his mission."
+          ],
+          "base_wp_id": 3164,
+          "base_source_lines": [
+            1780,
+            1789
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1869-L1881",
+            "lib/gamedata/object.txt#L1780-L1789",
+            "src/z-color.c#L66-L104",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702",
+            "lib/gamedata/activation.txt#L564-L572",
+            "src/cmd-obj.c#L415-L511"
+          ]
+        },
+        {
+          "item": "Elven Cloak of Lúthien",
+          "wp_id": 3193,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/elven-cloak-of-luthien/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1883,
+            1898
+          ],
+          "directives": [
+            "name:of Lúthien",
+            "base-object:cloak:Elven Cloak",
+            "level:40",
+            "weight:5",
+            "cost:45000",
+            "alloc:2:40 to 127",
+            "attack:0d0:0:0",
+            "armor:6:20",
+            "values:INT[4] | WIS[4] | STEALTH[3] | SPEED[2]",
+            "values:RES_ACID[1] | RES_FIRE[1] | RES_COLD[1]",
+            "act:RESTORE_LIFE",
+            "time:250",
+            "desc:The opaque midnight folds of this cloak, inlaid with a multitude of tiny",
+            "desc: diamonds, swirl around you, and you feel a hint, a fragment of the",
+            "desc: restorative magics of Lúthien, the most beautiful being who ever knew",
+            "desc: death."
+          ],
+          "base_wp_id": 3162,
+          "base_source_lines": [
+            1802,
+            1813
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1883-L1898",
+            "lib/gamedata/object.txt#L1802-L1813",
+            "src/z-color.c#L66-L104",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702",
+            "lib/gamedata/activation.txt#L863-L869",
+            "src/cmd-obj.c#L415-L511"
+          ]
+        },
+        {
+          "item": "Ethereal Cloak of Tuor",
+          "wp_id": 3194,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/ethereal-cloak-of-tuor/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1900,
+            1912
+          ],
+          "directives": [
+            "name:of Tuor",
+            "base-object:cloak:Ethereal Cloak",
+            "level:40",
+            "weight:0",
+            "cost:35000",
+            "alloc:2:70 to 127",
+            "attack:0d0:0:0",
+            "armor:6:12",
+            "flags:FREE_ACT | SEE_INVIS",
+            "values:STEALTH[4] | DEX[4] | RES_ACID[3]",
+            "desc:The great cloak given to Tuor by the Dweller in the Deep.  As you wrap",
+            "desc: yourself from head to foot the words of Ulmo echo: \"Thus thou shalt",
+            "desc: walk under my shadow\"."
+          ],
+          "base_wp_id": 3163,
+          "base_source_lines": [
+            1815,
+            1826
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1900-L1912",
+            "lib/gamedata/object.txt#L1815-L1826",
+            "src/z-color.c#L66-L104",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702"
           ]
         }
       ]
@@ -8977,7 +9279,7 @@
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Gloves, Helms, Shields, Fixed-artifact Cloaks (7), Soft Armor, Hard Armor, and Dragon Armor",
+    "Gloves, Helms, Shields, Soft Armor, Hard Armor, and Dragon Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Food and Mushrooms",
@@ -8987,7 +9289,7 @@
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "All four ordinary cloak kinds verified as structured QA drafts, correctly titled and linked from the class and sidebar. Known properties, armor bonus, object-only durability and eligible templates remain distinct; general Ego Items links lead to Game Reference. Seven fixed cloak records are still queued. No production changes.",
+  "verification": "Cloaks inventory reconciled: four ordinary kinds plus seven fixed artifacts under the single class. Exact QA drafts, rendered property tables, class links, and seven green markers read back. No retired artifact index, signed-in visual check, or production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -9376,6 +9678,21 @@
           3163
         ],
         "individual_detail_total": 149
+      },
+      {
+        "date": "2026-12-17",
+        "category": "Cloaks (fixed artifacts)",
+        "added": 7,
+        "ids": [
+          3189,
+          3190,
+          3191,
+          3188,
+          3192,
+          3193,
+          3194
+        ],
+        "individual_detail_total": 156
       }
     ],
     "historical_snapshot": true
@@ -9406,15 +9723,18 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-17",
-    "group": "Cloaks (ordinary base kinds)",
-    "count": 149,
+    "group": "Cloaks (seven fixed artifacts)",
+    "count": 156,
     "qa_ids": [
-      3164,
-      3165,
-      3162,
-      3163
+      3189,
+      3190,
+      3191,
+      3188,
+      3192,
+      3193,
+      3194
     ],
-    "sidebar_content_hash": "5829b7556ed62af9148eeebe36e4c6f141621fbf"
+    "sidebar_content_hash": "9c7ed3d92d89895df53e527ded6f1af8458b89a8"
   },
   "qa_editorial_corrections": [
     {
