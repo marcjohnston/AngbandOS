@@ -8236,7 +8236,7 @@
     "Food and Mushrooms",
     "Abilities (five native stats)",
     "Spells (163 class-specific records)",
-    "Monsters (623 live native records; player sentinel excluded)",
+    "Monsters: start small source-grounded QA pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, Quests, and Ego Items",
     "Reconcile fixed artifact cross-index and other native entries/exclusions"
   ],
@@ -8663,5 +8663,23 @@
       ],
       "verification": "Surgical CAS edits; each draft read back with exact single wording replacement and otherwise identical markup."
     }
-  ]
+  ],
+  "monster_rendering_pilot": {
+    "state": "inventory-and-fixture-checks-verified-qa-pilot-not-yet-written",
+    "inventory": "wiki/research/reports/angband-catalog-monsters-record-inventory.json",
+    "fixture": "wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json",
+    "fixture_commit": "84e4754725f87961bea08b2655c391d3e400fe75",
+    "native_records": 623,
+    "ordered_directive_occurrences": 13703,
+    "qa_parent": 1890,
+    "initial_pilot": [
+      "red mold",
+      "potion mimic",
+      "Wolf-Sauron",
+      "cutpurse",
+      "crow of Durthang",
+      "great crystal drake"
+    ],
+    "required_before_bulk": "Preserve raw source occurrences and parser order; review player-facing behavior, repeated directives, source visibility and omitted HP. Verify raw and rendered QA drafts and link only verified records. Render compiler and browser validation not yet done."
+  }
 }
