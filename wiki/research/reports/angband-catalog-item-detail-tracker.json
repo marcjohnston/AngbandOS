@@ -8899,8 +8899,8 @@
     {
       "class": "Shields",
       "parent_id": 2672,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 13,
+      "state": "all-native-ordinary-and-fixed-detail-drafts-verified",
       "native_type": "shield",
       "ordinary_records": [
         {
@@ -8989,6 +8989,503 @@
           "start": 2135,
           "kind": "shield",
           "base": "Mithril Shield"
+        }
+      ],
+      "remaining": 0,
+      "records": [
+        {
+          "item": "Wicker Shield",
+          "kind": "ordinary",
+          "wp_id": 3581,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/wicker-shield/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1908,
+            1917
+          ],
+          "directives": [
+            "name:& Wicker Shield~",
+            "type:shield",
+            "graphics:):U",
+            "level:1",
+            "weight:30",
+            "cost:20",
+            "alloc:20:1 to 100",
+            "attack:1d1:0:0",
+            "armor:2:0",
+            "desc:A light circular frame of wood surrounding fine-grained wickerwork."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1908-L1917",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Small Metal Shield",
+          "kind": "ordinary",
+          "wp_id": 3580,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/small-metal-shield/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1919,
+            1928
+          ],
+          "directives": [
+            "name:& Small Metal Shield~",
+            "type:shield",
+            "graphics:):s",
+            "level:10",
+            "weight:60",
+            "cost:80",
+            "alloc:20:15 to 100",
+            "attack:1d2:0:0",
+            "armor:5:0",
+            "desc:A round shield of wood reinforced with metal rims and central disk."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1919-L1928",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Leather Shield",
+          "kind": "ordinary",
+          "wp_id": 3584,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/leather-shield/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1930,
+            1940
+          ],
+          "directives": [
+            "name:& Leather Shield~",
+            "type:shield",
+            "graphics:):U",
+            "level:15",
+            "weight:90",
+            "cost:200",
+            "alloc:20:10 to 100",
+            "attack:1d3:0:0",
+            "armor:8:0",
+            "desc:A large oval shield made of layered wooden strips with a thick leather",
+            "desc: covering."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1930-L1940",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Large Metal Shield",
+          "kind": "ordinary",
+          "wp_id": 3586,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/large-metal-shield/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1942,
+            1952
+          ],
+          "directives": [
+            "name:& Large Metal Shield~",
+            "type:shield",
+            "graphics:):s",
+            "level:30",
+            "weight:120",
+            "cost:500",
+            "alloc:20:30 to 100",
+            "attack:1d5:0:0",
+            "armor:12:0",
+            "desc:An oval shield of wood covered by leather and rimmed with metal.  A large",
+            "desc: iron shield boss offers excellent hand protection."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1942-L1952",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Knight's Shield",
+          "kind": "ordinary",
+          "wp_id": 3583,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/knights-shield/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1954,
+            1964
+          ],
+          "directives": [
+            "name:& Knight's Shield~",
+            "type:shield",
+            "graphics:):W",
+            "level:50",
+            "weight:160",
+            "cost:750",
+            "alloc:10:50 to 100",
+            "attack:1d6:0:0",
+            "armor:15:0",
+            "desc:A kite-shaped shield with rounded corners that covers the wearer from",
+            "desc: chest to toe, emblazoned with heraldic symbols."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1954-L1964",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Mithril Shield",
+          "kind": "ordinary",
+          "wp_id": 3585,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/mithril-shield/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1966,
+            1976
+          ],
+          "directives": [
+            "name:& Mithril Shield~",
+            "type:shield",
+            "graphics:):B",
+            "level:70",
+            "weight:100",
+            "cost:10000",
+            "alloc:10:70 to 100",
+            "attack:1d4:0:0",
+            "armor:16:10",
+            "flags:IGNORE_ACID",
+            "desc:A shield of purest white, made of mithril."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1966-L1976",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Wicker Shield of Elros",
+          "kind": "fixed-artifact",
+          "wp_id": 3582,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/elros/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2048,
+            2059
+          ],
+          "directives": [
+            "name:of Elros",
+            "base-object:shield:Wicker Shield",
+            "level:40",
+            "weight:30",
+            "cost:60000",
+            "alloc:10:50 to 127",
+            "attack:1d1:0:0",
+            "armor:2:20",
+            "flags:PROT_CONF | HOLD_LIFE",
+            "values:CON[4] | WIS[1] | INT[1] | RES_ELEC[1] | RES_SHARD[1]",
+            "desc:The shield of Elros Tar-Minyatur, founder of Númenor.  Granted long",
+            "desc: life by the Valar, even his shield became imbued with power."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2048-L2059",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "lib/gamedata/object.txt#L1908-L1917",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Wicker Shield"
+        },
+        {
+          "item": "Small Metal Shield of Thorin",
+          "kind": "fixed-artifact",
+          "wp_id": 3587,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/thorin/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2061,
+            2072
+          ],
+          "directives": [
+            "name:of Thorin",
+            "base-object:shield:Small Metal Shield",
+            "level:40",
+            "weight:65",
+            "cost:60000",
+            "alloc:14:40 to 127",
+            "attack:1d2:0:0",
+            "armor:5:25",
+            "flags:PROT_FEAR | FREE_ACT",
+            "values:CON[4] | STR[3] | STEALTH[-1] | RES_SOUND[1] | RES_ACID[3] | RES_CHAOS[1]",
+            "desc:Invoking the strength and endurance of Thorin, King under the Mountain,",
+            "desc: this little metal shield is proof against the Element of Earth."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2061-L2072",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "lib/gamedata/object.txt#L1919-L1928",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Small Metal Shield"
+        },
+        {
+          "item": "Leather Shield of Celegorm",
+          "kind": "fixed-artifact",
+          "wp_id": 3588,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/celegorm/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2074,
+            2087
+          ],
+          "directives": [
+            "name:of Celegorm",
+            "base-object:shield:Leather Shield",
+            "level:30",
+            "weight:60",
+            "cost:12000",
+            "alloc:28:30 to 100",
+            "attack:1d3:0:0",
+            "armor:8:20",
+            "flags:PROT_BLIND",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "values:RES_LIGHT[1] | RES_DARK[1]",
+            "desc:This shield emblazoned with a multitude of creatures unseen for ages",
+            "desc: once protected Celegorm, Lord of Himlad; around it, a mystic balance lies,",
+            "desc: containing the conflicts of the elements."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2074-L2087",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "lib/gamedata/object.txt#L1930-L1940",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Leather Shield"
+        },
+        {
+          "item": "Leather Shield of the Haradrim",
+          "kind": "fixed-artifact",
+          "wp_id": 3592,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/haradrim/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2089,
+            2103
+          ],
+          "directives": [
+            "name:of the Haradrim",
+            "base-object:shield:Leather Shield",
+            "level:35",
+            "weight:90",
+            "cost:25000",
+            "alloc:10:35 to 127",
+            "attack:1d3:5:5",
+            "armor:9:15",
+            "flags:SUST_STR | SUST_CON | PROT_FEAR | PROT_BLIND",
+            "values:STR[2] | CON[2] | STEALTH[-2] | RES_POIS[1]",
+            "act:BERSERKER",
+            "time:50",
+            "desc:The painted shield of a chieftain of Far Harad, gaudy and barbaric.",
+            "desc:  Its wielder will fear nothing and fight with unnatural strength, but",
+            "desc: also draw attention to himself."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2089-L2103",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "lib/gamedata/object.txt#L1930-L1940",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/activation.txt#L1220-L1227",
+            "src/cmd-obj.c#L493-L541",
+            "lib/gamedata/player_timed.txt#L310-L316",
+            "src/player-calcs.c#L2171-L2175"
+          ],
+          "base_kind": "Leather Shield"
+        },
+        {
+          "item": "Large Metal Shield of Anárion",
+          "kind": "fixed-artifact",
+          "wp_id": 3589,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/anarion/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2105,
+            2116
+          ],
+          "directives": [
+            "name:of Anárion",
+            "base-object:shield:Large Metal Shield",
+            "level:40",
+            "weight:120",
+            "cost:160000",
+            "alloc:11:40 to 100",
+            "attack:1d5:0:0",
+            "armor:12:20",
+            "flags:SUST_STR | SUST_INT | SUST_WIS | SUST_DEX | SUST_CON",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "desc:The great metal-bound shield of Elendil's younger son Anárion, whom",
+            "desc: even Sauron could not corrupt."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2105-L2116",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "lib/gamedata/object.txt#L1942-L1952",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Large Metal Shield"
+        },
+        {
+          "item": "Knight's Shield of Eärendil",
+          "kind": "fixed-artifact",
+          "wp_id": 3590,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/earendil/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2118,
+            2132
+          ],
+          "directives": [
+            "name:of Eärendil",
+            "base-object:shield:Knight's Shield",
+            "level:32",
+            "weight:160",
+            "cost:90000",
+            "alloc:6:65 to 127",
+            "attack:1d6:0:0",
+            "armor:10:15",
+            "values:RES_DARK[1] | RES_NETHER[1] | RES_ELEC[1] | RES_FIRE[1] | LIGHT[1]",
+            "flags:PROT_BLIND",
+            "act:CURE_TEMP",
+            "time:100",
+            "msg:Your {kind} throbs deep blue...",
+            "desc:A shining shield wrought for Eärendil Half-Elven, son of Tuor and Idril,",
+            "desc: \"scored with runes to keep all wounds and harm from him\"."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2118-L2132",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "lib/gamedata/object.txt#L1954-L1964",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/activation.txt#L160-L169",
+            "src/cmd-obj.c#L493-L541",
+            "src/cmd-obj.c#L124-L140",
+            "src/obj-init.c#L2906-L2915",
+            "src/effect-handler-general.c#L545-L557"
+          ],
+          "base_kind": "Knight's Shield"
+        },
+        {
+          "item": "Mithril Shield of Gil-galad",
+          "kind": "fixed-artifact",
+          "wp_id": 3591,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shields/gil-galad/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2135,
+            2149
+          ],
+          "directives": [
+            "name:of Gil-galad",
+            "base-object:shield:Mithril Shield",
+            "level:30",
+            "weight:80",
+            "cost:65000",
+            "alloc:25:70 to 127",
+            "attack:1d4:0:0",
+            "armor:20:20",
+            "flags:SUST_WIS | SUST_DEX",
+            "values:WIS[5] | LIGHT[1] | RES_ELEC[1] | RES_ACID[1] | RES_DISEN[1]",
+            "values:RES_DARK[1]",
+            "act:STARLIGHT2",
+            "time:100",
+            "desc:The legendary shield of Ereinion Gil-galad, who fought his way to the",
+            "desc: gates of the Dark Tower, and with whom came light even to Gorgoroth."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2135-L2149",
+            "lib/gamedata/object_base.txt#L93-L96",
+            "src/z-color.c#L66-L116",
+            "src/player-attack.c#L897-L977",
+            "src/player-attack.c#L1007-L1012",
+            "lib/gamedata/object.txt#L1966-L1976",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/activation.txt#L1212-L1218",
+            "src/cmd-obj.c#L493-L541",
+            "src/effect-handler-attack.c#L1032-L1055",
+            "src/project-mon.c#L528-L555",
+            "src/obj-power.c#L719-L728"
+          ],
+          "base_kind": "Mithril Shield"
         }
       ]
     },
@@ -11667,7 +12164,7 @@
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Shields and Hard Armor",
+    "Hard Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Food and Mushrooms",
@@ -11677,7 +12174,7 @@
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "All 4 base helm kinds and 7 fixed artifacts are structured and linked, with source locators, breadcrumbs, class index, and scoped green markers read back. Twelve glove/dragon armor fixed artifact durability rows also corrected and rechecked. No signed-in visual or gameplay test.",
+  "verification": "All 6 ordinary shield kinds and 7 fixed-artifact shields have structured and linked drafts. Verified full breadcrumbs, record sources, class landing and exact green-marked sidebar. No signed-in visual, game runtime, or production test.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -12138,6 +12635,27 @@
           3505
         ],
         "individual_detail_total": 204
+      },
+      {
+        "date": "2026-12-18",
+        "category": "Shields",
+        "added": 13,
+        "ids": [
+          3581,
+          3580,
+          3584,
+          3586,
+          3583,
+          3585,
+          3582,
+          3587,
+          3588,
+          3592,
+          3589,
+          3590,
+          3591
+        ],
+        "individual_detail_total": 217
       }
     ],
     "historical_snapshot": true
@@ -12168,22 +12686,24 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-18",
-    "group": "Completed Helms and corrected fixed-artifact glove/dragon armor durability",
-    "count": 204,
+    "group": "Shields (ordinary and fixed artifacts)",
+    "count": 217,
     "qa_ids": [
-      3495,
-      3497,
-      3498,
-      3499,
-      3496,
-      3500,
-      3502,
-      3501,
-      3504,
-      3503,
-      3505
+      3581,
+      3580,
+      3584,
+      3586,
+      3583,
+      3585,
+      3582,
+      3587,
+      3588,
+      3592,
+      3589,
+      3590,
+      3591
     ],
-    "sidebar_content_hash": "5870217478b8fe8b78f91b8696fe93dd258b4905",
+    "sidebar_content_hash": "914e927f5ffcfdae4d2214d1840108f2d1099d74",
     "standards": [
       {
         "path": "Markdowns/angbandos-master-standards-index.md",
@@ -12212,7 +12732,24 @@
       {
         "path": "Markdowns/wiki-wordpress-rendering-standard.md",
         "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+      },
+      {
+        "path": "Markdowns/wiki-design-standard.md",
+        "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
+      },
+      {
+        "path": "Markdowns/wiki-color-standard.md",
+        "blob": "0b7c7eee215ebd1a852ee739036fae8407f16c65"
+      },
+      {
+        "path": "Markdowns/wiki-asset-namespace-standard.md",
+        "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
       }
+    ],
+    "notes": [
+      "Native shield bashes use the object dice, not the listed shield enchantments directly.",
+      "Eärendil’s authored alternate activation message is preserved but not displayed because the normal activation message guard requires a shared default message.",
+      "Gil-galad uses an eight-direction beam with a single rolled base damage; recharge and artifact rarity recorded separately."
     ]
   },
   "qa_editorial_corrections": [
@@ -12419,8 +12956,22 @@
       3391,
       3393,
       3394,
-      3443
+      3443,
+      3496,
+      3500,
+      3502,
+      3501,
+      3504,
+      3503,
+      3505,
+      3582,
+      3587,
+      3588,
+      3592,
+      3589,
+      3590,
+      3591
     ],
-    "status": "Helms correct on creation; Gloves and Dragon Armor verified corrections. Audit all other existing fixed-artifact pages for omission or conflicting item material text in future Catalog passes."
+    "status": "Helms and Shields correct on creation; Gloves and Dragon Armor verified corrections. Audit remaining existing classes for omissions or conflicts."
   }
 }
