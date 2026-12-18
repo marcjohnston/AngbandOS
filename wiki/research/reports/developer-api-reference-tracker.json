@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T21:42:11.513Z",
+  "verified_at": "2026-12-18T22:12:57.569Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "9f947c01a8a18dbd7b60f5c795f12f7ec99fb839",
+    "sidebar_hash": "50d53871cf0731b80ea9e79822e5170682c4fab7",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "9f947c01a8a18dbd7b60f5c795f12f7ec99fb839"
+    "sidebar_content_hash": "50d53871cf0731b80ea9e79822e5170682c4fab7"
   },
   "legacy_templates": {
     "888": "article",
@@ -1152,6 +1152,106 @@
           "AngbandOS.Core.Expressions/EqualsInfixExpression.cs",
           "AngbandOS.Core.Expressions/EqualsInfixOperator.cs"
         ]
+      },
+      {
+        "title": "CartesianProduct",
+        "slug": "cartesian-product",
+        "wp_id": 5310,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5310&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/core-utility-and-result-types-api.json",
+        "SourceCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "VerifiedCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "source_files": [
+          "AngbandOS.Core/CartesianProduct.cs"
+        ]
+      },
+      {
+        "title": "IdentifiedAndUsedResult",
+        "slug": "identified-and-used-result",
+        "wp_id": 5312,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5312&preview=true",
+        "status": "draft",
+        "members": 8,
+        "source_artifact": "wiki/api-reference/core-utility-and-result-types-api.json",
+        "SourceCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "VerifiedCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "source_files": [
+          "AngbandOS.Core/IdentifiedAndUsedResult.cs",
+          "AngbandOS.Core/Enums/IdentifiedResultEnum.cs",
+          "AngbandOS.Core/Enums/UsedResultEnum.cs"
+        ]
+      },
+      {
+        "title": "IdentifiedResultEnum",
+        "slug": "identified-result-enum",
+        "wp_id": 5314,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5314&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/core-utility-and-result-types-api.json",
+        "SourceCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "VerifiedCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "source_files": [
+          "AngbandOS.Core/Enums/IdentifiedResultEnum.cs",
+          "AngbandOS.Core/IdentifiedAndUsedResult.cs"
+        ]
+      },
+      {
+        "title": "UsedResultEnum",
+        "slug": "used-result-enum",
+        "wp_id": 5311,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5311&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/core-utility-and-result-types-api.json",
+        "SourceCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "VerifiedCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "source_files": [
+          "AngbandOS.Core/Enums/UsedResultEnum.cs",
+          "AngbandOS.Core/IdentifiedAndUsedResult.cs"
+        ]
+      },
+      {
+        "title": "ExpiringDictionary",
+        "slug": "expiring-dictionary",
+        "wp_id": 5313,
+        "namespace": "AngbandOS.Core.ExpiringDictionary",
+        "assembly": "AngbandOS.Core.ExpiringDictionary",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5313&preview=true",
+        "status": "draft",
+        "members": 8,
+        "source_artifact": "wiki/api-reference/core-utility-and-result-types-api.json",
+        "SourceCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "VerifiedCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "source_files": [
+          "AngbandOS.Core.ExpiringDictionary/ExpiringDictionary.cs"
+        ]
+      },
+      {
+        "title": "StringLibrary",
+        "slug": "string-library",
+        "wp_id": 5315,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core.StringLibrary",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5315&preview=true",
+        "status": "draft",
+        "members": 12,
+        "source_artifact": "wiki/api-reference/core-utility-and-result-types-api.json",
+        "SourceCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "VerifiedCommitSha": "ce45351558f7fe2d1db4aec8bb057d7799b683c9",
+        "source_files": [
+          "AngbandOS.Core.StringLibrary/StringLibrary.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -1160,11 +1260,14 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "CartesianProduct",
-      "DeepComparer",
-      "IdentifiedAndUsedResult",
-      "ExpiringDictionary",
-      "StringLibrary"
+      "NonCompositeSingletonGameConfiguration",
+      "DateWidgetGameConfiguration",
+      "TimeWidgetGameConfiguration",
+      "IntWidgetGameConfiguration",
+      "LabelWidgetGameConfiguration",
+      "StringWidgetGameConfiguration",
+      "RangedWidgetGameConfiguration",
+      "MaxRangedWidgetGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -1180,16 +1283,17 @@
       "wiki/api-reference/viewport-cues-and-converters-api.json",
       "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
       "wiki/api-reference/identifier-symbol-and-infix-operators-api.json",
-      "wiki/api-reference/identifier-and-infix-expressions-api.json"
+      "wiki/api-reference/identifier-and-infix-expressions-api.json",
+      "wiki/api-reference/core-utility-and-result-types-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/identifier-and-infix-expressions-api.json",
-      "verified_at": "2026-12-18T21:42:11.513Z",
+      "source": "wiki/api-reference/core-utility-and-result-types-api.json",
+      "verified_at": "2026-12-18T22:12:57.569Z",
       "new_types": 6,
-      "new_members": 40,
-      "type_count": 60,
-      "member_count": 547,
-      "scope": "Identifier value and sign dispatch, numeric arithmetic evaluation and minimization, and exactly typed equality. Scope ends with the reusable expression assembly; checked provider forwarding, integer-vs-decimal results, sign and identity shortcuts, decimal flooring precedence, and preserved symbolic nodes. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
+      "new_members": 36,
+      "type_count": 66,
+      "member_count": 583,
+      "scope": "Six accessible, pack-neutral utility and result types: tuple products, use/identification results, expiring keys, and string formatting. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
@@ -1200,7 +1304,21 @@
       "source_pin": "d77156e18607ebb10b971335458721fda48179eb",
       "wp_id": 4981,
       "current_source_pin": "57c95c58bbb453fedd817d9d323514ec6c51b1c9"
-    }
+    },
+    "exclusions": [
+      {
+        "symbol": "AngbandOS.Core.SaveGameState.DeepComparer",
+        "path": "AngbandOS.Core/DeepComparer.cs",
+        "lines": [
+          13,
+          17
+        ],
+        "containing_type": "AngbandOS.Core.SaveGameState",
+        "reason": "The nested declaration is public within an internal containing type, so it is not accessible outside the assembly as part of the public API.",
+        "support": "AngbandOS.Core/GameStateBag/SaveGameState.cs#L14",
+        "verified_commit": "ce45351558f7fe2d1db4aec8bb057d7799b683c9"
+      }
+    ]
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
 }
