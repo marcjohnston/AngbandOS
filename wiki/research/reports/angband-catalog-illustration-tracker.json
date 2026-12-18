@@ -477,8 +477,103 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Unique collectible depiction for the Angband Catalog at 220px. Reference lantern for pencil character only, not subject or background. Renaissance hard pencil and dark charcoal; short dense disciplined etched hatch strokes, crisp defined edge and genuine transparent gaps, smooth clean contour, no smudging or stray marks. Original single object silhouette, entirely visible with generous edge margins. Sepia graphite palette only, no true black, no canvas, no parchment, no ground or shadow, no outline frame, no labels. An antique shield-shaped pendant with a tiny engraved falling droplet behind a nested shield ridge, hammered surface with a little deliberate wear and a short neat looped chain. No active liquid, splatter, glow, or color accent."
       }
+    },
+    {
+      "title": "resistance",
+      "page_id": 2111,
+      "media_id": 4673,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-resistance.png",
+      "master_commit": "d1a30bf84d7fb4f747cdf72268cfd30fe1bfe351",
+      "master_sha256": "da8ded1cc2faf59e5b95ff7103688242231eeaef96851bc803a62ef609110ec9",
+      "master_blob": "fef76375584eae1079d08b2c034dab9bb67a111b",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique restrained sepia hard-pencil amulet: one hexagonal pendant with four small engraved emblems for elemental protection arranged harmoniously around a single shield-shaped cabochon; short braided loop. Transparent exterior; no tint."
+      }
+    },
+    {
+      "title": "resist-lightning",
+      "page_id": 2110,
+      "media_id": 4671,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-resist-lightning.png",
+      "master_commit": "d1a30bf84d7fb4f747cdf72268cfd30fe1bfe351",
+      "master_sha256": "ae2e767f83383fc2a845643242c26fe0012f8aac9e05ed02e0163a5b691ca0eb",
+      "master_blob": "739dc9ce723eca7577cc4f95ee67d777d4b3b1c2",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique restrained sepia hard-pencil amulet: a narrow vertical oval with a forked lightning incision and a protective metal lattice rim, attached to a slender oval-link chain; lightning is only a physical engraving. Transparent exterior; no tint."
+      }
+    },
+    {
+      "title": "searching",
+      "page_id": 2112,
+      "media_id": 4669,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-searching.png",
+      "master_commit": "d1a30bf84d7fb4f747cdf72268cfd30fe1bfe351",
+      "master_sha256": "5b8e33440c6dfecb173bff470763729511251915c89297e9fdbb52bbdefab3ed",
+      "master_blob": "a0882a6e7c8ba4a65d5a28317c331fab939ca810",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique restrained sepia hard-pencil amulet: a recessed circular loupe with a foliate engraved hinge and a clear glass center, built as a wearable amulet on a short leather loop; lens highlights are only a few neat hatch strokes. Transparent exterior; no tint."
+      }
+    },
+    {
+      "title": "slow-digestion",
+      "page_id": 2113,
+      "media_id": 4672,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-slow-digestion.png",
+      "master_commit": "d1a30bf84d7fb4f747cdf72268cfd30fe1bfe351",
+      "master_sha256": "d39208f9d4d96b023c55f6644806b3a2f458b0f06ff16e05d388f6197d6315d1",
+      "master_blob": "39d8ea6449fd17434ba6a2d632a00b6bf8d440bf",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique restrained sepia hard-pencil amulet: miniature hourglass suspended in an understated teardrop pendant setting, with a few grains drawn inside and neat carved grain motifs in the bottom cap; wearable construction. Transparent exterior; no tint."
+      }
+    },
+    {
+      "title": "sustenance",
+      "page_id": 2114,
+      "media_id": 4670,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-sustenance.png",
+      "master_commit": "d1a30bf84d7fb4f747cdf72268cfd30fe1bfe351",
+      "master_sha256": "481878f580f105f2d5ee1fe8973f141e46e83b7c8fbe59bc6525d108d7b915e2",
+      "master_blob": "2b412b326df4f611b47bd53e21a1e9c3cf96e67d",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique restrained sepia hard-pencil amulet: a bell-shaped everyday pendant with a low relief of three wheat heads above a simple bowl, hanging from a knotted cord, no surrounding objects. Transparent exterior; no tint."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Amulets: Resistance #2111, then Resist Lightning #2110 and remaining unillustrated entries in TOC order"
+  "next_in_order": "Amulets: Teleportation, then The Magi, Trickery, Weaponmastery, and Wisdom"
 }
