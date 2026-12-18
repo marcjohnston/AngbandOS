@@ -1123,8 +1123,99 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Original feature illustration for the Angband Catalog: Pair of Steel Shod Boots of Thrór. Pair of substantial Dwarven king’s steel-shod marching boots, grown from practical tall fitted leather shapes with blunt faceted toes, filigreed steel heel bands, one modest blocky crown-shaped stamped emblem on each cuff. Heirloom quality, angular stoic construction, no exterior props. Single coherent isolated pair, full subjects visible with generous clear margins, true transparency between forms, outside the silhouette, and through actual openings. The attached lantern is a style sample only, not a subject. Leonardo da Vinci-style hard pencil and charcoal, crisp clean edges, dense short crosshatching, dark but not smudged, light line detail still readable at 220px. Exclusively warm graphite and sepia, no color exception. No background paper, grounding plane, drop shadow, lettering, frame, feet, people, glow, floating marks or stray shapes. Material and design read clearly without the title."
       }
+    },
+    {
+      "title": "Bows and Launchers",
+      "page_id": 1780,
+      "media_id": 5076,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-bows-and-launchers.png",
+      "master_commit": "3b2891d3dfd1f600bd8c451f7a2873dbab178383",
+      "master_sha256": "0c1c23a251f656ac4a30688fefcf1309c6244a0aa7a28220f4731ed74537ca1f",
+      "master_blob": "bfcfb84682451bf94de5df9a711a022faf4531bc",
+      "width": 1230,
+      "height": 1278,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Produce a new original fantasy prop illustration for Angband Catalog article Bows and Launchers. Group an elegant unstrung-looking tall old wooden bow, a shadowed compact crossbow silhouette and a softly curled leather sling as a neatly overlapping centered still life, enough separation that each reads. This is a fantasy inventory category illustration, not a diagram. This is a decorative item inventory portrait, not a technical illustration: no sectional views, functional details, labels or disassembly. The supplied lantern is ONLY a reference for crisp Renaissance hand-drawn pencil line quality, never include a lantern. Da Vinci-influenced hard pencil, short controlled lines and rich tight crosshatching, warm sepia-only, clean structural contours, no charcoal haze or stains. Transparent PNG with all background and openings fully transparent, centered complete silhouette with padding, no baked paper, text, frame, drop shadow, person, debris, sparkle or stray strokes. Readable at 220px wide."
+      }
+    },
+    {
+      "title": "Long Bow",
+      "page_id": 2732,
+      "media_id": 5073,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-long-bow.png",
+      "master_commit": "3b2891d3dfd1f600bd8c451f7a2873dbab178383",
+      "master_sha256": "d4ae431e8e246d96a90a8e48dfbb40cb8592009d14829d2925d67ae527cd5543",
+      "master_blob": "68ceb6925f17ba0154642afc5d9111dd957f948f",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Produce a new original fantasy prop illustration for Angband Catalog article Long Bow. One tall narrow medieval wooden longbow, fully framed diagonal in profile, clean long continuous gentle curve with tapering tips, visible taut fine bowstring and worn simple grip. Delicate pale wood and tight directional hatching. No arrow, hand, or diagram. This is a decorative item inventory portrait, not a technical illustration: no sectional views, functional details, labels or disassembly. The supplied lantern is ONLY a reference for crisp Renaissance hand-drawn pencil line quality, never include a lantern. Da Vinci-influenced hard pencil, short controlled lines and rich tight crosshatching, warm sepia-only, clean structural contours, no charcoal haze or stains. Transparent PNG with all background and openings fully transparent, centered complete silhouette with padding, no baked paper, text, frame, drop shadow, person, debris, sparkle or stray strokes. Readable at 220px wide."
+      }
+    },
+    {
+      "title": "Short Bow",
+      "page_id": 2731,
+      "media_id": 5074,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-short-bow.png",
+      "master_commit": "3b2891d3dfd1f600bd8c451f7a2873dbab178383",
+      "master_sha256": "8874e240c4b3f2b7b20b3cb5be25718a38f165916f3f685b47449b4989e049db",
+      "master_blob": "f6476447794ac7f83b0d8c7130039e675db51a26",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Produce a new original fantasy prop illustration for Angband Catalog article Short Bow. One compact fantasy short bow, deeper curving shape than a longbow and plain small wrapped grip, broad contained silhouette, turned gently in oblique profile. Timeless wood finish, restrained worn detailing, no arrow or figure. This is a decorative item inventory portrait, not a technical illustration: no sectional views, functional details, labels or disassembly. The supplied lantern is ONLY a reference for crisp Renaissance hand-drawn pencil line quality, never include a lantern. Da Vinci-influenced hard pencil, short controlled lines and rich tight crosshatching, warm sepia-only, clean structural contours, no charcoal haze or stains. Transparent PNG with all background and openings fully transparent, centered complete silhouette with padding, no baked paper, text, frame, drop shadow, person, debris, sparkle or stray strokes. Readable at 220px wide."
+      }
+    },
+    {
+      "title": "Sling",
+      "page_id": 2727,
+      "media_id": 5075,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-sling.png",
+      "master_commit": "3b2891d3dfd1f600bd8c451f7a2873dbab178383",
+      "master_sha256": "b237797a033da41f63df13fa192fc46c1302809475aec67bf3952ea712e6d25b",
+      "master_blob": "aae415cd17de863401823466bc2a913e8abe9c19",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Produce a new original fantasy prop illustration for Angband Catalog article Sling. An old simple leather sling with a little central stitched leather pouch and two cords gently coiled into a single compact overall silhouette. Just the intact sling lying diagonally, no stone, no hand, no use or construction diagram. This is a decorative item inventory portrait, not a technical illustration: no sectional views, functional details, labels or disassembly. The supplied lantern is ONLY a reference for crisp Renaissance hand-drawn pencil line quality, never include a lantern. Da Vinci-influenced hard pencil, short controlled lines and rich tight crosshatching, warm sepia-only, clean structural contours, no charcoal haze or stains. Transparent PNG with all background and openings fully transparent, centered complete silhouette with padding, no baked paper, text, frame, drop shadow, person, debris, sparkle or stray strokes. Readable at 220px wide."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Bows and Launchers overview, then its items in current Catalog TOC order."
+  "next_in_order": "Continue remaining distinct Bows and Launchers titles in TOC order, beginning with the four fixed bows; the two ordinary crossbow illustrations were not generated and are on hold for an approved alternative.",
+  "holds": {
+    "bows_and_launchers_crossbows": {
+      "last_checked": "2026-12-18",
+      "page_ids": [
+        2734,
+        2733
+      ],
+      "titles": [
+        "Heavy Crossbow",
+        "Light Crossbow"
+      ],
+      "state": "built-in renderer declined output; no masters or featured media assigned; do not retry via alternative generation tool",
+      "next": "Continue independent illustrations; accept an approved existing source or an explicitly agreed non-depiction treatment if appropriate."
+    }
+  }
 }
