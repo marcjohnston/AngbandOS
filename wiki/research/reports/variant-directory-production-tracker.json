@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T04:37:32.341Z",
+  "updated": "2026-12-18T05:37:09.192Z",
   "parent_page": 1677,
   "queue_state": "in-progress",
   "sidebar_seed_count": 115,
@@ -2437,10 +2437,40 @@
     },
     {
       "name": "Iso-PernAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3333,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Hansjörg Malthaner",
+      "current_maintainer": null,
+      "current_version": "PernAngband 4.1.5 with Iso-View 0.2.6 (archived)",
+      "parent_variant": "PernAngband 4.1.5 with Malthaner’s Iso-View 0.2.6",
+      "classification": "Historical graphical Angband derivative",
+      "last_maintained_date": null,
+      "release_date_precision": null,
+      "earliest_public_evidence": "May 2001 author-dated instructions and May 11, 2001 first-party Usenet discussion; no exact original release date.",
+      "description": "Hansjörg Malthaner’s isometric display adaptation of DarkGod’s PernAngband 4.1.5.",
+      "notable_differences": [
+        "Angled tile display - The documented SDL build draws the map with 64-by-64 true-color tiles. Scroll Lock switches between two zoom levels; Print Screen saves a bitmap.",
+        "Incomplete display features - The shipped notes warn that highlighting and targeting can display incorrectly, the ordinary map view does not work in the add-on, and some terrain or buildings have missing or incorrect tiles."
+      ],
+      "sources": [
+        {
+          "label": "Title screen: PernAngband and Iso-View versions",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/5caa42dd4ee1feb85164fb539b2bada69621cdc0/lib/file/news.txt#L1-L22"
+        },
+        {
+          "label": "Malthaner’s May 2001 display documentation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/5caa42dd4ee1feb85164fb539b2bada69621cdc0/README_ISO.TXT#L14-L73"
+        },
+        {
+          "label": "Author’s contemporary Usenet discussion",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/LxzzmbFt1Hk"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3333&preview=true",
+      "last_checked": "2026-12-18",
+      "verified_scope": "Original title screen and signed May 2001 documentation distinguish the exact historical display add-on from classic ToME and other Iso derivatives. No exact original release date or current maintainer established. No binary test."
     },
     {
       "name": "Iso-Unangband",
@@ -3101,6 +3131,43 @@
       "distinct_from": [
         "Neo Angband"
       ]
+    },
+    {
+      "name": "Nightshade Forest",
+      "disposition": "qa-draft-linked",
+      "wp_id": 3334,
+      "release_date": "2024-03-25",
+      "research_files": [],
+      "author": "Atelier Nocturne",
+      "current_maintainer": null,
+      "current_version": "1.1 (Nexus Mods)",
+      "parent_variant": "AngbandTK; distributed with OmnibandTK per author, but not documented as compatible with its other variants",
+      "classification": "AngbandTK graphical and gameplay mod",
+      "last_maintained_date": "2025-01-19",
+      "release_date_precision": "First documented public upload; no earlier release established.",
+      "earliest_public_evidence": "Author’s first Nexus Mods upload dated March 25, 2024; not a claim that no earlier private build existed.",
+      "description": "An AngbandTK mod that changes the isometric artwork, character options and sound.",
+      "notable_differences": [
+        "Isometric overhaul - The mod replaces environment graphics and revises creature, player and equipment sprites. The supplied defaults are tuned for an 800-by-600 display.",
+        "Character creation and sound - Race restrictions on classes are removed, some races and monsters are renamed, and the mod revises town sounds and adds dungeon ambience."
+      ],
+      "sources": [
+        {
+          "label": "Author’s upload, version and credit record",
+          "url": "https://www.nexusmods.com/angbandtk/mods/1"
+        },
+        {
+          "label": "Project documentation and author-provided screenshots",
+          "url": "https://github.com/archaion/Nightshade-Forest/blob/e6b77f03cffe561510ba9f600e05db0d878a44d4/README.md"
+        },
+        {
+          "label": "Author’s 2025 announcement and compatibility notes",
+          "url": "https://forums.roguetemple.com/index.php?topic=6878.0"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3334&preview=true",
+      "last_checked": "2026-12-18",
+      "verified_scope": "Creator’s public archive details and feature descriptions verified; latest listed upload date does not establish active maintenance. GitHub v1.0 packaged archive is not a separate release candidate. No binary test."
     },
     {
       "name": "NPPAngband",
@@ -4948,11 +5015,11 @@
     "release_dates_do_not_determine_display_order": true
   },
   "last_qa_verification": {
-    "date": "2026-12-17",
-    "canonical_children": 106,
-    "linked_profiles": 106,
-    "latest_batch": "batch_47",
-    "verified": "106 Wiki QA child profiles. Verified draft raw and rendered blocks, breadcrumbs, index and scoped sidebar. No production changes."
+    "date": "2026-12-18",
+    "canonical_children": 108,
+    "linked_profiles": 108,
+    "latest_batch": "batch_48",
+    "verified": "108 distinct Wiki QA child profiles. Latest two drafts verified in edit and view context with source notes and final breadcrumb; both links verified in directory and scoped sidebar, unrelated sidebar unchanged. Signed-in browser layout and archived binaries not tested. No production changes."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5635,5 +5702,60 @@
     "sidebar_content_hash_at_write": "3a0a002fa93dfc96d9fc1dd71e96d8cad347ba31",
     "dev_base": "4af7acac8a0e045775d4f473605b09b9acaa9887",
     "verification": "106 Wiki QA child profiles. Verified draft raw and rendered blocks, breadcrumbs, index and scoped sidebar. No production changes."
+  },
+  "batch_48": {
+    "scope": "Iso-PernAngband and Nightshade Forest; resolved redundant plain-text alias/placeholder rows for already linked neighbours",
+    "page_ids": [
+      3333,
+      3334
+    ],
+    "sidebar_content_hash_at_write": "49ff7be1125d12bcdbd58134afa9ea585ef8260e",
+    "standards": [
+      {
+        "path": "Markdowns/github-and-source-control-strategy.md",
+        "blob": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+      },
+      {
+        "path": "Markdowns/angband-flavors.md",
+        "blob": "2168bced24fc0a626a5d43dbd1cb62e65833231f"
+      },
+      {
+        "path": "Markdowns/wiki-angband-flavors.md",
+        "blob": "f290b57226d1fca1c1a58917883c7595d6d2a0a4"
+      },
+      {
+        "path": "Markdowns/wiki-research-standards.md",
+        "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
+      },
+      {
+        "path": "Markdowns/wiki-table-of-contents-standard.md",
+        "blob": "c2794e95a98e6d5335e7b79a1667f818c1dce5be"
+      },
+      {
+        "path": "Markdowns/wiki-content-and-publishing-architecture.md",
+        "blob": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da"
+      },
+      {
+        "path": "Markdowns/wiki-article-versioning.md",
+        "blob": "796f49f4d4b6588c3cdccac12c743364465161d0"
+      },
+      {
+        "path": "Markdowns/wiki-wordpress-rendering-standard.md",
+        "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+      },
+      {
+        "path": "Markdowns/wiki-design-standard.md",
+        "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
+      },
+      {
+        "path": "Markdowns/wiki-color-standard.md",
+        "blob": "0b7c7eee215ebd1a852ee739036fae8407f16c65"
+      },
+      {
+        "path": "Markdowns/wiki-asset-namespace-standard.md",
+        "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+      }
+    ],
+    "verification": "108 distinct Wiki QA child profiles. Latest two drafts verified in edit and view context with source notes and final breadcrumb; both links verified in directory and scoped sidebar, unrelated sidebar unchanged. Signed-in browser layout and archived binaries not tested. No production changes."
   }
 }
