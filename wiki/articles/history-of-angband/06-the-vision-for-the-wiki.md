@@ -37,3 +37,8 @@ The 404 wizard prototype is a small experiment in making a character inhabit a p
 
 - The Vision for AngbandOS
 - Angband Catalog
+
+## QA illustration
+
+- Featured illustration: [`wiki-v2-the-vision-for-the-wiki.png`](../../../Images/Wiki/Illustrations/wiki-v2-the-vision-for-the-wiki.png), transparent 1536 × 1024 PNG. The crooked street and card-catalog shop are an original still illustration; the castle view borrows from the approved Wiki masthead landscape.
+- Master commit: `9568fb8ce7c49ca5f6897554117fef259a9b1a7e`. WordPress QA article `4566`; featured media `4606`. Verified decoded pixels and article assignment.
