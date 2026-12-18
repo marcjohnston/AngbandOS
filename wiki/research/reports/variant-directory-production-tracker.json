@@ -1361,10 +1361,52 @@
     },
     {
       "name": "FAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2946,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "FAngband",
+      "release_date_precision": "Exact first public release unknown",
+      "author": "David G. Kahane",
+      "current_maintainer": null,
+      "current_version": "1.00 (documented in November 1993)",
+      "last_maintained_date": null,
+      "classification": "Historical variant; current maintenance unverified",
+      "parent_variant": "PC Angband (exact revision disputed in historical FAQs)",
+      "earliest_public_evidence": "Played by November 25, 1993; author discusses 1.00 November 28, 1993.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/FAngband",
+      "website_url": null,
+      "description": "An early DOS Angband variant with dangerous lava, delayed level feelings, and a separate ammunition quiver. Not the similarly named FAangband.",
+      "notable_differences": [
+        "Lava levels - The preserved generator places lava streamers on some floors. Standing on lava can burn the character; the movement code prompts before stepping into it.",
+        "Delayed level feelings - The game can reveal its impression of the floor after you arrive, instead of announcing it immediately. Press Ctrl+F to repeat a feeling already revealed.",
+        "Dedicated ammunition quiver - A separate slot holds ready ammunition; its shoot command can fire from that slot."
+      ],
+      "sources": [
+        {
+          "label": "November 1993 firsthand play and David G. Kahane's version 1.00 response",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/0X7awD4EucE"
+        },
+        {
+          "label": "Archived lava and level generation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/FAngband/src/generate.c"
+        },
+        {
+          "label": "Archived feelings, lava damage, and quiver command",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/FAngband/src/dungeon.c"
+        },
+        {
+          "label": "Contemporary base-version account: PC Angband 1.3.1",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        },
+        {
+          "label": "Earlier base-version account: PC Angband 1.4",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/ilom9z2rnGY"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2946&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved original source and contemporary play/creator evidence. Exact QA page and scoped navigation; no signed-in browser or runtime test."
     },
     {
       "name": "FayAngband",
@@ -2379,10 +2421,63 @@
     },
     {
       "name": "Minimal",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2948,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "Minimal",
+      "release_date_precision": "Exact first public release unknown",
+      "author": "Antoine",
+      "current_maintainer": null,
+      "current_version": "1.0.0 (archived and publicly played)",
+      "last_maintained_date": null,
+      "classification": "Historical variant; current maintenance unverified",
+      "parent_variant": "NPPAngband (base credited in original title screen)",
+      "earliest_public_evidence": "Minimal 1.0.0 publicly documented in play by April 2012.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/Minimal",
+      "website_url": null,
+      "description": "Antoine’s pared-down NPPAngband variant narrows the character and dungeon rosters without removing the traditional race-and-class structure.",
+      "notable_differences": [
+        "Five races and four classes - Character creation draws from Human, Elf, Hobbit, Gnome, and Dwarf, with Warrior, Mage, Priest, or Rogue as the class options.",
+        "Smaller dungeon and loot rosters - The archived data defines 127 non-player monster entries and 63 artifact entries. These are counts of uncommented records, not a claim that every entry appears in every run."
+      ],
+      "sources": [
+        {
+          "label": "Original title screen, Antoine credit, and NPPAngband base",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Minimal/lib/file/news.txt"
+        },
+        {
+          "label": "Minimal 1.0.0 source version",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Minimal/src/defines.h"
+        },
+        {
+          "label": "Playable races",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Minimal/lib/edit/p_race.txt"
+        },
+        {
+          "label": "Character classes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Minimal/lib/edit/p_class.txt"
+        },
+        {
+          "label": "Monster data",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Minimal/lib/edit/monster.txt"
+        },
+        {
+          "label": "Artifact data",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/Minimal/lib/edit/artifact.txt"
+        },
+        {
+          "label": "April 2012 play records",
+          "url": "https://angband.live/ladder-browse.php?e=thapper"
+        },
+        {
+          "label": "Antoine’s September 2016 character dump",
+          "url": "https://angband.live/ladder/ladder-show.php?id=19599"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2948&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved original source and contemporary play/creator evidence. Exact QA page and scoped navigation; no signed-in browser or runtime test."
     },
     {
       "name": "MJBand",
@@ -4452,8 +4547,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 93,
-    "verified": "93 distinct QA children reconcile to tracker, index and sidebar. Existing AngbandOS first/bold, genealogy, unrelated sections and production unchanged."
+    "canonical_children": 95,
+    "verified": "95 distinct QA variant children in tracker, directory and scoped sidebar. Other sections, genealogy, production untouched."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5011,6 +5106,33 @@
       "Chocolate Angband's 2.8.3 is archived, not a verified first or final release; FrogComposband chocolate is unrelated.",
       "Rangband FTP documentation distinguishes 1.05a from the DOS 1.05 build. Current maintenance and precise debut unresolved.",
       "Dungeon City and Minimal each have advanced identity/source leads, but insufficient independently verified gameplay differences in this batch."
+    ]
+  },
+  "batch_41": {
+    "scope": "FAngband and Minimal",
+    "page_ids": [
+      2946,
+      2948
+    ],
+    "sidebar_content_hash_at_write": "ca3f03554e688e20b122e9580b1e701ac9fa9b43",
+    "verification": "Exact raw and rendered connector checks, index/sidebar link targets reconcile to 95 canonical WordPress child IDs. No signed-in browsing or runtime testing.",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+      "b523ec87430c400ea99acf6942be0ec387b4f1dd",
+      "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+      "daa71a5a11a789beaa26b6c365f600398fea117c",
+      "fcd2d607469c2601d85a00478c14f9c22c2cf979",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ],
+    "notes": [
+      "FAngband is David G. Kahane’s early PC derivative, not First Age Angband; sources disagree on precise parent revision, and 1.00 is documented rather than asserted latest-ever.",
+      "Minimal is Antoine’s NPPAngband derivative; 1.0.0 play and archived rosters verified without inferring debut or an exact deepest level from mismatched sources."
     ]
   }
 }
