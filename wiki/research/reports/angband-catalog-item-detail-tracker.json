@@ -23173,18 +23173,1471 @@
         }
       ],
       "notes": "Potion of Experience awards half the configured value; Healing uses the greater of 300 HP or 35% of missing HP. Surprise rolls one of five effects; Dragon Breath selects one of two and its later pile entry wins. Added source-backed records without fixed-artifact marks."
+    },
+    {
+      "class": "Scrolls",
+      "parent_id": 1865,
+      "articles": 39,
+      "state": "all-native-record-detail-drafts-verified",
+      "native_type": "scroll",
+      "remaining": 0,
+      "native_records": [
+        {
+          "name": "Acquirement",
+          "line": 2739,
+          "type": "scroll"
+        },
+        {
+          "name": "*Acquirement*",
+          "line": 2750,
+          "type": "scroll"
+        },
+        {
+          "name": "Aggravate Monster",
+          "line": 2958,
+          "type": "scroll"
+        },
+        {
+          "name": "Banishment",
+          "line": 2776,
+          "type": "scroll"
+        },
+        {
+          "name": "Blessing",
+          "line": 2872,
+          "type": "scroll"
+        },
+        {
+          "name": "Curse Armour",
+          "line": 2983,
+          "type": "scroll"
+        },
+        {
+          "name": "Curse Weapon",
+          "line": 2972,
+          "type": "scroll"
+        },
+        {
+          "name": "Darkness",
+          "line": 2994,
+          "type": "scroll"
+        },
+        {
+          "name": "Deep Descent",
+          "line": 2858,
+          "type": "scroll"
+        },
+        {
+          "name": "*Destruction*",
+          "line": 2946,
+          "type": "scroll"
+        },
+        {
+          "name": "Detect Invisible",
+          "line": 2601,
+          "type": "scroll"
+        },
+        {
+          "name": "Dispel Undead",
+          "line": 2764,
+          "type": "scroll"
+        },
+        {
+          "name": "Door Destruction",
+          "line": 2847,
+          "type": "scroll"
+        },
+        {
+          "name": "Enchant Armour",
+          "line": 2650,
+          "type": "scroll"
+        },
+        {
+          "name": "*Enchant Armour*",
+          "line": 2675,
+          "type": "scroll"
+        },
+        {
+          "name": "*Enchant Weapon*",
+          "line": 2662,
+          "type": "scroll"
+        },
+        {
+          "name": "Enchant Weapon To-Dam",
+          "line": 2638,
+          "type": "scroll"
+        },
+        {
+          "name": "Enchant Weapon To-Hit",
+          "line": 2626,
+          "type": "scroll"
+        },
+        {
+          "name": "Holy Chant",
+          "line": 2884,
+          "type": "scroll"
+        },
+        {
+          "name": "Holy Prayer",
+          "line": 2896,
+          "type": "scroll"
+        },
+        {
+          "name": "Identify Rune",
+          "line": 2613,
+          "type": "scroll"
+        },
+        {
+          "name": "Light",
+          "line": 2811,
+          "type": "scroll"
+        },
+        {
+          "name": "Magic Mapping",
+          "line": 2573,
+          "type": "scroll"
+        },
+        {
+          "name": "Mass Banishment",
+          "line": 2786,
+          "type": "scroll"
+        },
+        {
+          "name": "Monster Confusion",
+          "line": 2924,
+          "type": "scroll"
+        },
+        {
+          "name": "Phase Door",
+          "line": 2535,
+          "type": "scroll"
+        },
+        {
+          "name": "Protection from Evil",
+          "line": 2908,
+          "type": "scroll"
+        },
+        {
+          "name": "Recharging",
+          "line": 2835,
+          "type": "scroll"
+        },
+        {
+          "name": "Remove Curse",
+          "line": 2688,
+          "type": "scroll"
+        },
+        {
+          "name": "*Remove Curse*",
+          "line": 2701,
+          "type": "scroll"
+        },
+        {
+          "name": "Remove Hunger",
+          "line": 2799,
+          "type": "scroll"
+        },
+        {
+          "name": "Rune of Protection",
+          "line": 2936,
+          "type": "scroll"
+        },
+        {
+          "name": "Summon Monster",
+          "line": 2715,
+          "type": "scroll"
+        },
+        {
+          "name": "Summon Undead",
+          "line": 2727,
+          "type": "scroll"
+        },
+        {
+          "name": "Teleport Level",
+          "line": 2559,
+          "type": "scroll"
+        },
+        {
+          "name": "Teleportation",
+          "line": 2547,
+          "type": "scroll"
+        },
+        {
+          "name": "Trap Creation",
+          "line": 3007,
+          "type": "scroll"
+        },
+        {
+          "name": "Treasure Detection",
+          "line": 2585,
+          "type": "scroll"
+        },
+        {
+          "name": "Word of Recall",
+          "line": 2824,
+          "type": "scroll"
+        }
+      ],
+      "records": [
+        {
+          "item": "Scroll of Acquirement",
+          "kind": "ordinary",
+          "wp_id": 4456,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/acquirement/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2739,
+            2748
+          ],
+          "directives": [
+            "name:Acquirement",
+            "type:scroll",
+            "graphics:?:w",
+            "level:20",
+            "weight:5",
+            "cost:5000",
+            "alloc:10:20 to 100",
+            "power:20000",
+            "effect:ACQUIRE",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2739-L2748",
+            "src/effect-handler-general.c#L2193-L2200",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of *Acquirement*",
+          "kind": "ordinary",
+          "wp_id": 4457,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/star-acquirement/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2750,
+            2759
+          ],
+          "directives": [
+            "name:*Acquirement*",
+            "type:scroll",
+            "graphics:?:w",
+            "level:60",
+            "weight:5",
+            "cost:10000",
+            "alloc:5:60 to 100",
+            "power:20000",
+            "effect:ACQUIRE",
+            "dice:1+1d2"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2750-L2759",
+            "src/effect-handler-general.c#L2193-L2200",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Aggravate Monster",
+          "kind": "ordinary",
+          "wp_id": 4475,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/aggravate-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2958,
+            2970
+          ],
+          "directives": [
+            "name:Aggravate Monster",
+            "type:scroll",
+            "graphics:?:w",
+            "level:5",
+            "weight:5",
+            "cost:0",
+            "alloc:10:5 to 70",
+            "pile:70:1d3",
+            "power:0",
+            "msg:There is a high pitched humming noise.",
+            "effect:WAKE",
+            "effect:PROJECT_LOS:MON_SPEED",
+            "dice:25"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2958-L2970",
+            "src/effect-handler-general.c#L2204-L2234",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758",
+            "src/effect-handler-attack.c#L571-L612",
+            "src/effect-handler-attack.c#L1088-L1123"
+          ]
+        },
+        {
+          "item": "Scroll of Banishment",
+          "kind": "ordinary",
+          "wp_id": 4459,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/banishment/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2776,
+            2784
+          ],
+          "directives": [
+            "name:Banishment",
+            "type:scroll",
+            "graphics:?:w",
+            "level:40",
+            "weight:5",
+            "cost:2500",
+            "alloc:25:40 to 100",
+            "power:20",
+            "effect:BANISH"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2776-L2784",
+            "src/effect-handler-general.c#L2336-L2382",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Blessing",
+          "kind": "ordinary",
+          "wp_id": 4465,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/blessing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2872,
+            2882
+          ],
+          "directives": [
+            "name:Blessing",
+            "type:scroll",
+            "graphics:?:w",
+            "level:1",
+            "weight:5",
+            "cost:15",
+            "alloc:50:1 to 50",
+            "pile:70:1d3",
+            "power:6",
+            "effect:TIMED_INC:BLESSED",
+            "dice:6+1d12"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2872-L2882",
+            "src/effect-handler-general.c#L575-L645",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Curse Armour",
+          "kind": "ordinary",
+          "wp_id": 4477,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/curse-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2983,
+            2992
+          ],
+          "directives": [
+            "name:Curse Armour",
+            "type:scroll",
+            "graphics:?:w",
+            "level:50",
+            "weight:5",
+            "cost:0",
+            "pile:70:1d3",
+            "power:0",
+            "effect:CURSE_ARMOR"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2983-L2992",
+            "src/effect-handler-general.c#L3099-L3160",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Curse Weapon",
+          "kind": "ordinary",
+          "wp_id": 4478,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/curse-weapon/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2972,
+            2981
+          ],
+          "directives": [
+            "name:Curse Weapon",
+            "type:scroll",
+            "graphics:?:w",
+            "level:50",
+            "weight:5",
+            "cost:0",
+            "pile:70:1d3",
+            "power:0",
+            "effect:CURSE_WEAPON"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2972-L2981",
+            "src/effect-handler-general.c#L3163-L3230",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Darkness",
+          "kind": "ordinary",
+          "wp_id": 4476,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/darkness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2994,
+            3005
+          ],
+          "directives": [
+            "name:Darkness",
+            "type:scroll",
+            "graphics:?:w",
+            "level:1",
+            "weight:5",
+            "cost:0",
+            "alloc:10:1 to 70",
+            "pile:70:1d3",
+            "power:0",
+            "effect:DARKEN_AREA",
+            "effect:SPHERE:DARK_WEAK:3",
+            "dice:10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2994-L3005",
+            "src/effect-handler-general.c#L3040-L3096",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758",
+            "src/effect-handler-attack.c#L571-L612",
+            "src/effect-handler-attack.c#L1088-L1123"
+          ]
+        },
+        {
+          "item": "Scroll of Deep Descent",
+          "kind": "ordinary",
+          "wp_id": 4467,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/deep-descent/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2858,
+            2867
+          ],
+          "directives": [
+            "name:Deep Descent",
+            "type:scroll",
+            "graphics:?:w",
+            "level:10",
+            "weight:5",
+            "cost:250",
+            "alloc:20:1 to 100",
+            "pile:20:2",
+            "power:19",
+            "effect:DEEP_DESCENT"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2858-L2867",
+            "src/effect-handler-general.c#L1162-L1186",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of *Destruction*",
+          "kind": "ordinary",
+          "wp_id": 4473,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/star-destruction/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2946,
+            2954
+          ],
+          "directives": [
+            "name:*Destruction*",
+            "type:scroll",
+            "graphics:?:w",
+            "level:40",
+            "weight:5",
+            "cost:1000",
+            "alloc:30:40 to 100",
+            "power:12",
+            "effect:DESTRUCTION:LIGHT:15"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2946-L2954",
+            "src/effect-handler-attack.c#L1169-L1270",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Detect Invisible",
+          "kind": "ordinary",
+          "wp_id": 4447,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/detect-invisible/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2601,
+            2611
+          ],
+          "directives": [
+            "name:Detect Invisible",
+            "type:scroll",
+            "graphics:?:w",
+            "level:1",
+            "weight:5",
+            "cost:15",
+            "alloc:50:1 to 70",
+            "pile:70:1d3",
+            "power:6",
+            "effect:DETECT_INVISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2601-L2611",
+            "src/effect-handler-general.c#L1874-L1890",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Dispel Undead",
+          "kind": "ordinary",
+          "wp_id": 4458,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/dispel-undead/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2764,
+            2774
+          ],
+          "directives": [
+            "name:Dispel Undead",
+            "type:scroll",
+            "graphics:?:w",
+            "level:40",
+            "weight:5",
+            "cost:200",
+            "alloc:40:40 to 100",
+            "pile:25:2",
+            "power:9",
+            "effect:PROJECT_LOS:DISP_UNDEAD:0:1",
+            "dice:60"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2764-L2774",
+            "src/effect-handler-attack.c#L1088-L1123",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Door Destruction",
+          "kind": "ordinary",
+          "wp_id": 4466,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/door-destruction/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2847,
+            2856
+          ],
+          "directives": [
+            "name:Door Destruction",
+            "type:scroll",
+            "graphics:?:w",
+            "level:10",
+            "weight:5",
+            "cost:50",
+            "alloc:40:10 to 60",
+            "pile:25:2d3",
+            "power:6",
+            "effect:TOUCH:KILL_DOOR"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2847-L2856",
+            "src/effect-handler-attack.c#L411-L442",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758",
+            "src/project-feat.c#L188-L213"
+          ]
+        },
+        {
+          "item": "Scroll of Enchant Armour",
+          "kind": "ordinary",
+          "wp_id": 4451,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/enchant-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2650,
+            2660
+          ],
+          "directives": [
+            "name:Enchant Armour",
+            "type:scroll",
+            "graphics:?:w",
+            "level:15",
+            "weight:5",
+            "cost:125",
+            "alloc:40:15 to 70",
+            "pile:25:2",
+            "power:12",
+            "effect:ENCHANT:TOAC",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2650-L2660",
+            "src/effect-handler-general.c#L2095-L2124",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of *Enchant Armour*",
+          "kind": "ordinary",
+          "wp_id": 4452,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/star-enchant-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2675,
+            2685
+          ],
+          "directives": [
+            "name:*Enchant Armour*",
+            "type:scroll",
+            "graphics:?:w",
+            "level:50",
+            "weight:5",
+            "cost:500",
+            "alloc:40:50 to 100",
+            "pile:25:2",
+            "power:15",
+            "effect:ENCHANT:TOAC",
+            "dice:2+1d3"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2675-L2685",
+            "src/effect-handler-general.c#L2095-L2124",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of *Enchant Weapon*",
+          "kind": "ordinary",
+          "wp_id": 4449,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/star-enchant-weapon/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2662,
+            2672
+          ],
+          "directives": [
+            "name:*Enchant Weapon*",
+            "type:scroll",
+            "graphics:?:w",
+            "level:50",
+            "weight:5",
+            "cost:500",
+            "alloc:40:50 to 100",
+            "pile:25:2",
+            "power:22",
+            "effect:ENCHANT:TOBOTH",
+            "dice:1d3"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2662-L2672",
+            "src/effect-handler-general.c#L2095-L2124",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Enchant Weapon To-Dam",
+          "kind": "ordinary",
+          "wp_id": 4448,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/enchant-weapon-to-dam/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2638,
+            2648
+          ],
+          "directives": [
+            "name:Enchant Weapon To-Dam",
+            "type:scroll",
+            "graphics:?:w",
+            "level:15",
+            "weight:5",
+            "cost:125",
+            "alloc:40:15 to 70",
+            "pile:25:2",
+            "power:20",
+            "effect:ENCHANT:TODAM",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2638-L2648",
+            "src/effect-handler-general.c#L2095-L2124",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Enchant Weapon To-Hit",
+          "kind": "ordinary",
+          "wp_id": 4443,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/enchant-weapon-to-hit/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2626,
+            2636
+          ],
+          "directives": [
+            "name:Enchant Weapon To-Hit",
+            "type:scroll",
+            "graphics:?:w",
+            "level:15",
+            "weight:5",
+            "cost:125",
+            "alloc:40:15 to 70",
+            "pile:25:2",
+            "power:15",
+            "effect:ENCHANT:TOHIT",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2626-L2636",
+            "src/effect-handler-general.c#L2095-L2124",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Holy Chant",
+          "kind": "ordinary",
+          "wp_id": 4468,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/holy-chant/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2884,
+            2894
+          ],
+          "directives": [
+            "name:Holy Chant",
+            "type:scroll",
+            "graphics:?:w",
+            "level:10",
+            "weight:5",
+            "cost:40",
+            "alloc:40:10 to 70",
+            "pile:25:2",
+            "power:7",
+            "effect:TIMED_INC:BLESSED",
+            "dice:12+1d24"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2884-L2894",
+            "src/effect-handler-general.c#L575-L645",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Holy Prayer",
+          "kind": "ordinary",
+          "wp_id": 4469,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/holy-prayer/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2896,
+            2906
+          ],
+          "directives": [
+            "name:Holy Prayer",
+            "type:scroll",
+            "graphics:?:w",
+            "level:25",
+            "weight:5",
+            "cost:80",
+            "alloc:40:50 to 100",
+            "pile:25:2",
+            "power:8",
+            "effect:TIMED_INC:BLESSED",
+            "dice:24+1d48"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2896-L2906",
+            "src/effect-handler-general.c#L575-L645",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Identify Rune",
+          "kind": "ordinary",
+          "wp_id": 4445,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/identify-rune/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2613,
+            2622
+          ],
+          "directives": [
+            "name:Identify Rune",
+            "type:scroll",
+            "graphics:?:w",
+            "level:1",
+            "weight:5",
+            "cost:200",
+            "alloc:50:5 to 100",
+            "pile:70:1d4",
+            "power:6",
+            "effect:IDENTIFY"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2613-L2622",
+            "src/effect-handler-general.c#L1945-L1992",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Light",
+          "kind": "ordinary",
+          "wp_id": 4463,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/light/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2811,
+            2822
+          ],
+          "directives": [
+            "name:Light",
+            "type:scroll",
+            "graphics:?:w",
+            "level:0",
+            "weight:5",
+            "cost:15",
+            "alloc:50:0 to 60",
+            "pile:35:2d3",
+            "power:4",
+            "effect:LIGHT_AREA",
+            "effect:SPHERE:LIGHT_WEAK:2",
+            "dice:2d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2811-L2822",
+            "src/effect-handler-general.c#L3022-L3038",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758",
+            "src/effect-handler-attack.c#L571-L612",
+            "src/effect-handler-attack.c#L1088-L1123"
+          ]
+        },
+        {
+          "item": "Scroll of Magic Mapping",
+          "kind": "ordinary",
+          "wp_id": 4444,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/magic-mapping/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2573,
+            2583
+          ],
+          "directives": [
+            "name:Magic Mapping",
+            "type:scroll",
+            "graphics:?:w",
+            "level:5",
+            "weight:5",
+            "cost:65",
+            "alloc:50:5 to 100",
+            "pile:70:1d3",
+            "power:10",
+            "effect:MAP_AREA",
+            "effect-yx:22:40"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2573-L2583",
+            "src/effect-handler-general.c#L1200-L1260",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Mass Banishment",
+          "kind": "ordinary",
+          "wp_id": 4461,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/mass-banishment/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2786,
+            2794
+          ],
+          "directives": [
+            "name:Mass Banishment",
+            "type:scroll",
+            "graphics:?:w",
+            "level:50",
+            "weight:5",
+            "cost:3000",
+            "alloc:20:50 to 100",
+            "power:25",
+            "effect:MASS_BANISH"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2786-L2794",
+            "src/effect-handler-general.c#L2385-L2432",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Monster Confusion",
+          "kind": "ordinary",
+          "wp_id": 4471,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/monster-confusion/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2924,
+            2934
+          ],
+          "directives": [
+            "name:Monster Confusion",
+            "type:scroll",
+            "graphics:?:w",
+            "level:5",
+            "weight:5",
+            "cost:30",
+            "alloc:16:5 to 60",
+            "pile:25:2",
+            "power:8",
+            "effect:TIMED_INC:ATT_CONF",
+            "dice:10000"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2924-L2934",
+            "src/effect-handler-general.c#L575-L645",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Phase Door",
+          "kind": "ordinary",
+          "wp_id": 4440,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/phase-door/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2535,
+            2545
+          ],
+          "directives": [
+            "name:Phase Door",
+            "type:scroll",
+            "graphics:?:w",
+            "level:1",
+            "weight:5",
+            "cost:15",
+            "alloc:50:1 to 100",
+            "pile:100:2d3",
+            "power:5",
+            "effect:TELEPORT",
+            "dice:10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2535-L2545",
+            "src/effect-handler-general.c#L2506-L2610",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Protection from Evil",
+          "kind": "ordinary",
+          "wp_id": 4470,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/protection-from-evil/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2908,
+            2919
+          ],
+          "directives": [
+            "name:Protection from Evil",
+            "type:scroll",
+            "graphics:?:w",
+            "level:30",
+            "weight:5",
+            "cost:50",
+            "alloc:40:30 to 100",
+            "pile:25:2",
+            "power:6",
+            "effect:TIMED_INC:PROTEVIL",
+            "dice:$B+1d25",
+            "expr:B:PLAYER_LEVEL:* 3"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2908-L2919",
+            "src/effect-handler-general.c#L575-L645",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Recharging",
+          "kind": "ordinary",
+          "wp_id": 4464,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/recharging/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2835,
+            2845
+          ],
+          "directives": [
+            "name:Recharging",
+            "type:scroll",
+            "graphics:?:w",
+            "level:40",
+            "weight:5",
+            "cost:200",
+            "alloc:40:40 to 100",
+            "pile:12:2d3",
+            "power:11",
+            "effect:RECHARGE",
+            "dice:6"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2835-L2845",
+            "src/effect-handler-general.c#L2127-L2190",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Remove Curse",
+          "kind": "ordinary",
+          "wp_id": 4455,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/remove-curse/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2688,
+            2698
+          ],
+          "directives": [
+            "name:Remove Curse",
+            "type:scroll",
+            "graphics:?:w",
+            "level:10",
+            "weight:5",
+            "cost:100",
+            "alloc:16:10 to 100",
+            "pile:25:2",
+            "power:8",
+            "effect:REMOVE_CURSE",
+            "dice:20+d20"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2688-L2698",
+            "src/effect-handler-general.c#L1050-L1085",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of *Remove Curse*",
+          "kind": "ordinary",
+          "wp_id": 4453,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/star-remove-curse/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2701,
+            2711
+          ],
+          "directives": [
+            "name:*Remove Curse*",
+            "type:scroll",
+            "graphics:?:w",
+            "level:50",
+            "weight:5",
+            "cost:8000",
+            "alloc:16:50 to 100",
+            "pile:25:2",
+            "power:20",
+            "effect:REMOVE_CURSE",
+            "dice:50+d50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2701-L2711",
+            "src/effect-handler-general.c#L1050-L1085",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Remove Hunger",
+          "kind": "ordinary",
+          "wp_id": 4460,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/remove-hunger/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2799,
+            2809
+          ],
+          "directives": [
+            "name:Remove Hunger",
+            "type:scroll",
+            "graphics:?:w",
+            "level:5",
+            "weight:5",
+            "cost:10",
+            "alloc:60:5 to 100",
+            "pile:100:2d3",
+            "power:7",
+            "effect:NOURISH:INC_TO",
+            "dice:50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2799-L2809",
+            "src/effect-handler-general.c#L500-L533",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Rune of Protection",
+          "kind": "ordinary",
+          "wp_id": 4472,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/rune-of-protection/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2936,
+            2944
+          ],
+          "directives": [
+            "name:Rune of Protection",
+            "type:scroll",
+            "graphics:?:w",
+            "level:60",
+            "weight:5",
+            "cost:500",
+            "alloc:30:70 to 100",
+            "power:20",
+            "effect:GLYPH:WARDING"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2936-L2944",
+            "src/effect-handler-general.c#L699-L735",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Summon Monster",
+          "kind": "ordinary",
+          "wp_id": 4454,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/summon-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2715,
+            2725
+          ],
+          "directives": [
+            "name:Summon Monster",
+            "type:scroll",
+            "graphics:?:w",
+            "level:1",
+            "weight:5",
+            "cost:0",
+            "alloc:10:1 to 100",
+            "pile:70:1d3",
+            "power:0",
+            "effect:SUMMON:ANY",
+            "dice:1d3"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2715-L2725",
+            "src/effect-handler-general.c#L2240-L2304",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Summon Undead",
+          "kind": "ordinary",
+          "wp_id": 4450,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/summon-undead/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2727,
+            2737
+          ],
+          "directives": [
+            "name:Summon Undead",
+            "type:scroll",
+            "graphics:?:w",
+            "level:15",
+            "weight:5",
+            "cost:0",
+            "alloc:10:15 to 100",
+            "pile:70:1d3",
+            "power:0",
+            "effect:SUMMON:UNDEAD",
+            "dice:1d3"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2727-L2737",
+            "src/effect-handler-general.c#L2240-L2304",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Teleport Level",
+          "kind": "ordinary",
+          "wp_id": 4442,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/teleport-level/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2559,
+            2568
+          ],
+          "directives": [
+            "name:Teleport Level",
+            "type:scroll",
+            "graphics:?:w",
+            "level:20",
+            "weight:5",
+            "cost:800",
+            "alloc:16:20 to 100",
+            "pile:10:2",
+            "power:15",
+            "effect:TELEPORT_LEVEL"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2559-L2568",
+            "src/effect-handler-general.c#L2830-L2925",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Teleportation",
+          "kind": "ordinary",
+          "wp_id": 4441,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/teleportation/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2547,
+            2557
+          ],
+          "directives": [
+            "name:Teleportation",
+            "type:scroll",
+            "graphics:?:w",
+            "level:10",
+            "weight:5",
+            "cost:40",
+            "alloc:40:10 to 100",
+            "pile:25:2",
+            "power:6",
+            "effect:TELEPORT",
+            "dice:M60"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2547-L2557",
+            "src/effect-handler-general.c#L2506-L2610",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Trap Creation",
+          "kind": "ordinary",
+          "wp_id": 4474,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/trap-creation/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3007,
+            3017
+          ],
+          "directives": [
+            "name:Trap Creation",
+            "type:scroll",
+            "graphics:?:w",
+            "level:10",
+            "weight:5",
+            "cost:0",
+            "alloc:10:10 to 70",
+            "pile:70:1d3",
+            "power:0",
+            "msg:You hear a low-pitched whistling sound.",
+            "effect:TOUCH:MAKE_TRAP:3"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3007-L3017",
+            "src/effect-handler-attack.c#L411-L442",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Treasure Detection",
+          "kind": "ordinary",
+          "wp_id": 4446,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/treasure-detection/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2585,
+            2599
+          ],
+          "directives": [
+            "name:Treasure Detection",
+            "type:scroll",
+            "graphics:?:w",
+            "level:0",
+            "weight:5",
+            "cost:70",
+            "alloc:50:0 to 70",
+            "pile:40:1d5",
+            "power:6",
+            "effect:DETECT_ORE",
+            "effect-yx:22:40",
+            "effect:SENSE_GOLD",
+            "effect-yx:22:40",
+            "effect:SENSE_OBJECTS",
+            "effect-yx:22:40"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2585-L2599",
+            "src/effect-handler-general.c#L1518-L1750",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        },
+        {
+          "item": "Scroll of Word of Recall",
+          "kind": "ordinary",
+          "wp_id": 4462,
+          "status": "draft",
+          "planned_path": "/angband-catalog/scrolls/word-of-recall/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2824,
+            2833
+          ],
+          "directives": [
+            "name:Word of Recall",
+            "type:scroll",
+            "graphics:?:w",
+            "level:5",
+            "weight:5",
+            "cost:125",
+            "alloc:50:5 to 100",
+            "pile:35:2d3",
+            "power:15",
+            "effect:RECALL"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2824-L2833",
+            "src/effect-handler-general.c#L1092-L1160",
+            "lib/gamedata/object_base.txt#L147-L150",
+            "lib/gamedata/flavor.txt#L417",
+            "src/cmd-obj.c#L739-L758"
+          ]
+        }
+      ],
+      "notes": "All 39 native kinds include the two curse scrolls without active random allocation. Starred names are ordinary item variants, not fixed artifacts. No fixed-artifact scroll records. Teleportation uses map-relative distance; Door Destruction dispatches KILL_DOOR."
     }
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Scrolls, Wands, Staffs, and Rods",
+    "Wands, Staffs, and Rods",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "Forty-one native potion details verified exactly in WordPress QA edit and rendered contexts, with one linked alphabetical roster and the scoped sidebar read back. No gameplay or production changes.",
+  "verification": "Thirty-nine native scroll details verified exactly in WordPress QA edit and rendered contexts, with one linked alphabetical roster and the scoped sidebar read back. Cumulative native details: 369; separate approved enhancement tracked independently. No gameplay or production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -24292,16 +25745,19 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Potions",
-    "linked_drafts": 41,
-    "sidebar_content_hash": "5c808ac7af2a63d8c44d1e6445550412e7c8aaf9",
+    "title": "Scrolls",
+    "linked_drafts": 39,
+    "sidebar_content_hash": "931f72be429aa5e537da3f771a5cd352319a2433",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "sources": [
       "lib/gamedata/object.txt",
-      "src/effects.c",
-      "src/obj-init.c",
+      "lib/gamedata/artifact.txt",
+      "lib/gamedata/object_base.txt",
+      "lib/gamedata/flavor.txt",
+      "src/cmd-obj.c",
       "src/effect-handler-general.c",
-      "src/effect-handler-attack.c"
+      "src/effect-handler-attack.c",
+      "src/project-feat.c"
     ],
     "dated": "2026-12-18"
   },
