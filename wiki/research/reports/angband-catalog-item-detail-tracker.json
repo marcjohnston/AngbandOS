@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18T04:08:47.537Z",
   "scope": "Vanilla Angband Catalog item details; one canonical QA draft per item kind or fixed artifact, with exact pinned source and complete applicable structured detail.",
   "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
   "activity_id": "a522ffbbe138405822a71435672ccf4f2f5728d4ccc21b7c674bbfe01415e87c~TaskTopic_7f971098f8d481a3ab5f448b90736122",
@@ -8372,8 +8372,8 @@
     {
       "class": "Soft Armor",
       "parent_id": 2680,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 8,
+      "state": "qa-drafts-and-links-verified",
       "native_type": "soft armor",
       "ordinary_records": [
         {
@@ -8431,6 +8431,320 @@
           "start": 1681,
           "kind": "soft armour",
           "base": "Leather Scale Mail"
+        }
+      ],
+      "records": [
+        {
+          "item": "Robe",
+          "wp_id": 3264,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/soft-armor/robe/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1575,
+            1584
+          ],
+          "directives": [
+            "name:& Robe~",
+            "type:soft armor",
+            "graphics:(:b",
+            "level:1",
+            "weight:20",
+            "cost:4",
+            "alloc:20:1 to 100",
+            "attack:0d0:0:0",
+            "armor:2:0",
+            "desc:A practical garment of thick wool or velvet, draping from neck to heels."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1575-L1584",
+            "lib/gamedata/object_base.txt#L103-L107",
+            "src/z-color.c#L66-L116",
+            "lib/gamedata/store.txt#L57-L78",
+            "lib/gamedata/ego_item.txt#L849-L945"
+          ],
+          "eligible_ego_records": [
+            "Resist Acid",
+            "Resist Lightning",
+            "Resist Fire",
+            "Resist Cold",
+            "Resistance",
+            "Elvenkind",
+            "Permanence"
+          ]
+        },
+        {
+          "item": "Soft Leather Armour",
+          "wp_id": 3265,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/soft-armor/soft-leather-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1586,
+            1595
+          ],
+          "directives": [
+            "name:Soft Leather Armour~",
+            "type:soft armor",
+            "graphics:(:U",
+            "level:3",
+            "weight:80",
+            "cost:20",
+            "alloc:20:3 to 100",
+            "attack:0d0:0:0",
+            "armor:8:0",
+            "desc:A cuirass of pliable leather, with a thicker leather jack."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1586-L1595",
+            "lib/gamedata/object_base.txt#L103-L107",
+            "src/z-color.c#L66-L116",
+            "lib/gamedata/store.txt#L57-L78",
+            "lib/gamedata/ego_item.txt#L849-L945"
+          ],
+          "eligible_ego_records": [
+            "Resist Acid",
+            "Resist Lightning",
+            "Resist Fire",
+            "Resist Cold",
+            "Resistance",
+            "Elvenkind"
+          ]
+        },
+        {
+          "item": "Studded Leather Armour",
+          "wp_id": 3266,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/soft-armor/studded-leather-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1597,
+            1606
+          ],
+          "directives": [
+            "name:Studded Leather Armour~",
+            "type:soft armor",
+            "graphics:(:U",
+            "level:10",
+            "weight:100",
+            "cost:100",
+            "alloc:20:5 to 100",
+            "attack:1d1:-1:0",
+            "armor:12:0",
+            "desc:A cuirass of pliable leather studded with metal rivets."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1597-L1606",
+            "lib/gamedata/object_base.txt#L103-L107",
+            "src/z-color.c#L66-L116",
+            "lib/gamedata/store.txt#L57-L78",
+            "lib/gamedata/ego_item.txt#L849-L945"
+          ],
+          "eligible_ego_records": [
+            "Resist Acid",
+            "Resist Lightning",
+            "Resist Fire",
+            "Resist Cold",
+            "Resistance",
+            "Elvenkind"
+          ]
+        },
+        {
+          "item": "Hard Leather Armour",
+          "wp_id": 3267,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/soft-armor/hard-leather-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1608,
+            1617
+          ],
+          "directives": [
+            "name:Hard Leather Armour~",
+            "type:soft armor",
+            "graphics:(:U",
+            "level:5",
+            "weight:120",
+            "cost:150",
+            "alloc:20:10 to 100",
+            "attack:1d2:-1:0",
+            "armor:16:0",
+            "desc:A boiled leather cuirass and shoulder plates."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1608-L1617",
+            "lib/gamedata/object_base.txt#L103-L107",
+            "src/z-color.c#L66-L116",
+            "lib/gamedata/store.txt#L57-L78",
+            "lib/gamedata/ego_item.txt#L849-L945"
+          ],
+          "eligible_ego_records": [
+            "Resist Acid",
+            "Resist Lightning",
+            "Resist Fire",
+            "Resist Cold",
+            "Resistance",
+            "Elvenkind"
+          ]
+        },
+        {
+          "item": "Leather Scale Mail",
+          "wp_id": 3268,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/soft-armor/leather-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1619,
+            1629
+          ],
+          "directives": [
+            "name:Leather Scale Mail~",
+            "type:soft armor",
+            "graphics:(:U",
+            "level:15",
+            "weight:140",
+            "cost:370",
+            "alloc:20:15 to 100",
+            "attack:1d1:-1:0",
+            "armor:20:0",
+            "desc:A tunic and skirt sewn with thick, overlapping scales of hardened",
+            "desc: leather."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1619-L1629",
+            "lib/gamedata/object_base.txt#L103-L107",
+            "src/z-color.c#L66-L116",
+            "lib/gamedata/store.txt#L57-L78",
+            "lib/gamedata/ego_item.txt#L849-L945"
+          ],
+          "eligible_ego_records": [
+            "Resist Acid",
+            "Resist Lightning",
+            "Resist Fire",
+            "Resist Cold",
+            "Resistance",
+            "Elvenkind"
+          ]
+        },
+        {
+          "item": "Soft Leather Armour ‘Hithlomir’",
+          "wp_id": 3269,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/soft-armor/soft-leather-armour-hithlomir/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1653,
+            1664
+          ],
+          "directives": [
+            "name:'Hithlomir'",
+            "base-object:soft armour:Soft Leather Armour",
+            "level:20",
+            "weight:80",
+            "cost:45000",
+            "alloc:20:20 to 80",
+            "attack:0d0:0:0",
+            "armor:10:20",
+            "values:STEALTH[3] | RES_DARK[1] | RES_NETHER[1]",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "desc:Familiar with the secret ways hidden in darkness, this leather cuirass is",
+            "desc: truly more than it appears."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1653-L1664",
+            "lib/gamedata/object_base.txt#L103-L107",
+            "src/z-color.c#L66-L116",
+            "lib/gamedata/object.txt#L1586-L1595",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_wp_id": 3265
+        },
+        {
+          "item": "Hard Leather Armour of Himring",
+          "wp_id": 3270,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/soft-armor/hard-leather-armour-of-himring/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1666,
+            1679
+          ],
+          "directives": [
+            "name:of Himring",
+            "base-object:soft armour:Hard Leather Armour",
+            "level:30",
+            "weight:100",
+            "cost:35000",
+            "alloc:20:25 to 90",
+            "attack:0d0:0:0",
+            "armor:20:15",
+            "values:RES_CHAOS[1] | RES_NETHER[1] | RES_POIS[1]",
+            "act:PROTEVIL",
+            "time:100+d100",
+            "desc:In this studded cuirass of pliable leather lives the memory of",
+            "desc: unvanquished Himring, defiant fortress surrounded by the legions of",
+            "desc: Morgoth."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1666-L1679",
+            "lib/gamedata/object_base.txt#L103-L107",
+            "src/z-color.c#L66-L116",
+            "lib/gamedata/object.txt#L1608-L1617",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/activation.txt#L631-L639",
+            "src/cmd-obj.c#L415-L511"
+          ],
+          "base_wp_id": 3267
+        },
+        {
+          "item": "Leather Scale Mail ‘Thalkettoth’",
+          "wp_id": 3271,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "planned_path": "/angband-catalog/soft-armor/leather-scale-mail-thalkettoth/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1681,
+            1692
+          ],
+          "directives": [
+            "name:'Thalkettoth'",
+            "base-object:soft armour:Leather Scale Mail",
+            "level:20",
+            "weight:60",
+            "cost:25000",
+            "alloc:20:30 to 100",
+            "attack:1d1:-1:0",
+            "armor:20:25",
+            "flags:FREE_ACT",
+            "values:DEX[3] | SPEED[3] | RES_ACID[1] | RES_SHARD[1]",
+            "desc:An amazingly light tunic and skirt sewn with thick, overlapping scales of",
+            "desc: hardened leather.  Those who wear it move with agility and assurance."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1681-L1692",
+            "lib/gamedata/object_base.txt#L103-L107",
+            "src/z-color.c#L66-L116",
+            "lib/gamedata/object.txt#L1619-L1629",
+            "src/obj-make.c#L520-L564",
+            "src/obj-make.c#L655-L711",
+            "src/obj-init.c#L2687-L2702",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_wp_id": 3268
         }
       ]
     },
@@ -9279,7 +9593,7 @@
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Gloves, Helms, Shields, Soft Armor, Hard Armor, and Dragon Armor",
+    "Gloves, Helms, Shields, Hard Armor, and Dragon Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Food and Mushrooms",
@@ -9723,18 +10037,21 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-17",
-    "group": "Cloaks (seven fixed artifacts)",
-    "count": 156,
+    "group": "Soft Armor (five ordinary kinds and three fixed artifacts)",
+    "count": 164,
     "qa_ids": [
-      3189,
-      3190,
-      3191,
-      3188,
-      3192,
-      3193,
-      3194
+      3264,
+      3265,
+      3266,
+      3267,
+      3268,
+      3269,
+      3270,
+      3271
     ],
-    "sidebar_content_hash": "9c7ed3d92d89895df53e527ded6f1af8458b89a8"
+    "sidebar_content_hash": "40826bf22202849913943af33cfc1bfaf295a6b9",
+    "dev_base": "9db7a4b547449d5ea1c85996328975d575a9b6bd",
+    "verification": "Exact stored drafts, rendered tables and breadcrumb; scoped class roster and sidebar readback. No gameplay/browser visual test or promotion."
   },
   "qa_editorial_corrections": [
     {
