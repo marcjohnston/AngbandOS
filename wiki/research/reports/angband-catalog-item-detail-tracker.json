@@ -21294,18 +21294,1897 @@
       "remaining": 96,
       "state": "linked-class-index-native-roster-verified-detail-drafts-pending",
       "records": []
+    },
+    {
+      "class": "Potions",
+      "parent_id": 1861,
+      "articles": 41,
+      "state": "all-native-record-detail-drafts-verified",
+      "native_type": "potion",
+      "remaining": 0,
+      "native_records": [
+        {
+          "name": "Augmentation",
+          "line": 3086,
+          "type": "potion"
+        },
+        {
+          "name": "Berserk Strength",
+          "line": 3420,
+          "type": "potion"
+        },
+        {
+          "name": "Blindness",
+          "line": 3539,
+          "type": "potion"
+        },
+        {
+          "name": "Boldness",
+          "line": 3435,
+          "type": "potion"
+        },
+        {
+          "name": "Brawn",
+          "line": 3283,
+          "type": "potion"
+        },
+        {
+          "name": "Confusion",
+          "line": 3553,
+          "type": "potion"
+        },
+        {
+          "name": "Constitution",
+          "line": 3074,
+          "type": "potion"
+        },
+        {
+          "name": "Contemplation",
+          "line": 3309,
+          "type": "potion"
+        },
+        {
+          "name": "Cure Critical Wounds",
+          "line": 3156,
+          "type": "potion"
+        },
+        {
+          "name": "Cure Light Wounds",
+          "line": 3120,
+          "type": "potion"
+        },
+        {
+          "name": "Cure Serious Wounds",
+          "line": 3139,
+          "type": "potion"
+        },
+        {
+          "name": "Dexterity",
+          "line": 3062,
+          "type": "potion"
+        },
+        {
+          "name": "Dragon Breath",
+          "line": 3637,
+          "type": "potion"
+        },
+        {
+          "name": "Enlightenment",
+          "line": 3351,
+          "type": "potion"
+        },
+        {
+          "name": "*Enlightenment*",
+          "line": 3363,
+          "type": "potion"
+        },
+        {
+          "name": "Experience",
+          "line": 3107,
+          "type": "potion"
+        },
+        {
+          "name": "Healing",
+          "line": 3176,
+          "type": "potion"
+        },
+        {
+          "name": "*Healing*",
+          "line": 3196,
+          "type": "potion"
+        },
+        {
+          "name": "Heroism",
+          "line": 3405,
+          "type": "potion"
+        },
+        {
+          "name": "Infravision",
+          "line": 3496,
+          "type": "potion"
+        },
+        {
+          "name": "Intellect",
+          "line": 3296,
+          "type": "potion"
+        },
+        {
+          "name": "Intelligence",
+          "line": 3038,
+          "type": "potion"
+        },
+        {
+          "name": "Life",
+          "line": 3215,
+          "type": "potion"
+        },
+        {
+          "name": "Neutralize Poison",
+          "line": 3242,
+          "type": "potion"
+        },
+        {
+          "name": "Nimbleness",
+          "line": 3322,
+          "type": "potion"
+        },
+        {
+          "name": "Poison",
+          "line": 3569,
+          "type": "potion"
+        },
+        {
+          "name": "Resist Cold",
+          "line": 3458,
+          "type": "potion"
+        },
+        {
+          "name": "Resist Heat",
+          "line": 3446,
+          "type": "potion"
+        },
+        {
+          "name": "Resist Poison",
+          "line": 3470,
+          "type": "potion"
+        },
+        {
+          "name": "Restore Life Levels",
+          "line": 3269,
+          "type": "potion"
+        },
+        {
+          "name": "Restore Mana",
+          "line": 3253,
+          "type": "potion"
+        },
+        {
+          "name": "Salt Water",
+          "line": 3618,
+          "type": "potion"
+        },
+        {
+          "name": "Sleep",
+          "line": 3523,
+          "type": "potion"
+        },
+        {
+          "name": "Slime Mold Juice",
+          "line": 3511,
+          "type": "potion"
+        },
+        {
+          "name": "Slowness",
+          "line": 3583,
+          "type": "potion"
+        },
+        {
+          "name": "Speed",
+          "line": 3393,
+          "type": "potion"
+        },
+        {
+          "name": "Strength",
+          "line": 3026,
+          "type": "potion"
+        },
+        {
+          "name": "Surprise",
+          "line": 3599,
+          "type": "potion"
+        },
+        {
+          "name": "Toughness",
+          "line": 3335,
+          "type": "potion"
+        },
+        {
+          "name": "True Seeing",
+          "line": 3483,
+          "type": "potion"
+        },
+        {
+          "name": "Wisdom",
+          "line": 3050,
+          "type": "potion"
+        }
+      ],
+      "records": [
+        {
+          "item": "Potion of Augmentation",
+          "kind": "ordinary",
+          "wp_id": 4346,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/augmentation/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3086,
+            3105
+          ],
+          "directives": [
+            "name:Augmentation",
+            "type:potion",
+            "graphics:!:d",
+            "level:40",
+            "weight:4",
+            "cost:50000",
+            "alloc:20:40 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:20000",
+            "effect:RESTORE_STAT:STR",
+            "effect:GAIN_STAT:STR",
+            "effect:RESTORE_STAT:INT",
+            "effect:GAIN_STAT:INT",
+            "effect:RESTORE_STAT:WIS",
+            "effect:GAIN_STAT:WIS",
+            "effect:RESTORE_STAT:DEX",
+            "effect:GAIN_STAT:DEX",
+            "effect:RESTORE_STAT:CON",
+            "effect:GAIN_STAT:CON"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3086-L3105",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Berserk Strength",
+          "kind": "ordinary",
+          "wp_id": 4368,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/berserk-strength/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3420,
+            3433
+          ],
+          "directives": [
+            "name:Berserk Strength",
+            "type:potion",
+            "graphics:!:d",
+            "level:3",
+            "weight:4",
+            "cost:80",
+            "alloc:40:3 to 100",
+            "pile:25:2",
+            "power:8",
+            "effect:HEAL_HP",
+            "dice:30",
+            "effect:CURE:AFRAID",
+            "effect:TIMED_INC:SHERO",
+            "dice:25+1d25"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3420-L3433",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-attack.c#L201-L250",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Blindness",
+          "kind": "ordinary",
+          "wp_id": 4378,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/blindness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3539,
+            3551
+          ],
+          "directives": [
+            "name:Blindness",
+            "type:potion",
+            "graphics:!:d",
+            "level:0",
+            "weight:4",
+            "cost:0",
+            "alloc:10:0 to 10",
+            "pile:70:2d3",
+            "attack:3d4:0:0",
+            "armor:0:0",
+            "power:0",
+            "effect:TIMED_INC:BLIND",
+            "dice:75+4d25"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3539-L3551",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Boldness",
+          "kind": "ordinary",
+          "wp_id": 4371,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/boldness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3435,
+            3444
+          ],
+          "directives": [
+            "name:Boldness",
+            "type:potion",
+            "graphics:!:d",
+            "level:1",
+            "weight:4",
+            "cost:8",
+            "alloc:40:1 to 90",
+            "pile:25:2",
+            "power:2",
+            "effect:CURE:AFRAID"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3435-L3444",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Brawn",
+          "kind": "ordinary",
+          "wp_id": 4358,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/brawn/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3283,
+            3294
+          ],
+          "directives": [
+            "name:Brawn",
+            "type:potion",
+            "graphics:!:d",
+            "level:3",
+            "weight:4",
+            "cost:1000",
+            "alloc:30:20 to 40",
+            "pile:10:2",
+            "power:30",
+            "effect:RESTORE_STAT:STR",
+            "effect:GAIN_STAT:STR",
+            "effect:LOSE_RANDOM_STAT:STR"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3283-L3294",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L851-L893",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Confusion",
+          "kind": "ordinary",
+          "wp_id": 4374,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/confusion/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3553,
+            3567
+          ],
+          "directives": [
+            "name:Confusion",
+            "type:potion",
+            "graphics:!:d",
+            "level:0",
+            "weight:4",
+            "cost:0",
+            "alloc:10:0 to 10",
+            "pile:70:2d3",
+            "attack:3d4:0:0",
+            "armor:0:0",
+            "power:0",
+            "effect:TIMED_INC:CONFUSED",
+            "dice:10+4d5",
+            "effect:NOURISH:INC_BY",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3553-L3567",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "src/effect-handler-general.c#L497-L533",
+            "lib/gamedata/constants.txt#L204",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Constitution",
+          "kind": "ordinary",
+          "wp_id": 4345,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/constitution/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3074,
+            3084
+          ],
+          "directives": [
+            "name:Constitution",
+            "type:potion",
+            "graphics:!:d",
+            "level:30",
+            "weight:4",
+            "cost:8000",
+            "alloc:30:30 to 100",
+            "pile:10:2",
+            "power:20000",
+            "effect:RESTORE_STAT:CON",
+            "effect:GAIN_STAT:CON"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3074-L3084",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Contemplation",
+          "kind": "ordinary",
+          "wp_id": 4361,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/contemplation/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3309,
+            3320
+          ],
+          "directives": [
+            "name:Contemplation",
+            "type:potion",
+            "graphics:!:d",
+            "level:20",
+            "weight:4",
+            "cost:1000",
+            "alloc:30:20 to 40",
+            "pile:10:2",
+            "power:25",
+            "effect:RESTORE_STAT:WIS",
+            "effect:GAIN_STAT:WIS",
+            "effect:LOSE_RANDOM_STAT:WIS"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3309-L3320",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L851-L893",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Cure Critical Wounds",
+          "kind": "ordinary",
+          "wp_id": 4354,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/cure-critical-wounds/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3156,
+            3174
+          ],
+          "directives": [
+            "name:Cure Critical Wounds",
+            "type:potion",
+            "graphics:!:d",
+            "level:5",
+            "weight:4",
+            "cost:200",
+            "alloc:80:12 to 100",
+            "pile:70:2d3",
+            "power:9",
+            "effect:HEAL_HP",
+            "dice:60",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:POISONED",
+            "effect:CURE:STUN",
+            "effect:CURE:AMNESIA",
+            "effect:CURE:CONFUSED",
+            "effect:NOURISH:INC_BY",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3156-L3174",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-attack.c#L201-L250",
+            "src/effect-handler-general.c#L497-L533",
+            "lib/gamedata/constants.txt#L204",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Cure Light Wounds",
+          "kind": "ordinary",
+          "wp_id": 4352,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/cure-light-wounds/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3120,
+            3137
+          ],
+          "directives": [
+            "name:Cure Light Wounds",
+            "type:potion",
+            "graphics:!:d",
+            "level:0",
+            "weight:4",
+            "cost:20",
+            "alloc:80:1 to 15",
+            "pile:90:2d3",
+            "power:3",
+            "effect:HEAL_HP",
+            "dice:20",
+            "effect:CURE:BLIND",
+            "effect:TIMED_DEC:CUT",
+            "dice:20",
+            "effect:TIMED_DEC:CONFUSED",
+            "dice:20",
+            "effect:NOURISH:INC_BY",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3120-L3137",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-attack.c#L201-L250",
+            "src/effect-handler-general.c#L497-L533",
+            "lib/gamedata/constants.txt#L204",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Cure Serious Wounds",
+          "kind": "ordinary",
+          "wp_id": 4351,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/cure-serious-wounds/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3139,
+            3154
+          ],
+          "directives": [
+            "name:Cure Serious Wounds",
+            "type:potion",
+            "graphics:!:d",
+            "level:3",
+            "weight:4",
+            "cost:70",
+            "alloc:80:5 to 40",
+            "pile:80:2d3",
+            "power:6",
+            "effect:HEAL_HP",
+            "dice:40",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:CONFUSED",
+            "effect:NOURISH:INC_BY",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3139-L3154",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-attack.c#L201-L250",
+            "src/effect-handler-general.c#L497-L533",
+            "lib/gamedata/constants.txt#L204",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Dexterity",
+          "kind": "ordinary",
+          "wp_id": 4348,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/dexterity/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3062,
+            3072
+          ],
+          "directives": [
+            "name:Dexterity",
+            "type:potion",
+            "graphics:!:d",
+            "level:30",
+            "weight:4",
+            "cost:8000",
+            "alloc:30:30 to 100",
+            "pile:10:2",
+            "power:20000",
+            "effect:RESTORE_STAT:DEX",
+            "effect:GAIN_STAT:DEX"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3062-L3072",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Dragon Breath",
+          "kind": "ordinary",
+          "wp_id": 4383,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/dragon-breath/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3637,
+            3652
+          ],
+          "directives": [
+            "name:Dragon Breath",
+            "type:potion",
+            "graphics:!:d",
+            "level:0",
+            "weight:4",
+            "cost:100",
+            "pile:100:1d2",
+            "alloc:20:40 to 100",
+            "pile:70:1d3",
+            "power:8",
+            "effect:SELECT",
+            "dice:2",
+            "effect:BREATH:FIRE:0:20",
+            "dice:80",
+            "effect:BREATH:COLD:0:20",
+            "dice:80"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3637-L3652",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effects.c#L405-L466",
+            "src/effect-handler-attack.c#L681-L700",
+            "src/obj-init.c#L1825-L1834",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Enlightenment",
+          "kind": "ordinary",
+          "wp_id": 4364,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/enlightenment/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3351,
+            3361
+          ],
+          "directives": [
+            "name:Enlightenment",
+            "type:potion",
+            "graphics:!:d",
+            "level:25",
+            "weight:4",
+            "cost:800",
+            "alloc:40:25 to 100",
+            "pile:25:2",
+            "power:22",
+            "effect:LIGHT_LEVEL",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3351-L3361",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L2999-L3008",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of *Enlightenment*",
+          "kind": "ordinary",
+          "wp_id": 4366,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/star-enlightenment/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3363,
+            3388
+          ],
+          "directives": [
+            "name:*Enlightenment*",
+            "type:potion",
+            "graphics:!:d",
+            "level:70",
+            "weight:4",
+            "cost:12000",
+            "alloc:8:70 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:20000",
+            "effect:LIGHT_LEVEL",
+            "dice:1",
+            "effect:RESTORE_STAT:INT",
+            "effect:GAIN_STAT:INT",
+            "effect:RESTORE_STAT:WIS",
+            "effect:GAIN_STAT:WIS",
+            "effect:DETECT_ORE",
+            "effect-yx:22:40",
+            "effect:DETECT_GOLD",
+            "effect-yx:22:40",
+            "effect:DETECT_OBJECTS",
+            "effect-yx:22:40",
+            "effect:DETECT_INVISIBLE_MONSTERS",
+            "effect-yx:500:500",
+            "effect:DETECT_VISIBLE_MONSTERS",
+            "effect-yx:500:500"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3363-L3388",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L2999-L3008",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Experience",
+          "kind": "ordinary",
+          "wp_id": 4349,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/experience/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3107,
+            3116
+          ],
+          "directives": [
+            "name:Experience",
+            "type:potion",
+            "graphics:!:d",
+            "level:65",
+            "weight:4",
+            "cost:25000",
+            "alloc:50:65 to 100",
+            "power:20000",
+            "effect:GAIN_EXP",
+            "dice:200000"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3107-L3116",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L912-L923",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Healing",
+          "kind": "ordinary",
+          "wp_id": 4353,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/healing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3176,
+            3194
+          ],
+          "directives": [
+            "name:Healing",
+            "type:potion",
+            "graphics:!:d",
+            "level:15",
+            "weight:4",
+            "cost:800",
+            "alloc:64:30 to 100",
+            "pile:25:2",
+            "power:12",
+            "effect:HEAL_HP",
+            "dice:300+m35",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:POISONED",
+            "effect:CURE:STUN",
+            "effect:CURE:AMNESIA",
+            "effect:CURE:CONFUSED",
+            "effect:NOURISH:INC_BY",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3176-L3194",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-attack.c#L201-L250",
+            "src/effect-handler-general.c#L497-L533",
+            "lib/gamedata/constants.txt#L204",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of *Healing*",
+          "kind": "ordinary",
+          "wp_id": 4350,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/star-healing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3196,
+            3213
+          ],
+          "directives": [
+            "name:*Healing*",
+            "type:potion",
+            "graphics:!:d",
+            "level:40",
+            "weight:4",
+            "cost:1500",
+            "alloc:40:40 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "power:18",
+            "effect:HEAL_HP",
+            "dice:1200",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:POISONED",
+            "effect:CURE:STUN",
+            "effect:CURE:AMNESIA",
+            "effect:CURE:CONFUSED"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3196-L3213",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-attack.c#L201-L250",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Heroism",
+          "kind": "ordinary",
+          "wp_id": 4367,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/heroism/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3405,
+            3418
+          ],
+          "directives": [
+            "name:Heroism",
+            "type:potion",
+            "graphics:!:d",
+            "level:1",
+            "weight:4",
+            "cost:25",
+            "alloc:40:1 to 100",
+            "pile:25:2",
+            "power:7",
+            "effect:HEAL_HP",
+            "dice:10",
+            "effect:CURE:AFRAID",
+            "effect:TIMED_INC:HERO",
+            "dice:25+1d25"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3405-L3418",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-attack.c#L201-L250",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Infravision",
+          "kind": "ordinary",
+          "wp_id": 4376,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/infravision/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3496,
+            3506
+          ],
+          "directives": [
+            "name:Infravision",
+            "type:potion",
+            "graphics:!:d",
+            "level:3",
+            "weight:4",
+            "cost:20",
+            "alloc:40:3 to 40",
+            "pile:25:2",
+            "power:5",
+            "effect:TIMED_INC:SINFRA",
+            "dice:100+4d25"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3496-L3506",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Intellect",
+          "kind": "ordinary",
+          "wp_id": 4355,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/intellect/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3296,
+            3307
+          ],
+          "directives": [
+            "name:Intellect",
+            "type:potion",
+            "graphics:!:d",
+            "level:20",
+            "weight:4",
+            "cost:1000",
+            "alloc:30:20 to 40",
+            "pile:10:2",
+            "power:25",
+            "effect:RESTORE_STAT:INT",
+            "effect:GAIN_STAT:INT",
+            "effect:LOSE_RANDOM_STAT:INT"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3296-L3307",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L851-L893",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Intelligence",
+          "kind": "ordinary",
+          "wp_id": 4343,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/intelligence/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3038,
+            3048
+          ],
+          "directives": [
+            "name:Intelligence",
+            "type:potion",
+            "graphics:!:d",
+            "level:30",
+            "weight:4",
+            "cost:8000",
+            "alloc:30:30 to 100",
+            "pile:10:2",
+            "power:20000",
+            "effect:RESTORE_STAT:INT",
+            "effect:GAIN_STAT:INT"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3038-L3048",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Life",
+          "kind": "ordinary",
+          "wp_id": 4357,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/life/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3215,
+            3240
+          ],
+          "directives": [
+            "name:Life",
+            "type:potion",
+            "graphics:!:d",
+            "level:60",
+            "weight:4",
+            "cost:5000",
+            "alloc:20:60 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "msg:You feel life flow through your body!",
+            "power:21",
+            "effect:RESTORE_EXP",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:POISONED",
+            "effect:CURE:STUN",
+            "effect:CURE:AMNESIA",
+            "effect:CURE:CONFUSED",
+            "effect:CURE:IMAGE",
+            "effect:RESTORE_STAT:STR",
+            "effect:RESTORE_STAT:INT",
+            "effect:RESTORE_STAT:WIS",
+            "effect:RESTORE_STAT:DEX",
+            "effect:RESTORE_STAT:CON",
+            "effect:HEAL_HP",
+            "dice:5000"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3215-L3240",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-attack.c#L201-L250",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Neutralize Poison",
+          "kind": "ordinary",
+          "wp_id": 4359,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/neutralize-poison/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3242,
+            3251
+          ],
+          "directives": [
+            "name:Neutralize Poison",
+            "type:potion",
+            "graphics:!:d",
+            "level:5",
+            "weight:4",
+            "cost:75",
+            "alloc:60:1 to 35",
+            "pile:25:2",
+            "power:1",
+            "effect:CURE:POISONED"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3242-L3251",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Nimbleness",
+          "kind": "ordinary",
+          "wp_id": 4363,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/nimbleness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3322,
+            3333
+          ],
+          "directives": [
+            "name:Nimbleness",
+            "type:potion",
+            "graphics:!:d",
+            "level:5",
+            "weight:4",
+            "cost:1000",
+            "alloc:30:20 to 40",
+            "pile:10:2",
+            "power:25",
+            "effect:RESTORE_STAT:DEX",
+            "effect:GAIN_STAT:DEX",
+            "effect:LOSE_RANDOM_STAT:DEX"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3322-L3333",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L851-L893",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Poison",
+          "kind": "ordinary",
+          "wp_id": 4380,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/poison/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3569,
+            3581
+          ],
+          "directives": [
+            "name:Poison",
+            "type:potion",
+            "graphics:!:d",
+            "level:3",
+            "weight:4",
+            "cost:0",
+            "alloc:10:0 to 10",
+            "pile:70:2d3",
+            "attack:3d4:0:0",
+            "armor:0:0",
+            "power:0",
+            "effect:TIMED_INC:POISONED",
+            "dice:10+2d7"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3569-L3581",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Resist Cold",
+          "kind": "ordinary",
+          "wp_id": 4372,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/resist-cold/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3458,
+            3468
+          ],
+          "directives": [
+            "name:Resist Cold",
+            "type:potion",
+            "graphics:!:d",
+            "level:30",
+            "weight:4",
+            "cost:30",
+            "alloc:40:30 to 100",
+            "pile:25:2",
+            "power:4",
+            "effect:TIMED_INC:OPP_COLD",
+            "dice:50+1d10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3458-L3468",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Resist Heat",
+          "kind": "ordinary",
+          "wp_id": 4369,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/resist-heat/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3446,
+            3456
+          ],
+          "directives": [
+            "name:Resist Heat",
+            "type:potion",
+            "graphics:!:d",
+            "level:30",
+            "weight:4",
+            "cost:30",
+            "alloc:40:30 to 100",
+            "pile:25:2",
+            "power:4",
+            "effect:TIMED_INC:OPP_FIRE",
+            "dice:50+1d10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3446-L3456",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Resist Poison",
+          "kind": "ordinary",
+          "wp_id": 4370,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/resist-poison/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3470,
+            3481
+          ],
+          "directives": [
+            "name:Resist Poison",
+            "type:potion",
+            "graphics:!:d",
+            "level:20",
+            "weight:4",
+            "cost:30",
+            "alloc:40:20 to 100",
+            "pile:25:2",
+            "power:4",
+            "effect:TIMED_INC:OPP_POIS",
+            "dice:50+1d10",
+            "effect:CURE:POISONED"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3470-L3481",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Restore Life Levels",
+          "kind": "ordinary",
+          "wp_id": 4356,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/restore-life-levels/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3269,
+            3278
+          ],
+          "directives": [
+            "name:Restore Life Levels",
+            "type:potion",
+            "graphics:!:d",
+            "level:40",
+            "weight:4",
+            "cost:400",
+            "alloc:40:30 to 100",
+            "pile:25:2",
+            "power:8",
+            "effect:RESTORE_EXP"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3269-L3278",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Restore Mana",
+          "kind": "ordinary",
+          "wp_id": 4360,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/restore-mana/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3253,
+            3262
+          ],
+          "directives": [
+            "name:Restore Mana",
+            "type:potion",
+            "graphics:!:d",
+            "level:25",
+            "weight:4",
+            "cost:350",
+            "alloc:64:15 to 100",
+            "pile:25:2",
+            "power:20",
+            "effect:RESTORE_MANA"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3253-L3262",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L1028-L1046",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Salt Water",
+          "kind": "ordinary",
+          "wp_id": 4381,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/salt-water/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3618,
+            3632
+          ],
+          "directives": [
+            "name:Salt Water",
+            "type:potion",
+            "graphics:!:d",
+            "level:0",
+            "weight:4",
+            "cost:0",
+            "alloc:10:3 to 15",
+            "pile:100:1d2",
+            "power:0",
+            "msg:The potion makes you queasy.",
+            "effect:NOURISH:SET_TO",
+            "dice:2",
+            "effect:CURE:POISONED",
+            "effect:TIMED_INC_NO_RES:PARALYZED",
+            "dice:4"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3618-L3632",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L497-L533",
+            "src/effect-handler-general.c#L646-L666",
+            "lib/gamedata/constants.txt#L204",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Sleep",
+          "kind": "ordinary",
+          "wp_id": 4377,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/sleep/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3523,
+            3537
+          ],
+          "directives": [
+            "name:Sleep",
+            "type:potion",
+            "graphics:!:d",
+            "level:0",
+            "weight:4",
+            "cost:0",
+            "alloc:10:0 to 10",
+            "pile:70:2d3",
+            "attack:3d4:0:0",
+            "armor:0:0",
+            "power:0",
+            "effect:TIMED_INC:PARALYZED",
+            "dice:5+1d5",
+            "effect:NOURISH:INC_BY",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3523-L3537",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "src/effect-handler-general.c#L497-L533",
+            "lib/gamedata/constants.txt#L204",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Slime Mold Juice",
+          "kind": "ordinary",
+          "wp_id": 4375,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/slime-mold-juice/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3511,
+            3521
+          ],
+          "directives": [
+            "name:Slime Mold Juice",
+            "type:potion",
+            "graphics:!:d",
+            "level:0",
+            "weight:4",
+            "cost:2",
+            "alloc:10:1 to 10",
+            "pile:70:2d3",
+            "power:0",
+            "effect:NOURISH:INC_BY",
+            "dice:10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3511-L3521",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L497-L533",
+            "lib/gamedata/constants.txt#L204",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Slowness",
+          "kind": "ordinary",
+          "wp_id": 4379,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/slowness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3583,
+            3597
+          ],
+          "directives": [
+            "name:Slowness",
+            "type:potion",
+            "graphics:!:d",
+            "level:1",
+            "weight:4",
+            "cost:0",
+            "alloc:10:0 to 10",
+            "pile:70:2d3",
+            "attack:3d4:0:0",
+            "armor:0:0",
+            "power:0",
+            "effect:TIMED_INC:SLOW",
+            "dice:15+1d25",
+            "effect:NOURISH:INC_BY",
+            "dice:1"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3583-L3597",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "src/effect-handler-general.c#L497-L533",
+            "lib/gamedata/constants.txt#L204",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Speed",
+          "kind": "ordinary",
+          "wp_id": 4365,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/speed/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3393,
+            3403
+          ],
+          "directives": [
+            "name:Speed",
+            "type:potion",
+            "graphics:!:d",
+            "level:1",
+            "weight:4",
+            "cost:75",
+            "alloc:40:1 to 100",
+            "pile:25:2",
+            "power:10",
+            "effect:TIMED_INC:FAST:0:5",
+            "dice:20+2d10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3393-L3403",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Strength",
+          "kind": "ordinary",
+          "wp_id": 4344,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/strength/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3026,
+            3036
+          ],
+          "directives": [
+            "name:Strength",
+            "type:potion",
+            "graphics:!:d",
+            "level:30",
+            "weight:4",
+            "cost:8000",
+            "alloc:30:30 to 100",
+            "pile:10:2",
+            "power:20000",
+            "effect:RESTORE_STAT:STR",
+            "effect:GAIN_STAT:STR"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3026-L3036",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Surprise",
+          "kind": "ordinary",
+          "wp_id": 4382,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/surprise/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3599,
+            3616
+          ],
+          "directives": [
+            "name:Surprise",
+            "type:potion",
+            "graphics:!:d",
+            "level:10",
+            "weight:4",
+            "cost:0",
+            "alloc:10:10 to 15",
+            "pile:25:2",
+            "power:0",
+            "effect:RANDOM",
+            "dice:5",
+            "effect:TIMED_INC:SCRAMBLE",
+            "dice:20+1d20",
+            "effect:SHAPECHANGE:bat",
+            "effect:DRAIN_STAT:INT",
+            "effect:DRAIN_STAT:WIS",
+            "effect:TIMED_INC:STONESKIN",
+            "dice:20+1d20"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3599-L3616",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effects.c#L405-L466",
+            "src/effect-handler-general.c#L575-L683",
+            "src/effect-handler-general.c#L807-L826",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Toughness",
+          "kind": "ordinary",
+          "wp_id": 4362,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/toughness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3335,
+            3346
+          ],
+          "directives": [
+            "name:Toughness",
+            "type:potion",
+            "graphics:!:d",
+            "level:10",
+            "weight:4",
+            "cost:1000",
+            "alloc:30:20 to 40",
+            "pile:10:2",
+            "power:30",
+            "effect:RESTORE_STAT:CON",
+            "effect:GAIN_STAT:CON",
+            "effect:LOSE_RANDOM_STAT:CON"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3335-L3346",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L851-L893",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of True Seeing",
+          "kind": "ordinary",
+          "wp_id": 4373,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/true-seeing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3483,
+            3494
+          ],
+          "directives": [
+            "name:True Seeing",
+            "type:potion",
+            "graphics:!:d",
+            "level:3",
+            "weight:4",
+            "cost:50",
+            "alloc:40:3 to 40",
+            "pile:25:2",
+            "power:7",
+            "effect:CURE:BLIND",
+            "effect:TIMED_INC:SINVIS",
+            "dice:50+2d6"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3483-L3494",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/effect-handler-general.c#L575-L683",
+            "lib/gamedata/player_timed.txt",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        },
+        {
+          "item": "Potion of Wisdom",
+          "kind": "ordinary",
+          "wp_id": 4347,
+          "status": "draft",
+          "planned_path": "/angband-catalog/potions/wisdom/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3050,
+            3060
+          ],
+          "directives": [
+            "name:Wisdom",
+            "type:potion",
+            "graphics:!:d",
+            "level:30",
+            "weight:4",
+            "cost:8000",
+            "alloc:30:30 to 100",
+            "pile:10:2",
+            "power:20000",
+            "effect:RESTORE_STAT:WIS",
+            "effect:GAIN_STAT:WIS"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3050-L3060",
+            "lib/gamedata/object_base.txt#L152-L156",
+            "lib/gamedata/flavor.txt#L338",
+            "src/cmd-obj.c#L917-L934",
+            "src/obj-make.c#L91-L121",
+            "src/obj-make.c#L1199-L1210",
+            "src/obj-power.c#L719-L730",
+            "src/z-color.c#L66-L130",
+            "src/obj-knowledge.c#L2221-L2231"
+          ]
+        }
+      ],
+      "notes": "Potion of Experience awards half the configured value; Healing uses the greater of 300 HP or 35% of missing HP. Surprise rolls one of five effects; Dragon Breath selects one of two and its later pile entry wins. Added source-backed records without fixed-artifact marks."
     }
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Potions, Scrolls, Wands, Staffs, and Rods",
+    "Scrolls, Wands, Staffs, and Rods",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "Twenty physical books across four realms verified in WordPress QA, with each class’s actual spell roster. Exact raw and REST-rendered articles, all four indexes and scoped sidebar verified. No runtime or signed-in visual tests; no production changes.",
+  "verification": "Forty-one native potion details verified exactly in WordPress QA edit and rendered contexts, with one linked alphabetical roster and the scoped sidebar read back. No gameplay or production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -22413,84 +24292,18 @@
     }
   },
   "last_item_detail_batch": {
-    "date": "2026-12-18",
-    "group": "Arcane Books, Divine Books, Nature Books, Shadow Books",
-    "count": 287,
-    "qa_ids": [
-      3982,
-      3980,
-      3984,
-      3983,
-      3981,
-      3985,
-      3988,
-      3987,
-      3986,
-      3989,
-      3990,
-      3992,
-      3991,
-      3993,
-      3994,
-      3995,
-      3997,
-      3999,
-      3998,
-      3996
+    "title": "Potions",
+    "linked_drafts": 41,
+    "sidebar_content_hash": "5c808ac7af2a63d8c44d1e6445550412e7c8aaf9",
+    "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
+    "sources": [
+      "lib/gamedata/object.txt",
+      "src/effects.c",
+      "src/obj-init.c",
+      "src/effect-handler-general.c",
+      "src/effect-handler-attack.c"
     ],
-    "sidebar_content_hash": "82db7ed145879fcce75b1b87e63fc6d3dd6431e3",
-    "standards": [
-      {
-        "path": "Markdowns/angbandos-master-standards-index.md",
-        "blob": "c522d4fc128cb66899096940590eecae63975886"
-      },
-      {
-        "path": "Markdowns/github-and-source-control-strategy.md",
-        "blob": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
-      },
-      {
-        "path": "Markdowns/wiki-asset-namespace-standard.md",
-        "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
-      },
-      {
-        "path": "Markdowns/wiki-color-standard.md",
-        "blob": "0b7c7eee215ebd1a852ee739036fae8407f16c65"
-      },
-      {
-        "path": "Markdowns/wiki-design-standard.md",
-        "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
-      },
-      {
-        "path": "Markdowns/wiki-research-standards.md",
-        "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
-      },
-      {
-        "path": "Markdowns/wiki-table-of-contents-standard.md",
-        "blob": "c2794e95a98e6d5335e7b79a1667f818c1dce5be"
-      },
-      {
-        "path": "Markdowns/wiki-content-and-publishing-architecture.md",
-        "blob": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da"
-      },
-      {
-        "path": "Markdowns/wiki-article-versioning.md",
-        "blob": "796f49f4d4b6588c3cdccac12c743364465161d0"
-      },
-      {
-        "path": "Markdowns/wiki-wordpress-rendering-standard.md",
-        "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
-      },
-      {
-        "path": "Markdowns/wiki-angband-catalog-vanilla-documentation-research.md",
-        "blob": "c0fbe9c9c354162ae0cba315715047d9d0832e99"
-      }
-    ],
-    "notes": [
-      "30 native class-to-book assignments map to 20 physical kinds.",
-      "163 spell directives (164 allocated slots); Rogue’s First Spells contains six implemented spells. Corrected the QA Arcane Books roster.",
-      "Spell lists carry authored level/mana/failure and derived first-success XP. Dedicated spell effect articles remain in the Spells queue.",
-      "Dungeon durability is item-only: acid, electricity, fire and cold; town staples are based on native Bookseller logic."
-    ]
+    "dated": "2026-12-18"
   },
   "qa_editorial_corrections": [
     {

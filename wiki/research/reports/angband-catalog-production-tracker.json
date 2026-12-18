@@ -622,7 +622,11 @@
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/store.txt"
         }
       ],
-      "qa_sidebar_replacement_verified": true
+      "qa_sidebar_replacement_verified": true,
+      "individual_article_rollout": {
+        "linked": 41,
+        "remaining": 0
+      }
     },
     {
       "title": "Quests",
