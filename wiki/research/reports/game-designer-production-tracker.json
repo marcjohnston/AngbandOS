@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "e368601e0791f535e23d4e43046e4059b1602b1d"
+    "qa_sidebar_content_hash": "c481dd801866cb965d5706a95a599caf0b0dd2bb"
   },
   "entries": [
     {
@@ -6232,20 +6232,22 @@
       "WordPressStatus": "draft",
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3475&preview=true",
       "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/wizard-commands/",
-      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
-      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
-      "GeneratedDate": "2026-12-18T08:46:27.923Z",
-      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
       "SourceFiles": [
         "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
         "AngbandOS.Core/Singletons/WizardCommand.cs",
         "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
         "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
         "AngbandOS.Core/Scripts/WizardHelpScript.cs",
-        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs"
       ],
       "SourceSymbols": [
-        "WizardCommandGameConfiguration"
+        "WizardCommandGameConfiguration",
+        "SingletonRepository.LoadAndBind"
       ],
       "configuration_type": "Wizard Commands",
       "WordPressTemplate": "article"
@@ -6256,20 +6258,22 @@
       "WordPressStatus": "draft",
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3485&preview=true",
       "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/wizard-commands-key-char/",
-      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
-      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
-      "GeneratedDate": "2026-12-18T08:46:27.923Z",
-      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
       "SourceFiles": [
         "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
         "AngbandOS.Core/Singletons/WizardCommand.cs",
         "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
         "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
         "AngbandOS.Core/Scripts/WizardHelpScript.cs",
-        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs"
       ],
       "SourceSymbols": [
-        "WizardCommandGameConfiguration.KeyChar"
+        "WizardCommandGameConfiguration.KeyChar",
+        "SingletonRepository.LoadAndBind"
       ],
       "configuration_type": "Wizard Commands",
       "WordPressTemplate": "article"
@@ -6369,6 +6373,340 @@
       ],
       "configuration_type": "Wizard Commands",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Mapped Item Enhancements",
+      "wp_id": 3521,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3521&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-item-enhancements/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedItemEnhancement.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedItemEnhancementsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedItemEnhancementGameConfiguration"
+      ],
+      "configuration_type": "Mapped Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Fixed Artifact Binding Keys",
+      "wp_id": 3525,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3525&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-item-enhancements-fixed-artifact-binding-keys/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedItemEnhancement.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedItemEnhancementsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedItemEnhancementGameConfiguration.FixedArtifactBindingKeys"
+      ],
+      "configuration_type": "Mapped Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Binding Keys",
+      "wp_id": 3526,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3526&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-item-enhancements-character-class-binding-keys/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedItemEnhancement.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedItemEnhancementsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedItemEnhancementGameConfiguration.CharacterClassBindingKeys"
+      ],
+      "configuration_type": "Mapped Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Enhancement Binding Keys",
+      "wp_id": 3524,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3524&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-item-enhancements-item-enhancement-binding-keys/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedItemEnhancement.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedItemEnhancementsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedItemEnhancementGameConfiguration.ItemEnhancementBindingKeys"
+      ],
+      "configuration_type": "Mapped Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Mapped Spell Scripts",
+      "wp_id": 3520,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3520&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-spell-scripts/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedSpellScriptGameConfiguration"
+      ],
+      "configuration_type": "Mapped Spell Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Realm Binding Key",
+      "wp_id": 3528,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3528&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-spell-scripts-realm-binding-key/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedSpellScriptGameConfiguration.RealmBindingKey"
+      ],
+      "configuration_type": "Mapped Spell Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Binding Key",
+      "wp_id": 3527,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3527&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-spell-scripts-character-class-binding-key/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedSpellScriptGameConfiguration.CharacterClassBindingKey"
+      ],
+      "configuration_type": "Mapped Spell Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Spell Binding Key",
+      "wp_id": 3529,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3529&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-spell-scripts-spell-binding-key/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedSpellScriptGameConfiguration.SpellBindingKey"
+      ],
+      "configuration_type": "Mapped Spell Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Success",
+      "wp_id": 3533,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3533&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-spell-scripts-success/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedSpellScriptGameConfiguration.Success"
+      ],
+      "configuration_type": "Mapped Spell Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Cast Spell Script Binding Keys",
+      "wp_id": 3531,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3531&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-spell-scripts-cast-spell-script-binding-keys/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedSpellScriptGameConfiguration.CastSpellScriptBindingKeys"
+      ],
+      "configuration_type": "Mapped Spell Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Minimum Experience Level",
+      "wp_id": 3530,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3530&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-spell-scripts-minimum-experience-level/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedSpellScriptGameConfiguration.MinimumExperienceLevel"
+      ],
+      "configuration_type": "Mapped Spell Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Maximum Experience Level",
+      "wp_id": 3532,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3532&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/mapped-spell-scripts-maximum-experience-level/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MappedSpellScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MappedSpellScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MappedSpellScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MappedSpellScriptGameConfiguration.MaximumExperienceLevel"
+      ],
+      "configuration_type": "Mapped Spell Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Artifact Bias Nullable Reference Attributes",
+      "wp_id": 3523,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3523&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/artifact-bias-nullable-reference-attributes/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ArtifactBiasNullableReferenceAttributeGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ArtifactBiasAttributesMetadata.cs",
+        "AngbandOS.Core/Attributes/ArtifactBiasAttribute.cs",
+        "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/ArtifactBiasEffectiveAttributeValue.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ArtifactBiasNullableReferenceAttributeGameConfiguration"
+      ],
+      "configuration_type": "Artifact Bias Nullable Reference Attributes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "String Nullable Reference Attributes",
+      "wp_id": 3522,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3522&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-nullable-reference-attributes/",
+      "SourceCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "VerifiedCommitSha": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "GeneratedDate": "2026-12-18T09:19:50.578Z",
+      "VerifiedDate": "2026-12-18T09:19:50.578Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringNullableReferenceAttributeGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringAttributesMetadata.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StringNullableReferenceAttributeGameConfiguration"
+      ],
+      "configuration_type": "String Nullable Reference Attributes",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -6378,16 +6716,21 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T08:46:27.923Z",
+    "last_checked": "2026-12-18T09:19:50.578Z",
     "latest_batch": {
       "types": [
-        "Game Commands",
-        "Store Commands",
-        "Wizard Commands"
+        "Mapped Item Enhancements",
+        "Mapped Spell Scripts",
+        "Artifact Bias Nullable Reference Attributes",
+        "String Nullable Reference Attributes"
       ],
-      "article_count": 16,
-      "sidebar_hash": "e368601e0791f535e23d4e43046e4059b1602b1d",
-      "source_commit": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "article_count": 14,
+      "updated_existing_qa_ids": [
+        3475,
+        3485
+      ],
+      "sidebar_hash": "c481dd801866cb965d5706a95a599caf0b0dd2bb",
+      "source_commit": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -6418,10 +6761,10 @@
           "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
         }
       ],
-      "scope": "QA draft permalinks derived from field identifiers; exact raw and rendered WordPress readback, scoped index and sidebar verification. Dispatch, repeat defaults, help visibility vs execution, and store advertisement vs eligibility documented. No live engine, signed-in browser or native custom metadata verification."
+      "scope": "QA routes, exact raw and rendered WordPress readback, scoped index and sidebar verification. Mapping precedence, null filters and disallowed equal-rank collisions documented, plus two unconsumed editor collections and wizard key uniqueness. No live engine or production verification."
     },
-    "type_count": 56,
-    "property_count": 201
+    "type_count": 60,
+    "property_count": 211
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -7276,6 +7619,56 @@
         "Help Description",
         "Execute Script Name"
       ]
+    },
+    "Mapped Item Enhancements": {
+      "overview": 3521,
+      "property_pages": [
+        3525,
+        3526,
+        3524
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Fixed Artifact Binding Keys",
+        "Character Class Binding Keys",
+        "Item Enhancement Binding Keys"
+      ]
+    },
+    "Mapped Spell Scripts": {
+      "overview": 3520,
+      "property_pages": [
+        3528,
+        3527,
+        3529,
+        3533,
+        3531,
+        3530,
+        3532
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Realm Binding Key",
+        "Character Class Binding Key",
+        "Spell Binding Key",
+        "Success",
+        "Cast Spell Script Binding Keys",
+        "Minimum Experience Level",
+        "Maximum Experience Level"
+      ]
+    },
+    "Artifact Bias Nullable Reference Attributes": {
+      "overview": 3523,
+      "property_pages": [],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [],
+      "no_editor_properties": "No independently annotated fields. The inherited Key is a registration identifier, not the reference value."
+    },
+    "String Nullable Reference Attributes": {
+      "overview": 3522,
+      "property_pages": [],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [],
+      "no_editor_properties": "No independently annotated fields. The inherited Key is an identifier, not a text value."
     }
   },
   "verification_notes": {
@@ -7405,7 +7798,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+    "last_compared_pin": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
