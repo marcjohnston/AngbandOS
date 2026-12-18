@@ -460,7 +460,6 @@
       "IntegerExpression",
       "BooleanExpression",
       "DecimalExpression",
-      "ExpressionException",
       "ConfigurationCollectionAttribute",
       "ConfigurationTupleItemAttribute"
     ],
