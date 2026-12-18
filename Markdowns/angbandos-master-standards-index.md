@@ -8,6 +8,7 @@ GitHub is the source of truth. Start here for each AngbandOS task. Open the curr
 | --- | --- |
 | Any repository work or commit | [Source control strategy](github-and-source-control-strategy.md) plus all task-specific owners below |
 | Image creation, edit, slicing or format conversion | [Asset Namespace](wiki-asset-namespace-standard.md), [Master Color](wiki-color-standard.md), and [Visual Design](wiki-design-standard.md) |
+| Wiki illustration art direction and acceptance | [Illustrations](wiki-illustration-standard.md), plus the image standards above |
 | Header button artwork | Image standards above plus [Button Image Generation](wiki-button-image-generation-standard.md) |
 | Variant history or dataset | [Variant dataset and relationships](angband-flavors.md), [Encyclopedia editorial standard](wiki-angband-flavors.md), [Research](wiki-research-standards.md), and [TOC](wiki-table-of-contents-standard.md) |
 | Variant tree rendering | Image standards above plus [Variants Tree](angbandos-wiki-variants-tree-standard.md); use the verified variant dataset |

@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Master Color Standard
 
-**Version:** 2.8
+**Version:** 2.9
 **Status:** Authoritative color standard
 **Scope:** WordPress Wiki only. The separate Game Site remains strictly grayscale.
 
@@ -32,6 +32,8 @@ An item illustration may use exactly one exception word from the item's displaye
 **Target approximately 90% color coverage on the part named or implied by the color word, not on the entire illustration.** Use pale or restrained washes over that material without flattening the pencil and charcoal drawing. For scale mail the test region is the scale faces; leave neckline, straps, buckles, waist and hem trim, arm openings, stitching and laces sepia. For a blue-tailed lizard the test region is the tail, not the body. Leave other material and the background outside the exception. Retain clear graphite outlines, hatching, neutral detail and transparent exterior. The remaining area within the target part can carry neutral highlights and overlap shadows.
 
 For quality review, measure visible pixels within a recorded mask of the named part, or report the coverage as a representative sample if the mask is approximate. Exclude unrelated materials and transparent background from the denominator. Count allowed hue pixels against other pixels in that same region; for **Multi-Hued**, count the approved hues together, not 90% per hue. Record the classification method and representative results. Confirm visually at intended Wiki size on parchment that the named color reads first on its intended part and that the trim and linework remain distinct. The 90% figure is an artistic target, not a substitute for that visual check.
+
+For the approved **Multi-Hued** treatment, feather the selected hues together **within each scale**, retaining their identity rather than assigning one solid color per scale. Use tightly interleaved discrete color strokes where practical to achieve the soft visual blend; this scoped treatment does not permit unrelated fills or change the approved RGB set. See the [Illustration Standard](wiki-illustration-standard.md#named-color-interpretation) for the owner’s visual interpretation and acceptance examples.
 
 Use a discrete set of tint swatches and record the exception word and approved RGB values for the asset. The base whitelist still applies outside the target part. Preserve master alpha and validate both transparency and the palette before installing any approved PNG. This exception does not change the general palette, TOC greens, screenshots, trading cards or Game Site.
 

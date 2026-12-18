@@ -23,50 +23,13 @@ The sections may have different navigation trees and subject-specific illustrati
 
 ## 2. Color standard
 
-The [AngbandOS Wiki Master Color Standard](wiki-color-standard.md) is the sole authority for the approved RGB colors and mandatory image color validation. It supersedes all earlier palettes. No gradients, continuous tonal ranges, or interpolated source colors are permitted. Catalog item illustrations may use the [one-word named-color exception](wiki-color-standard.md#named-color-exception-for-catalog-item-illustrations) under the target-region, approximately 90% coverage rule; keep the original linework, trim, stitching, and transparent exterior. Use unique illustrations by default. The Blue and Multi-Hued Dragon Scale Mail pair may share the underlying scale-mail drawing and differ by recoloring; that approval does not extend to other assets. The original `Wiki Mock.webp` is a layout reference only.
+The [AngbandOS Wiki Master Color Standard](wiki-color-standard.md) is the sole authority for the approved RGB colors and mandatory image color validation. It supersedes all earlier palettes. The palette and any narrowly scoped visual color exceptions are governed by the Master Color Standard. For illustration treatment, named-color examples and acceptance criteria, see the [Illustration Standard](wiki-illustration-standard.md). The original `Wiki Mock.webp` is a layout reference only.
 
 Maintain readable contrast, subtle decorative textures and thin asymmetrical linework where specified. [Asset format and preservation](wiki-asset-namespace-standard.md) and [transparency](wiki-color-standard.md) have separate owners.
 
 ## 3. Illustration style
 
-Custom Wiki illustrations must use **Leonardo da Vinci–inspired pencil-and-charcoal line art**. Think Renaissance field notebook: fine graphite construction lines, selective darker charcoal accents, and visible strokes rather than smooth painted shading. Use the [Master Color Standard](wiki-color-standard.md) for the approved palette and transparency. Actual gameplay screenshots are separate; preserve the interface colors and legibility.
-
-Desired characteristics:
-
-- Define the object with clean, readable contours. Keep marks inside the object’s outline, including around openings such as a lantern handle. Remove construction lines, overshooting hatching and stray marks from the surrounding paper and open areas. Use a cast shadow only when the composition calls for one; keep it clearly separate from the contour.
-- Use a hard-pencil look with short, crisp strokes. Build dark contrast by packing short hatch marks and crosshatching more densely; retain visible linework rather than smudging, soft blending or broad fills.
-- Detailed linework and crosshatching.
-- Build depth with line weight, hatching and crosshatching using the approved discrete swatches. Do not use smooth gradients, broad digital shading, or photorealistic rendering.
-- Hand-drawn architectural, mechanical, anatomical, creature, and landscape studies.
-- The character of a Renaissance technical notebook or illustrated fantasy field journal.
-
-Subject matter should support the page:
-
-- **Wiki homepage:** castles, mountain strongholds, landscapes, dragons, and an illustrated codex.
-- **Getting Started:** adventurers preparing for and undertaking their journeys.
-- **User Interface:** interface panels, controls, and visual customization.
-- **Game Reference:** game systems, mechanics, and rules.
-- **Angband Catalog:** creatures, equipment, gods, spells, and other game-specific subjects.
-- **Angband Variants Encyclopedia:** one main article containing an introduction, family tree image and variant listing table, with dedicated variant articles ordered by original release date (oldest first).
-- **Game Designer:** maps, scrolls, diagrams, instruments, objects, and studies of game elements.
-- **Developer:** gears, mechanisms, architectural studies, technical diagrams, and engineering sketches.
-
-### Image restrictions
-
-- Custom illustrations must keep the pencil-and-charcoal treatment described above; use accent lines sparingly so the image reads as a drawing, not a painting.
-- No colorful fantasy concept art, glossy 3D renders, stock-photo aesthetic, or unrelated decorative imagery.
-- Avoid images that compete with the documentation text.
-- Use illustrations purposefully; not every article needs a large image.
-- Before finalizing, inspect the silhouette and any open areas at 100% and at article size. Check that no unintended marks break the outline and that shadows remain defined by short strokes.
-- Technical diagrams and code-related visuals should prioritize clarity over decoration.
-
-### First-pass illustration brief and acceptance
-
-Write the production brief so an illustrator can complete the asset in one pass. State the subject and exact viewpoint, composition and intended on-page size, required details, and any reference to preserve. Use the approved lantern study as the line-quality reference when available: graphite-hard pencil, short clipped hatch marks, deep contrast from dense crossing strokes, and a clean, continuous silhouette. The lantern is an example of technique, not a required subject or composition.
-
-For borderless Wiki article illustrations, request a transparent PNG in the first brief. The Wiki supplies its own parchment; do not bake a paper color, texture or matte into the illustration. Empty exterior space and openings inside the subject must reveal the actual page texture. Preserve partial alpha at intentional edges and fine strokes per the [Master Color Standard](wiki-color-standard.md). Do not leave opaque white or cream fringes, stray marks, soft smudging, or loose construction lines outside the intended contour. A full-background illustration needs an explicit brief; actual interface screenshots are governed by the publishing standard.
-
-Before a batch commit or publication, check the first pass at full resolution and its intended article size over the **actual Wiki parchment**. Verify the silhouette, edge contrast, transparency and open spaces, subject readability, approved colors, and the requested crop and dimensions. Approve a first-pass image only when it meets these checks. If one fails, do not silently publish it or assume a manual cleanup step; hold it out of the batch and correct the generation brief or reference before trying again. This is a production acceptance rule, not a guarantee of first-pass success.
+Follow the [Illustration Standard](wiki-illustration-standard.md) for subject selection, pencil-and-charcoal treatment, transparency, named-color interpretation, and production acceptance. Actual gameplay screenshots are separate; preserve the interface colors and legibility.
 
 ## 4. Layout and atmosphere
 
