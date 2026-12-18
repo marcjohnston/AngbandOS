@@ -26,7 +26,7 @@ The tools deserve separate credit. Ken Arnold wrote Berkeley’s `curses` screen
 
 Iggy Hunter first played Rogue on a school mainframe while attending Kensington High School in Buffalo, New York, from 1984 to 1988. He credits his computer science teachers, Dave Stark and Ronald Astridge, for that early influence.
 
-A February 1982 community newsletter called Kensington’s offering a four-year Computer Science magnet program and described its emphasis on math, programming languages, and hands-on computer operations. [February 1982 newsletter and lab photograph](https://nyheritage.contentdm.oclc.org/digital/api/collection/p16694coll110/id/9360/download#page=1). A [University at Buffalo article](https://www.buffalo.edu/ubreporter/archive/vol28/vol28n24/partner1.html) documents Astridge’s later work as a computer instructor at City Honors.
+A February 1982 community newsletter called Kensington’s offering a four-year Computer Science magnet program and described its emphasis on math, programming languages, and hands-on computer operations. [February 1982 newsletter and lab photograph](https://nyheritage.contentdm.oclc.org/digital/api/collection/p16694coll110/id/9360/download#page=1). A [University at Buffalo article](https://www.buffalo.edu/ubreporter/archive/vol28/vol28n24/partner1.html) documents Astridge’s later work as a computer instructor at City Honors. The school district lists him in its [2024 Kenmore East Hall of Fame class](https://www.ktufsd.org/athletics/hall-of-fame/kenmore-east-hall-of-fame).
 
 ## Neko the Cat
 
