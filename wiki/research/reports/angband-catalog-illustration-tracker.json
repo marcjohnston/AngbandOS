@@ -686,8 +686,84 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "the Amulet of Carlammas: a single thick weathered bronze circle with a balanced flamelike engraving curling around its open inner edge and a plain period suspension loop; bronze shown in the standard sepia inks only, no colored flame or glow"
       }
+    },
+    {
+      "title": "Elfstone ‘Elessar’",
+      "page_id": 2123,
+      "media_id": 4826,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-elfstone-elessar.png",
+      "master_commit": "3c9575515ee18969b2214332cfe6bd279d409faa",
+      "master_sha256": "7f74e90c0b8a69218394f5b3205cfd0c2b776e8277bfb8655107eae8ded70408",
+      "master_blob": "7fbaac123874c1169714616b4ee87b6101a51f58",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "original Elessar stone design: a broad tapered faceted gemstone in a distinctly Elven pinwork mount formed by two artfully upswept feathered wings, with its small wearable loop fully shown. No bright color; all faces rendered in ink-like sepia graphite. Not a reproduction of a movie prop"
+      }
+    },
+    {
+      "title": "Jewel ‘Evenstar’",
+      "page_id": 2124,
+      "media_id": 4825,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-jewel-evenstar.png",
+      "master_commit": "3c9575515ee18969b2214332cfe6bd279d409faa",
+      "master_sha256": "e7b7108d700077422472bb623f9483b226dcefe61d51588ea4ce09fb2b9a0252",
+      "master_blob": "a4fca8e64dcd8cc2955c9b3e5dbec38f3679e788",
+      "width": 1024,
+      "height": 1536,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "original Evenstar interpretation from the game's description of a plain jewel: an elongated pale brilliant-cut stone set in a spare four-claw drop with no filigree, carried on a narrow fully drawn cord loop. The pale shading is natural graphite, no white glow. Do not mimic screen or licensed jewelry"
+      }
+    },
+    {
+      "title": "Necklace of the Dwarves",
+      "page_id": 2122,
+      "media_id": 4827,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-necklace-of-the-dwarves.png",
+      "master_commit": "3c9575515ee18969b2214332cfe6bd279d409faa",
+      "master_sha256": "9984c7d9725949b9c0e551eeb2fc31718ee82a5157e9632b9ef31aaa36f04b40",
+      "master_blob": "4606f80841070ef10a1bb856fd7a14f17d5d1e27",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "original sketch of the Nauglamír: an imposing but graceful elliptical collar necklace, a broad band of overlapping dwarf-forged angular metal links that get smaller toward an intact ring closure, a large prized octagonal gemstone on the front with a stepped setting. Center the complete oval; use warm sepia pencil, no literal gold or colored stone tint"
+      }
+    },
+    {
+      "title": "Pendant of Ingwë",
+      "page_id": 2121,
+      "media_id": 4824,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-pendant-of-ingwe.png",
+      "master_commit": "3c9575515ee18969b2214332cfe6bd279d409faa",
+      "master_sha256": "80111cb3045a5c6fba8759366c35b6bee4533e1983ccc6bf53fd66aff0496ef8",
+      "master_blob": "d3d9a556d34ad05a488e61769d80aedebdb1106c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "original heirloom of Ingwë: carefully refined near-triangular openwork setting in a historical symmetric metalworking pattern based on two curving arches, graceful granulated pinwork, a teardrop cabochon wrapped by the metal and a short integral visible chain. Singular antique crafted object; it is not a trading card and should have no frame"
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Amulets: Elfstone ‘Elessar’, Jewel ‘Evenstar’, Necklace of the Dwarves, and Pendant of Ingwë"
+  "next_in_order": "Arcane Books class index and its linked books, in current catalog order"
 }
