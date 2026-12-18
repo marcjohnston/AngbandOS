@@ -8796,6 +8796,793 @@
       ],
       "configuration_type": "Vaults",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Projectile Scripts",
+      "wp_id": 3691,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3691&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Custom Learned Details",
+      "wp_id": 3694,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3694&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-custom-learned-details/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.CustomLearnedDetails"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Projectile Binding Key",
+      "wp_id": 3693,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3693&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-projectile-binding-key/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.ProjectileBindingKey"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Damage Roll Expression",
+      "wp_id": 3696,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3696&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-damage-roll-expression/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.DamageRollExpression"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Radius Roll Expression",
+      "wp_id": 3700,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3700&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-radius-roll-expression/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.RadiusRollExpression"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Stop",
+      "wp_id": 3698,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3698&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-stop/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Stop"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Kill",
+      "wp_id": 3697,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3697&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-kill/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Kill"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Jump",
+      "wp_id": 3699,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3699&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-jump/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Jump"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Beam",
+      "wp_id": 3695,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3695&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-beam/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Beam"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Grid",
+      "wp_id": 3701,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3701&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-grid/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Grid"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item",
+      "wp_id": 3702,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3702&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-item/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Item"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Thru",
+      "wp_id": 3704,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3704&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-thru/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Thru"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Hide",
+      "wp_id": 3703,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3703&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-hide/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Hide"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Identified",
+      "wp_id": 3707,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3707&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-identified/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.Identified"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Pre-Message",
+      "wp_id": 3706,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3706&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-pre-message/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.PreMessage"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Post-Message",
+      "wp_id": 3708,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3708&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-post-message/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.PostMessage"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Smashing On Pets Turns Unfriendly",
+      "wp_id": 3705,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3705&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-smashing-on-pets-turns-unfriendly/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.SmashingOnPetsTurnsUnfriendly"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Non-Directional Projectile Mode",
+      "wp_id": 3709,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3709&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-scripts-non-directional-projectile-mode/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/ProjectileScript.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Interface/NonDirectionalProjectileModeEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptGameConfiguration",
+        "ProjectileScriptGameConfiguration.NonDirectionalProjectileMode"
+      ],
+      "configuration_type": "Projectile Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summon Scripts",
+      "wp_id": 3692,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3692&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Pet",
+      "wp_id": 3711,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3711&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-pet/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.Pet"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Group Boolean Expression",
+      "wp_id": 3713,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3713&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-group-boolean-expression/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.GroupBooleanExpression"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Monster Filter Binding Key",
+      "wp_id": 3710,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3710&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-monster-filter-binding-key/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.MonsterFilterBindingKey"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Level Roll Expression",
+      "wp_id": 3714,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3714&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-level-roll-expression/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.LevelRollExpression"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Pre-Messages",
+      "wp_id": 3716,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3716&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-pre-messages/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.PreMessages"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Success Messages",
+      "wp_id": 3715,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3715&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-success-messages/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.SuccessMessages"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Failure Messages",
+      "wp_id": 3712,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3712&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-failure-messages/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.FailureMessages"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Learned Details",
+      "wp_id": 3717,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3717&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-learned-details/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.LearnedDetails"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Used",
+      "wp_id": 3718,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3718&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-scripts-used/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/SummonScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonScriptGameConfiguration",
+        "SummonScriptGameConfiguration.Used"
+      ],
+      "configuration_type": "Summon Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Monster Race Filters",
+      "wp_id": 3690,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3690&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/monster-race-filters/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MonsterRaceFilter.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/MonsterRaceFilters/NoUniquesMonsterRaceFilter.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MonsterRaceFilterGameConfiguration"
+      ],
+      "configuration_type": "Monster Race Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Any Symbol Binding Keys",
+      "wp_id": 3719,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3719&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/monster-race-filters-any-symbol-binding-keys/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MonsterRaceFilter.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/MonsterRaceFilters/NoUniquesMonsterRaceFilter.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MonsterRaceFilterGameConfiguration",
+        "MonsterRaceFilterGameConfiguration.AnySymbolBindingKeys"
+      ],
+      "configuration_type": "Monster Race Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Any Monster Race Binding Keys",
+      "wp_id": 3720,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3720&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/monster-race-filters-any-monster-race-binding-keys/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MonsterRaceFilter.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/MonsterRaceFilters/NoUniquesMonsterRaceFilter.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MonsterRaceFilterGameConfiguration",
+        "MonsterRaceFilterGameConfiguration.AnyMonsterRaceBindingKeys"
+      ],
+      "configuration_type": "Monster Race Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Any Monster Spell Binding Keys",
+      "wp_id": 3721,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3721&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/monster-race-filters-any-monster-spell-binding-keys/",
+      "SourceCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "VerifiedCommitSha": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "GeneratedDate": "2026-12-18T11:18:04.120Z",
+      "VerifiedDate": "2026-12-18T11:18:04.120Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MonsterRaceFilterGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MonsterRaceFilter.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/MonsterRaceFilters/NoUniquesMonsterRaceFilter.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MonsterRaceFilterGameConfiguration",
+        "MonsterRaceFilterGameConfiguration.AnyMonsterSpellBindingKeys"
+      ],
+      "configuration_type": "Monster Race Filters",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -8805,18 +9592,16 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T10:47:28.997Z",
+    "last_checked": "2026-12-18T11:18:04.120Z",
     "latest_batch": {
       "types": [
-        "Outfit Manifests",
-        "Realm Character Classes",
-        "Realms",
-        "Shopkeepers",
-        "Vaults"
+        "Projectile Scripts",
+        "Summon Scripts",
+        "Monster Race Filters"
       ],
-      "article_count": 29,
-      "sidebar_hash": "85a1fa8acabf799e38e1f70bd582b5d73ddf9263",
-      "source_commit": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "article_count": 32,
+      "sidebar_hash": "64cf21bc13f11b76a6322896569366ec216e6cf6",
+      "source_commit": "40e962e206b3c80a93bf41e46516b60e213dc34c",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -8861,8 +9646,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, scoped index and sidebar verification; no signed-in browser, live engine, native WordPress custom-field or production verification."
     },
-    "type_count": 74,
-    "property_count": 280
+    "type_count": 77,
+    "property_count": 309
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -10017,6 +10802,88 @@
         "Text",
         "Width"
       ]
+    },
+    "Projectile Scripts": {
+      "overview": 3691,
+      "property_pages": [
+        3694,
+        3693,
+        3696,
+        3700,
+        3698,
+        3697,
+        3699,
+        3695,
+        3701,
+        3702,
+        3704,
+        3703,
+        3707,
+        3706,
+        3708,
+        3705,
+        3709
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Custom Learned Details",
+        "Projectile Binding Key",
+        "Damage Roll Expression",
+        "Radius Roll Expression",
+        "Stop",
+        "Kill",
+        "Jump",
+        "Beam",
+        "Grid",
+        "Item",
+        "Thru",
+        "Hide",
+        "Identified",
+        "Pre-Message",
+        "Post-Message",
+        "Smashing On Pets Turns Unfriendly",
+        "Non-Directional Projectile Mode"
+      ]
+    },
+    "Summon Scripts": {
+      "overview": 3692,
+      "property_pages": [
+        3711,
+        3713,
+        3710,
+        3714,
+        3716,
+        3715,
+        3712,
+        3717,
+        3718
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Pet",
+        "Group Boolean Expression",
+        "Monster Filter Binding Key",
+        "Level Roll Expression",
+        "Pre-Messages",
+        "Success Messages",
+        "Failure Messages",
+        "Learned Details",
+        "Used"
+      ]
+    },
+    "Monster Race Filters": {
+      "overview": 3690,
+      "property_pages": [
+        3719,
+        3720,
+        3721
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Any Symbol Binding Keys",
+        "Any Monster Race Binding Keys",
+        "Any Monster Spell Binding Keys"
+      ]
     }
   },
   "verification_notes": {
@@ -10180,6 +11047,15 @@
     ],
     "Vaults": [
       "Verified categories 7 and 8 and their placement tests. Text maps row-major to terrain and separate monster/object placement; Color and Name are retained but unused by those placement paths."
+    ],
+    "Projectile Scripts": [
+      "Stop is a monster intercept flag, not a wall flag. Thru does not bypass obstacles or Stop. Positive and negative radii use different geometry. Verified adapter-specific aiming, messages, identification overrides, and effect categories."
+    ],
+    "Summon Scripts": [
+      "Pet and group are independent. Used flag is independent of placement and identification. Null success text allows the failure text branch to run even after successful placement; an empty non-null success list avoids that fallback."
+    ],
+    "Monster Race Filters": [
+      "All three annotations are documented but have getter-only schema and no editor collection/load path at source pin. Runtime code-defined base behavior and override distinction documented."
     ]
   },
   "configuration_inventory": {
@@ -10188,7 +11064,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+    "last_compared_pin": "40e962e206b3c80a93bf41e46516b60e213dc34c",
     "comparison": "GitHub compare from the 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
