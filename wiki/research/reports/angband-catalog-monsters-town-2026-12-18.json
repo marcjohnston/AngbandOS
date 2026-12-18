@@ -1,0 +1,3374 @@
+{
+  "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "source": "lib/gamedata/monster.txt",
+  "scope": "Depth-zero native races, excluding <player>",
+  "coverage": 16,
+  "wordpress_parent": 1890,
+  "sidebar_verified_hash": "9da4ebaa1ee1c3ebd5dd5f6608b64d14357b5b24",
+  "cutpurse_audit": "wiki/research/reports/angband-catalog-cutpurse-drop-audit-2026-12-18.json",
+  "records": [
+    {
+      "name": "filthy street urchin",
+      "slug": "filthy-street-urchin",
+      "wp_id": 5187,
+      "status": "draft",
+      "source_lines": [
+        242,
+        260
+      ],
+      "raw_record": [
+        [
+          242,
+          "name",
+          "filthy street urchin"
+        ],
+        [
+          243,
+          "base",
+          "townsfolk"
+        ],
+        [
+          244,
+          "color",
+          "D"
+        ],
+        [
+          245,
+          "speed",
+          "110"
+        ],
+        [
+          246,
+          "hit-points",
+          "3"
+        ],
+        [
+          247,
+          "hearing",
+          "4"
+        ],
+        [
+          248,
+          "armor-class",
+          "1"
+        ],
+        [
+          249,
+          "sleepiness",
+          "40"
+        ],
+        [
+          250,
+          "depth",
+          "0"
+        ],
+        [
+          251,
+          "rarity",
+          "2"
+        ],
+        [
+          252,
+          "experience",
+          "0"
+        ],
+        [
+          253,
+          "blow",
+          "BEG"
+        ],
+        [
+          254,
+          "blow",
+          "TOUCH:EAT_GOLD"
+        ],
+        [
+          255,
+          "flags",
+          "MALE"
+        ],
+        [
+          256,
+          "flags",
+          "RAND_25 | OPEN_DOOR | TAKE_ITEM"
+        ],
+        [
+          257,
+          "friends",
+          "50:2d1:Scrawny cat"
+        ],
+        [
+          258,
+          "friends",
+          "50:2d1:Scruffy little dog"
+        ],
+        [
+          259,
+          "friends",
+          "100:3d4:Same"
+        ],
+        [
+          260,
+          "desc",
+          "He looks squalid and thoroughly revolting."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "CLEAR_WEB",
+        "MALE",
+        "OPEN_DOOR",
+        "RAND_25",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L242-L260",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L158-L165",
+          "Melee method: beg"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L23-L30",
+          "Melee method: touch"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L57-L64",
+          "Melee effect: steal gold"
+        ],
+        [
+          "src/mon-make.c#L828-L855",
+          "Specific drop rolls"
+        ],
+        [
+          "src/mon-make.c#L1382-L1430",
+          "Companion group rolls"
+        ],
+        [
+          "src/z-rand.c#L168-L177",
+          "Exclusive random upper bound"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "scrawny cat",
+      "slug": "scrawny-cat",
+      "wp_id": 5189,
+      "status": "draft",
+      "source_lines": [
+        262,
+        276
+      ],
+      "raw_record": [
+        [
+          262,
+          "name",
+          "scrawny cat"
+        ],
+        [
+          263,
+          "base",
+          "feline"
+        ],
+        [
+          264,
+          "color",
+          "U"
+        ],
+        [
+          265,
+          "speed",
+          "110"
+        ],
+        [
+          266,
+          "hit-points",
+          "2"
+        ],
+        [
+          267,
+          "hearing",
+          "30"
+        ],
+        [
+          268,
+          "smell",
+          "30"
+        ],
+        [
+          269,
+          "armor-class",
+          "1"
+        ],
+        [
+          270,
+          "sleepiness",
+          "10"
+        ],
+        [
+          271,
+          "depth",
+          "0"
+        ],
+        [
+          272,
+          "rarity",
+          "3"
+        ],
+        [
+          273,
+          "experience",
+          "0"
+        ],
+        [
+          274,
+          "blow",
+          "CLAW:HURT:1d1"
+        ],
+        [
+          275,
+          "flags",
+          "RAND_25"
+        ],
+        [
+          276,
+          "desc",
+          "A skinny little furball with sharp claws and a menacing look."
+        ]
+      ],
+      "base_name": "feline",
+      "base_source_lines": [
+        144,
+        148
+      ],
+      "base_ordered_directives": [
+        [
+          144,
+          "name",
+          "feline"
+        ],
+        [
+          145,
+          "glyph",
+          "f"
+        ],
+        [
+          146,
+          "pain",
+          "6"
+        ],
+        [
+          147,
+          "flags",
+          "ANIMAL | CLEAR_WEB"
+        ],
+        [
+          148,
+          "desc",
+          "Feline (Cat)"
+        ]
+      ],
+      "derived_glyph": "f",
+      "resolved_flags": [
+        "ANIMAL",
+        "CLEAR_WEB",
+        "RAND_25"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L262-L276",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L144-L148",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L50-L57",
+          "Melee method: claw"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L21-L26",
+          "Melee effect: attack"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "scruffy little dog",
+      "slug": "scruffy-little-dog",
+      "wp_id": 5190,
+      "status": "draft",
+      "source_lines": [
+        278,
+        292
+      ],
+      "raw_record": [
+        [
+          278,
+          "name",
+          "scruffy little dog"
+        ],
+        [
+          279,
+          "base",
+          "canine"
+        ],
+        [
+          280,
+          "color",
+          "U"
+        ],
+        [
+          281,
+          "speed",
+          "110"
+        ],
+        [
+          282,
+          "hit-points",
+          "2"
+        ],
+        [
+          283,
+          "hearing",
+          "20"
+        ],
+        [
+          284,
+          "smell",
+          "50"
+        ],
+        [
+          285,
+          "armor-class",
+          "1"
+        ],
+        [
+          286,
+          "sleepiness",
+          "5"
+        ],
+        [
+          287,
+          "depth",
+          "0"
+        ],
+        [
+          288,
+          "rarity",
+          "3"
+        ],
+        [
+          289,
+          "experience",
+          "0"
+        ],
+        [
+          290,
+          "blow",
+          "BITE:HURT:1d1"
+        ],
+        [
+          291,
+          "flags",
+          "RAND_25"
+        ],
+        [
+          292,
+          "desc",
+          "A thin flea-ridden mutt, growling as you get close."
+        ]
+      ],
+      "base_name": "canine",
+      "base_source_lines": [
+        80,
+        84
+      ],
+      "base_ordered_directives": [
+        [
+          80,
+          "name",
+          "canine"
+        ],
+        [
+          81,
+          "glyph",
+          "C"
+        ],
+        [
+          82,
+          "pain",
+          "3"
+        ],
+        [
+          83,
+          "flags",
+          "ANIMAL | CLEAR_WEB"
+        ],
+        [
+          84,
+          "desc",
+          "Canine (Dog)"
+        ]
+      ],
+      "derived_glyph": "C",
+      "resolved_flags": [
+        "ANIMAL",
+        "CLEAR_WEB",
+        "RAND_25"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L278-L292",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L80-L84",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L59-L66",
+          "Melee method: bite"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L21-L26",
+          "Melee effect: attack"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "Farmer Maggot",
+      "slug": "farmer-maggot",
+      "wp_id": 5188,
+      "status": "draft",
+      "source_lines": [
+        294,
+        313
+      ],
+      "raw_record": [
+        [
+          294,
+          "name",
+          "Farmer Maggot"
+        ],
+        [
+          295,
+          "base",
+          "humanoid"
+        ],
+        [
+          296,
+          "color",
+          "w"
+        ],
+        [
+          297,
+          "speed",
+          "110"
+        ],
+        [
+          298,
+          "hit-points",
+          "350"
+        ],
+        [
+          299,
+          "light",
+          "2"
+        ],
+        [
+          300,
+          "hearing",
+          "40"
+        ],
+        [
+          301,
+          "armor-class",
+          "12"
+        ],
+        [
+          302,
+          "sleepiness",
+          "3"
+        ],
+        [
+          303,
+          "depth",
+          "0"
+        ],
+        [
+          304,
+          "rarity",
+          "4"
+        ],
+        [
+          305,
+          "experience",
+          "0"
+        ],
+        [
+          306,
+          "blow",
+          "MOAN"
+        ],
+        [
+          307,
+          "blow",
+          "MOAN"
+        ],
+        [
+          308,
+          "flags",
+          "UNIQUE | MALE"
+        ],
+        [
+          309,
+          "flags",
+          "DROP_1 | DROP_GOOD | ONLY_ITEM"
+        ],
+        [
+          310,
+          "flags",
+          "NO_CONF | NO_SLEEP"
+        ],
+        [
+          311,
+          "drop-base",
+          "mushroom:100:1:2"
+        ],
+        [
+          312,
+          "desc",
+          "He's lost his dogs.  He's had his mushrooms stolen.  He's not a happy"
+        ],
+        [
+          313,
+          "desc",
+          " hobbit!"
+        ]
+      ],
+      "base_name": "humanoid",
+      "base_source_lines": [
+        179,
+        183
+      ],
+      "base_ordered_directives": [
+        [
+          179,
+          "name",
+          "humanoid"
+        ],
+        [
+          180,
+          "glyph",
+          "h"
+        ],
+        [
+          181,
+          "pain",
+          "1"
+        ],
+        [
+          182,
+          "flags",
+          "OPEN_DOOR | BASH_DOOR | SPIRIT | CLEAR_WEB"
+        ],
+        [
+          183,
+          "desc",
+          "Hobbit/Elf/Dwarf"
+        ]
+      ],
+      "derived_glyph": "h",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_1",
+        "DROP_GOOD",
+        "MALE",
+        "NO_CONF",
+        "NO_SLEEP",
+        "ONLY_ITEM",
+        "OPEN_DOOR",
+        "SPIRIT",
+        "UNIQUE"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L294-L313",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L179-L183",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-make.c#L704-L737",
+          "Ordinary drop rolls"
+        ],
+        [
+          "src/mon-make.c#L799-L876",
+          "Drop creation"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L183-L197",
+          "Melee method: moan"
+        ],
+        [
+          "src/mon-make.c#L828-L855",
+          "Specific drop rolls"
+        ],
+        [
+          "src/mon-make.c#L1382-L1430",
+          "Companion group rolls"
+        ],
+        [
+          "src/z-rand.c#L168-L177",
+          "Exclusive random upper bound"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "blubbering idiot",
+      "slug": "blubbering-idiot",
+      "wp_id": 5192,
+      "status": "draft",
+      "source_lines": [
+        315,
+        329
+      ],
+      "raw_record": [
+        [
+          315,
+          "name",
+          "blubbering idiot"
+        ],
+        [
+          316,
+          "base",
+          "townsfolk"
+        ],
+        [
+          317,
+          "color",
+          "W"
+        ],
+        [
+          318,
+          "speed",
+          "110"
+        ],
+        [
+          319,
+          "hit-points",
+          "2"
+        ],
+        [
+          320,
+          "hearing",
+          "6"
+        ],
+        [
+          321,
+          "armor-class",
+          "1"
+        ],
+        [
+          322,
+          "sleepiness",
+          "50"
+        ],
+        [
+          323,
+          "depth",
+          "0"
+        ],
+        [
+          324,
+          "rarity",
+          "1"
+        ],
+        [
+          325,
+          "experience",
+          "0"
+        ],
+        [
+          326,
+          "blow",
+          "DROOL"
+        ],
+        [
+          327,
+          "flags",
+          "MALE"
+        ],
+        [
+          328,
+          "flags",
+          "RAND_25 | TAKE_ITEM"
+        ],
+        [
+          329,
+          "desc",
+          "He tends to blubber a lot."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "CLEAR_WEB",
+        "MALE",
+        "RAND_25",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L315-L329",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L113-L120",
+          "Melee method: drool on you"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "boil-covered wretch",
+      "slug": "boil-covered-wretch",
+      "wp_id": 5193,
+      "status": "draft",
+      "source_lines": [
+        331,
+        346
+      ],
+      "raw_record": [
+        [
+          331,
+          "name",
+          "boil-covered wretch"
+        ],
+        [
+          332,
+          "plural",
+          "boil-covered wretches"
+        ],
+        [
+          333,
+          "base",
+          "townsfolk"
+        ],
+        [
+          334,
+          "color",
+          "g"
+        ],
+        [
+          335,
+          "speed",
+          "110"
+        ],
+        [
+          336,
+          "hit-points",
+          "2"
+        ],
+        [
+          337,
+          "hearing",
+          "6"
+        ],
+        [
+          338,
+          "armor-class",
+          "1"
+        ],
+        [
+          339,
+          "sleepiness",
+          "50"
+        ],
+        [
+          340,
+          "depth",
+          "0"
+        ],
+        [
+          341,
+          "rarity",
+          "1"
+        ],
+        [
+          342,
+          "experience",
+          "0"
+        ],
+        [
+          343,
+          "blow",
+          "DROOL"
+        ],
+        [
+          344,
+          "flags",
+          "MALE"
+        ],
+        [
+          345,
+          "flags",
+          "RAND_25 | OPEN_DOOR | BASH_DOOR | TAKE_ITEM"
+        ],
+        [
+          346,
+          "desc",
+          "Ugly doesn't begin to describe him."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "MALE",
+        "OPEN_DOOR",
+        "RAND_25",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L331-L346",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L113-L120",
+          "Melee method: drool on you"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "village idiot",
+      "slug": "village-idiot",
+      "wp_id": 5194,
+      "status": "draft",
+      "source_lines": [
+        348,
+        362
+      ],
+      "raw_record": [
+        [
+          348,
+          "name",
+          "village idiot"
+        ],
+        [
+          349,
+          "base",
+          "townsfolk"
+        ],
+        [
+          350,
+          "color",
+          "G"
+        ],
+        [
+          351,
+          "speed",
+          "120"
+        ],
+        [
+          352,
+          "hit-points",
+          "10"
+        ],
+        [
+          353,
+          "hearing",
+          "6"
+        ],
+        [
+          354,
+          "armor-class",
+          "1"
+        ],
+        [
+          355,
+          "sleepiness",
+          "50"
+        ],
+        [
+          356,
+          "depth",
+          "0"
+        ],
+        [
+          357,
+          "rarity",
+          "1"
+        ],
+        [
+          358,
+          "experience",
+          "0"
+        ],
+        [
+          359,
+          "blow",
+          "DROOL"
+        ],
+        [
+          360,
+          "flags",
+          "MALE"
+        ],
+        [
+          361,
+          "flags",
+          "RAND_25 | TAKE_ITEM"
+        ],
+        [
+          362,
+          "desc",
+          "Drooling and comical, but then, what do you expect?"
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "CLEAR_WEB",
+        "MALE",
+        "RAND_25",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L348-L362",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L113-L120",
+          "Melee method: drool on you"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "pitiful-looking beggar",
+      "slug": "pitiful-looking-beggar",
+      "wp_id": 5191,
+      "status": "draft",
+      "source_lines": [
+        364,
+        378
+      ],
+      "raw_record": [
+        [
+          364,
+          "name",
+          "pitiful-looking beggar"
+        ],
+        [
+          365,
+          "base",
+          "townsfolk"
+        ],
+        [
+          366,
+          "color",
+          "U"
+        ],
+        [
+          367,
+          "speed",
+          "110"
+        ],
+        [
+          368,
+          "hit-points",
+          "3"
+        ],
+        [
+          369,
+          "hearing",
+          "10"
+        ],
+        [
+          370,
+          "armor-class",
+          "1"
+        ],
+        [
+          371,
+          "sleepiness",
+          "40"
+        ],
+        [
+          372,
+          "depth",
+          "0"
+        ],
+        [
+          373,
+          "rarity",
+          "1"
+        ],
+        [
+          374,
+          "experience",
+          "0"
+        ],
+        [
+          375,
+          "blow",
+          "BEG"
+        ],
+        [
+          376,
+          "flags",
+          "MALE"
+        ],
+        [
+          377,
+          "flags",
+          "RAND_25 | OPEN_DOOR | TAKE_ITEM"
+        ],
+        [
+          378,
+          "desc",
+          "You just can't help feeling sorry for him."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "CLEAR_WEB",
+        "MALE",
+        "OPEN_DOOR",
+        "RAND_25",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L364-L378",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L158-L165",
+          "Melee method: beg"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "mangy-looking leper",
+      "slug": "mangy-looking-leper",
+      "wp_id": 5195,
+      "status": "draft",
+      "source_lines": [
+        380,
+        394
+      ],
+      "raw_record": [
+        [
+          380,
+          "name",
+          "mangy-looking leper"
+        ],
+        [
+          381,
+          "base",
+          "townsfolk"
+        ],
+        [
+          382,
+          "color",
+          "u"
+        ],
+        [
+          383,
+          "speed",
+          "110"
+        ],
+        [
+          384,
+          "hit-points",
+          "1"
+        ],
+        [
+          385,
+          "hearing",
+          "10"
+        ],
+        [
+          386,
+          "armor-class",
+          "1"
+        ],
+        [
+          387,
+          "sleepiness",
+          "50"
+        ],
+        [
+          388,
+          "depth",
+          "0"
+        ],
+        [
+          389,
+          "rarity",
+          "1"
+        ],
+        [
+          390,
+          "experience",
+          "0"
+        ],
+        [
+          391,
+          "blow",
+          "BEG"
+        ],
+        [
+          392,
+          "flags",
+          "MALE"
+        ],
+        [
+          393,
+          "flags",
+          "RAND_25 | OPEN_DOOR | TAKE_ITEM"
+        ],
+        [
+          394,
+          "desc",
+          "You feel it isn't safe to touch him."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "CLEAR_WEB",
+        "MALE",
+        "OPEN_DOOR",
+        "RAND_25",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L380-L394",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L158-L165",
+          "Melee method: beg"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "squint-eyed rogue",
+      "slug": "squint-eyed-rogue",
+      "wp_id": 5196,
+      "status": "draft",
+      "source_lines": [
+        396,
+        412
+      ],
+      "raw_record": [
+        [
+          396,
+          "name",
+          "squint-eyed rogue"
+        ],
+        [
+          397,
+          "base",
+          "townsfolk"
+        ],
+        [
+          398,
+          "color",
+          "b"
+        ],
+        [
+          399,
+          "speed",
+          "110"
+        ],
+        [
+          400,
+          "hit-points",
+          "9"
+        ],
+        [
+          401,
+          "hearing",
+          "10"
+        ],
+        [
+          402,
+          "armor-class",
+          "9"
+        ],
+        [
+          403,
+          "sleepiness",
+          "99"
+        ],
+        [
+          404,
+          "depth",
+          "0"
+        ],
+        [
+          405,
+          "rarity",
+          "1"
+        ],
+        [
+          406,
+          "experience",
+          "0"
+        ],
+        [
+          407,
+          "blow",
+          "HIT:HURT:1d6"
+        ],
+        [
+          408,
+          "blow",
+          "TOUCH:EAT_ITEM"
+        ],
+        [
+          409,
+          "blow",
+          "INSULT"
+        ],
+        [
+          410,
+          "flags",
+          "MALE | EVIL"
+        ],
+        [
+          411,
+          "flags",
+          "OPEN_DOOR | BASH_DOOR | TAKE_ITEM"
+        ],
+        [
+          412,
+          "desc",
+          "A hardy, street-wise crook that knows an easy catch when it sees one."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "EVIL",
+        "MALE",
+        "OPEN_DOOR",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L396-L412",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L14-L21",
+          "Melee method: hit"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L21-L26",
+          "Melee effect: attack"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L23-L30",
+          "Melee method: touch"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L66-L73",
+          "Melee effect: steal items"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L167-L181",
+          "Melee method: insult"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "singing, happy drunk",
+      "slug": "singing-happy-drunk",
+      "wp_id": 5198,
+      "status": "draft",
+      "source_lines": [
+        414,
+        430
+      ],
+      "raw_record": [
+        [
+          414,
+          "name",
+          "singing, happy drunk"
+        ],
+        [
+          415,
+          "base",
+          "townsfolk"
+        ],
+        [
+          416,
+          "color",
+          "y"
+        ],
+        [
+          417,
+          "speed",
+          "110"
+        ],
+        [
+          418,
+          "hit-points",
+          "4"
+        ],
+        [
+          419,
+          "light",
+          "2"
+        ],
+        [
+          420,
+          "hearing",
+          "10"
+        ],
+        [
+          421,
+          "armor-class",
+          "1"
+        ],
+        [
+          422,
+          "sleepiness",
+          "0"
+        ],
+        [
+          423,
+          "depth",
+          "0"
+        ],
+        [
+          424,
+          "rarity",
+          "1"
+        ],
+        [
+          425,
+          "experience",
+          "0"
+        ],
+        [
+          426,
+          "blow",
+          "BEG"
+        ],
+        [
+          427,
+          "flags",
+          "MALE"
+        ],
+        [
+          428,
+          "flags",
+          "DROP_40 | ONLY_GOLD"
+        ],
+        [
+          429,
+          "flags",
+          "RAND_50 | OPEN_DOOR | BASH_DOOR | TAKE_ITEM"
+        ],
+        [
+          430,
+          "desc",
+          "He makes you glad to be sober."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_40",
+        "MALE",
+        "ONLY_GOLD",
+        "OPEN_DOOR",
+        "RAND_50",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L414-L430",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "src/mon-make.c#L704-L737",
+          "Ordinary drop rolls"
+        ],
+        [
+          "src/mon-make.c#L799-L876",
+          "Drop creation"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L158-L165",
+          "Melee method: beg"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "aimless-looking merchant",
+      "slug": "aimless-looking-merchant",
+      "wp_id": 5197,
+      "status": "draft",
+      "source_lines": [
+        432,
+        450
+      ],
+      "raw_record": [
+        [
+          432,
+          "name",
+          "aimless-looking merchant"
+        ],
+        [
+          433,
+          "base",
+          "townsfolk"
+        ],
+        [
+          434,
+          "color",
+          "o"
+        ],
+        [
+          435,
+          "speed",
+          "110"
+        ],
+        [
+          436,
+          "hit-points",
+          "6"
+        ],
+        [
+          437,
+          "light",
+          "2"
+        ],
+        [
+          438,
+          "hearing",
+          "10"
+        ],
+        [
+          439,
+          "armor-class",
+          "1"
+        ],
+        [
+          440,
+          "sleepiness",
+          "255"
+        ],
+        [
+          441,
+          "depth",
+          "0"
+        ],
+        [
+          442,
+          "rarity",
+          "1"
+        ],
+        [
+          443,
+          "experience",
+          "0"
+        ],
+        [
+          444,
+          "blow",
+          "HIT:HURT:1d3"
+        ],
+        [
+          445,
+          "flags",
+          "MALE"
+        ],
+        [
+          446,
+          "flags",
+          "DROP_40 | ONLY_GOLD"
+        ],
+        [
+          447,
+          "flags",
+          "RAND_50 | OPEN_DOOR | BASH_DOOR | TAKE_ITEM"
+        ],
+        [
+          448,
+          "friends",
+          "30:2d2:Filthy street urchin"
+        ],
+        [
+          449,
+          "desc",
+          "The typical ponce around town, with purse jingling, and looking for more"
+        ],
+        [
+          450,
+          "desc",
+          " amulets of adornment to buy."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_40",
+        "MALE",
+        "ONLY_GOLD",
+        "OPEN_DOOR",
+        "RAND_50",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L432-L450",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "src/mon-make.c#L704-L737",
+          "Ordinary drop rolls"
+        ],
+        [
+          "src/mon-make.c#L799-L876",
+          "Drop creation"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L14-L21",
+          "Melee method: hit"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L21-L26",
+          "Melee effect: attack"
+        ],
+        [
+          "src/mon-make.c#L828-L855",
+          "Specific drop rolls"
+        ],
+        [
+          "src/mon-make.c#L1382-L1430",
+          "Companion group rolls"
+        ],
+        [
+          "src/z-rand.c#L168-L177",
+          "Exclusive random upper bound"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "mean-looking mercenary",
+      "slug": "mean-looking-mercenary",
+      "wp_id": 5200,
+      "status": "draft",
+      "source_lines": [
+        452,
+        469
+      ],
+      "raw_record": [
+        [
+          452,
+          "name",
+          "mean-looking mercenary"
+        ],
+        [
+          453,
+          "plural",
+          "mean-looking mercenaries"
+        ],
+        [
+          454,
+          "base",
+          "townsfolk"
+        ],
+        [
+          455,
+          "color",
+          "r"
+        ],
+        [
+          456,
+          "speed",
+          "110"
+        ],
+        [
+          457,
+          "hit-points",
+          "23"
+        ],
+        [
+          458,
+          "light",
+          "2"
+        ],
+        [
+          459,
+          "hearing",
+          "10"
+        ],
+        [
+          460,
+          "armor-class",
+          "24"
+        ],
+        [
+          461,
+          "sleepiness",
+          "250"
+        ],
+        [
+          462,
+          "depth",
+          "0"
+        ],
+        [
+          463,
+          "rarity",
+          "1"
+        ],
+        [
+          464,
+          "experience",
+          "0"
+        ],
+        [
+          465,
+          "blow",
+          "HIT:HURT:1d10"
+        ],
+        [
+          466,
+          "flags",
+          "MALE | EVIL"
+        ],
+        [
+          467,
+          "flags",
+          "DROP_40"
+        ],
+        [
+          468,
+          "flags",
+          "RAND_50 | OPEN_DOOR | BASH_DOOR | TAKE_ITEM"
+        ],
+        [
+          469,
+          "desc",
+          "No job is too low for him."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_40",
+        "EVIL",
+        "MALE",
+        "OPEN_DOOR",
+        "RAND_50",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L452-L469",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "src/mon-make.c#L704-L737",
+          "Ordinary drop rolls"
+        ],
+        [
+          "src/mon-make.c#L799-L876",
+          "Drop creation"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L14-L21",
+          "Melee method: hit"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L21-L26",
+          "Melee effect: attack"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "battle-scarred veteran",
+      "slug": "battle-scarred-veteran",
+      "wp_id": 5201,
+      "status": "draft",
+      "source_lines": [
+        471,
+        487
+      ],
+      "raw_record": [
+        [
+          471,
+          "name",
+          "battle-scarred veteran"
+        ],
+        [
+          472,
+          "base",
+          "townsfolk"
+        ],
+        [
+          473,
+          "color",
+          "B"
+        ],
+        [
+          474,
+          "speed",
+          "110"
+        ],
+        [
+          475,
+          "hit-points",
+          "32"
+        ],
+        [
+          476,
+          "light",
+          "2"
+        ],
+        [
+          477,
+          "hearing",
+          "10"
+        ],
+        [
+          478,
+          "armor-class",
+          "36"
+        ],
+        [
+          479,
+          "sleepiness",
+          "250"
+        ],
+        [
+          480,
+          "depth",
+          "0"
+        ],
+        [
+          481,
+          "rarity",
+          "1"
+        ],
+        [
+          482,
+          "experience",
+          "0"
+        ],
+        [
+          483,
+          "blow",
+          "HIT:HURT:2d6"
+        ],
+        [
+          484,
+          "flags",
+          "MALE"
+        ],
+        [
+          485,
+          "flags",
+          "DROP_40"
+        ],
+        [
+          486,
+          "flags",
+          "RAND_50 | OPEN_DOOR | BASH_DOOR | TAKE_ITEM"
+        ],
+        [
+          487,
+          "desc",
+          "He doesn't take to strangers kindly."
+        ]
+      ],
+      "base_name": "townsfolk",
+      "base_source_lines": [
+        405,
+        409
+      ],
+      "base_ordered_directives": [
+        [
+          405,
+          "name",
+          "townsfolk"
+        ],
+        [
+          406,
+          "glyph",
+          "t"
+        ],
+        [
+          407,
+          "pain",
+          "4"
+        ],
+        [
+          408,
+          "flags",
+          "SPIRIT | CLEAR_WEB"
+        ],
+        [
+          409,
+          "desc",
+          "Townsfolk"
+        ]
+      ],
+      "derived_glyph": "t",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_40",
+        "MALE",
+        "OPEN_DOOR",
+        "RAND_50",
+        "SPIRIT",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L471-L487",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L405-L409",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-move.c#L1076-L1102",
+          "Erratic movement"
+        ],
+        [
+          "src/mon-make.c#L704-L737",
+          "Ordinary drop rolls"
+        ],
+        [
+          "src/mon-make.c#L799-L876",
+          "Drop creation"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L14-L21",
+          "Melee method: hit"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L21-L26",
+          "Melee effect: attack"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "red-hatted elf",
+      "slug": "red-hatted-elf",
+      "wp_id": 5202,
+      "status": "draft",
+      "source_lines": [
+        489,
+        505
+      ],
+      "raw_record": [
+        [
+          489,
+          "name",
+          "red-hatted elf"
+        ],
+        [
+          490,
+          "plural",
+          "red-hatted elves"
+        ],
+        [
+          491,
+          "base",
+          "humanoid"
+        ],
+        [
+          492,
+          "color",
+          "r"
+        ],
+        [
+          493,
+          "speed",
+          "110"
+        ],
+        [
+          494,
+          "hit-points",
+          "100"
+        ],
+        [
+          495,
+          "light",
+          "2"
+        ],
+        [
+          496,
+          "hearing",
+          "80"
+        ],
+        [
+          497,
+          "armor-class",
+          "12"
+        ],
+        [
+          498,
+          "sleepiness",
+          "3"
+        ],
+        [
+          499,
+          "depth",
+          "0"
+        ],
+        [
+          500,
+          "rarity",
+          "1"
+        ],
+        [
+          501,
+          "experience",
+          "0"
+        ],
+        [
+          502,
+          "blow",
+          "HIT:HURT:1d1"
+        ],
+        [
+          503,
+          "flags",
+          "SEASONAL"
+        ],
+        [
+          504,
+          "friends",
+          "30:1d5:Same"
+        ],
+        [
+          505,
+          "desc",
+          "It's Yuletide and this elf has had a few too many."
+        ]
+      ],
+      "base_name": "humanoid",
+      "base_source_lines": [
+        179,
+        183
+      ],
+      "base_ordered_directives": [
+        [
+          179,
+          "name",
+          "humanoid"
+        ],
+        [
+          180,
+          "glyph",
+          "h"
+        ],
+        [
+          181,
+          "pain",
+          "1"
+        ],
+        [
+          182,
+          "flags",
+          "OPEN_DOOR | BASH_DOOR | SPIRIT | CLEAR_WEB"
+        ],
+        [
+          183,
+          "desc",
+          "Hobbit/Elf/Dwarf"
+        ]
+      ],
+      "derived_glyph": "h",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "OPEN_DOOR",
+        "SEASONAL",
+        "SPIRIT"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L489-L505",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L179-L183",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-make.c#L245-L258",
+          "Seasonal allocation"
+        ],
+        [
+          "lib/gamedata/blow_methods.txt#L14-L21",
+          "Melee method: hit"
+        ],
+        [
+          "lib/gamedata/blow_effects.txt#L21-L26",
+          "Melee effect: attack"
+        ],
+        [
+          "src/mon-make.c#L828-L855",
+          "Specific drop rolls"
+        ],
+        [
+          "src/mon-make.c#L1382-L1430",
+          "Companion group rolls"
+        ],
+        [
+          "src/z-rand.c#L168-L177",
+          "Exclusive random upper bound"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    },
+    {
+      "name": "Father Christmas",
+      "slug": "father-christmas",
+      "wp_id": 5199,
+      "status": "draft",
+      "source_lines": [
+        507,
+        525
+      ],
+      "raw_record": [
+        [
+          507,
+          "name",
+          "Father Christmas"
+        ],
+        [
+          508,
+          "base",
+          "humanoid"
+        ],
+        [
+          509,
+          "color",
+          "G"
+        ],
+        [
+          510,
+          "speed",
+          "100"
+        ],
+        [
+          511,
+          "hit-points",
+          "1000"
+        ],
+        [
+          512,
+          "light",
+          "2"
+        ],
+        [
+          513,
+          "hearing",
+          "80"
+        ],
+        [
+          514,
+          "armor-class",
+          "12"
+        ],
+        [
+          515,
+          "sleepiness",
+          "3"
+        ],
+        [
+          516,
+          "depth",
+          "0"
+        ],
+        [
+          517,
+          "rarity",
+          "1"
+        ],
+        [
+          518,
+          "experience",
+          "0"
+        ],
+        [
+          519,
+          "flags",
+          "SEASONAL"
+        ],
+        [
+          520,
+          "flags",
+          "UNIQUE"
+        ],
+        [
+          521,
+          "flags",
+          "DROP_1 | DROP_GOOD | ONLY_ITEM"
+        ],
+        [
+          522,
+          "flags",
+          "NO_CONF | NO_SLEEP"
+        ],
+        [
+          523,
+          "spell-freq",
+          "4"
+        ],
+        [
+          524,
+          "spells",
+          "BLINK | HEAL"
+        ],
+        [
+          525,
+          "desc",
+          "It's Saint Nick, out delivering presents to the town urchins."
+        ]
+      ],
+      "base_name": "humanoid",
+      "base_source_lines": [
+        179,
+        183
+      ],
+      "base_ordered_directives": [
+        [
+          179,
+          "name",
+          "humanoid"
+        ],
+        [
+          180,
+          "glyph",
+          "h"
+        ],
+        [
+          181,
+          "pain",
+          "1"
+        ],
+        [
+          182,
+          "flags",
+          "OPEN_DOOR | BASH_DOOR | SPIRIT | CLEAR_WEB"
+        ],
+        [
+          183,
+          "desc",
+          "Hobbit/Elf/Dwarf"
+        ]
+      ],
+      "derived_glyph": "h",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_1",
+        "DROP_GOOD",
+        "NO_CONF",
+        "NO_SLEEP",
+        "ONLY_ITEM",
+        "OPEN_DOOR",
+        "SEASONAL",
+        "SPIRIT",
+        "UNIQUE"
+      ],
+      "sources": [
+        [
+          "lib/gamedata/monster.txt#L507-L525",
+          "Native monster record"
+        ],
+        [
+          "lib/gamedata/monster_base.txt#L179-L183",
+          "Native base family"
+        ],
+        [
+          "src/mon-init.c#L1128-L1270",
+          "Inheritance and base properties"
+        ],
+        [
+          "src/mon-init.c#L1309-L1354",
+          "Trait additions and removals"
+        ],
+        [
+          "src/list-mon-race-flags.h",
+          "Native trait definitions"
+        ],
+        [
+          "src/z-color.c#L66-L119",
+          "Native map colors"
+        ],
+        [
+          "src/mon-make.c#L100-L116",
+          "Ordinary allocation weight"
+        ],
+        [
+          "src/mon-make.c#L1140-L1176",
+          "Initial sleep, hit points, and speed"
+        ],
+        [
+          "src/mon-lore.c#L990-L1045",
+          "Depth and movement context"
+        ],
+        [
+          "src/mon-util.c#L1065-L1083",
+          "Experience on defeat"
+        ],
+        [
+          "src/mon-move.c#L103-L122",
+          "Hearing and scent checks"
+        ],
+        [
+          "src/mon-make.c#L245-L258",
+          "Seasonal allocation"
+        ],
+        [
+          "src/mon-make.c#L704-L737",
+          "Ordinary drop rolls"
+        ],
+        [
+          "src/mon-make.c#L799-L876",
+          "Drop creation"
+        ],
+        [
+          "lib/gamedata/monster_spell.txt#L979-L986",
+          "Native spell: blink-self"
+        ],
+        [
+          "lib/gamedata/monster_spell.txt#L959-L967",
+          "Native spell: heal-self"
+        ],
+        [
+          "src/mon-init.c#L1366-L1390",
+          "Casting frequency conversion"
+        ],
+        [
+          "src/mon-attack.c#L85-L121",
+          "Casting checks"
+        ]
+      ],
+      "proof": {
+        "editExact": true,
+        "renderAnchor": true,
+        "renderFinalCrumb": true,
+        "tables": true,
+        "status": "draft",
+        "parent": 1890,
+        "template": "catalog-detail"
+      }
+    }
+  ]
+}
