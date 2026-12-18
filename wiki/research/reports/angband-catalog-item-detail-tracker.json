@@ -4419,8 +4419,8 @@
     {
       "class": "Crowns",
       "parent_id": 2673,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 7,
+      "state": "qa-drafts-and-links-verified",
       "native_type": "crown",
       "ordinary_records": [
         {
@@ -4479,7 +4479,285 @@
           "kind": "crown",
           "base": "Massive Iron Crown"
         }
-      ]
+      ],
+      "records": [
+        {
+          "identity": "crown:iron-crown",
+          "item": "Iron Crown",
+          "wp_id": 2942,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1534,
+            1544
+          ],
+          "directives": [
+            "name:& Iron Crown~",
+            "type:crown",
+            "graphics:]:s",
+            "level:45",
+            "weight:20",
+            "cost:500",
+            "alloc:20:45 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "desc:A plain band of iron, crowned with iron spikes.  It is a tyrant's",
+            "desc: symbol."
+          ],
+          "inactive_directives": [],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1534-L1544",
+            "lib/gamedata/object_base.txt#L88-L91",
+            "src/z-color.c#L69-L122",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/ego_item.txt#L771-L845"
+          ],
+          "planned_path": "/angband-catalog/crowns/iron-crown/"
+        },
+        {
+          "identity": "crown:golden-crown",
+          "item": "Golden Crown",
+          "wp_id": 2947,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1546,
+            1557
+          ],
+          "directives": [
+            "name:& Golden Crown~",
+            "type:crown",
+            "graphics:]:y",
+            "level:45",
+            "weight:30",
+            "cost:1000",
+            "alloc:10:45 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:IGNORE_ACID",
+            "desc:An elegant golden circlet, with slender spines thrusting upward.",
+            "desc:  It looks like it should be resting over the brow of a king."
+          ],
+          "inactive_directives": [],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1546-L1557",
+            "lib/gamedata/object_base.txt#L88-L91",
+            "src/z-color.c#L69-L122",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/ego_item.txt#L771-L845"
+          ],
+          "planned_path": "/angband-catalog/crowns/golden-crown/"
+        },
+        {
+          "identity": "crown:jewel-encrusted-crown",
+          "item": "Jewel Encrusted Crown",
+          "wp_id": 2949,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1559,
+            1570
+          ],
+          "directives": [
+            "name:& Jewel Encrusted Crown~",
+            "type:crown",
+            "graphics:]:v",
+            "level:50",
+            "weight:40",
+            "cost:2000",
+            "alloc:10:50 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:IGNORE_ACID",
+            "desc:An elaboratedly decorated crown of massive gold, studded with a rainbow",
+            "desc: of gems and jewels; worthy of a High King."
+          ],
+          "inactive_directives": [],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1559-L1570",
+            "lib/gamedata/object_base.txt#L88-L91",
+            "src/z-color.c#L69-L122",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/ego_item.txt#L771-L845"
+          ],
+          "planned_path": "/angband-catalog/crowns/jewel-encrusted-crown/"
+        },
+        {
+          "identity": "crown:iron-crown-of-beruthiel",
+          "item": "Iron Crown of Berúthiel",
+          "wp_id": 2944,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1603,
+            1615
+          ],
+          "directives": [
+            "name:of Berúthiel",
+            "base-object:crown:Iron Crown",
+            "level:40",
+            "weight:20",
+            "cost:1",
+            "alloc:8:45 to 100",
+            "attack:1d1:0:0",
+            "armor:0:20",
+            "flags:FREE_ACT | SEE_INVIS | TELEPATHY",
+            "values:CON[-5] | STR[-3] | DEX[-3]",
+            "desc:The midnight-hued steel circlet of the sorceress-queen Berúthiel.  It",
+            "desc: grants extraordinary powers of sight and awareness at a terrible physical",
+            "desc: cost."
+          ],
+          "inactive_directives": [],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1603-L1615",
+            "lib/gamedata/object_base.txt#L88-L91",
+            "src/z-color.c#L69-L122",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object.txt#L1534-L1544",
+            "src/obj-make.c#L520-L564",
+            "src/obj-init.c#L2687-L2702",
+            "src/obj-make.c#L655-L711"
+          ],
+          "planned_path": "/angband-catalog/crowns/iron-crown-of-beruthiel/"
+        },
+        {
+          "identity": "crown:golden-crown-of-gondor",
+          "item": "Golden Crown of Gondor",
+          "wp_id": 2945,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1617,
+            1632
+          ],
+          "directives": [
+            "name:of Gondor",
+            "base-object:crown:Golden Crown",
+            "level:40",
+            "weight:30",
+            "cost:100000",
+            "alloc:5:45 to 127",
+            "attack:1d1:0:0",
+            "armor:0:15",
+            "flags:PROT_BLIND | PROT_CONF | PROT_STUN",
+            "flags:SEE_INVIS | REGEN",
+            "values:STR[3] | CON[3] | WIS[2] | LIGHT[1]",
+            "values:RES_COLD[1] | RES_FIRE[1] | RES_LIGHT[1]",
+            "act:HEAL1",
+            "time:250",
+            "desc:From dying Númenor, Elendil brought this shining winged circlet, emblem",
+            "desc: of Gondor through an age of the world."
+          ],
+          "inactive_directives": [],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1617-L1632",
+            "lib/gamedata/object_base.txt#L88-L91",
+            "src/z-color.c#L69-L122",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object.txt#L1546-L1557",
+            "src/obj-make.c#L520-L564",
+            "src/obj-init.c#L2687-L2702",
+            "src/obj-make.c#L655-L711",
+            "lib/gamedata/activation.txt#L171-L179",
+            "src/cmd-obj.c#L415-L511"
+          ],
+          "planned_path": "/angband-catalog/crowns/golden-crown-of-gondor/"
+        },
+        {
+          "identity": "crown:jewel-encrusted-crown-of-numenor",
+          "item": "Jewel Encrusted Crown of Númenor",
+          "wp_id": 2950,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1634,
+            1648
+          ],
+          "directives": [
+            "name:of Númenor",
+            "base-object:crown:Jewel Encrusted Crown",
+            "level:60",
+            "weight:40",
+            "cost:50000",
+            "alloc:5:60 to 127",
+            "attack:1d1:0:0",
+            "armor:0:18",
+            "flags:SEE_INVIS | FREE_ACT | PROT_STUN | PROT_BLIND",
+            "values:INT[3] | DEX[2] | SEARCH[3] | LIGHT[1]",
+            "values:RES_SHARD[1] | RES_COLD[1] | RES_LIGHT[1] | RES_DARK[1]",
+            "desc:A massive golden crown, set with wondrous jewels of thought and warding,",
+            "desc: once worn by the kings of ancient Númenor."
+          ],
+          "inactive_directives": [
+            "# F: DRAIN_MANA",
+            "# A:ANALYZE:50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1634-L1648",
+            "lib/gamedata/object_base.txt#L88-L91",
+            "src/z-color.c#L69-L122",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object.txt#L1559-L1570",
+            "src/obj-make.c#L520-L564",
+            "src/obj-init.c#L2687-L2702",
+            "src/obj-make.c#L655-L711"
+          ],
+          "planned_path": "/angband-catalog/crowns/jewel-encrusted-crown-of-numenor/"
+        },
+        {
+          "identity": "crown:massive-iron-crown-of-morgoth",
+          "item": "Massive Iron Crown of Morgoth",
+          "wp_id": 2943,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2425,
+            2440
+          ],
+          "directives": [
+            "name:of Morgoth",
+            "base-object:crown:Massive Iron Crown",
+            "level:100",
+            "weight:400",
+            "cost:10000000",
+            "alloc:0:100 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "flags:PROT_CONF | SEE_INVIS | TELEPATHY | PROT_FEAR | STICKY",
+            "values:STR[50] | INT[50] | WIS[50] | DEX[50] | CON[50] | INFRA[50]",
+            "values:LIGHT[1]",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+            "values:RES_LIGHT[1] | RES_DARK[1] | RES_NEXUS[1] | RES_NETHER[1]",
+            "desc:Containing much of the power of he who once was mightiest among the Ainur,",
+            "desc: this plain iron crown has mounted upon it the two remaining Silmarils,",
+            "desc: greatest treasures of Middle-Earth."
+          ],
+          "inactive_directives": [],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2425-L2440",
+            "lib/gamedata/object_base.txt#L88-L91",
+            "src/z-color.c#L69-L122",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object.txt#L5289-L5297",
+            "src/obj-make.c#L520-L564",
+            "src/obj-init.c#L2687-L2702",
+            "src/mon-make.c#L794-L825",
+            "lib/gamedata/monster.txt#L14762-L14779"
+          ],
+          "planned_path": "/angband-catalog/crowns/massive-iron-crown-of-morgoth/"
+        }
+      ],
+      "excluded": "Massive Iron Crown backing kind is not a standalone collectible, represented by the fixed artifact which uses Morgoth’s quest drop path. Commented-out drain mana and Analyze on Númenor are not active. Artifact durability is not wearer resistance."
     },
     {
       "class": "Shields",
@@ -5475,7 +5753,7 @@
   ],
   "queue_next": [
     "Swords, Hafted Weapons, and Polearms",
-    "Boots, Gloves, Helms, Crowns, Shields, Cloaks, Soft Armor, Hard Armor, and Dragon Armor",
+    "Boots, Gloves, Helms, Shields, Cloaks, Soft Armor, Hard Armor, and Dragon Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Food and Mushrooms",
@@ -5485,7 +5763,7 @@
     "Character Classes, Races, Stores, Quests, and Ego Items",
     "Reconcile fixed artifact cross-index and other native entries/exclusions"
   ],
-  "verification": "Rings: all 36 QA draft pages read back through rendered WordPress REST view; Catalog Detail template, Ring breadcrumbs and Property / Details verified. Both QA draft indexes and exact sidebar section CAS read back; no visual browser claim or production changes.",
+  "verification": "Crowns: all seven QA drafts passed rendered WordPress REST checks for approved Catalog Detail template, complete Breadcrumb Trail, Property / Details tables, and pack-neutral content. Class index, shared sidebar and Fixed Artifacts cross-index read back. No browser visual or production verification.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -5791,6 +6069,21 @@
           2926
         ],
         "individual_detail_total": 106
+      },
+      {
+        "date": "2026-12-17",
+        "category": "Crowns",
+        "added": 7,
+        "ids": [
+          2942,
+          2947,
+          2949,
+          2944,
+          2945,
+          2950,
+          2943
+        ],
+        "individual_detail_total": 113
       }
     ]
   },
@@ -5820,47 +6113,18 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-17",
-    "group": "Rings",
+    "group": "Crowns",
     "qa_ids": [
-      2895,
-      2894,
-      2896,
-      2897,
-      2898,
-      2893,
-      2900,
-      2904,
-      2901,
-      2902,
-      2903,
-      2899,
-      2910,
-      2905,
-      2907,
-      2908,
-      2909,
-      2906,
-      2911,
-      2914,
-      2912,
-      2913,
-      2915,
-      2916,
-      2917,
-      2919,
-      2922,
-      2921,
-      2920,
-      2918,
-      2923,
-      2927,
-      2925,
-      2928,
-      2924,
-      2926
+      2942,
+      2947,
+      2949,
+      2944,
+      2945,
+      2950,
+      2943
     ],
-    "count": 106,
-    "sidebar_content_hash": "3ea09ea00bdfef8ab14ea8378af71669829705b8",
+    "count": 113,
+    "sidebar_content_hash": "10b3b06125bbecfe2bb1cbde83d4e08842636d6f",
     "owner_blobs": {
       "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
       "wiki-content-and-publishing-architecture": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
