@@ -9583,6 +9583,490 @@
       ],
       "configuration_type": "Monster Race Filters",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Gods",
+      "wp_id": 3732,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3732&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/gods/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GodGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GodsMetadata.cs",
+        "AngbandOS.Core/Singletons/God.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GodGameConfiguration"
+      ],
+      "configuration_type": "Gods",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Long Name",
+      "wp_id": 3735,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3735&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/gods-long-name/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GodGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GodsMetadata.cs",
+        "AngbandOS.Core/Singletons/God.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GodGameConfiguration",
+        "GodGameConfiguration.LongName"
+      ],
+      "configuration_type": "Gods",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Short Name",
+      "wp_id": 3736,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3736&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/gods-short-name/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GodGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GodsMetadata.cs",
+        "AngbandOS.Core/Singletons/God.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GodGameConfiguration",
+        "GodGameConfiguration.ShortName"
+      ],
+      "configuration_type": "Gods",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Favor Description",
+      "wp_id": 3741,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3741&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/gods-favor-description/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GodGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GodsMetadata.cs",
+        "AngbandOS.Core/Singletons/God.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GodGameConfiguration",
+        "GodGameConfiguration.FavorDescription"
+      ],
+      "configuration_type": "Gods",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Patrons",
+      "wp_id": 3733,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3733&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/patrons/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PatronsMetadata.cs",
+        "AngbandOS.Core/Singletons/Patron.cs",
+        "AngbandOS.Core/Scripts/GainLevelRewardScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Rewards/GainAblReward.cs",
+        "AngbandOS.Core/Rewards/LoseAblReward.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "PatronGameConfiguration"
+      ],
+      "configuration_type": "Patrons",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Long Name",
+      "wp_id": 3737,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3737&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/patrons-long-name/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PatronsMetadata.cs",
+        "AngbandOS.Core/Singletons/Patron.cs",
+        "AngbandOS.Core/Scripts/GainLevelRewardScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Rewards/GainAblReward.cs",
+        "AngbandOS.Core/Rewards/LoseAblReward.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "PatronGameConfiguration",
+        "PatronGameConfiguration.LongName"
+      ],
+      "configuration_type": "Patrons",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Preferred Ability Binding Key",
+      "wp_id": 3742,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3742&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/patrons-preferred-ability-binding-key/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PatronsMetadata.cs",
+        "AngbandOS.Core/Singletons/Patron.cs",
+        "AngbandOS.Core/Scripts/GainLevelRewardScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Rewards/GainAblReward.cs",
+        "AngbandOS.Core/Rewards/LoseAblReward.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "PatronGameConfiguration",
+        "PatronGameConfiguration.PreferredAbilityBindingKey"
+      ],
+      "configuration_type": "Patrons",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Reward Binding Keys",
+      "wp_id": 3739,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3739&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/patrons-reward-binding-keys/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PatronsMetadata.cs",
+        "AngbandOS.Core/Singletons/Patron.cs",
+        "AngbandOS.Core/Scripts/GainLevelRewardScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Rewards/GainAblReward.cs",
+        "AngbandOS.Core/Rewards/LoseAblReward.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "PatronGameConfiguration",
+        "PatronGameConfiguration.RewardBindingKeys"
+      ],
+      "configuration_type": "Patrons",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Short Name",
+      "wp_id": 3740,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3740&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/patrons-short-name/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PatronGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PatronsMetadata.cs",
+        "AngbandOS.Core/Singletons/Patron.cs",
+        "AngbandOS.Core/Scripts/GainLevelRewardScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Rewards/GainAblReward.cs",
+        "AngbandOS.Core/Rewards/LoseAblReward.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "PatronGameConfiguration",
+        "PatronGameConfiguration.ShortName"
+      ],
+      "configuration_type": "Patrons",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Towns",
+      "wp_id": 3734,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3734&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character",
+      "wp_id": 3738,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3738&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns-char/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration",
+        "TownGameConfiguration.Char"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "House Price",
+      "wp_id": 3744,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3744&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns-house-price/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration",
+        "TownGameConfiguration.HousePrice"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name",
+      "wp_id": 3743,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3743&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns-name/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration",
+        "TownGameConfiguration.Name"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Factory Names",
+      "wp_id": 3745,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3745&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns-store-factory-names/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration",
+        "TownGameConfiguration.StoreFactoryNames"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Escorted Here",
+      "wp_id": 3749,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3749&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns-can-be-escorted-here/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration",
+        "TownGameConfiguration.CanBeEscortedHere"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Allow Startup Town",
+      "wp_id": 3747,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3747&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns-allow-startup-town/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration",
+        "TownGameConfiguration.AllowStartupTown"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Dungeon",
+      "wp_id": 3748,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3748&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns-dungeon-name/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration",
+        "TownGameConfiguration.DungeonName"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Unused Store Lots Are Graveyards",
+      "wp_id": 3746,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3746&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/towns-unused-store-lots-are-graveyards/",
+      "SourceCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "VerifiedCommitSha": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "GeneratedDate": "2026-12-18T11:46:40.097Z",
+      "VerifiedDate": "2026-12-18T11:46:40.097Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TownGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TownsMetadata.cs",
+        "AngbandOS.Core/Singletons/Town.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/HireAnEscortScript.cs",
+        "AngbandOS.Core/Scripts/BuyHouseScript.cs",
+        "AngbandOS.Core/Models/StandardDungeonGenerator.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "TownGameConfiguration",
+        "TownGameConfiguration.UnusedStoreLotsAreGraveyards"
+      ],
+      "configuration_type": "Towns",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -9592,16 +10076,16 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T11:18:04.120Z",
+    "last_checked": "2026-12-18T11:46:40.097Z",
     "latest_batch": {
       "types": [
-        "Projectile Scripts",
-        "Summon Scripts",
-        "Monster Race Filters"
+        "Gods",
+        "Patrons",
+        "Towns"
       ],
-      "article_count": 32,
-      "sidebar_hash": "64cf21bc13f11b76a6322896569366ec216e6cf6",
-      "source_commit": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+      "article_count": 18,
+      "sidebar_hash": "4fa3b8475adb95c49b9e6f8d15869c3e727d7cc4",
+      "source_commit": "2b96d6def65d04fe45df897c9560c3d4297401cb",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -9646,8 +10130,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, scoped index and sidebar verification; no signed-in browser, live engine, native WordPress custom-field or production verification."
     },
-    "type_count": 77,
-    "property_count": 309
+    "type_count": 80,
+    "property_count": 324
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -10884,6 +11368,60 @@
         "Any Monster Race Binding Keys",
         "Any Monster Spell Binding Keys"
       ]
+    },
+    "Gods": {
+      "overview": 3732,
+      "property_pages": [
+        3735,
+        3736,
+        3741
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Long Name",
+        "Short Name",
+        "Favor Description"
+      ]
+    },
+    "Patrons": {
+      "overview": 3733,
+      "property_pages": [
+        3737,
+        3742,
+        3739,
+        3740
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Long Name",
+        "Preferred Ability Binding Key",
+        "Reward Binding Keys",
+        "Short Name"
+      ]
+    },
+    "Towns": {
+      "overview": 3734,
+      "property_pages": [
+        3738,
+        3744,
+        3743,
+        3745,
+        3749,
+        3747,
+        3748,
+        3746
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Character",
+        "House Price",
+        "Name",
+        "Store Factory Names",
+        "Can Be Escorted Here",
+        "Allow Startup Town",
+        "Dungeon",
+        "Unused Store Lots Are Graveyards"
+      ]
     }
   },
   "verification_notes": {
@@ -11056,6 +11594,15 @@
     ],
     "Monster Race Filters": [
       "All three annotations are documented but have getter-only schema and no editor collection/load path at source pin. Runtime code-defined base behavior and override distinction documented."
+    ],
+    "Gods": [
+      "Favor Description is a formatted journal suffix with an optional adjusted-standing value, not a rule or bonus. Identity names and saved favor state are separated from reward Patron."
+    ],
+    "Patrons": [
+      "The preferred ability is used by gain and loss ability rewards, not by reward position selection. All first 20 positions must be supplied; the separate mutation roll occurs after selection."
+    ],
+    "Towns": [
+      "Can Be Escorted Here and Unused Store Lots Are Graveyards are exposed, but neither configured value is copied by the runtime constructor. Explicit Startup Town Name bypasses the random pool. House Price is an input to the purchase service, not a new building."
     ]
   },
   "configuration_inventory": {
@@ -11064,7 +11611,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "40e962e206b3c80a93bf41e46516b60e213dc34c",
+    "last_compared_pin": "2b96d6def65d04fe45df897c9560c3d4297401cb",
     "comparison": "GitHub compare from the 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
