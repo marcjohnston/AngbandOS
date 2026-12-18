@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T19:09:40.798Z",
+  "verified_at": "2026-12-18T19:44:55.825Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "5f6d2041e5f49bd22eec017ea3799c55944fe3e9",
+    "sidebar_hash": "4aaf888c90ca3edcf418aa9b8a0ac6ffc56594f4",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "4994e62d520636cc86e84e6e7b9572d3d4f0b0d2"
+    "sidebar_content_hash": "4aaf888c90ca3edcf418aa9b8a0ac6ffc56594f4"
   },
   "legacy_templates": {
     "888": "article",
@@ -562,6 +562,93 @@
           "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs",
           "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs"
         ]
+      },
+      {
+        "title": "GameConfiguration",
+        "slug": "game-configuration",
+        "wp_id": 4981,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4981&preview=true",
+        "status": "draft",
+        "members": 124,
+        "source_artifact": "wiki/api-reference/game-configuration-and-support-api.json",
+        "SourceCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "VerifiedCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/GameServer.cs",
+          "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs"
+        ]
+      },
+      {
+        "title": "ExpressionTypeConverter",
+        "slug": "expression-type-converter",
+        "wp_id": 4979,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4979&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/game-configuration-and-support-api.json",
+        "SourceCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "VerifiedCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "source_files": [
+          "AngbandOS.Core.Expressions/ExpressionTypeConverter.cs",
+          "AngbandOS.Core.Expressions/Expression.cs"
+        ]
+      },
+      {
+        "title": "MinimizeOptions",
+        "slug": "minimize-options",
+        "wp_id": 4978,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4978&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/game-configuration-and-support-api.json",
+        "SourceCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "VerifiedCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "source_files": [
+          "AngbandOS.Core.Expressions/MinimizeOptions.cs",
+          "AngbandOS.Core.Expressions/DivisionInfixExpression.cs",
+          "AngbandOS.Core.Expressions/Expression.cs"
+        ]
+      },
+      {
+        "title": "ConfigurationForeignKeyAttribute",
+        "slug": "configuration-foreign-key-attribute",
+        "wp_id": 4982,
+        "namespace": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "assembly": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4982&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/game-configuration-and-support-api.json",
+        "SourceCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "VerifiedCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationForeignKeyAttribute.cs",
+          "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs"
+        ]
+      },
+      {
+        "title": "ConfigurationCategoryAttribute",
+        "slug": "configuration-category-attribute",
+        "wp_id": 4980,
+        "namespace": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "assembly": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4980&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/game-configuration-and-support-api.json",
+        "SourceCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "VerifiedCommitSha": "57c95c58bbb453fedd817d9d323514ec6c51b1c9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCategoryAttribute.cs",
+          "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -570,11 +657,13 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "GameConfiguration",
-      "ExpressionTypeConverter",
-      "MinimizeOptions",
-      "ConfigurationForeignKeyAttribute",
-      "ConfigurationCategoryAttribute"
+      "GameDetails",
+      "BackgroundImageEnum",
+      "MusicTrackEnum",
+      "SoundEffectEnum",
+      "NonDirectionalProjectileModeEnum",
+      "IntegerToDecimalExpressionTypeConverter",
+      "DecimalToIntegerExpressionTypeConverter"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -585,24 +674,27 @@
       "wiki/api-reference/starter-api.json",
       "wiki/api-reference/host-contracts-api.json",
       "wiki/api-reference/grammar-and-metadata-api.json",
-      "wiki/api-reference/expression-nodes-and-annotations-api.json"
+      "wiki/api-reference/expression-nodes-and-annotations-api.json",
+      "wiki/api-reference/game-configuration-and-support-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/expression-nodes-and-annotations-api.json",
-      "verified_at": "2026-12-18T19:09:40.798Z",
-      "new_types": 7,
-      "new_members": 38,
-      "type_count": 26,
-      "member_count": 131,
-      "scope": "Expression nodes and configuration annotations verified on QA and linked. GameConfiguration source inventory staged separately, not counted or linked until its reference is verified."
+      "source": "wiki/api-reference/game-configuration-and-support-api.json",
+      "verified_at": "2026-12-18T19:44:55.825Z",
+      "new_types": 5,
+      "new_members": 136,
+      "type_count": 31,
+      "member_count": 267,
+      "scope": "GameConfiguration: 120 properties and four constructor/method declarations on one QA type page; four supporting types completed. Exact content and rendered checks, linked index and sidebar. No runtime execution or production changes."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
       "properties": 120,
       "methods_and_constructors": 4,
       "collection_annotations": 91,
-      "state": "source inventory verified, no WordPress draft counted",
-      "source_pin": "d77156e18607ebb10b971335458721fda48179eb"
+      "state": "Full reference verified and linked on Wiki QA",
+      "source_pin": "d77156e18607ebb10b971335458721fda48179eb",
+      "wp_id": 4981,
+      "current_source_pin": "57c95c58bbb453fedd817d9d323514ec6c51b1c9"
     }
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
