@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T20:13:52.769Z",
+  "verified_at": "2026-12-18T20:44:31.884Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "08166efbec924a7c27231e5aa5f3b95171a5c582",
+    "sidebar_hash": "2c954f4a3909fe899135ae91e76e2eb0552721c6",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "08166efbec924a7c27231e5aa5f3b95171a5c582"
+    "sidebar_content_hash": "2c954f4a3909fe899135ae91e76e2eb0552721c6"
   },
   "legacy_templates": {
     "888": "article",
@@ -770,6 +770,143 @@
           "AngbandOS.Core.Expressions/DecimalToIntegerExpressionTypeConverter.cs",
           "AngbandOS.Core.Expressions/Expression.cs"
         ]
+      },
+      {
+        "title": "ReplayVerificationFailureException",
+        "slug": "replay-verification-failure-exception",
+        "wp_id": 5109,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5109&preview=true",
+        "status": "draft",
+        "members": 0,
+        "source_artifact": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+        "SourceCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "VerifiedCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "source_files": [
+          "AngbandOS.Interface/Exceptions/ReplayVerificationFailureException.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
+      },
+      {
+        "title": "InvalidStepSeedReplayVerificationFailureException",
+        "slug": "invalid-step-seed-replay-verification-failure-exception",
+        "wp_id": 5110,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5110&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+        "SourceCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "VerifiedCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "source_files": [
+          "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
+      },
+      {
+        "title": "ColorEnum",
+        "slug": "color-enum",
+        "wp_id": 5112,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5112&preview=true",
+        "status": "draft",
+        "members": 32,
+        "source_artifact": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+        "SourceCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "VerifiedCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "source_files": [
+          "AngbandOS.Interface/Enums/ColorEnum.cs",
+          "AngbandOS.Interface/PrintLine.cs"
+        ]
+      },
+      {
+        "title": "JustificationsEnum",
+        "slug": "justifications-enum",
+        "wp_id": 5111,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5111&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+        "SourceCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "VerifiedCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "source_files": [
+          "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+        ]
+      },
+      {
+        "title": "IntegerFactorParser",
+        "slug": "integer-factor-parser",
+        "wp_id": 5116,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5116&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+        "SourceCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "VerifiedCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "source_files": [
+          "AngbandOS.Core.Expressions/IntegerFactorParser.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs",
+          "AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs"
+        ]
+      },
+      {
+        "title": "DecimalFactorParser",
+        "slug": "decimal-factor-parser",
+        "wp_id": 5113,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5113&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+        "SourceCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "VerifiedCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "source_files": [
+          "AngbandOS.Core.Expressions/DecimalFactorParser.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs",
+          "AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs"
+        ]
+      },
+      {
+        "title": "BooleanFactorParser",
+        "slug": "boolean-factor-parser",
+        "wp_id": 5114,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5114&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+        "SourceCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "VerifiedCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "source_files": [
+          "AngbandOS.Core.Expressions/BooleanFactorParser.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs"
+        ]
+      },
+      {
+        "title": "ParenthesisFactorParser",
+        "slug": "parenthesis-factor-parser",
+        "wp_id": 5115,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5115&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+        "SourceCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "VerifiedCommitSha": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+        "source_files": [
+          "AngbandOS.Core.Expressions/ParenthesisFactorParser.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -778,14 +915,14 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ReplayVerificationFailureException",
-      "InvalidStepSeedReplayVerificationFailureException",
-      "ColorEnum",
-      "JustificationsEnum",
-      "IntegerFactorParser",
-      "DecimalFactorParser",
-      "BooleanFactorParser",
-      "ParenthesisFactorParser"
+      "IdentifierFactorParser",
+      "SymbolSet",
+      "ParenthesisExpression",
+      "AdditionInfixOperator",
+      "SubtractionInfixOperator",
+      "MultiplicationInfixOperator",
+      "DivisionInfixOperator",
+      "EqualsInfixOperator"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -798,16 +935,17 @@
       "wiki/api-reference/grammar-and-metadata-api.json",
       "wiki/api-reference/expression-nodes-and-annotations-api.json",
       "wiki/api-reference/game-configuration-and-support-api.json",
-      "wiki/api-reference/viewport-cues-and-converters-api.json"
+      "wiki/api-reference/viewport-cues-and-converters-api.json",
+      "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/viewport-cues-and-converters-api.json",
-      "verified_at": "2026-12-18T20:13:52.769Z",
-      "new_types": 7,
-      "new_members": 163,
-      "type_count": 38,
-      "member_count": 430,
-      "scope": "GameDetails, viewport and projectile mode enums including 126 exact sound identifiers, plus two expression converters. Exact drafts and render, linked type index and sidebar verified. No media playback or runtime execution."
+      "source": "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
+      "verified_at": "2026-12-18T20:44:31.884Z",
+      "new_types": 8,
+      "new_members": 53,
+      "type_count": 46,
+      "member_count": 483,
+      "scope": "Replay verification exceptions, display palette and text-justification enums, and four expression factor parsers. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
