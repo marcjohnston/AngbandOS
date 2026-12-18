@@ -1010,12 +1010,35 @@
     },
     {
       "name": "CyAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 4215,
       "release_date": null,
       "research_files": [],
       "latest_evidence_gap": "AngbandPlus catalogue supplies no current download; historical RogueBasin entry points to the old Blueyonder variant archive, lists 0.3.2, and does not establish gameplay on its own.",
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-18",
+      "description": "Historical cyberpunk-themed Angband variant with versions 0.3.0 and 0.3.2 in archival records.",
+      "author": null,
+      "current_maintainer": null,
+      "current_version": "0.3.2 (latest verified in reviewed records)",
+      "release_date_precision": "Unknown; 0.3.2 build documented in an Amiga port report on 2002-02-09, not an original release date.",
+      "last_maintained_date": null,
+      "parent_variant": null,
+      "classification": "Historical cyberpunk Angband variant. Exact upstream version unverified.",
+      "sources": [
+        {
+          "label": "Contemporary Amiga port report, February 9, 2002",
+          "url": "https://www.amiga-news.de/de/news/archiv/NewHardSoft/?frm_onlyTitle=&frm_pageType=days&frm_perPage=3&frm_start=3051"
+        },
+        {
+          "label": "Arkham Manor archive index: CyAngband 0.3.0 and 0.3.2",
+          "url": "https://arkhammanor.com/rpgbase/RLdb.html"
+        },
+        {
+          "label": "AngbandPlus variant index",
+          "url": "https://nickmcconnell.github.io/AngbandPlus/"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4215&preview=true"
     },
     {
       "name": "D11Angband",
@@ -6092,10 +6115,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 134,
-    "linked_profiles": 134,
-    "latest_batch": "batch_57",
-    "verified": "134 linked QA profiles. Verified Gerband draft raw and rendered, plus scoped exact directory and sidebar readback. No archived binary or production testing."
+    "canonical_children": 135,
+    "linked_profiles": 135,
+    "latest_batch": "batch_58",
+    "verified": "CyAngband draft and scoped directory/sidebar readback verified. Name, version evidence and original debut kept separate."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -6983,5 +7006,14 @@
       "Markdowns/wiki-wordpress-rendering-standard.md": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
     },
     "verification": "134 linked QA profiles. Verified Gerband draft raw and rendered, plus scoped exact directory and sidebar readback. No archived binary or production testing."
+  },
+  "batch_58": {
+    "scope": "CyAngband historical build documentation. Remaining unverified candidates retained, no filler pages.",
+    "page_ids": [
+      4215
+    ],
+    "sidebar_content_hash_at_write": "1d6ba82b181ce2df9bb3f348282f72904c1381b5",
+    "verification": "CyAngband draft and scoped directory/sidebar readback verified. Name, version evidence and original debut kept separate.",
+    "computed_linked_tracker_entries": 134
   }
 }
