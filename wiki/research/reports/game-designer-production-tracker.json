@@ -2644,6 +2644,564 @@
       ],
       "configuration_type": "Race Genders",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Date Widgets",
+      "wp_id": 3200,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3200&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/date-widgets/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DateWidget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "DateWidgetGameConfiguration",
+        "DateWidgetGameConfiguration.DateValueName",
+        "DateWidgetGameConfiguration.Color",
+        "DateWidgetGameConfiguration.X",
+        "DateWidgetGameConfiguration.Y",
+        "DateWidgetGameConfiguration.Width",
+        "DateWidgetGameConfiguration.JustificationEnumValue",
+        "DateWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Date Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Date Value Name",
+      "wp_id": 3203,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3203&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/date-widgets-date-value-name/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DateWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "DateWidgetGameConfiguration.DateValueName"
+      ],
+      "configuration_type": "Date Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3206,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3206&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/date-widgets-color/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Singletons/DateWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "DateWidgetGameConfiguration.Color"
+      ],
+      "configuration_type": "Date Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3205,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3205&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/date-widgets-x/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DateWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "DateWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Date Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3204,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3204&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/date-widgets-y/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DateWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "DateWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Date Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3208,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3208&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/date-widgets-width/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DateWidget.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "DateWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Date Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3209,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3209&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/date-widgets-justification/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DateWidget.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "DateWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "Date Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3207,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3207&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/date-widgets-change-tracker-names/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DateWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/DateWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "DateWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Date Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Label Widgets",
+      "wp_id": 3201,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3201&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/label-widgets/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/LabelWidget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "LabelWidgetGameConfiguration",
+        "LabelWidgetGameConfiguration.Text",
+        "LabelWidgetGameConfiguration.Color",
+        "LabelWidgetGameConfiguration.X",
+        "LabelWidgetGameConfiguration.Y",
+        "LabelWidgetGameConfiguration.Width",
+        "LabelWidgetGameConfiguration.JustificationEnumValue",
+        "LabelWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Label Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Text",
+      "wp_id": 3210,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3210&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/label-widgets-text/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/LabelWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "LabelWidgetGameConfiguration.Text"
+      ],
+      "configuration_type": "Label Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3212,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3212&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/label-widgets-color/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Singletons/LabelWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "LabelWidgetGameConfiguration.Color"
+      ],
+      "configuration_type": "Label Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3211,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3211&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/label-widgets-x/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/LabelWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "LabelWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Label Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3213,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3213&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/label-widgets-y/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/LabelWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "LabelWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Label Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3215,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3215&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/label-widgets-width/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/LabelWidget.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "LabelWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Label Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3214,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3214&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/label-widgets-justification/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/LabelWidget.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "LabelWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "Label Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3216,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3216&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/label-widgets-change-tracker-names/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/LabelWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/LabelWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "LabelWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Label Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Time Widgets",
+      "wp_id": 3202,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3202&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/time-widgets/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TimeWidget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TimeWidgetGameConfiguration",
+        "TimeWidgetGameConfiguration.DateAndTimeValueName",
+        "TimeWidgetGameConfiguration.Color",
+        "TimeWidgetGameConfiguration.X",
+        "TimeWidgetGameConfiguration.Y",
+        "TimeWidgetGameConfiguration.Width",
+        "TimeWidgetGameConfiguration.JustificationEnumValue",
+        "TimeWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Time Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Date And Time Value Name",
+      "wp_id": 3218,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3218&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/time-widgets-date-and-time-value-name/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TimeWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TimeWidgetGameConfiguration.DateAndTimeValueName"
+      ],
+      "configuration_type": "Time Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3219,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3219&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/time-widgets-color/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Singletons/TimeWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TimeWidgetGameConfiguration.Color"
+      ],
+      "configuration_type": "Time Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3220,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3220&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/time-widgets-x/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TimeWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TimeWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Time Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3217,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3217&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/time-widgets-y/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TimeWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TimeWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Time Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3222,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3222&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/time-widgets-width/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TimeWidget.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TimeWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Time Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3223,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3223&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/time-widgets-justification/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TimeWidget.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TimeWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "Time Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3221,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3221&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/time-widgets-change-tracker-names/",
+      "SourceCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "VerifiedCommitSha": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "GeneratedDate": "2026-12-18T03:17:37.591Z",
+      "VerifiedDate": "2026-12-18T03:17:37.591Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/TimeWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TimeWidgetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TimeWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Time Widgets",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -2653,16 +3211,16 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T02:48:06.521Z",
+    "last_checked": "2026-12-18T03:17:37.591Z",
     "latest_batch": {
       "types": [
-        "Genders",
-        "Physical Attribute Sets",
-        "Race Genders"
+        "Date Widgets",
+        "Label Widgets",
+        "Time Widgets"
       ],
-      "article_count": 15,
-      "sidebar_hash": "912526130086d3f02ffa48540a391854e5423c4c",
-      "source_commit": "335e4e2c64827750798cf89023620ed111cbce99",
+      "article_count": 24,
+      "sidebar_hash": "d5bbd938b628206b806c970be36cc33ef8a46be8",
+      "source_commit": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
       "owner_blobs": {
         "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
         "wiki-table-of-contents-standard": "c2794e95a98e6d5335e7b79a1667f818c1dce5be",
@@ -2675,14 +3233,15 @@
         "wiki-color-standard": "c9bba189eb28f9c7d5608fd24df2bf548d48ac0d",
         "wiki-asset-namespace-standard": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
       },
-      "scope": "Exact saved draft content, rendered breadcrumbs, Property / Description, source references, scoped index and sidebar all checked. No signed-in visual or runtime play verification.",
+      "scope": "Exact stored draft and rendered field/breadcrumb coverage; scoped sidebar/index checked. No signed-in visual or runtime play test.",
       "notes": [
-        "The birth menu uses Title and does not filter its choices by Can Be Randomly Selected.",
-        "The Race/Gender pair chooses one weighted physical profile for both measurements. Range settings are standard deviations; below one yields the corresponding base."
+        "Date renders MMM d and Time h:mmtt from configured game-value providers; neither reads the Wiki timestamp.",
+        "Date and Time configuration omission uses Background (enum zero); Label has explicit White.",
+        "Null width uses current text length and the default formatter clips or pads; configured change trackers are separate from the value binding."
       ]
     },
-    "type_count": 23,
-    "property_count": 85
+    "type_count": 26,
+    "property_count": 106
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -3044,6 +3603,72 @@
         "Race Binding Key",
         "Gender Binding Key",
         "Physical Attributes Weighted Random Bindings"
+      ]
+    },
+    "Date Widgets": {
+      "overview": 3200,
+      "property_pages": [
+        3203,
+        3206,
+        3205,
+        3204,
+        3208,
+        3209,
+        3207
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Date Value Name",
+        "Color",
+        "X",
+        "Y",
+        "Width",
+        "Justification",
+        "Change Tracker Names"
+      ]
+    },
+    "Label Widgets": {
+      "overview": 3201,
+      "property_pages": [
+        3210,
+        3212,
+        3211,
+        3213,
+        3215,
+        3214,
+        3216
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Text",
+        "Color",
+        "X",
+        "Y",
+        "Width",
+        "Justification",
+        "Change Tracker Names"
+      ]
+    },
+    "Time Widgets": {
+      "overview": 3202,
+      "property_pages": [
+        3218,
+        3219,
+        3220,
+        3217,
+        3222,
+        3223,
+        3221
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Date And Time Value Name",
+        "Color",
+        "X",
+        "Y",
+        "Width",
+        "Justification",
+        "Change Tracker Names"
       ]
     }
   },
