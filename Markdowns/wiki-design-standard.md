@@ -23,7 +23,7 @@ The sections may have different navigation trees and subject-specific illustrati
 
 ## 2. Color standard
 
-The [AngbandOS Wiki Master Color Standard](wiki-color-standard.md) is the sole authority for the approved RGB colors and mandatory image color validation. It supersedes all earlier palettes. No gradients, continuous tonal ranges, or interpolated source colors are permitted. Catalog item illustrations may use the [one-word named-color exception](wiki-color-standard.md#named-color-exception-for-catalog-item-illustrations) only for selective light-tint highlights; keep the original linework, trim, stitching, and transparent exterior. The original `Wiki Mock.webp` is a layout reference only.
+The [AngbandOS Wiki Master Color Standard](wiki-color-standard.md) is the sole authority for the approved RGB colors and mandatory image color validation. It supersedes all earlier palettes. No gradients, continuous tonal ranges, or interpolated source colors are permitted. Catalog item illustrations may use the [one-word named-color exception](wiki-color-standard.md#named-color-exception-for-catalog-item-illustrations) under the target-region, approximately 90% coverage rule; keep the original linework, trim, stitching, and transparent exterior. Use unique illustrations by default. The Blue and Multi-Hued Dragon Scale Mail pair may share the underlying scale-mail drawing and differ by recoloring; that approval does not extend to other assets. The original `Wiki Mock.webp` is a layout reference only.
 
 Maintain readable contrast, subtle decorative textures and thin asymmetrical linework where specified. [Asset format and preservation](wiki-asset-namespace-standard.md) and [transparency](wiki-color-standard.md) have separate owners.
 

@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Master Color Standard
 
-**Version:** 2.7
+**Version:** 2.8
 **Status:** Authoritative color standard
 **Scope:** WordPress Wiki only. The separate Game Site remains strictly grayscale.
 
@@ -27,11 +27,13 @@ The following ten exact RGB colors are approved for general Wiki use. The origin
 
 ## Named-color exception for Catalog item illustrations
 
-An item illustration may use exactly one exception word from the item's displayed name when that word expressly identifies its color. A hyphenated term counts as one word. The limit is one name word, not one hue: **Blue** permits pale blue highlights on Blue Dragon Scale Mail; **Multi-hued** permits several light hues on Multi-hued Dragon Scale Mail. A color merely inferred from lore, appearance, or effects does not qualify.
+An item illustration may use exactly one exception word from the item's displayed name when that word expressly identifies color. A hyphenated term counts as one word. The limit is one name word, not one hue: **Blue** permits a blue tint on the scales of Blue Dragon Scale Mail; **Multi-Hued** permits multiple distinct tints on the scales of Multi-Hued Dragon Scale Mail. Color inferred only from lore, appearance, or effects does not qualify.
 
-Apply the allowed hue or hues as **light tints on selected highlights only**, comparable in restraint to the fixed-artifact hover tint. Do not recolor the entire item, add a tint to the background, or replace the original graphite outlines, hatching, or shadows. Keep neutrals on untinted details. For dragon scale mail, preserve the sepia neckline, waist and hem trim, arm openings, and stitching; the pale tint belongs on selected scale highlights. Preserve the master alpha. This does not expand the general Wiki palette or change the fixed-artifact TOC greens, screenshots, trading cards, or the Game Site.
+**Target approximately 90% color coverage on the part named or implied by the color word, not on the entire illustration.** Use pale or restrained washes over that material without flattening the pencil and charcoal drawing. For scale mail the test region is the scale faces; leave neckline, straps, buckles, waist and hem trim, arm openings, stitching and laces sepia. For a blue-tailed lizard the test region is the tail, not the body. Leave other material and the background outside the exception. Retain clear graphite outlines, hatching, neutral detail and transparent exterior. The remaining area within the target part can carry neutral highlights and overlap shadows.
 
-Use a discrete set of light tint swatches and record the one exception word and exact RGB values with the specific approved asset. In validation, allow the extra swatches only on the intended highlight regions of that asset. The base whitelist still applies elsewhere; opacity and parchment-compositing checks still apply.
+For quality review, measure visible pixels within a recorded mask of the named part, or report the coverage as a representative sample if the mask is approximate. Exclude unrelated materials and transparent background from the denominator. Count allowed hue pixels against other pixels in that same region; for **Multi-Hued**, count the approved hues together, not 90% per hue. Record the classification method and representative results. Confirm visually at intended Wiki size on parchment that the named color reads first on its intended part and that the trim and linework remain distinct. The 90% figure is an artistic target, not a substitute for that visual check.
+
+Use a discrete set of tint swatches and record the exception word and approved RGB values for the asset. The base whitelist still applies outside the target part. Preserve master alpha and validate both transparency and the palette before installing any approved PNG. This exception does not change the general palette, TOC greens, screenshots, trading cards or Game Site.
 
 ## Mandatory restrictions and validation
 
