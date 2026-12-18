@@ -249,8 +249,122 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Unique landscape-free illustration for the Angband fantasy game Wiki, at 220 px featured size. The given lantern is STYLE ONLY, not subject. Renaissance object study, dark disciplined short sepia hatching, crisp outline, no smudging, no glossy style, no stray marks, no paper, no floor plane, no vignette shading, no letters, no frame, no labels, no exploded view, no dimensions. Use only warm parchment sepia palette family and true alpha exterior and in open gaps. Leave generous margins all around. Full native PNG. One stylized short mithril bolt from an imaginary dungeon, resting across a compact ancient leather slip with an embossed clasp, steep diagonal composition. Show only shape and ornate literary character, no instruction or functional detail."
       }
+    },
+    {
+      "title": "Mithril Shot",
+      "page_id": 2649,
+      "media_id": 4422,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-mithril-shot.png",
+      "master_commit": "8f2123b924eff0320a007ed5f026917d85f9207c",
+      "master_sha256": "9b27fe4dd1efed5a250652470eb912a9a2c8fec7933b00c1054312c6ae438f59",
+      "master_blob": "5cc146c6c54b2151c1ab9b14146535f4baa62dfb",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique transparent illustration for an Angband fantasy wiki catalog, legible at 220 px. The furnished lantern is only a guide to line quality. Renaissance hard-pencil / dark charcoal object study with closely spaced short, crisp warm sepia hatch strokes, precise defined outside contour, no smudge, no paper, no framing, no labels, no floor, no ground shadow, no gloss, no loose marks, no haze. Transparent surroundings and true transparent interior gaps. Leave generous outer margins, nothing clipped. Three small polished fantasy-metal spheres of nearly equal size, in a compact staggered triangle, clean bright cream graphite glints with minute etched hatching, and crisp silhouettes. No container."
+      }
+    },
+    {
+      "title": "Rounded Pebble",
+      "page_id": 2648,
+      "media_id": 4420,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-rounded-pebble.png",
+      "master_commit": "8f2123b924eff0320a007ed5f026917d85f9207c",
+      "master_sha256": "39e896687f8c83d7e5afe3de507df7dcc69e913ec9acaf2c913e9a628995937d",
+      "master_blob": "340d0bee682c37dcc71bc6103f58e1bdb057d7fa",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique transparent illustration for an Angband fantasy wiki catalog, legible at 220 px. The furnished lantern is only a guide to line quality. Renaissance hard-pencil / dark charcoal object study with closely spaced short, crisp warm sepia hatch strokes, precise defined outside contour, no smudge, no paper, no framing, no labels, no floor, no ground shadow, no gloss, no loose marks, no haze. Transparent surroundings and true transparent interior gaps. Leave generous outer margins, nothing clipped. One smooth oval river pebble in three-quarter view, flattened organically with two tiny mineral speckles and gently mottled hatch shading, a simple archaeological natural history specimen. No other objects."
+      }
+    },
+    {
+      "title": "Seeker Arrow",
+      "page_id": 2653,
+      "media_id": 4419,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-seeker-arrow.png",
+      "master_commit": "8f2123b924eff0320a007ed5f026917d85f9207c",
+      "master_sha256": "ca1bee36775bf6956352b72a0588f429d21bd21863a81851466892a29a44da50",
+      "master_blob": "f19e2ad293e152633a8b555cd3e187526426829b",
+      "width": 2172,
+      "height": 724,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique transparent illustration for an Angband fantasy wiki catalog, legible at 220 px. The furnished lantern is only a guide to line quality. Renaissance hard-pencil / dark charcoal object study with closely spaced short, crisp warm sepia hatch strokes, precise defined outside contour, no smudge, no paper, no framing, no labels, no floor, no ground shadow, no gloss, no loose marks, no haze. Transparent surroundings and true transparent interior gaps. Leave generous outer margins, nothing clipped. One fictional fantasy inventory arrow angled lower-left to upper-right, long elegant taper to the shaft and narrow curved feathered silhouette. Use a few simple decorative bands and make it visually distinct from a squat bolt. Single artistic object study only, no mechanics, technical details, scale or diagram."
+      }
+    },
+    {
+      "title": "Seeker Bolt",
+      "page_id": 2654,
+      "media_id": 4421,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-seeker-bolt.png",
+      "master_commit": "8f2123b924eff0320a007ed5f026917d85f9207c",
+      "master_sha256": "560b9330e1a51e4b31e2c05b5bf97dbefa236698bfb8e66f1a87e3dd3e9a4cca",
+      "master_blob": "4728b2fd4863535696aa2134ff1e4bc188a3c27f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique transparent illustration for an Angband fantasy wiki catalog, legible at 220 px. The furnished lantern is only a guide to line quality. Renaissance hard-pencil / dark charcoal object study with closely spaced short, crisp warm sepia hatch strokes, precise defined outside contour, no smudge, no paper, no framing, no labels, no floor, no ground shadow, no gloss, no loose marks, no haze. Transparent surroundings and true transparent interior gaps. Leave generous outer margins, nothing clipped. One clearly short, stout fictional fantasy inventory bolt nearly horizontal with its tip upper right; compact straight feathered tail, stocky silhouette and lightly incised ornamental band. Single artistic object study only, no mechanics, technical details, scale or diagram."
+      }
+    },
+    {
+      "title": "Amulets",
+      "page_id": 1750,
+      "media_id": 4423,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-amulets.png",
+      "master_commit": "8f2123b924eff0320a007ed5f026917d85f9207c",
+      "master_sha256": "a6bf08993b90f53e562f5bc3268fdf99104b4a457dcdb5fccae6e14ab6922cf5",
+      "master_blob": "1437a6c65c142c461651aef85afcd42eb65fa588",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique transparent illustration for an Angband fantasy wiki catalog, legible at 220 px. The furnished lantern is only a guide to line quality. Renaissance hard-pencil / dark charcoal object study with closely spaced short, crisp warm sepia hatch strokes, precise defined outside contour, no smudge, no paper, no framing, no labels, no floor, no ground shadow, no gloss, no loose marks, no haze. Transparent surroundings and true transparent interior gaps. Leave generous outer margins, nothing clipped. Three very distinct antique fantasy amulets arranged with air between them like a compact Renaissance jeweler's study: looped bronze round disk, teardrop stone cradled by leaves, and knotted rectangular relic. Fine necklaces naturally curving but not tangled or cut off. Only sepia tones."
+      }
+    },
+    {
+      "title": "Adornment",
+      "page_id": 2103,
+      "media_id": 4424,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-adornment.png",
+      "master_commit": "8f2123b924eff0320a007ed5f026917d85f9207c",
+      "master_sha256": "eb131d49f39a919f070e58673177bb01a07fbaca70e8a7359a8be5008ee0785b",
+      "master_blob": "644ad7aedac74832024c287fc86e376074c187a6",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique transparent illustration for an Angband fantasy wiki catalog, legible at 220 px. The furnished lantern is only a guide to line quality. Renaissance hard-pencil / dark charcoal object study with closely spaced short, crisp warm sepia hatch strokes, precise defined outside contour, no smudge, no paper, no framing, no labels, no floor, no ground shadow, no gloss, no loose marks, no haze. Transparent surroundings and true transparent interior gaps. Leave generous outer margins, nothing clipped. A simple purely decorative antique pendant, one oblong cabochon in a scalloped petal-like surround hanging from a fine smoothly curved necklace, with whimsy but no magical aura or signs. Only sepia tones."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Mithril Shot #2649, then Rounded Pebble, Seeker Arrow, and Seeker Bolt"
+  "next_in_order": "Amulets: Devotion #2104, then remaining missing featured images in verified TOC order"
 }
