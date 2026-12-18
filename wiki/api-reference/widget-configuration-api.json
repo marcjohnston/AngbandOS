@@ -1,0 +1,789 @@
+{
+  "source_commit": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+  "verified_commit": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+  "scope": "Seven text and range widget configuration classes plus the non-composite configuration key base class and interface. Runtime bindings, date/time formats, threshold validation, and fallbacks checked against Core.",
+  "wordpress_parent": 4613,
+  "verification": "Exact QA edit block markup and rendered declarations/source links; matching hierarchy, template and draft status; index and scoped sidebar verified. No runtime execution.",
+  "types": [
+    {
+      "title": "NonCompositeSingletonGameConfiguration",
+      "slug": "non-composite-singleton-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+      "source_blob": "0192e705affe24fff7b6dd094bb173df656028f9",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4",
+      "kind": "Abstract class",
+      "decl": "public abstract class NonCompositeSingletonGameConfiguration : IGetKeyGameConfiguration",
+      "summary": "Base class for configuration records identified by a single key.",
+      "remarks": "The getter falls back only for null, not the empty string. It uses the concrete runtime type name for the fallback. This API does not validate uniqueness.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs#L4-L7",
+          "Configuration key interface"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Key",
+          "line": 12,
+          "signature": "public virtual string? Key { get; set; } = null;",
+          "description": "Optional explicit key, initialized to null.",
+          "anchor": "key"
+        },
+        {
+          "title": "GetKey",
+          "line": 20,
+          "signature": "public string GetKey { get; }",
+          "description": "Returns Key unless it is null; otherwise returns the concrete type name.",
+          "anchor": "getkey"
+        }
+      ],
+      "example": null,
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › NonCompositeSingletonGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Base class for configuration records identified by a single key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public abstract class NonCompositeSingletonGameConfiguration : IGetKeyGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Abstract class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#key\">Key</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#getkey\">GetKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"key\"} -->\n<h3 class=\"wp-block-heading\" id=\"key\">Key</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? Key { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional explicit key, initialized to null.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"getkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"getkey\">GetKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public string GetKey { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Returns Key unless it is null; otherwise returns the concrete type name.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The getter falls back only for null, not the empty string. It uses the concrete runtime type name for the fallback. This API does not validate uniqueness.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/IGetKeyGameConfiguration.cs#L4-L7\">Configuration key interface</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5328,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "DateWidgetGameConfiguration",
+      "slug": "date-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+      "source_blob": "406652087fb7d60ffd92745dbca128afc40d2fbb",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class DateWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Displays a date from a bound date-and-time value.",
+      "remarks": "The runtime calls ToString(\"MMM d\") using its current culture, then applies justification.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/DateWidget.cs#L34-L38",
+          "Runtime binding and validation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/DateWidget.cs#L77-L82",
+          "Runtime display behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "DateValueName",
+          "line": 10,
+          "signature": "public virtual string DateValueName { get; set; }",
+          "description": "Repository key resolved as IDateAndTimeValue. The date widget uses its date portion for display.",
+          "anchor": "datevaluename"
+        },
+        {
+          "title": "Color",
+          "line": 15,
+          "signature": "public virtual ColorEnum Color { get; set; }",
+          "description": "Text color sent to the widget renderer. The property has no initializer in this class.",
+          "anchor": "color"
+        },
+        {
+          "title": "X",
+          "line": 20,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal coordinate at which the runtime widget draws.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 25,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical coordinate at which the runtime widget draws.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 30,
+          "signature": "public virtual int? Width { get; set; } = null;",
+          "description": "Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.",
+          "anchor": "width"
+        },
+        {
+          "title": "JustificationEnumValue",
+          "line": 35,
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "description": "Selects the justification resolved during binding. The initializer is LeftJustification.",
+          "anchor": "justificationenumvalue"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 40,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "description": "Optional change-tracker keys resolved during binding, not a list of arbitrary properties.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "example": null,
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DateWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Displays a date from a bound date-and-time value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class DateWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#datevaluename\">DateValueName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#justificationenumvalue\">JustificationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"datevaluename\"} -->\n<h3 class=\"wp-block-heading\" id=\"datevaluename\">DateValueName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string DateValueName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key resolved as IDateAndTimeValue. The date widget uses its date portion for display.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text color sent to the widget renderer. The property has no initializer in this class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Width { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"justificationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"justificationenumvalue\">JustificationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the justification resolved during binding. The initializer is LeftJustification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional change-tracker keys resolved during binding, not a list of arbitrary properties.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L40\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime calls ToString(\"MMM d\") using its current culture, then applies justification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/DateWidget.cs#L34-L38\">Runtime binding and validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/DateWidget.cs#L77-L82\">Runtime display behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5329,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "TimeWidgetGameConfiguration",
+      "slug": "time-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+      "source_blob": "09a316a90c855df711d1768c122e9f6d5a275def",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class TimeWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Displays a time from a bound date-and-time value.",
+      "remarks": "The runtime calls ToString(\"h:mmtt\") using its current culture, then applies justification.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/TimeWidget.cs#L73-L78",
+          "Runtime binding and validation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/TimeWidget.cs#L100-L106",
+          "Runtime display behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "DateAndTimeValueName",
+          "line": 10,
+          "signature": "public virtual string DateAndTimeValueName { get; set; }",
+          "description": "Repository key resolved as IDateAndTimeValue. The time widget formats the time portion.",
+          "anchor": "dateandtimevaluename"
+        },
+        {
+          "title": "Color",
+          "line": 15,
+          "signature": "public virtual ColorEnum Color { get; set; }",
+          "description": "Text color sent to the widget renderer. The property has no initializer in this class.",
+          "anchor": "color"
+        },
+        {
+          "title": "X",
+          "line": 20,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal coordinate at which the runtime widget draws.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 25,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical coordinate at which the runtime widget draws.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 30,
+          "signature": "public virtual int? Width { get; set; } = null;",
+          "description": "Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.",
+          "anchor": "width"
+        },
+        {
+          "title": "JustificationEnumValue",
+          "line": 35,
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "description": "Selects the justification resolved during binding. The initializer is LeftJustification.",
+          "anchor": "justificationenumvalue"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 40,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "description": "Optional change-tracker keys resolved during binding, not a list of arbitrary properties.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "example": null,
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › TimeWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Displays a time from a bound date-and-time value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class TimeWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#dateandtimevaluename\">DateAndTimeValueName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#justificationenumvalue\">JustificationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"dateandtimevaluename\"} -->\n<h3 class=\"wp-block-heading\" id=\"dateandtimevaluename\">DateAndTimeValueName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string DateAndTimeValueName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key resolved as IDateAndTimeValue. The time widget formats the time portion.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text color sent to the widget renderer. The property has no initializer in this class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Width { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"justificationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"justificationenumvalue\">JustificationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the justification resolved during binding. The initializer is LeftJustification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional change-tracker keys resolved during binding, not a list of arbitrary properties.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L40\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime calls ToString(\"h:mmtt\") using its current culture, then applies justification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/TimeWidget.cs#L73-L78\">Runtime binding and validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/TimeWidget.cs#L100-L106\">Runtime display behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5330,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "IntWidgetGameConfiguration",
+      "slug": "int-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+      "source_blob": "19fa201f1d1d0d2c17aecc867c6ec1720e1187a6",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L12",
+      "kind": "Class",
+      "decl": "public class IntWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Displays the text form of a value from a bound integer provider.",
+      "remarks": "The runtime reads GetIntValue, calls ToString(), then applies justification.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/IntWidget.cs#L67-L73",
+          "Runtime binding and validation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/IntWidget.cs#L94-L100",
+          "Runtime display behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "IntValueName",
+          "line": 24,
+          "signature": "public virtual string IntValueName { get; set; }",
+          "description": "Key of the IIntValue bound by the widget. For a maximum-based widget this is the current value, not the maximum.",
+          "anchor": "intvaluename"
+        },
+        {
+          "title": "Color",
+          "line": 36,
+          "signature": "public virtual ColorEnum Color { get; set; }",
+          "description": "Text color sent to the widget renderer. The property has no initializer in this class.",
+          "anchor": "color"
+        },
+        {
+          "title": "X",
+          "line": 48,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal coordinate at which the runtime widget draws.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 60,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical coordinate at which the runtime widget draws.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 73,
+          "signature": "public virtual int? Width { get; set; } = null;",
+          "description": "Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.",
+          "anchor": "width"
+        },
+        {
+          "title": "JustificationEnumValue",
+          "line": 85,
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "description": "Selects the justification resolved during binding. The initializer is LeftJustification.",
+          "anchor": "justificationenumvalue"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 98,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "description": "Optional change-tracker keys resolved during binding, not a list of arbitrary properties.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "example": null,
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › IntWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Displays the text form of a value from a bound integer provider.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class IntWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#intvaluename\">IntValueName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#justificationenumvalue\">JustificationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"intvaluename\"} -->\n<h3 class=\"wp-block-heading\" id=\"intvaluename\">IntValueName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string IntValueName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Key of the IIntValue bound by the widget. For a maximum-based widget this is the current value, not the maximum.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L24\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text color sent to the widget renderer. The property has no initializer in this class.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L36\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L48\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L60\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Width { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L73\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"justificationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"justificationenumvalue\">JustificationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the justification resolved during binding. The initializer is LeftJustification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L85\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional change-tracker keys resolved during binding, not a list of arbitrary properties.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L98\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime reads GetIntValue, calls ToString(), then applies justification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs#L12\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/IntWidget.cs#L67-L73\">Runtime binding and validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/IntWidget.cs#L94-L100\">Runtime display behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5331,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "LabelWidgetGameConfiguration",
+      "slug": "label-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+      "source_blob": "19bbb33327359634d93e45f59410158153a8bc85",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class LabelWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Displays the configured literal string.",
+      "remarks": "The constructor copies Text. Render justifies that string; it does not resolve a value-provider key.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/LabelWidget.cs#L15-L25",
+          "Runtime binding and validation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/LabelWidget.cs#L101-L107",
+          "Runtime display behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Text",
+          "line": 10,
+          "signature": "public virtual string Text { get; set; }",
+          "description": "The literal text displayed by the label widget.",
+          "anchor": "text"
+        },
+        {
+          "title": "Color",
+          "line": 15,
+          "signature": "public virtual ColorEnum Color { get; set; } = ColorEnum.White;",
+          "description": "Text color sent to the widget renderer. Initialized to White.",
+          "anchor": "color"
+        },
+        {
+          "title": "X",
+          "line": 20,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal coordinate at which the runtime widget draws.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 25,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical coordinate at which the runtime widget draws.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 30,
+          "signature": "public virtual int? Width { get; set; } = null;",
+          "description": "Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.",
+          "anchor": "width"
+        },
+        {
+          "title": "JustificationEnumValue",
+          "line": 35,
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "description": "Selects the justification resolved during binding. The initializer is LeftJustification.",
+          "anchor": "justificationenumvalue"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 40,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "description": "Optional change-tracker keys resolved during binding, not a list of arbitrary properties.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "example": null,
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › LabelWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Displays the configured literal string.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class LabelWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#text\">Text</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#justificationenumvalue\">JustificationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"text\"} -->\n<h3 class=\"wp-block-heading\" id=\"text\">Text</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Text { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The literal text displayed by the label widget.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text color sent to the widget renderer. Initialized to White.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Width { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"justificationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"justificationenumvalue\">JustificationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the justification resolved during binding. The initializer is LeftJustification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional change-tracker keys resolved during binding, not a list of arbitrary properties.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L40\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The constructor copies Text. Render justifies that string; it does not resolve a value-provider key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/LabelWidget.cs#L15-L25\">Runtime binding and validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/LabelWidget.cs#L101-L107\">Runtime display behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5332,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "StringWidgetGameConfiguration",
+      "slug": "string-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+      "source_blob": "da87d6854539ae47e4357774b2088a96d0749109",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class StringWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Displays text from a bound string provider.",
+      "remarks": "The runtime uses the bound GetStringValue, then applies justification without adding a date or number format.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/StringWidget.cs#L37-L44",
+          "Runtime binding and validation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/StringWidget.cs#L81-L87",
+          "Runtime display behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "StringValueName",
+          "line": 10,
+          "signature": "public virtual string StringValueName { get; set; }",
+          "description": "Key of the IStringValue resolved by the runtime widget.",
+          "anchor": "stringvaluename"
+        },
+        {
+          "title": "Color",
+          "line": 15,
+          "signature": "public virtual ColorEnum Color { get; set; } = ColorEnum.White;",
+          "description": "Text color sent to the widget renderer. Initialized to White.",
+          "anchor": "color"
+        },
+        {
+          "title": "X",
+          "line": 20,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal coordinate at which the runtime widget draws.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 25,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical coordinate at which the runtime widget draws.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 31,
+          "signature": "public virtual int? Width { get; set; } = null;",
+          "description": "Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.",
+          "anchor": "width"
+        },
+        {
+          "title": "JustificationEnumValue",
+          "line": 36,
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "description": "Selects the justification resolved during binding. The initializer is LeftJustification.",
+          "anchor": "justificationenumvalue"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 41,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "description": "Optional change-tracker keys resolved during binding, not a list of arbitrary properties.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "example": null,
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › StringWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Displays text from a bound string provider.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class StringWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#stringvaluename\">StringValueName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#justificationenumvalue\">JustificationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"stringvaluename\"} -->\n<h3 class=\"wp-block-heading\" id=\"stringvaluename\">StringValueName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string StringValueName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Key of the IStringValue resolved by the runtime widget.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text color sent to the widget renderer. Initialized to White.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Width { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L31\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"justificationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"justificationenumvalue\">JustificationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the justification resolved during binding. The initializer is LeftJustification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L36\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional change-tracker keys resolved during binding, not a list of arbitrary properties.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L41\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The runtime uses the bound GetStringValue, then applies justification without adding a date or number format.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/StringWidget.cs#L37-L44\">Runtime binding and validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/StringWidget.cs#L81-L87\">Runtime display behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5333,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "RangedWidgetGameConfiguration",
+      "slug": "ranged-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+      "source_blob": "74cfb9a283dcb0bbded91f3460b00a1ed72cdb89",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class RangedWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Selects display text and color for a bound integer using absolute thresholds.",
+      "remarks": "The binding check requires strictly descending start values, despite an ascending-order source comment. The runtime uses the first threshold met, so the highest qualifying threshold wins. Unsorted or duplicate thresholds raise Exception during binding (not property assignment).",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/RangedWidget.cs#L44-L55",
+          "Runtime binding and validation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/RangedWidget.cs#L125-L153",
+          "Runtime display behavior"
+        ],
+        [
+          "AngbandOS.Core/Game.cs#L15786-L15796",
+          "Adjacent range comparison"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Ranges",
+          "line": 19,
+          "signature": "public virtual (int startValue, string textToRender, ColorEnum color)[] Ranges { get; set; }",
+          "description": "Array of (startValue, textToRender, color) entries, in strictly descending startValue order. A threshold is inclusive.",
+          "anchor": "ranges"
+        },
+        {
+          "title": "IntValueName",
+          "line": 24,
+          "signature": "public virtual string IntValueName { get; set; }",
+          "description": "Key of the IIntValue bound by the widget. For a maximum-based widget this is the current value, not the maximum.",
+          "anchor": "intvaluename"
+        },
+        {
+          "title": "DefaultText",
+          "line": 29,
+          "signature": "public virtual string DefaultText { get; set; } = \"\";",
+          "description": "Text used when no start threshold matches; initialized to an empty string.",
+          "anchor": "defaulttext"
+        },
+        {
+          "title": "DefaultColor",
+          "line": 34,
+          "signature": "public virtual ColorEnum DefaultColor { get; set; } = ColorEnum.White;",
+          "description": "Color used when no range matches. Initialized to White.",
+          "anchor": "defaultcolor"
+        },
+        {
+          "title": "X",
+          "line": 39,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal coordinate at which the runtime widget draws.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 44,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical coordinate at which the runtime widget draws.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 49,
+          "signature": "public virtual int? Width { get; set; } = null;",
+          "description": "Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.",
+          "anchor": "width"
+        },
+        {
+          "title": "JustificationEnumValue",
+          "line": 54,
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "description": "Selects the justification resolved during binding. The initializer is LeftJustification.",
+          "anchor": "justificationenumvalue"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 59,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "description": "Optional change-tracker keys resolved during binding, not a list of arbitrary properties.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "example": "For thresholds 10 and 0, provide 10 first. A value of 11 selects threshold 10; −1 uses the fallback.",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › RangedWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Selects display text and color for a bound integer using absolute thresholds.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class RangedWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#ranges\">Ranges</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#intvaluename\">IntValueName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#defaulttext\">DefaultText</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#defaultcolor\">DefaultColor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#justificationenumvalue\">JustificationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ranges\"} -->\n<h3 class=\"wp-block-heading\" id=\"ranges\">Ranges</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (int startValue, string textToRender, ColorEnum color)[] Ranges { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Array of (startValue, textToRender, color) entries, in strictly descending startValue order. A threshold is inclusive.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L19\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"intvaluename\"} -->\n<h3 class=\"wp-block-heading\" id=\"intvaluename\">IntValueName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string IntValueName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Key of the IIntValue bound by the widget. For a maximum-based widget this is the current value, not the maximum.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L24\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"defaulttext\"} -->\n<h3 class=\"wp-block-heading\" id=\"defaulttext\">DefaultText</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string DefaultText { get; set; } = \"\";</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Text used when no start threshold matches; initialized to an empty string.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L29\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"defaultcolor\"} -->\n<h3 class=\"wp-block-heading\" id=\"defaultcolor\">DefaultColor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum DefaultColor { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Color used when no range matches. Initialized to White.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L34\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L39\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L44\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Width { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L49\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"justificationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"justificationenumvalue\">JustificationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the justification resolved during binding. The initializer is LeftJustification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L54\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional change-tracker keys resolved during binding, not a list of arbitrary properties.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L59\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The binding check requires strictly descending start values, despite an ascending-order source comment. The runtime uses the first threshold met, so the highest qualifying threshold wins. Unsorted or duplicate thresholds raise Exception during binding (not property assignment).</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>For thresholds 10 and 0, provide 10 first. A value of 11 selects threshold 10; −1 uses the fallback.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/RangedWidget.cs#L44-L55\">Runtime binding and validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/RangedWidget.cs#L125-L153\">Runtime display behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Game.cs#L15786-L15796\">Adjacent range comparison</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5334,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "MaxRangedWidgetGameConfiguration",
+      "slug": "max-ranged-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+      "source_blob": "4830d205d01bbeab1d3257d56261a176d7e01d41",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class MaxRangedWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Selects display text and color for a bound integer relative to a bound maximum.",
+      "remarks": "Percentages must be strictly descending; the widget uses the first threshold met. It divides maximum × percentage by 100 and increments the quotient only for a positive remainder (rounds up for nonnegative inputs). Missing match: numeric text and DefaultColor. In a matching tuple, null text preserves numeric display. Unsorted or duplicate percentages raise Exception during binding.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/MaxRangedWidget.cs#L72-L104",
+          "Runtime binding and validation"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MaxRangedWidget.cs#L129-L175",
+          "Runtime display behavior"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Ranges",
+          "line": 19,
+          "signature": "public virtual (int percentage, string? text, ColorEnum color)[] Ranges { get; set; }",
+          "description": "Array of (percentage, text, color) entries, in strictly descending percentage order. A null text uses the current integer’s text.",
+          "anchor": "ranges"
+        },
+        {
+          "title": "DefaultColor",
+          "line": 24,
+          "signature": "public virtual ColorEnum DefaultColor { get; set; }",
+          "description": "Color used when no range matches. No initializer is declared.",
+          "anchor": "defaultcolor"
+        },
+        {
+          "title": "MaxIntValueName",
+          "line": 29,
+          "signature": "public virtual string MaxIntValueName { get; set; }",
+          "description": "Key of the IIntValue that supplies the maximum used to scale percentage thresholds.",
+          "anchor": "maxintvaluename"
+        },
+        {
+          "title": "IntValueName",
+          "line": 34,
+          "signature": "public virtual string IntValueName { get; set; }",
+          "description": "Key of the IIntValue bound by the widget. For a maximum-based widget this is the current value, not the maximum.",
+          "anchor": "intvaluename"
+        },
+        {
+          "title": "X",
+          "line": 39,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal coordinate at which the runtime widget draws.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 44,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical coordinate at which the runtime widget draws.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 49,
+          "signature": "public virtual int? Width { get; set; } = null;",
+          "description": "Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.",
+          "anchor": "width"
+        },
+        {
+          "title": "JustificationEnumValue",
+          "line": 54,
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "description": "Selects the justification resolved during binding. The initializer is LeftJustification.",
+          "anchor": "justificationenumvalue"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 59,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "description": "Optional change-tracker keys resolved during binding, not a list of arbitrary properties.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "example": "With a maximum of 7, a 50% threshold is 4. A current value of 3 does not qualify; 4 does.",
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MaxRangedWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Selects display text and color for a bound integer relative to a bound maximum.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class MaxRangedWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#ranges\">Ranges</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#defaultcolor\">DefaultColor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#maxintvaluename\">MaxIntValueName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#intvaluename\">IntValueName</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#justificationenumvalue\">JustificationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"ranges\"} -->\n<h3 class=\"wp-block-heading\" id=\"ranges\">Ranges</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual (int percentage, string? text, ColorEnum color)[] Ranges { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Array of (percentage, text, color) entries, in strictly descending percentage order. A null text uses the current integer’s text.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L19\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"defaultcolor\"} -->\n<h3 class=\"wp-block-heading\" id=\"defaultcolor\">DefaultColor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum DefaultColor { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Color used when no range matches. No initializer is declared.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L24\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"maxintvaluename\"} -->\n<h3 class=\"wp-block-heading\" id=\"maxintvaluename\">MaxIntValueName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string MaxIntValueName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Key of the IIntValue that supplies the maximum used to scale percentage thresholds.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L29\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"intvaluename\"} -->\n<h3 class=\"wp-block-heading\" id=\"intvaluename\">IntValueName</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string IntValueName { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Key of the IIntValue bound by the widget. For a maximum-based widget this is the current value, not the maximum.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L34\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L39\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical coordinate at which the runtime widget draws.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L44\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Width { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional display width in characters. With null, the runtime passes the rendered text’s length to its justification formatter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L49\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"justificationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"justificationenumvalue\">JustificationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Selects the justification resolved during binding. The initializer is LeftJustification.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L54\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional change-tracker keys resolved during binding, not a list of arbitrary properties.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L59\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Percentages must be strictly descending; the widget uses the first threshold met. It divides maximum × percentage by 100 and increments the quotient only for a positive remainder (rounds up for nonnegative inputs). Missing match: numeric text and DefaultColor. In a matching tuple, null text preserves numeric display. Unsorted or duplicate percentages raise Exception during binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>With a maximum of 7, a 50% threshold is 4. A current value of 3 does not qualify; 4 does.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/MaxRangedWidget.cs#L72-L104\">Runtime binding and validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core/Singletons/MaxRangedWidget.cs#L129-L175\">Runtime display behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5336,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "IGetKeyGameConfiguration",
+      "slug": "iget-key-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs",
+      "source_blob": "b512a85644015364f252c0f8100cb43ff4dac662",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs#L4",
+      "kind": "Interface",
+      "decl": "public interface IGetKeyGameConfiguration",
+      "summary": "The get-only key contract for configuration records.",
+      "remarks": "Implementations decide how to construct their key. The interface itself defines no validation or default value.",
+      "refs": [],
+      "members": [
+        {
+          "title": "GetKey",
+          "line": 6,
+          "signature": "string GetKey { get; }",
+          "description": "The configuration record’s key as supplied by its implementation.",
+          "anchor": "getkey"
+        }
+      ],
+      "example": null,
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › IGetKeyGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>The get-only key contract for configuration records.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public interface IGetKeyGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Interface</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#getkey\">GetKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"getkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"getkey\">GetKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>string GetKey { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The configuration record’s key as supplied by its implementation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/IGetKeyGameConfiguration.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Implementations decide how to construct their key. The interface itself defines no validation or default value.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/IGetKeyGameConfiguration.cs#L4\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/de6eba49fe7ad8cf1ddb97b285f3f4587447d99b\">de6eba4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5335,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    }
+  ]
+}
