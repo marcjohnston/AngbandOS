@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T05:37:09.192Z",
+  "updated": "2026-12-18",
   "parent_page": 1677,
   "queue_state": "in-progress",
   "sidebar_seed_count": 115,
@@ -215,10 +215,31 @@
     },
     {
       "name": "AngbandTK",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3372,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Tim Baker",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Tim Baker",
+      "current_version": "2.9.2r3",
+      "parent_variant": "Angband",
+      "qa_status": "draft",
+      "earliest_documented_version": {
+        "version": "2.8.2a1",
+        "date": "1997-12-13",
+        "public_release_confirmed": false
+      },
+      "last_documented_port_release": "2009-05-08",
+      "source_evidence": {
+        "first": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/AngbandTk/tk/doc/changes.html#282a1",
+        "last": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/AngbandTk/tk/doc/changes.html#292r3",
+        "engine": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/AngbandTk/lib/file/news.txt",
+        "author": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/tk/doc/about.html",
+        "interface": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/tk/doc/interface.html",
+        "archive": "https://nickmcconnell.github.io/AngbandPlus/omnibandtk.html"
+      },
+      "scope_note": "Distinct versioned GUI port. OmnibandTk 1.5 is the bundle preserving these four ports, not a fifth game. Archive commit date does not establish original release or maintenance."
     },
     {
       "name": "Angband-tr",
@@ -3301,10 +3322,31 @@
     },
     {
       "name": "OAngbandTK",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3374,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Tim Baker",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Tim Baker",
+      "current_version": "0.5.1r3",
+      "parent_variant": "OAngband",
+      "qa_status": "draft",
+      "earliest_documented_version": {
+        "version": "0.3.2r1",
+        "date": "1999-03-07",
+        "public_release_confirmed": false
+      },
+      "last_documented_port_release": "2009-05-08",
+      "source_evidence": {
+        "first": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/OAngbandTk/tk/doc/changes.html#032r1",
+        "last": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/OAngbandTk/tk/doc/changes.html#051r3",
+        "engine": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/OAngbandTk/lib/file/news.txt",
+        "author": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/tk/doc/about.html",
+        "interface": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/tk/doc/interface.html",
+        "archive": "https://nickmcconnell.github.io/AngbandPlus/omnibandtk.html"
+      },
+      "scope_note": "Distinct versioned GUI port. OmnibandTk 1.5 is the bundle preserving these four ports, not a fifth game. Archive commit date does not establish original release or maintenance."
     },
     {
       "name": "Oposband",
@@ -4868,10 +4910,31 @@
     },
     {
       "name": "ZangbandTK",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
-      "research_files": []
+      "disposition": "qa-draft-linked",
+      "wp_id": 3373,
+      "release_date": "1998-06-18",
+      "research_files": [],
+      "author": "Tim Baker",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Tim Baker",
+      "current_version": "2.4.0r6",
+      "parent_variant": "Zangband",
+      "qa_status": "draft",
+      "earliest_documented_version": {
+        "version": "public beta",
+        "date": "1998-06-18",
+        "public_release_confirmed": true
+      },
+      "last_documented_port_release": "2009-05-08",
+      "source_evidence": {
+        "first": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/ZAngbandTk/tk/doc/changes.html#beta",
+        "last": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/ZAngbandTk/tk/doc/changes.html#240r6",
+        "engine": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/ZAngbandTk/lib/file/news.txt",
+        "author": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/tk/doc/about.html",
+        "interface": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/tk/doc/interface.html",
+        "archive": "https://nickmcconnell.github.io/AngbandPlus/omnibandtk.html"
+      },
+      "scope_note": "Distinct versioned GUI port. OmnibandTk 1.5 is the bundle preserving these four ports, not a fifth game. Archive commit date does not establish original release or maintenance."
     },
     {
       "name": "Zceband",
@@ -4973,6 +5036,34 @@
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2087&preview=true",
       "last_checked": "2026-12-17",
       "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
+    },
+    {
+      "name": "KAngbandTK",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3371,
+      "release_date": null,
+      "author": "Tim Baker",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Tim Baker",
+      "current_version": "2.9.2r3",
+      "parent_variant": "KAngband",
+      "qa_status": "draft",
+      "earliest_documented_version": {
+        "version": "2.8.3r1",
+        "date": "1998-09-17",
+        "public_release_confirmed": false
+      },
+      "last_documented_port_release": "2009-05-08",
+      "source_evidence": {
+        "first": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/KAngbandTk/tk/doc/changes.html#283r1",
+        "last": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/KAngbandTk/tk/doc/changes.html#292r3",
+        "engine": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/variant/KAngbandTk/lib/file/news.txt",
+        "author": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/tk/doc/about.html",
+        "interface": "https://github.com/NickMcConnell/AngbandPlus/blob/f240e049dcb422aca3ae45dfee3ca81b82705d67/tk/doc/interface.html",
+        "archive": "https://nickmcconnell.github.io/AngbandPlus/omnibandtk.html"
+      },
+      "scope_note": "Distinct versioned GUI port. OmnibandTk 1.5 is the bundle preserving these four ports, not a fifth game. Archive commit date does not establish original release or maintenance."
     }
   ],
   "batch_1": {
@@ -5016,10 +5107,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 108,
-    "linked_profiles": 108,
-    "latest_batch": "batch_48",
-    "verified": "108 distinct Wiki QA child profiles. Latest two drafts verified in edit and view context with source notes and final breadcrumb; both links verified in directory and scoped sidebar, unrelated sidebar unchanged. Signed-in browser layout and archived binaries not tested. No production changes."
+    "canonical_children": 112,
+    "linked_profiles": 112,
+    "latest_batch": "batch_49",
+    "verified": "112 linked Wiki QA profiles. Four Tim Baker Tcl/Tk ports verified as separate builds under one preservation bundle; four drafts verified in edit and view context, exact scoped sidebar and directory read back. Archived binaries and signed-in layout not tested."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5757,5 +5848,17 @@
       }
     ],
     "verification": "108 distinct Wiki QA child profiles. Latest two drafts verified in edit and view context with source notes and final breadcrumb; both links verified in directory and scoped sidebar, unrelated sidebar unchanged. Signed-in browser layout and archived binaries not tested. No production changes."
+  },
+  "batch_49": {
+    "scope": "AngbandTK, KAngbandTK, OAngbandTK, ZangbandTK",
+    "page_ids": [
+      3374,
+      3373,
+      3372,
+      3371
+    ],
+    "sidebar_content_hash_at_write": "2d0441f9e3a9cacb559efc266b9fd3c0508baca2",
+    "verification": "112 linked Wiki QA profiles. Four Tim Baker Tcl/Tk ports verified as separate builds under one preservation bundle; four drafts verified in edit and view context, exact scoped sidebar and directory read back. Archived binaries and signed-in layout not tested.",
+    "source_archive_commit": "f240e049dcb422aca3ae45dfee3ca81b82705d67"
   }
 }
