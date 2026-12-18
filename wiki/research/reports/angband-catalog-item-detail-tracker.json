@@ -31727,7 +31727,7 @@
     {
       "class": "Spells",
       "parent_id": 1891,
-      "articles": 148,
+      "articles": 163,
       "records": [
         {
           "identity": "Druid:Creature Dominion:Bear Form",
@@ -33800,6 +33800,216 @@
           "kind": "spell",
           "status": "draft",
           "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Into the Shadows:Seek Battle",
+          "item": "Seek Battle (Blackguard)",
+          "wp_id": 5234,
+          "slug": "blackguard-into-the-shadows-seek-battle",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1631,
+            1635
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Into the Shadows:Berserk Strength",
+          "item": "Berserk Strength (Blackguard)",
+          "wp_id": 5237,
+          "slug": "blackguard-into-the-shadows-berserk-strength",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1637,
+            1645
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Into the Shadows:Whirlwind Attack",
+          "item": "Whirlwind Attack (Blackguard)",
+          "wp_id": 5236,
+          "slug": "blackguard-into-the-shadows-whirlwind-attack",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1647,
+            1653
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Into the Shadows:Shatter Stone",
+          "item": "Shatter Stone (Blackguard)",
+          "wp_id": 5235,
+          "slug": "blackguard-into-the-shadows-shatter-stone",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1655,
+            1659
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Into the Shadows:Leap into Battle",
+          "item": "Leap into Battle (Blackguard)",
+          "wp_id": 5238,
+          "slug": "blackguard-into-the-shadows-leap-into-battle",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1661,
+            1667
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Into the Shadows:Grim Purpose",
+          "item": "Grim Purpose (Blackguard)",
+          "wp_id": 5239,
+          "slug": "blackguard-into-the-shadows-grim-purpose",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1669,
+            1676
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Fear and Torment:Maim Foe",
+          "item": "Maim Foe (Blackguard)",
+          "wp_id": 5241,
+          "slug": "blackguard-fear-and-torment-maim-foe",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1680,
+            1686
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Fear and Torment:Howl of the Damned",
+          "item": "Howl of the Damned (Blackguard)",
+          "wp_id": 5240,
+          "slug": "blackguard-fear-and-torment-howl-of-the-damned",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1688,
+            1694
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Fear and Torment:Relentless Taunting",
+          "item": "Relentless Taunting (Blackguard)",
+          "wp_id": 5243,
+          "slug": "blackguard-fear-and-torment-relentless-taunting",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1696,
+            1700
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Fear and Torment:Venom",
+          "item": "Venom (Blackguard)",
+          "wp_id": 5242,
+          "slug": "blackguard-fear-and-torment-venom",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1702,
+            1705
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Fear and Torment:Werewolf Form",
+          "item": "Werewolf Form (Blackguard)",
+          "wp_id": 5244,
+          "slug": "blackguard-fear-and-torment-werewolf-form",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1707,
+            1710
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Deadly Powers:Bloodlust",
+          "item": "Bloodlust (Blackguard)",
+          "wp_id": 5246,
+          "slug": "blackguard-deadly-powers-bloodlust",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1714,
+            1719
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Deadly Powers:Unholy Reprieve",
+          "item": "Unholy Reprieve (Blackguard)",
+          "wp_id": 5248,
+          "slug": "blackguard-deadly-powers-unholy-reprieve",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1721,
+            1728
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Deadly Powers:Forceful Blow",
+          "item": "Forceful Blow (Blackguard)",
+          "wp_id": 5247,
+          "slug": "blackguard-deadly-powers-forceful-blow",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1730,
+            1734
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
+        },
+        {
+          "identity": "Blackguard:Deadly Powers:Quake",
+          "item": "Quake (Blackguard)",
+          "wp_id": 5245,
+          "slug": "blackguard-deadly-powers-quake",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1736,
+            1738
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
         }
       ],
       "batches": [
@@ -33810,20 +34020,20 @@
         "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json",
-        "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
       ],
-      "state": "partially-linked-source-verified-drafts",
+      "state": "complete-native-source-verified-drafts",
       "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (15 remaining class-specific records; finish the remaining verified class slices)",
     "Monsters (601 remaining native records; start ordinary dungeon races at depth 1)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "11 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 704. No production changes.",
+  "verification": "15 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 719. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -34429,9 +34639,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "148 linked native Spell details; remaining class records queued.",
-      "linked_detail_drafts": 148,
-      "remaining_detail_drafts": 15
+      "state": "All 163 native class–book–spell records linked and verified.",
+      "linked_detail_drafts": 163,
+      "remaining_detail_drafts": 0
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -34935,12 +35145,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Ranger spell details",
-    "linked_drafts": 11,
-    "sidebar_content_hash": "8e753d11f03a40b8eff27e47a46b9d09c847f8c8",
+    "title": "Blackguard spell details",
+    "linked_drafts": 15,
+    "sidebar_content_hash": "5af6532cc104b7f9755892f491311984129f3227",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18",
-    "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-blackguard-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
