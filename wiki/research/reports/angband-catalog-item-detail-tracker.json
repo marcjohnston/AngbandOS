@@ -24570,8 +24570,8 @@
     {
       "class": "Monsters",
       "parent_id": 1890,
-      "articles": 6,
-      "state": "six-pilot-wordpress-drafts-verified; remaining-records-not-complete",
+      "articles": 22,
+      "state": "partially-linked-source-verified-drafts",
       "native_records": 623,
       "source_file": "lib/gamedata/monster.txt",
       "records": [
@@ -24658,7 +24658,250 @@
           "fixture_key": "red mold",
           "source_directive_occurrences": 18,
           "structured_rendered_rows": 19
+        },
+        {
+          "item": "filthy street urchin",
+          "kind": "monster",
+          "wp_id": 5187,
+          "slug": "filthy-street-urchin",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/filthy-street-urchin/",
+          "source_lines": [
+            242,
+            260
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "scrawny cat",
+          "kind": "monster",
+          "wp_id": 5189,
+          "slug": "scrawny-cat",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/scrawny-cat/",
+          "source_lines": [
+            262,
+            276
+          ],
+          "base_record_start": 144,
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "scruffy little dog",
+          "kind": "monster",
+          "wp_id": 5190,
+          "slug": "scruffy-little-dog",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/scruffy-little-dog/",
+          "source_lines": [
+            278,
+            292
+          ],
+          "base_record_start": 80,
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "Farmer Maggot",
+          "kind": "monster",
+          "wp_id": 5188,
+          "slug": "farmer-maggot",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/farmer-maggot/",
+          "source_lines": [
+            294,
+            313
+          ],
+          "base_record_start": 179,
+          "source_directive_occurrences": 20,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "blubbering idiot",
+          "kind": "monster",
+          "wp_id": 5192,
+          "slug": "blubbering-idiot",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/blubbering-idiot/",
+          "source_lines": [
+            315,
+            329
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "boil-covered wretch",
+          "kind": "monster",
+          "wp_id": 5193,
+          "slug": "boil-covered-wretch",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/boil-covered-wretch/",
+          "source_lines": [
+            331,
+            346
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 16,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "village idiot",
+          "kind": "monster",
+          "wp_id": 5194,
+          "slug": "village-idiot",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/village-idiot/",
+          "source_lines": [
+            348,
+            362
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "pitiful-looking beggar",
+          "kind": "monster",
+          "wp_id": 5191,
+          "slug": "pitiful-looking-beggar",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/pitiful-looking-beggar/",
+          "source_lines": [
+            364,
+            378
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "mangy-looking leper",
+          "kind": "monster",
+          "wp_id": 5195,
+          "slug": "mangy-looking-leper",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/mangy-looking-leper/",
+          "source_lines": [
+            380,
+            394
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 15,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "squint-eyed rogue",
+          "kind": "monster",
+          "wp_id": 5196,
+          "slug": "squint-eyed-rogue",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/squint-eyed-rogue/",
+          "source_lines": [
+            396,
+            412
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "singing, happy drunk",
+          "kind": "monster",
+          "wp_id": 5198,
+          "slug": "singing-happy-drunk",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/singing-happy-drunk/",
+          "source_lines": [
+            414,
+            430
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "aimless-looking merchant",
+          "kind": "monster",
+          "wp_id": 5197,
+          "slug": "aimless-looking-merchant",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/aimless-looking-merchant/",
+          "source_lines": [
+            432,
+            450
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "mean-looking mercenary",
+          "kind": "monster",
+          "wp_id": 5200,
+          "slug": "mean-looking-mercenary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/mean-looking-mercenary/",
+          "source_lines": [
+            452,
+            469
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 18,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "battle-scarred veteran",
+          "kind": "monster",
+          "wp_id": 5201,
+          "slug": "battle-scarred-veteran",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/battle-scarred-veteran/",
+          "source_lines": [
+            471,
+            487
+          ],
+          "base_record_start": 405,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "red-hatted elf",
+          "kind": "monster",
+          "wp_id": 5202,
+          "slug": "red-hatted-elf",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/red-hatted-elf/",
+          "source_lines": [
+            489,
+            505
+          ],
+          "base_record_start": 179,
+          "source_directive_occurrences": 17,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
+        },
+        {
+          "item": "Father Christmas",
+          "kind": "monster",
+          "wp_id": 5199,
+          "slug": "father-christmas",
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/father-christmas/",
+          "source_lines": [
+            507,
+            525
+          ],
+          "base_record_start": 179,
+          "source_directive_occurrences": 19,
+          "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
         }
+      ],
+      "batches": [
+        "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json"
       ]
     },
     {
@@ -33195,12 +33438,12 @@
   ],
   "queue_next": [
     "Spells (42 remaining class-specific records; continue with Paladin, Ranger and Blackguard)",
-    "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
+    "Monsters (601 remaining native records; start ordinary dungeon races at depth 1)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "10 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 661. No production changes.",
+  "verification": "16 depth-zero monster drafts verified in QA edit and rendering; 22 linked native Monster details. Cumulative native details: 677. No promotion.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -33796,7 +34039,9 @@
       "native_record_count": 623,
       "excluded": "<player> is a sentinel, not a monster article",
       "identity": "native monster name and pinned record",
-      "state": "Overview and roster present; individual detail rollout queued."
+      "state": "22 of 623 native monster records linked and verified. Continue dungeon entries at native depth 1.",
+      "linked_detail_drafts": 22,
+      "remaining_detail_drafts": 601
     },
     "spells": {
       "parent_id": 1891,
@@ -34310,12 +34555,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Rogue spell details",
-    "linked_drafts": 10,
-    "sidebar_content_hash": "eb762e96ef0478c77349ffb073e0abc12fe8e9c4",
+    "title": "Town monster records",
+    "linked_drafts": 16,
+    "source_artifact": "wiki/research/reports/angband-catalog-monsters-town-2026-12-18.json",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "dated": "2026-12-18",
-    "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+    "sidebar_content_hash": "9da4ebaa1ee1c3ebd5dd5f6608b64d14357b5b24",
+    "dated": "2026-12-18"
   },
   "qa_editorial_corrections": [
     {
