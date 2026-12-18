@@ -24626,18 +24626,1269 @@
         }
       ],
       "notes": "All 39 native kinds include the two curse scrolls without active random allocation. Starred names are ordinary item variants, not fixed artifacts. No fixed-artifact scroll records. Teleportation uses map-relative distance; Door Destruction dispatches KILL_DOOR."
+    },
+    {
+      "class": "Wands",
+      "parent_id": 1860,
+      "articles": 30,
+      "state": "all-native-record-detail-drafts-verified",
+      "native_type": "wand",
+      "remaining": 0,
+      "native_records": [
+        {
+          "name": "Acid Balls",
+          "line": 3792,
+          "type": "wand"
+        },
+        {
+          "name": "Acid Bolts",
+          "line": 3716,
+          "type": "wand"
+        },
+        {
+          "name": "Annihilation",
+          "line": 4074,
+          "type": "wand"
+        },
+        {
+          "name": "Clone Monster",
+          "line": 3941,
+          "type": "wand"
+        },
+        {
+          "name": "Cold Balls",
+          "line": 3762,
+          "type": "wand"
+        },
+        {
+          "name": "Confuse Monster",
+          "line": 3824,
+          "type": "wand"
+        },
+        {
+          "name": "Darkness",
+          "line": 3927,
+          "type": "wand"
+        },
+        {
+          "name": "Disable Traps",
+          "line": 3969,
+          "type": "wand"
+        },
+        {
+          "name": "Dragon's Breath",
+          "line": 4032,
+          "type": "wand"
+        },
+        {
+          "name": "Dragon's Flame",
+          "line": 4002,
+          "type": "wand"
+        },
+        {
+          "name": "Dragon's Frost",
+          "line": 4017,
+          "type": "wand"
+        },
+        {
+          "name": "Drain Life",
+          "line": 4060,
+          "type": "wand"
+        },
+        {
+          "name": "Fire Balls",
+          "line": 3777,
+          "type": "wand"
+        },
+        {
+          "name": "Fire Bolts",
+          "line": 3702,
+          "type": "wand"
+        },
+        {
+          "name": "Frost Bolts",
+          "line": 3688,
+          "type": "wand"
+        },
+        {
+          "name": "Haste Monster",
+          "line": 4106,
+          "type": "wand"
+        },
+        {
+          "name": "Heal Monster",
+          "line": 4092,
+          "type": "wand"
+        },
+        {
+          "name": "Hold Monster",
+          "line": 3838,
+          "type": "wand"
+        },
+        {
+          "name": "Light",
+          "line": 3883,
+          "type": "wand"
+        },
+        {
+          "name": "Lightning Balls",
+          "line": 3747,
+          "type": "wand"
+        },
+        {
+          "name": "Lightning Bolts",
+          "line": 3674,
+          "type": "wand"
+        },
+        {
+          "name": "Magic Missile",
+          "line": 3660,
+          "type": "wand"
+        },
+        {
+          "name": "Polymorph",
+          "line": 3912,
+          "type": "wand"
+        },
+        {
+          "name": "Scare Monster",
+          "line": 3866,
+          "type": "wand"
+        },
+        {
+          "name": "Slow Monster",
+          "line": 3810,
+          "type": "wand"
+        },
+        {
+          "name": "Stinking Cloud",
+          "line": 3733,
+          "type": "wand"
+        },
+        {
+          "name": "Stone to Mud",
+          "line": 3898,
+          "type": "wand"
+        },
+        {
+          "name": "Stun Monster",
+          "line": 3852,
+          "type": "wand"
+        },
+        {
+          "name": "Teleport Other",
+          "line": 3954,
+          "type": "wand"
+        },
+        {
+          "name": "Wonder",
+          "line": 3982,
+          "type": "wand"
+        }
+      ],
+      "records": [
+        {
+          "item": "Wand of Acid Balls",
+          "kind": "ordinary",
+          "wp_id": 4586,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/acid-balls/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3792,
+            3805
+          ],
+          "directives": [
+            "name:Acid Balls",
+            "type:wand",
+            "graphics:-:d",
+            "level:50",
+            "weight:10",
+            "cost:1650",
+            "alloc:20:50 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:2+d5",
+            "flags:IGNORE_ACID",
+            "power:11",
+            "effect:BALL:ACID:2",
+            "dice:120"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3792-L3805",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Acid Bolts",
+          "kind": "ordinary",
+          "wp_id": 4581,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/acid-bolts/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3716,
+            3728
+          ],
+          "directives": [
+            "name:Acid Bolts",
+            "type:wand",
+            "graphics:-:d",
+            "level:30",
+            "weight:10",
+            "cost:950",
+            "alloc:20:30 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d8",
+            "power:6",
+            "effect:BOLT_OR_BEAM:ACID",
+            "dice:10d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3716-L3728",
+            "src/effect-handler-attack.c#L127-L171",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Annihilation",
+          "kind": "ordinary",
+          "wp_id": 4605,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/annihilation/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4074,
+            4087
+          ],
+          "directives": [
+            "name:Annihilation",
+            "type:wand",
+            "graphics:-:d",
+            "level:60",
+            "weight:10",
+            "cost:3000",
+            "alloc:20:60 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:1+d2",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "power:12",
+            "effect:BOLT_STATUS_DAM:MON_DRAIN",
+            "dice:250"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4074-L4087",
+            "src/effect-handler-attack.c#L368-L398",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L987-L1002"
+          ]
+        },
+        {
+          "item": "Wand of Clone Monster",
+          "kind": "ordinary",
+          "wp_id": 4598,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/clone-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3941,
+            3952
+          ],
+          "directives": [
+            "name:Clone Monster",
+            "type:wand",
+            "graphics:-:d",
+            "level:15",
+            "weight:10",
+            "cost:0",
+            "alloc:20:15 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:3+d5",
+            "power:0",
+            "effect:BOLT_STATUS:MON_CLONE"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3941-L3952",
+            "src/effect-handler-attack.c#L368-L381",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L888-L917"
+          ]
+        },
+        {
+          "item": "Wand of Cold Balls",
+          "kind": "ordinary",
+          "wp_id": 4580,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/cold-balls/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3762,
+            3775
+          ],
+          "directives": [
+            "name:Cold Balls",
+            "type:wand",
+            "graphics:-:d",
+            "level:40",
+            "weight:10",
+            "cost:1500",
+            "alloc:20:40 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:2+d6",
+            "flags:IGNORE_COLD",
+            "power:10",
+            "effect:BALL:COLD:2",
+            "dice:100"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3762-L3775",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Confuse Monster",
+          "kind": "ordinary",
+          "wp_id": 4589,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/confuse-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3824,
+            3836
+          ],
+          "directives": [
+            "name:Confuse Monster",
+            "type:wand",
+            "graphics:-:d",
+            "level:5",
+            "weight:10",
+            "cost:500",
+            "alloc:20:5 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:2+d6",
+            "power:3",
+            "effect:BOLT_AWARE:MON_CONF",
+            "dice:5+1d5"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3824-L3836",
+            "src/effect-handler-attack.c#L368-L408",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L957-L971"
+          ]
+        },
+        {
+          "item": "Wand of Darkness",
+          "kind": "ordinary",
+          "wp_id": 4593,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/darkness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3927,
+            3939
+          ],
+          "directives": [
+            "name:Darkness",
+            "type:wand",
+            "graphics:-:d",
+            "level:3",
+            "weight:10",
+            "cost:100",
+            "alloc:20:3 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d10",
+            "power:4",
+            "effect:LINE:DARK_WEAK",
+            "dice:6d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3927-L3939",
+            "src/effect-handler-attack.c#L171-L185",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-feat.c"
+          ]
+        },
+        {
+          "item": "Wand of Disable Traps",
+          "kind": "ordinary",
+          "wp_id": 4595,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/disable-traps/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3969,
+            3980
+          ],
+          "directives": [
+            "name:Disable Traps",
+            "type:wand",
+            "graphics:-:d",
+            "level:20",
+            "weight:10",
+            "cost:700",
+            "alloc:20:20 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:4+d5",
+            "power:7",
+            "effect:ALTER:KILL_TRAP"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3969-L3980",
+            "src/effect-handler-attack.c#L186-L233",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-feat.c#L216-L267"
+          ]
+        },
+        {
+          "item": "Wand of Dragon's Breath",
+          "kind": "ordinary",
+          "wp_id": 4601,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/dragons-breath/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4032,
+            4055
+          ],
+          "directives": [
+            "name:Dragon's Breath",
+            "type:wand",
+            "graphics:-:d",
+            "level:60",
+            "weight:10",
+            "cost:2400",
+            "alloc:20:60 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:1+d3",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "power:12",
+            "effect:SELECT",
+            "dice:5",
+            "effect:ARC:ACID:0:30",
+            "dice:160",
+            "effect:ARC:ELEC:0:30",
+            "dice:160",
+            "effect:ARC:FIRE:0:30",
+            "dice:160",
+            "effect:ARC:COLD:0:30",
+            "dice:160",
+            "effect:ARC:POIS:0:30",
+            "dice:160"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4032-L4055",
+            "src/effect-handler-attack.c#L789-L858",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/effects.c#L405-L469"
+          ]
+        },
+        {
+          "item": "Wand of Dragon's Flame",
+          "kind": "ordinary",
+          "wp_id": 4597,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/dragons-flame/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4002,
+            4015
+          ],
+          "directives": [
+            "name:Dragon's Flame",
+            "type:wand",
+            "graphics:-:d",
+            "level:55",
+            "weight:10",
+            "cost:2400",
+            "alloc:20:50 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:1+d3",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "power:13",
+            "effect:ARC:FIRE:0:30",
+            "dice:200"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4002-L4015",
+            "src/effect-handler-attack.c#L789-L858",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Dragon's Frost",
+          "kind": "ordinary",
+          "wp_id": 4600,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/dragons-frost/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4017,
+            4030
+          ],
+          "directives": [
+            "name:Dragon's Frost",
+            "type:wand",
+            "graphics:-:d",
+            "level:50",
+            "weight:10",
+            "cost:2400",
+            "alloc:20:50 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:1+d3",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "power:12",
+            "effect:ARC:COLD:0:30",
+            "dice:160"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4017-L4030",
+            "src/effect-handler-attack.c#L789-L858",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Drain Life",
+          "kind": "ordinary",
+          "wp_id": 4602,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/drain-life/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4060,
+            4072
+          ],
+          "directives": [
+            "name:Drain Life",
+            "type:wand",
+            "graphics:-:d",
+            "level:50",
+            "weight:10",
+            "cost:1200",
+            "alloc:50:50 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:3+d3",
+            "power:11",
+            "effect:BOLT_STATUS_DAM:MON_DRAIN",
+            "dice:150"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4060-L4072",
+            "src/effect-handler-attack.c#L368-L398",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L987-L1002"
+          ]
+        },
+        {
+          "item": "Wand of Fire Balls",
+          "kind": "ordinary",
+          "wp_id": 4584,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/fire-balls/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3777,
+            3790
+          ],
+          "directives": [
+            "name:Fire Balls",
+            "type:wand",
+            "graphics:-:d",
+            "level:55",
+            "weight:10",
+            "cost:1800",
+            "alloc:20:50 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:2+d4",
+            "flags:IGNORE_FIRE",
+            "power:11",
+            "effect:BALL:FIRE:2",
+            "dice:144"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3777-L3790",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Fire Bolts",
+          "kind": "ordinary",
+          "wp_id": 4583,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/fire-bolts/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3702,
+            3714
+          ],
+          "directives": [
+            "name:Fire Bolts",
+            "type:wand",
+            "graphics:-:d",
+            "level:30",
+            "weight:10",
+            "cost:1000",
+            "alloc:20:30 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d8",
+            "power:7",
+            "effect:BOLT_OR_BEAM:FIRE",
+            "dice:12d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3702-L3714",
+            "src/effect-handler-attack.c#L127-L171",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Frost Bolts",
+          "kind": "ordinary",
+          "wp_id": 4578,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/frost-bolts/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3688,
+            3700
+          ],
+          "directives": [
+            "name:Frost Bolts",
+            "type:wand",
+            "graphics:-:d",
+            "level:20",
+            "weight:10",
+            "cost:800",
+            "alloc:20:20 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d5",
+            "power:4",
+            "effect:BOLT:COLD",
+            "dice:12d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3688-L3700",
+            "src/effect-handler-attack.c#L127-L141",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Haste Monster",
+          "kind": "ordinary",
+          "wp_id": 4604,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/haste-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4106,
+            4118
+          ],
+          "directives": [
+            "name:Haste Monster",
+            "type:wand",
+            "graphics:-:d",
+            "level:3",
+            "weight:10",
+            "cost:0",
+            "alloc:10:3 to 40",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:8+d20",
+            "power:0",
+            "effect:BOLT_STATUS:MON_SPEED",
+            "dice:100"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4106-L4118",
+            "src/effect-handler-attack.c#L368-L381",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L940-L946"
+          ]
+        },
+        {
+          "item": "Wand of Heal Monster",
+          "kind": "ordinary",
+          "wp_id": 4603,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/heal-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4092,
+            4104
+          ],
+          "directives": [
+            "name:Heal Monster",
+            "type:wand",
+            "graphics:-:d",
+            "level:3",
+            "weight:10",
+            "cost:0",
+            "alloc:10:3 to 40",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:8+d20",
+            "power:0",
+            "effect:BOLT_STATUS:MON_HEAL",
+            "dice:4d6"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4092-L4104",
+            "src/effect-handler-attack.c#L368-L381",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L919-L938"
+          ]
+        },
+        {
+          "item": "Wand of Hold Monster",
+          "kind": "ordinary",
+          "wp_id": 4587,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/hold-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3838,
+            3850
+          ],
+          "directives": [
+            "name:Hold Monster",
+            "type:wand",
+            "graphics:-:d",
+            "level:5",
+            "weight:10",
+            "cost:500",
+            "alloc:20:5 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:2+d6",
+            "power:3",
+            "effect:BOLT_AWARE:MON_HOLD",
+            "dice:3+1d5"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3838-L3850",
+            "src/effect-handler-attack.c#L368-L408",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L953-L965"
+          ]
+        },
+        {
+          "item": "Wand of Light",
+          "kind": "ordinary",
+          "wp_id": 4588,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/light/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3883,
+            3896
+          ],
+          "directives": [
+            "name:Light",
+            "type:wand",
+            "graphics:-:d",
+            "level:3",
+            "weight:10",
+            "cost:200",
+            "alloc:20:3 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d10",
+            "vis-msg:A line of shimmering blue light appears.",
+            "power:6",
+            "effect:LINE:LIGHT_WEAK",
+            "dice:6d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3883-L3896",
+            "src/effect-handler-attack.c#L171-L185",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-feat.c",
+            "src/project-mon.c"
+          ]
+        },
+        {
+          "item": "Wand of Lightning Balls",
+          "kind": "ordinary",
+          "wp_id": 4579,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/lightning-balls/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3747,
+            3760
+          ],
+          "directives": [
+            "name:Lightning Balls",
+            "type:wand",
+            "graphics:-:d",
+            "level:35",
+            "weight:10",
+            "cost:1200",
+            "alloc:20:35 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:4+d8",
+            "flags:IGNORE_ELEC",
+            "power:9",
+            "effect:BALL:ELEC:2",
+            "dice:64"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3747-L3760",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Lightning Bolts",
+          "kind": "ordinary",
+          "wp_id": 4576,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/lightning-bolts/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3674,
+            3686
+          ],
+          "directives": [
+            "name:Lightning Bolts",
+            "type:wand",
+            "graphics:-:d",
+            "level:15",
+            "weight:10",
+            "cost:600",
+            "alloc:20:15 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d8",
+            "power:5",
+            "effect:BEAM:ELEC",
+            "dice:6d6"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3674-L3686",
+            "src/effect-handler-attack.c#L143-L156",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Magic Missile",
+          "kind": "ordinary",
+          "wp_id": 4577,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/magic-missile/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3660,
+            3672
+          ],
+          "directives": [
+            "name:Magic Missile",
+            "type:wand",
+            "graphics:-:d",
+            "level:3",
+            "weight:10",
+            "cost:200",
+            "alloc:20:3 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d10",
+            "power:3",
+            "effect:BOLT_OR_BEAM:MISSILE",
+            "dice:3d4"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3660-L3672",
+            "src/effect-handler-attack.c#L127-L171",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Polymorph",
+          "kind": "ordinary",
+          "wp_id": 4596,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/polymorph/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3912,
+            3925
+          ],
+          "directives": [
+            "name:Polymorph",
+            "type:wand",
+            "graphics:-:d",
+            "level:20",
+            "weight:10",
+            "cost:400",
+            "alloc:20:20 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d8",
+            "power:7",
+            "effect:BOLT_AWARE:MON_POLY",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:+ 0"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3912-L3925",
+            "src/effect-handler-attack.c#L368-L408",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c"
+          ]
+        },
+        {
+          "item": "Wand of Scare Monster",
+          "kind": "ordinary",
+          "wp_id": 4591,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/scare-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3866,
+            3878
+          ],
+          "directives": [
+            "name:Scare Monster",
+            "type:wand",
+            "graphics:-:d",
+            "level:10",
+            "weight:10",
+            "cost:500",
+            "alloc:20:10 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:3+d5",
+            "power:3",
+            "effect:BOLT_AWARE:TURN_ALL",
+            "dice:10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3866-L3878",
+            "src/effect-handler-attack.c#L368-L408",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Slow Monster",
+          "kind": "ordinary",
+          "wp_id": 4585,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/slow-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3810,
+            3822
+          ],
+          "directives": [
+            "name:Slow Monster",
+            "type:wand",
+            "graphics:-:d",
+            "level:15",
+            "weight:10",
+            "cost:500",
+            "alloc:20:5 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:2+d6",
+            "power:3",
+            "effect:BOLT_AWARE:MON_SLOW",
+            "dice:10+1d20"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3810-L3822",
+            "src/effect-handler-attack.c#L368-L408",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L947-L953"
+          ]
+        },
+        {
+          "item": "Wand of Stinking Cloud",
+          "kind": "ordinary",
+          "wp_id": 4582,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/stinking-cloud/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3733,
+            3745
+          ],
+          "directives": [
+            "name:Stinking Cloud",
+            "type:wand",
+            "graphics:-:d",
+            "level:5",
+            "weight:10",
+            "cost:400",
+            "alloc:20:5 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d8",
+            "power:3",
+            "effect:BALL:POIS:3",
+            "dice:12"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3733-L3745",
+            "src/effect-handler-attack.c#L594-L674",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Wand of Stone to Mud",
+          "kind": "ordinary",
+          "wp_id": 4592,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/stone-to-mud/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3898,
+            3910
+          ],
+          "directives": [
+            "name:Stone to Mud",
+            "type:wand",
+            "graphics:-:d",
+            "level:10",
+            "weight:10",
+            "cost:300",
+            "alloc:20:10 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d10",
+            "power:6",
+            "effect:LINE:KILL_WALL",
+            "dice:20+1d30"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3898-L3910",
+            "src/effect-handler-attack.c#L171-L185",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-feat.c#L89-L149"
+          ]
+        },
+        {
+          "item": "Wand of Stun Monster",
+          "kind": "ordinary",
+          "wp_id": 4590,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/stun-monster/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3852,
+            3864
+          ],
+          "directives": [
+            "name:Stun Monster",
+            "type:wand",
+            "graphics:-:d",
+            "level:5",
+            "weight:10",
+            "cost:500",
+            "alloc:20:5 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:2+d6",
+            "power:3",
+            "effect:BOLT_AWARE:MON_STUN",
+            "dice:5+1d5"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3852-L3864",
+            "src/effect-handler-attack.c#L368-L408",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c#L957-L982"
+          ]
+        },
+        {
+          "item": "Wand of Teleport Other",
+          "kind": "ordinary",
+          "wp_id": 4594,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/teleport-other/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3954,
+            3967
+          ],
+          "directives": [
+            "name:Teleport Other",
+            "type:wand",
+            "graphics:-:d",
+            "level:20",
+            "weight:10",
+            "cost:3500",
+            "alloc:20:20 to 100",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:6+d5",
+            "power:11",
+            "effect:BOLT_STATUS:AWAY_ALL",
+            "dice:$B",
+            "expr:B:MAX_SIGHT:* 5"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3954-L3967",
+            "src/effect-handler-attack.c#L368-L381",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851",
+            "src/project-mon.c"
+          ]
+        },
+        {
+          "item": "Wand of Wonder",
+          "kind": "ordinary",
+          "wp_id": 4599,
+          "status": "draft",
+          "planned_path": "/angband-catalog/wands/wonder/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            3982,
+            3996
+          ],
+          "directives": [
+            "name:Wonder",
+            "type:wand",
+            "graphics:-:d",
+            "level:3",
+            "weight:10",
+            "cost:250",
+            "alloc:20:3 to 60",
+            "attack:1d1:0:0",
+            "armor:0:0",
+            "charges:8+d15",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "power:9",
+            "effect:WONDER",
+            "dice:$B+1d100",
+            "expr:B:PLAYER_LEVEL:/ 5"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L3982-L3996",
+            "src/effect-handler-attack.c#L1988-L2120",
+            "lib/gamedata/object_base.txt#L137-L140",
+            "lib/gamedata/flavor.txt#L211",
+            "src/cmd-obj.c#L798-L827",
+            "src/obj-make.c#L845-L851"
+          ]
+        }
+      ],
+      "notes": "All 30 native ordinary kinds; no native fixed-artifact wands. Lightning Bolts uses a beam. Dragon’s Breath permits player selection or random choice. Charges are separated from rod timeouts and configured base damage from final resolved damage."
     }
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Wands, Staffs, and Rods",
+    "Staffs and Rods",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "Thirty-nine native scroll details verified exactly in WordPress QA edit and rendered contexts, with one linked alphabetical roster and the scoped sidebar read back. Cumulative native details: 369; separate approved enhancement tracked independently. No gameplay or production changes.",
+  "verification": "Thirty native wand details verified in WordPress QA edit and rendered contexts, with an alphabetical overview roster and a scoped sidebar read back. Cumulative native details: 399; separate approved enhancement tracked independently. No gameplay or production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -25745,9 +26996,9 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Scrolls",
-    "linked_drafts": 39,
-    "sidebar_content_hash": "931f72be429aa5e537da3f771a5cd352319a2433",
+    "title": "Wands",
+    "linked_drafts": 30,
+    "sidebar_content_hash": "433506c30451ce072509f9e9cf6d94a9ad6093a3",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "sources": [
       "lib/gamedata/object.txt",
@@ -25755,8 +27006,10 @@
       "lib/gamedata/object_base.txt",
       "lib/gamedata/flavor.txt",
       "src/cmd-obj.c",
-      "src/effect-handler-general.c",
+      "src/obj-make.c",
+      "src/effects.c",
       "src/effect-handler-attack.c",
+      "src/project-mon.c",
       "src/project-feat.c"
     ],
     "dated": "2026-12-18"
