@@ -16547,8 +16547,8 @@
     {
       "class": "Arcane Books",
       "parent_id": 2678,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 5,
+      "state": "all-native-record-detail-drafts-verified",
       "realm": "arcane",
       "physical_records": [
         {
@@ -16626,13 +16626,695 @@
           ]
         }
       ],
-      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
+      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed.",
+      "remaining": 0,
+      "native_type": "spellbook",
+      "source_file": "lib/gamedata/class.txt",
+      "native_records": [
+        {
+          "name": "[First Spells]",
+          "line": 206,
+          "realm": "arcane"
+        },
+        {
+          "name": "[Attacks and Knowledge]",
+          "line": 263,
+          "realm": "arcane"
+        },
+        {
+          "name": "[Magical Defences]",
+          "line": 311,
+          "realm": "arcane"
+        },
+        {
+          "name": "[Arcane Control]",
+          "line": 352,
+          "realm": "arcane"
+        },
+        {
+          "name": "[Wizard's Tome of Power]",
+          "line": 406,
+          "realm": "arcane"
+        }
+      ],
+      "records": [
+        {
+          "item": "First Spells",
+          "kind": "spellbook",
+          "wp_id": 3982,
+          "status": "draft",
+          "planned_path": "/angband-catalog/arcane-books/first-spells/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            206,
+            208
+          ],
+          "directives": [
+            "book:magic book:town:[First Spells]:7:arcane",
+            "book-graphics:?:R",
+            "book-properties:25:40:1 to 100"
+          ],
+          "starting_equipment": [
+            {
+              "cls": "Mage",
+              "type": "magic book",
+              "token": "[First Spells]",
+              "min": 1,
+              "max": 1,
+              "directive": "equip:magic book:[First Spells]:1:1:none",
+              "line": 209
+            },
+            {
+              "cls": "Rogue",
+              "type": "magic book",
+              "token": "[First Spells]",
+              "min": 1,
+              "max": 1,
+              "directive": "equip:magic book:[First Spells]:1:1:none",
+              "line": 1396
+            }
+          ],
+          "assignments": [
+            {
+              "class": "Mage",
+              "allocation_capacity": 7,
+              "actual_spell_count": 7,
+              "source_line": 206,
+              "directives": [
+                "book:magic book:town:[First Spells]:7:arcane",
+                "book-graphics:?:R",
+                "book-properties:25:40:1 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Magic Missile",
+                  "level": 1,
+                  "mana": 1,
+                  "failure": 22,
+                  "xp": 4,
+                  "line": 211,
+                  "directive": "spell:Magic Missile:1:1:22:4"
+                },
+                {
+                  "name": "Light Room",
+                  "level": 1,
+                  "mana": 2,
+                  "failure": 26,
+                  "xp": 4,
+                  "line": 221,
+                  "directive": "spell:Light Room:1:2:26:4"
+                },
+                {
+                  "name": "Find Traps, Doors & Stairs",
+                  "level": 1,
+                  "mana": 1,
+                  "failure": 20,
+                  "xp": 2,
+                  "line": 229,
+                  "directive": "spell:Find Traps, Doors & Stairs:1:1:20:2"
+                },
+                {
+                  "name": "Phase Door",
+                  "level": 2,
+                  "mana": 2,
+                  "failure": 22,
+                  "xp": 4,
+                  "line": 238,
+                  "directive": "spell:Phase Door:2:2:22:4"
+                },
+                {
+                  "name": "Electric Arc",
+                  "level": 2,
+                  "mana": 2,
+                  "failure": 34,
+                  "xp": 4,
+                  "line": 243,
+                  "directive": "spell:Electric Arc:2:2:34:4"
+                },
+                {
+                  "name": "Detect Monsters",
+                  "level": 3,
+                  "mana": 2,
+                  "failure": 24,
+                  "xp": 4,
+                  "line": 251,
+                  "directive": "spell:Detect Monsters:3:2:24:4"
+                },
+                {
+                  "name": "Fire Ball",
+                  "level": 6,
+                  "mana": 5,
+                  "failure": 33,
+                  "xp": 5,
+                  "line": 257,
+                  "directive": "spell:Fire Ball:6:5:33:5"
+                }
+              ]
+            },
+            {
+              "class": "Rogue",
+              "allocation_capacity": 7,
+              "actual_spell_count": 6,
+              "source_line": 1411,
+              "directives": [
+                "book:magic book:town:[First Spells]:7:arcane"
+              ],
+              "spells": [
+                {
+                  "name": "Detect Monsters",
+                  "level": 5,
+                  "mana": 1,
+                  "failure": 50,
+                  "xp": 4,
+                  "line": 1413,
+                  "directive": "spell:Detect Monsters:5:1:50:4"
+                },
+                {
+                  "name": "Phase Door",
+                  "level": 7,
+                  "mana": 2,
+                  "failure": 55,
+                  "xp": 4,
+                  "line": 1419,
+                  "directive": "spell:Phase Door:7:2:55:4"
+                },
+                {
+                  "name": "Object Detection",
+                  "level": 10,
+                  "mana": 3,
+                  "failure": 60,
+                  "xp": 5,
+                  "line": 1424,
+                  "directive": "spell:Object Detection:10:3:60:5"
+                },
+                {
+                  "name": "Detect Stairs",
+                  "level": 12,
+                  "mana": 3,
+                  "failure": 50,
+                  "xp": 5,
+                  "line": 1433,
+                  "directive": "spell:Detect Stairs:12:3:50:5"
+                },
+                {
+                  "name": "Recharging",
+                  "level": 20,
+                  "mana": 10,
+                  "failure": 50,
+                  "xp": 6,
+                  "line": 1438,
+                  "directive": "spell:Recharging:20:10:50:6"
+                },
+                {
+                  "name": "Reveal Monsters",
+                  "level": 25,
+                  "mana": 3,
+                  "failure": 40,
+                  "xp": 8,
+                  "line": 1447,
+                  "directive": "spell:Reveal Monsters:25:3:40:8"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L206-L208",
+            "lib/gamedata/realm.txt#L10-L14",
+            "lib/gamedata/object_base.txt#L178-L181",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L206-L257",
+            "lib/gamedata/class.txt#L1411-L1447",
+            "lib/gamedata/class.txt#L209",
+            "lib/gamedata/class.txt#L1396"
+          ]
+        },
+        {
+          "item": "Attacks and Knowledge",
+          "kind": "spellbook",
+          "wp_id": 3980,
+          "status": "draft",
+          "planned_path": "/angband-catalog/arcane-books/attacks-and-knowledge/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            263,
+            265
+          ],
+          "directives": [
+            "book:magic book:town:[Attacks and Knowledge]:6:arcane",
+            "book-graphics:?:R",
+            "book-properties:400:40:10 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Mage",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 263,
+              "directives": [
+                "book:magic book:town:[Attacks and Knowledge]:6:arcane",
+                "book-graphics:?:R",
+                "book-properties:400:40:10 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Recharging",
+                  "level": 5,
+                  "mana": 5,
+                  "failure": 28,
+                  "xp": 6,
+                  "line": 267,
+                  "directive": "spell:Recharging:5:5:28:6"
+                },
+                {
+                  "name": "Identify Rune",
+                  "level": 8,
+                  "mana": 7,
+                  "failure": 25,
+                  "xp": 8,
+                  "line": 276,
+                  "directive": "spell:Identify Rune:8:7:25:8"
+                },
+                {
+                  "name": "Treasure Detection",
+                  "level": 10,
+                  "mana": 3,
+                  "failure": 60,
+                  "xp": 5,
+                  "line": 280,
+                  "directive": "spell:Treasure Detection:10:3:60:5"
+                },
+                {
+                  "name": "Frost Bolt",
+                  "level": 13,
+                  "mana": 5,
+                  "failure": 40,
+                  "xp": 6,
+                  "line": 289,
+                  "directive": "spell:Frost Bolt:13:5:40:6"
+                },
+                {
+                  "name": "Reveal Monsters",
+                  "level": 15,
+                  "mana": 6,
+                  "failure": 40,
+                  "xp": 8,
+                  "line": 298,
+                  "directive": "spell:Reveal Monsters:15:6:40:8"
+                },
+                {
+                  "name": "Acid Spray",
+                  "level": 20,
+                  "mana": 5,
+                  "failure": 30,
+                  "xp": 12,
+                  "line": 305,
+                  "directive": "spell:Acid Spray:20:5:30:12"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L263-L265",
+            "lib/gamedata/realm.txt#L10-L14",
+            "lib/gamedata/object_base.txt#L178-L181",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L263-L305"
+          ]
+        },
+        {
+          "item": "Magical Defences",
+          "kind": "spellbook",
+          "wp_id": 3984,
+          "status": "draft",
+          "planned_path": "/angband-catalog/arcane-books/magical-defences/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            311,
+            313
+          ],
+          "directives": [
+            "book:magic book:town:[Magical Defences]:6:arcane",
+            "book-graphics:?:R",
+            "book-properties:1600:20:30 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Mage",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 311,
+              "directives": [
+                "book:magic book:town:[Magical Defences]:6:arcane",
+                "book-graphics:?:R",
+                "book-properties:1600:20:30 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Disable Traps, Destroy Doors",
+                  "level": 5,
+                  "mana": 5,
+                  "failure": 30,
+                  "xp": 6,
+                  "line": 315,
+                  "directive": "spell:Disable Traps, Destroy Doors:5:5:30:6"
+                },
+                {
+                  "name": "Teleport Self",
+                  "level": 7,
+                  "mana": 6,
+                  "failure": 35,
+                  "xp": 5,
+                  "line": 320,
+                  "directive": "spell:Teleport Self:7:6:35:5"
+                },
+                {
+                  "name": "Teleport Other",
+                  "level": 15,
+                  "mana": 10,
+                  "failure": 30,
+                  "xp": 12,
+                  "line": 326,
+                  "directive": "spell:Teleport Other:15:10:30:12"
+                },
+                {
+                  "name": "Resistance",
+                  "level": 20,
+                  "mana": 20,
+                  "failure": 65,
+                  "xp": 20,
+                  "line": 333,
+                  "directive": "spell:Resistance:20:20:65:20"
+                },
+                {
+                  "name": "Tap Magical Energy",
+                  "level": 22,
+                  "mana": 2,
+                  "failure": 30,
+                  "xp": 12,
+                  "line": 343,
+                  "directive": "spell:Tap Magical Energy:22:2:30:12"
+                },
+                {
+                  "name": "Mana Channel",
+                  "level": 25,
+                  "mana": 10,
+                  "failure": 50,
+                  "xp": 20,
+                  "line": 347,
+                  "directive": "spell:Mana Channel:25:10:50:20"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L311-L313",
+            "lib/gamedata/realm.txt#L10-L14",
+            "lib/gamedata/object_base.txt#L178-L181",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L311-L347"
+          ]
+        },
+        {
+          "item": "Arcane Control",
+          "kind": "spellbook",
+          "wp_id": 3983,
+          "status": "draft",
+          "planned_path": "/angband-catalog/arcane-books/arcane-control/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            352,
+            354
+          ],
+          "directives": [
+            "book:magic book:dungeon:[Arcane Control]:6:arcane",
+            "book-graphics:?:r",
+            "book-properties:30000:15:40 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Mage",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 352,
+              "directives": [
+                "book:magic book:dungeon:[Arcane Control]:6:arcane",
+                "book-graphics:?:r",
+                "book-properties:30000:15:40 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Door Creation",
+                  "level": 13,
+                  "mana": 9,
+                  "failure": 40,
+                  "xp": 12,
+                  "line": 356,
+                  "directive": "spell:Door Creation:13:9:40:12"
+                },
+                {
+                  "name": "Mana Bolt",
+                  "level": 25,
+                  "mana": 8,
+                  "failure": 60,
+                  "xp": 30,
+                  "line": 361,
+                  "directive": "spell:Mana Bolt:25:8:60:30"
+                },
+                {
+                  "name": "Teleport Level",
+                  "level": 28,
+                  "mana": 17,
+                  "failure": 65,
+                  "xp": 20,
+                  "line": 371,
+                  "directive": "spell:Teleport Level:28:17:65:20"
+                },
+                {
+                  "name": "Detection",
+                  "level": 30,
+                  "mana": 10,
+                  "failure": 70,
+                  "xp": 30,
+                  "line": 376,
+                  "directive": "spell:Detection:30:10:70:30"
+                },
+                {
+                  "name": "Dimension Door",
+                  "level": 35,
+                  "mana": 30,
+                  "failure": 80,
+                  "xp": 40,
+                  "line": 396,
+                  "directive": "spell:Dimension Door:35:30:80:40"
+                },
+                {
+                  "name": "Thrust Away",
+                  "level": 40,
+                  "mana": 12,
+                  "failure": 90,
+                  "xp": 40,
+                  "line": 400,
+                  "directive": "spell:Thrust Away:40:12:90:40"
+                }
+              ]
+            },
+            {
+              "class": "Rogue",
+              "allocation_capacity": 4,
+              "actual_spell_count": 4,
+              "source_line": 1454,
+              "directives": [
+                "book:magic book:dungeon:[Arcane Control]:4:arcane"
+              ],
+              "spells": [
+                {
+                  "name": "Teleport Self",
+                  "level": 17,
+                  "mana": 6,
+                  "failure": 35,
+                  "xp": 5,
+                  "line": 1456,
+                  "directive": "spell:Teleport Self:17:6:35:5"
+                },
+                {
+                  "name": "Hit and Run",
+                  "level": 23,
+                  "mana": 20,
+                  "failure": 40,
+                  "xp": 20,
+                  "line": 1462,
+                  "directive": "spell:Hit and Run:23:20:40:20"
+                },
+                {
+                  "name": "Teleport Other",
+                  "level": 30,
+                  "mana": 10,
+                  "failure": 30,
+                  "xp": 50,
+                  "line": 1467,
+                  "directive": "spell:Teleport Other:30:10:30:50"
+                },
+                {
+                  "name": "Teleport Level",
+                  "level": 35,
+                  "mana": 17,
+                  "failure": 65,
+                  "xp": 80,
+                  "line": 1474,
+                  "directive": "spell:Teleport Level:35:17:65:80"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L352-L354",
+            "lib/gamedata/realm.txt#L10-L14",
+            "lib/gamedata/object_base.txt#L178-L181",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L352-L400",
+            "lib/gamedata/class.txt#L1454-L1474"
+          ]
+        },
+        {
+          "item": "Wizard's Tome of Power",
+          "kind": "spellbook",
+          "wp_id": 3981,
+          "status": "draft",
+          "planned_path": "/angband-catalog/arcane-books/wizards-tome-of-power/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            406,
+            408
+          ],
+          "directives": [
+            "book:magic book:dungeon:[Wizard's Tome of Power]:5:arcane",
+            "book-graphics:?:r",
+            "book-properties:50000:10:60 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Mage",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 406,
+              "directives": [
+                "book:magic book:dungeon:[Wizard's Tome of Power]:5:arcane",
+                "book-graphics:?:r",
+                "book-properties:50000:10:60 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Shock Wave",
+                  "level": 20,
+                  "mana": 5,
+                  "failure": 40,
+                  "xp": 16,
+                  "line": 410,
+                  "directive": "spell:Shock Wave:20:5:40:16"
+                },
+                {
+                  "name": "Explosion",
+                  "level": 30,
+                  "mana": 10,
+                  "failure": 50,
+                  "xp": 20,
+                  "line": 418,
+                  "directive": "spell:Explosion:30:10:50:20"
+                },
+                {
+                  "name": "Banishment",
+                  "level": 35,
+                  "mana": 45,
+                  "failure": 95,
+                  "xp": 25,
+                  "line": 428,
+                  "directive": "spell:Banishment:35:45:95:25"
+                },
+                {
+                  "name": "Mass Banishment",
+                  "level": 40,
+                  "mana": 75,
+                  "failure": 90,
+                  "xp": 100,
+                  "line": 434,
+                  "directive": "spell:Mass Banishment:40:75:90:100"
+                },
+                {
+                  "name": "Mana Storm",
+                  "level": 45,
+                  "mana": 16,
+                  "failure": 85,
+                  "xp": 200,
+                  "line": 440,
+                  "directive": "spell:Mana Storm:45:16:85:200"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L406-L408",
+            "lib/gamedata/realm.txt#L10-L14",
+            "lib/gamedata/object_base.txt#L178-L181",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L406-L440"
+          ]
+        }
+      ]
     },
     {
       "class": "Divine Books",
       "parent_id": 2682,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 5,
+      "state": "all-native-record-detail-drafts-verified",
       "realm": "divine",
       "physical_records": [
         {
@@ -16717,13 +17399,743 @@
           ]
         }
       ],
-      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
+      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed.",
+      "remaining": 0,
+      "native_type": "spellbook",
+      "source_file": "lib/gamedata/class.txt",
+      "native_records": [
+        {
+          "name": "[Novice's Handbook]",
+          "line": 722,
+          "realm": "divine"
+        },
+        {
+          "name": "[Cleansing Power]",
+          "line": 779,
+          "realm": "divine"
+        },
+        {
+          "name": "[Healing and Sanctuary]",
+          "line": 826,
+          "realm": "divine"
+        },
+        {
+          "name": "[Battle Blessings]",
+          "line": 873,
+          "realm": "divine"
+        },
+        {
+          "name": "[Wrath of the Valar]",
+          "line": 907,
+          "realm": "divine"
+        }
+      ],
+      "records": [
+        {
+          "item": "Novice's Handbook",
+          "kind": "spellbook",
+          "wp_id": 3990,
+          "status": "draft",
+          "planned_path": "/angband-catalog/divine-books/novices-handbook/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            722,
+            724
+          ],
+          "directives": [
+            "book:prayer book:town:[Novice's Handbook]:6:divine",
+            "book-graphics:?:G",
+            "book-properties:25:40:1 to 100"
+          ],
+          "starting_equipment": [
+            {
+              "cls": "Priest",
+              "type": "prayer book",
+              "token": "[Novice's Handbook]",
+              "min": 1,
+              "max": 1,
+              "directive": "equip:prayer book:[Novice's Handbook]:1:1:none",
+              "line": 725
+            },
+            {
+              "cls": "Paladin",
+              "type": "prayer book",
+              "token": "[Novice's Handbook]",
+              "min": 1,
+              "max": 1,
+              "directive": "equip:prayer book:[Novice's Handbook]:1:1:none",
+              "line": 1234
+            }
+          ],
+          "assignments": [
+            {
+              "class": "Priest",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 722,
+              "directives": [
+                "book:prayer book:town:[Novice's Handbook]:6:divine",
+                "book-graphics:?:G",
+                "book-properties:25:40:1 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Call Light",
+                  "level": 1,
+                  "mana": 1,
+                  "failure": 10,
+                  "xp": 2,
+                  "line": 727,
+                  "directive": "spell:Call Light:1:1:10:2"
+                },
+                {
+                  "name": "Detect Evil",
+                  "level": 1,
+                  "mana": 1,
+                  "failure": 10,
+                  "xp": 4,
+                  "line": 736,
+                  "directive": "spell:Detect Evil:1:1:10:4"
+                },
+                {
+                  "name": "Minor Healing",
+                  "level": 1,
+                  "mana": 2,
+                  "failure": 15,
+                  "xp": 4,
+                  "line": 742,
+                  "directive": "spell:Minor Healing:1:2:15:4"
+                },
+                {
+                  "name": "Bless",
+                  "level": 1,
+                  "mana": 2,
+                  "failure": 20,
+                  "xp": 4,
+                  "line": 754,
+                  "directive": "spell:Bless:1:2:20:4"
+                },
+                {
+                  "name": "Sense Invisible",
+                  "level": 3,
+                  "mana": 4,
+                  "failure": 25,
+                  "xp": 4,
+                  "line": 762,
+                  "directive": "spell:Sense Invisible:3:4:25:4"
+                },
+                {
+                  "name": "Heroism",
+                  "level": 5,
+                  "mana": 2,
+                  "failure": 30,
+                  "xp": 5,
+                  "line": 767,
+                  "directive": "spell:Heroism:5:2:30:5"
+                }
+              ]
+            },
+            {
+              "class": "Paladin",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 1249,
+              "directives": [
+                "book:prayer book:town:[Novice's Handbook]:6:divine"
+              ],
+              "spells": [
+                {
+                  "name": "Bless",
+                  "level": 1,
+                  "mana": 2,
+                  "failure": 20,
+                  "xp": 4,
+                  "line": 1251,
+                  "directive": "spell:Bless:1:2:20:4"
+                },
+                {
+                  "name": "Detect Evil",
+                  "level": 3,
+                  "mana": 2,
+                  "failure": 10,
+                  "xp": 4,
+                  "line": 1259,
+                  "directive": "spell:Detect Evil:3:2:10:4"
+                },
+                {
+                  "name": "Call Light",
+                  "level": 5,
+                  "mana": 3,
+                  "failure": 10,
+                  "xp": 2,
+                  "line": 1265,
+                  "directive": "spell:Call Light:5:3:10:2"
+                },
+                {
+                  "name": "Minor Healing",
+                  "level": 7,
+                  "mana": 3,
+                  "failure": 15,
+                  "xp": 4,
+                  "line": 1274,
+                  "directive": "spell:Minor Healing:7:3:15:4"
+                },
+                {
+                  "name": "Sense Invisible",
+                  "level": 8,
+                  "mana": 4,
+                  "failure": 25,
+                  "xp": 4,
+                  "line": 1286,
+                  "directive": "spell:Sense Invisible:8:4:25:4"
+                },
+                {
+                  "name": "Heroism",
+                  "level": 12,
+                  "mana": 5,
+                  "failure": 30,
+                  "xp": 5,
+                  "line": 1291,
+                  "directive": "spell:Heroism:12:5:30:5"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L722-L724",
+            "lib/gamedata/realm.txt#L16-L20",
+            "lib/gamedata/object_base.txt#L183-L186",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L722-L767",
+            "lib/gamedata/class.txt#L1249-L1291",
+            "lib/gamedata/class.txt#L725",
+            "lib/gamedata/class.txt#L1234"
+          ]
+        },
+        {
+          "item": "Cleansing Power",
+          "kind": "spellbook",
+          "wp_id": 3992,
+          "status": "draft",
+          "planned_path": "/angband-catalog/divine-books/cleansing-power/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            779,
+            781
+          ],
+          "directives": [
+            "book:prayer book:town:[Cleansing Power]:6:divine",
+            "book-graphics:?:G",
+            "book-properties:100:40:5 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Priest",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 779,
+              "directives": [
+                "book:prayer book:town:[Cleansing Power]:6:divine",
+                "book-graphics:?:G",
+                "book-properties:100:40:5 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Orb of Draining",
+                  "level": 7,
+                  "mana": 7,
+                  "failure": 40,
+                  "xp": 4,
+                  "line": 783,
+                  "directive": "spell:Orb of Draining:7:7:40:4"
+                },
+                {
+                  "name": "Spear of Light",
+                  "level": 7,
+                  "mana": 6,
+                  "failure": 30,
+                  "xp": 5,
+                  "line": 792,
+                  "directive": "spell:Spear of Light:7:6:30:5"
+                },
+                {
+                  "name": "Dispel Undead",
+                  "level": 10,
+                  "mana": 14,
+                  "failure": 55,
+                  "xp": 6,
+                  "line": 798,
+                  "directive": "spell:Dispel Undead:10:14:55:6"
+                },
+                {
+                  "name": "Dispel Evil",
+                  "level": 12,
+                  "mana": 20,
+                  "failure": 70,
+                  "xp": 10,
+                  "line": 804,
+                  "directive": "spell:Dispel Evil:12:20:70:10"
+                },
+                {
+                  "name": "Protection from Evil",
+                  "level": 14,
+                  "mana": 8,
+                  "failure": 42,
+                  "xp": 5,
+                  "line": 810,
+                  "directive": "spell:Protection from Evil:14:8:42:5"
+                },
+                {
+                  "name": "Remove Curse",
+                  "level": 16,
+                  "mana": 6,
+                  "failure": 38,
+                  "xp": 8,
+                  "line": 818,
+                  "directive": "spell:Remove Curse:16:6:38:8"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L779-L781",
+            "lib/gamedata/realm.txt#L16-L20",
+            "lib/gamedata/object_base.txt#L183-L186",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L779-L818"
+          ]
+        },
+        {
+          "item": "Healing and Sanctuary",
+          "kind": "spellbook",
+          "wp_id": 3991,
+          "status": "draft",
+          "planned_path": "/angband-catalog/divine-books/healing-and-sanctuary/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            826,
+            828
+          ],
+          "directives": [
+            "book:prayer book:dungeon:[Healing and Sanctuary]:6:divine",
+            "book-graphics:?:g",
+            "book-properties:10000:20:30 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Priest",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 826,
+              "directives": [
+                "book:prayer book:dungeon:[Healing and Sanctuary]:6:divine",
+                "book-graphics:?:g",
+                "book-properties:10000:20:30 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Portal",
+                  "level": 10,
+                  "mana": 4,
+                  "failure": 30,
+                  "xp": 8,
+                  "line": 830,
+                  "directive": "spell:Portal:10:4:30:8"
+                },
+                {
+                  "name": "Remembrance",
+                  "level": 20,
+                  "mana": 30,
+                  "failure": 90,
+                  "xp": 50,
+                  "line": 836,
+                  "directive": "spell:Remembrance:20:30:90:50"
+                },
+                {
+                  "name": "Word of Recall",
+                  "level": 25,
+                  "mana": 30,
+                  "failure": 75,
+                  "xp": 10,
+                  "line": 840,
+                  "directive": "spell:Word of Recall:25:30:75:10"
+                },
+                {
+                  "name": "Healing",
+                  "level": 30,
+                  "mana": 50,
+                  "failure": 80,
+                  "xp": 100,
+                  "line": 850,
+                  "directive": "spell:Healing:30:50:80:100"
+                },
+                {
+                  "name": "Restoration",
+                  "level": 35,
+                  "mana": 70,
+                  "failure": 90,
+                  "xp": 130,
+                  "line": 860,
+                  "directive": "spell:Restoration:35:70:90:130"
+                },
+                {
+                  "name": "Clairvoyance",
+                  "level": 37,
+                  "mana": 50,
+                  "failure": 80,
+                  "xp": 150,
+                  "line": 868,
+                  "directive": "spell:Clairvoyance:37:50:80:150"
+                }
+              ]
+            },
+            {
+              "class": "Paladin",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 1303,
+              "directives": [
+                "book:prayer book:dungeon:[Healing and Sanctuary]:5:divine"
+              ],
+              "spells": [
+                {
+                  "name": "Protection from Evil",
+                  "level": 15,
+                  "mana": 8,
+                  "failure": 42,
+                  "xp": 5,
+                  "line": 1305,
+                  "directive": "spell:Protection from Evil:15:8:42:5"
+                },
+                {
+                  "name": "Remove Curse",
+                  "level": 20,
+                  "mana": 12,
+                  "failure": 38,
+                  "xp": 8,
+                  "line": 1313,
+                  "directive": "spell:Remove Curse:20:12:38:8"
+                },
+                {
+                  "name": "Word of Recall",
+                  "level": 25,
+                  "mana": 30,
+                  "failure": 75,
+                  "xp": 10,
+                  "line": 1321,
+                  "directive": "spell:Word of Recall:25:30:75:10"
+                },
+                {
+                  "name": "Healing",
+                  "level": 30,
+                  "mana": 50,
+                  "failure": 80,
+                  "xp": 100,
+                  "line": 1331,
+                  "directive": "spell:Healing:30:50:80:100"
+                },
+                {
+                  "name": "Clairvoyance",
+                  "level": 37,
+                  "mana": 50,
+                  "failure": 80,
+                  "xp": 150,
+                  "line": 1341,
+                  "directive": "spell:Clairvoyance:37:50:80:150"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L826-L828",
+            "lib/gamedata/realm.txt#L16-L20",
+            "lib/gamedata/object_base.txt#L183-L186",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L826-L868",
+            "lib/gamedata/class.txt#L1303-L1341"
+          ]
+        },
+        {
+          "item": "Battle Blessings",
+          "kind": "spellbook",
+          "wp_id": 3993,
+          "status": "draft",
+          "planned_path": "/angband-catalog/divine-books/battle-blessings/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            873,
+            875
+          ],
+          "directives": [
+            "book:prayer book:dungeon:[Battle Blessings]:5:divine",
+            "book-graphics:?:g",
+            "book-properties:30000:15:40 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Priest",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 873,
+              "directives": [
+                "book:prayer book:dungeon:[Battle Blessings]:5:divine",
+                "book-graphics:?:g",
+                "book-properties:30000:15:40 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Enchant Weapon",
+                  "level": 35,
+                  "mana": 50,
+                  "failure": 80,
+                  "xp": 230,
+                  "line": 877,
+                  "directive": "spell:Enchant Weapon:35:50:80:230"
+                },
+                {
+                  "name": "Enchant Armour",
+                  "level": 37,
+                  "mana": 60,
+                  "failure": 85,
+                  "xp": 250,
+                  "line": 882,
+                  "directive": "spell:Enchant Armour:37:60:85:250"
+                },
+                {
+                  "name": "Smite Evil",
+                  "level": 25,
+                  "mana": 20,
+                  "failure": 70,
+                  "xp": 40,
+                  "line": 887,
+                  "directive": "spell:Smite Evil:25:20:70:40"
+                },
+                {
+                  "name": "Glyph of Warding",
+                  "level": 20,
+                  "mana": 40,
+                  "failure": 90,
+                  "xp": 35,
+                  "line": 892,
+                  "directive": "spell:Glyph of Warding:20:40:90:35"
+                },
+                {
+                  "name": "Demon Bane",
+                  "level": 42,
+                  "mana": 40,
+                  "failure": 80,
+                  "xp": 300,
+                  "line": 902,
+                  "directive": "spell:Demon Bane:42:40:80:300"
+                }
+              ]
+            },
+            {
+              "class": "Paladin",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 1346,
+              "directives": [
+                "book:prayer book:dungeon:[Battle Blessings]:5:divine"
+              ],
+              "spells": [
+                {
+                  "name": "Smite Evil",
+                  "level": 25,
+                  "mana": 20,
+                  "failure": 70,
+                  "xp": 40,
+                  "line": 1348,
+                  "directive": "spell:Smite Evil:25:20:70:40"
+                },
+                {
+                  "name": "Demon Bane",
+                  "level": 30,
+                  "mana": 40,
+                  "failure": 80,
+                  "xp": 150,
+                  "line": 1353,
+                  "directive": "spell:Demon Bane:30:40:80:150"
+                },
+                {
+                  "name": "Enchant Weapon",
+                  "level": 35,
+                  "mana": 50,
+                  "failure": 80,
+                  "xp": 230,
+                  "line": 1358,
+                  "directive": "spell:Enchant Weapon:35:50:80:230"
+                },
+                {
+                  "name": "Enchant Armour",
+                  "level": 37,
+                  "mana": 60,
+                  "failure": 85,
+                  "xp": 250,
+                  "line": 1363,
+                  "directive": "spell:Enchant Armour:37:60:85:250"
+                },
+                {
+                  "name": "Single Combat",
+                  "level": 40,
+                  "mana": 50,
+                  "failure": 30,
+                  "xp": 300,
+                  "line": 1368,
+                  "directive": "spell:Single Combat:40:50:30:300"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L873-L875",
+            "lib/gamedata/realm.txt#L16-L20",
+            "lib/gamedata/object_base.txt#L183-L186",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L873-L902",
+            "lib/gamedata/class.txt#L1346-L1368"
+          ]
+        },
+        {
+          "item": "Wrath of the Valar",
+          "kind": "spellbook",
+          "wp_id": 3994,
+          "status": "draft",
+          "planned_path": "/angband-catalog/divine-books/wrath-of-the-valar/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            907,
+            909
+          ],
+          "directives": [
+            "book:prayer book:dungeon:[Wrath of the Valar]:5:divine",
+            "book-graphics:?:g",
+            "book-properties:50000:10:60 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Priest",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 907,
+              "directives": [
+                "book:prayer book:dungeon:[Wrath of the Valar]:5:divine",
+                "book-graphics:?:g",
+                "book-properties:50000:10:60 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Banish Evil",
+                  "level": 25,
+                  "mana": 25,
+                  "failure": 80,
+                  "xp": 250,
+                  "line": 911,
+                  "directive": "spell:Banish Evil:25:25:80:250"
+                },
+                {
+                  "name": "Word of Destruction",
+                  "level": 35,
+                  "mana": 35,
+                  "failure": 80,
+                  "xp": 115,
+                  "line": 916,
+                  "directive": "spell:Word of Destruction:35:35:80:115"
+                },
+                {
+                  "name": "Holy Word",
+                  "level": 39,
+                  "mana": 32,
+                  "failure": 95,
+                  "xp": 20,
+                  "line": 925,
+                  "directive": "spell:Holy Word:39:32:95:20"
+                },
+                {
+                  "name": "Spear of Oromë",
+                  "level": 40,
+                  "mana": 10,
+                  "failure": 75,
+                  "xp": 130,
+                  "line": 939,
+                  "directive": "spell:Spear of Oromë:40:10:75:130"
+                },
+                {
+                  "name": "Light of Manwë",
+                  "level": 42,
+                  "mana": 40,
+                  "failure": 85,
+                  "xp": 200,
+                  "line": 945,
+                  "directive": "spell:Light of Manwë:42:40:85:200"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L907-L909",
+            "lib/gamedata/realm.txt#L16-L20",
+            "lib/gamedata/object_base.txt#L183-L186",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L907-L945"
+          ]
+        }
+      ]
     },
     {
       "class": "Nature Books",
       "parent_id": 2683,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 5,
+      "state": "all-native-record-detail-drafts-verified",
       "realm": "nature",
       "physical_records": [
         {
@@ -16801,13 +18213,677 @@
           ]
         }
       ],
-      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
+      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed.",
+      "remaining": 0,
+      "native_type": "spellbook",
+      "source_file": "lib/gamedata/class.txt",
+      "native_records": [
+        {
+          "name": "[Lesser Charms]",
+          "line": 483,
+          "realm": "nature"
+        },
+        {
+          "name": "[Gifts of Nature]",
+          "line": 521,
+          "realm": "nature"
+        },
+        {
+          "name": "[Creature Dominion]",
+          "line": 566,
+          "realm": "nature"
+        },
+        {
+          "name": "[Nature Craft]",
+          "line": 597,
+          "realm": "nature"
+        },
+        {
+          "name": "[Wild Forces]",
+          "line": 640,
+          "realm": "nature"
+        }
+      ],
+      "records": [
+        {
+          "item": "Lesser Charms",
+          "kind": "spellbook",
+          "wp_id": 3985,
+          "status": "draft",
+          "planned_path": "/angband-catalog/nature-books/lesser-charms/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            483,
+            485
+          ],
+          "directives": [
+            "book:nature book:town:[Lesser Charms]:6:nature",
+            "book-graphics:?:y",
+            "book-properties:25:40:1 to 100"
+          ],
+          "starting_equipment": [
+            {
+              "cls": "Druid",
+              "type": "nature book",
+              "token": "[Lesser Charms]",
+              "min": 1,
+              "max": 1,
+              "directive": "equip:nature book:[Lesser Charms]:1:1:none",
+              "line": 486
+            },
+            {
+              "cls": "Ranger",
+              "type": "nature book",
+              "token": "[Lesser Charms]",
+              "min": 1,
+              "max": 1,
+              "directive": "equip:nature book:[Lesser Charms]:1:1:none",
+              "line": 1503
+            }
+          ],
+          "assignments": [
+            {
+              "class": "Druid",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 483,
+              "directives": [
+                "book:nature book:town:[Lesser Charms]:6:nature",
+                "book-graphics:?:y",
+                "book-properties:25:40:1 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Detect Life",
+                  "level": 1,
+                  "mana": 1,
+                  "failure": 23,
+                  "xp": 2,
+                  "line": 488,
+                  "directive": "spell:Detect Life:1:1:23:2"
+                },
+                {
+                  "name": "Fox Form",
+                  "level": 1,
+                  "mana": 2,
+                  "failure": 20,
+                  "xp": 10,
+                  "line": 493,
+                  "directive": "spell:Fox Form:1:2:20:10"
+                },
+                {
+                  "name": "Remove Hunger",
+                  "level": 2,
+                  "mana": 2,
+                  "failure": 25,
+                  "xp": 2,
+                  "line": 498,
+                  "directive": "spell:Remove Hunger:2:2:25:2"
+                },
+                {
+                  "name": "Stinking Cloud",
+                  "level": 3,
+                  "mana": 2,
+                  "failure": 27,
+                  "xp": 4,
+                  "line": 503,
+                  "directive": "spell:Stinking Cloud:3:2:27:4"
+                },
+                {
+                  "name": "Confuse Monster",
+                  "level": 5,
+                  "mana": 3,
+                  "failure": 30,
+                  "xp": 5,
+                  "line": 509,
+                  "directive": "spell:Confuse Monster:5:3:30:5"
+                },
+                {
+                  "name": "Slow Monster",
+                  "level": 6,
+                  "mana": 4,
+                  "failure": 30,
+                  "xp": 5,
+                  "line": 515,
+                  "directive": "spell:Slow Monster:6:4:30:5"
+                }
+              ]
+            },
+            {
+              "class": "Ranger",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 1518,
+              "directives": [
+                "book:nature book:town:[Lesser Charms]:6:nature"
+              ],
+              "spells": [
+                {
+                  "name": "Remove Hunger",
+                  "level": 3,
+                  "mana": 1,
+                  "failure": 25,
+                  "xp": 2,
+                  "line": 1520,
+                  "directive": "spell:Remove Hunger:3:1:25:2"
+                },
+                {
+                  "name": "Detect Life",
+                  "level": 5,
+                  "mana": 2,
+                  "failure": 23,
+                  "xp": 2,
+                  "line": 1525,
+                  "directive": "spell:Detect Life:5:2:23:2"
+                },
+                {
+                  "name": "Herbal Curing",
+                  "level": 9,
+                  "mana": 6,
+                  "failure": 30,
+                  "xp": 4,
+                  "line": 1530,
+                  "directive": "spell:Herbal Curing:9:6:30:4"
+                },
+                {
+                  "name": "Resist Poison",
+                  "level": 12,
+                  "mana": 10,
+                  "failure": 32,
+                  "xp": 5,
+                  "line": 1537,
+                  "directive": "spell:Resist Poison:12:10:32:5"
+                },
+                {
+                  "name": "Turn Stone to Mud",
+                  "level": 15,
+                  "mana": 5,
+                  "failure": 25,
+                  "xp": 5,
+                  "line": 1542,
+                  "directive": "spell:Turn Stone to Mud:15:5:25:5"
+                },
+                {
+                  "name": "Sense Surroundings",
+                  "level": 20,
+                  "mana": 8,
+                  "failure": 35,
+                  "xp": 8,
+                  "line": 1549,
+                  "directive": "spell:Sense Surroundings:20:8:35:8"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L483-L485",
+            "lib/gamedata/realm.txt#L22-L26",
+            "lib/gamedata/object_base.txt#L188-L191",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L483-L515",
+            "lib/gamedata/class.txt#L1518-L1549",
+            "lib/gamedata/class.txt#L486",
+            "lib/gamedata/class.txt#L1503"
+          ]
+        },
+        {
+          "item": "Gifts of Nature",
+          "kind": "spellbook",
+          "wp_id": 3988,
+          "status": "draft",
+          "planned_path": "/angband-catalog/nature-books/gifts-of-nature/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            521,
+            523
+          ],
+          "directives": [
+            "book:nature book:town:[Gifts of Nature]:6:nature",
+            "book-graphics:?:y",
+            "book-properties:400:40:10 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Druid",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 521,
+              "directives": [
+                "book:nature book:town:[Gifts of Nature]:6:nature",
+                "book-graphics:?:y",
+                "book-properties:400:40:10 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Cure Poison",
+                  "level": 4,
+                  "mana": 4,
+                  "failure": 30,
+                  "xp": 4,
+                  "line": 525,
+                  "directive": "spell:Cure Poison:4:4:30:4"
+                },
+                {
+                  "name": "Resist Poison",
+                  "level": 7,
+                  "mana": 6,
+                  "failure": 32,
+                  "xp": 5,
+                  "line": 529,
+                  "directive": "spell:Resist Poison:7:6:32:5"
+                },
+                {
+                  "name": "Turn Stone to Mud",
+                  "level": 8,
+                  "mana": 3,
+                  "failure": 25,
+                  "xp": 5,
+                  "line": 534,
+                  "directive": "spell:Turn Stone to Mud:8:3:25:5"
+                },
+                {
+                  "name": "Sense Surroundings",
+                  "level": 9,
+                  "mana": 4,
+                  "failure": 35,
+                  "xp": 6,
+                  "line": 541,
+                  "directive": "spell:Sense Surroundings:9:4:35:6"
+                },
+                {
+                  "name": "Lightning Strike",
+                  "level": 12,
+                  "mana": 6,
+                  "failure": 35,
+                  "xp": 8,
+                  "line": 548,
+                  "directive": "spell:Lightning Strike:12:6:35:8"
+                },
+                {
+                  "name": "Earth Rising",
+                  "level": 14,
+                  "mana": 5,
+                  "failure": 40,
+                  "xp": 12,
+                  "line": 559,
+                  "directive": "spell:Earth Rising:14:5:40:12"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L521-L523",
+            "lib/gamedata/realm.txt#L22-L26",
+            "lib/gamedata/object_base.txt#L188-L191",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L521-L559"
+          ]
+        },
+        {
+          "item": "Creature Dominion",
+          "kind": "spellbook",
+          "wp_id": 3987,
+          "status": "draft",
+          "planned_path": "/angband-catalog/nature-books/creature-dominion/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            566,
+            568
+          ],
+          "directives": [
+            "book:nature book:dungeon:[Creature Dominion]:5:nature",
+            "book-graphics:?:o",
+            "book-properties:10000:20:30 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Druid",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 566,
+              "directives": [
+                "book:nature book:dungeon:[Creature Dominion]:5:nature",
+                "book-graphics:?:o",
+                "book-properties:10000:20:30 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Trance",
+                  "level": 20,
+                  "mana": 10,
+                  "failure": 45,
+                  "xp": 15,
+                  "line": 570,
+                  "directive": "spell:Trance:20:10:45:15"
+                },
+                {
+                  "name": "Mass Sleep",
+                  "level": 25,
+                  "mana": 15,
+                  "failure": 50,
+                  "xp": 15,
+                  "line": 577,
+                  "directive": "spell:Mass Sleep:25:15:50:15"
+                },
+                {
+                  "name": "Become Pukel-man",
+                  "level": 30,
+                  "mana": 20,
+                  "failure": 75,
+                  "xp": 50,
+                  "line": 584,
+                  "directive": "spell:Become Pukel-man:30:20:75:50"
+                },
+                {
+                  "name": "Eagle's Flight",
+                  "level": 35,
+                  "mana": 20,
+                  "failure": 80,
+                  "xp": 80,
+                  "line": 588,
+                  "directive": "spell:Eagle's Flight:35:20:80:80"
+                },
+                {
+                  "name": "Bear Form",
+                  "level": 40,
+                  "mana": 20,
+                  "failure": 85,
+                  "xp": 100,
+                  "line": 592,
+                  "directive": "spell:Bear Form:40:20:85:100"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L566-L568",
+            "lib/gamedata/realm.txt#L22-L26",
+            "lib/gamedata/object_base.txt#L188-L191",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L566-L592"
+          ]
+        },
+        {
+          "item": "Nature Craft",
+          "kind": "spellbook",
+          "wp_id": 3986,
+          "status": "draft",
+          "planned_path": "/angband-catalog/nature-books/nature-craft/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            597,
+            599
+          ],
+          "directives": [
+            "book:nature book:dungeon:[Nature Craft]:5:nature",
+            "book-graphics:?:o",
+            "book-properties:30000:15:40 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Druid",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 597,
+              "directives": [
+                "book:nature book:dungeon:[Nature Craft]:5:nature",
+                "book-graphics:?:o",
+                "book-properties:30000:15:40 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Tremor",
+                  "level": 20,
+                  "mana": 20,
+                  "failure": 60,
+                  "xp": 16,
+                  "line": 601,
+                  "directive": "spell:Tremor:20:20:60:16"
+                },
+                {
+                  "name": "Haste Self",
+                  "level": 25,
+                  "mana": 12,
+                  "failure": 65,
+                  "xp": 15,
+                  "line": 609,
+                  "directive": "spell:Haste Self:25:12:65:15"
+                },
+                {
+                  "name": "Revitalize",
+                  "level": 35,
+                  "mana": 70,
+                  "failure": 90,
+                  "xp": 90,
+                  "line": 615,
+                  "directive": "spell:Revitalize:35:70:90:90"
+                },
+                {
+                  "name": "Rapid Regeneration",
+                  "level": 37,
+                  "mana": 20,
+                  "failure": 90,
+                  "xp": 100,
+                  "line": 624,
+                  "directive": "spell:Rapid Regeneration:37:20:90:100"
+                },
+                {
+                  "name": "Herbal Curing",
+                  "level": 40,
+                  "mana": 20,
+                  "failure": 90,
+                  "xp": 100,
+                  "line": 630,
+                  "directive": "spell:Herbal Curing:40:20:90:100"
+                }
+              ]
+            },
+            {
+              "class": "Ranger",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 1557,
+              "directives": [
+                "book:nature book:dungeon:[Nature Craft]:5:nature"
+              ],
+              "spells": [
+                {
+                  "name": "Cover Tracks",
+                  "level": 20,
+                  "mana": 20,
+                  "failure": 40,
+                  "xp": 40,
+                  "line": 1559,
+                  "directive": "spell:Cover Tracks:20:20:40:40"
+                },
+                {
+                  "name": "Create Arrows",
+                  "level": 22,
+                  "mana": 20,
+                  "failure": 40,
+                  "xp": 40,
+                  "line": 1566,
+                  "directive": "spell:Create Arrows:22:20:40:40"
+                },
+                {
+                  "name": "Haste Self",
+                  "level": 25,
+                  "mana": 12,
+                  "failure": 65,
+                  "xp": 15,
+                  "line": 1571,
+                  "directive": "spell:Haste Self:25:12:65:15"
+                },
+                {
+                  "name": "Decoy",
+                  "level": 30,
+                  "mana": 30,
+                  "failure": 40,
+                  "xp": 60,
+                  "line": 1577,
+                  "directive": "spell:Decoy:30:30:40:60"
+                },
+                {
+                  "name": "Brand Ammunition",
+                  "level": 40,
+                  "mana": 60,
+                  "failure": 95,
+                  "xp": 120,
+                  "line": 1581,
+                  "directive": "spell:Brand Ammunition:40:60:95:120"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L597-L599",
+            "lib/gamedata/realm.txt#L22-L26",
+            "lib/gamedata/object_base.txt#L188-L191",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L597-L630",
+            "lib/gamedata/class.txt#L1557-L1581"
+          ]
+        },
+        {
+          "item": "Wild Forces",
+          "kind": "spellbook",
+          "wp_id": 3989,
+          "status": "draft",
+          "planned_path": "/angband-catalog/nature-books/wild-forces/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            640,
+            642
+          ],
+          "directives": [
+            "book:nature book:dungeon:[Wild Forces]:5:nature",
+            "book-graphics:?:o",
+            "book-properties:50000:10:60 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Druid",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 640,
+              "directives": [
+                "book:nature book:dungeon:[Wild Forces]:5:nature",
+                "book-graphics:?:o",
+                "book-properties:50000:10:60 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Meteor Swarm",
+                  "level": 30,
+                  "mana": 14,
+                  "failure": 85,
+                  "xp": 20,
+                  "line": 644,
+                  "directive": "spell:Meteor Swarm:30:14:85:20"
+                },
+                {
+                  "name": "Rift",
+                  "level": 35,
+                  "mana": 20,
+                  "failure": 60,
+                  "xp": 25,
+                  "line": 657,
+                  "directive": "spell:Rift:35:20:60:25"
+                },
+                {
+                  "name": "Ice Storm",
+                  "level": 37,
+                  "mana": 25,
+                  "failure": 75,
+                  "xp": 24,
+                  "line": 664,
+                  "directive": "spell:Ice Storm:37:25:75:24"
+                },
+                {
+                  "name": "Volcanic Eruption",
+                  "level": 40,
+                  "mana": 30,
+                  "failure": 75,
+                  "xp": 50,
+                  "line": 670,
+                  "directive": "spell:Volcanic Eruption:40:30:75:50"
+                },
+                {
+                  "name": "River of Lightning",
+                  "level": 43,
+                  "mana": 35,
+                  "failure": 75,
+                  "xp": 100,
+                  "line": 679,
+                  "directive": "spell:River of Lightning:43:35:75:100"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L640-L642",
+            "lib/gamedata/realm.txt#L22-L26",
+            "lib/gamedata/object_base.txt#L188-L191",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L640-L679"
+          ]
+        }
+      ]
     },
     {
       "class": "Shadow Books",
       "parent_id": 2681,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 5,
+      "state": "all-native-record-detail-drafts-verified",
       "realm": "shadow",
       "physical_records": [
         {
@@ -16892,7 +18968,710 @@
           ]
         }
       ],
-      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed."
+      "notes": "One physical book per title within realm; retain distinct class assignments; spells are separately indexed.",
+      "remaining": 0,
+      "native_type": "spellbook",
+      "source_file": "lib/gamedata/class.txt",
+      "native_records": [
+        {
+          "name": "[Into the Shadows]",
+          "line": 989,
+          "realm": "shadow"
+        },
+        {
+          "name": "[Dark Rituals]",
+          "line": 1028,
+          "realm": "shadow"
+        },
+        {
+          "name": "[Fear and Torment]",
+          "line": 1072,
+          "realm": "shadow"
+        },
+        {
+          "name": "[Deadly Powers]",
+          "line": 1108,
+          "realm": "shadow"
+        },
+        {
+          "name": "[Corruption of Spirit]",
+          "line": 1165,
+          "realm": "shadow"
+        }
+      ],
+      "records": [
+        {
+          "item": "Into the Shadows",
+          "kind": "spellbook",
+          "wp_id": 3995,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shadow-books/into-the-shadows/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            989,
+            991
+          ],
+          "directives": [
+            "book:shadow book:town:[Into the Shadows]:5:shadow",
+            "book-graphics:?:P",
+            "book-properties:25:40:1 to 100"
+          ],
+          "starting_equipment": [
+            {
+              "cls": "Necromancer",
+              "type": "shadow book",
+              "token": "[Into the Shadows]",
+              "min": 1,
+              "max": 1,
+              "directive": "equip:shadow book:[Into the Shadows]:1:1:none",
+              "line": 992
+            },
+            {
+              "cls": "Blackguard",
+              "type": "shadow book",
+              "token": "[Into the Shadows]",
+              "min": 1,
+              "max": 1,
+              "directive": "equip:shadow book:[Into the Shadows]:1:1:none",
+              "line": 1607
+            }
+          ],
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 989,
+              "directives": [
+                "book:shadow book:town:[Into the Shadows]:5:shadow",
+                "book-graphics:?:P",
+                "book-properties:25:40:1 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Nether Bolt",
+                  "level": 1,
+                  "mana": 1,
+                  "failure": 22,
+                  "xp": 2,
+                  "line": 994,
+                  "directive": "spell:Nether Bolt:1:1:22:2"
+                },
+                {
+                  "name": "Sense Invisible",
+                  "level": 2,
+                  "mana": 4,
+                  "failure": 25,
+                  "xp": 3,
+                  "line": 1000,
+                  "directive": "spell:Sense Invisible:2:4:25:3"
+                },
+                {
+                  "name": "Create Darkness",
+                  "level": 3,
+                  "mana": 3,
+                  "failure": 10,
+                  "xp": 4,
+                  "line": 1005,
+                  "directive": "spell:Create Darkness:3:3:10:4"
+                },
+                {
+                  "name": "Bat Form",
+                  "level": 3,
+                  "mana": 4,
+                  "failure": 20,
+                  "xp": 10,
+                  "line": 1012,
+                  "directive": "spell:Bat Form:3:4:20:10"
+                },
+                {
+                  "name": "Read Minds",
+                  "level": 4,
+                  "mana": 4,
+                  "failure": 10,
+                  "xp": 6,
+                  "line": 1017,
+                  "directive": "spell:Read Minds:4:4:10:6"
+                }
+              ]
+            },
+            {
+              "class": "Blackguard",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 1629,
+              "directives": [
+                "book:shadow book:town:[Into the Shadows]:6:shadow"
+              ],
+              "spells": [
+                {
+                  "name": "Seek Battle",
+                  "level": 1,
+                  "mana": 1,
+                  "failure": 15,
+                  "xp": 2,
+                  "line": 1631,
+                  "directive": "spell:Seek Battle:1:1:15:2"
+                },
+                {
+                  "name": "Berserk Strength",
+                  "level": 3,
+                  "mana": 2,
+                  "failure": 20,
+                  "xp": 4,
+                  "line": 1637,
+                  "directive": "spell:Berserk Strength:3:2:20:4"
+                },
+                {
+                  "name": "Whirlwind Attack",
+                  "level": 5,
+                  "mana": 4,
+                  "failure": 25,
+                  "xp": 6,
+                  "line": 1647,
+                  "directive": "spell:Whirlwind Attack:5:4:25:6"
+                },
+                {
+                  "name": "Shatter Stone",
+                  "level": 7,
+                  "mana": 3,
+                  "failure": 20,
+                  "xp": 8,
+                  "line": 1655,
+                  "directive": "spell:Shatter Stone:7:3:20:8"
+                },
+                {
+                  "name": "Leap into Battle",
+                  "level": 10,
+                  "mana": 5,
+                  "failure": 30,
+                  "xp": 10,
+                  "line": 1661,
+                  "directive": "spell:Leap into Battle:10:5:30:10"
+                },
+                {
+                  "name": "Grim Purpose",
+                  "level": 13,
+                  "mana": 8,
+                  "failure": 30,
+                  "xp": 12,
+                  "line": 1669,
+                  "directive": "spell:Grim Purpose:13:8:30:12"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L989-L991",
+            "lib/gamedata/realm.txt#L28-L32",
+            "lib/gamedata/object_base.txt#L193-L196",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L989-L1017",
+            "lib/gamedata/class.txt#L1629-L1669",
+            "lib/gamedata/class.txt#L992",
+            "lib/gamedata/class.txt#L1607"
+          ]
+        },
+        {
+          "item": "Dark Rituals",
+          "kind": "spellbook",
+          "wp_id": 3997,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shadow-books/dark-rituals/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1028,
+            1030
+          ],
+          "directives": [
+            "book:shadow book:town:[Dark Rituals]:5:shadow",
+            "book-graphics:?:P",
+            "book-properties:400:40:10 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 1028,
+              "directives": [
+                "book:shadow book:town:[Dark Rituals]:5:shadow",
+                "book-graphics:?:P",
+                "book-properties:400:40:10 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Tap Unlife",
+                  "level": 7,
+                  "mana": 0,
+                  "failure": 50,
+                  "xp": 3,
+                  "line": 1032,
+                  "directive": "spell:Tap Unlife:7:0:50:3"
+                },
+                {
+                  "name": "Crush",
+                  "level": 10,
+                  "mana": 6,
+                  "failure": 40,
+                  "xp": 5,
+                  "line": 1038,
+                  "directive": "spell:Crush:10:6:40:5"
+                },
+                {
+                  "name": "Sleep Evil",
+                  "level": 12,
+                  "mana": 5,
+                  "failure": 50,
+                  "xp": 5,
+                  "line": 1049,
+                  "directive": "spell:Sleep Evil:12:5:50:5"
+                },
+                {
+                  "name": "Shadow Shift",
+                  "level": 15,
+                  "mana": 10,
+                  "failure": 50,
+                  "xp": 10,
+                  "line": 1056,
+                  "directive": "spell:Shadow Shift:15:10:50:10"
+                },
+                {
+                  "name": "Disenchant",
+                  "level": 16,
+                  "mana": 12,
+                  "failure": 50,
+                  "xp": 15,
+                  "line": 1065,
+                  "directive": "spell:Disenchant:16:12:50:15"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L1028-L1030",
+            "lib/gamedata/realm.txt#L28-L32",
+            "lib/gamedata/object_base.txt#L193-L196",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L1028-L1065"
+          ]
+        },
+        {
+          "item": "Fear and Torment",
+          "kind": "spellbook",
+          "wp_id": 3999,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shadow-books/fear-and-torment/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1072,
+            1074
+          ],
+          "directives": [
+            "book:shadow book:town:[Fear and Torment]:5:shadow",
+            "book-graphics:?:P",
+            "book-properties:1600:20:30 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 1072,
+              "directives": [
+                "book:shadow book:town:[Fear and Torment]:5:shadow",
+                "book-graphics:?:P",
+                "book-properties:1600:20:30 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Frighten",
+                  "level": 17,
+                  "mana": 4,
+                  "failure": 40,
+                  "xp": 12,
+                  "line": 1076,
+                  "directive": "spell:Frighten:17:4:40:12"
+                },
+                {
+                  "name": "Vampire Strike",
+                  "level": 20,
+                  "mana": 5,
+                  "failure": 50,
+                  "xp": 10,
+                  "line": 1083,
+                  "directive": "spell:Vampire Strike:20:5:50:10"
+                },
+                {
+                  "name": "Dispel Life",
+                  "level": 22,
+                  "mana": 20,
+                  "failure": 50,
+                  "xp": 10,
+                  "line": 1090,
+                  "directive": "spell:Dispel Life:22:20:50:10"
+                },
+                {
+                  "name": "Dark Spear",
+                  "level": 25,
+                  "mana": 10,
+                  "failure": 60,
+                  "xp": 12,
+                  "line": 1096,
+                  "directive": "spell:Dark Spear:25:10:60:12"
+                },
+                {
+                  "name": "Warg Form",
+                  "level": 28,
+                  "mana": 20,
+                  "failure": 60,
+                  "xp": 80,
+                  "line": 1102,
+                  "directive": "spell:Warg Form:28:20:60:80"
+                }
+              ]
+            },
+            {
+              "class": "Blackguard",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 1678,
+              "directives": [
+                "book:shadow book:town:[Fear and Torment]:5:shadow"
+              ],
+              "spells": [
+                {
+                  "name": "Maim Foe",
+                  "level": 15,
+                  "mana": 6,
+                  "failure": 35,
+                  "xp": 14,
+                  "line": 1680,
+                  "directive": "spell:Maim Foe:15:6:35:14"
+                },
+                {
+                  "name": "Howl of the Damned",
+                  "level": 18,
+                  "mana": 8,
+                  "failure": 30,
+                  "xp": 16,
+                  "line": 1688,
+                  "directive": "spell:Howl of the Damned:18:8:30:16"
+                },
+                {
+                  "name": "Relentless Taunting",
+                  "level": 24,
+                  "mana": 10,
+                  "failure": 32,
+                  "xp": 20,
+                  "line": 1696,
+                  "directive": "spell:Relentless Taunting:24:10:32:20"
+                },
+                {
+                  "name": "Venom",
+                  "level": 28,
+                  "mana": 18,
+                  "failure": 35,
+                  "xp": 30,
+                  "line": 1702,
+                  "directive": "spell:Venom:28:18:35:30"
+                },
+                {
+                  "name": "Werewolf Form",
+                  "level": 32,
+                  "mana": 30,
+                  "failure": 40,
+                  "xp": 100,
+                  "line": 1707,
+                  "directive": "spell:Werewolf Form:32:30:40:100"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L1072-L1074",
+            "lib/gamedata/realm.txt#L28-L32",
+            "lib/gamedata/object_base.txt#L193-L196",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L1072-L1102",
+            "lib/gamedata/class.txt#L1678-L1707"
+          ]
+        },
+        {
+          "item": "Deadly Powers",
+          "kind": "spellbook",
+          "wp_id": 3998,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shadow-books/deadly-powers/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1108,
+            1110
+          ],
+          "directives": [
+            "book:shadow book:dungeon:[Deadly Powers]:6:shadow",
+            "book-graphics:?:p",
+            "book-properties:30000:15:40 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "allocation_capacity": 6,
+              "actual_spell_count": 6,
+              "source_line": 1108,
+              "directives": [
+                "book:shadow book:dungeon:[Deadly Powers]:6:shadow",
+                "book-graphics:?:p",
+                "book-properties:30000:15:40 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Banish Spirits",
+                  "level": 25,
+                  "mana": 25,
+                  "failure": 80,
+                  "xp": 25,
+                  "line": 1112,
+                  "directive": "spell:Banish Spirits:25:25:80:25"
+                },
+                {
+                  "name": "Annihilate",
+                  "level": 30,
+                  "mana": 20,
+                  "failure": 75,
+                  "xp": 25,
+                  "line": 1117,
+                  "directive": "spell:Annihilate:30:20:75:25"
+                },
+                {
+                  "name": "Grond's Blow",
+                  "level": 35,
+                  "mana": 35,
+                  "failure": 80,
+                  "xp": 115,
+                  "line": 1124,
+                  "directive": "spell:Grond's Blow:35:35:80:115"
+                },
+                {
+                  "name": "Unleash Chaos",
+                  "level": 38,
+                  "mana": 15,
+                  "failure": 90,
+                  "xp": 100,
+                  "line": 1133,
+                  "directive": "spell:Unleash Chaos:38:15:90:100"
+                },
+                {
+                  "name": "Fume of Mordor",
+                  "level": 40,
+                  "mana": 50,
+                  "failure": 80,
+                  "xp": 150,
+                  "line": 1152,
+                  "directive": "spell:Fume of Mordor:40:50:80:150"
+                },
+                {
+                  "name": "Storm of Darkness",
+                  "level": 43,
+                  "mana": 16,
+                  "failure": 80,
+                  "xp": 200,
+                  "line": 1158,
+                  "directive": "spell:Storm of Darkness:43:16:80:200"
+                }
+              ]
+            },
+            {
+              "class": "Blackguard",
+              "allocation_capacity": 4,
+              "actual_spell_count": 4,
+              "source_line": 1712,
+              "directives": [
+                "book:shadow book:dungeon:[Deadly Powers]:4:shadow"
+              ],
+              "spells": [
+                {
+                  "name": "Bloodlust",
+                  "level": 30,
+                  "mana": 25,
+                  "failure": 37,
+                  "xp": 80,
+                  "line": 1714,
+                  "directive": "spell:Bloodlust:30:25:37:80"
+                },
+                {
+                  "name": "Unholy Reprieve",
+                  "level": 34,
+                  "mana": 45,
+                  "failure": 60,
+                  "xp": 120,
+                  "line": 1721,
+                  "directive": "spell:Unholy Reprieve:34:45:60:120"
+                },
+                {
+                  "name": "Forceful Blow",
+                  "level": 38,
+                  "mana": 16,
+                  "failure": 50,
+                  "xp": 150,
+                  "line": 1730,
+                  "directive": "spell:Forceful Blow:38:16:50:150"
+                },
+                {
+                  "name": "Quake",
+                  "level": 44,
+                  "mana": 39,
+                  "failure": 55,
+                  "xp": 175,
+                  "line": 1736,
+                  "directive": "spell:Quake:44:39:55:175"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L1108-L1110",
+            "lib/gamedata/realm.txt#L28-L32",
+            "lib/gamedata/object_base.txt#L193-L196",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L1108-L1158",
+            "lib/gamedata/class.txt#L1712-L1736"
+          ]
+        },
+        {
+          "item": "Corruption of Spirit",
+          "kind": "spellbook",
+          "wp_id": 3996,
+          "status": "draft",
+          "planned_path": "/angband-catalog/shadow-books/corruption-of-spirit/",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1165,
+            1167
+          ],
+          "directives": [
+            "book:shadow book:dungeon:[Corruption of Spirit]:5:shadow",
+            "book-graphics:?:p",
+            "book-properties:50000:10:60 to 100"
+          ],
+          "starting_equipment": [],
+          "assignments": [
+            {
+              "class": "Necromancer",
+              "allocation_capacity": 5,
+              "actual_spell_count": 5,
+              "source_line": 1165,
+              "directives": [
+                "book:shadow book:dungeon:[Corruption of Spirit]:5:shadow",
+                "book-graphics:?:p",
+                "book-properties:50000:10:60 to 100"
+              ],
+              "spells": [
+                {
+                  "name": "Power Sacrifice",
+                  "level": 27,
+                  "mana": 0,
+                  "failure": 20,
+                  "xp": 20,
+                  "line": 1169,
+                  "directive": "spell:Power Sacrifice:27:0:20:20"
+                },
+                {
+                  "name": "Zone of Unmagic",
+                  "level": 32,
+                  "mana": 16,
+                  "failure": 60,
+                  "xp": 110,
+                  "line": 1177,
+                  "directive": "spell:Zone of Unmagic:32:16:60:110"
+                },
+                {
+                  "name": "Vampire Form",
+                  "level": 37,
+                  "mana": 20,
+                  "failure": 60,
+                  "xp": 140,
+                  "line": 1184,
+                  "directive": "spell:Vampire Form:37:20:60:140"
+                },
+                {
+                  "name": "Curse",
+                  "level": 40,
+                  "mana": 50,
+                  "failure": 60,
+                  "xp": 180,
+                  "line": 1195,
+                  "directive": "spell:Curse:40:50:60:180"
+                },
+                {
+                  "name": "Command",
+                  "level": 45,
+                  "mana": 40,
+                  "failure": 60,
+                  "xp": 250,
+                  "line": 1206,
+                  "directive": "spell:Command:45:40:60:250"
+                }
+              ]
+            }
+          ],
+          "source_anchors": [
+            "lib/gamedata/class.txt#L1165-L1167",
+            "lib/gamedata/realm.txt#L28-L32",
+            "lib/gamedata/object_base.txt#L193-L196",
+            "lib/gamedata/object_base.txt#L15-L16",
+            "src/init.c#L208-L274",
+            "src/init.c#L3755-L3822",
+            "src/object.h#L28-L32",
+            "src/z-color.c#L66-L134",
+            "lib/gamedata/store.txt#L136-L150",
+            "src/store.c#L185-L230",
+            "src/player-spell.c#L214-L256",
+            "src/player-spell.c#L360-L429",
+            "src/player-spell.c#L516-L532",
+            "lib/gamedata/class.txt#L1165-L1206"
+          ]
+        }
+      ]
     },
     {
       "class": "Food",
@@ -18271,13 +21050,12 @@
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
     "Potions, Scrolls, Wands, Staffs, and Rods",
-    "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "Five native Ability detail drafts, the Abilities overview links, and the scoped sidebar were verified in Wiki QA. Exact raw and REST render checks; no interactive browser or gameplay validation. No production changes.",
+  "verification": "Twenty physical books across four realms verified in WordPress QA, with each class’s actual spell roster. Exact raw and REST-rendered articles, all four indexes and scoped sidebar verified. No runtime or signed-in visual tests; no production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -18833,6 +21611,34 @@
           3880
         ],
         "individual_detail_total": 267
+      },
+      {
+        "date": "2026-12-18",
+        "category": "Arcane, Divine, Nature and Shadow Books",
+        "added": 20,
+        "ids": [
+          3982,
+          3980,
+          3984,
+          3983,
+          3981,
+          3985,
+          3988,
+          3987,
+          3986,
+          3989,
+          3990,
+          3992,
+          3991,
+          3993,
+          3994,
+          3995,
+          3997,
+          3999,
+          3998,
+          3996
+        ],
+        "individual_detail_total": 287
       }
     ],
     "historical_snapshot": true
@@ -18870,16 +21676,31 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-18",
-    "group": "Abilities",
-    "count": 267,
+    "group": "Arcane Books, Divine Books, Nature Books, Shadow Books",
+    "count": 287,
     "qa_ids": [
-      3876,
-      3879,
-      3877,
-      3878,
-      3880
+      3982,
+      3980,
+      3984,
+      3983,
+      3981,
+      3985,
+      3988,
+      3987,
+      3986,
+      3989,
+      3990,
+      3992,
+      3991,
+      3993,
+      3994,
+      3995,
+      3997,
+      3999,
+      3998,
+      3996
     ],
-    "sidebar_content_hash": "5091da47a9c257ba004b1a8d6da0b020a6a8a85e",
+    "sidebar_content_hash": "82db7ed145879fcce75b1b87e63fc6d3dd6431e3",
     "standards": [
       {
         "path": "Markdowns/angbandos-master-standards-index.md",
@@ -18927,9 +21748,10 @@
       }
     ],
     "notes": [
-      "One draft per native stat in enumeration order; Charisma is an overview boundary note, not a sixth draft.",
-      "Exact equipment and sustain records retained in the tracker; tables display all 38 native adjustment tiers with explicit units and transformations.",
-      "Includes shared INT/WIS magic realm rules, Dexterity’s separate theft checks, and Constitution’s status recovery with exceptions."
+      "30 native class-to-book assignments map to 20 physical kinds.",
+      "163 spell directives (164 allocated slots); Rogue’s First Spells contains six implemented spells. Corrected the QA Arcane Books roster.",
+      "Spell lists carry authored level/mana/failure and derived first-success XP. Dedicated spell effect articles remain in the Spells queue.",
+      "Dungeon durability is item-only: acid, electricity, fire and cold; town staples are based on native Bookseller logic."
     ]
   },
   "qa_editorial_corrections": [
