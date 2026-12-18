@@ -1,0 +1,2716 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Necromancer": 26
+  },
+  "sidebar_content_hash_at_write": "9b8baf276aae862b30a9ca02a83d28ed384d02b9",
+  "records": [
+    {
+      "identity": "Necromancer:Into the Shadows:Nether Bolt",
+      "class": "Necromancer",
+      "book": "Into the Shadows",
+      "book_header_line": 989,
+      "realm": "shadow",
+      "native_display_name": "Nether Bolt",
+      "title": "Nether Bolt (Necromancer)",
+      "wp_id": 5081,
+      "slug": "necromancer-into-the-shadows-nether-bolt",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        994,
+        998
+      ],
+      "level": 1,
+      "mana": 1,
+      "base_failure": 22,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 994,
+          "value": "spell:Nether Bolt:1:1:22:2"
+        },
+        {
+          "line": 995,
+          "value": "effect:BOLT:NETHER"
+        },
+        {
+          "line": 996,
+          "value": "dice:$Dd4"
+        },
+        {
+          "line": 997,
+          "value": "expr:D:PLAYER_LEVEL:/ 4 + 3"
+        },
+        {
+          "line": 998,
+          "value": "desc:Fires a bolt of nether magic."
+        }
+      ],
+      "effects": [
+        {
+          "at": 995,
+          "raw": [
+            "effect:BOLT:NETHER",
+            "dice:$Dd4",
+            "expr:D:PLAYER_LEVEL:/ 4 + 3"
+          ],
+          "name": "Nether bolt",
+          "summary": "Fires a nether bolt along the aim, stopping at the first monster it hits.",
+          "settings": "Roll four-sided dice: three, plus one extra for every four character levels.",
+          "sources": [
+            "src/effect-handler-attack.c#L121-L137"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L994-L998",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L989-L991",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L121-L137",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Into the Shadows:Sense Invisible",
+      "class": "Necromancer",
+      "book": "Into the Shadows",
+      "book_header_line": 989,
+      "realm": "shadow",
+      "native_display_name": "Sense Invisible",
+      "title": "Sense Invisible (Necromancer)",
+      "wp_id": 5082,
+      "slug": "necromancer-into-the-shadows-sense-invisible",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1000,
+        1003
+      ],
+      "level": 2,
+      "mana": 4,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 3,
+      "directives": [
+        {
+          "line": 1000,
+          "value": "spell:Sense Invisible:2:4:25:3"
+        },
+        {
+          "line": 1001,
+          "value": "effect:TIMED_INC:SINVIS"
+        },
+        {
+          "line": 1002,
+          "value": "dice:24+d24"
+        },
+        {
+          "line": 1003,
+          "value": "desc:Enables you to see invisible monsters for 24+1d24 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1001,
+          "raw": [
+            "effect:TIMED_INC:SINVIS",
+            "dice:24+d24"
+          ],
+          "name": "Temporary see invisible",
+          "summary": "Lets the caster see invisible monsters while the status lasts.",
+          "settings": "24 turns plus one 24-sided die.",
+          "sources": [
+            "src/effect-handler-general.c#L575-L634"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1000-L1003",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L989-L991",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L634",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Into the Shadows:Create Darkness",
+      "class": "Necromancer",
+      "book": "Into the Shadows",
+      "book_header_line": 989,
+      "realm": "shadow",
+      "native_display_name": "Create Darkness",
+      "title": "Create Darkness (Necromancer)",
+      "wp_id": 5083,
+      "slug": "necromancer-into-the-shadows-create-darkness",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1005,
+        1010
+      ],
+      "level": 3,
+      "mana": 3,
+      "base_failure": 10,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1005,
+          "value": "spell:Create Darkness:3:3:10:4"
+        },
+        {
+          "line": 1006,
+          "value": "effect:DARKEN_AREA"
+        },
+        {
+          "line": 1007,
+          "value": "effect:SPHERE:DARK_WEAK:1:10"
+        },
+        {
+          "line": 1008,
+          "value": "dice:1"
+        },
+        {
+          "line": 1009,
+          "value": "desc:Darkens all squares in a level-dependent area.  If you are in a room,"
+        },
+        {
+          "line": 1010,
+          "value": "desc: the entire room will be darkened as well."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1006,
+          "raw": [
+            "effect:DARKEN_AREA"
+          ],
+          "name": "Darken the room",
+          "summary": "Puts out room lighting. A player cast without darkness resistance can also cause short blindness.",
+          "settings": "The blindness attempt lasts 3 turns plus a roll of one five-sided die.",
+          "sources": [
+            "src/effect-handler-general.c#L3040-L3090"
+          ]
+        },
+        {
+          "at": 1007,
+          "raw": [
+            "effect:SPHERE:DARK_WEAK:1:10",
+            "dice:1"
+          ],
+          "name": "Darkness around the caster",
+          "summary": "Follows with a small weak-darkness sphere centered on the caster.",
+          "settings": "Radius 1; base strength 1; source diameter setting 10.",
+          "sources": [
+            "src/effect-handler-attack.c#L571-L587"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1005-L1010",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L989-L991",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L3040-L3090",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-attack.c#L571-L587",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Into the Shadows:Bat Form",
+      "class": "Necromancer",
+      "book": "Into the Shadows",
+      "book_header_line": 989,
+      "realm": "shadow",
+      "native_display_name": "Bat Form",
+      "title": "Bat Form (Necromancer)",
+      "wp_id": 5086,
+      "slug": "necromancer-into-the-shadows-bat-form",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1012,
+        1015
+      ],
+      "level": 3,
+      "mana": 4,
+      "base_failure": 20,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 1012,
+          "value": "spell:Bat Form:3:4:20:10"
+        },
+        {
+          "line": 1013,
+          "value": "effect:SHAPECHANGE:bat"
+        },
+        {
+          "line": 1014,
+          "value": "desc:Changes you into the shape of a bat, weak but with excellent senses."
+        },
+        {
+          "line": 1015,
+          "value": "desc:  While shapechanged you cannot use items."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1013,
+          "raw": [
+            "effect:SHAPECHANGE:bat"
+          ],
+          "name": "Transform into a bat",
+          "summary": "Equipment merges into the new form. The bat sees invisible, senses nearby warm creatures more easily, and moves faster and more quietly. Entering the form also hurts the caster.",
+          "settings": "5 HP on transformation; +3 speed, +3 stealth and +5 infravision in the form.",
+          "sources": [
+            "src/effect-handler-general.c#L3445-L3471",
+            "lib/gamedata/shape.txt#L110-L118"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1012-L1015",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L989-L991",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L3445-L3471",
+          "Effect implementation 1"
+        ],
+        [
+          "lib/gamedata/shape.txt#L110-L118",
+          "Native form properties"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Into the Shadows:Read Minds",
+      "class": "Necromancer",
+      "book": "Into the Shadows",
+      "book_header_line": 989,
+      "realm": "shadow",
+      "native_display_name": "Read Minds",
+      "title": "Read Minds (Necromancer)",
+      "wp_id": 5084,
+      "slug": "necromancer-into-the-shadows-read-minds",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1017,
+        1026
+      ],
+      "level": 4,
+      "mana": 4,
+      "base_failure": 10,
+      "first_success_experience_coefficient": 6,
+      "directives": [
+        {
+          "line": 1017,
+          "value": "spell:Read Minds:4:4:10:6"
+        },
+        {
+          "line": 1018,
+          "value": "effect:DETECT_SOUL"
+        },
+        {
+          "line": 1019,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1020,
+          "value": "effect:READ_MINDS"
+        },
+        {
+          "line": 1021,
+          "value": "dice:$Dd$S"
+        },
+        {
+          "line": 1022,
+          "value": "expr:D:PLAYER_LEVEL:/ 10"
+        },
+        {
+          "line": 1023,
+          "value": "expr:S:PLAYER_LEVEL:/ 10 + 1"
+        },
+        {
+          "line": 1024,
+          "value": "desc:Detects all monsters which have a spirit in the immediate area,"
+        },
+        {
+          "line": 1025,
+          "value": "desc: and then maps in a region around them, increasing in size with"
+        },
+        {
+          "line": 1026,
+          "value": "desc: character level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1018,
+          "raw": [
+            "effect:DETECT_SOUL",
+            "effect-yx:22:40"
+          ],
+          "name": "Detect spirits",
+          "summary": "Marks nearby monsters with spirits, excluding camouflaged monsters.",
+          "settings": "Detection reaches 22 squares north and south and 40 east and west before clipping at map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1759-L1809",
+            "src/effect-handler-general.c#L1929-L1941"
+          ]
+        },
+        {
+          "at": 1020,
+          "raw": [
+            "effect:READ_MINDS",
+            "dice:$Dd$S",
+            "expr:D:PLAYER_LEVEL:/ 10",
+            "expr:S:PLAYER_LEVEL:/ 10 + 1"
+          ],
+          "name": "Map around marked monsters",
+          "summary": "Maps terrain around marked creatures, rather than around the player. The pass uses the marks present when it runs.",
+          "settings": "North/south distance grows once every ten levels, starting at zero; east/west starts one square higher. These values set map extents, not damage.",
+          "sources": [
+            "src/effect-handler-general.c#L1285-L1312"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1017-L1026",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L989-L991",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L1759-L1809",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-general.c#L1929-L1941",
+          "Effect implementation 2"
+        ],
+        [
+          "src/effect-handler-general.c#L1285-L1312",
+          "Effect implementation 3"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Dark Rituals:Tap Unlife",
+      "class": "Necromancer",
+      "book": "Dark Rituals",
+      "book_header_line": 1028,
+      "realm": "shadow",
+      "native_display_name": "Tap Unlife",
+      "title": "Tap Unlife (Necromancer)",
+      "wp_id": 5085,
+      "slug": "necromancer-dark-rituals-tap-unlife",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1032,
+        1036
+      ],
+      "level": 7,
+      "mana": 0,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 3,
+      "directives": [
+        {
+          "line": 1032,
+          "value": "spell:Tap Unlife:7:0:50:3"
+        },
+        {
+          "line": 1033,
+          "value": "effect:TAP_UNLIFE"
+        },
+        {
+          "line": 1034,
+          "value": "dice:$Dd6"
+        },
+        {
+          "line": 1035,
+          "value": "expr:D:PLAYER_LEVEL:/ 4 + 2"
+        },
+        {
+          "line": 1036,
+          "value": "desc:Targets the nearest undead monster and damages it to gain player mana."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1033,
+          "raw": [
+            "effect:TAP_UNLIFE",
+            "dice:$Dd6",
+            "expr:D:PLAYER_LEVEL:/ 4 + 2"
+          ],
+          "name": "Drain an undead target for mana",
+          "summary": "Selects the closest eligible undead target. It damages that creature and restores mana, capped by the caster’s missing mana.",
+          "settings": "Roll six-sided dice: two, plus one for every four levels. Mana restored is one quarter of the lesser of rolled damage and the target’s remaining HP, rounded down.",
+          "sources": [
+            "src/effect-handler-attack.c#L1615-L1659",
+            "src/effect-handler-general.c#L1028-L1046"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1032-L1036",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1028-L1030",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1615-L1659",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-general.c#L1028-L1046",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Dark Rituals:Crush",
+      "class": "Necromancer",
+      "book": "Dark Rituals",
+      "book_header_line": 1028,
+      "realm": "shadow",
+      "native_display_name": "Crush",
+      "title": "Crush (Necromancer)",
+      "wp_id": 5088,
+      "slug": "necromancer-dark-rituals-crush",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1038,
+        1047
+      ],
+      "level": 10,
+      "mana": 6,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1038,
+          "value": "spell:Crush:10:6:40:5"
+        },
+        {
+          "line": 1039,
+          "value": "effect:PROJECT_LOS:MON_CRUSH"
+        },
+        {
+          "line": 1040,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1041,
+          "value": "expr:B:PLAYER_LEVEL:* 4"
+        },
+        {
+          "line": 1042,
+          "value": "effect:DAMAGE"
+        },
+        {
+          "line": 1043,
+          "value": "dice:d$S"
+        },
+        {
+          "line": 1044,
+          "value": "expr:S:PLAYER_LEVEL:* 2"
+        },
+        {
+          "line": 1045,
+          "value": "desc:Instantly kill any monster in line-of-sight with less than four times the"
+        },
+        {
+          "line": 1046,
+          "value": "desc: player's level in hitpoints, also hurting the player.  Other monsters are"
+        },
+        {
+          "line": 1047,
+          "value": "desc: unharmed."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1039,
+          "raw": [
+            "effect:PROJECT_LOS:MON_CRUSH",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 4"
+          ],
+          "name": "Crush weakened monsters in sight",
+          "summary": "Attempts to kill monsters in line of sight below the cutoff. A creature at or above it is unaffected.",
+          "settings": "Cutoff is four times the caster’s level. The threshold is strict: equal HP does not qualify.",
+          "sources": [
+            "src/effect-handler-attack.c#L1088-L1115",
+            "src/project-mon.c#L1001-L1010"
+          ]
+        },
+        {
+          "at": 1042,
+          "raw": [
+            "effect:DAMAGE",
+            "dice:d$S",
+            "expr:S:PLAYER_LEVEL:* 2"
+          ],
+          "name": "Recoil",
+          "summary": "The caster takes damage after the monster effect.",
+          "settings": "Roll one die with twice the caster’s level as its number of sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L456-L480"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1038-L1047",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1028-L1030",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1088-L1115",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L1001-L1010",
+          "Effect implementation 2"
+        ],
+        [
+          "src/effect-handler-attack.c#L456-L480",
+          "Effect implementation 3"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Dark Rituals:Sleep Evil",
+      "class": "Necromancer",
+      "book": "Dark Rituals",
+      "book_header_line": 1028,
+      "realm": "shadow",
+      "native_display_name": "Sleep Evil",
+      "title": "Sleep Evil (Necromancer)",
+      "wp_id": 5089,
+      "slug": "necromancer-dark-rituals-sleep-evil",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1049,
+        1054
+      ],
+      "level": 12,
+      "mana": 5,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1049,
+          "value": "spell:Sleep Evil:12:5:50:5"
+        },
+        {
+          "line": 1050,
+          "value": "effect:PROJECT_LOS:SLEEP_EVIL"
+        },
+        {
+          "line": 1051,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1052,
+          "value": "expr:B:PLAYER_LEVEL:* 10 + 500"
+        },
+        {
+          "line": 1053,
+          "value": "desc:Attempts to put to sleep each evil monster within line of sight."
+        },
+        {
+          "line": 1054,
+          "value": "desc:  Monsters that resist confusion are not affected."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1050,
+          "raw": [
+            "effect:PROJECT_LOS:SLEEP_EVIL",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 10 + 500"
+          ],
+          "name": "Sleep evil creatures",
+          "summary": "Attempts to put evil monsters in line of sight to sleep; monsters can resist. It does not target all monster types.",
+          "settings": "Power is 500 plus 10 per character level, not damage.",
+          "sources": [
+            "src/effect-handler-attack.c#L1088-L1115",
+            "src/project-mon.c#L875-L879",
+            "src/project-mon.c#L480-L495"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1049-L1054",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1028-L1030",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1088-L1115",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L875-L879",
+          "Effect implementation 2"
+        ],
+        [
+          "src/project-mon.c#L480-L495",
+          "Effect implementation 3"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Dark Rituals:Shadow Shift",
+      "class": "Necromancer",
+      "book": "Dark Rituals",
+      "book_header_line": 1028,
+      "realm": "shadow",
+      "native_display_name": "Shadow Shift",
+      "title": "Shadow Shift (Necromancer)",
+      "wp_id": 5087,
+      "slug": "necromancer-dark-rituals-shadow-shift",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1056,
+        1063
+      ],
+      "level": 15,
+      "mana": 10,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 1056,
+          "value": "spell:Shadow Shift:15:10:50:10"
+        },
+        {
+          "line": 1057,
+          "value": "effect:TELEPORT"
+        },
+        {
+          "line": 1058,
+          "value": "dice:30"
+        },
+        {
+          "line": 1059,
+          "value": "effect:DAMAGE"
+        },
+        {
+          "line": 1060,
+          "value": "dice:2d5"
+        },
+        {
+          "line": 1061,
+          "value": "effect-msg:shadow shifting"
+        },
+        {
+          "line": 1062,
+          "value": "desc:Displaces your spirit a short distance, hurting your body as it is"
+        },
+        {
+          "line": 1063,
+          "value": "desc: dragged along."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1057,
+          "raw": [
+            "effect:TELEPORT",
+            "dice:30"
+          ],
+          "name": "Teleport the caster",
+          "summary": "Moves the caster to an eligible square. The engine varies the landing distance; the nominal setting is not a guaranteed displacement.",
+          "settings": "Nominal distance 30 squares.",
+          "sources": [
+            "src/effect-handler-general.c#L2506-L2593"
+          ]
+        },
+        {
+          "at": 1059,
+          "raw": [
+            "effect:DAMAGE",
+            "dice:2d5",
+            "effect-msg:shadow shifting"
+          ],
+          "name": "Recoil",
+          "summary": "The caster takes damage after teleporting.",
+          "settings": "Roll two five-sided dice.",
+          "sources": [
+            "src/effect-handler-attack.c#L456-L480"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1056-L1063",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1028-L1030",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L2506-L2593",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-attack.c#L456-L480",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Dark Rituals:Disenchant",
+      "class": "Necromancer",
+      "book": "Dark Rituals",
+      "book_header_line": 1028,
+      "realm": "shadow",
+      "native_display_name": "Disenchant",
+      "title": "Disenchant (Necromancer)",
+      "wp_id": 5091,
+      "slug": "necromancer-dark-rituals-disenchant",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1065,
+        1070
+      ],
+      "level": 16,
+      "mana": 12,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 15,
+      "directives": [
+        {
+          "line": 1065,
+          "value": "spell:Disenchant:16:12:50:15"
+        },
+        {
+          "line": 1066,
+          "value": "effect:BOLT:DISEN"
+        },
+        {
+          "line": 1067,
+          "value": "dice:2d$S"
+        },
+        {
+          "line": 1068,
+          "value": "expr:S:PLAYER_LEVEL:* 2 + 10"
+        },
+        {
+          "line": 1069,
+          "value": "desc:Casts a bolt which wounds, and makes spellcasting monsters less successful"
+        },
+        {
+          "line": 1070,
+          "value": "desc: in casting spells."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1066,
+          "raw": [
+            "effect:BOLT:DISEN",
+            "dice:2d$S",
+            "expr:S:PLAYER_LEVEL:* 2 + 10"
+          ],
+          "name": "Disenchantment bolt",
+          "summary": "Damages the first creature hit. Targets that lack disenchantment resistance and can cast non-innate spells can also receive the disenchantment status.",
+          "settings": "Roll two dice, each with 10 plus twice the caster’s level sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L121-L137",
+            "src/project-mon.c#L637-L649"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1065-L1070",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1028-L1030",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L121-L137",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L637-L649",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Fear and Torment:Frighten",
+      "class": "Necromancer",
+      "book": "Fear and Torment",
+      "book_header_line": 1072,
+      "realm": "shadow",
+      "native_display_name": "Frighten",
+      "title": "Frighten (Necromancer)",
+      "wp_id": 5092,
+      "slug": "necromancer-fear-and-torment-frighten",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1076,
+        1081
+      ],
+      "level": 17,
+      "mana": 4,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 12,
+      "directives": [
+        {
+          "line": 1076,
+          "value": "spell:Frighten:17:4:40:12"
+        },
+        {
+          "line": 1077,
+          "value": "effect:BOLT_AWARE:TURN_ALL"
+        },
+        {
+          "line": 1078,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1079,
+          "value": "expr:B:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1080,
+          "value": "desc:Attempts to scare a single monster for a level-dependent duration."
+        },
+        {
+          "line": 1081,
+          "value": "desc:  Monsters that resist fear are not affected."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1077,
+          "raw": [
+            "effect:BOLT_AWARE:TURN_ALL",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:+ 0"
+          ],
+          "name": "Fear bolt",
+          "summary": "Attempts to frighten the first creature hit. Monsters that resist fear can withstand it.",
+          "settings": "Fear power equals the caster’s level; no direct HP damage.",
+          "sources": [
+            "src/effect-handler-attack.c#L398-L410",
+            "src/project-mon.c#L837-L842"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1076-L1081",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1072-L1074",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L398-L410",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L837-L842",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Fear and Torment:Vampire Strike",
+      "class": "Necromancer",
+      "book": "Fear and Torment",
+      "book_header_line": 1072,
+      "realm": "shadow",
+      "native_display_name": "Vampire Strike",
+      "title": "Vampire Strike (Necromancer)",
+      "wp_id": 5090,
+      "slug": "necromancer-fear-and-torment-vampire-strike",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1083,
+        1088
+      ],
+      "level": 20,
+      "mana": 5,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 1083,
+          "value": "spell:Vampire Strike:20:5:50:10"
+        },
+        {
+          "line": 1084,
+          "value": "effect:JUMP_AND_BITE"
+        },
+        {
+          "line": 1085,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1086,
+          "value": "expr:B:PLAYER_LEVEL:* 2"
+        },
+        {
+          "line": 1087,
+          "value": "desc:Teleports you to the nearest living monster and drains a level-dependent"
+        },
+        {
+          "line": 1088,
+          "value": "desc: number of hitpoints, healing and nourishing the player."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1084,
+          "raw": [
+            "effect:JUMP_AND_BITE",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 2"
+          ],
+          "name": "Jump and bite",
+          "summary": "Finds the nearest eligible living monster and moves the caster beside it if there is an open suitable square. Biting damages the monster and can heal and feed the caster.",
+          "settings": "Base bite damage is twice the caster’s level; recovery is limited by the target’s remaining HP plus one.",
+          "sources": [
+            "src/effect-handler-attack.c#L1710-L1774"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1083-L1088",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1072-L1074",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1710-L1774",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Fear and Torment:Dispel Life",
+      "class": "Necromancer",
+      "book": "Fear and Torment",
+      "book_header_line": 1072,
+      "realm": "shadow",
+      "native_display_name": "Dispel Life",
+      "title": "Dispel Life (Necromancer)",
+      "wp_id": 5094,
+      "slug": "necromancer-fear-and-torment-dispel-life",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1090,
+        1094
+      ],
+      "level": 22,
+      "mana": 20,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 1090,
+          "value": "spell:Dispel Life:22:20:50:10"
+        },
+        {
+          "line": 1091,
+          "value": "effect:PROJECT_LOS_AWARE:MON_DRAIN"
+        },
+        {
+          "line": 1092,
+          "value": "dice:d$S"
+        },
+        {
+          "line": 1093,
+          "value": "expr:S:PLAYER_LEVEL:* 3"
+        },
+        {
+          "line": 1094,
+          "value": "desc:Inflicts unresistable damage on each living monster within line of sight."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1091,
+          "raw": [
+            "effect:PROJECT_LOS_AWARE:MON_DRAIN",
+            "dice:d$S",
+            "expr:S:PLAYER_LEVEL:* 3"
+          ],
+          "name": "Drain living monsters in sight",
+          "summary": "Applies life-draining damage to living targets in line of sight. Nonliving creatures are unaffected.",
+          "settings": "Roll one die with three times the caster’s level sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L1125-L1148",
+            "src/project-mon.c#L987-L997"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1090-L1094",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1072-L1074",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1125-L1148",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L987-L997",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Fear and Torment:Dark Spear",
+      "class": "Necromancer",
+      "book": "Fear and Torment",
+      "book_header_line": 1072,
+      "realm": "shadow",
+      "native_display_name": "Dark Spear",
+      "title": "Dark Spear (Necromancer)",
+      "wp_id": 5095,
+      "slug": "necromancer-fear-and-torment-dark-spear",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1096,
+        1100
+      ],
+      "level": 25,
+      "mana": 10,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 12,
+      "directives": [
+        {
+          "line": 1096,
+          "value": "spell:Dark Spear:25:10:60:12"
+        },
+        {
+          "line": 1097,
+          "value": "effect:LINE:DARK"
+        },
+        {
+          "line": 1098,
+          "value": "dice:2d$S"
+        },
+        {
+          "line": 1099,
+          "value": "expr:S:PLAYER_LEVEL:* 2"
+        },
+        {
+          "line": 1100,
+          "value": "desc:Fires a beam of darkness."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1097,
+          "raw": [
+            "effect:LINE:DARK",
+            "dice:2d$S",
+            "expr:S:PLAYER_LEVEL:* 2"
+          ],
+          "name": "Darkness line",
+          "summary": "Projects darkness along the aim, affecting monsters and terrain along its path, not floor objects through this effect.",
+          "settings": "Roll two dice, each with twice the caster’s level sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L168-L182"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1096-L1100",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1072-L1074",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L168-L182",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Fear and Torment:Warg Form",
+      "class": "Necromancer",
+      "book": "Fear and Torment",
+      "book_header_line": 1072,
+      "realm": "shadow",
+      "native_display_name": "Warg Form",
+      "title": "Warg Form (Necromancer)",
+      "wp_id": 5093,
+      "slug": "necromancer-fear-and-torment-warg-form",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1102,
+        1105
+      ],
+      "level": 28,
+      "mana": 20,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 80,
+      "directives": [
+        {
+          "line": 1102,
+          "value": "spell:Warg Form:28:20:60:80"
+        },
+        {
+          "line": 1103,
+          "value": "effect:SHAPECHANGE:warg"
+        },
+        {
+          "line": 1104,
+          "value": "desc:Changes you into the form of a warg, and gives you temporary berserk"
+        },
+        {
+          "line": 1105,
+          "value": "desc: strength, at the cost of some hitpoints."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1103,
+          "raw": [
+            "effect:SHAPECHANGE:warg"
+          ],
+          "name": "Transform into a warg",
+          "summary": "As the caster’s gear merges into the new form, it grants extra melee blows. Taking the form hurts the caster, removes fear and starts temporary berserk strength.",
+          "settings": "+2 blows in the form. Transformation damage is one die with caster’s level sides; berserk lasts 5 turns plus one 20-sided die.",
+          "sources": [
+            "src/effect-handler-general.c#L3445-L3471",
+            "lib/gamedata/shape.txt#L120-L133"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1102-L1105",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1072-L1074",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L3445-L3471",
+          "Effect implementation 1"
+        ],
+        [
+          "lib/gamedata/shape.txt#L120-L133",
+          "Native form properties"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Deadly Powers:Banish Spirits",
+      "class": "Necromancer",
+      "book": "Deadly Powers",
+      "book_header_line": 1108,
+      "realm": "shadow",
+      "native_display_name": "Banish Spirits",
+      "title": "Banish Spirits (Necromancer)",
+      "wp_id": 5098,
+      "slug": "necromancer-deadly-powers-banish-spirits",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1112,
+        1115
+      ],
+      "level": 25,
+      "mana": 25,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 25,
+      "directives": [
+        {
+          "line": 1112,
+          "value": "spell:Banish Spirits:25:25:80:25"
+        },
+        {
+          "line": 1113,
+          "value": "effect:PROJECT_LOS_AWARE:AWAY_SPIRIT"
+        },
+        {
+          "line": 1114,
+          "value": "dice:100"
+        },
+        {
+          "line": 1115,
+          "value": "desc:Teleports away each monster with a spirit within line of sight."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1113,
+          "raw": [
+            "effect:PROJECT_LOS_AWARE:AWAY_SPIRIT",
+            "dice:100"
+          ],
+          "name": "Teleport away spirits in sight",
+          "summary": "Attempts to displace monsters with spirits in line of sight. This is teleportation, not deletion from the level.",
+          "settings": "Teleport effect power 100.",
+          "sources": [
+            "src/effect-handler-attack.c#L1125-L1148",
+            "src/project-mon.c#L793-L809"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1112-L1115",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1108-L1110",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1125-L1148",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L793-L809",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Deadly Powers:Annihilate",
+      "class": "Necromancer",
+      "book": "Deadly Powers",
+      "book_header_line": 1108,
+      "realm": "shadow",
+      "native_display_name": "Annihilate",
+      "title": "Annihilate (Necromancer)",
+      "wp_id": 5096,
+      "slug": "necromancer-deadly-powers-annihilate",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1117,
+        1122
+      ],
+      "level": 30,
+      "mana": 20,
+      "base_failure": 75,
+      "first_success_experience_coefficient": 25,
+      "directives": [
+        {
+          "line": 1117,
+          "value": "spell:Annihilate:30:20:75:25"
+        },
+        {
+          "line": 1118,
+          "value": "effect:BOLT:MON_DRAIN"
+        },
+        {
+          "line": 1119,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1120,
+          "value": "expr:B:PLAYER_LEVEL:* 4"
+        },
+        {
+          "line": 1121,
+          "value": "desc:Inflicts damage equal to four times player level on a single monster that"
+        },
+        {
+          "line": 1122,
+          "value": "desc: is not undead, an elemental, a golem, or a vortex."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1118,
+          "raw": [
+            "effect:BOLT:MON_DRAIN",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 4"
+          ],
+          "name": "Life-draining bolt",
+          "summary": "Deals direct life-draining damage to the first eligible target hit. Nonliving creatures are unaffected.",
+          "settings": "Base damage is four times the caster’s level.",
+          "sources": [
+            "src/effect-handler-attack.c#L121-L137",
+            "src/project-mon.c#L987-L997"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1117-L1122",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1108-L1110",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L121-L137",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L987-L997",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Deadly Powers:Grond's Blow",
+      "class": "Necromancer",
+      "book": "Deadly Powers",
+      "book_header_line": 1108,
+      "realm": "shadow",
+      "native_display_name": "Grond's Blow",
+      "title": "Grond's Blow (Necromancer)",
+      "wp_id": 5097,
+      "slug": "necromancer-deadly-powers-gronds-blow",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1124,
+        1131
+      ],
+      "level": 35,
+      "mana": 35,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 115,
+      "directives": [
+        {
+          "line": 1124,
+          "value": "spell:Grond's Blow:35:35:80:115"
+        },
+        {
+          "line": 1125,
+          "value": "effect:DESTRUCTION:DARK:15"
+        },
+        {
+          "line": 1126,
+          "value": "desc:Destroys everything in a 15-square radius circle around you."
+        },
+        {
+          "line": 1127,
+          "value": "desc:  All monsters, objects, and terrain features in the area of"
+        },
+        {
+          "line": 1128,
+          "value": "desc: effect are destroyed, except stairs and permanent walls."
+        },
+        {
+          "line": 1129,
+          "value": "desc:  You will also be blinded for 10+1d10 turns, unless you"
+        },
+        {
+          "line": 1130,
+          "value": "desc: have resistance to blindness or dark."
+        },
+        {
+          "line": 1131,
+          "value": "desc:  This ritual has no effect when used in the town."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1125,
+          "raw": [
+            "effect:DESTRUCTION:DARK:15"
+          ],
+          "name": "Dark destruction around the caster",
+          "summary": "Removes monsters and can destroy objects and alter terrain around the caster. Stairs and permanent walls are not reshaped. The effect has no terrain effect in town or an arena. Objects have separate artifact handling; do not assume artifacts are safe.",
+          "settings": "Radius 15. Without darkness resistance, attempts to blind the caster for 10 turns plus one 10-sided die.",
+          "sources": [
+            "src/effect-handler-attack.c#L1169-L1275"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1124-L1131",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1108-L1110",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1169-L1275",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Deadly Powers:Unleash Chaos",
+      "class": "Necromancer",
+      "book": "Deadly Powers",
+      "book_header_line": 1108,
+      "realm": "shadow",
+      "native_display_name": "Unleash Chaos",
+      "title": "Unleash Chaos (Necromancer)",
+      "wp_id": 5099,
+      "slug": "necromancer-deadly-powers-unleash-chaos",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1133,
+        1150
+      ],
+      "level": 38,
+      "mana": 15,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 1133,
+          "value": "spell:Unleash Chaos:38:15:90:100"
+        },
+        {
+          "line": 1134,
+          "value": "effect:RANDOM"
+        },
+        {
+          "line": 1135,
+          "value": "dice:3"
+        },
+        {
+          "line": 1136,
+          "value": "effect:BEAM:CHAOS"
+        },
+        {
+          "line": 1137,
+          "value": "dice:8d$S"
+        },
+        {
+          "line": 1138,
+          "value": "expr:S:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1139,
+          "value": "effect:ARC:CHAOS:0:10"
+        },
+        {
+          "line": 1140,
+          "value": "dice:8d$S"
+        },
+        {
+          "line": 1141,
+          "value": "expr:S:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1142,
+          "value": "effect:BALL:CHAOS:3"
+        },
+        {
+          "line": 1143,
+          "value": "dice:8d$S"
+        },
+        {
+          "line": 1144,
+          "value": "expr:S:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1145,
+          "value": "effect:WAKE"
+        },
+        {
+          "line": 1146,
+          "value": "effect:PROJECT_LOS:TURN_ALL"
+        },
+        {
+          "line": 1147,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1148,
+          "value": "expr:B:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1149,
+          "value": "desc:Fires a chaos beam, arc or ball in the chosen direction, wakes everything"
+        },
+        {
+          "line": 1150,
+          "value": "desc: in the area, and attempts to frighten everything in line of sight."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1134,
+          "raw": [
+            "effect:RANDOM",
+            "dice:3"
+          ],
+          "name": "Choose one attack at random",
+          "summary": "The next three rows are alternatives. The engine chooses one of them, not all three; afterwards it wakes nearby monsters and attempts fear in sight.",
+          "settings": "Three equally likely branches.",
+          "sources": [
+            "src/effects.c#L397-L475"
+          ]
+        },
+        {
+          "at": 1136,
+          "raw": [
+            "effect:BEAM:CHAOS",
+            "dice:8d$S",
+            "expr:S:PLAYER_LEVEL:+ 0"
+          ],
+          "name": "Alternative: chaos beam",
+          "summary": "If this branch is chosen, projects chaos in a beam along the aim.",
+          "settings": "Roll eight dice, each with caster’s level sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L140-L153"
+          ]
+        },
+        {
+          "at": 1139,
+          "raw": [
+            "effect:ARC:CHAOS:0:10",
+            "dice:8d$S",
+            "expr:S:PLAYER_LEVEL:+ 0"
+          ],
+          "name": "Alternative: chaos arc",
+          "summary": "If chosen, projects a cone of chaos. Although the record specifies 10 degrees, the arc handler clamps this to a minimum of 20 degrees.",
+          "settings": "Effective width 20 degrees; ordinary projection range. Roll eight dice, each with caster’s level sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L789-L842"
+          ]
+        },
+        {
+          "at": 1142,
+          "raw": [
+            "effect:BALL:CHAOS:3",
+            "dice:8d$S",
+            "expr:S:PLAYER_LEVEL:+ 0"
+          ],
+          "name": "Alternative: chaos ball",
+          "summary": "If chosen, projects a chaos ball at the aim.",
+          "settings": "Radius 3. Roll eight dice, each with caster’s level sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L594-L660"
+          ]
+        },
+        {
+          "at": 1145,
+          "raw": [
+            "effect:WAKE"
+          ],
+          "name": "Wake nearby monsters",
+          "summary": "Always follows the randomly chosen attack. Wakes sleeping monsters within the handler’s area.",
+          "settings": "Distance less than twice the game’s general sight limit.",
+          "sources": [
+            "src/effect-handler-general.c#L2204-L2232"
+          ]
+        },
+        {
+          "at": 1146,
+          "raw": [
+            "effect:PROJECT_LOS:TURN_ALL",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:+ 0"
+          ],
+          "name": "Fear in line of sight",
+          "summary": "Always follows the wake effect. Attempts to frighten monsters in line of sight.",
+          "settings": "Fear power equals the caster’s level.",
+          "sources": [
+            "src/effect-handler-attack.c#L1088-L1115",
+            "src/project-mon.c#L837-L842"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1133-L1150",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1108-L1110",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effects.c#L397-L475",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-attack.c#L140-L153",
+          "Effect implementation 2"
+        ],
+        [
+          "src/effect-handler-attack.c#L789-L842",
+          "Effect implementation 3"
+        ],
+        [
+          "src/effect-handler-attack.c#L594-L660",
+          "Effect implementation 4"
+        ],
+        [
+          "src/effect-handler-general.c#L2204-L2232",
+          "Effect implementation 5"
+        ],
+        [
+          "src/effect-handler-attack.c#L1088-L1115",
+          "Effect implementation 6"
+        ],
+        [
+          "src/project-mon.c#L837-L842",
+          "Effect implementation 7"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Deadly Powers:Fume of Mordor",
+      "class": "Necromancer",
+      "book": "Deadly Powers",
+      "book_header_line": 1108,
+      "realm": "shadow",
+      "native_display_name": "Fume of Mordor",
+      "title": "Fume of Mordor (Necromancer)",
+      "wp_id": 5100,
+      "slug": "necromancer-deadly-powers-fume-of-mordor",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1152,
+        1156
+      ],
+      "level": 40,
+      "mana": 50,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 150,
+      "directives": [
+        {
+          "line": 1152,
+          "value": "spell:Fume of Mordor:40:50:80:150"
+        },
+        {
+          "line": 1153,
+          "value": "effect:DARKEN_LEVEL"
+        },
+        {
+          "line": 1154,
+          "value": "dice:1"
+        },
+        {
+          "line": 1155,
+          "value": "desc:Darkens, maps out, and detects all objects on the complete current"
+        },
+        {
+          "line": 1156,
+          "value": "desc: dungeon level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1153,
+          "raw": [
+            "effect:DARKEN_LEVEL",
+            "dice:1"
+          ],
+          "name": "Darken and map the level",
+          "summary": "Darkens the dungeon, maps terrain, and records floor object piles across the current level. It is not an Identify Rune spell.",
+          "settings": "Full-level mode is enabled by the spell’s value of 1.",
+          "sources": [
+            "src/effect-handler-general.c#L3009-L3019",
+            "src/cave-map.c#L488-L523"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1152-L1156",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1108-L1110",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L3009-L3019",
+          "Effect implementation 1"
+        ],
+        [
+          "src/cave-map.c#L488-L523",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Deadly Powers:Storm of Darkness",
+      "class": "Necromancer",
+      "book": "Deadly Powers",
+      "book_header_line": 1108,
+      "realm": "shadow",
+      "native_display_name": "Storm of Darkness",
+      "title": "Storm of Darkness (Necromancer)",
+      "wp_id": 5102,
+      "slug": "necromancer-deadly-powers-storm-of-darkness",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1158,
+        1162
+      ],
+      "level": 43,
+      "mana": 16,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 200,
+      "directives": [
+        {
+          "line": 1158,
+          "value": "spell:Storm of Darkness:43:16:80:200"
+        },
+        {
+          "line": 1159,
+          "value": "effect:BALL:DARK:4"
+        },
+        {
+          "line": 1160,
+          "value": "dice:4d$S"
+        },
+        {
+          "line": 1161,
+          "value": "expr:S:PLAYER_LEVEL:* 2"
+        },
+        {
+          "line": 1162,
+          "value": "desc:Invokes a radius-4 darkness ball."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1159,
+          "raw": [
+            "effect:BALL:DARK:4",
+            "dice:4d$S",
+            "expr:S:PLAYER_LEVEL:* 2"
+          ],
+          "name": "Darkness ball",
+          "summary": "Projects a darkness blast at the aim.",
+          "settings": "Radius 4. Roll four dice, each with twice the caster’s level sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L594-L660"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1158-L1162",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1108-L1110",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L594-L660",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Corruption of Spirit:Power Sacrifice",
+      "class": "Necromancer",
+      "book": "Corruption of Spirit",
+      "book_header_line": 1165,
+      "realm": "shadow",
+      "native_display_name": "Power Sacrifice",
+      "title": "Power Sacrifice (Necromancer)",
+      "wp_id": 5104,
+      "slug": "necromancer-corruption-of-spirit-power-sacrifice",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1169,
+        1175
+      ],
+      "level": 27,
+      "mana": 0,
+      "base_failure": 20,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 1169,
+          "value": "spell:Power Sacrifice:27:0:20:20"
+        },
+        {
+          "line": 1170,
+          "value": "effect:DAMAGE"
+        },
+        {
+          "line": 1171,
+          "value": "dice:50"
+        },
+        {
+          "line": 1172,
+          "value": "effect-msg:self sacrifice"
+        },
+        {
+          "line": 1173,
+          "value": "effect:RESTORE_MANA"
+        },
+        {
+          "line": 1174,
+          "value": "dice:50"
+        },
+        {
+          "line": 1175,
+          "value": "desc:Exchanges 50 hitpoints for 50 mana."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1170,
+          "raw": [
+            "effect:DAMAGE",
+            "dice:50",
+            "effect-msg:self sacrifice"
+          ],
+          "name": "Sacrifice health",
+          "summary": "Damages the caster before restoring mana.",
+          "settings": "50 HP. The incoming damage is attributed to self sacrifice.",
+          "sources": [
+            "src/effect-handler-attack.c#L456-L480"
+          ]
+        },
+        {
+          "at": 1173,
+          "raw": [
+            "effect:RESTORE_MANA",
+            "dice:50"
+          ],
+          "name": "Restore mana",
+          "summary": "Restores mana up to the caster’s maximum. Excess is lost.",
+          "settings": "Up to 50 mana.",
+          "sources": [
+            "src/effect-handler-general.c#L1028-L1046"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1169-L1175",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1165-L1167",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L456-L480",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-general.c#L1028-L1046",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Corruption of Spirit:Zone of Unmagic",
+      "class": "Necromancer",
+      "book": "Corruption of Spirit",
+      "book_header_line": 1165,
+      "realm": "shadow",
+      "native_display_name": "Zone of Unmagic",
+      "title": "Zone of Unmagic (Necromancer)",
+      "wp_id": 5103,
+      "slug": "necromancer-corruption-of-spirit-zone-of-unmagic",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1177,
+        1182
+      ],
+      "level": 32,
+      "mana": 16,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 110,
+      "directives": [
+        {
+          "line": 1177,
+          "value": "spell:Zone of Unmagic:32:16:60:110"
+        },
+        {
+          "line": 1178,
+          "value": "effect:SPOT:DISEN:4"
+        },
+        {
+          "line": 1179,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1180,
+          "value": "expr:B:PLAYER_LEVEL:* 3"
+        },
+        {
+          "line": 1181,
+          "value": "desc:Produces a zone of disenchantment affecting the player and monsters"
+        },
+        {
+          "line": 1182,
+          "value": "desc: within radius 4."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1178,
+          "raw": [
+            "effect:SPOT:DISEN:4",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 3"
+          ],
+          "name": "Self-centered disenchantment",
+          "summary": "Produces a burst of disenchantment around the caster. It can also affect the caster, monsters, and eligible objects in the area.",
+          "settings": "Radius 4. Base damage equals three times the caster’s level.",
+          "sources": [
+            "src/effect-handler-attack.c#L545-L565",
+            "src/project-mon.c#L637-L649",
+            "src/project-player.c#L446-L467"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1177-L1182",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1165-L1167",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L545-L565",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L637-L649",
+          "Effect implementation 2"
+        ],
+        [
+          "src/project-player.c#L446-L467",
+          "Effect implementation 3"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Corruption of Spirit:Vampire Form",
+      "class": "Necromancer",
+      "book": "Corruption of Spirit",
+      "book_header_line": 1165,
+      "realm": "shadow",
+      "native_display_name": "Vampire Form",
+      "title": "Vampire Form (Necromancer)",
+      "wp_id": 5101,
+      "slug": "necromancer-corruption-of-spirit-vampire-form",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1184,
+        1193
+      ],
+      "level": 37,
+      "mana": 20,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 140,
+      "directives": [
+        {
+          "line": 1184,
+          "value": "spell:Vampire Form:37:20:60:140"
+        },
+        {
+          "line": 1185,
+          "value": "effect:SHAPECHANGE:vampire"
+        },
+        {
+          "line": 1186,
+          "value": "effect:JUMP_AND_BITE"
+        },
+        {
+          "line": 1187,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1188,
+          "value": "expr:B:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 1189,
+          "value": "desc:Allows you to assume the form of a vampire at the cost of half your"
+        },
+        {
+          "line": 1190,
+          "value": "desc: current hitpoints, than teleports you to the nearest living monster"
+        },
+        {
+          "line": 1191,
+          "value": "desc: and drains a level-dependent number of hitpoints, healing and nourishing"
+        },
+        {
+          "line": 1192,
+          "value": "desc: you.  When first transformed you will temporarily be able"
+        },
+        {
+          "line": 1193,
+          "value": "desc: to take hitpoints from living monsters with your bite attack."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1185,
+          "raw": [
+            "effect:SHAPECHANGE:vampire"
+          ],
+          "name": "Transform into a vampire",
+          "summary": "Gear merges into the form. The transformation hurts the caster and briefly enables vampiric melee. The spell’s old description says half current HP; the shape definition actually divides current HP by four.",
+          "settings": "Transformation damage is one quarter of current HP, rounded down. Initial vampiric melee lasts 10 turns plus one 20-sided die.",
+          "sources": [
+            "lib/gamedata/shape.txt#L135-L144",
+            "src/effects.c#L317-L320",
+            "src/effect-handler-general.c#L3445-L3471"
+          ]
+        },
+        {
+          "at": 1186,
+          "raw": [
+            "effect:JUMP_AND_BITE",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:+ 0"
+          ],
+          "name": "Jump and bite",
+          "summary": "The spell then tries to jump beside the closest eligible living monster and bite. There must be an open suitable square beside the target; the bite heals and feeds the caster when successful.",
+          "settings": "Base bite damage equals the caster’s level; recovery is limited by the creature’s remaining HP plus one.",
+          "sources": [
+            "src/effect-handler-attack.c#L1710-L1774"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1184-L1193",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1165-L1167",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "lib/gamedata/shape.txt#L135-L144",
+          "Native form properties"
+        ],
+        [
+          "src/effects.c#L317-L320",
+          "Effect implementation 2"
+        ],
+        [
+          "src/effect-handler-general.c#L3445-L3471",
+          "Effect implementation 3"
+        ],
+        [
+          "src/effect-handler-attack.c#L1710-L1774",
+          "Effect implementation 4"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Corruption of Spirit:Curse",
+      "class": "Necromancer",
+      "book": "Corruption of Spirit",
+      "book_header_line": 1165,
+      "realm": "shadow",
+      "native_display_name": "Curse",
+      "title": "Curse (Necromancer)",
+      "wp_id": 5106,
+      "slug": "necromancer-corruption-of-spirit-curse",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1195,
+        1204
+      ],
+      "level": 40,
+      "mana": 50,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 180,
+      "directives": [
+        {
+          "line": 1195,
+          "value": "spell:Curse:40:50:60:180"
+        },
+        {
+          "line": 1196,
+          "value": "effect:DAMAGE"
+        },
+        {
+          "line": 1197,
+          "value": "dice:100"
+        },
+        {
+          "line": 1198,
+          "value": "effect-msg:performing a curse"
+        },
+        {
+          "line": 1199,
+          "value": "effect:CURSE"
+        },
+        {
+          "line": 1200,
+          "value": "dice:$Dd$S"
+        },
+        {
+          "line": 1201,
+          "value": "expr:D:PLAYER_LEVEL:/ 12 + 1"
+        },
+        {
+          "line": 1202,
+          "value": "expr:S:MONSTER_PERCENT_HP_GONE:+ 50"
+        },
+        {
+          "line": 1203,
+          "value": "desc:Deals direct damage to a single monster, more the more damaged the monster"
+        },
+        {
+          "line": 1204,
+          "value": "desc: is already, at the cost of 100 hitpoints."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1196,
+          "raw": [
+            "effect:DAMAGE",
+            "dice:100",
+            "effect-msg:performing a curse"
+          ],
+          "name": "Sacrifice health",
+          "summary": "The caster takes damage before the target is harmed.",
+          "settings": "100 HP. The damage is attributed to performing a curse.",
+          "sources": [
+            "src/effect-handler-attack.c#L456-L480"
+          ]
+        },
+        {
+          "at": 1199,
+          "raw": [
+            "effect:CURSE",
+            "dice:$Dd$S",
+            "expr:D:PLAYER_LEVEL:/ 12 + 1",
+            "expr:S:MONSTER_PERCENT_HP_GONE:+ 50"
+          ],
+          "name": "Damage a selected monster",
+          "summary": "Requires a selected creature, not an empty square. A target that has already lost more of its maximum HP takes a larger damage roll.",
+          "settings": "Roll one die plus one more per 12 character levels. Each die has 50 sides plus the target’s missing HP percentage, rounded down.",
+          "sources": [
+            "src/effect-handler-attack.c#L1665-L1704",
+            "src/effects.c#L322-L328"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1195-L1204",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1165-L1167",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L456-L480",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-attack.c#L1665-L1704",
+          "Effect implementation 2"
+        ],
+        [
+          "src/effects.c#L322-L328",
+          "Effect implementation 3"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Necromancer:Corruption of Spirit:Command",
+      "class": "Necromancer",
+      "book": "Corruption of Spirit",
+      "book_header_line": 1165,
+      "realm": "shadow",
+      "native_display_name": "Command",
+      "title": "Command (Necromancer)",
+      "wp_id": 5105,
+      "slug": "necromancer-corruption-of-spirit-command",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1206,
+        1210
+      ],
+      "level": 45,
+      "mana": 40,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 250,
+      "directives": [
+        {
+          "line": 1206,
+          "value": "spell:Command:45:40:60:250"
+        },
+        {
+          "line": 1207,
+          "value": "effect:COMMAND"
+        },
+        {
+          "line": 1208,
+          "value": "dice:5+1d10"
+        },
+        {
+          "line": 1209,
+          "value": "desc:Allows you to take control of a monster, and move it instead of yourself."
+        },
+        {
+          "line": 1210,
+          "value": "desc:  Possible actions are move, stand still, 'd'rop, 'm'agic, or 'r'elease."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1207,
+          "raw": [
+            "effect:COMMAND",
+            "dice:5+1d10"
+          ],
+          "name": "Control a selected monster",
+          "summary": "Requires a selected monster, which can resist. If successful, the caster commands it rather than acting normally. The native help lists moving, waiting, dropping, using monster magic and releasing it.",
+          "settings": "5 turns plus one ten-sided die. Resistance compares separate random rolls based on character and monster levels.",
+          "sources": [
+            "src/effect-handler-general.c#L3475-L3512"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1206-L1210",
+          "Necromancer spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1165-L1167",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L28-L32",
+          "Shadow realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L3475-L3512",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}
