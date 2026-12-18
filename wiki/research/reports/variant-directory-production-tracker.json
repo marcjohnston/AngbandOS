@@ -75,6 +75,24 @@
         "canonical": "Portralis",
         "basis": "Existing profile #2128 documents Variaz’s NewAngband 1.7.1 archive and later continuation.",
         "source": "https://github.com/NickMcConnell/AngbandPlus/blob/0615997745a1d8a5238622bcab0d1658ec87a0e3/lib/file/NEWS.TXT"
+      },
+      {
+        "alias": "IsoFunband",
+        "canonical": "Iso-Funband",
+        "basis": "Archive branch label maps to verified QA profile #3630.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/tree/7f660770a9b241eb44d37dc831a9e49d719d3696"
+      },
+      {
+        "alias": "PrfnoffZangband",
+        "canonical": "ZAngbaA",
+        "basis": "Archive branch label maps to verified QA profile #3629.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/tree/fab45ca22be19dc8753ced6efa4534a2b63935f7"
+      },
+      {
+        "alias": "PrfnoffAngband",
+        "canonical": "Prfnoff’s Angband",
+        "basis": "Archive branch label maps to verified QA profile #3628.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/tree/6a7271f7f974624a20fad22a1f4a439090997f7f"
       }
     ]
   },
@@ -434,10 +452,52 @@
     },
     {
       "name": "BEAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3627,
+      "description": "A preserved Angband 2.9.0 modification combining an item-squelch menu with a revised way to generate ego items.",
+      "author": null,
+      "current_version": "2.9.0-based build (preserved)",
       "release_date": null,
-      "research_files": []
+      "release_date_precision": "The bundled patch dates indicate April 2000 work, not a confirmed release date",
+      "last_maintained_date": null,
+      "classification": "Historical patch-derived variant",
+      "parent_variant": "Vanilla Angband 2.9.0",
+      "archive_commit": "e9cdbf7545cb44a641faa803e4e4294203b0b60d",
+      "notable_differences": [
+        "Item squelch - Set rules for unwanted object kinds or quality categories from the options menu. A quality setting can discard ordinary items without discarding artifacts.",
+        "Earlier handling of unwanted loot - Rules can take effect as the game generates objects or when the character senses their quality. The menu distinguishes these two kinds of filtering.",
+        "Ego allocation - The modified generator chooses eligible ego types using their depth, rarity and compatibility with the item rather than relying on the original set of hardcoded choices."
+      ],
+      "sources": [
+        {
+          "label": "Native archive splash",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e9cdbf7545cb44a641faa803e4e4294203b0b60d/lib/file/news.txt"
+        },
+        {
+          "label": "Squelch menu and quality levels",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e9cdbf7545cb44a641faa803e4e4294203b0b60d/src/squelch.c"
+        },
+        {
+          "label": "Options-menu entry",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e9cdbf7545cb44a641faa803e4e4294203b0b60d/src/cmd4.c#L848-L925"
+        },
+        {
+          "label": "Item suppression and alternate ego generation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e9cdbf7545cb44a641faa803e4e4294203b0b60d/src/object2.c"
+        },
+        {
+          "label": "Dated squelch patch",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e9cdbf7545cb44a641faa803e4e4294203b0b60d/src/SQ-V-290.PAT"
+        },
+        {
+          "label": "Dated ego allocation patch",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/e9cdbf7545cb44a641faa803e4e4294203b0b60d/src/ego_patch.diff"
+        }
+      ],
+      "current_maintainer": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3627&preview=true",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "Beleriand",
@@ -2456,18 +2516,57 @@
       "verified_scope": "Original title screen or notes, public author post and archival import verified. Import timestamp is not a release date. No binary or live test."
     },
     {
-      "name": "IsoFunband",
-      "disposition": "candidate",
-      "wp_id": null,
-      "release_date": null,
+      "name": "Iso-Funband",
       "research_files": [],
-      "identity_research": {
-        "status": "identity-verified-gameplay-pending",
-        "finding": "The original 0.5.0 title screen credits Hansjoerg Malthaner and Angband 2.9.3. Need first-party evidence of what distinguishes it from the other two Iso profiles and its release chronology.",
-        "sources": [
-          "https://github.com/NickMcConnell/AngbandPlus/blob/7f660770a9b241eb44d37dc831a9e49d719d3696/lib/file/news.txt"
-        ]
-      }
+      "disposition": "qa-draft-linked",
+      "wp_id": 3630,
+      "description": "Hansjoerg Malthaner’s separate isometric 0.5.0 build, with changes to town rendering and game balance as well as the visual presentation.",
+      "author": "Hansjoerg Malthaner",
+      "current_version": "0.5.0 (preserved build)",
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "last_maintained_date": null,
+      "classification": "Historical isometric gameplay variant",
+      "parent_variant": "Vanilla Angband 2.9.3 code base, with the related Iso-Angband renderer",
+      "archive_commit": "7f660770a9b241eb44d37dc831a9e49d719d3696",
+      "notable_differences": [
+        "Town rendering - The renderer assembles town walls from pieces based on neighbors and treats known dungeon walls and doors separately.",
+        "Earlier supplies and artifacts - The object and artifact tables move a number of discoveries shallower than in the preserved Iso-Angband build.",
+        "New ego variants and rebalanced monsters - The tables add ego entries such as Brightness and Bright Sight and revise the hit dice of a number of monsters."
+      ],
+      "sources": [
+        {
+          "label": "Original title and creator credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/7f660770a9b241eb44d37dc831a9e49d719d3696/lib/file/news.txt"
+        },
+        {
+          "label": "Town and wall renderer",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/7f660770a9b241eb44d37dc831a9e49d719d3696/src/iso/world_view.c#L351-L479"
+        },
+        {
+          "label": "Ordinary object allocation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/7f660770a9b241eb44d37dc831a9e49d719d3696/lib/edit/object.txt"
+        },
+        {
+          "label": "Fixed artifact allocation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/7f660770a9b241eb44d37dc831a9e49d719d3696/lib/edit/artifact.txt"
+        },
+        {
+          "label": "Ego definitions",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/7f660770a9b241eb44d37dc831a9e49d719d3696/lib/edit/ego_item.txt#L722-L767"
+        },
+        {
+          "label": "Monster balance",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/7f660770a9b241eb44d37dc831a9e49d719d3696/lib/edit/monster.txt"
+        },
+        {
+          "label": "Preserved Iso-Angband comparison build",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/tree/b0e4b35c1c2ce8e80f56e787fd850b0c160952ec"
+        }
+      ],
+      "current_maintainer": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3630&preview=true",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "Iso-PernAngband",
@@ -5496,6 +5595,88 @@
       "official_repository": "https://github.com/msearle5/xygos",
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3540&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Prfnoff’s Angband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3628,
+      "description": "Prfnoff’s vanilla-based development fork adds data-driven quests, race and class changes, and a text-only build.",
+      "author": "Prfnoff",
+      "current_version": "a2.9.1 (preserved build)",
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Vanilla Angband 2.9.x; the a2.9.1 notes describe merging 2.9.1 changes",
+      "archive_commit": "6a7271f7f974624a20fad22a1f4a439090997f7f",
+      "notable_differences": [
+        "Level quests - A quest data file defines fixed quests for levels. The notes distinguish these from random quests and say the final quest produces a staircase and reward.",
+        "Character creation - Wood-Elves and Kobolds appear, and some race/class combinations change: for instance, Dwarves can be Paladins. Later notes mention Turin mode as being implemented, not as a confirmed finished ruleset.",
+        "Text-only gameplay - The beta notes remove the earlier graphics and sound support. The branch also adds a generic item-use command and support for extra unarmed blows."
+      ],
+      "sources": [
+        {
+          "label": "Original fork changelog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6a7271f7f974624a20fad22a1f4a439090997f7f/CHANGES"
+        },
+        {
+          "label": "Preserved a2.9.1 title",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6a7271f7f974624a20fad22a1f4a439090997f7f/lib/file/news.txt"
+        },
+        {
+          "label": "Inherited vanilla readme",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6a7271f7f974624a20fad22a1f4a439090997f7f/README"
+        },
+        {
+          "label": "Contemporary discussion distinguishing Prfnoff’s Angband and ZAngbaA",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/Hy4EmGJ9mA8"
+        }
+      ],
+      "current_maintainer": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3628&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "ZAngbaA",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3629,
+      "description": "Prfnoff’s Zangband branch is preserved as a 2.3.5 build with options for arena-like or compact dungeon floors.",
+      "author": "Prfnoff",
+      "current_version": "2.3.5 (preserved build)",
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Zangband 2.3.x; preserved branch identifies 2.3.5",
+      "archive_commit": "fab45ca22be19dc8753ced6efa4534a2b63935f7",
+      "notable_differences": [
+        "Arena floors - An Ironman empty-level setting forces arena-like floors, starting with open floor instead of filling the layout with granite.",
+        "Compact dungeon floors - An Ironman small-level setting fixes floor dimensions to a single screen-sized rectangle rather than choosing from varied small-level dimensions.",
+        "Terrain generation - With terrain streams enabled, generation can add trees on the first level and water or lava rivers on deeper levels, with rivers constrained by the type of any lake already present."
+      ],
+      "sources": [
+        {
+          "label": "Original title and creator credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/fab45ca22be19dc8753ced6efa4534a2b63935f7/lib/file/news.txt"
+        },
+        {
+          "label": "Arena-level generation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/fab45ca22be19dc8753ced6efa4534a2b63935f7/src/generate.c#L1456-L1482"
+        },
+        {
+          "label": "Trees and rivers",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/fab45ca22be19dc8753ced6efa4534a2b63935f7/src/generate.c#L1647-L1682"
+        },
+        {
+          "label": "Small-level option",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/fab45ca22be19dc8753ced6efa4534a2b63935f7/src/generate.c#L1961-L1989"
+        }
+      ],
+      "current_maintainer": null,
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3629&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -5539,10 +5720,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 123,
-    "linked_profiles": 123,
-    "latest_batch": "batch_52",
-    "verified": "123 linked Wiki QA profiles. Verified raw and rendered new drafts, full breadcrumb, and exact directory/sidebar edits. Signed-in browser layout, archived executables, and production not tested."
+    "canonical_children": 127,
+    "linked_profiles": 127,
+    "latest_batch": "batch_53",
+    "verified": "127 linked Wiki QA profiles. Added four historical profiles, verified exact raw/rendered drafts, full breadcrumbs, and both directory and sidebar links. No signed-in browser, archived binary or production testing."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -6331,6 +6512,21 @@
       "TOband: Amended project and archive notes give earlier 0.0.x history than secondary 1.0 dates; first public release not established. Investigate original TOband release archives and distinguish the current PR10 continuation.",
       "NuAngband: Author handle from original notes; first public date and full author name not confirmed.",
       "Xygos: First announced 0.0.2 verified; GitHub prerelease listing is not evidence of a current maintainer."
+    ]
+  },
+  "batch_53": {
+    "scope": "BEAngband, Iso-Funband, Prfnoff’s Angband, ZAngbaA",
+    "page_ids": [
+      3630,
+      3629,
+      3628,
+      3627
+    ],
+    "sidebar_content_hash_at_write": "c624c54b1d62ceb84b1e8898c9e86c9cbf0026ba",
+    "verification": "127 linked Wiki QA profiles. Added four historical profiles, verified exact raw/rendered drafts, full breadcrumbs, and both directory and sidebar links. No signed-in browser, archived binary or production testing.",
+    "open_followups": [
+      "Borgband: archive contains JLE's data patch alongside the Borg; verify distinct changes relative to the corresponding JLE snapshot before separating.",
+      "Weird: the generic Angband title and changelog do not identify the specific fork changes; compare source and find native notes before creating a profile."
     ]
   }
 }
