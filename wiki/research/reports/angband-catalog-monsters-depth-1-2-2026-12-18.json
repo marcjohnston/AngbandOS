@@ -1,0 +1,5821 @@
+{
+  "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "source": "lib/gamedata/monster.txt",
+  "scope": "All native depth 1 and the first seven native depth 2 races through acolyte, excluding the already-linked cutpurse.",
+  "coverage": 21,
+  "wordpress_parent": 1890,
+  "sidebar_verified_hash": "aeaed810b79b6911c9ecf13aee9a3f7c5702c325",
+  "overlap_excluded": {
+    "title": "cutpurse",
+    "id": 3019
+  },
+  "records": [
+    {
+      "name": "grey mold",
+      "slug": "grey-mold",
+      "wp_id": 5287,
+      "status": "draft",
+      "source_lines": [
+        529,
+        543
+      ],
+      "raw_record": [
+        [
+          529,
+          "name",
+          "grey mold"
+        ],
+        [
+          530,
+          "base",
+          "mold"
+        ],
+        [
+          531,
+          "color",
+          "s"
+        ],
+        [
+          532,
+          "speed",
+          "110"
+        ],
+        [
+          533,
+          "hit-points",
+          "2"
+        ],
+        [
+          534,
+          "hearing",
+          "2"
+        ],
+        [
+          535,
+          "armor-class",
+          "1"
+        ],
+        [
+          536,
+          "sleepiness",
+          "0"
+        ],
+        [
+          537,
+          "depth",
+          "1"
+        ],
+        [
+          538,
+          "rarity",
+          "1"
+        ],
+        [
+          539,
+          "experience",
+          "3"
+        ],
+        [
+          540,
+          "blow",
+          "SPORE:HURT:1d4"
+        ],
+        [
+          541,
+          "blow",
+          "SPORE:HURT:1d4"
+        ],
+        [
+          542,
+          "flags",
+          "EMPTY_MIND | STUPID"
+        ],
+        [
+          543,
+          "desc",
+          "A small strange grey growth."
+        ]
+      ],
+      "base_name": "mold",
+      "base_source_lines": [
+        297,
+        302
+      ],
+      "base_ordered_directives": [
+        [
+          297,
+          "name",
+          "mold"
+        ],
+        [
+          298,
+          "glyph",
+          "m"
+        ],
+        [
+          299,
+          "pain",
+          "2"
+        ],
+        [
+          300,
+          "flags",
+          "NEVER_MOVE"
+        ],
+        [
+          301,
+          "flags",
+          "IM_POIS | HURT_FIRE | NO_FEAR | NO_CONF | NO_SLEEP"
+        ],
+        [
+          302,
+          "desc",
+          "Mold"
+        ]
+      ],
+      "derived_glyph": "m",
+      "resolved_flags": [
+        "EMPTY_MIND",
+        "HURT_FIRE",
+        "IM_POIS",
+        "NEVER_MOVE",
+        "NO_CONF",
+        "NO_FEAR",
+        "NO_SLEEP",
+        "STUPID"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L529-L543"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L297-L302"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Melee method: release spores",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L149-L156"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 15,
+        "melee": [
+          {
+            "line": 540,
+            "method": {
+              "start": 149,
+              "name": "SPORE",
+              "end": 156,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_SPORE"
+                ],
+                "act": [
+                  "releases spores at {target}"
+                ],
+                "desc": [
+                  "release spores"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d4"
+          },
+          {
+            "line": 541,
+            "method": {
+              "start": 149,
+              "name": "SPORE",
+              "end": 156,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_SPORE"
+                ],
+                "act": [
+                  "releases spores at {target}"
+                ],
+                "desc": [
+                  "release spores"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d4"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "grey mushroom patch",
+      "slug": "grey-mushroom-patch",
+      "wp_id": 5290,
+      "status": "draft",
+      "source_lines": [
+        545,
+        559
+      ],
+      "raw_record": [
+        [
+          545,
+          "name",
+          "grey mushroom patch"
+        ],
+        [
+          546,
+          "plural",
+          "grey mushroom patches"
+        ],
+        [
+          547,
+          "base",
+          "mushroom"
+        ],
+        [
+          548,
+          "color",
+          "s"
+        ],
+        [
+          549,
+          "speed",
+          "110"
+        ],
+        [
+          550,
+          "hit-points",
+          "2"
+        ],
+        [
+          551,
+          "hearing",
+          "2"
+        ],
+        [
+          552,
+          "armor-class",
+          "1"
+        ],
+        [
+          553,
+          "sleepiness",
+          "0"
+        ],
+        [
+          554,
+          "depth",
+          "1"
+        ],
+        [
+          555,
+          "rarity",
+          "1"
+        ],
+        [
+          556,
+          "experience",
+          "1"
+        ],
+        [
+          557,
+          "blow",
+          "SPORE:CONFUSE:1d4"
+        ],
+        [
+          558,
+          "flags",
+          "IM_POIS | NEVER_MOVE"
+        ],
+        [
+          559,
+          "desc",
+          "Yum!  It looks quite tasty."
+        ]
+      ],
+      "base_name": "mushroom",
+      "base_source_lines": [
+        305,
+        310
+      ],
+      "base_ordered_directives": [
+        [
+          305,
+          "name",
+          "mushroom"
+        ],
+        [
+          306,
+          "glyph",
+          ","
+        ],
+        [
+          307,
+          "pain",
+          "2"
+        ],
+        [
+          308,
+          "flags",
+          "EMPTY_MIND | STUPID"
+        ],
+        [
+          309,
+          "flags",
+          "HURT_FIRE | NO_FEAR | NO_CONF | NO_SLEEP"
+        ],
+        [
+          310,
+          "desc",
+          "Mushroom"
+        ]
+      ],
+      "derived_glyph": ",",
+      "resolved_flags": [
+        "EMPTY_MIND",
+        "HURT_FIRE",
+        "IM_POIS",
+        "NEVER_MOVE",
+        "NO_CONF",
+        "NO_FEAR",
+        "NO_SLEEP",
+        "STUPID"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L545-L559"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L305-L310"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Melee method: release spores",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L149-L156"
+        ],
+        [
+          "Melee effect: confuse",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L139-L147"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 15,
+        "melee": [
+          {
+            "line": 557,
+            "method": {
+              "start": 149,
+              "name": "SPORE",
+              "end": 156,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_SPORE"
+                ],
+                "act": [
+                  "releases spores at {target}"
+                ],
+                "desc": [
+                  "release spores"
+                ]
+              }
+            },
+            "effect": {
+              "start": 139,
+              "name": "CONFUSE",
+              "end": 147,
+              "data": {
+                "power": [
+                  "20"
+                ],
+                "eval": [
+                  "20"
+                ],
+                "desc": [
+                  "confuse"
+                ],
+                "lore-color-base": [
+                  "Orange"
+                ],
+                "lore-color-resist": [
+                  "Light Green"
+                ],
+                "effect-type": [
+                  "flag"
+                ],
+                "resist": [
+                  "PROT_CONF"
+                ],
+                "lash-type": [
+                  "CHAOS"
+                ]
+              }
+            },
+            "damage": "1d4"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "giant yellow centipede",
+      "slug": "giant-yellow-centipede",
+      "wp_id": 5289,
+      "status": "draft",
+      "source_lines": [
+        561,
+        575
+      ],
+      "raw_record": [
+        [
+          561,
+          "name",
+          "giant yellow centipede"
+        ],
+        [
+          562,
+          "base",
+          "centipede"
+        ],
+        [
+          563,
+          "color",
+          "y"
+        ],
+        [
+          564,
+          "speed",
+          "110"
+        ],
+        [
+          565,
+          "hit-points",
+          "7"
+        ],
+        [
+          566,
+          "hearing",
+          "8"
+        ],
+        [
+          567,
+          "smell",
+          "20"
+        ],
+        [
+          568,
+          "armor-class",
+          "14"
+        ],
+        [
+          569,
+          "sleepiness",
+          "30"
+        ],
+        [
+          570,
+          "depth",
+          "1"
+        ],
+        [
+          571,
+          "rarity",
+          "1"
+        ],
+        [
+          572,
+          "experience",
+          "2"
+        ],
+        [
+          573,
+          "blow",
+          "BITE:HURT:1d3"
+        ],
+        [
+          574,
+          "blow",
+          "STING:HURT:1d3"
+        ],
+        [
+          575,
+          "desc",
+          "It is about four feet long and carnivorous."
+        ]
+      ],
+      "base_name": "centipede",
+      "base_source_lines": [
+        88,
+        92
+      ],
+      "base_ordered_directives": [
+        [
+          88,
+          "name",
+          "centipede"
+        ],
+        [
+          89,
+          "glyph",
+          "c"
+        ],
+        [
+          90,
+          "pain",
+          "5"
+        ],
+        [
+          91,
+          "flags",
+          "ANIMAL | WEIRD_MIND"
+        ],
+        [
+          92,
+          "desc",
+          "Centipede"
+        ]
+      ],
+      "derived_glyph": "c",
+      "resolved_flags": [
+        "ANIMAL",
+        "WEIRD_MIND"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L561-L575"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L88-L92"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Melee method: bite",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L59-L66"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ],
+        [
+          "Melee method: sting",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L68-L75"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 15,
+        "melee": [
+          {
+            "line": 573,
+            "method": {
+              "start": 59,
+              "name": "BITE",
+              "end": 66,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_BITE"
+                ],
+                "act": [
+                  "bites {target}"
+                ],
+                "desc": [
+                  "bite"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d3"
+          },
+          {
+            "line": 574,
+            "method": {
+              "start": 68,
+              "name": "STING",
+              "end": 75,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_STING"
+                ],
+                "act": [
+                  "stings {target}"
+                ],
+                "desc": [
+                  "sting"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d3"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "giant white centipede",
+      "slug": "giant-white-centipede",
+      "wp_id": 5288,
+      "status": "draft",
+      "source_lines": [
+        577,
+        592
+      ],
+      "raw_record": [
+        [
+          577,
+          "name",
+          "giant white centipede"
+        ],
+        [
+          578,
+          "base",
+          "centipede"
+        ],
+        [
+          579,
+          "color",
+          "w"
+        ],
+        [
+          580,
+          "speed",
+          "110"
+        ],
+        [
+          581,
+          "hit-points",
+          "9"
+        ],
+        [
+          582,
+          "hearing",
+          "7"
+        ],
+        [
+          583,
+          "smell",
+          "20"
+        ],
+        [
+          584,
+          "armor-class",
+          "12"
+        ],
+        [
+          585,
+          "sleepiness",
+          "40"
+        ],
+        [
+          586,
+          "depth",
+          "1"
+        ],
+        [
+          587,
+          "rarity",
+          "1"
+        ],
+        [
+          588,
+          "experience",
+          "2"
+        ],
+        [
+          589,
+          "blow",
+          "CRAWL:HURT:1d2"
+        ],
+        [
+          590,
+          "blow",
+          "STING:COLD:1d2"
+        ],
+        [
+          591,
+          "flags",
+          "RAND_50 | BASH_DOOR"
+        ],
+        [
+          592,
+          "desc",
+          "It is about four feet long and carnivorous."
+        ]
+      ],
+      "base_name": "centipede",
+      "base_source_lines": [
+        88,
+        92
+      ],
+      "base_ordered_directives": [
+        [
+          88,
+          "name",
+          "centipede"
+        ],
+        [
+          89,
+          "glyph",
+          "c"
+        ],
+        [
+          90,
+          "pain",
+          "5"
+        ],
+        [
+          91,
+          "flags",
+          "ANIMAL | WEIRD_MIND"
+        ],
+        [
+          92,
+          "desc",
+          "Centipede"
+        ]
+      ],
+      "derived_glyph": "c",
+      "resolved_flags": [
+        "ANIMAL",
+        "BASH_DOOR",
+        "RAND_50",
+        "WEIRD_MIND"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L577-L592"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L88-L92"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: crawl on you",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L104-L111"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ],
+        [
+          "Melee method: sting",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L68-L75"
+        ],
+        [
+          "Melee effect: freeze",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L120-L127"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 16,
+        "melee": [
+          {
+            "line": 589,
+            "method": {
+              "start": 104,
+              "name": "CRAWL",
+              "end": 111,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_CRAWL"
+                ],
+                "act": [
+                  "crawls on {target}"
+                ],
+                "desc": [
+                  "crawl on you"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d2"
+          },
+          {
+            "line": 590,
+            "method": {
+              "start": 68,
+              "name": "STING",
+              "end": 75,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_STING"
+                ],
+                "act": [
+                  "stings {target}"
+                ],
+                "desc": [
+                  "sting"
+                ]
+              }
+            },
+            "effect": {
+              "start": 120,
+              "name": "COLD",
+              "end": 127,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "10"
+                ],
+                "desc": [
+                  "freeze"
+                ],
+                "lore-color-base": [
+                  "Orange"
+                ],
+                "lore-color-resist": [
+                  "Yellow"
+                ],
+                "lore-color-immune": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "ICE"
+                ]
+              }
+            },
+            "damage": "1d2"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "white icky thing",
+      "slug": "white-icky-thing",
+      "wp_id": 5291,
+      "status": "draft",
+      "source_lines": [
+        594,
+        608
+      ],
+      "raw_record": [
+        [
+          594,
+          "name",
+          "white icky thing"
+        ],
+        [
+          595,
+          "base",
+          "icky thing"
+        ],
+        [
+          596,
+          "color",
+          "w"
+        ],
+        [
+          597,
+          "speed",
+          "110"
+        ],
+        [
+          598,
+          "hit-points",
+          "6"
+        ],
+        [
+          599,
+          "hearing",
+          "12"
+        ],
+        [
+          600,
+          "armor-class",
+          "8"
+        ],
+        [
+          601,
+          "sleepiness",
+          "10"
+        ],
+        [
+          602,
+          "depth",
+          "1"
+        ],
+        [
+          603,
+          "rarity",
+          "1"
+        ],
+        [
+          604,
+          "experience",
+          "1"
+        ],
+        [
+          605,
+          "blow",
+          "TOUCH:HURT:1d2"
+        ],
+        [
+          606,
+          "flags",
+          "EMPTY_MIND"
+        ],
+        [
+          607,
+          "flags",
+          "RAND_25"
+        ],
+        [
+          608,
+          "desc",
+          "It is a smallish, slimy, icky creature."
+        ]
+      ],
+      "base_name": "icky thing",
+      "base_source_lines": [
+        204,
+        208
+      ],
+      "base_ordered_directives": [
+        [
+          204,
+          "name",
+          "icky thing"
+        ],
+        [
+          205,
+          "glyph",
+          "i"
+        ],
+        [
+          206,
+          "pain",
+          "2"
+        ],
+        [
+          207,
+          "flags",
+          "RAND_50"
+        ],
+        [
+          208,
+          "desc",
+          "Icky Thing"
+        ]
+      ],
+      "derived_glyph": "i",
+      "resolved_flags": [
+        "EMPTY_MIND",
+        "RAND_25",
+        "RAND_50"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L594-L608"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L204-L208"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: touch",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L23-L30"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 15,
+        "melee": [
+          {
+            "line": 605,
+            "method": {
+              "start": 23,
+              "name": "TOUCH",
+              "end": 30,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_TOUCH"
+                ],
+                "act": [
+                  "touches {target}"
+                ],
+                "desc": [
+                  "touch"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d2"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "clear icky thing",
+      "slug": "clear-icky-thing",
+      "wp_id": 5292,
+      "status": "draft",
+      "source_lines": [
+        610,
+        625
+      ],
+      "raw_record": [
+        [
+          610,
+          "name",
+          "clear icky thing"
+        ],
+        [
+          611,
+          "base",
+          "icky thing"
+        ],
+        [
+          612,
+          "color",
+          "w"
+        ],
+        [
+          613,
+          "speed",
+          "110"
+        ],
+        [
+          614,
+          "hit-points",
+          "6"
+        ],
+        [
+          615,
+          "hearing",
+          "12"
+        ],
+        [
+          616,
+          "armor-class",
+          "7"
+        ],
+        [
+          617,
+          "sleepiness",
+          "10"
+        ],
+        [
+          618,
+          "depth",
+          "1"
+        ],
+        [
+          619,
+          "rarity",
+          "1"
+        ],
+        [
+          620,
+          "experience",
+          "2"
+        ],
+        [
+          621,
+          "blow",
+          "TOUCH:HURT:1d2"
+        ],
+        [
+          622,
+          "flags",
+          "INVISIBLE | EMPTY_MIND"
+        ],
+        [
+          623,
+          "flags",
+          "RAND_25"
+        ],
+        [
+          624,
+          "flags",
+          "ATTR_CLEAR"
+        ],
+        [
+          625,
+          "desc",
+          "It is a smallish, slimy, icky, blobby creature."
+        ]
+      ],
+      "base_name": "icky thing",
+      "base_source_lines": [
+        204,
+        208
+      ],
+      "base_ordered_directives": [
+        [
+          204,
+          "name",
+          "icky thing"
+        ],
+        [
+          205,
+          "glyph",
+          "i"
+        ],
+        [
+          206,
+          "pain",
+          "2"
+        ],
+        [
+          207,
+          "flags",
+          "RAND_50"
+        ],
+        [
+          208,
+          "desc",
+          "Icky Thing"
+        ]
+      ],
+      "derived_glyph": "i",
+      "resolved_flags": [
+        "ATTR_CLEAR",
+        "EMPTY_MIND",
+        "INVISIBLE",
+        "RAND_25",
+        "RAND_50"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L610-L625"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L204-L208"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: touch",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L23-L30"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 16,
+        "melee": [
+          {
+            "line": 621,
+            "method": {
+              "start": 23,
+              "name": "TOUCH",
+              "end": 30,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_TOUCH"
+                ],
+                "act": [
+                  "touches {target}"
+                ],
+                "desc": [
+                  "touch"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d2"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "giant white mouse",
+      "slug": "giant-white-mouse",
+      "wp_id": 5294,
+      "status": "draft",
+      "source_lines": [
+        627,
+        643
+      ],
+      "raw_record": [
+        [
+          627,
+          "name",
+          "giant white mouse"
+        ],
+        [
+          628,
+          "plural",
+          "giant white mice"
+        ],
+        [
+          629,
+          "base",
+          "rodent"
+        ],
+        [
+          630,
+          "color",
+          "w"
+        ],
+        [
+          631,
+          "speed",
+          "110"
+        ],
+        [
+          632,
+          "hit-points",
+          "2"
+        ],
+        [
+          633,
+          "hearing",
+          "8"
+        ],
+        [
+          634,
+          "smell",
+          "20"
+        ],
+        [
+          635,
+          "armor-class",
+          "4"
+        ],
+        [
+          636,
+          "sleepiness",
+          "20"
+        ],
+        [
+          637,
+          "depth",
+          "1"
+        ],
+        [
+          638,
+          "rarity",
+          "1"
+        ],
+        [
+          639,
+          "experience",
+          "1"
+        ],
+        [
+          640,
+          "blow",
+          "BITE:HURT:1d2"
+        ],
+        [
+          641,
+          "flags",
+          "MULTIPLY"
+        ],
+        [
+          642,
+          "flags",
+          "RAND_50"
+        ],
+        [
+          643,
+          "desc",
+          "It is about three feet long with large teeth."
+        ]
+      ],
+      "base_name": "rodent",
+      "base_source_lines": [
+        369,
+        373
+      ],
+      "base_ordered_directives": [
+        [
+          369,
+          "name",
+          "rodent"
+        ],
+        [
+          370,
+          "glyph",
+          "r"
+        ],
+        [
+          371,
+          "pain",
+          "4"
+        ],
+        [
+          372,
+          "flags",
+          "ANIMAL | CLEAR_WEB"
+        ],
+        [
+          373,
+          "desc",
+          "Rodent"
+        ]
+      ],
+      "derived_glyph": "r",
+      "resolved_flags": [
+        "ANIMAL",
+        "CLEAR_WEB",
+        "MULTIPLY",
+        "RAND_50"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L627-L643"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L369-L373"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: bite",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L59-L66"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 17,
+        "melee": [
+          {
+            "line": 640,
+            "method": {
+              "start": 59,
+              "name": "BITE",
+              "end": 66,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_BITE"
+                ],
+                "act": [
+                  "bites {target}"
+                ],
+                "desc": [
+                  "bite"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d2"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "large white snake",
+      "slug": "large-white-snake",
+      "wp_id": 5293,
+      "status": "draft",
+      "source_lines": [
+        645,
+        659
+      ],
+      "raw_record": [
+        [
+          645,
+          "name",
+          "large white snake"
+        ],
+        [
+          646,
+          "base",
+          "snake"
+        ],
+        [
+          647,
+          "color",
+          "w"
+        ],
+        [
+          648,
+          "speed",
+          "100"
+        ],
+        [
+          649,
+          "hit-points",
+          "11"
+        ],
+        [
+          650,
+          "hearing",
+          "4"
+        ],
+        [
+          651,
+          "armor-class",
+          "36"
+        ],
+        [
+          652,
+          "sleepiness",
+          "99"
+        ],
+        [
+          653,
+          "depth",
+          "1"
+        ],
+        [
+          654,
+          "rarity",
+          "1"
+        ],
+        [
+          655,
+          "experience",
+          "2"
+        ],
+        [
+          656,
+          "blow",
+          "BITE:HURT:1d1"
+        ],
+        [
+          657,
+          "blow",
+          "CRUSH:HURT:1d1"
+        ],
+        [
+          658,
+          "flags",
+          "RAND_50"
+        ],
+        [
+          659,
+          "desc",
+          "It is about eight feet long."
+        ]
+      ],
+      "base_name": "snake",
+      "base_source_lines": [
+        387,
+        392
+      ],
+      "base_ordered_directives": [
+        [
+          387,
+          "name",
+          "snake"
+        ],
+        [
+          388,
+          "glyph",
+          "J"
+        ],
+        [
+          389,
+          "pain",
+          "5"
+        ],
+        [
+          390,
+          "flags",
+          "ANIMAL | HURT_COLD"
+        ],
+        [
+          391,
+          "flags",
+          "BASH_DOOR | CLEAR_WEB"
+        ],
+        [
+          392,
+          "desc",
+          "Snake"
+        ]
+      ],
+      "derived_glyph": "J",
+      "resolved_flags": [
+        "ANIMAL",
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "HURT_COLD",
+        "RAND_50"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L645-L659"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L387-L392"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: bite",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L59-L66"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ],
+        [
+          "Melee method: crush",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L86-L93"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 15,
+        "melee": [
+          {
+            "line": 656,
+            "method": {
+              "start": 59,
+              "name": "BITE",
+              "end": 66,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_BITE"
+                ],
+                "act": [
+                  "bites {target}"
+                ],
+                "desc": [
+                  "bite"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d1"
+          },
+          {
+            "line": 657,
+            "method": {
+              "start": 86,
+              "name": "CRUSH",
+              "end": 93,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "1"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_CRUSH"
+                ],
+                "act": [
+                  "crushes {target}"
+                ],
+                "desc": [
+                  "crush"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d1"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "small kobold",
+      "slug": "small-kobold",
+      "wp_id": 5295,
+      "status": "draft",
+      "source_lines": [
+        661,
+        675
+      ],
+      "raw_record": [
+        [
+          661,
+          "name",
+          "small kobold"
+        ],
+        [
+          662,
+          "base",
+          "kobold"
+        ],
+        [
+          663,
+          "color",
+          "y"
+        ],
+        [
+          664,
+          "speed",
+          "110"
+        ],
+        [
+          665,
+          "hit-points",
+          "8"
+        ],
+        [
+          666,
+          "hearing",
+          "20"
+        ],
+        [
+          667,
+          "smell",
+          "20"
+        ],
+        [
+          668,
+          "armor-class",
+          "24"
+        ],
+        [
+          669,
+          "sleepiness",
+          "70"
+        ],
+        [
+          670,
+          "depth",
+          "1"
+        ],
+        [
+          671,
+          "rarity",
+          "1"
+        ],
+        [
+          672,
+          "experience",
+          "5"
+        ],
+        [
+          673,
+          "blow",
+          "HIT:HURT:1d5"
+        ],
+        [
+          674,
+          "flags",
+          "DROP_60"
+        ],
+        [
+          675,
+          "desc",
+          "It is a squat and ugly humanoid figure with a canine face."
+        ]
+      ],
+      "base_name": "kobold",
+      "base_source_lines": [
+        236,
+        242
+      ],
+      "base_ordered_directives": [
+        [
+          236,
+          "name",
+          "kobold"
+        ],
+        [
+          237,
+          "glyph",
+          "k"
+        ],
+        [
+          238,
+          "pain",
+          "1"
+        ],
+        [
+          239,
+          "flags",
+          "EVIL"
+        ],
+        [
+          240,
+          "flags",
+          "OPEN_DOOR | BASH_DOOR | SPIRIT | CLEAR_WEB"
+        ],
+        [
+          241,
+          "flags",
+          "IM_POIS"
+        ],
+        [
+          242,
+          "desc",
+          "Kobold"
+        ]
+      ],
+      "derived_glyph": "k",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_60",
+        "EVIL",
+        "IM_POIS",
+        "OPEN_DOOR",
+        "SPIRIT"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L661-L675"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L236-L242"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Ordinary drop rolls",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L704-L737"
+        ],
+        [
+          "Drop creation",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L799-L876"
+        ],
+        [
+          "Melee method: hit",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L14-L21"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 15,
+        "melee": [
+          {
+            "line": 673,
+            "method": {
+              "start": 14,
+              "name": "HIT",
+              "end": 21,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "1"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_HIT"
+                ],
+                "act": [
+                  "hits {target}"
+                ],
+                "desc": [
+                  "hit"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d5"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "white worm mass",
+      "slug": "white-worm-mass",
+      "wp_id": 5296,
+      "status": "draft",
+      "source_lines": [
+        677,
+        692
+      ],
+      "raw_record": [
+        [
+          677,
+          "name",
+          "white worm mass"
+        ],
+        [
+          678,
+          "base",
+          "worm"
+        ],
+        [
+          679,
+          "color",
+          "w"
+        ],
+        [
+          680,
+          "speed",
+          "100"
+        ],
+        [
+          681,
+          "hit-points",
+          "10"
+        ],
+        [
+          682,
+          "hearing",
+          "7"
+        ],
+        [
+          683,
+          "armor-class",
+          "1"
+        ],
+        [
+          684,
+          "sleepiness",
+          "14"
+        ],
+        [
+          685,
+          "depth",
+          "1"
+        ],
+        [
+          686,
+          "rarity",
+          "1"
+        ],
+        [
+          687,
+          "experience",
+          "2"
+        ],
+        [
+          688,
+          "blow",
+          "CRAWL:POISON:1d2"
+        ],
+        [
+          689,
+          "flags",
+          "WEIRD_MIND | MULTIPLY | STUPID"
+        ],
+        [
+          690,
+          "flags",
+          "RAND_25 | RAND_50"
+        ],
+        [
+          691,
+          "flags",
+          "HURT_LIGHT | IM_POIS | NO_FEAR"
+        ],
+        [
+          692,
+          "desc",
+          "It is a large slimy mass of worms."
+        ]
+      ],
+      "base_name": "worm",
+      "base_source_lines": [
+        451,
+        455
+      ],
+      "base_ordered_directives": [
+        [
+          451,
+          "name",
+          "worm"
+        ],
+        [
+          452,
+          "glyph",
+          "w"
+        ],
+        [
+          453,
+          "pain",
+          "1"
+        ],
+        [
+          454,
+          "flags",
+          "ANIMAL"
+        ],
+        [
+          455,
+          "desc",
+          "Worm/Worm Mass"
+        ]
+      ],
+      "derived_glyph": "w",
+      "resolved_flags": [
+        "ANIMAL",
+        "HURT_LIGHT",
+        "IM_POIS",
+        "MULTIPLY",
+        "NO_FEAR",
+        "RAND_25",
+        "RAND_50",
+        "STUPID",
+        "WEIRD_MIND"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L677-L692"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L451-L455"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: crawl on you",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L104-L111"
+        ],
+        [
+          "Melee effect: poison",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L28-L36"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 16,
+        "melee": [
+          {
+            "line": 688,
+            "method": {
+              "start": 104,
+              "name": "CRAWL",
+              "end": 111,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_CRAWL"
+                ],
+                "act": [
+                  "crawls on {target}"
+                ],
+                "desc": [
+                  "crawl on you"
+                ]
+              }
+            },
+            "effect": {
+              "start": 28,
+              "name": "POISON",
+              "end": 36,
+              "data": {
+                "power": [
+                  "20"
+                ],
+                "eval": [
+                  "10"
+                ],
+                "desc": [
+                  "poison"
+                ],
+                "lore-color-base": [
+                  "Orange"
+                ],
+                "lore-color-resist": [
+                  "Light Green"
+                ],
+                "effect-type": [
+                  "element"
+                ],
+                "resist": [
+                  "POIS"
+                ],
+                "lash-type": [
+                  "POIS"
+                ]
+              }
+            },
+            "damage": "1d2"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "floating eye",
+      "slug": "floating-eye",
+      "wp_id": 5297,
+      "status": "draft",
+      "source_lines": [
+        694,
+        708
+      ],
+      "raw_record": [
+        [
+          694,
+          "name",
+          "floating eye"
+        ],
+        [
+          695,
+          "base",
+          "eye"
+        ],
+        [
+          696,
+          "color",
+          "o"
+        ],
+        [
+          697,
+          "speed",
+          "110"
+        ],
+        [
+          698,
+          "hit-points",
+          "11"
+        ],
+        [
+          699,
+          "hearing",
+          "2"
+        ],
+        [
+          700,
+          "armor-class",
+          "7"
+        ],
+        [
+          701,
+          "sleepiness",
+          "10"
+        ],
+        [
+          702,
+          "depth",
+          "1"
+        ],
+        [
+          703,
+          "rarity",
+          "1"
+        ],
+        [
+          704,
+          "experience",
+          "1"
+        ],
+        [
+          705,
+          "blow",
+          "GAZE:PARALYZE"
+        ],
+        [
+          706,
+          "flags",
+          "NEVER_MOVE"
+        ],
+        [
+          707,
+          "flags",
+          "HURT_LIGHT | NO_FEAR"
+        ],
+        [
+          708,
+          "desc",
+          "A disembodied eye, floating a few feet above the ground."
+        ]
+      ],
+      "base_name": "eye",
+      "base_source_lines": [
+        128,
+        132
+      ],
+      "base_ordered_directives": [
+        [
+          128,
+          "name",
+          "eye"
+        ],
+        [
+          129,
+          "glyph",
+          "e"
+        ],
+        [
+          130,
+          "pain",
+          "1"
+        ],
+        [
+          131,
+          "flags",
+          "CLEAR_WEB"
+        ],
+        [
+          132,
+          "desc",
+          "Floating Eye"
+        ]
+      ],
+      "derived_glyph": "e",
+      "resolved_flags": [
+        "CLEAR_WEB",
+        "HURT_LIGHT",
+        "NEVER_MOVE",
+        "NO_FEAR"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L694-L708"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L128-L132"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Melee method: gaze",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L131-L138"
+        ],
+        [
+          "Melee effect: paralyze",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L159-L167"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 15,
+        "melee": [
+          {
+            "line": 705,
+            "method": {
+              "start": 131,
+              "name": "GAZE",
+              "end": 138,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_GAZE"
+                ],
+                "act": [
+                  "gazes at {target}"
+                ],
+                "desc": [
+                  "gaze"
+                ]
+              }
+            },
+            "effect": {
+              "start": 159,
+              "name": "PARALYZE",
+              "end": 167,
+              "data": {
+                "power": [
+                  "0"
+                ],
+                "eval": [
+                  "40"
+                ],
+                "desc": [
+                  "paralyze"
+                ],
+                "lore-color-base": [
+                  "Light Red"
+                ],
+                "lore-color-resist": [
+                  "Light Green"
+                ],
+                "effect-type": [
+                  "flag"
+                ],
+                "resist": [
+                  "FREE_ACT"
+                ],
+                "lash-type": [
+                  "INERTIA"
+                ]
+              }
+            }
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "rock lizard",
+      "slug": "rock-lizard",
+      "wp_id": 5299,
+      "status": "draft",
+      "source_lines": [
+        710,
+        723
+      ],
+      "raw_record": [
+        [
+          710,
+          "name",
+          "rock lizard"
+        ],
+        [
+          711,
+          "base",
+          "reptile"
+        ],
+        [
+          712,
+          "color",
+          "U"
+        ],
+        [
+          713,
+          "speed",
+          "110"
+        ],
+        [
+          714,
+          "hit-points",
+          "8"
+        ],
+        [
+          715,
+          "hearing",
+          "20"
+        ],
+        [
+          716,
+          "smell",
+          "20"
+        ],
+        [
+          717,
+          "armor-class",
+          "4"
+        ],
+        [
+          718,
+          "sleepiness",
+          "15"
+        ],
+        [
+          719,
+          "depth",
+          "1"
+        ],
+        [
+          720,
+          "rarity",
+          "1"
+        ],
+        [
+          721,
+          "experience",
+          "2"
+        ],
+        [
+          722,
+          "blow",
+          "BITE:HURT:1d1"
+        ],
+        [
+          723,
+          "desc",
+          "It is a small lizard with a hardened hide."
+        ]
+      ],
+      "base_name": "reptile",
+      "base_source_lines": [
+        362,
+        366
+      ],
+      "base_ordered_directives": [
+        [
+          362,
+          "name",
+          "reptile"
+        ],
+        [
+          363,
+          "glyph",
+          "R"
+        ],
+        [
+          364,
+          "pain",
+          "5"
+        ],
+        [
+          365,
+          "flags",
+          "ANIMAL | HURT_COLD | CLEAR_WEB"
+        ],
+        [
+          366,
+          "desc",
+          "Reptile/Amphibian"
+        ]
+      ],
+      "derived_glyph": "R",
+      "resolved_flags": [
+        "ANIMAL",
+        "CLEAR_WEB",
+        "HURT_COLD"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L710-L723"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L362-L366"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Melee method: bite",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L59-L66"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 14,
+        "melee": [
+          {
+            "line": 722,
+            "method": {
+              "start": 59,
+              "name": "BITE",
+              "end": 66,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_BITE"
+                ],
+                "act": [
+                  "bites {target}"
+                ],
+                "desc": [
+                  "bite"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d1"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "wild dog",
+      "slug": "wild-dog",
+      "wp_id": 5298,
+      "status": "draft",
+      "source_lines": [
+        725,
+        740
+      ],
+      "raw_record": [
+        [
+          725,
+          "name",
+          "wild dog"
+        ],
+        [
+          726,
+          "base",
+          "canine"
+        ],
+        [
+          727,
+          "color",
+          "U"
+        ],
+        [
+          728,
+          "speed",
+          "110"
+        ],
+        [
+          729,
+          "hit-points",
+          "3"
+        ],
+        [
+          730,
+          "hearing",
+          "10"
+        ],
+        [
+          731,
+          "smell",
+          "50"
+        ],
+        [
+          732,
+          "armor-class",
+          "3"
+        ],
+        [
+          733,
+          "sleepiness",
+          "10"
+        ],
+        [
+          734,
+          "depth",
+          "1"
+        ],
+        [
+          735,
+          "rarity",
+          "1"
+        ],
+        [
+          736,
+          "experience",
+          "1"
+        ],
+        [
+          737,
+          "blow",
+          "BITE:HURT:1d1"
+        ],
+        [
+          738,
+          "flags",
+          "GROUP_AI"
+        ],
+        [
+          739,
+          "friends",
+          "100:2d7:Same"
+        ],
+        [
+          740,
+          "desc",
+          "It is a yapping snarling dog, dangerous when in a pack."
+        ]
+      ],
+      "base_name": "canine",
+      "base_source_lines": [
+        80,
+        84
+      ],
+      "base_ordered_directives": [
+        [
+          80,
+          "name",
+          "canine"
+        ],
+        [
+          81,
+          "glyph",
+          "C"
+        ],
+        [
+          82,
+          "pain",
+          "3"
+        ],
+        [
+          83,
+          "flags",
+          "ANIMAL | CLEAR_WEB"
+        ],
+        [
+          84,
+          "desc",
+          "Canine (Dog)"
+        ]
+      ],
+      "derived_glyph": "C",
+      "resolved_flags": [
+        "ANIMAL",
+        "CLEAR_WEB",
+        "GROUP_AI"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L725-L740"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L80-L84"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Companion generation",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1280-L1444"
+        ],
+        [
+          "Melee method: bite",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L59-L66"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 16,
+        "melee": [
+          {
+            "line": 737,
+            "method": {
+              "start": 59,
+              "name": "BITE",
+              "end": 66,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_BITE"
+                ],
+                "act": [
+                  "bites {target}"
+                ],
+                "desc": [
+                  "bite"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d1"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "soldier ant",
+      "slug": "soldier-ant",
+      "wp_id": 5300,
+      "status": "draft",
+      "source_lines": [
+        742,
+        755
+      ],
+      "raw_record": [
+        [
+          742,
+          "name",
+          "soldier ant"
+        ],
+        [
+          743,
+          "base",
+          "ant"
+        ],
+        [
+          744,
+          "color",
+          "W"
+        ],
+        [
+          745,
+          "speed",
+          "110"
+        ],
+        [
+          746,
+          "hit-points",
+          "6"
+        ],
+        [
+          747,
+          "hearing",
+          "10"
+        ],
+        [
+          748,
+          "smell",
+          "20"
+        ],
+        [
+          749,
+          "armor-class",
+          "4"
+        ],
+        [
+          750,
+          "sleepiness",
+          "40"
+        ],
+        [
+          751,
+          "depth",
+          "1"
+        ],
+        [
+          752,
+          "rarity",
+          "1"
+        ],
+        [
+          753,
+          "experience",
+          "3"
+        ],
+        [
+          754,
+          "blow",
+          "BITE:HURT:1d2"
+        ],
+        [
+          755,
+          "desc",
+          "A large ant with powerful mandibles."
+        ]
+      ],
+      "base_name": "ant",
+      "base_source_lines": [
+        57,
+        62
+      ],
+      "base_ordered_directives": [
+        [
+          57,
+          "name",
+          "ant"
+        ],
+        [
+          58,
+          "glyph",
+          "a"
+        ],
+        [
+          59,
+          "pain",
+          "7"
+        ],
+        [
+          60,
+          "flags",
+          "ANIMAL | WEIRD_MIND"
+        ],
+        [
+          61,
+          "flags",
+          "BASH_DOOR"
+        ],
+        [
+          62,
+          "desc",
+          "Ant"
+        ]
+      ],
+      "derived_glyph": "a",
+      "resolved_flags": [
+        "ANIMAL",
+        "BASH_DOOR",
+        "WEIRD_MIND"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L742-L755"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L57-L62"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Melee method: bite",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L59-L66"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 14,
+        "melee": [
+          {
+            "line": 754,
+            "method": {
+              "start": 59,
+              "name": "BITE",
+              "end": 66,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_BITE"
+                ],
+                "act": [
+                  "bites {target}"
+                ],
+                "desc": [
+                  "bite"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d2"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "fruit bat",
+      "slug": "fruit-bat",
+      "wp_id": 5301,
+      "status": "draft",
+      "source_lines": [
+        757,
+        770
+      ],
+      "raw_record": [
+        [
+          757,
+          "name",
+          "fruit bat"
+        ],
+        [
+          758,
+          "base",
+          "bat"
+        ],
+        [
+          759,
+          "color",
+          "o"
+        ],
+        [
+          760,
+          "speed",
+          "120"
+        ],
+        [
+          761,
+          "hit-points",
+          "4"
+        ],
+        [
+          762,
+          "hearing",
+          "20"
+        ],
+        [
+          763,
+          "armor-class",
+          "3"
+        ],
+        [
+          764,
+          "sleepiness",
+          "10"
+        ],
+        [
+          765,
+          "depth",
+          "1"
+        ],
+        [
+          766,
+          "rarity",
+          "1"
+        ],
+        [
+          767,
+          "experience",
+          "1"
+        ],
+        [
+          768,
+          "blow",
+          "BITE:HURT:1d1"
+        ],
+        [
+          769,
+          "flags",
+          "RAND_25"
+        ],
+        [
+          770,
+          "desc",
+          "A fast-moving pest."
+        ]
+      ],
+      "base_name": "bat",
+      "base_source_lines": [
+        65,
+        69
+      ],
+      "base_ordered_directives": [
+        [
+          65,
+          "name",
+          "bat"
+        ],
+        [
+          66,
+          "glyph",
+          "b"
+        ],
+        [
+          67,
+          "pain",
+          "4"
+        ],
+        [
+          68,
+          "flags",
+          "ANIMAL"
+        ],
+        [
+          69,
+          "desc",
+          "Bat"
+        ]
+      ],
+      "derived_glyph": "b",
+      "resolved_flags": [
+        "ANIMAL",
+        "RAND_25"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L757-L770"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L65-L69"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: bite",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L59-L66"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 14,
+        "melee": [
+          {
+            "line": 768,
+            "method": {
+              "start": 59,
+              "name": "BITE",
+              "end": 66,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_BITE"
+                ],
+                "act": [
+                  "bites {target}"
+                ],
+                "desc": [
+                  "bite"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d1"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "kobold",
+      "slug": "kobold",
+      "wp_id": 5302,
+      "status": "draft",
+      "source_lines": [
+        774,
+        788
+      ],
+      "raw_record": [
+        [
+          774,
+          "name",
+          "kobold"
+        ],
+        [
+          775,
+          "base",
+          "kobold"
+        ],
+        [
+          776,
+          "color",
+          "G"
+        ],
+        [
+          777,
+          "speed",
+          "110"
+        ],
+        [
+          778,
+          "hit-points",
+          "12"
+        ],
+        [
+          779,
+          "hearing",
+          "20"
+        ],
+        [
+          780,
+          "smell",
+          "20"
+        ],
+        [
+          781,
+          "armor-class",
+          "24"
+        ],
+        [
+          782,
+          "sleepiness",
+          "70"
+        ],
+        [
+          783,
+          "depth",
+          "2"
+        ],
+        [
+          784,
+          "rarity",
+          "1"
+        ],
+        [
+          785,
+          "experience",
+          "5"
+        ],
+        [
+          786,
+          "blow",
+          "HIT:HURT:1d8"
+        ],
+        [
+          787,
+          "flags",
+          "DROP_60"
+        ],
+        [
+          788,
+          "desc",
+          "It is a small, dog-headed humanoid."
+        ]
+      ],
+      "base_name": "kobold",
+      "base_source_lines": [
+        236,
+        242
+      ],
+      "base_ordered_directives": [
+        [
+          236,
+          "name",
+          "kobold"
+        ],
+        [
+          237,
+          "glyph",
+          "k"
+        ],
+        [
+          238,
+          "pain",
+          "1"
+        ],
+        [
+          239,
+          "flags",
+          "EVIL"
+        ],
+        [
+          240,
+          "flags",
+          "OPEN_DOOR | BASH_DOOR | SPIRIT | CLEAR_WEB"
+        ],
+        [
+          241,
+          "flags",
+          "IM_POIS"
+        ],
+        [
+          242,
+          "desc",
+          "Kobold"
+        ]
+      ],
+      "derived_glyph": "k",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_60",
+        "EVIL",
+        "IM_POIS",
+        "OPEN_DOOR",
+        "SPIRIT"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L774-L788"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L236-L242"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Ordinary drop rolls",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L704-L737"
+        ],
+        [
+          "Drop creation",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L799-L876"
+        ],
+        [
+          "Melee method: hit",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L14-L21"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 15,
+        "melee": [
+          {
+            "line": 786,
+            "method": {
+              "start": 14,
+              "name": "HIT",
+              "end": 21,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "1"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_HIT"
+                ],
+                "act": [
+                  "hits {target}"
+                ],
+                "desc": [
+                  "hit"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d8"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "shrieker mushroom patch",
+      "slug": "shrieker-mushroom-patch",
+      "wp_id": 5303,
+      "status": "draft",
+      "source_lines": [
+        790,
+        807
+      ],
+      "raw_record": [
+        [
+          790,
+          "name",
+          "shrieker mushroom patch"
+        ],
+        [
+          791,
+          "plural",
+          "shrieker mushroom patches"
+        ],
+        [
+          792,
+          "base",
+          "mushroom"
+        ],
+        [
+          793,
+          "color",
+          "R"
+        ],
+        [
+          794,
+          "speed",
+          "110"
+        ],
+        [
+          795,
+          "hit-points",
+          "1"
+        ],
+        [
+          796,
+          "hearing",
+          "4"
+        ],
+        [
+          797,
+          "armor-class",
+          "1"
+        ],
+        [
+          798,
+          "sleepiness",
+          "0"
+        ],
+        [
+          799,
+          "depth",
+          "2"
+        ],
+        [
+          800,
+          "rarity",
+          "1"
+        ],
+        [
+          801,
+          "experience",
+          "1"
+        ],
+        [
+          802,
+          "flags",
+          "NEVER_BLOW | NEVER_MOVE"
+        ],
+        [
+          803,
+          "flags",
+          "IM_POIS"
+        ],
+        [
+          804,
+          "flags",
+          "FORCE_SLEEP"
+        ],
+        [
+          805,
+          "innate-freq",
+          "4"
+        ],
+        [
+          806,
+          "spells",
+          "SHRIEK"
+        ],
+        [
+          807,
+          "desc",
+          "Yum!  It looks quite tasty.  It doesn't sound so nice, though..."
+        ]
+      ],
+      "base_name": "mushroom",
+      "base_source_lines": [
+        305,
+        310
+      ],
+      "base_ordered_directives": [
+        [
+          305,
+          "name",
+          "mushroom"
+        ],
+        [
+          306,
+          "glyph",
+          ","
+        ],
+        [
+          307,
+          "pain",
+          "2"
+        ],
+        [
+          308,
+          "flags",
+          "EMPTY_MIND | STUPID"
+        ],
+        [
+          309,
+          "flags",
+          "HURT_FIRE | NO_FEAR | NO_CONF | NO_SLEEP"
+        ],
+        [
+          310,
+          "desc",
+          "Mushroom"
+        ]
+      ],
+      "derived_glyph": ",",
+      "resolved_flags": [
+        "EMPTY_MIND",
+        "FORCE_SLEEP",
+        "HURT_FIRE",
+        "IM_POIS",
+        "NEVER_BLOW",
+        "NEVER_MOVE",
+        "NO_CONF",
+        "NO_FEAR",
+        "NO_SLEEP",
+        "STUPID"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L790-L807"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L305-L310"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Native ability: shriek for help",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_spell.txt#L139-L148"
+        ],
+        [
+          "Frequency conversion",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1366-L1390"
+        ],
+        [
+          "Casting checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-attack.c#L85-L121"
+        ],
+        [
+          "Waking monsters",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/effect-handler-general.c#L2204-L2236"
+        ],
+        [
+          "Line-of-sight effect",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/effect-handler-attack.c#L1088-L1115"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 18,
+        "melee": [],
+        "spell_definitions": [
+          {
+            "line": 806,
+            "def": {
+              "start": 139,
+              "name": "SHRIEK",
+              "end": 148,
+              "data": {
+                "msgt": [
+                  "SHRIEK"
+                ],
+                "hit": [
+                  "100"
+                ],
+                "effect": [
+                  "WAKE",
+                  "PROJECT_LOS:MON_SPEED"
+                ],
+                "dice": [
+                  "25"
+                ],
+                "lore": [
+                  "shriek for help"
+                ],
+                "lore-color-base": [
+                  "Orange"
+                ],
+                "message-vis": [
+                  "{name} makes a high-pitched shriek."
+                ],
+                "message-invis": [
+                  "Something makes a high-pitched shriek."
+                ]
+              }
+            }
+          }
+        ],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "blubbering icky thing",
+      "slug": "blubbering-icky-thing",
+      "wp_id": 5304,
+      "status": "draft",
+      "source_lines": [
+        809,
+        825
+      ],
+      "raw_record": [
+        [
+          809,
+          "name",
+          "blubbering icky thing"
+        ],
+        [
+          810,
+          "base",
+          "icky thing"
+        ],
+        [
+          811,
+          "color",
+          "W"
+        ],
+        [
+          812,
+          "speed",
+          "110"
+        ],
+        [
+          813,
+          "hit-points",
+          "18"
+        ],
+        [
+          814,
+          "hearing",
+          "14"
+        ],
+        [
+          815,
+          "armor-class",
+          "4"
+        ],
+        [
+          816,
+          "sleepiness",
+          "10"
+        ],
+        [
+          817,
+          "depth",
+          "2"
+        ],
+        [
+          818,
+          "rarity",
+          "1"
+        ],
+        [
+          819,
+          "experience",
+          "8"
+        ],
+        [
+          820,
+          "blow",
+          "CRAWL:POISON:1d4"
+        ],
+        [
+          821,
+          "blow",
+          "CRAWL:EAT_FOOD"
+        ],
+        [
+          822,
+          "flags",
+          "EMPTY_MIND"
+        ],
+        [
+          823,
+          "flags",
+          "KILL_BODY | TAKE_ITEM"
+        ],
+        [
+          824,
+          "flags",
+          "IM_POIS"
+        ],
+        [
+          825,
+          "desc",
+          "It is a smallish, slimy, icky, hungry creature."
+        ]
+      ],
+      "base_name": "icky thing",
+      "base_source_lines": [
+        204,
+        208
+      ],
+      "base_ordered_directives": [
+        [
+          204,
+          "name",
+          "icky thing"
+        ],
+        [
+          205,
+          "glyph",
+          "i"
+        ],
+        [
+          206,
+          "pain",
+          "2"
+        ],
+        [
+          207,
+          "flags",
+          "RAND_50"
+        ],
+        [
+          208,
+          "desc",
+          "Icky Thing"
+        ]
+      ],
+      "derived_glyph": "i",
+      "resolved_flags": [
+        "EMPTY_MIND",
+        "IM_POIS",
+        "KILL_BODY",
+        "RAND_50",
+        "TAKE_ITEM"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L809-L825"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L204-L208"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: crawl on you",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L104-L111"
+        ],
+        [
+          "Melee effect: poison",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L28-L36"
+        ],
+        [
+          "Melee effect: eat your food",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L75-L82"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 17,
+        "melee": [
+          {
+            "line": 820,
+            "method": {
+              "start": 104,
+              "name": "CRAWL",
+              "end": 111,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_CRAWL"
+                ],
+                "act": [
+                  "crawls on {target}"
+                ],
+                "desc": [
+                  "crawl on you"
+                ]
+              }
+            },
+            "effect": {
+              "start": 28,
+              "name": "POISON",
+              "end": 36,
+              "data": {
+                "power": [
+                  "20"
+                ],
+                "eval": [
+                  "10"
+                ],
+                "desc": [
+                  "poison"
+                ],
+                "lore-color-base": [
+                  "Orange"
+                ],
+                "lore-color-resist": [
+                  "Light Green"
+                ],
+                "effect-type": [
+                  "element"
+                ],
+                "resist": [
+                  "POIS"
+                ],
+                "lash-type": [
+                  "POIS"
+                ]
+              }
+            },
+            "damage": "1d4"
+          },
+          {
+            "line": 821,
+            "method": {
+              "start": 104,
+              "name": "CRAWL",
+              "end": 111,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_CRAWL"
+                ],
+                "act": [
+                  "crawls on {target}"
+                ],
+                "desc": [
+                  "crawl on you"
+                ]
+              }
+            },
+            "effect": {
+              "start": 75,
+              "name": "EAT_FOOD",
+              "end": 82,
+              "data": {
+                "power": [
+                  "0"
+                ],
+                "eval": [
+                  "5"
+                ],
+                "desc": [
+                  "eat your food"
+                ],
+                "lore-color-base": [
+                  "Yellow"
+                ],
+                "lore-color-resist": [
+                  "Light Green"
+                ],
+                "effect-type": [
+                  "eat-food"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            }
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "metallic green centipede",
+      "slug": "metallic-green-centipede",
+      "wp_id": 5306,
+      "status": "draft",
+      "source_lines": [
+        827,
+        842
+      ],
+      "raw_record": [
+        [
+          827,
+          "name",
+          "metallic green centipede"
+        ],
+        [
+          828,
+          "base",
+          "centipede"
+        ],
+        [
+          829,
+          "color",
+          "g"
+        ],
+        [
+          830,
+          "speed",
+          "120"
+        ],
+        [
+          831,
+          "hit-points",
+          "10"
+        ],
+        [
+          832,
+          "hearing",
+          "5"
+        ],
+        [
+          833,
+          "smell",
+          "20"
+        ],
+        [
+          834,
+          "armor-class",
+          "4"
+        ],
+        [
+          835,
+          "sleepiness",
+          "10"
+        ],
+        [
+          836,
+          "depth",
+          "2"
+        ],
+        [
+          837,
+          "rarity",
+          "1"
+        ],
+        [
+          838,
+          "experience",
+          "3"
+        ],
+        [
+          839,
+          "blow",
+          "CRAWL:HURT:1d1"
+        ],
+        [
+          840,
+          "blow",
+          "STING:ACID:1d1"
+        ],
+        [
+          841,
+          "flags",
+          "RAND_50 | BASH_DOOR"
+        ],
+        [
+          842,
+          "desc",
+          "It is about four feet long and carnivorous."
+        ]
+      ],
+      "base_name": "centipede",
+      "base_source_lines": [
+        88,
+        92
+      ],
+      "base_ordered_directives": [
+        [
+          88,
+          "name",
+          "centipede"
+        ],
+        [
+          89,
+          "glyph",
+          "c"
+        ],
+        [
+          90,
+          "pain",
+          "5"
+        ],
+        [
+          91,
+          "flags",
+          "ANIMAL | WEIRD_MIND"
+        ],
+        [
+          92,
+          "desc",
+          "Centipede"
+        ]
+      ],
+      "derived_glyph": "c",
+      "resolved_flags": [
+        "ANIMAL",
+        "BASH_DOOR",
+        "RAND_50",
+        "WEIRD_MIND"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L827-L842"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L88-L92"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Erratic movement",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L1076-L1102"
+        ],
+        [
+          "Melee method: crawl on you",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L104-L111"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ],
+        [
+          "Melee method: sting",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L68-L75"
+        ],
+        [
+          "Melee effect: shoot acid",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L93-L100"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 16,
+        "melee": [
+          {
+            "line": 839,
+            "method": {
+              "start": 104,
+              "name": "CRAWL",
+              "end": 111,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "0"
+                ],
+                "phys": [
+                  "0"
+                ],
+                "msg": [
+                  "MON_CRAWL"
+                ],
+                "act": [
+                  "crawls on {target}"
+                ],
+                "desc": [
+                  "crawl on you"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d1"
+          },
+          {
+            "line": 840,
+            "method": {
+              "start": 68,
+              "name": "STING",
+              "end": 75,
+              "data": {
+                "cut": [
+                  "0"
+                ],
+                "stun": [
+                  "0"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_STING"
+                ],
+                "act": [
+                  "stings {target}"
+                ],
+                "desc": [
+                  "sting"
+                ]
+              }
+            },
+            "effect": {
+              "start": 93,
+              "name": "ACID",
+              "end": 100,
+              "data": {
+                "power": [
+                  "20"
+                ],
+                "eval": [
+                  "20"
+                ],
+                "desc": [
+                  "shoot acid"
+                ],
+                "lore-color-base": [
+                  "Orange"
+                ],
+                "lore-color-resist": [
+                  "Yellow"
+                ],
+                "lore-color-immune": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "ACID"
+                ]
+              }
+            },
+            "damage": "1d1"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "soldier",
+      "slug": "soldier",
+      "wp_id": 5305,
+      "status": "draft",
+      "source_lines": [
+        844,
+        865
+      ],
+      "raw_record": [
+        [
+          844,
+          "name",
+          "soldier"
+        ],
+        [
+          845,
+          "base",
+          "person"
+        ],
+        [
+          846,
+          "color",
+          "u"
+        ],
+        [
+          847,
+          "speed",
+          "110"
+        ],
+        [
+          848,
+          "hit-points",
+          "23"
+        ],
+        [
+          849,
+          "light",
+          "2"
+        ],
+        [
+          850,
+          "hearing",
+          "20"
+        ],
+        [
+          851,
+          "armor-class",
+          "24"
+        ],
+        [
+          852,
+          "sleepiness",
+          "80"
+        ],
+        [
+          853,
+          "depth",
+          "2"
+        ],
+        [
+          854,
+          "rarity",
+          "1"
+        ],
+        [
+          855,
+          "experience",
+          "6"
+        ],
+        [
+          856,
+          "blow",
+          "HIT:HURT:1d7"
+        ],
+        [
+          857,
+          "blow",
+          "HIT:HURT:1d7"
+        ],
+        [
+          858,
+          "flags",
+          "MALE"
+        ],
+        [
+          859,
+          "flags",
+          "DROP_60"
+        ],
+        [
+          860,
+          "flags",
+          "OPEN_DOOR"
+        ],
+        [
+          861,
+          "friends-base",
+          "20:1d3:person"
+        ],
+        [
+          862,
+          "friends-base",
+          "40:1d3:person"
+        ],
+        [
+          863,
+          "friends-base",
+          "80:1d3:person"
+        ],
+        [
+          864,
+          "friends",
+          "50:1d2:Same"
+        ],
+        [
+          865,
+          "desc",
+          "An inexperienced but tough warrior."
+        ]
+      ],
+      "base_name": "person",
+      "base_source_lines": [
+        338,
+        342
+      ],
+      "base_ordered_directives": [
+        [
+          338,
+          "name",
+          "person"
+        ],
+        [
+          339,
+          "glyph",
+          "p"
+        ],
+        [
+          340,
+          "pain",
+          "1"
+        ],
+        [
+          341,
+          "flags",
+          "BASH_DOOR | SPIRIT | CLEAR_WEB"
+        ],
+        [
+          342,
+          "desc",
+          "Person/Human"
+        ]
+      ],
+      "derived_glyph": "p",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_60",
+        "MALE",
+        "OPEN_DOOR",
+        "SPIRIT"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L844-L865"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L338-L342"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Ordinary drop rolls",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L704-L737"
+        ],
+        [
+          "Drop creation",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L799-L876"
+        ],
+        [
+          "Companion generation",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1280-L1444"
+        ],
+        [
+          "Melee method: hit",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L14-L21"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 22,
+        "melee": [
+          {
+            "line": 856,
+            "method": {
+              "start": 14,
+              "name": "HIT",
+              "end": 21,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "1"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_HIT"
+                ],
+                "act": [
+                  "hits {target}"
+                ],
+                "desc": [
+                  "hit"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d7"
+          },
+          {
+            "line": 857,
+            "method": {
+              "start": 14,
+              "name": "HIT",
+              "end": 21,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "1"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_HIT"
+                ],
+                "act": [
+                  "hits {target}"
+                ],
+                "desc": [
+                  "hit"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d7"
+          }
+        ],
+        "spell_definitions": [],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    },
+    {
+      "name": "acolyte",
+      "slug": "acolyte",
+      "wp_id": 5307,
+      "status": "draft",
+      "source_lines": [
+        890,
+        914
+      ],
+      "raw_record": [
+        [
+          890,
+          "name",
+          "acolyte"
+        ],
+        [
+          891,
+          "base",
+          "person"
+        ],
+        [
+          892,
+          "color",
+          "g"
+        ],
+        [
+          893,
+          "speed",
+          "110"
+        ],
+        [
+          894,
+          "hit-points",
+          "18"
+        ],
+        [
+          895,
+          "light",
+          "2"
+        ],
+        [
+          896,
+          "hearing",
+          "20"
+        ],
+        [
+          897,
+          "armor-class",
+          "15"
+        ],
+        [
+          898,
+          "sleepiness",
+          "80"
+        ],
+        [
+          899,
+          "depth",
+          "2"
+        ],
+        [
+          900,
+          "rarity",
+          "1"
+        ],
+        [
+          901,
+          "experience",
+          "6"
+        ],
+        [
+          902,
+          "blow",
+          "HIT:HURT:1d5"
+        ],
+        [
+          903,
+          "flags",
+          "MALE"
+        ],
+        [
+          904,
+          "flags",
+          "DROP_40"
+        ],
+        [
+          905,
+          "flags",
+          "OPEN_DOOR"
+        ],
+        [
+          906,
+          "flags",
+          "FORCE_SLEEP"
+        ],
+        [
+          907,
+          "spell-freq",
+          "12"
+        ],
+        [
+          908,
+          "spells",
+          "HEAL | SCARE"
+        ],
+        [
+          909,
+          "drop-base",
+          "prayer book:5:1:1"
+        ],
+        [
+          910,
+          "friends-base",
+          "20:1d3:person"
+        ],
+        [
+          911,
+          "friends-base",
+          "40:1d3:person"
+        ],
+        [
+          912,
+          "friends-base",
+          "80:1d3:person"
+        ],
+        [
+          913,
+          "friends",
+          "50:1d2:Same"
+        ],
+        [
+          914,
+          "desc",
+          "He is tripping over his priestly robes."
+        ]
+      ],
+      "base_name": "person",
+      "base_source_lines": [
+        338,
+        342
+      ],
+      "base_ordered_directives": [
+        [
+          338,
+          "name",
+          "person"
+        ],
+        [
+          339,
+          "glyph",
+          "p"
+        ],
+        [
+          340,
+          "pain",
+          "1"
+        ],
+        [
+          341,
+          "flags",
+          "BASH_DOOR | SPIRIT | CLEAR_WEB"
+        ],
+        [
+          342,
+          "desc",
+          "Person/Human"
+        ]
+      ],
+      "derived_glyph": "p",
+      "resolved_flags": [
+        "BASH_DOOR",
+        "CLEAR_WEB",
+        "DROP_40",
+        "FORCE_SLEEP",
+        "MALE",
+        "OPEN_DOOR",
+        "SPIRIT"
+      ],
+      "sources": [
+        [
+          "Native monster record",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster.txt#L890-L914"
+        ],
+        [
+          "Native base family",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_base.txt#L338-L342"
+        ],
+        [
+          "Inheritance and base properties",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1128-L1270"
+        ],
+        [
+          "Trait additions and removals",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1309-L1354"
+        ],
+        [
+          "Native trait definitions",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/list-mon-race-flags.h"
+        ],
+        [
+          "Native map colors",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/z-color.c#L66-L119"
+        ],
+        [
+          "Ordinary allocation weight",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L100-L116"
+        ],
+        [
+          "Initial sleep, hit points, and speed",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1140-L1176"
+        ],
+        [
+          "Experience on defeat",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-util.c#L1065-L1083"
+        ],
+        [
+          "Hearing and scent checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-move.c#L103-L122"
+        ],
+        [
+          "Ordinary drop rolls",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L704-L737"
+        ],
+        [
+          "Drop creation",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L799-L876"
+        ],
+        [
+          "Companion generation",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L1280-L1444"
+        ],
+        [
+          "Melee method: hit",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_methods.txt#L14-L21"
+        ],
+        [
+          "Melee effect: attack",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/blow_effects.txt#L21-L26"
+        ],
+        [
+          "Native ability: heal-self",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_spell.txt#L959-L967"
+        ],
+        [
+          "Native ability: terrify",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/monster_spell.txt#L894-L904"
+        ],
+        [
+          "Frequency conversion",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-init.c#L1366-L1390"
+        ],
+        [
+          "Casting checks",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-attack.c#L85-L121"
+        ],
+        [
+          "Monster healing",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/effect-handler-attack.c#L254-L300"
+        ],
+        [
+          "Timed effects",
+          "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/effect-handler-general.c#L575-L605"
+        ]
+      ],
+      "proof": {
+        "directive_occurrences": 25,
+        "melee": [
+          {
+            "line": 902,
+            "method": {
+              "start": 14,
+              "name": "HIT",
+              "end": 21,
+              "data": {
+                "cut": [
+                  "1"
+                ],
+                "stun": [
+                  "1"
+                ],
+                "miss": [
+                  "1"
+                ],
+                "phys": [
+                  "1"
+                ],
+                "msg": [
+                  "MON_HIT"
+                ],
+                "act": [
+                  "hits {target}"
+                ],
+                "desc": [
+                  "hit"
+                ]
+              }
+            },
+            "effect": {
+              "start": 21,
+              "name": "HURT",
+              "end": 26,
+              "data": {
+                "power": [
+                  "40"
+                ],
+                "eval": [
+                  "0"
+                ],
+                "desc": [
+                  "attack"
+                ],
+                "lore-color-base": [
+                  "Light Green"
+                ],
+                "lash-type": [
+                  "MISSILE"
+                ]
+              }
+            },
+            "damage": "1d5"
+          }
+        ],
+        "spell_definitions": [
+          {
+            "line": 908,
+            "def": {
+              "start": 959,
+              "name": "HEAL",
+              "end": 967,
+              "data": {
+                "hit": [
+                  "100"
+                ],
+                "effect": [
+                  "MON_HEAL_HP"
+                ],
+                "dice": [
+                  "$B"
+                ],
+                "expr": [
+                  "B:SPELL_POWER:* 6"
+                ],
+                "lore": [
+                  "heal-self"
+                ],
+                "lore-color-base": [
+                  "Yellow"
+                ],
+                "message-vis": [
+                  "{name} magically starts closing wounds."
+                ],
+                "message-invis": [
+                  "Something mutters."
+                ]
+              }
+            }
+          },
+          {
+            "line": 908,
+            "def": {
+              "start": 894,
+              "name": "SCARE",
+              "end": 904,
+              "data": {
+                "msgt": [
+                  "CAST_FEAR"
+                ],
+                "hit": [
+                  "100"
+                ],
+                "effect": [
+                  "TIMED_INC:AFRAID"
+                ],
+                "dice": [
+                  "3+1d4"
+                ],
+                "lore": [
+                  "terrify"
+                ],
+                "lore-color-base": [
+                  "Yellow"
+                ],
+                "lore-color-resist": [
+                  "Light Green"
+                ],
+                "message-vis": [
+                  "{name} conjures up scary horrors."
+                ],
+                "message-invis": [
+                  "Something makes scary noises."
+                ],
+                "message-save": [
+                  "You fight off a sense of dread."
+                ]
+              }
+            }
+          }
+        ],
+        "spell_note": "Source one-in-N converted to base integer percentage; separate runtime effects."
+      }
+    }
+  ]
+}
