@@ -21,7 +21,122 @@
         "prompt": "Use case: historical editorial illustration for the Angband Catalog wiki, Abilities overview. Input reference is STYLE ONLY for hard short strokes / dark tight shading and crisp outline; do not render a lantern. Create an original square, transparent PNG of a single coherent medieval fantasy character-study vignette: a seasoned adventurer in plain leather and a short hood pushed back, shown chest-up in three-quarter profile, studying an open plain field journal held naturally in two hands. Steady outward posture and weathered thoughtful face; this is a study of the character rather than an inventory item or an isolated book. No readable lettering, decorative frame, emblems, scenery, additional objects, paper, drop shadow or opaque background. Entire silhouette including book and bust ends in clean natural contours, completely within frame, about 9% transparent clear margins, balanced for an article-right featured image around 220 px. Leonardo da Vinci hard graphite pencil and deep sepia charcoal, disciplined extremely short parallel hatch marks and small crosshatched patches, darkest contrast on cheek shadow, collar and book spine, not a single diffuse smudge, gradients, scattered flecks, stray lines or loose sketch construction marks outside the object. Restrict inks and fills to sepia only #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D; no black or colored tint. Keep transparency truly alpha throughout exterior and natural gaps between fingers/book, no paste-up background. Sharp readable recognizable silhouette, high fidelity at full size. Full native square resolution."
       },
       "next_in_order": "Strength #3876"
+    },
+    {
+      "title": "Strength",
+      "page_id": 3876,
+      "media_id": 4198,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-strength.png",
+      "master_commit": "7170cf0b9fde0e7ffeaace0f85fca4f87bfbcae1",
+      "master_sha256": "1a1d232e52069cacf30fdeab7c16f2087789fc008a75aa0cfaab5c364f644d0f",
+      "master_blob": "976c1396a49560baf3c067057e870dcb47151d6d",
+      "width": 1195,
+      "height": 1316,
+      "alpha": "Exact generated alpha after palette conversion",
+      "palette": "Nine approved sepia colors",
+      "wp_validation": "Original and WordPress full-size image decode identically; draft featured media ID verified via edit and view.",
+      "proof": "Inspected artwork over real Wiki parchment at featured-image scale.",
+      "generation": {
+        "method": "built-in image generation; exact-palette PNG export",
+        "prompt": "Original square editorial vignette for Angband Catalog wiki, designed for a 220 px featured image with approximately 9% clear margins on all sides. The supplied lantern study is strictly a linework reference, never a subject or shape reference. Historical Leonardo da Vinci pencil study. Hard pencil contours, dark closely spaced extremely short hand-drawn hatching and crosshatching without any smudges or blended shading, no glossy effects, no faint construction marks or strokes outside the silhouettes. Render subject in warm sepia only, along palette #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D. Natural material texture solely from linework. No frame, text, labels, horizon, drop shadows, baked paper, or matte. Exterior and silhouette gaps genuinely alpha transparent. Full native PNG. A sturdy medieval adventurer in a squat lifting a broad rough stone block securely with both hands. Show grounded boot placement, bent knees, and weight through the arms. Close full-body three-quarter profile, one compact strong silhouette."
+      }
+    },
+    {
+      "title": "Charisma",
+      "page_id": 4061,
+      "media_id": 4202,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-charisma.png",
+      "master_commit": "7170cf0b9fde0e7ffeaace0f85fca4f87bfbcae1",
+      "master_sha256": "3c3b5e66057893d5bfe4715bc3dac045a12cfb08addf9f29a523b9f407985afa",
+      "master_blob": "76fc7b5c359274eb2679257b46a53bcf2fb22666",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Exact generated alpha after palette conversion",
+      "palette": "Nine approved sepia colors",
+      "wp_validation": "Original and WordPress full-size image decode identically; draft featured media ID verified via edit and view.",
+      "proof": "Inspected artwork over real Wiki parchment at featured-image scale.",
+      "generation": {
+        "method": "built-in image generation; exact-palette PNG export",
+        "prompt": "Original square editorial vignette for Angband Catalog wiki, designed for a 220 px featured image with approximately 9% clear margins on all sides. The supplied lantern study is strictly a linework reference, never a subject or shape reference. Historical Leonardo da Vinci pencil study. Hard pencil contours, dark closely spaced extremely short hand-drawn hatching and crosshatching without any smudges or blended shading, no glossy effects, no faint construction marks or strokes outside the silhouettes. Render subject in warm sepia only, along palette #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D. Natural material texture solely from linework. No frame, text, labels, horizon, drop shadows, baked paper, or matte. Exterior and silhouette gaps genuinely alpha transparent. Full native PNG. Two travelers in chest-up profile, facing one another: a self-assured traveler speaks with an expressive open palm and a shopkeeper listens with a growing smile. One unified closely composed study of rapport, no bargaining objects or coins."
+      }
+    },
+    {
+      "title": "Constitution",
+      "page_id": 3880,
+      "media_id": 4203,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-constitution.png",
+      "master_commit": "7170cf0b9fde0e7ffeaace0f85fca4f87bfbcae1",
+      "master_sha256": "4dddb3dcda7d56b242464421b80a152f88218f3a3ee38b015571c898e250f78c",
+      "master_blob": "4f9f373ec5165b1c6816c066ab6386fc7c22535e",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Exact generated alpha after palette conversion",
+      "palette": "Nine approved sepia colors",
+      "wp_validation": "Original and WordPress full-size image decode identically; draft featured media ID verified via edit and view.",
+      "proof": "Inspected artwork over real Wiki parchment at featured-image scale.",
+      "generation": {
+        "method": "built-in image generation; exact-palette PNG export",
+        "prompt": "Original square editorial vignette for Angband Catalog wiki, designed for a 220 px featured image with approximately 9% clear margins on all sides. The supplied lantern study is strictly a linework reference, never a subject or shape reference. Historical Leonardo da Vinci pencil study. Hard pencil contours, dark closely spaced extremely short hand-drawn hatching and crosshatching without any smudges or blended shading, no glossy effects, no faint construction marks or strokes outside the silhouettes. Render subject in warm sepia only, along palette #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D. Natural material texture solely from linework. No frame, text, labels, horizon, drop shadows, baked paper, or matte. Exterior and silhouette gaps genuinely alpha transparent. Full native PNG. A climb-weary dwarf in quilted traveling gear rests upright with a tightly rolled bedroll slung over one shoulder, ready to carry on. Half-figure three-quarter view, tired but unbowed posture and weathered clothes, no background."
+      }
+    },
+    {
+      "title": "Dexterity",
+      "page_id": 3878,
+      "media_id": 4200,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-dexterity.png",
+      "master_commit": "7170cf0b9fde0e7ffeaace0f85fca4f87bfbcae1",
+      "master_sha256": "811fc9a0252c24bca1984c385f64edc564c5c067430ecdf6a9ed8614faa61124",
+      "master_blob": "0edb897a41103ecd9e278d354a10779e09513089",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Exact generated alpha after palette conversion",
+      "palette": "Nine approved sepia colors",
+      "wp_validation": "Original and WordPress full-size image decode identically; draft featured media ID verified via edit and view.",
+      "proof": "Inspected artwork over real Wiki parchment at featured-image scale.",
+      "generation": {
+        "method": "built-in image generation; exact-palette PNG export",
+        "prompt": "Original square editorial vignette for Angband Catalog wiki, designed for a 220 px featured image with approximately 9% clear margins on all sides. The supplied lantern study is strictly a linework reference, never a subject or shape reference. Historical Leonardo da Vinci pencil study. Hard pencil contours, dark closely spaced extremely short hand-drawn hatching and crosshatching without any smudges or blended shading, no glossy effects, no faint construction marks or strokes outside the silhouettes. Render subject in warm sepia only, along palette #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D. Natural material texture solely from linework. No frame, text, labels, horizon, drop shadows, baked paper, or matte. Exterior and silhouette gaps genuinely alpha transparent. Full native PNG. A nimble traveler steps across a slender fallen beam, arms spread for balance, a single distinctly visible boot over the beam. Include just the short beam fragment and a single full-body figure; no ground or landscape."
+      }
+    },
+    {
+      "title": "Intelligence",
+      "page_id": 3879,
+      "media_id": 4201,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-intelligence.png",
+      "master_commit": "7170cf0b9fde0e7ffeaace0f85fca4f87bfbcae1",
+      "master_sha256": "320ca03ac0837b93b720225211f629cc9f0b659360c1b73e1371be11937fee30",
+      "master_blob": "8d79cd5e826e23680183436f02cc837bca779690",
+      "width": 1312,
+      "height": 1199,
+      "alpha": "Exact generated alpha after palette conversion",
+      "palette": "Nine approved sepia colors",
+      "wp_validation": "Original and WordPress full-size image decode identically; draft featured media ID verified via edit and view.",
+      "proof": "Inspected artwork over real Wiki parchment at featured-image scale.",
+      "generation": {
+        "method": "built-in image generation; exact-palette PNG export",
+        "prompt": "Original square editorial vignette for Angband Catalog wiki, designed for a 220 px featured image with approximately 9% clear margins on all sides. The supplied lantern study is strictly a linework reference, never a subject or shape reference. Historical Leonardo da Vinci pencil study. Hard pencil contours, dark closely spaced extremely short hand-drawn hatching and crosshatching without any smudges or blended shading, no glossy effects, no faint construction marks or strokes outside the silhouettes. Render subject in warm sepia only, along palette #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D. Natural material texture solely from linework. No frame, text, labels, horizon, drop shadows, baked paper, or matte. Exterior and silhouette gaps genuinely alpha transparent. Full native PNG. A focused scribe shown in three-quarter overhead view comparing a geometric diagram on a small open codex with a simple handheld divider. A close study of the head, hands, book and divider in one compact silhouette, no other props."
+      }
+    },
+    {
+      "title": "Wisdom",
+      "page_id": 3877,
+      "media_id": 4199,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-wisdom.png",
+      "master_commit": "7170cf0b9fde0e7ffeaace0f85fca4f87bfbcae1",
+      "master_sha256": "f271e4aab90a280f1965372f84a33ec30179766683845c856fbf8f6b9b5ca9a1",
+      "master_blob": "bcda3b8e0fa497bc488a0f3da59cdd39f23112cd",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha after palette conversion",
+      "palette": "Nine approved sepia colors",
+      "wp_validation": "Original and WordPress full-size image decode identically; draft featured media ID verified via edit and view.",
+      "proof": "Inspected artwork over real Wiki parchment at featured-image scale.",
+      "generation": {
+        "method": "built-in image generation; exact-palette PNG export",
+        "prompt": "Original square editorial vignette for Angband Catalog wiki, designed for a 220 px featured image with approximately 9% clear margins on all sides. The supplied lantern study is strictly a linework reference, never a subject or shape reference. Historical Leonardo da Vinci pencil study. Hard pencil contours, dark closely spaced extremely short hand-drawn hatching and crosshatching without any smudges or blended shading, no glossy effects, no faint construction marks or strokes outside the silhouettes. Render subject in warm sepia only, along palette #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D. Natural material texture solely from linework. No frame, text, labels, horizon, drop shadows, baked paper, or matte. Exterior and silhouette gaps genuinely alpha transparent. Full native PNG. A calm elder in a simple robe shown in close portrait, one hand held to the chin and the other on the curved top of a wooden walking staff, eyes fixed thoughtfully on a distant point. No books or accessories."
+      }
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "next_in_order": "Ammunition #1783"
 }
