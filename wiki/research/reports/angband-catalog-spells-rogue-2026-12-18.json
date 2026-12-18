@@ -1,0 +1,993 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Rogue": 10
+  },
+  "sidebar_content_hash_at_write": "eb762e96ef0478c77349ffb073e0abc12fe8e9c4",
+  "records": [
+    {
+      "identity": "Rogue:First Spells:Detect Monsters",
+      "class": "Rogue",
+      "book": "First Spells",
+      "book_header_line": 1411,
+      "realm": "arcane",
+      "native_display_name": "Detect Monsters",
+      "title": "Detect Monsters (Rogue)",
+      "wp_id": 5163,
+      "slug": "rogue-first-spells-detect-monsters",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1413,
+        1417
+      ],
+      "level": 5,
+      "mana": 1,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1413,
+          "value": "spell:Detect Monsters:5:1:50:4"
+        },
+        {
+          "line": 1414,
+          "value": "effect:DETECT_VISIBLE_MONSTERS"
+        },
+        {
+          "line": 1415,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1416,
+          "value": "desc:Detects all non-invisible monsters in the immediate area,"
+        },
+        {
+          "line": 1417,
+          "value": "desc: for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1414,
+          "raw": [
+            "effect:DETECT_VISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ],
+          "name": "Non-invisible monsters",
+          "summary": "Briefly reveals monsters that are not inherently invisible, including those out of normal line of sight.",
+          "settings": "Rectangle about the caster: vertical offset 22 squares and horizontal offset 40 squares, clipped by the map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1767-L1825",
+            "src/effect-handler-general.c#L1854-L1866"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1413-L1417",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1411-L1411",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L1767-L1825",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-general.c#L1854-L1866",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:First Spells:Phase Door",
+      "class": "Rogue",
+      "book": "First Spells",
+      "book_header_line": 1411,
+      "realm": "arcane",
+      "native_display_name": "Phase Door",
+      "title": "Phase Door (Rogue)",
+      "wp_id": 5166,
+      "slug": "rogue-first-spells-phase-door",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1419,
+        1422
+      ],
+      "level": 7,
+      "mana": 2,
+      "base_failure": 55,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 1419,
+          "value": "spell:Phase Door:7:2:55:4"
+        },
+        {
+          "line": 1420,
+          "value": "effect:TELEPORT"
+        },
+        {
+          "line": 1421,
+          "value": "dice:10"
+        },
+        {
+          "line": 1422,
+          "value": "desc:Teleports you randomly up to 10 squares away."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1420,
+          "raw": [
+            "effect:TELEPORT",
+            "dice:10"
+          ],
+          "name": "Short teleport",
+          "summary": "Moves you to a randomly selected legal destination on the same level. Arena restrictions or no-teleport equipment can prevent the jump.",
+          "settings": "Nominal target distance: 10 squares. Actual distance is adjusted by the spell and available landing squares, so 10 is not a hard cap.",
+          "sources": [
+            "src/effect-handler-general.c#L2506-L2647"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1419-L1422",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1411-L1411",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L2506-L2647",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:First Spells:Object Detection",
+      "class": "Rogue",
+      "book": "First Spells",
+      "book_header_line": 1411,
+      "realm": "arcane",
+      "native_display_name": "Object Detection",
+      "title": "Object Detection (Rogue)",
+      "wp_id": 5167,
+      "slug": "rogue-first-spells-object-detection",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1424,
+        1431
+      ],
+      "level": 10,
+      "mana": 3,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1424,
+          "value": "spell:Object Detection:10:3:60:5"
+        },
+        {
+          "line": 1425,
+          "value": "effect:DETECT_ORE"
+        },
+        {
+          "line": 1426,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1427,
+          "value": "effect:DETECT_GOLD"
+        },
+        {
+          "line": 1428,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1429,
+          "value": "effect:DETECT_OBJECTS"
+        },
+        {
+          "line": 1430,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1431,
+          "value": "desc:Detects all objects in the immediate area."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1425,
+          "raw": [
+            "effect:DETECT_ORE",
+            "effect-yx:22:40"
+          ],
+          "name": "Buried treasure",
+          "summary": "Reveals gold-bearing veins in the terrain.",
+          "settings": "Rectangle about the caster: vertical offset 22 squares and horizontal offset 40 squares, clipped by the map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1518-L1568"
+          ]
+        },
+        {
+          "at": 1427,
+          "raw": [
+            "effect:DETECT_GOLD",
+            "effect-yx:22:40"
+          ],
+          "name": "Loose treasure",
+          "summary": "Detects money on the floor.",
+          "settings": "Rectangle about the caster: vertical offset 22 squares and horizontal offset 40 squares, clipped by the map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1631-L1676",
+            "src/effect-handler-general.c#L1698-L1710"
+          ]
+        },
+        {
+          "at": 1429,
+          "raw": [
+            "effect:DETECT_OBJECTS",
+            "effect-yx:22:40"
+          ],
+          "name": "Floor objects",
+          "summary": "Detects items other than money on the floor; this is detection, not identification of all their properties.",
+          "settings": "Rectangle about the caster: vertical offset 22 squares and horizontal offset 40 squares, clipped by the map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1631-L1676",
+            "src/effect-handler-general.c#L1716-L1719",
+            "src/effect-handler-general.c#L1745-L1760"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1424-L1431",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1411-L1411",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L1518-L1568",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-general.c#L1631-L1676",
+          "Effect implementation 2"
+        ],
+        [
+          "src/effect-handler-general.c#L1698-L1710",
+          "Effect implementation 3"
+        ],
+        [
+          "src/effect-handler-general.c#L1716-L1719",
+          "Effect implementation 4"
+        ],
+        [
+          "src/effect-handler-general.c#L1745-L1760",
+          "Effect implementation 5"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:First Spells:Detect Stairs",
+      "class": "Rogue",
+      "book": "First Spells",
+      "book_header_line": 1411,
+      "realm": "arcane",
+      "native_display_name": "Detect Stairs",
+      "title": "Detect Stairs (Rogue)",
+      "wp_id": 5164,
+      "slug": "rogue-first-spells-detect-stairs",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1433,
+        1436
+      ],
+      "level": 12,
+      "mana": 3,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1433,
+          "value": "spell:Detect Stairs:12:3:50:5"
+        },
+        {
+          "line": 1434,
+          "value": "effect:DETECT_STAIRS"
+        },
+        {
+          "line": 1435,
+          "value": "effect-yx:44:60"
+        },
+        {
+          "line": 1436,
+          "value": "desc:Detects all stairs in a wide area."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1434,
+          "raw": [
+            "effect:DETECT_STAIRS",
+            "effect-yx:44:60"
+          ],
+          "name": "Stair detection",
+          "summary": "Marks upstairs and downstairs on the map.",
+          "settings": "Rectangle about the caster: vertical offset 44 squares and horizontal offset 60 squares, clipped by the map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1466-L1511"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1433-L1436",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1411-L1411",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L1466-L1511",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:First Spells:Recharging",
+      "class": "Rogue",
+      "book": "First Spells",
+      "book_header_line": 1411,
+      "realm": "arcane",
+      "native_display_name": "Recharging",
+      "title": "Recharging (Rogue)",
+      "wp_id": 5165,
+      "slug": "rogue-first-spells-recharging",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1438,
+        1445
+      ],
+      "level": 20,
+      "mana": 10,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 6,
+      "directives": [
+        {
+          "line": 1438,
+          "value": "spell:Recharging:20:10:50:6"
+        },
+        {
+          "line": 1439,
+          "value": "effect:RECHARGE"
+        },
+        {
+          "line": 1440,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1441,
+          "value": "expr:B:PLAYER_LEVEL:/ 10 + 4"
+        },
+        {
+          "line": 1442,
+          "value": "desc:Adds charges to a stack of wands or staves."
+        },
+        {
+          "line": 1443,
+          "value": "desc:  Chance of success and number of charges gained increase with your"
+        },
+        {
+          "line": 1444,
+          "value": "desc: level and decrease with level of wand or staff and number of charges."
+        },
+        {
+          "line": 1445,
+          "value": "desc:  A failed attempt to recharge destroys one wand or staff from the stack."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1439,
+          "raw": [
+            "effect:RECHARGE",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:/ 10 + 4"
+          ],
+          "name": "Device recharge",
+          "summary": "Attempts to add charges to a wand or staff from inventory or the floor. A backfire destroys one device from the stack; higher-level devices and stacks with more charges per device are riskier.",
+          "settings": "Recharge strength starts at 4 and increases by 1 per ten Rogue levels. The number of charges added on success also depends on the device kind and a random roll.",
+          "sources": [
+            "src/effect-handler-general.c#L2127-L2191",
+            "src/effects.c#L560-L569"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1438-L1445",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1411-L1411",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L2127-L2191",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effects.c#L560-L569",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:First Spells:Reveal Monsters",
+      "class": "Rogue",
+      "book": "First Spells",
+      "book_header_line": 1411,
+      "realm": "arcane",
+      "native_display_name": "Reveal Monsters",
+      "title": "Reveal Monsters (Rogue)",
+      "wp_id": 5168,
+      "slug": "rogue-first-spells-reveal-monsters",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1447,
+        1452
+      ],
+      "level": 25,
+      "mana": 3,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 1447,
+          "value": "spell:Reveal Monsters:25:3:40:8"
+        },
+        {
+          "line": 1448,
+          "value": "effect:DETECT_INVISIBLE_MONSTERS"
+        },
+        {
+          "line": 1449,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1450,
+          "value": "effect:DETECT_VISIBLE_MONSTERS"
+        },
+        {
+          "line": 1451,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 1452,
+          "value": "desc:Detects all monsters in the immediate area, for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1448,
+          "raw": [
+            "effect:DETECT_INVISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ],
+          "name": "Invisible monsters",
+          "summary": "Briefly reveals invisible monsters.",
+          "settings": "Rectangle about the caster: vertical offset 22 squares and horizontal offset 40 squares, clipped by the map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1767-L1825",
+            "src/effect-handler-general.c#L1874-L1886"
+          ]
+        },
+        {
+          "at": 1450,
+          "raw": [
+            "effect:DETECT_VISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ],
+          "name": "Non-invisible monsters",
+          "summary": "Briefly reveals monsters that are not inherently invisible; it does not require normal line of sight.",
+          "settings": "Rectangle about the caster: vertical offset 22 squares and horizontal offset 40 squares, clipped by the map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1767-L1825",
+            "src/effect-handler-general.c#L1854-L1866"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1447-L1452",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1411-L1411",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L1767-L1825",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-general.c#L1874-L1886",
+          "Effect implementation 2"
+        ],
+        [
+          "src/effect-handler-general.c#L1854-L1866",
+          "Effect implementation 3"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:Arcane Control:Teleport Self",
+      "class": "Rogue",
+      "book": "Arcane Control",
+      "book_header_line": 1454,
+      "realm": "arcane",
+      "native_display_name": "Teleport Self",
+      "title": "Teleport Self (Rogue)",
+      "wp_id": 5171,
+      "slug": "rogue-arcane-control-teleport-self",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1456,
+        1460
+      ],
+      "level": 17,
+      "mana": 6,
+      "base_failure": 35,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 1456,
+          "value": "spell:Teleport Self:17:6:35:5"
+        },
+        {
+          "line": 1457,
+          "value": "effect:TELEPORT"
+        },
+        {
+          "line": 1458,
+          "value": "dice:M$M"
+        },
+        {
+          "line": 1459,
+          "value": "expr:M:PLAYER_LEVEL:* 9 / 5"
+        },
+        {
+          "line": 1460,
+          "value": "desc:Teleports you randomly within the current level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1457,
+          "raw": [
+            "effect:TELEPORT",
+            "dice:M$M",
+            "expr:M:PLAYER_LEVEL:* 9 / 5"
+          ],
+          "name": "Long teleport",
+          "summary": "Moves you to a randomly selected legal destination on the same level. It can be blocked by no-teleport terrain or equipment, or by the arena.",
+          "settings": "The spell aims for 1.8 percent of the longer distance to a map edge per Rogue level. It rounds down to a whole percent (30 percent at level 17), then varies the distance and looks for a legal square.",
+          "sources": [
+            "src/effect-handler-general.c#L2506-L2647",
+            "src/z-dice.c#L506-L546"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1456-L1460",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1454-L1454",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L2506-L2647",
+          "Effect implementation 1"
+        ],
+        [
+          "src/z-dice.c#L506-L546",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:Arcane Control:Hit and Run",
+      "class": "Rogue",
+      "book": "Arcane Control",
+      "book_header_line": 1454,
+      "realm": "arcane",
+      "native_display_name": "Hit and Run",
+      "title": "Hit and Run (Rogue)",
+      "wp_id": 5172,
+      "slug": "rogue-arcane-control-hit-and-run",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1462,
+        1465
+      ],
+      "level": 23,
+      "mana": 20,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 1462,
+          "value": "spell:Hit and Run:23:20:40:20"
+        },
+        {
+          "line": 1463,
+          "value": "effect:TIMED_INC:ATT_RUN"
+        },
+        {
+          "line": 1464,
+          "value": "dice:10"
+        },
+        {
+          "line": 1465,
+          "value": "desc:Prepares you to teleport a short distance after stealing from a monster."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1463,
+          "raw": [
+            "effect:TIMED_INC:ATT_RUN",
+            "dice:10"
+          ],
+          "name": "Escape after an attempted theft",
+          "summary": "Primes you to teleport after making a theft attempt against a monster carrying something. A failed attempt can still trigger the escape; finding nothing to steal returns before the trigger.",
+          "settings": "Adds 10 units to the escape timer. When triggered, it attempts a same-level teleport with a nominal distance of 20 squares and clears the timed effect.",
+          "sources": [
+            "src/effect-handler-general.c#L575-L641",
+            "lib/gamedata/player_timed.txt#L526-L529",
+            "src/mon-util.c#L1450-L1539",
+            "src/effect-handler-general.c#L2506-L2647"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1462-L1465",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1454-L1454",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L641",
+          "Effect implementation 1"
+        ],
+        [
+          "lib/gamedata/player_timed.txt#L526-L529",
+          "Effect implementation 2"
+        ],
+        [
+          "src/mon-util.c#L1450-L1539",
+          "Effect implementation 3"
+        ],
+        [
+          "src/effect-handler-general.c#L2506-L2647",
+          "Effect implementation 4"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:Arcane Control:Teleport Other",
+      "class": "Rogue",
+      "book": "Arcane Control",
+      "book_header_line": 1454,
+      "realm": "arcane",
+      "native_display_name": "Teleport Other",
+      "title": "Teleport Other (Rogue)",
+      "wp_id": 5170,
+      "slug": "rogue-arcane-control-teleport-other",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1467,
+        1472
+      ],
+      "level": 30,
+      "mana": 10,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 50,
+      "directives": [
+        {
+          "line": 1467,
+          "value": "spell:Teleport Other:30:10:30:50"
+        },
+        {
+          "line": 1468,
+          "value": "effect:BOLT_STATUS:AWAY_ALL"
+        },
+        {
+          "line": 1469,
+          "value": "dice:$B"
+        },
+        {
+          "line": 1470,
+          "value": "expr:B:PLAYER_LEVEL:* 3"
+        },
+        {
+          "line": 1471,
+          "value": "desc:Produces a bolt that teleports away the first monster in its path."
+        },
+        {
+          "line": 1472,
+          "value": "desc:  Distance teleported increases with player level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1468,
+          "raw": [
+            "effect:BOLT_STATUS:AWAY_ALL",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 3"
+          ],
+          "name": "Teleport-away bolt",
+          "summary": "Fires an aimed bolt that stops at the first monster it strikes and attempts to relocate it on the same dungeon level. The bolt deals no HP damage.",
+          "settings": "Nominal teleport distance is three times Rogue level; it is not the bolt’s travel range or a guaranteed landing distance.",
+          "sources": [
+            "src/effect-handler-attack.c#L368-L375",
+            "src/project-mon.c#L801-L810",
+            "src/project-mon.c#L1234-L1262",
+            "src/effect-handler-general.c#L2506-L2647"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1467-L1472",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1454-L1454",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L368-L375",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L801-L810",
+          "Effect implementation 2"
+        ],
+        [
+          "src/project-mon.c#L1234-L1262",
+          "Effect implementation 3"
+        ],
+        [
+          "src/effect-handler-general.c#L2506-L2647",
+          "Effect implementation 4"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Rogue:Arcane Control:Teleport Level",
+      "class": "Rogue",
+      "book": "Arcane Control",
+      "book_header_line": 1454,
+      "realm": "arcane",
+      "native_display_name": "Teleport Level",
+      "title": "Teleport Level (Rogue)",
+      "wp_id": 5169,
+      "slug": "rogue-arcane-control-teleport-level",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        1474,
+        1477
+      ],
+      "level": 35,
+      "mana": 17,
+      "base_failure": 65,
+      "first_success_experience_coefficient": 80,
+      "directives": [
+        {
+          "line": 1474,
+          "value": "spell:Teleport Level:35:17:65:80"
+        },
+        {
+          "line": 1475,
+          "value": "effect:TELEPORT_LEVEL"
+        },
+        {
+          "line": 1476,
+          "value": "desc:Teleports you 1 level up or 1 level down (chosen at random)."
+        },
+        {
+          "line": 1477,
+          "value": "desc:  This spell may have no effect when the forced descent option is set."
+        }
+      ],
+      "effects": [
+        {
+          "at": 1475,
+          "raw": [
+            "effect:TELEPORT_LEVEL"
+          ],
+          "name": "Change dungeon level",
+          "summary": "Moves you up or down if both routes are legal, choosing randomly between them. If only one direction is allowed it chooses that one. With neither option it does nothing.",
+          "settings": "Normally one dungeon level; forced descent prevents upward movement and can use your deepest progress to choose a downward destination. Quest, dungeon-depth and teleport restrictions also apply.",
+          "sources": [
+            "src/effect-handler-general.c#L2830-L2929"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L1474-L1477",
+          "Rogue spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L1454-L1454",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L10-L14",
+          "Arcane realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L2830-L2929",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}
