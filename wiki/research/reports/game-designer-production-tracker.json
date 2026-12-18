@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "5662c72882219e472fa5010dcce993302bcf0793"
+    "qa_sidebar_content_hash": "efb3ea4847adb8f63574a4cf18e5c5c38c0aa153"
   },
   "entries": [
     {
@@ -3202,6 +3202,781 @@
       ],
       "configuration_type": "Time Widgets",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Int Widgets",
+      "wp_id": 3233,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3233&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/int-widgets/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/IntWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "IntWidgetGameConfiguration",
+        "IntWidgetGameConfiguration.IntValueName",
+        "IntWidgetGameConfiguration.Color",
+        "IntWidgetGameConfiguration.X",
+        "IntWidgetGameConfiguration.Y",
+        "IntWidgetGameConfiguration.Width",
+        "IntWidgetGameConfiguration.JustificationEnumValue",
+        "IntWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Int Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Integer Value Name",
+      "wp_id": 3234,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3234&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/int-widgets-int-value-name/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/IntWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "IntWidgetGameConfiguration.IntValueName"
+      ],
+      "configuration_type": "Int Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3236,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3236&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/int-widgets-color/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/IntWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "IntWidgetGameConfiguration.Color"
+      ],
+      "configuration_type": "Int Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3235,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3235&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/int-widgets-x/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/IntWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "IntWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Int Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3239,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3239&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/int-widgets-y/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/IntWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "IntWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Int Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3237,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3237&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/int-widgets-width/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/IntWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "IntWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Int Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3238,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3238&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/int-widgets-justification-enum-value/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/IntWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "IntWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "Int Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3240,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3240&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/int-widgets-change-tracker-names/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/IntWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/IntWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "IntWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Int Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "String Widgets",
+      "wp_id": 3242,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3242&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-widgets/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/StringWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "StringWidgetGameConfiguration",
+        "StringWidgetGameConfiguration.StringValueName",
+        "StringWidgetGameConfiguration.Color",
+        "StringWidgetGameConfiguration.X",
+        "StringWidgetGameConfiguration.Y",
+        "StringWidgetGameConfiguration.Width",
+        "StringWidgetGameConfiguration.JustificationEnumValue",
+        "StringWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "String Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "String Value Name",
+      "wp_id": 3243,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3243&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-widgets-string-value-name/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/StringWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "StringWidgetGameConfiguration.StringValueName"
+      ],
+      "configuration_type": "String Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3245,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3245&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-widgets-color/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/StringWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "StringWidgetGameConfiguration.Color"
+      ],
+      "configuration_type": "String Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3244,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3244&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-widgets-x/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/StringWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "StringWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "String Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3248,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3248&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-widgets-y/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/StringWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "StringWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "String Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3247,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3247&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-widgets-width/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/StringWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "StringWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "String Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3246,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3246&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-widgets-justification-enum-value/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/StringWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "StringWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "String Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3249,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3249&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/string-widgets-change-tracker-names/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StringWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/StringWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs"
+      ],
+      "SourceSymbols": [
+        "StringWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "String Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Text Widgets",
+      "wp_id": 3251,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3251&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration",
+        "TextWidgetGameConfiguration.NullableStringsValueName",
+        "TextWidgetGameConfiguration.Color",
+        "TextWidgetGameConfiguration.X",
+        "TextWidgetGameConfiguration.Y",
+        "TextWidgetGameConfiguration.Width",
+        "TextWidgetGameConfiguration.Height",
+        "TextWidgetGameConfiguration.JustificationEnumValue",
+        "TextWidgetGameConfiguration.AlignmentEnumValue",
+        "TextWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Nullable Strings Value Name",
+      "wp_id": 3253,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3253&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-nullable-strings-value-name/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.NullableStringsValueName"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3252,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3252&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-color/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.Color"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3254,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3254&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-x/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3256,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3256&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-y/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3257,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3257&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-width/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Height",
+      "wp_id": 3255,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3255&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-height/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.Height"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3258,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3258&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-justification-enum-value/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Alignment Name",
+      "wp_id": 3260,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3260&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-alignment-enum-value/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.AlignmentEnumValue"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3259,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3259&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/text-widgets-change-tracker-names/",
+      "SourceCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "VerifiedCommitSha": "9d66c48642180013b3b1b7e1ba80082bbec00370",
+      "GeneratedDate": "2026-12-18T03:50:08.069Z",
+      "VerifiedDate": "2026-12-18T03:50:08.069Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TextWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/NullableStringsTextAreaWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/TextWidget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Justifications/LeftJustification.cs",
+        "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+        "AngbandOS.Interface/Enums/AlignmentsEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Alignments/TopAlignment.cs",
+        "AngbandOS.Core/Alignments/MiddleAlignment.cs",
+        "AngbandOS.Core/Alignments/BottomAlignment.cs"
+      ],
+      "SourceSymbols": [
+        "TextWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Text Widgets",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -3211,16 +3986,16 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T03:17:37.591Z",
+    "last_checked": "2026-12-18T03:50:08.069Z",
     "latest_batch": {
       "types": [
-        "Date Widgets",
-        "Label Widgets",
-        "Time Widgets"
+        "Int Widgets",
+        "String Widgets",
+        "Text Widgets"
       ],
-      "article_count": 24,
-      "sidebar_hash": "d5bbd938b628206b806c970be36cc33ef8a46be8",
-      "source_commit": "12c0b523e6ebac72c6af46df545a4b14fce9d06b",
+      "article_count": 26,
+      "sidebar_hash": "efb3ea4847adb8f63574a4cf18e5c5c38c0aa153",
+      "source_commit": "9d66c48642180013b3b1b7e1ba80082bbec00370",
       "owner_blobs": {
         "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
         "wiki-table-of-contents-standard": "c2794e95a98e6d5335e7b79a1667f818c1dce5be",
@@ -3233,15 +4008,15 @@
         "wiki-color-standard": "c9bba189eb28f9c7d5608fd24df2bf548d48ac0d",
         "wiki-asset-namespace-standard": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
       },
-      "scope": "Exact stored draft and rendered field/breadcrumb coverage; scoped sidebar/index checked. No signed-in visual or runtime play test.",
+      "scope": "Verified editable and rendered REST, hierarchy, slugs and draft status for all 26 new articles; exact index and scope-limited sidebar readbacks. No deployment, browser or native WP metadata verification.",
       "notes": [
-        "Date renders MMM d and Time h:mmtt from configured game-value providers; neither reads the Wiki timestamp.",
-        "Date and Time configuration omission uses Background (enum zero); Label has explicit White.",
-        "Null width uses current text length and the default formatter clips or pads; configured change trackers are separate from the value binding."
+        "Int and Text default to Background; String explicitly defaults to White.",
+        "Text Widgets uses ITextValue and explicit dimensions. TextWidget.ToJson omits Width and Height.",
+        "Existing QA property links using label-derived slugs were not changed; review historical slug differences before publishing generated help links."
       ]
     },
-    "type_count": 26,
-    "property_count": 106
+    "type_count": 29,
+    "property_count": 129
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -3670,6 +4445,76 @@
         "Justification",
         "Change Tracker Names"
       ]
+    },
+    "Int Widgets": {
+      "overview": 3233,
+      "property_pages": [
+        3234,
+        3236,
+        3235,
+        3239,
+        3237,
+        3238,
+        3240
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Integer Value Name",
+        "Color",
+        "X",
+        "Y",
+        "Width",
+        "Justification",
+        "Change Tracker Names"
+      ]
+    },
+    "String Widgets": {
+      "overview": 3242,
+      "property_pages": [
+        3243,
+        3245,
+        3244,
+        3248,
+        3247,
+        3246,
+        3249
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "String Value Name",
+        "Color",
+        "X",
+        "Y",
+        "Width",
+        "Justification",
+        "Change Tracker Names"
+      ]
+    },
+    "Text Widgets": {
+      "overview": 3251,
+      "property_pages": [
+        3253,
+        3252,
+        3254,
+        3256,
+        3257,
+        3255,
+        3258,
+        3260,
+        3259
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Nullable Strings Value Name",
+        "Color",
+        "X",
+        "Y",
+        "Width",
+        "Height",
+        "Justification",
+        "Alignment Name",
+        "Change Tracker Names"
+      ]
     }
   },
   "verification_notes": {
@@ -3734,6 +4579,22 @@
     "Experience Learned Knowledge": [
       "One editable property containing two annotated tuple items; both are documented in the same property article, not counted as separate C# properties.",
       "Source confirms row order, inclusive threshold, and nullable fallback; game does not sort or insert a fallback. Documented confirmed Talent consumer and no deployed verification."
+    ],
+    "Int Widgets": [
+      "Annotation and generated metadata property order matched. Inherited Key is unannotated and documented in Overview with its shared source contract.",
+      "Nullable width uses the length of the rendered line; no browser or gameplay test was run.",
+      "Property slugs follow the source identifier according to the publishing standard; display titles match the editor annotations. No deployed help-link behavior is claimed."
+    ],
+    "String Widgets": [
+      "Annotation and generated metadata property order matched. Inherited Key is unannotated and documented in Overview with its shared source contract.",
+      "Nullable width uses the length of the rendered line; no browser or gameplay test was run.",
+      "Property slugs follow the source identifier according to the publishing standard; display titles match the editor annotations. No deployed help-link behavior is claimed."
+    ],
+    "Text Widgets": [
+      "Annotation and generated metadata property order matched. Inherited Key is unannotated and documented in Overview with its shared source contract.",
+      "The metadata collection label is Nullable Strings Text Area Widgets; the approved wiki title is Text Widgets.",
+      "Width and Height are non-null configured dimensions; the current TextWidget.ToJson does not include either. No export round-trip or live rendering test was run.",
+      "Property slugs follow the source identifier according to the publishing standard; display titles match the editor annotations. No deployed help-link behavior is claimed."
     ]
   },
   "configuration_inventory": {
@@ -3742,7 +4603,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+    "last_compared_pin": "9d66c48642180013b3b1b7e1ba80082bbec00370",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
