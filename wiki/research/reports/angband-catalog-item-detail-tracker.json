@@ -8226,6 +8226,100 @@
           "type": "mushroom"
         }
       ]
+    },
+    {
+      "class": "Monsters",
+      "parent_id": 1890,
+      "articles": 6,
+      "state": "six-pilot-wordpress-drafts-verified; remaining-records-not-complete",
+      "native_records": 623,
+      "source_file": "lib/gamedata/monster.txt",
+      "records": [
+        {
+          "item": "great crystal drake",
+          "wp_id": 3022,
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/great-crystal-drake/",
+          "source_lines": [
+            11068,
+            11094
+          ],
+          "base_record_start": 32,
+          "fixture_key": "great crystal drake",
+          "source_directive_occurrences": 27,
+          "structured_rendered_rows": 30
+        },
+        {
+          "item": "potion mimic",
+          "wp_id": 3021,
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/potion-mimic/",
+          "source_lines": [
+            4683,
+            4709
+          ],
+          "base_record_start": 277,
+          "fixture_key": "potion mimic",
+          "source_directive_occurrences": 27,
+          "structured_rendered_rows": 31
+        },
+        {
+          "item": "Wolf-Sauron",
+          "wp_id": 3020,
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/wolf-sauron/",
+          "source_lines": [
+            14678,
+            14703
+          ],
+          "base_record_start": 80,
+          "fixture_key": "Wolf-Sauron",
+          "source_directive_occurrences": 26,
+          "structured_rendered_rows": 40
+        },
+        {
+          "item": "cutpurse",
+          "wp_id": 3019,
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/cutpurse/",
+          "source_lines": [
+            867,
+            888
+          ],
+          "base_record_start": 338,
+          "fixture_key": "cutpurse",
+          "source_directive_occurrences": 22,
+          "structured_rendered_rows": 24
+        },
+        {
+          "item": "crow of Durthang",
+          "wp_id": 3018,
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/crow-of-durthang/",
+          "source_lines": [
+            2088,
+            2108
+          ],
+          "base_record_start": 72,
+          "fixture_key": "crow of Durthang",
+          "source_directive_occurrences": 21,
+          "structured_rendered_rows": 22
+        },
+        {
+          "item": "red mold",
+          "wp_id": 3017,
+          "status": "draft",
+          "planned_path": "/angband-catalog/monsters/red-mold/",
+          "source_lines": [
+            4848,
+            4865
+          ],
+          "base_record_start": 297,
+          "fixture_key": "red mold",
+          "source_directive_occurrences": 18,
+          "structured_rendered_rows": 19
+        }
+      ]
     }
   ],
   "queue_next": [
@@ -8612,25 +8706,16 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-17",
-    "group": "Swords (ordinary base kinds)",
+    "group": "Monsters (six acceptance fixtures)",
+    "count": 133,
     "qa_ids": [
-      2969,
-      2970,
-      2974,
-      2973,
-      2971,
-      2975,
-      2972,
-      2977,
-      2976,
-      2982,
-      2978,
-      2979,
-      2981,
-      2980
+      3022,
+      3021,
+      3020,
+      3019,
+      3018,
+      3017
     ],
-    "count": 127,
-    "sidebar_content_hash": "fcc8624d2cca53000842ab861764fd2ac9043214",
     "owner_blobs": {
       "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
       "wiki-content-and-publishing-architecture": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
@@ -8638,8 +8723,12 @@
       "wiki-article-versioning": "35e189bb12f6d12c35725515f014c0b76d621db3",
       "wiki-research-standards": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
       "wiki-wordpress-rendering-standard": "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+      "wiki-design-standard": "daa71a5a11a789beaa26b6c365f600398fea117c",
+      "wiki-color-standard": "fcd2d607469c2601d85a00478c14f9c22c2cf979",
+      "wiki-asset-namespace-standard": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
       "github-and-source-control-strategy": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
-    }
+    },
+    "sidebar_content_hash": "cbe441c966626d5c7e78c2992ef8e737820552ac"
   },
   "qa_editorial_corrections": [
     {
@@ -8665,7 +8754,7 @@
     }
   ],
   "monster_rendering_pilot": {
-    "state": "inventory-and-fixture-checks-verified-qa-pilot-not-yet-written",
+    "state": "six-qa-pilot-drafts-and-scoped-links-verified",
     "inventory": "wiki/research/reports/angband-catalog-monsters-record-inventory.json",
     "fixture": "wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json",
     "fixture_commit": "84e4754725f87961bea08b2655c391d3e400fe75",
@@ -8680,6 +8769,96 @@
       "crow of Durthang",
       "great crystal drake"
     ],
-    "required_before_bulk": "Preserve raw source occurrences and parser order; review player-facing behavior, repeated directives, source visibility and omitted HP. Verify raw and rendered QA drafts and link only verified records. Render compiler and browser validation not yet done."
+    "required_before_bulk": "Preserve raw source occurrences and parser order; review player-facing behavior, repeated directives, source visibility and omitted HP. Verify raw and rendered QA drafts and link only verified records. Render compiler and browser validation not yet done.",
+    "qa_drafts": [
+      {
+        "item": "great crystal drake",
+        "wp_id": 3022,
+        "status": "draft",
+        "planned_path": "/angband-catalog/monsters/great-crystal-drake/",
+        "source_lines": [
+          11068,
+          11094
+        ],
+        "base_record_start": 32,
+        "fixture_key": "great crystal drake",
+        "source_directive_occurrences": 27,
+        "structured_rendered_rows": 30
+      },
+      {
+        "item": "potion mimic",
+        "wp_id": 3021,
+        "status": "draft",
+        "planned_path": "/angband-catalog/monsters/potion-mimic/",
+        "source_lines": [
+          4683,
+          4709
+        ],
+        "base_record_start": 277,
+        "fixture_key": "potion mimic",
+        "source_directive_occurrences": 27,
+        "structured_rendered_rows": 31
+      },
+      {
+        "item": "Wolf-Sauron",
+        "wp_id": 3020,
+        "status": "draft",
+        "planned_path": "/angband-catalog/monsters/wolf-sauron/",
+        "source_lines": [
+          14678,
+          14703
+        ],
+        "base_record_start": 80,
+        "fixture_key": "Wolf-Sauron",
+        "source_directive_occurrences": 26,
+        "structured_rendered_rows": 40
+      },
+      {
+        "item": "cutpurse",
+        "wp_id": 3019,
+        "status": "draft",
+        "planned_path": "/angband-catalog/monsters/cutpurse/",
+        "source_lines": [
+          867,
+          888
+        ],
+        "base_record_start": 338,
+        "fixture_key": "cutpurse",
+        "source_directive_occurrences": 22,
+        "structured_rendered_rows": 24
+      },
+      {
+        "item": "crow of Durthang",
+        "wp_id": 3018,
+        "status": "draft",
+        "planned_path": "/angband-catalog/monsters/crow-of-durthang/",
+        "source_lines": [
+          2088,
+          2108
+        ],
+        "base_record_start": 72,
+        "fixture_key": "crow of Durthang",
+        "source_directive_occurrences": 21,
+        "structured_rendered_rows": 22
+      },
+      {
+        "item": "red mold",
+        "wp_id": 3017,
+        "status": "draft",
+        "planned_path": "/angband-catalog/monsters/red-mold/",
+        "source_lines": [
+          4848,
+          4865
+        ],
+        "base_record_start": 297,
+        "fixture_key": "red mold",
+        "source_directive_occurrences": 18,
+        "structured_rendered_rows": 19
+      }
+    ],
+    "checked_at": "2026-12-18T01:38:55.748Z",
+    "pilot_rendered_rows": 166,
+    "remaining_native_records_without_drafts": 617,
+    "limitations": "QA connector checked saved WordPress markup, rendered breadcrumb and table row counts and affected links; no native gameplay or signed-in desktop/mobile visual test. Full spell expansion, combined authored/inherited mapping and one-page-per-record conformance are not claimed for the remainder; validate renderer against these fixtures before scaling."
   }
 }
