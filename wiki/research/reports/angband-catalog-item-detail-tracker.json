@@ -5748,7 +5748,50 @@
         ],
         "individual_detail_total": 70
       },
-      "Rings: 30 ordinary kinds and six artifacts now have individual structured QA drafts."
+      {
+        "date": "2026-12-17",
+        "category": "Rings",
+        "added": 36,
+        "ids": [
+          2895,
+          2894,
+          2896,
+          2897,
+          2898,
+          2893,
+          2900,
+          2904,
+          2901,
+          2902,
+          2903,
+          2899,
+          2910,
+          2905,
+          2907,
+          2908,
+          2909,
+          2906,
+          2911,
+          2914,
+          2912,
+          2913,
+          2915,
+          2916,
+          2917,
+          2919,
+          2922,
+          2921,
+          2920,
+          2918,
+          2923,
+          2927,
+          2925,
+          2928,
+          2924,
+          2926
+        ],
+        "individual_detail_total": 106
+      }
     ]
   },
   "queued_catalog_entries": {
