@@ -6707,6 +6707,737 @@
       ],
       "configuration_type": "String Nullable Reference Attributes",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Innate Totals",
+      "wp_id": 3546,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3546&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/innate-totals/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAndRaceInnateTotalsMetadata.cs",
+        "AngbandOS.Core/Singletons/InnateTotals.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "InnateTotalsGameConfiguration"
+      ],
+      "configuration_type": "Innate Totals",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Binding Key",
+      "wp_id": 3550,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3550&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/innate-totals-character-class-binding-key/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAndRaceInnateTotalsMetadata.cs",
+        "AngbandOS.Core/Singletons/InnateTotals.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "InnateTotalsGameConfiguration",
+        "InnateTotalsGameConfiguration.CharacterClassBindingKey"
+      ],
+      "configuration_type": "Innate Totals",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Binding Key",
+      "wp_id": 3549,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3549&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/innate-totals-race-binding-key/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAndRaceInnateTotalsMetadata.cs",
+        "AngbandOS.Core/Singletons/InnateTotals.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "InnateTotalsGameConfiguration",
+        "InnateTotalsGameConfiguration.RaceBindingKey"
+      ],
+      "configuration_type": "Innate Totals",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Maximum Innates",
+      "wp_id": 3551,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3551&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/innate-totals-max-innates/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/InnateTotalsGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CharacterClassAndRaceInnateTotalsMetadata.cs",
+        "AngbandOS.Core/Singletons/InnateTotals.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "InnateTotalsGameConfiguration",
+        "InnateTotalsGameConfiguration.MaxInnates"
+      ],
+      "configuration_type": "Innate Totals",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Max Ranged Widgets",
+      "wp_id": 3547,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3547&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ranges",
+      "wp_id": 3556,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3556&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-ranges/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.Ranges"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Default Color",
+      "wp_id": 3555,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3555&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-default-color/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.DefaultColor"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Maximum Integer Value Name",
+      "wp_id": 3554,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3554&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-max-int-value-name/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.MaxIntValueName"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Integer Value Name",
+      "wp_id": 3552,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3552&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-int-value-name/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.IntValueName"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3553,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3553&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-x/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3558,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3558&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-y/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3559,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3559&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-width/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3560,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3560&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-justification-enum-value/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3557,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3557&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/max-ranged-widgets-change-tracker-names/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MaxRangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "MaxRangedWidgetGameConfiguration",
+        "MaxRangedWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Max Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ranged Widgets",
+      "wp_id": 3548,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3548&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ranges",
+      "wp_id": 3561,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3561&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-ranges/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.Ranges"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Integer Value Name",
+      "wp_id": 3562,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3562&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-int-value-name/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.IntValueName"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Default Text",
+      "wp_id": 3564,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3564&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-default-text/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.DefaultText"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Default Color",
+      "wp_id": 3563,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3563&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-default-color/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.DefaultColor"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3568,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3568&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-x/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3565,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3565&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-y/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3570,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3570&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-width/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3566,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3566&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-justification-enum-value/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3567,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3567&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ranged-widgets-change-tracker-names/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RangedWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/RangedWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Interface/Enums/ColorEnum.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RangedWidgetGameConfiguration",
+        "RangedWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Ranged Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Recharge Item Scripts",
+      "wp_id": 3545,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3545&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/recharge-item-scripts/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RechargeItemScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RechargeItemScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeRechargedBooleanGetItemProperty.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RechargeItemScriptGameConfiguration"
+      ],
+      "configuration_type": "Recharge Item Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Turns Expression",
+      "wp_id": 3571,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3571&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/recharge-item-scripts-turns-expression/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RechargeItemScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RechargeItemScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeRechargedBooleanGetItemProperty.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RechargeItemScriptGameConfiguration",
+        "RechargeItemScriptGameConfiguration.TurnsExpression"
+      ],
+      "configuration_type": "Recharge Item Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Select Item Message",
+      "wp_id": 3572,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3572&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/recharge-item-scripts-select-item-message/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RechargeItemScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RechargeItemScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeRechargedBooleanGetItemProperty.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RechargeItemScriptGameConfiguration",
+        "RechargeItemScriptGameConfiguration.SelectItemMessage"
+      ],
+      "configuration_type": "Recharge Item Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Non-Rechargeable Item Message",
+      "wp_id": 3569,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3569&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/recharge-item-scripts-non-rechargeable-item-message/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RechargeItemScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RechargeItemScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeRechargedBooleanGetItemProperty.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RechargeItemScriptGameConfiguration",
+        "RechargeItemScriptGameConfiguration.NonRechargeableItemMessage"
+      ],
+      "configuration_type": "Recharge Item Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Nothing Rechargeable Message",
+      "wp_id": 3573,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3573&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/recharge-item-scripts-nothing-rechargeable-message/",
+      "SourceCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "VerifiedCommitSha": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+      "GeneratedDate": "2026-12-18T09:48:03.817Z",
+      "VerifiedDate": "2026-12-18T09:48:03.817Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RechargeItemScriptGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RechargeItemScriptsMetadata.cs",
+        "AngbandOS.Core/Singletons/RechargeItemScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeRechargedBooleanGetItemProperty.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RechargeItemScriptGameConfiguration",
+        "RechargeItemScriptGameConfiguration.NothingRechargeableMessage"
+      ],
+      "configuration_type": "Recharge Item Scripts",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -6716,21 +7447,17 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T09:19:50.578Z",
+    "last_checked": "2026-12-18T09:48:03.817Z",
     "latest_batch": {
       "types": [
-        "Mapped Item Enhancements",
-        "Mapped Spell Scripts",
-        "Artifact Bias Nullable Reference Attributes",
-        "String Nullable Reference Attributes"
+        "Innate Totals",
+        "Max Ranged Widgets",
+        "Ranged Widgets",
+        "Recharge Item Scripts"
       ],
-      "article_count": 14,
-      "updated_existing_qa_ids": [
-        3475,
-        3485
-      ],
-      "sidebar_hash": "c481dd801866cb965d5706a95a599caf0b0dd2bb",
-      "source_commit": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
+      "article_count": 29,
+      "sidebar_hash": "2ca7e4684e016f29540d4bb043abc8ff82ae15f9",
+      "source_commit": "196b5e14428febae331ab22a06c6fe5edc142fa5",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -6759,12 +7486,24 @@
         {
           "path": "Markdowns/wiki-wordpress-rendering-standard.md",
           "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+        },
+        {
+          "path": "Markdowns/wiki-design-standard.md",
+          "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
+        },
+        {
+          "path": "Markdowns/wiki-color-standard.md",
+          "blob": "0b7c7eee215ebd1a852ee739036fae8407f16c65"
+        },
+        {
+          "path": "Markdowns/wiki-asset-namespace-standard.md",
+          "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
         }
       ],
-      "scope": "QA routes, exact raw and rendered WordPress readback, scoped index and sidebar verification. Mapping precedence, null filters and disallowed equal-rank collisions documented, plus two unconsumed editor collections and wizard key uniqueness. No live engine or production verification."
+      "scope": "Exact raw and REST-rendered QA readback, scoped index and sidebar verification; no signed-in browser, live engine, native WordPress custom-field or production verification."
     },
-    "type_count": 60,
-    "property_count": 211
+    "type_count": 64,
+    "property_count": 236
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -7669,6 +8408,88 @@
       "status": "Verified QA drafts, navigation and rendered blocks",
       "editor_order": [],
       "no_editor_properties": "No independently annotated fields. The inherited Key is an identifier, not a text value."
+    },
+    "Innate Totals": {
+      "overview": 3546,
+      "property_pages": [
+        3550,
+        3549,
+        3551
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Character Class Binding Key",
+        "Race Binding Key",
+        "Maximum Innates"
+      ]
+    },
+    "Max Ranged Widgets": {
+      "overview": 3547,
+      "property_pages": [
+        3556,
+        3555,
+        3554,
+        3552,
+        3553,
+        3558,
+        3559,
+        3560,
+        3557
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Ranges",
+        "Default Color",
+        "Maximum Integer Value Name",
+        "Integer Value Name",
+        "X",
+        "Y",
+        "Width",
+        "Justification",
+        "Change Tracker Names"
+      ]
+    },
+    "Ranged Widgets": {
+      "overview": 3548,
+      "property_pages": [
+        3561,
+        3562,
+        3564,
+        3563,
+        3568,
+        3565,
+        3570,
+        3566,
+        3567
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Ranges",
+        "Integer Value Name",
+        "Default Text",
+        "Default Color",
+        "X",
+        "Y",
+        "Width",
+        "Justification",
+        "Change Tracker Names"
+      ]
+    },
+    "Recharge Item Scripts": {
+      "overview": 3545,
+      "property_pages": [
+        3571,
+        3572,
+        3569,
+        3573
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Turns Expression",
+        "Select Item Message",
+        "Non-Rechargeable Item Message",
+        "Nothing Rechargeable Message"
+      ]
     }
   },
   "verification_notes": {
@@ -7790,7 +8611,19 @@
       "type": "Conditional Widgets and Conditionals",
       "source_commit": "f27c51af9fa73b71c9e511e256db228d87467699",
       "scope": "The dispatcher invalidates and updates selected children; it does not paint or use/export Color, X, Y, Width, or Justification. Change tracker keys bind but override bypasses base validation. Conditional uses OR of AND-groups despite stale comments. Tuple component labels documented inside Enabled Names, not counted as separate configuration properties."
-    }
+    },
+    "Innate Totals": [
+      "Runtime orders by rank but rejects more than one result; no specificity override. Current character fields rather than lookup arguments are compared. Reference binding happens in restore-only path; validation cannot prove per-pair coverage. Export not implemented."
+    ],
+    "Max Ranged Widgets": [
+      "Descending percentage thresholds; full tuple explained in Ranges. Null text prints the number. The configuration's missing initializer means Background, not the runtime property's misleading White initializer."
+    ],
+    "Ranged Widgets": [
+      "Strict descending absolute thresholds. Three tuple components documented in the Ranges property article, not counted as additional class properties."
+    ],
+    "Recharge Item Scripts": [
+      "Selection uses carried items and the current tile; no-candidate and cancelled paths are distinct. Computed integer delegates to the item's recharge behavior, not a guaranteed wait or outcome."
+    ]
   },
   "configuration_inventory": {
     "verified_commit": "99e777d45363077fd188a47c88b25156b1b987af",
@@ -7798,7 +8631,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "23eb9073b7e7d90d07cf9209cebcb3618a241b96",
-    "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
+    "last_compared_pin": "196b5e14428febae331ab22a06c6fe5edc142fa5",
+    "comparison": "GitHub compare from the 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
