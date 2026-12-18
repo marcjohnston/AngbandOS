@@ -522,22 +522,44 @@
     },
     {
       "name": "Chocolate Angband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2890,
       "release_date": null,
       "research_files": [],
       "last_checked": "2026-12-17",
-      "verified_scope": "Archived splash identifies Chocolate Angband 2.8.3 and explicitly notes NTAngband contributions. Internal version constants still read 2.8.2. Author attribution and substantive gameplay differences require corroboration; leave unlinked.",
+      "verified_scope": "Original archive or firsthand creator evidence plus source triangulation; raw and rendered QA drafts, parent and sidebar verified. No signed-in visual or gameplay test.",
       "sources": [
         {
-          "label": "Archived title screen",
-          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ffb1aced4db649dc0acc03e059c5b07894f12703/lib/file/news.txt#L3-L18"
+          "label": "Original title screen, author credit, and NTAngband acknowledgement",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ChocolateAngband/lib/file/news.txt"
         },
         {
-          "label": "Internal version constants",
-          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ffb1aced4db649dc0acc03e059c5b07894f12703/src/defines.h#L42-L46"
+          "label": "Original 2.8.2 and 2.8.3 changelog",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ChocolateAngband/changes.txt"
+        },
+        {
+          "label": "Separate FrogComposband release named chocolate",
+          "url": "https://github.com/sulkasormi/frogcomposband/releases/tag/v7.1.chocolate"
         }
-      ]
+      ],
+      "display_name": "Chocolate Angband",
+      "release_date_precision": "Exact first public release unknown",
+      "author": "jkbanks (archived credit)",
+      "current_maintainer": null,
+      "current_version": "2.8.3 (archived)",
+      "last_maintained_date": null,
+      "classification": "Historical variant; current maintenance unverified",
+      "parent_variant": "Vanilla Angband 2.8.2, with NTAngband features",
+      "earliest_public_evidence": "Versions 2.8.2 and 2.8.3 documented in original undated changelog.",
+      "repository_url": "https://github.com/NickMcConnell/AngbandPlus/tree/ChocolateAngband",
+      "website_url": null,
+      "description": "A vanilla Angband derivative that borrows NTAngband systems and gives shop prices a supply-and-demand component.",
+      "notable_differences": [
+        "Shop prices respond to trades - In 2.8.3, buying a kind of item raises its price and selling lowers it; the changelog also says more expensive goods are more likely to appear in shops.",
+        "Special levels signal artifacts - The variant removes preserve mode and uses the Special level feeling only when an artifact is present.",
+        "Resistances help protect inventory - Elemental inventory destruction depends on the damage taken, so resistance can help keep carried items intact."
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2890&preview=true"
     },
     {
       "name": "CoffeeBand",
@@ -3340,10 +3362,47 @@
     },
     {
       "name": "RAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2889,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "aliases": [
+        "RAngband",
+        "Realistic Angband"
+      ],
+      "display_name": "Rangband",
+      "release_date_precision": "Exact first public release unknown",
+      "author": "Eric Bock",
+      "current_maintainer": null,
+      "current_version": "1.05a (documented by December 1999)",
+      "last_maintained_date": null,
+      "classification": "Historical variant; current maintenance unverified",
+      "parent_variant": "Angband 2.8.2 (contemporary variant FAQ)",
+      "earliest_public_evidence": "December 1999 FTP archive queue records distributed 1.05 files and successor 1.05a; exact debut unverified.",
+      "repository_url": null,
+      "website_url": null,
+      "description": "Eric Bock's Angband variant sought a more internally consistent dungeon, with creature-specific loot and edible monster remains.",
+      "notable_differences": [
+        "Loot fits the creature - Monsters can carry items appropriate to their type rather than giving every kind of creature the same assortment.",
+        "Monster remains have uses - Monsters can leave corpses that the player can eat, sometimes for a magical effect."
+      ],
+      "sources": [
+        {
+          "label": "Eric Bock on the design goal, in the 2002 Angband survey",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/Hy4EmGJ9mA8"
+        },
+        {
+          "label": "Contemporary FTP archive maintenance discussion for 1.05 and 1.05a",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/AJpQRlizrqM"
+        },
+        {
+          "label": "Contemporary Variant FAQ: Angband 2.8.2 basis, monster loot, and corpses",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/fyEIHkragvo"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2889&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original archive or firsthand creator evidence plus source triangulation; raw and rendered QA drafts, parent and sidebar verified. No signed-in visual or gameplay test."
     },
     {
       "name": "RePosBand",
@@ -4393,8 +4452,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 91,
-    "verified": "Anquestria and Theme are linked in QA directory and scoped sidebar. AngbandOS remains first and bold and genealogy untouched."
+    "canonical_children": 93,
+    "verified": "93 distinct QA children reconcile to tracker, index and sidebar. Existing AngbandOS first/bold, genealogy, unrelated sections and production unchanged."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -4925,5 +4984,33 @@
     ],
     "sidebar_content_hash": "d024866ca7287c6be530434d0ad77eb1967e9660",
     "study": "Theme is a playable classic ToME module rather than a standalone engine fork; Anquestria and Ponyband remain separate identities."
+  },
+  "batch_40": {
+    "scope": "Chocolate Angband and Rangband",
+    "page_ids": [
+      2890,
+      2889
+    ],
+    "sidebar_content_hash_at_write": "dda04b85ed6f2357c68b296bbdc1082abcac19cd",
+    "verification": "Exact raw and rendered connector checks, directory and scoped sidebar link reconciliation against live child IDs. No signed-in visual test or game runtime test.",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+      "b523ec87430c400ea99acf6942be0ec387b4f1dd",
+      "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+      "daa71a5a11a789beaa26b6c365f600398fea117c",
+      "fcd2d607469c2601d85a00478c14f9c22c2cf979",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ],
+    "notes": [
+      "Chocolate Angband's 2.8.3 is archived, not a verified first or final release; FrogComposband chocolate is unrelated.",
+      "Rangband FTP documentation distinguishes 1.05a from the DOS 1.05 build. Current maintenance and precise debut unresolved.",
+      "Dungeon City and Minimal each have advanced identity/source leads, but insufficient independently verified gameplay differences in this batch."
+    ]
   }
 }
