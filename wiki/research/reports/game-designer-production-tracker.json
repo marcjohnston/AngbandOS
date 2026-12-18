@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "709ffebb29d9204b790a9d367e684278c554279b"
+    "qa_sidebar_content_hash": "f34895a4117a845faeee012da3c596379463a3b2"
   },
   "entries": [
     {
@@ -4371,6 +4371,176 @@
       ],
       "configuration_type": "Teleport Self Scripts",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Help Groups",
+      "wp_id": 3312,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3312&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/help-groups/",
+      "SourceCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "VerifiedCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "GeneratedDate": "2026-12-18T05:17:59.980Z",
+      "VerifiedDate": "2026-12-18T05:17:59.980Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/HelpGroup.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/HelpGroupsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs"
+      ],
+      "SourceSymbols": [
+        "HelpGroupGameConfiguration",
+        "HelpGroupGameConfiguration.SortIndex",
+        "HelpGroupGameConfiguration.Title"
+      ],
+      "configuration_type": "Help Groups",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Sort Index",
+      "wp_id": 3314,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3314&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/help-groups-sort-index/",
+      "SourceCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "VerifiedCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "GeneratedDate": "2026-12-18T05:17:59.980Z",
+      "VerifiedDate": "2026-12-18T05:17:59.980Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/HelpGroup.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/HelpGroupsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs"
+      ],
+      "SourceSymbols": [
+        "HelpGroupGameConfiguration.SortIndex"
+      ],
+      "configuration_type": "Help Groups",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Title",
+      "wp_id": 3313,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3313&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/help-groups-title/",
+      "SourceCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "VerifiedCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "GeneratedDate": "2026-12-18T05:17:59.980Z",
+      "VerifiedDate": "2026-12-18T05:17:59.980Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/HelpGroupGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/HelpGroup.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/HelpGroupsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs"
+      ],
+      "SourceSymbols": [
+        "HelpGroupGameConfiguration.Title"
+      ],
+      "configuration_type": "Help Groups",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Map Widgets",
+      "wp_id": 3316,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3316&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/map-widgets/",
+      "SourceCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "VerifiedCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "GeneratedDate": "2026-12-18T05:17:59.980Z",
+      "VerifiedDate": "2026-12-18T05:17:59.980Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MapWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MapWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs"
+      ],
+      "SourceSymbols": [
+        "MapWidgetGameConfiguration",
+        "MapWidgetGameConfiguration.X",
+        "MapWidgetGameConfiguration.Y",
+        "MapWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Map Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3317,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3317&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/map-widgets-x/",
+      "SourceCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "VerifiedCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "GeneratedDate": "2026-12-18T05:17:59.980Z",
+      "VerifiedDate": "2026-12-18T05:17:59.980Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MapWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MapWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs"
+      ],
+      "SourceSymbols": [
+        "MapWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Map Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3319,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3319&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/map-widgets-y/",
+      "SourceCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "VerifiedCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "GeneratedDate": "2026-12-18T05:17:59.980Z",
+      "VerifiedDate": "2026-12-18T05:17:59.980Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MapWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MapWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs"
+      ],
+      "SourceSymbols": [
+        "MapWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Map Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3318,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3318&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/map-widgets-change-tracker-names/",
+      "SourceCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "VerifiedCommitSha": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "GeneratedDate": "2026-12-18T05:17:59.980Z",
+      "VerifiedDate": "2026-12-18T05:17:59.980Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/MapWidget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/MapWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs"
+      ],
+      "SourceSymbols": [
+        "MapWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Map Widgets",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -4380,20 +4550,19 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T04:48:11.838Z",
+    "last_checked": "2026-12-18T05:17:59.980Z",
     "latest_batch": {
       "types": [
-        "Sustenance Scripts",
-        "Syllable Sets",
-        "Teleport Self Scripts"
+        "Help Groups",
+        "Map Widgets"
       ],
-      "article_count": 11,
-      "sidebar_hash": "709ffebb29d9204b790a9d367e684278c554279b",
-      "source_commit": "ae379126fef2bac6e845a389d71440476843520b",
-      "scope": "Source/annotation, editable drafts, rendered breadcrumbs and tables, indexes, no deployment or runtime play test."
+      "article_count": 7,
+      "sidebar_hash": "f34895a4117a845faeee012da3c596379463a3b2",
+      "source_commit": "82b261fbca04339f3c51d4bc003309c303f62c33",
+      "scope": "Index and scoped TOC, raw and rendered drafts verified. No deployment or runtime test."
     },
-    "type_count": 34,
-    "property_count": 141
+    "type_count": 36,
+    "property_count": 146
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -4956,6 +5125,32 @@
       "editor_order": [
         "Distance Expression"
       ]
+    },
+    "Help Groups": {
+      "overview": 3312,
+      "property_pages": [
+        3314,
+        3313
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Sort Index",
+        "Title"
+      ]
+    },
+    "Map Widgets": {
+      "overview": 3316,
+      "property_pages": [
+        3317,
+        3319,
+        3318
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "X",
+        "Y",
+        "Change Tracker Names"
+      ]
     }
   },
   "verification_notes": {
@@ -5059,6 +5254,14 @@
       "Distance is parsed at binding and computed at use. Destination selection can widen the initial search; the number is not an exact destination. No gameplay test.",
       "Annotation and generated field order matched; the unannotated inherited Key is documented in Overview.",
       "Exact editable and rendered drafts, index and scope-limited sidebar verified. No production, gameplay or native WordPress custom metadata test."
+    ],
+    "Help Groups": [
+      "Wizard help groups sort by index, not alphabetically as an old code comment suggests. Empty groups are not shown.",
+      "Annotation and generated metadata match. Exact draft and render readback; no signed-in gameplay or production verification."
+    ],
+    "Map Widgets": [
+      "X/Y position the first displayed panel cells. Change trackers govern invalidation, separate from incremental view redraws.",
+      "Annotation and generated metadata match. Exact draft and render readback; no signed-in gameplay or production verification."
     ]
   },
   "configuration_inventory": {
@@ -5067,7 +5270,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "ae379126fef2bac6e845a389d71440476843520b",
+    "last_compared_pin": "82b261fbca04339f3c51d4bc003309c303f62c33",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
