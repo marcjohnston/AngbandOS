@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "b3d601a7c230528cf931ca0dbb270d368160cc1d"
+    "qa_sidebar_content_hash": "e368601e0791f535e23d4e43046e4059b1602b1d"
   },
   "entries": [
     {
@@ -5980,6 +5980,395 @@
       ],
       "configuration_type": "Summon Weighted Choices",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Game Commands",
+      "wp_id": 3474,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3474&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-commands/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameCommandsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameCommandGameConfiguration"
+      ],
+      "configuration_type": "Game Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Key Character",
+      "wp_id": 3480,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3480&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-commands-key-char/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameCommandsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameCommandGameConfiguration.KeyChar"
+      ],
+      "configuration_type": "Game Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Repeat",
+      "wp_id": 3479,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3479&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-commands-repeat/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameCommandsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameCommandGameConfiguration.Repeat"
+      ],
+      "configuration_type": "Game Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Enabled",
+      "wp_id": 3478,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3478&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-commands-is-enabled/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameCommandsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameCommandGameConfiguration.IsEnabled"
+      ],
+      "configuration_type": "Game Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Execute Script Name",
+      "wp_id": 3481,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3481&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-commands-execute-script-name/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameCommandsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameCommandGameConfiguration.ExecuteScriptName"
+      ],
+      "configuration_type": "Game Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Store Commands",
+      "wp_id": 3476,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3476&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-commands/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StoreCommandsMetadata.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreCommandGameConfiguration"
+      ],
+      "configuration_type": "Store Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Key Character",
+      "wp_id": 3477,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3477&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-commands-key-char/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StoreCommandsMetadata.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreCommandGameConfiguration.KeyChar"
+      ],
+      "configuration_type": "Store Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Description",
+      "wp_id": 3482,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3482&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-commands-description/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StoreCommandsMetadata.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreCommandGameConfiguration.Description"
+      ],
+      "configuration_type": "Store Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Valid Store Factory Names",
+      "wp_id": 3483,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3483&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-commands-valid-store-factory-names/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StoreCommandsMetadata.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreCommandGameConfiguration.ValidStoreFactoryNames"
+      ],
+      "configuration_type": "Store Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Execute Script Name",
+      "wp_id": 3484,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3484&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/store-commands-execute-script-name/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/StoreCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/StoreCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/StoreCommandsMetadata.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "StoreCommandGameConfiguration.ExecuteScriptName"
+      ],
+      "configuration_type": "Store Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Wizard Commands",
+      "wp_id": 3475,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3475&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/wizard-commands/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/WizardCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "WizardCommandGameConfiguration"
+      ],
+      "configuration_type": "Wizard Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Key Character",
+      "wp_id": 3485,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3485&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/wizard-commands-key-char/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/WizardCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "WizardCommandGameConfiguration.KeyChar"
+      ],
+      "configuration_type": "Wizard Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Enabled",
+      "wp_id": 3486,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3486&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/wizard-commands-is-enabled/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/WizardCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "WizardCommandGameConfiguration.IsEnabled"
+      ],
+      "configuration_type": "Wizard Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Help Group Name",
+      "wp_id": 3489,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3489&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/wizard-commands-help-group-name/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/WizardCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "WizardCommandGameConfiguration.HelpGroupName"
+      ],
+      "configuration_type": "Wizard Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Help Description",
+      "wp_id": 3488,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3488&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/wizard-commands-help-description/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/WizardCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "WizardCommandGameConfiguration.HelpDescription"
+      ],
+      "configuration_type": "Wizard Commands",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Execute Script Name",
+      "wp_id": 3487,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3487&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/wizard-commands-execute-script-name/",
+      "SourceCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "VerifiedCommitSha": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
+      "GeneratedDate": "2026-12-18T08:46:27.923Z",
+      "VerifiedDate": "2026-12-18T08:46:27.923Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/WizardCommandGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/WizardCommand.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/WizardCommandsMetadata.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/EnterWizardModeScript.cs",
+        "AngbandOS.Core/Scripts/WizardHelpScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "WizardCommandGameConfiguration.ExecuteScriptName"
+      ],
+      "configuration_type": "Wizard Commands",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -5989,18 +6378,16 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T08:18:14.275Z",
+    "last_checked": "2026-12-18T08:46:27.923Z",
     "latest_batch": {
       "types": [
-        "Artifact Bias Weighted Choices",
-        "Item Enhancement Weighted Choices",
-        "Item Factory Weighted Choices",
-        "Projectile Script Weighted Choices",
-        "Summon Weighted Choices"
+        "Game Commands",
+        "Store Commands",
+        "Wizard Commands"
       ],
-      "article_count": 13,
-      "sidebar_hash": "b3d601a7c230528cf931ca0dbb270d368160cc1d",
-      "source_commit": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "article_count": 16,
+      "sidebar_hash": "e368601e0791f535e23d4e43046e4059b1602b1d",
+      "source_commit": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -6031,10 +6418,10 @@
           "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
         }
       ],
-      "scope": "QA draft permalinks derived from annotated field identifiers; exact raw and rendered WordPress readback, scoped index and sidebar verification. Explicit null outcome handling and unconsumed summon descriptions documented. Live engine, signed-in browser, and native custom metadata not tested."
+      "scope": "QA draft permalinks derived from field identifiers; exact raw and rendered WordPress readback, scoped index and sidebar verification. Dispatch, repeat defaults, help visibility vs execution, and store advertisement vs eligibility documented. No live engine, signed-in browser or native custom metadata verification."
     },
-    "type_count": 53,
-    "property_count": 188
+    "type_count": 56,
+    "property_count": 201
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -6839,6 +7226,56 @@
         "Name and Weight Bindings",
         "Learned Details"
       ]
+    },
+    "Game Commands": {
+      "overview": 3474,
+      "property_pages": [
+        3480,
+        3479,
+        3478,
+        3481
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Key Character",
+        "Repeat",
+        "Is Enabled",
+        "Execute Script Name"
+      ]
+    },
+    "Store Commands": {
+      "overview": 3476,
+      "property_pages": [
+        3477,
+        3482,
+        3483,
+        3484
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Key Character",
+        "Description",
+        "Valid Store Factory Names",
+        "Execute Script Name"
+      ]
+    },
+    "Wizard Commands": {
+      "overview": 3475,
+      "property_pages": [
+        3485,
+        3486,
+        3489,
+        3488,
+        3487
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Key Character",
+        "Is Enabled",
+        "Help Group Name",
+        "Help Description",
+        "Execute Script Name"
+      ]
     }
   },
   "verification_notes": {
@@ -6968,7 +7405,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+    "last_compared_pin": "fc533b2cdeffe5e9373a3f8489bcf2d03dad9fe7",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
