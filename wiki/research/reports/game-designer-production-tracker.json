@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "5d80497605f2e1d250033bc8f9425ba36f2b0365"
+    "qa_sidebar_content_hash": "b3d601a7c230528cf931ca0dbb270d368160cc1d"
   },
   "entries": [
     {
@@ -5673,6 +5673,313 @@
       ],
       "configuration_type": "Scripts Attributes",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Artifact Bias Weighted Choices",
+      "wp_id": 3448,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3448&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/artifact-bias-weighted-choices/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ArtifactBiasWeightedRandomsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ArtifactBiasWeightedRandomGameConfiguration"
+      ],
+      "configuration_type": "Artifact Bias Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Artifact Bias",
+      "wp_id": 3453,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3453&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/artifact-bias-weighted-choices-artifact-bias-binding-key-and-weight-tuples/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ArtifactBiasWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ArtifactBiasWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ArtifactBiasWeightedRandomsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ArtifactBiasWeightedRandomGameConfiguration.ArtifactBiasBindingKeyAndWeightTuples"
+      ],
+      "configuration_type": "Artifact Bias Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Enhancement Weighted Choices",
+      "wp_id": 3447,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3447&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancement-weighted-choices/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementWeightedRandomsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementWeightedRandomGameConfiguration"
+      ],
+      "configuration_type": "Item Enhancement Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name and Weight Bindings",
+      "wp_id": 3455,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3455&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancement-weighted-choices-name-and-weight-bindings/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancementWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementWeightedRandomsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementWeightedRandomGameConfiguration.NameAndWeightBindings"
+      ],
+      "configuration_type": "Item Enhancement Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Factory Weighted Choices",
+      "wp_id": 3449,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3449&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-factory-weighted-choices/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/ItemFactoryWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFactoryWeightedRandomsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFactoryWeightedRandomGameConfiguration"
+      ],
+      "configuration_type": "Item Factory Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name and Weight Bindings",
+      "wp_id": 3454,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3454&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-factory-weighted-choices-name-and-weight-bindings/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFactoryWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/ItemFactoryWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFactoryWeightedRandomsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFactoryWeightedRandomGameConfiguration.NameAndWeightBindings"
+      ],
+      "configuration_type": "Item Factory Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Projectile Script Weighted Choices",
+      "wp_id": 3451,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3451&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-script-weighted-choices/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileWeightedRandomScriptsMetadata.cs",
+        "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptWeightedRandomGameConfiguration"
+      ],
+      "configuration_type": "Projectile Script Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name and Weight Bindings",
+      "wp_id": 3452,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3452&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-script-weighted-choices-name-and-weight-bindings/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileWeightedRandomScriptsMetadata.cs",
+        "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptWeightedRandomGameConfiguration.NameAndWeightBindings"
+      ],
+      "configuration_type": "Projectile Script Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Learned Details",
+      "wp_id": 3457,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3457&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-script-weighted-choices-learned-details/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileWeightedRandomScriptsMetadata.cs",
+        "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptWeightedRandomGameConfiguration.LearnedDetails"
+      ],
+      "configuration_type": "Projectile Script Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Learned Details Mode",
+      "wp_id": 3458,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3458&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-script-weighted-choices-learned-details-mode/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileScriptWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileScriptWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileWeightedRandomScriptsMetadata.cs",
+        "AngbandOS.Interface/Enums/LearnedDetailsWeightedRandomEnum.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileScriptWeightedRandomGameConfiguration.LearnedDetailsMode"
+      ],
+      "configuration_type": "Projectile Script Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summon Weighted Choices",
+      "wp_id": 3450,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3450&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-weighted-choices/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonWeightedRandomsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonWeightedRandomGameConfiguration"
+      ],
+      "configuration_type": "Summon Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name and Weight Bindings",
+      "wp_id": 3459,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3459&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-weighted-choices-name-and-weight-bindings/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonWeightedRandomsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonWeightedRandomGameConfiguration.NameAndWeightBindings"
+      ],
+      "configuration_type": "Summon Weighted Choices",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Learned Details",
+      "wp_id": 3456,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3456&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-weighted-choices-learned-details/",
+      "SourceCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "VerifiedCommitSha": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
+      "GeneratedDate": "2026-12-18T08:18:14.275Z",
+      "VerifiedDate": "2026-12-18T08:18:14.275Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonWeightedRandomGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonWeightedRandom.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonWeightedRandomsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonWeightedRandomGameConfiguration.LearnedDetails"
+      ],
+      "configuration_type": "Summon Weighted Choices",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -5682,16 +5989,18 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T07:47:47.663Z",
+    "last_checked": "2026-12-18T08:18:14.275Z",
     "latest_batch": {
       "types": [
-        "Ability Score Scripts",
-        "Game Message Widgets",
-        "Scripts Attributes"
+        "Artifact Bias Weighted Choices",
+        "Item Enhancement Weighted Choices",
+        "Item Factory Weighted Choices",
+        "Projectile Script Weighted Choices",
+        "Summon Weighted Choices"
       ],
-      "article_count": 12,
-      "sidebar_hash": "5d80497605f2e1d250033bc8f9425ba36f2b0365",
-      "source_commit": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "article_count": 13,
+      "sidebar_hash": "b3d601a7c230528cf931ca0dbb270d368160cc1d",
+      "source_commit": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -5722,10 +6031,10 @@
           "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
         }
       ],
-      "scope": "QA draft routes derived from C# identifiers, WordPress templates, raw/rendered content, breadcrumbs and scoped navigation verified. Source discrepancies documented: Ability binds the configured stat but changes Intelligence; message color is stored but not used by the renderer. No live engine, signed-in browser or WordPress custom metadata verification."
+      "scope": "QA draft permalinks derived from annotated field identifiers; exact raw and rendered WordPress readback, scoped index and sidebar verification. Explicit null outcome handling and unconsumed summon descriptions documented. Live engine, signed-in browser, and native custom metadata not tested."
     },
-    "type_count": 48,
-    "property_count": 180
+    "type_count": 53,
+    "property_count": 188
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -6474,6 +6783,62 @@
       "status": "Verified QA drafts, navigation and rendered blocks",
       "editor_order": [],
       "no_editor_properties": "There are no separately annotated editor properties. The inherited Key identifies the list and falls back to the configuration class name when omitted in code-backed configuration."
+    },
+    "Artifact Bias Weighted Choices": {
+      "overview": 3448,
+      "property_pages": [
+        3453
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Artifact Bias"
+      ]
+    },
+    "Item Enhancement Weighted Choices": {
+      "overview": 3447,
+      "property_pages": [
+        3455
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Name and Weight Bindings"
+      ]
+    },
+    "Item Factory Weighted Choices": {
+      "overview": 3449,
+      "property_pages": [
+        3454
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Name and Weight Bindings"
+      ]
+    },
+    "Projectile Script Weighted Choices": {
+      "overview": 3451,
+      "property_pages": [
+        3452,
+        3457,
+        3458
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Name and Weight Bindings",
+        "Learned Details",
+        "Learned Details Mode"
+      ]
+    },
+    "Summon Weighted Choices": {
+      "overview": 3450,
+      "property_pages": [
+        3459,
+        3456
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Name and Weight Bindings",
+        "Learned Details"
+      ]
     }
   },
   "verification_notes": {
@@ -6603,7 +6968,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+    "last_compared_pin": "6cf7fa170d5b5dcbe019c51a115dba7298e822f8",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
