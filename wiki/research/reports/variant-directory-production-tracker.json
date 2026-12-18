@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T03:35:00Z",
+  "updated": "2026-12-18T04:37:32.341Z",
   "parent_page": 1677,
   "queue_state": "in-progress",
   "sidebar_seed_count": 115,
@@ -2385,18 +2385,55 @@
       "verified_scope": "Separate renderer code verified. No claim of combat changes, multiplayer, or exact original Angband revision. No game execution performed."
     },
     {
-      "name": "IsoAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "name": "Iso-Angband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 3284,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "archive_alias": "IsoAngband",
+      "author": "Hansjörg Malthaner",
+      "current_maintainer": null,
+      "current_version": "0.2.8.5 (archived)",
+      "parent_variant": "Angband 2.9.3 in the surviving 0.2.8.5 snapshot",
+      "last_maintained_date": null,
+      "earliest_public_evidence": "Author documents development in 2003 and publicly announced a revival in September 2009; no original public release date verified.",
+      "classification": "Historical graphical Angband derivative",
+      "description": "An isometric graphical front end for Angband, developed by Hansjörg Malthaner.",
+      "notable_differences": [
+        "Isometric view - The project presents Angband’s dungeon from an angled viewpoint. It is a visual front end, not a new setting or a standalone rewrite.",
+        "Symbolic art - The revival shifted from more realistic drawings toward recognizable shapes. The goal was to keep monsters and objects legible at a glance while moving beyond text glyphs."
+      ],
+      "sources": [
+        {
+          "label": "Author’s 2009 revival announcement",
+          "url": "https://forums.roguetemple.com/index.php?topic=487.0"
+        },
+        {
+          "label": "Preserved title screen: author and base version",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/b0e4b35c1c2ce8e80f56e787fd850b0c160952ec/lib/file/news.txt#L1-L16"
+        },
+        {
+          "label": "0.2.8.5 archival snapshot",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/commit/b0e4b35c1c2ce8e80f56e787fd850b0c160952ec"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3284&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original title screen or notes, public author post and archival import verified. Import timestamp is not a release date. No binary or live test."
     },
     {
       "name": "IsoFunband",
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "identity_research": {
+        "status": "identity-verified-gameplay-pending",
+        "finding": "The original 0.5.0 title screen credits Hansjoerg Malthaner and Angband 2.9.3. Need first-party evidence of what distinguishes it from the other two Iso profiles and its release chronology.",
+        "sources": [
+          "https://github.com/NickMcConnell/AngbandPlus/blob/7f660770a9b241eb44d37dc831a9e49d719d3696/lib/file/news.txt"
+        ]
+      }
     },
     {
       "name": "Iso-PernAngband",
@@ -2406,11 +2443,45 @@
       "research_files": []
     },
     {
-      "name": "IsoUnangband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "name": "Iso-Unangband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 3285,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "archive_alias": "IsoUnangband",
+      "author": "Hansjörg Malthaner",
+      "current_maintainer": null,
+      "current_version": "0.6.4a WIP 6 (archived)",
+      "parent_variant": "Unangband 0.6.4a, with the Iso-Angband renderer ported into it",
+      "last_maintained_date": null,
+      "earliest_public_evidence": "Public WIP 4 documented September 22, 2010; WIP 5 documented September 25, 2010.",
+      "classification": "Historical graphical Angband derivative",
+      "description": "Hansjörg Malthaner’s port of the Iso-Angband display to Unangband 0.6.4a.",
+      "notable_differences": [
+        "Unangband landscapes - Early work concentrated on rendering Hobbiton, the East Road, Bree and the start of the Bree sewers. WIP 4 added terrain art for several kinds of overgrown and web-covered granite.",
+        "Incremental artwork - The initial preview used colored text cells where art was missing. WIP 5 added creatures and more conspicuous spell-effect images; it was a work-in-progress display port, not a finished replacement for all graphics."
+      ],
+      "sources": [
+        {
+          "label": "Author’s WIP 4 and WIP 5 announcements",
+          "url": "https://forums.roguetemple.com/index.php?topic=487.60"
+        },
+        {
+          "label": "Original preview notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6de580c2c3757924d337bf52d7c37bba59cb16d9/iso-view.txt#L1-L19"
+        },
+        {
+          "label": "Unangband title screen with Iso-View credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6de580c2c3757924d337bf52d7c37bba59cb16d9/lib/file/news.txt#L1-L16"
+        },
+        {
+          "label": "WIP 6 archival snapshot",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/commit/6de580c2c3757924d337bf52d7c37bba59cb16d9"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3285&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Original title screen or notes, public author post and archival import verified. Import timestamp is not a release date. No binary or live test."
     },
     {
       "name": "Jackalband",
@@ -4878,10 +4949,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 104,
-    "verified": "104 Wiki QA variant children. New drafts, rendered fields and breadcrumb, scoped sidebar and directory index read back. No promotion.",
-    "linked_profiles": 104,
-    "latest_batch": "batch_46"
+    "canonical_children": 106,
+    "linked_profiles": 106,
+    "latest_batch": "batch_47",
+    "verified": "106 Wiki QA child profiles. Verified draft raw and rendered blocks, breadcrumbs, index and scoped sidebar. No production changes."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5554,5 +5625,15 @@
       "wiki-article-versioning": "796f49f4d4b6588c3cdccac12c743364465161d0",
       "wiki-wordpress-rendering-standard": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
     }
+  },
+  "batch_47": {
+    "scope": "Iso-Angband and Iso-Unangband; Iso-Funband evidence lead",
+    "page_ids": [
+      3284,
+      3285
+    ],
+    "sidebar_content_hash_at_write": "3a0a002fa93dfc96d9fc1dd71e96d8cad347ba31",
+    "dev_base": "4af7acac8a0e045775d4f473605b09b9acaa9887",
+    "verification": "106 Wiki QA child profiles. Verified draft raw and rendered blocks, breadcrumbs, index and scoped sidebar. No production changes."
   }
 }
