@@ -2,11 +2,11 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T18:13:30.328Z",
+  "verified_at": "2026-12-18T18:41:28.109Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "6387ed5c86cb10bef22e9e6e703e19060f916694",
+    "sidebar_hash": "5f6d2041e5f49bd22eec017ea3799c55944fe3e9",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
@@ -321,6 +321,131 @@
           "AngbandOS.Interface/PageOfGameMessages.cs",
           "AngbandOS.Core/Game.cs"
         ]
+      },
+      {
+        "title": "ParseLanguage",
+        "slug": "parse-language",
+        "wp_id": 4864,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4864&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/grammar-and-metadata-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Core.Expressions/ParseLanguage.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs",
+          "AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs"
+        ]
+      },
+      {
+        "title": "FactorParser",
+        "slug": "factor-parser",
+        "wp_id": 4865,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4865&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/grammar-and-metadata-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Core.Expressions/FactorParser.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs",
+          "AngbandOS.Core.Expressions/IntegerFactorParser.cs"
+        ]
+      },
+      {
+        "title": "InfixOperator",
+        "slug": "infix-operator",
+        "wp_id": 4867,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4867&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/grammar-and-metadata-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Core.Expressions/InfixOperator.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs",
+          "AngbandOS.Core.Expressions/ExpressionParser.cs",
+          "AngbandOS.Core.Expressions/AdditionInfixOperator.cs"
+        ]
+      },
+      {
+        "title": "PropertyMetadata",
+        "slug": "property-metadata",
+        "wp_id": 4866,
+        "namespace": "AngbandOS.Core.Interface.Metadata",
+        "assembly": "AngbandOS.Core.Interface.Metadata",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4866&preview=true",
+        "status": "draft",
+        "members": 13,
+        "source_artifact": "wiki/api-reference/grammar-and-metadata-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Core.Interface.Metadata/PropertyMetadata.cs",
+          "AngbandOS.Web/Controllers/GamesController.cs"
+        ]
+      },
+      {
+        "title": "GameMetadata",
+        "slug": "game-metadata",
+        "wp_id": 4870,
+        "namespace": "AngbandOS.Core.Interface.Metadata",
+        "assembly": "AngbandOS.Core.Interface.Metadata",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4870&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/grammar-and-metadata-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Core.Interface.Metadata/GameMetadata.cs",
+          "AngbandOS.Web/Controllers/GamesController.cs"
+        ]
+      },
+      {
+        "title": "EnumMetadata",
+        "slug": "enum-metadata",
+        "wp_id": 4868,
+        "namespace": "AngbandOS.Core.Interface.Metadata",
+        "assembly": "AngbandOS.Core.Interface.Metadata",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4868&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/grammar-and-metadata-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Core.Interface.Metadata/EnumMetadata.cs",
+          "AngbandOS.Web/Controllers/GamesController.cs"
+        ]
+      },
+      {
+        "title": "EnumOptionMetadata",
+        "slug": "enum-option-metadata",
+        "wp_id": 4869,
+        "namespace": "AngbandOS.Core.Interface.Metadata",
+        "assembly": "AngbandOS.Core.Interface.Metadata",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4869&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/grammar-and-metadata-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Core.Interface.Metadata/EnumOptionMetadata.cs",
+          "AngbandOS.Web/Controllers/GamesController.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -329,9 +454,15 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "ParseLanguage",
       "GameConfiguration",
-      "PropertyMetadata"
+      "Expression",
+      "InfixExpression",
+      "IntegerExpression",
+      "BooleanExpression",
+      "DecimalExpression",
+      "ExpressionException",
+      "ConfigurationCollectionAttribute",
+      "ConfigurationTupleItemAttribute"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -340,16 +471,17 @@
     ],
     "batch_sources": [
       "wiki/api-reference/starter-api.json",
-      "wiki/api-reference/host-contracts-api.json"
+      "wiki/api-reference/host-contracts-api.json",
+      "wiki/api-reference/grammar-and-metadata-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/host-contracts-api.json",
-      "verified_at": "2026-12-18T18:13:30.328Z",
-      "new_types": 6,
-      "new_members": 25,
-      "type_count": 12,
-      "member_count": 65,
-      "scope": "Explicit host-boundary declarations. Verified named signatures, editable content, rendered member anchors, breadcrumbs, API index and scoped sidebar; no build, runtime or production verification."
+      "source": "wiki/api-reference/grammar-and-metadata-api.json",
+      "verified_at": "2026-12-18T18:41:28.109Z",
+      "new_types": 7,
+      "new_members": 28,
+      "type_count": 19,
+      "member_count": 93,
+      "scope": "Verified exact declarations and implementation notes, native QA drafts, rendered anchors, index and sidebar. No gameplay or production verification. GameConfiguration remains next and is not counted here."
     }
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
