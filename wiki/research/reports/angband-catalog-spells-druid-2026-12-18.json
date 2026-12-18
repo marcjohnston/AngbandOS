@@ -1,0 +1,2589 @@
+{
+  "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "scope": "Vanilla Angband 4.2.6 class–book–spell detail slices",
+  "page_parent": 1891,
+  "roster_total": 163,
+  "counts": {
+    "Druid": 27
+  },
+  "sidebar_content_hash_at_write": "1204fe9add962e473b937543dd76b5c0072b076e",
+  "records": [
+    {
+      "identity": "Druid:Creature Dominion:Bear Form",
+      "class": "Druid",
+      "book": "Creature Dominion",
+      "book_header_line": 566,
+      "realm": "nature",
+      "native_display_name": "Bear Form",
+      "title": "Bear Form (Druid)",
+      "wp_id": 5030,
+      "slug": "druid-creature-dominion-bear-form",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        592,
+        595
+      ],
+      "level": 40,
+      "mana": 20,
+      "base_failure": 85,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 592,
+          "value": "spell:Bear Form:40:20:85:100"
+        },
+        {
+          "line": 593,
+          "value": "effect:SHAPECHANGE:bear"
+        },
+        {
+          "line": 594,
+          "value": "desc:Allows you to take the form of a great bear of the mountains, sweeping"
+        },
+        {
+          "line": 595,
+          "value": "desc: aside your enemies with your mighty paws."
+        }
+      ],
+      "effects": [
+        {
+          "at": 593,
+          "raw": [
+            "effect:SHAPECHANGE:bear"
+          ],
+          "name": "Transform into a bear",
+          "summary": "Assumes a stronger bear form and merges equipment into the shape. The form favors melee at the expense of stealth and some skills.",
+          "settings": "+3 Strength, +2 Constitution, +1 melee blow, −3 stealth; the form also protects against fear.",
+          "sources": [
+            "lib/gamedata/shape.txt#L84-L97",
+            "src/effect-handler-general.c#L3445-L3471"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L592-L595",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L566-L568",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "lib/gamedata/shape.txt#L84-L97",
+          "Native form properties"
+        ],
+        [
+          "src/effect-handler-general.c#L3445-L3471",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Creature Dominion:Become Pukel-man",
+      "class": "Druid",
+      "book": "Creature Dominion",
+      "book_header_line": 566,
+      "realm": "nature",
+      "native_display_name": "Become Pukel-man",
+      "title": "Become Pukel-man (Druid)",
+      "wp_id": 5032,
+      "slug": "druid-creature-dominion-become-pukel-man",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        584,
+        586
+      ],
+      "level": 30,
+      "mana": 20,
+      "base_failure": 75,
+      "first_success_experience_coefficient": 50,
+      "directives": [
+        {
+          "line": 584,
+          "value": "spell:Become Pukel-man:30:20:75:50"
+        },
+        {
+          "line": 585,
+          "value": "effect:SHAPECHANGE:Pukel-man"
+        },
+        {
+          "line": 586,
+          "value": "desc:Gives you the form of a statue of the Drúedain, slow but hard to hurt."
+        }
+      ],
+      "effects": [
+        {
+          "at": 585,
+          "raw": [
+            "effect:SHAPECHANGE:Pukel-man"
+          ],
+          "name": "Transform into a Pukel-man",
+          "summary": "Assumes the durable, slower statue form; gear merges. Entering the form also clears poison and stunning.",
+          "settings": "−5 speed, +4 Strength and Constitution, +10 damage reduction; the form’s other modifiers are in its separate definition.",
+          "sources": [
+            "lib/gamedata/shape.txt#L70-L82",
+            "src/effect-handler-general.c#L3445-L3471"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L584-L586",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L566-L568",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "lib/gamedata/shape.txt#L70-L82",
+          "Native form properties"
+        ],
+        [
+          "src/effect-handler-general.c#L3445-L3471",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Lesser Charms:Confuse Monster",
+      "class": "Druid",
+      "book": "Lesser Charms",
+      "book_header_line": 483,
+      "realm": "nature",
+      "native_display_name": "Confuse Monster",
+      "title": "Confuse Monster (Druid)",
+      "wp_id": 5020,
+      "slug": "druid-lesser-charms-confuse-monster",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        509,
+        513
+      ],
+      "level": 5,
+      "mana": 3,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 509,
+          "value": "spell:Confuse Monster:5:3:30:5"
+        },
+        {
+          "line": 510,
+          "value": "effect:BOLT_AWARE:MON_CONF"
+        },
+        {
+          "line": 511,
+          "value": "dice:5+d$S"
+        },
+        {
+          "line": 512,
+          "value": "expr:S:PLAYER_LEVEL:- 5"
+        },
+        {
+          "line": 513,
+          "value": "desc:Confuse a single monster; more effective against animals."
+        }
+      ],
+      "effects": [
+        {
+          "at": 510,
+          "raw": [
+            "effect:BOLT_AWARE:MON_CONF",
+            "dice:5+d$S",
+            "expr:S:PLAYER_LEVEL:- 5"
+          ],
+          "name": "Confusion bolt",
+          "summary": "Stops at the first monster. Its confusion power is greater against animals; resistance can still matter.",
+          "settings": "5 plus a roll from 1 to your level minus 5, when that die has positive sides. This is status power, not HP damage.",
+          "sources": [
+            "src/effect-handler-attack.c#L398-L410",
+            "src/project-mon.c#L957-L965"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L509-L513",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L483-L485",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L398-L410",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L957-L965",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Gifts of Nature:Cure Poison",
+      "class": "Druid",
+      "book": "Gifts of Nature",
+      "book_header_line": 521,
+      "realm": "nature",
+      "native_display_name": "Cure Poison",
+      "title": "Cure Poison (Druid)",
+      "wp_id": 5022,
+      "slug": "druid-gifts-of-nature-cure-poison",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        525,
+        527
+      ],
+      "level": 4,
+      "mana": 4,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 525,
+          "value": "spell:Cure Poison:4:4:30:4"
+        },
+        {
+          "line": 526,
+          "value": "effect:CURE:POISONED"
+        },
+        {
+          "line": 527,
+          "value": "desc:Neutralizes poison."
+        }
+      ],
+      "effects": [
+        {
+          "at": 526,
+          "raw": [
+            "effect:CURE:POISONED"
+          ],
+          "name": "Remove poison",
+          "summary": "Clears the caster’s poisoned status, without adding future protection.",
+          "settings": "No duration or damage roll.",
+          "sources": [
+            "src/effect-handler-general.c#L548-L569"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L525-L527",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L521-L523",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L569",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Lesser Charms:Detect Life",
+      "class": "Druid",
+      "book": "Lesser Charms",
+      "book_header_line": 483,
+      "realm": "nature",
+      "native_display_name": "Detect Life",
+      "title": "Detect Life (Druid)",
+      "wp_id": 5017,
+      "slug": "druid-lesser-charms-detect-life",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        488,
+        491
+      ],
+      "level": 1,
+      "mana": 1,
+      "base_failure": 23,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 488,
+          "value": "spell:Detect Life:1:1:23:2"
+        },
+        {
+          "line": 489,
+          "value": "effect:DETECT_LIVING_MONSTERS"
+        },
+        {
+          "line": 490,
+          "value": "effect-yx:22:40"
+        },
+        {
+          "line": 491,
+          "value": "desc:Detects all living monsters in the immediate area, for one turn only."
+        }
+      ],
+      "effects": [
+        {
+          "at": 489,
+          "raw": [
+            "effect:DETECT_LIVING_MONSTERS",
+            "effect-yx:22:40"
+          ],
+          "name": "Living-creature detection",
+          "summary": "Marks nearby living monsters for brief display, excluding camouflaged monsters; it does not identify every monster kind.",
+          "settings": "Detection extends 22 squares north and south and 40 east and west before clipping at map edges.",
+          "sources": [
+            "src/effect-handler-general.c#L1759-L1844"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L488-L491",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L483-L485",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L1759-L1844",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Creature Dominion:Eagle's Flight",
+      "class": "Druid",
+      "book": "Creature Dominion",
+      "book_header_line": 566,
+      "realm": "nature",
+      "native_display_name": "Eagle's Flight",
+      "title": "Eagle's Flight (Druid)",
+      "wp_id": 5031,
+      "slug": "druid-creature-dominion-eagles-flight",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        588,
+        590
+      ],
+      "level": 35,
+      "mana": 20,
+      "base_failure": 80,
+      "first_success_experience_coefficient": 80,
+      "directives": [
+        {
+          "line": 588,
+          "value": "spell:Eagle's Flight:35:20:80:80"
+        },
+        {
+          "line": 589,
+          "value": "effect:SHAPECHANGE:eagle"
+        },
+        {
+          "line": 590,
+          "value": "desc:Gives you the form of one of the great eagles of Manwë."
+        }
+      ],
+      "effects": [
+        {
+          "at": 589,
+          "raw": [
+            "effect:SHAPECHANGE:eagle"
+          ],
+          "name": "Transform into an eagle",
+          "summary": "Assumes eagle form and merges equipment into the shape. Grants extra movement and defensive traits while in that form.",
+          "settings": "+3 moves; includes see invisible, free action, and trap immunity.",
+          "sources": [
+            "lib/gamedata/shape.txt#L99-L106",
+            "src/effect-handler-general.c#L3445-L3471"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L588-L590",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L566-L568",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "lib/gamedata/shape.txt#L99-L106",
+          "Native form properties"
+        ],
+        [
+          "src/effect-handler-general.c#L3445-L3471",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Gifts of Nature:Earth Rising",
+      "class": "Druid",
+      "book": "Gifts of Nature",
+      "book_header_line": 521,
+      "realm": "nature",
+      "native_display_name": "Earth Rising",
+      "title": "Earth Rising (Druid)",
+      "wp_id": 5023,
+      "slug": "druid-gifts-of-nature-earth-rising",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        559,
+        564
+      ],
+      "level": 14,
+      "mana": 5,
+      "base_failure": 40,
+      "first_success_experience_coefficient": 12,
+      "directives": [
+        {
+          "line": 559,
+          "value": "spell:Earth Rising:14:5:40:12"
+        },
+        {
+          "line": 560,
+          "value": "effect:SHORT_BEAM:SHARD:4:5"
+        },
+        {
+          "line": 561,
+          "value": "dice:$Dd6"
+        },
+        {
+          "line": 562,
+          "value": "expr:D:PLAYER_LEVEL:/ 3 + 2"
+        },
+        {
+          "line": 563,
+          "value": "desc:Causes shards to explode in a line out of the earth, striking objects and"
+        },
+        {
+          "line": 564,
+          "value": "desc: monsters.  Length of the line increases with player level."
+        }
+      ],
+      "effects": [
+        {
+          "at": 560,
+          "raw": [
+            "effect:SHORT_BEAM:SHARD:4:5",
+            "dice:$Dd6",
+            "expr:D:PLAYER_LEVEL:/ 3 + 2"
+          ],
+          "name": "Short shard beam",
+          "summary": "Projects shards along a straight line, affecting dungeon grids, objects and monsters.",
+          "settings": "Base length 4, plus one square per five levels. Roll one 6-sided die for every three levels, rounded down, plus two additional dice.",
+          "sources": [
+            "src/effect-handler-attack.c#L846-L884"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L559-L564",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L521-L523",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L846-L884",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Lesser Charms:Fox Form",
+      "class": "Druid",
+      "book": "Lesser Charms",
+      "book_header_line": 483,
+      "realm": "nature",
+      "native_display_name": "Fox Form",
+      "title": "Fox Form (Druid)",
+      "wp_id": 5015,
+      "slug": "druid-lesser-charms-fox-form",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        493,
+        496
+      ],
+      "level": 1,
+      "mana": 2,
+      "base_failure": 20,
+      "first_success_experience_coefficient": 10,
+      "directives": [
+        {
+          "line": 493,
+          "value": "spell:Fox Form:1:2:20:10"
+        },
+        {
+          "line": 494,
+          "value": "effect:SHAPECHANGE:fox"
+        },
+        {
+          "line": 495,
+          "value": "desc:Changes you into the shape of a quick and stealthy fox."
+        },
+        {
+          "line": 496,
+          "value": "desc:  While shapechanged you cannot use items."
+        }
+      ],
+      "effects": [
+        {
+          "at": 494,
+          "raw": [
+            "effect:SHAPECHANGE:fox"
+          ],
+          "name": "Transform into a fox",
+          "summary": "Gear merges into the new form. The fox is stealthier and gets extra movement and melee blows, but loses Strength.",
+          "settings": "Fox form: +5 stealth, +1 move, +1 blow, −3 Strength; feather falling and free action.",
+          "sources": [
+            "lib/gamedata/shape.txt#L63-L68",
+            "src/effect-handler-general.c#L3445-L3471"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L493-L496",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L483-L485",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "lib/gamedata/shape.txt#L63-L68",
+          "Native form properties"
+        ],
+        [
+          "src/effect-handler-general.c#L3445-L3471",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Nature Craft:Haste Self",
+      "class": "Druid",
+      "book": "Nature Craft",
+      "book_header_line": 597,
+      "realm": "nature",
+      "native_display_name": "Haste Self",
+      "title": "Haste Self (Druid)",
+      "wp_id": 5033,
+      "slug": "druid-nature-craft-haste-self",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        609,
+        613
+      ],
+      "level": 25,
+      "mana": 12,
+      "base_failure": 65,
+      "first_success_experience_coefficient": 15,
+      "directives": [
+        {
+          "line": 609,
+          "value": "spell:Haste Self:25:12:65:15"
+        },
+        {
+          "line": 610,
+          "value": "effect:TIMED_INC:FAST:0:5"
+        },
+        {
+          "line": 611,
+          "value": "dice:$B+d20"
+        },
+        {
+          "line": 612,
+          "value": "expr:B:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 613,
+          "value": "desc:Hastes you (+10 to speed) for a level-dependent duration."
+        }
+      ],
+      "effects": [
+        {
+          "at": 610,
+          "raw": [
+            "effect:TIMED_INC:FAST:0:5",
+            "dice:$B+d20",
+            "expr:B:PLAYER_LEVEL:+ 0"
+          ],
+          "name": "Add haste",
+          "summary": "Applies haste to the caster. If already hasted, this cast adds only five more turns instead of rolling the full amount.",
+          "settings": "Fresh duration: your level plus one 20-sided die. Haste provides +10 speed.",
+          "sources": [
+            "src/effect-handler-general.c#L626-L634"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L609-L613",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L597-L599",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L626-L634",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Nature Craft:Herbal Curing",
+      "class": "Druid",
+      "book": "Nature Craft",
+      "book_header_line": 597,
+      "realm": "nature",
+      "native_display_name": "Herbal Curing",
+      "title": "Herbal Curing (Druid)",
+      "wp_id": 5038,
+      "slug": "druid-nature-craft-herbal-curing",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        630,
+        638
+      ],
+      "level": 40,
+      "mana": 20,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 630,
+          "value": "spell:Herbal Curing:40:20:90:100"
+        },
+        {
+          "line": 631,
+          "value": "effect:CURE:CUT"
+        },
+        {
+          "line": 632,
+          "value": "effect:CURE:POISONED"
+        },
+        {
+          "line": 633,
+          "value": "effect:CURE:STUN"
+        },
+        {
+          "line": 634,
+          "value": "effect:CURE:BLACKBREATH"
+        },
+        {
+          "line": 635,
+          "value": "effect:NOURISH:INC_TO"
+        },
+        {
+          "line": 636,
+          "value": "dice:80"
+        },
+        {
+          "line": 637,
+          "value": "desc:Cures all cuts, poison, stunning and black breath, and leaves you"
+        },
+        {
+          "line": 638,
+          "value": "desc: well-nourished."
+        }
+      ],
+      "effects": [
+        {
+          "at": 631,
+          "raw": [
+            "effect:CURE:CUT"
+          ],
+          "name": "Clear cuts",
+          "summary": "Clears cuts from the caster.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L548-L569"
+          ]
+        },
+        {
+          "at": 632,
+          "raw": [
+            "effect:CURE:POISONED"
+          ],
+          "name": "Clear poison",
+          "summary": "Clears poison from the caster.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L548-L569"
+          ]
+        },
+        {
+          "at": 633,
+          "raw": [
+            "effect:CURE:STUN"
+          ],
+          "name": "Clear stunning",
+          "summary": "Clears stunning from the caster.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L548-L569"
+          ]
+        },
+        {
+          "at": 634,
+          "raw": [
+            "effect:CURE:BLACKBREATH"
+          ],
+          "name": "Clear Black Breath",
+          "summary": "Clears Black Breath from the caster.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L548-L569"
+          ]
+        },
+        {
+          "at": 635,
+          "raw": [
+            "effect:NOURISH:INC_TO",
+            "dice:80"
+          ],
+          "name": "Raise nourishment",
+          "summary": "Raises nourishment if it is below the spell’s threshold; it does not reduce existing nourishment.",
+          "settings": "Target nourishment setting: 80, measured in game food units.",
+          "sources": [
+            "src/effect-handler-general.c#L500-L533"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L630-L638",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L597-L599",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L548-L569",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-general.c#L500-L533",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Wild Forces:Ice Storm",
+      "class": "Druid",
+      "book": "Wild Forces",
+      "book_header_line": 640,
+      "realm": "nature",
+      "native_display_name": "Ice Storm",
+      "title": "Ice Storm (Druid)",
+      "wp_id": 5040,
+      "slug": "druid-wild-forces-ice-storm",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        664,
+        668
+      ],
+      "level": 37,
+      "mana": 25,
+      "base_failure": 75,
+      "first_success_experience_coefficient": 24,
+      "directives": [
+        {
+          "line": 664,
+          "value": "spell:Ice Storm:37:25:75:24"
+        },
+        {
+          "line": 665,
+          "value": "effect:PROJECT_LOS:ICE"
+        },
+        {
+          "line": 666,
+          "value": "dice:3d$S"
+        },
+        {
+          "line": 667,
+          "value": "expr:S:PLAYER_LEVEL:* 3"
+        },
+        {
+          "line": 668,
+          "value": "desc:Strikes every monster in line of sight with sheets of ice from above."
+        }
+      ],
+      "effects": [
+        {
+          "at": 665,
+          "raw": [
+            "effect:PROJECT_LOS:ICE",
+            "dice:3d$S",
+            "expr:S:PLAYER_LEVEL:* 3"
+          ],
+          "name": "Ice on monsters in sight",
+          "summary": "Projects ice at each monster in line of sight.",
+          "settings": "Roll three dice, each with three times your level as its number of sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L1088-L1098"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L664-L668",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L640-L642",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1088-L1098",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Gifts of Nature:Lightning Strike",
+      "class": "Druid",
+      "book": "Gifts of Nature",
+      "book_header_line": 521,
+      "realm": "nature",
+      "native_display_name": "Lightning Strike",
+      "title": "Lightning Strike (Druid)",
+      "wp_id": 5026,
+      "slug": "druid-gifts-of-nature-lightning-strike",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        548,
+        557
+      ],
+      "level": 12,
+      "mana": 6,
+      "base_failure": 35,
+      "first_success_experience_coefficient": 8,
+      "directives": [
+        {
+          "line": 548,
+          "value": "spell:Lightning Strike:12:6:35:8"
+        },
+        {
+          "line": 549,
+          "value": "effect:STRIKE:ELEC:0"
+        },
+        {
+          "line": 550,
+          "value": "dice:$Dd4"
+        },
+        {
+          "line": 551,
+          "value": "expr:D:PLAYER_LEVEL:/ 4"
+        },
+        {
+          "line": 552,
+          "value": "effect:STRIKE:SOUND:3"
+        },
+        {
+          "line": 553,
+          "value": "dice:$B"
+        },
+        {
+          "line": 554,
+          "value": "expr:B:PLAYER_LEVEL:+ 5"
+        },
+        {
+          "line": 555,
+          "value": "desc:Strikes a target from above with a lightning bolt, followed by a clap"
+        },
+        {
+          "line": 556,
+          "value": "desc: of thunder.  If targeting a direction or the target is not a passable"
+        },
+        {
+          "line": 557,
+          "value": "desc: grid in the line of sight, the player will be the target."
+        }
+      ],
+      "effects": [
+        {
+          "at": 549,
+          "raw": [
+            "effect:STRIKE:ELEC:0",
+            "dice:$Dd4",
+            "expr:D:PLAYER_LEVEL:/ 4"
+          ],
+          "name": "Lightning strike",
+          "summary": "Hits the selected grid from above with electricity. If you aim only in a direction or the chosen square cannot be reached, it centers on you.",
+          "settings": "Single target square; roll one 4-sided die per four character levels, rounded down.",
+          "sources": [
+            "src/effect-handler-attack.c#L997-L1032"
+          ]
+        },
+        {
+          "at": 552,
+          "raw": [
+            "effect:STRIKE:SOUND:3",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:+ 5"
+          ],
+          "name": "Thunder follow-up",
+          "summary": "Projects sound around the same resolved target.",
+          "settings": "3-square radius; base power is your level plus 5.",
+          "sources": [
+            "src/effect-handler-attack.c#L997-L1032"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L548-L557",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L521-L523",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L997-L1032",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Creature Dominion:Mass Sleep",
+      "class": "Druid",
+      "book": "Creature Dominion",
+      "book_header_line": 566,
+      "realm": "nature",
+      "native_display_name": "Mass Sleep",
+      "title": "Mass Sleep (Druid)",
+      "wp_id": 5028,
+      "slug": "druid-creature-dominion-mass-sleep",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        577,
+        582
+      ],
+      "level": 25,
+      "mana": 15,
+      "base_failure": 50,
+      "first_success_experience_coefficient": 15,
+      "directives": [
+        {
+          "line": 577,
+          "value": "spell:Mass Sleep:25:15:50:15"
+        },
+        {
+          "line": 578,
+          "value": "effect:PROJECT_LOS:SLEEP_ALL"
+        },
+        {
+          "line": 579,
+          "value": "dice:$B"
+        },
+        {
+          "line": 580,
+          "value": "expr:B:PLAYER_LEVEL:* 10 + 500"
+        },
+        {
+          "line": 581,
+          "value": "desc:Attempts to put to sleep each monster within line of sight."
+        },
+        {
+          "line": 582,
+          "value": "desc:  Monsters that resist sleep are not affected."
+        }
+      ],
+      "effects": [
+        {
+          "at": 578,
+          "raw": [
+            "effect:PROJECT_LOS:SLEEP_ALL",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 10 + 500"
+          ],
+          "name": "Put monsters to sleep",
+          "summary": "Attempts to put all monsters in line of sight to sleep. Monsters that resist sleep are not affected.",
+          "settings": "Sleep power is 500 plus 10 per character level, not damage.",
+          "sources": [
+            "src/effect-handler-attack.c#L1088-L1098"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L577-L582",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L566-L568",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1088-L1098",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Wild Forces:Meteor Swarm",
+      "class": "Druid",
+      "book": "Wild Forces",
+      "book_header_line": 640,
+      "realm": "nature",
+      "native_display_name": "Meteor Swarm",
+      "title": "Meteor Swarm (Druid)",
+      "wp_id": 5037,
+      "slug": "druid-wild-forces-meteor-swarm",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        644,
+        655
+      ],
+      "level": 30,
+      "mana": 14,
+      "base_failure": 85,
+      "first_success_experience_coefficient": 20,
+      "directives": [
+        {
+          "line": 644,
+          "value": "spell:Meteor Swarm:30:14:85:20"
+        },
+        {
+          "line": 645,
+          "value": "effect:SWARM:METEOR:1"
+        },
+        {
+          "line": 646,
+          "value": "dice:$B+m$M"
+        },
+        {
+          "line": 647,
+          "value": "expr:B:PLAYER_LEVEL:/ 2 + 30"
+        },
+        {
+          "line": 648,
+          "value": "expr:M:PLAYER_LEVEL:/ 20 + 2"
+        },
+        {
+          "line": 649,
+          "value": "desc:Shoots a swarm of 3 or 4 meteors."
+        },
+        {
+          "line": 650,
+          "value": "desc:  Meteors will travel until hitting a wall, a monster,"
+        },
+        {
+          "line": 651,
+          "value": "desc: or reaching the target location."
+        },
+        {
+          "line": 652,
+          "value": "desc:  Meteors will explode as a radius-1 ball that does unresistable"
+        },
+        {
+          "line": 653,
+          "value": "desc: damage to each monster in its area of effect."
+        },
+        {
+          "line": 654,
+          "value": "desc:  If this kills the monster that blocked the path to the target"
+        },
+        {
+          "line": 655,
+          "value": "desc: location, the next meteor may continue to find another target."
+        }
+      ],
+      "effects": [
+        {
+          "at": 645,
+          "raw": [
+            "effect:SWARM:METEOR:1",
+            "dice:$B+m$M",
+            "expr:B:PLAYER_LEVEL:/ 2 + 30",
+            "expr:M:PLAYER_LEVEL:/ 20 + 2"
+          ],
+          "name": "Launch a swarm of meteors",
+          "summary": "Fires successive blasts toward the aim. Each may stop at a monster or wall; a later meteor may travel past the location of a monster killed by an earlier blast.",
+          "settings": "Radius 1 per meteor. Base damage per meteor: 30 plus half your level, rounded down. At the required class level, the spell fires three meteors through level 39 and four from level 40.",
+          "sources": [
+            "src/effect-handler-attack.c#L974-L996"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L644-L655",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L640-L642",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L974-L996",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Nature Craft:Rapid Regeneration",
+      "class": "Druid",
+      "book": "Nature Craft",
+      "book_header_line": 597,
+      "realm": "nature",
+      "native_display_name": "Rapid Regeneration",
+      "title": "Rapid Regeneration (Druid)",
+      "wp_id": 5036,
+      "slug": "druid-nature-craft-rapid-regeneration",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        624,
+        628
+      ],
+      "level": 37,
+      "mana": 20,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 624,
+          "value": "spell:Rapid Regeneration:37:20:90:100"
+        },
+        {
+          "line": 625,
+          "value": "effect:TIMED_INC:HEAL"
+        },
+        {
+          "line": 626,
+          "value": "dice:5+1d3"
+        },
+        {
+          "line": 627,
+          "value": "desc:Speed up digestion to increase regeneration of hitpoints for"
+        },
+        {
+          "line": 628,
+          "value": "desc: the next 5+1d3 turns (or until hungry)."
+        }
+      ],
+      "effects": [
+        {
+          "at": 625,
+          "raw": [
+            "effect:TIMED_INC:HEAL",
+            "dice:5+1d3"
+          ],
+          "name": "Accelerate healing",
+          "summary": "Heals 30 hit points on each world tick while active and consumes extra food. Hunger can end it before the duration expires.",
+          "settings": "5 turns plus one 3-sided die.",
+          "sources": [
+            "src/game-world.c#L629-L634",
+            "src/game-world.c#L675-L687",
+            "src/effect-handler-general.c#L575-L634"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L624-L628",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L597-L599",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/game-world.c#L629-L634",
+          "Effect implementation"
+        ],
+        [
+          "src/game-world.c#L675-L687",
+          "Effect implementation"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L634",
+          "Effect implementation"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Lesser Charms:Remove Hunger",
+      "class": "Druid",
+      "book": "Lesser Charms",
+      "book_header_line": 483,
+      "realm": "nature",
+      "native_display_name": "Remove Hunger",
+      "title": "Remove Hunger (Druid)",
+      "wp_id": 5016,
+      "slug": "druid-lesser-charms-remove-hunger",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        498,
+        501
+      ],
+      "level": 2,
+      "mana": 2,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 2,
+      "directives": [
+        {
+          "line": 498,
+          "value": "spell:Remove Hunger:2:2:25:2"
+        },
+        {
+          "line": 499,
+          "value": "effect:NOURISH:INC_TO"
+        },
+        {
+          "line": 500,
+          "value": "dice:50"
+        },
+        {
+          "line": 501,
+          "value": "desc:Magically renders you comfortably fed (but not satiated)."
+        }
+      ],
+      "effects": [
+        {
+          "at": 499,
+          "raw": [
+            "effect:NOURISH:INC_TO",
+            "dice:50"
+          ],
+          "name": "Raise nourishment",
+          "summary": "Raises food only if it is below the spell’s threshold. Already higher nourishment is not reduced.",
+          "settings": "Target nourishment setting: 50, measured in the game’s food units.",
+          "sources": [
+            "src/effect-handler-general.c#L500-L533"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L498-L501",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L483-L485",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L500-L533",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Gifts of Nature:Resist Poison",
+      "class": "Druid",
+      "book": "Gifts of Nature",
+      "book_header_line": 521,
+      "realm": "nature",
+      "native_display_name": "Resist Poison",
+      "title": "Resist Poison (Druid)",
+      "wp_id": 5024,
+      "slug": "druid-gifts-of-nature-resist-poison",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        529,
+        532
+      ],
+      "level": 7,
+      "mana": 6,
+      "base_failure": 32,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 529,
+          "value": "spell:Resist Poison:7:6:32:5"
+        },
+        {
+          "line": 530,
+          "value": "effect:TIMED_INC:OPP_POIS"
+        },
+        {
+          "line": 531,
+          "value": "dice:20+d20"
+        },
+        {
+          "line": 532,
+          "value": "desc:Grants you resistance to poison for 20+1d20 turns."
+        }
+      ],
+      "effects": [
+        {
+          "at": 530,
+          "raw": [
+            "effect:TIMED_INC:OPP_POIS",
+            "dice:20+d20"
+          ],
+          "name": "Temporary poison resistance",
+          "summary": "Adds time to the caster’s poison resistance. It does not clear existing poison.",
+          "settings": "20 turns plus one 20-sided die.",
+          "sources": [
+            "src/effect-handler-general.c#L575-L634"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L529-L532",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L521-L523",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L575-L634",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Nature Craft:Revitalize",
+      "class": "Druid",
+      "book": "Nature Craft",
+      "book_header_line": 597,
+      "realm": "nature",
+      "native_display_name": "Revitalize",
+      "title": "Revitalize (Druid)",
+      "wp_id": 5035,
+      "slug": "druid-nature-craft-revitalize",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        615,
+        622
+      ],
+      "level": 35,
+      "mana": 70,
+      "base_failure": 90,
+      "first_success_experience_coefficient": 90,
+      "directives": [
+        {
+          "line": 615,
+          "value": "spell:Revitalize:35:70:90:90"
+        },
+        {
+          "line": 616,
+          "value": "effect:RESTORE_STAT:STR"
+        },
+        {
+          "line": 617,
+          "value": "effect:RESTORE_STAT:INT"
+        },
+        {
+          "line": 618,
+          "value": "effect:RESTORE_STAT:WIS"
+        },
+        {
+          "line": 619,
+          "value": "effect:RESTORE_STAT:DEX"
+        },
+        {
+          "line": 620,
+          "value": "effect:RESTORE_STAT:CON"
+        },
+        {
+          "line": 621,
+          "value": "effect:RESTORE_EXP"
+        },
+        {
+          "line": 622,
+          "value": "desc:Restores all stats and experience points to maximum."
+        }
+      ],
+      "effects": [
+        {
+          "at": 616,
+          "raw": [
+            "effect:RESTORE_STAT:STR"
+          ],
+          "name": "Restore Strength",
+          "summary": "Restores drained Strength to its recorded maximum.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L772-L790"
+          ]
+        },
+        {
+          "at": 617,
+          "raw": [
+            "effect:RESTORE_STAT:INT"
+          ],
+          "name": "Restore Intelligence",
+          "summary": "Restores drained Intelligence to its recorded maximum.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L772-L790"
+          ]
+        },
+        {
+          "at": 618,
+          "raw": [
+            "effect:RESTORE_STAT:WIS"
+          ],
+          "name": "Restore Wisdom",
+          "summary": "Restores drained Wisdom to its recorded maximum.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L772-L790"
+          ]
+        },
+        {
+          "at": 619,
+          "raw": [
+            "effect:RESTORE_STAT:DEX"
+          ],
+          "name": "Restore Dexterity",
+          "summary": "Restores drained Dexterity to its recorded maximum.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L772-L790"
+          ]
+        },
+        {
+          "at": 620,
+          "raw": [
+            "effect:RESTORE_STAT:CON"
+          ],
+          "name": "Restore Constitution",
+          "summary": "Restores drained Constitution to its recorded maximum.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L772-L790"
+          ]
+        },
+        {
+          "at": 621,
+          "raw": [
+            "effect:RESTORE_EXP"
+          ],
+          "name": "Restore experience",
+          "summary": "Restores drained experience to its recorded maximum.",
+          "settings": "No roll.",
+          "sources": [
+            "src/effect-handler-general.c#L892-L911"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L615-L622",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L597-L599",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L772-L790",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-general.c#L892-L911",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Wild Forces:Rift",
+      "class": "Druid",
+      "book": "Wild Forces",
+      "book_header_line": 640,
+      "realm": "nature",
+      "native_display_name": "Rift",
+      "title": "Rift (Druid)",
+      "wp_id": 5034,
+      "slug": "druid-wild-forces-rift",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        657,
+        662
+      ],
+      "level": 35,
+      "mana": 20,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 25,
+      "directives": [
+        {
+          "line": 657,
+          "value": "spell:Rift:35:20:60:25"
+        },
+        {
+          "line": 658,
+          "value": "effect:BEAM:GRAVITY"
+        },
+        {
+          "line": 659,
+          "value": "dice:40+$Dd7"
+        },
+        {
+          "line": 660,
+          "value": "expr:D:PLAYER_LEVEL:+ 0"
+        },
+        {
+          "line": 661,
+          "value": "desc:Fires a gravity beam that hurts each monster in its path"
+        },
+        {
+          "line": 662,
+          "value": "desc: and has a chance of teleporting it away."
+        }
+      ],
+      "effects": [
+        {
+          "at": 658,
+          "raw": [
+            "effect:BEAM:GRAVITY",
+            "dice:40+$Dd7",
+            "expr:D:PLAYER_LEVEL:+ 0"
+          ],
+          "name": "Gravity beam",
+          "summary": "Projects a gravity beam along the aim. It can damage and displace susceptible monsters in the path. Monsters that breathe gravity cannot be displaced by this effect.",
+          "settings": "Base damage: 40 plus one 7-sided die per character level.",
+          "sources": [
+            "src/effect-handler-attack.c#L140-L153",
+            "src/project-mon.c#L668-L680"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L657-L662",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L640-L642",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L140-L153",
+          "Effect implementation"
+        ],
+        [
+          "src/project-mon.c#L668-L680",
+          "Effect implementation"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Wild Forces:River of Lightning",
+      "class": "Druid",
+      "book": "Wild Forces",
+      "book_header_line": 640,
+      "realm": "nature",
+      "native_display_name": "River of Lightning",
+      "title": "River of Lightning (Druid)",
+      "wp_id": 5039,
+      "slug": "druid-wild-forces-river-of-lightning",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        679,
+        683
+      ],
+      "level": 43,
+      "mana": 35,
+      "base_failure": 75,
+      "first_success_experience_coefficient": 100,
+      "directives": [
+        {
+          "line": 679,
+          "value": "spell:River of Lightning:43:35:75:100"
+        },
+        {
+          "line": 680,
+          "value": "effect:ARC:PLASMA:0:20"
+        },
+        {
+          "line": 681,
+          "value": "dice:$Dd8"
+        },
+        {
+          "line": 682,
+          "value": "expr:D:PLAYER_LEVEL:+ 10"
+        },
+        {
+          "line": 683,
+          "value": "desc:Spews plasma in a long narrow cone from the player."
+        }
+      ],
+      "effects": [
+        {
+          "at": 680,
+          "raw": [
+            "effect:ARC:PLASMA:0:20",
+            "dice:$Dd8",
+            "expr:D:PLAYER_LEVEL:+ 10"
+          ],
+          "name": "Plasma cone",
+          "summary": "Despite the title, this is plasma rather than electricity. A narrow cone projects outward in the aimed direction.",
+          "settings": "20-degree arc. No custom maximum range is supplied, so the engine uses its normal projection limit. Roll a number of 8-sided dice equal to your level plus ten.",
+          "sources": [
+            "src/effect-handler-attack.c#L789-L844"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L679-L683",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L640-L642",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L789-L844",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Gifts of Nature:Sense Surroundings",
+      "class": "Druid",
+      "book": "Gifts of Nature",
+      "book_header_line": 521,
+      "realm": "nature",
+      "native_display_name": "Sense Surroundings",
+      "title": "Sense Surroundings (Druid)",
+      "wp_id": 5025,
+      "slug": "druid-gifts-of-nature-sense-surroundings",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        541,
+        546
+      ],
+      "level": 9,
+      "mana": 4,
+      "base_failure": 35,
+      "first_success_experience_coefficient": 6,
+      "directives": [
+        {
+          "line": 541,
+          "value": "spell:Sense Surroundings:9:4:35:6"
+        },
+        {
+          "line": 542,
+          "value": "effect:MAP_AREA"
+        },
+        {
+          "line": 543,
+          "value": "dice:$Dd$S"
+        },
+        {
+          "line": 544,
+          "value": "expr:D:PLAYER_LEVEL:/ 30 + 1 * 22"
+        },
+        {
+          "line": 545,
+          "value": "expr:S:PLAYER_LEVEL:/ 30 + 1 * 44"
+        },
+        {
+          "line": 546,
+          "value": "desc:Maps the nearby area."
+        }
+      ],
+      "effects": [
+        {
+          "at": 542,
+          "raw": [
+            "effect:MAP_AREA",
+            "dice:$Dd$S",
+            "expr:D:PLAYER_LEVEL:/ 30 + 1 * 22",
+            "expr:S:PLAYER_LEVEL:/ 30 + 1 * 44"
+          ],
+          "name": "Map terrain",
+          "summary": "Maps nearby terrain and relevant walls, skipping squares flagged as unmappable. It does not detect creatures.",
+          "settings": "The vertical distance is 22 and the horizontal distance 44 at the first range band. Both double at level 30. The engine uses these distances as bounds, not a damage roll.",
+          "sources": [
+            "src/effect-handler-general.c#L1197-L1259"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L541-L546",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L521-L523",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-general.c#L1197-L1259",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Lesser Charms:Slow Monster",
+      "class": "Druid",
+      "book": "Lesser Charms",
+      "book_header_line": 483,
+      "realm": "nature",
+      "native_display_name": "Slow Monster",
+      "title": "Slow Monster (Druid)",
+      "wp_id": 5018,
+      "slug": "druid-lesser-charms-slow-monster",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        515,
+        519
+      ],
+      "level": 6,
+      "mana": 4,
+      "base_failure": 30,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 515,
+          "value": "spell:Slow Monster:6:4:30:5"
+        },
+        {
+          "line": 516,
+          "value": "effect:BOLT_STATUS:MON_SLOW"
+        },
+        {
+          "line": 517,
+          "value": "dice:5+d$S"
+        },
+        {
+          "line": 518,
+          "value": "expr:S:PLAYER_LEVEL:- 5"
+        },
+        {
+          "line": 519,
+          "value": "desc:Slows down a monster; more effective against animals."
+        }
+      ],
+      "effects": [
+        {
+          "at": 516,
+          "raw": [
+            "effect:BOLT_STATUS:MON_SLOW",
+            "dice:5+d$S",
+            "expr:S:PLAYER_LEVEL:- 5"
+          ],
+          "name": "Slowing bolt",
+          "summary": "Stops at the first monster. It applies higher slowing power to animals, not direct hit point damage.",
+          "settings": "5 plus a roll from 1 to your level minus 5, when that die has positive sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L368-L378",
+            "src/project-mon.c#L947-L955"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L515-L519",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L483-L485",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L368-L378",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L947-L955",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Lesser Charms:Stinking Cloud",
+      "class": "Druid",
+      "book": "Lesser Charms",
+      "book_header_line": 483,
+      "realm": "nature",
+      "native_display_name": "Stinking Cloud",
+      "title": "Stinking Cloud (Druid)",
+      "wp_id": 5019,
+      "slug": "druid-lesser-charms-stinking-cloud",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        503,
+        507
+      ],
+      "level": 3,
+      "mana": 2,
+      "base_failure": 27,
+      "first_success_experience_coefficient": 4,
+      "directives": [
+        {
+          "line": 503,
+          "value": "spell:Stinking Cloud:3:2:27:4"
+        },
+        {
+          "line": 504,
+          "value": "effect:BALL:POIS:2"
+        },
+        {
+          "line": 505,
+          "value": "dice:$B"
+        },
+        {
+          "line": 506,
+          "value": "expr:B:PLAYER_LEVEL:/ 2 + 10"
+        },
+        {
+          "line": 507,
+          "value": "desc:Shoots a radius-2 poison ball."
+        }
+      ],
+      "effects": [
+        {
+          "at": 504,
+          "raw": [
+            "effect:BALL:POIS:2",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:/ 2 + 10"
+          ],
+          "name": "Poison ball",
+          "summary": "Projects a poison blast at the aimed destination.",
+          "settings": "2-square radius. Base damage is 10 plus half your level, rounded down.",
+          "sources": [
+            "src/effect-handler-attack.c#L594-L660"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L503-L507",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L483-L485",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L594-L660",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Creature Dominion:Trance",
+      "class": "Druid",
+      "book": "Creature Dominion",
+      "book_header_line": 566,
+      "realm": "nature",
+      "native_display_name": "Trance",
+      "title": "Trance (Druid)",
+      "wp_id": 5027,
+      "slug": "druid-creature-dominion-trance",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        570,
+        575
+      ],
+      "level": 20,
+      "mana": 10,
+      "base_failure": 45,
+      "first_success_experience_coefficient": 15,
+      "directives": [
+        {
+          "line": 570,
+          "value": "spell:Trance:20:10:45:15"
+        },
+        {
+          "line": 571,
+          "value": "effect:TOUCH_AWARE:MON_HOLD"
+        },
+        {
+          "line": 572,
+          "value": "dice:3+d$D"
+        },
+        {
+          "line": 573,
+          "value": "expr:D:PLAYER_LEVEL:/ 7"
+        },
+        {
+          "line": 574,
+          "value": "desc:Holds every adjacent, non-resistant monster for a level-dependent"
+        },
+        {
+          "line": 575,
+          "value": "desc: number of turns; animals are entranced for longer."
+        }
+      ],
+      "effects": [
+        {
+          "at": 571,
+          "raw": [
+            "effect:TOUCH_AWARE:MON_HOLD",
+            "dice:3+d$D",
+            "expr:D:PLAYER_LEVEL:/ 7"
+          ],
+          "name": "Hold nearby monsters",
+          "summary": "Attempts to hold adjacent creatures. Animals receive greater power; resistance may prevent the hold.",
+          "settings": "1-square radius. Power: 3 plus a die with one side per seven character levels, rounded down.",
+          "sources": [
+            "src/effect-handler-attack.c#L446-L453",
+            "src/project-mon.c#L967-L975"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L570-L575",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L566-L568",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L446-L453",
+          "Effect implementation 1"
+        ],
+        [
+          "src/project-mon.c#L967-L975",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Nature Craft:Tremor",
+      "class": "Druid",
+      "book": "Nature Craft",
+      "book_header_line": 597,
+      "realm": "nature",
+      "native_display_name": "Tremor",
+      "title": "Tremor (Druid)",
+      "wp_id": 5029,
+      "slug": "druid-nature-craft-tremor",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        601,
+        607
+      ],
+      "level": 20,
+      "mana": 20,
+      "base_failure": 60,
+      "first_success_experience_coefficient": 16,
+      "directives": [
+        {
+          "line": 601,
+          "value": "spell:Tremor:20:20:60:16"
+        },
+        {
+          "line": 602,
+          "value": "effect:EARTHQUAKE:TARGETED:4"
+        },
+        {
+          "line": 603,
+          "value": "desc:Causes a targeted 4-square radius earthquake."
+        },
+        {
+          "line": 604,
+          "value": "desc:  Earthquakes may hurt the player, damage monsters and destroy items"
+        },
+        {
+          "line": 605,
+          "value": "desc: in some squares in the area of effect."
+        },
+        {
+          "line": 606,
+          "value": "desc:  Artifacts will not be destroyed by this spell."
+        },
+        {
+          "line": 607,
+          "value": "desc:  This spell has no effect when used in the town."
+        }
+      ],
+      "effects": [
+        {
+          "at": 602,
+          "raw": [
+            "effect:EARTHQUAKE:TARGETED:4"
+          ],
+          "name": "Target an earthquake",
+          "summary": "Prompts for an aim. Eligible dungeon squares can shift or collapse, affecting objects and creatures. Artifacts are not destroyed; the earthquake does not alter town or arena terrain when cast by the player.",
+          "settings": "4-square radius.",
+          "sources": [
+            "src/effect-handler-attack.c#L1290-L1479"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L601-L607",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L597-L599",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L1290-L1479",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Gifts of Nature:Turn Stone to Mud",
+      "class": "Druid",
+      "book": "Gifts of Nature",
+      "book_header_line": 521,
+      "realm": "nature",
+      "native_display_name": "Turn Stone to Mud",
+      "title": "Turn Stone to Mud (Druid)",
+      "wp_id": 5021,
+      "slug": "druid-gifts-of-nature-turn-stone-to-mud",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        534,
+        539
+      ],
+      "level": 8,
+      "mana": 3,
+      "base_failure": 25,
+      "first_success_experience_coefficient": 5,
+      "directives": [
+        {
+          "line": 534,
+          "value": "spell:Turn Stone to Mud:8:3:25:5"
+        },
+        {
+          "line": 535,
+          "value": "effect:LINE:KILL_WALL"
+        },
+        {
+          "line": 536,
+          "value": "dice:20+1d30"
+        },
+        {
+          "line": 537,
+          "value": "desc:Produces a beam that destroys the first section of wall it hits,"
+        },
+        {
+          "line": 538,
+          "value": "desc: unless it is a permanent wall.  Each monster caught in the beam that"
+        },
+        {
+          "line": 539,
+          "value": "desc: is susceptible to rock remover takes 20+1d30 points of damage."
+        }
+      ],
+      "effects": [
+        {
+          "at": 535,
+          "raw": [
+            "effect:LINE:KILL_WALL",
+            "dice:20+1d30"
+          ],
+          "name": "Rock-destroying beam",
+          "summary": "Destroys the first eligible wall it reaches. Permanent walls remain intact; susceptible monsters in the beam can take damage.",
+          "settings": "20 plus one 30-sided die against a monster affected by rock removal.",
+          "sources": [
+            "src/effect-handler-attack.c#L168-L182"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L534-L539",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L521-L523",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L168-L182",
+          "Effect implementation 1"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    },
+    {
+      "identity": "Druid:Wild Forces:Volcanic Eruption",
+      "class": "Druid",
+      "book": "Wild Forces",
+      "book_header_line": 640,
+      "realm": "nature",
+      "native_display_name": "Volcanic Eruption",
+      "title": "Volcanic Eruption (Druid)",
+      "wp_id": 5041,
+      "slug": "druid-wild-forces-volcanic-eruption",
+      "status": "draft",
+      "source_file": "lib/gamedata/class.txt",
+      "source_lines": [
+        670,
+        677
+      ],
+      "level": 40,
+      "mana": 30,
+      "base_failure": 75,
+      "first_success_experience_coefficient": 50,
+      "directives": [
+        {
+          "line": 670,
+          "value": "spell:Volcanic Eruption:40:30:75:50"
+        },
+        {
+          "line": 671,
+          "value": "effect:SPHERE:FIRE:5:5"
+        },
+        {
+          "line": 672,
+          "value": "dice:$B+d$S"
+        },
+        {
+          "line": 673,
+          "value": "expr:B:PLAYER_LEVEL:* 3 / 2"
+        },
+        {
+          "line": 674,
+          "value": "expr:S:PLAYER_LEVEL:* 3"
+        },
+        {
+          "line": 675,
+          "value": "effect:EARTHQUAKE:NONE:5"
+        },
+        {
+          "line": 676,
+          "value": "desc:Creates a radius 5 ball of fire, followed by a radius 5 earthquake,"
+        },
+        {
+          "line": 677,
+          "value": "desc: around the player."
+        }
+      ],
+      "effects": [
+        {
+          "at": 671,
+          "raw": [
+            "effect:SPHERE:FIRE:5:5",
+            "dice:$B+d$S",
+            "expr:B:PLAYER_LEVEL:* 3 / 2",
+            "expr:S:PLAYER_LEVEL:* 3"
+          ],
+          "name": "Player-centered fire burst",
+          "summary": "Creates a fire sphere centered on the caster.",
+          "settings": "Radius 5; source diameter setting 5. Base power is one and a half times your level, rounded down, plus one die with three times your level as its number of sides.",
+          "sources": [
+            "src/effect-handler-attack.c#L571-L587"
+          ]
+        },
+        {
+          "at": 675,
+          "raw": [
+            "effect:EARTHQUAKE:NONE:5"
+          ],
+          "name": "Player-centered earthquake",
+          "summary": "Causes an earthquake centered on the caster after the fire. The terrain change does not apply to town or arena when cast by the player.",
+          "settings": "5-square radius.",
+          "sources": [
+            "src/effect-handler-attack.c#L1290-L1479"
+          ]
+        }
+      ],
+      "source_links": [
+        [
+          "lib/gamedata/class.txt#L670-L677",
+          "Druid spell record"
+        ],
+        [
+          "lib/gamedata/class.txt#L640-L642",
+          "Class–book assignment"
+        ],
+        [
+          "lib/gamedata/realm.txt#L22-L26",
+          "Nature realm"
+        ],
+        [
+          "src/player-spell.c#L382-L448",
+          "Failure chance"
+        ],
+        [
+          "src/player-spell.c#L502-L543",
+          "First-cast experience and mana"
+        ],
+        [
+          "src/effect-handler-attack.c#L571-L587",
+          "Effect implementation 1"
+        ],
+        [
+          "src/effect-handler-attack.c#L1290-L1479",
+          "Effect implementation 2"
+        ]
+      ],
+      "verification": "Native WordPress catalog-detail edit and rendered evidence; source bounds verified."
+    }
+  ]
+}
