@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "2bdacd96d7c6269f25e3932c5582d64a356c61e8"
+    "qa_sidebar_content_hash": "6462ae520559165723625973380a8a46b56414c4"
   },
   "entries": [
     {
@@ -15787,6 +15787,768 @@
       ],
       "configuration_type": "Projectile Monster Spells",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Races",
+      "wp_id": 4076,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4076&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Racial Power Description Bindings",
+      "wp_id": 4077,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4077&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-racial-power-description-bindings/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.RacialPowerDescriptionBindings"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Experience Level and Enhancement Bindings",
+      "wp_id": 4079,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4079&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-experience-level-and-enhancement-binding-tuples/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.ExperienceLevelAndEnhancementBindingTuples"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Age Range",
+      "wp_id": 4081,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4081&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-age-range/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.AgeRange"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Base Age",
+      "wp_id": 4082,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4082&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-base-age/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.BaseAge"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Melee To-Hit",
+      "wp_id": 4080,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4080&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-melee-to-hit/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.MeleeToHit"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Available Character Classes",
+      "wp_id": 4078,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4078&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-random-selection-available-character-classes-binding-keys/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/BirthStages/CharacterClassSelectionBirthStage.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.RandomSelectionAvailableCharacterClassesBindingKeys"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Experience Factor",
+      "wp_id": 4083,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4083&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-experience-factor/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.ExperienceFactor"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Hit Die Bonus",
+      "wp_id": 4085,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4085&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-hit-die-bonus/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.HitDieBonus"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Infravision",
+      "wp_id": 4086,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4086&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-infra-vision/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.InfraVision"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Title",
+      "wp_id": 4087,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4087&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-title/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.Title"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Description",
+      "wp_id": 4088,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4088&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-description/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.Description"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Background Chart",
+      "wp_id": 4084,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4084&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-chart/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.Chart"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name Syllable Set",
+      "wp_id": 4090,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4090&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-generate-name-syllable-set-binding-key/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.GenerateNameSyllableSetBindingKey"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Rests Until Dusk",
+      "wp_id": 4094,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4094&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-rests-till-dusk-instead-of-dawn/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/RestInRoomScript.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.RestsTillDuskInsteadOfDawn"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Burned by Sunlight",
+      "wp_id": 4091,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4091&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-is-burned-by-sunlight/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/LightPlayerEffect.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.IsBurnedBySunlight"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Turn Completed Script",
+      "wp_id": 4089,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4089&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-turn-completed-script-binding-key/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.TurnCompletedScriptBindingKey"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Disable Regeneration Condition",
+      "wp_id": 4092,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4092&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-disable-regeneration-conditional-binding-key/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.DisableRegenerationConditionalBindingKey"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Damaged by Darkness",
+      "wp_id": 4093,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4093&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-is-damaged-by-darkness/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/DarknessPlayerEffect.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.IsDamagedByDarkness"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Sustenance Scripts",
+      "wp_id": 4095,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4095&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-sustenance-scripts-bindings/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.SustenanceScriptsBindings"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Smash After Consumption",
+      "wp_id": 4099,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4099&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-smash-after-consumption-chance-and-message/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/QuaffScript.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.SmashAfterConsumptionChanceAndMessage"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bleeding Immunity Level",
+      "wp_id": 4100,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4100&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-immune-to-bleeding-at-level/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Timers/BleedingTimer.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.ImmuneToBleedingAtLevel"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Negates Nether Resistance",
+      "wp_id": 4098,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4098&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-negates-nether-resistance/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/NetherPlayerEffect.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.NegatesNetherResistance"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Restores Health When Projecting Nether",
+      "wp_id": 4097,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4097&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-projecting-nether-restores-health/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/NetherPlayerEffect.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.ProjectingNetherRestoresHealth"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ethereal",
+      "wp_id": 4096,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4096&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-is-ethereal/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.IsEthereal"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Racial Power Script",
+      "wp_id": 4104,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4104&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-racial-power-script-binding-key/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/UseRacialPowerScript.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.RacialPowerScriptBindingKey"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Outfits with Scrolls of Light",
+      "wp_id": 4101,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4101&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-outfits-with-scrolls-of-light/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.OutfitsWithScrollsOfLight"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Automatically Gains First-Level Mutation",
+      "wp_id": 4102,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4102&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-automatically-gains-first-level-mutation-at-birth/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.AutomaticallyGainsFirstLevelMutationAtBirth"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Sanity Blast Immunity Chance",
+      "wp_id": 4103,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4103&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-chance-of-sanity-blast-immunity-expression-text/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.ChanceOfSanityBlastImmunityExpressionText"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Stunned",
+      "wp_id": 4105,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4105&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/races-can-be-stunned/",
+      "SourceCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "VerifiedCommitSha": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
+      "GeneratedDate": "2026-12-18T14:48:10.590Z",
+      "VerifiedDate": "2026-12-18T14:48:10.590Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Race.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RacesMetadata.cs",
+        "AngbandOS.Core/BirthStages/RaceSelectionBirthStage.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Timers/StunningTimer.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGameConfiguration",
+        "RaceGameConfiguration.CanBeStunned"
+      ],
+      "configuration_type": "Races",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -15796,14 +16558,14 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T14:18:07.709Z",
+    "last_checked": "2026-12-18T14:48:10.590Z",
     "latest_batch": {
       "types": [
-        "Projectile Monster Spells"
+        "Races"
       ],
-      "article_count": 52,
-      "sidebar_hash": "2bdacd96d7c6269f25e3932c5582d64a356c61e8",
-      "source_commit": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+      "article_count": 30,
+      "sidebar_hash": "6462ae520559165723625973380a8a46b56414c4",
+      "source_commit": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -15831,11 +16593,11 @@
         },
         {
           "path": "Markdowns/wiki-table-of-contents-standard.md",
-          "blob": "c2794e95a98e6d5335e7b79a1667f818c1dce5be"
+          "blob": "9a2480d666c45a6ce61aec1ed97c8689cc331b9c"
         },
         {
           "path": "Markdowns/wiki-content-and-publishing-architecture.md",
-          "blob": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da"
+          "blob": "494b0ca384d7544416d7ff86e7b2c6813c036c2e"
         },
         {
           "path": "Markdowns/wiki-article-versioning.md",
@@ -15848,8 +16610,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, parent and sidebar verification. No signed-in browser, live engine test, WordPress custom field write or production verification."
     },
-    "type_count": 87,
-    "property_count": 534
+    "type_count": 88,
+    "property_count": 563
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -17639,6 +18401,78 @@
         "Monster-target route passes target coordinates, but projection currently uses player coordinates.",
         "Both post hook assignments overwrite their intended pre slot; the post slots remain unset. Source observation only, no gameplay verification."
       ]
+    },
+    "Races": {
+      "overview": 4076,
+      "property_pages": [
+        4077,
+        4079,
+        4081,
+        4082,
+        4080,
+        4078,
+        4083,
+        4085,
+        4086,
+        4087,
+        4088,
+        4084,
+        4090,
+        4094,
+        4091,
+        4089,
+        4092,
+        4093,
+        4095,
+        4099,
+        4100,
+        4098,
+        4097,
+        4096,
+        4104,
+        4101,
+        4102,
+        4103,
+        4105
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Racial Power Description Bindings",
+        "Experience Level and Enhancement Bindings",
+        "Age Range",
+        "Base Age",
+        "Melee To-Hit",
+        "Available Character Classes",
+        "Experience Factor",
+        "Hit Die Bonus",
+        "Infravision",
+        "Title",
+        "Description",
+        "Background Chart",
+        "Name Syllable Set",
+        "Rests Until Dusk",
+        "Burned by Sunlight",
+        "Turn Completed Script",
+        "Disable Regeneration Condition",
+        "Damaged by Darkness",
+        "Sustenance Scripts",
+        "Smash After Consumption",
+        "Bleeding Immunity Level",
+        "Negates Nether Resistance",
+        "Restores Health When Projecting Nether",
+        "Ethereal",
+        "Racial Power Script",
+        "Outfits with Scrolls of Light",
+        "Automatically Gains First-Level Mutation",
+        "Sanity Blast Immunity Chance",
+        "Can Be Stunned"
+      ],
+      "source_notes": [
+        "Level-gated enhancement sets are generated once at birth and merged while eligible.",
+        "Configured class key list does not restrict the current manual class picker; use merged Infravision attribute instead of legacy InfraVision scalar.",
+        "Racial power action uses Race Power composite keys, not the legacy race script field. Stun immunity is not verified from its exposed flag.",
+        "Darkness zero-damage branch requires resistance; the misleading nether healing field affects incoming nether player effects."
+      ]
     }
   },
   "verification_notes": {
@@ -17837,7 +18671,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "bc7ea019e80028f9f39c2820d0e0ce3a6f5988bc",
+    "last_compared_pin": "8c9c3c0dd991f62b8136abc922b2d798ee511440",
     "comparison": "Compared from the 93-concrete-type inventory to the verified source pin; no changes in configuration schema."
   }
 }
