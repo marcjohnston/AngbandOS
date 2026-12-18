@@ -1,0 +1,496 @@
+{
+  "source_commit": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+  "verified_commit": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+  "scope": "Six public configuration types for game messages, maps, conditional widget dispatch, activation, animation, and composite keys. Runtime consumers and ignored fields source-checked.",
+  "wordpress_parent": 4613,
+  "verification": "Exact QA edit block markup and rendered declarations/source links; matching hierarchy, template and draft status; index and scoped sidebar verified. No runtime execution.",
+  "types": [
+    {
+      "title": "GameMessageWidgetGameConfiguration",
+      "slug": "game-message-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+      "source_blob": "aa75af1d33b93f33d295b20b5c0abb52c65c6377",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs#L11",
+      "kind": "Class",
+      "decl": "public class GameMessageWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures the position, width and continuation prompt for the main game-message widget.",
+      "remarks": "The engine binds its own GameMessagesField change tracker. Color is retained in the configuration and export, but this revision paints messages white and the prompt bright blue; setting Color does not change those paint colors.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/GameMessageWidget.cs#L11-L32",
+          "Runtime construction and binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/GameMessageWidget.cs#L72-L110",
+          "Runtime behavior"
+        ],
+        [
+          "AngbandOS.Core/Singletons/GameMessageWidget.cs#L138-L173",
+          "Runtime rendering or export"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Color",
+          "line": 21,
+          "signature": "public virtual ColorEnum Color { get; set; } = ColorEnum.White;",
+          "description": "Stored and exported color, initialized to White. The current draw paths use their own fixed colors.",
+          "anchor": "color"
+        },
+        {
+          "title": "X",
+          "line": 31,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal screen origin, also used when reserving space for the continuation prompt.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 41,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical screen origin of the message line.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 51,
+          "signature": "public virtual int? Width { get; set; } = null;",
+          "description": "Optional width. Null falls back to Game.Screen.Width, not to the current text length. The renderer reserves room for the prompt and the horizontal offset.",
+          "anchor": "width"
+        },
+        {
+          "title": "MorePrompt",
+          "line": 61,
+          "signature": "public virtual string MorePrompt { get; set; } = \"-more-\";",
+          "description": "Continuation prompt text. Defaults to -more- and appears beside a nonempty message when the widget waits for acknowledgment.",
+          "anchor": "moreprompt"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › GameMessageWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures the position, width and continuation prompt for the main game-message widget.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class GameMessageWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#moreprompt\">MorePrompt</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stored and exported color, initialized to White. The current draw paths use their own fixed colors.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs#L21\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal screen origin, also used when reserving space for the continuation prompt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs#L31\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical screen origin of the message line.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs#L41\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int? Width { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional width. Null falls back to Game.Screen.Width, not to the current text length. The renderer reserves room for the prompt and the horizontal offset.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs#L51\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"moreprompt\"} -->\n<h3 class=\"wp-block-heading\" id=\"moreprompt\">MorePrompt</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string MorePrompt { get; set; } = \"-more-\";</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Continuation prompt text. Defaults to -more- and appears beside a nonempty message when the widget waits for acknowledgment.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs#L61\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The engine binds its own GameMessagesField change tracker. Color is retained in the configuration and export, but this revision paints messages white and the prompt bright blue; setting Color does not change those paint colors.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs#L11\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/GameMessageWidget.cs#L11-L32\">Runtime construction and binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/GameMessageWidget.cs#L72-L110\">Runtime behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/GameMessageWidget.cs#L138-L173\">Runtime rendering or export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7a568a4144cacfd25f971033b2abd246a954f2f9\">7a568a4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5432,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "MapWidgetGameConfiguration",
+      "slug": "map-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs",
+      "source_blob": "0c4cebe876c99ef4447f9e54a175c950bd4b1568",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class MapWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures where the dungeon map widget appears and which trackers invalidate it.",
+      "remarks": "The renderer positions the visible game panel relative to X and Y. The panel limits, rather than configuration fields on this type, determine which map cells are drawn. Move and poke operations use the same panel origin.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/MapWidget.cs#L14-L35",
+          "Runtime construction and binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MapWidget.cs#L64-L105",
+          "Runtime behavior"
+        ],
+        [
+          "AngbandOS.Core/Singletons/MapWidget.cs#L107-L112",
+          "Runtime rendering or export"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "X",
+          "line": 10,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Horizontal screen coordinate corresponding to the left edge of the current map panel.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 15,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Vertical screen coordinate corresponding to the top edge of the current map panel.",
+          "anchor": "y"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 20,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; }",
+          "description": "Optional repository keys for change trackers resolved when the runtime widget binds.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › MapWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures where the dungeon map widget appears and which trackers invalidate it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class MapWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Horizontal screen coordinate corresponding to the left edge of the current map panel.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Vertical screen coordinate corresponding to the top edge of the current map panel.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional repository keys for change trackers resolved when the runtime widget binds.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The renderer positions the visible game panel relative to X and Y. The panel limits, rather than configuration fields on this type, determine which map cells are drawn. Move and poke operations use the same panel origin.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/MapWidget.cs#L14-L35\">Runtime construction and binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/MapWidget.cs#L64-L105\">Runtime behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/MapWidget.cs#L107-L112\">Runtime rendering or export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7a568a4144cacfd25f971033b2abd246a954f2f9\">7a568a4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5433,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "ConditionalWidgetGameConfiguration",
+      "slug": "conditional-widget-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+      "source_blob": "474e18e984f367ae1574e67f08a9e77ae0b42445",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class ConditionalWidgetGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Configures a condition-driven dispatcher that updates one of two groups of child widgets.",
+      "remarks": "When invalidated, the runtime evaluates the bound conditional and invalidates and updates only the selected group. It does not paint or clear the other group itself. Color, X, Y, Width and JustificationEnumValue are declared and annotated but are not consumed by this runtime constructor or copied into the runtime export.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/ConditionalWidget.cs#L11-L17",
+          "Runtime construction and binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ConditionalWidget.cs#L30-L50",
+          "Runtime behavior"
+        ],
+        [
+          "AngbandOS.Core/Singletons/ConditionalWidget.cs#L83-L115",
+          "Runtime rendering or export"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "ConditionalKey",
+          "line": 10,
+          "signature": "public virtual string ConditionalKey { get; set; }",
+          "description": "Repository key resolved as a Conditional during binding.",
+          "anchor": "conditionalkey"
+        },
+        {
+          "title": "TrueWidgetNames",
+          "line": 15,
+          "signature": "public virtual string[]? TrueWidgetNames { get; set; } = null;",
+          "description": "Optional child widget keys selected when the conditional is true; null provides no list.",
+          "anchor": "truewidgetnames"
+        },
+        {
+          "title": "FalseWidgetNames",
+          "line": 20,
+          "signature": "public virtual string[]? FalseWidgetNames { get; set; } = null;",
+          "description": "Optional child widget keys selected when the conditional is false; null provides no list.",
+          "anchor": "falsewidgetnames"
+        },
+        {
+          "title": "Color",
+          "line": 25,
+          "signature": "public virtual ColorEnum Color { get; set; } = ColorEnum.White;",
+          "description": "Declared presentation color, initialized to White. This dispatcher does not currently draw text.",
+          "anchor": "color"
+        },
+        {
+          "title": "X",
+          "line": 30,
+          "signature": "public virtual int X { get; set; }",
+          "description": "Declared horizontal coordinate; not consumed by this dispatcher.",
+          "anchor": "x"
+        },
+        {
+          "title": "Y",
+          "line": 35,
+          "signature": "public virtual int Y { get; set; }",
+          "description": "Declared vertical coordinate; not consumed by this dispatcher.",
+          "anchor": "y"
+        },
+        {
+          "title": "Width",
+          "line": 40,
+          "signature": "public virtual int Width { get; set; }",
+          "description": "Declared integer width; not consumed by this dispatcher.",
+          "anchor": "width"
+        },
+        {
+          "title": "JustificationEnumValue",
+          "line": 45,
+          "signature": "public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;",
+          "description": "Declared justification, initialized to LeftJustification; not used by this dispatcher.",
+          "anchor": "justificationenumvalue"
+        },
+        {
+          "title": "ChangeTrackerNames",
+          "line": 50,
+          "signature": "public virtual string[]? ChangeTrackerNames { get; set; } = null;",
+          "description": "Optional repository keys for change trackers that participate in invalidation.",
+          "anchor": "changetrackernames"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ConditionalWidgetGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Configures a condition-driven dispatcher that updates one of two groups of child widgets.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ConditionalWidgetGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#conditionalkey\">ConditionalKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#truewidgetnames\">TrueWidgetNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#falsewidgetnames\">FalseWidgetNames</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#x\">X</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#y\">Y</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#width\">Width</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#justificationenumvalue\">JustificationEnumValue</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#changetrackernames\">ChangeTrackerNames</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"conditionalkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"conditionalkey\">ConditionalKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string ConditionalKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key resolved as a Conditional during binding.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"truewidgetnames\"} -->\n<h3 class=\"wp-block-heading\" id=\"truewidgetnames\">TrueWidgetNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? TrueWidgetNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional child widget keys selected when the conditional is true; null provides no list.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"falsewidgetnames\"} -->\n<h3 class=\"wp-block-heading\" id=\"falsewidgetnames\">FalseWidgetNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? FalseWidgetNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional child widget keys selected when the conditional is false; null provides no list.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; } = ColorEnum.White;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declared presentation color, initialized to White. This dispatcher does not currently draw text.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"x\"} -->\n<h3 class=\"wp-block-heading\" id=\"x\">X</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int X { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declared horizontal coordinate; not consumed by this dispatcher.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"y\"} -->\n<h3 class=\"wp-block-heading\" id=\"y\">Y</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Y { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declared vertical coordinate; not consumed by this dispatcher.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L35\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"width\"} -->\n<h3 class=\"wp-block-heading\" id=\"width\">Width</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Width { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declared integer width; not consumed by this dispatcher.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L40\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"justificationenumvalue\"} -->\n<h3 class=\"wp-block-heading\" id=\"justificationenumvalue\">JustificationEnumValue</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual JustificationsEnum JustificationEnumValue { get; set; } = JustificationsEnum.LeftJustification;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Declared justification, initialized to LeftJustification; not used by this dispatcher.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L45\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"changetrackernames\"} -->\n<h3 class=\"wp-block-heading\" id=\"changetrackernames\">ChangeTrackerNames</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string[]? ChangeTrackerNames { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional repository keys for change trackers that participate in invalidation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L50\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>When invalidated, the runtime evaluates the bound conditional and invalidates and updates only the selected group. It does not paint or clear the other group itself. Color, X, Y, Width and JustificationEnumValue are declared and annotated but are not consumed by this runtime constructor or copied into the runtime export.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/ConditionalWidget.cs#L11-L17\">Runtime construction and binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/ConditionalWidget.cs#L30-L50\">Runtime behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/ConditionalWidget.cs#L83-L115\">Runtime rendering or export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7a568a4144cacfd25f971033b2abd246a954f2f9\">7a568a4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5434,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "ActivationGameConfiguration",
+      "slug": "activation-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+      "source_blob": "b6183ab8c8debe66a0fb05363f13dfec56480c06",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs#L12",
+      "kind": "Class",
+      "decl": "public class ActivationGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Describes an item activation, including its script, recharge expression, and optional opening message.",
+      "remarks": "Binding resolves the item-activation script and parses the numeric expression. The opening message is formatted before the script runs. Only a UsedResultEnum.True result computes and writes the recharge time; a canceled or otherwise unused result does not set it.",
+      "example": "A pack-neutral opening message such as \"The {0} hums.\" uses the item’s lowercased class name for {0}. The message alone does not start the cooldown.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/Activation.cs#L15-L23",
+          "Runtime construction and binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Activation.cs#L60-L73",
+          "Runtime behavior"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Activation.cs#L98-L102",
+          "Runtime rendering or export"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Name",
+          "line": 17,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Display name of the activation; the runtime lowercases it for the recurring activation description.",
+          "anchor": "name"
+        },
+        {
+          "title": "PreActivationMessage",
+          "line": 22,
+          "signature": "public virtual string? PreActivationMessage { get; set; } = null;",
+          "description": "Optional opening text. The runtime uses normal .NET composite formatting and passes the lowercased item-class name as argument 0. A null value suppresses the message.",
+          "anchor": "preactivationmessage"
+        },
+        {
+          "title": "Value",
+          "line": 27,
+          "signature": "public virtual int Value { get; set; }",
+          "description": "Stored gold value of the activation.",
+          "anchor": "value"
+        },
+        {
+          "title": "RechargeTimeRollExpression",
+          "line": 32,
+          "signature": "public virtual string RechargeTimeRollExpression { get; set; }",
+          "description": "Numeric expression text parsed during binding and computed as an integer when the script reports that the item was used.",
+          "anchor": "rechargetimerollexpression"
+        },
+        {
+          "title": "ActivationCancellableScriptItemBindingKey",
+          "line": 37,
+          "signature": "public virtual string ActivationCancellableScriptItemBindingKey { get; set; }",
+          "description": "Repository key resolved as IActivateItemScript and executed with the current item.",
+          "anchor": "activationcancellablescriptitembindingkey"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ActivationGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Describes an item activation, including its script, recharge expression, and optional opening message.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ActivationGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#preactivationmessage\">PreActivationMessage</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#value\">Value</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#rechargetimerollexpression\">RechargeTimeRollExpression</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#activationcancellablescriptitembindingkey\">ActivationCancellableScriptItemBindingKey</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Display name of the activation; the runtime lowercases it for the recurring activation description.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"preactivationmessage\"} -->\n<h3 class=\"wp-block-heading\" id=\"preactivationmessage\">PreActivationMessage</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string? PreActivationMessage { get; set; } = null;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional opening text. The runtime uses normal .NET composite formatting and passes the lowercased item-class name as argument 0. A null value suppresses the message.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs#L22\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"value\"} -->\n<h3 class=\"wp-block-heading\" id=\"value\">Value</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual int Value { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stored gold value of the activation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs#L27\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"rechargetimerollexpression\"} -->\n<h3 class=\"wp-block-heading\" id=\"rechargetimerollexpression\">RechargeTimeRollExpression</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string RechargeTimeRollExpression { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Numeric expression text parsed during binding and computed as an integer when the script reports that the item was used.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs#L32\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"activationcancellablescriptitembindingkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"activationcancellablescriptitembindingkey\">ActivationCancellableScriptItemBindingKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string ActivationCancellableScriptItemBindingKey { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Repository key resolved as IActivateItemScript and executed with the current item.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs#L37\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Binding resolves the item-activation script and parses the numeric expression. The opening message is formatted before the script runs. Only a UsedResultEnum.True result computes and writes the recharge time; a canceled or otherwise unused result does not set it.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A pack-neutral opening message such as \"The {0} hums.\" uses the item’s lowercased class name for {0}. The message alone does not start the cooldown.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs#L12\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/Activation.cs#L15-L23\">Runtime construction and binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/Activation.cs#L60-L73\">Runtime behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/Activation.cs#L98-L102\">Runtime rendering or export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7a568a4144cacfd25f971033b2abd246a954f2f9\">7a568a4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5436,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "AnimationGameConfiguration",
+      "slug": "animation-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+      "source_blob": "a5c96b59f34cb83eacda8c89c74a233362db3036",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs#L5",
+      "kind": "Class",
+      "decl": "public class AnimationGameConfiguration : NonCompositeSingletonGameConfiguration",
+      "summary": "Describes the character sequence and two colors for a map animation.",
+      "remarks": "Animate iterates the characters in Sequence as successive frames, beginning with Color and alternating with AlternateColor. The renderer draws only visible grids inside the current panel and restores their normal map appearance afterward. Character is copied and exported but is not the frame character used by this Animate implementation.",
+      "example": "A pack-neutral sequence of \".*+\" draws a dot, a star and a plus in that order. The first and last frames use Color.",
+      "refs": [
+        [
+          "AngbandOS.Core/Singletons/Animation.cs#L15-L23",
+          "Runtime construction and binding"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Animation.cs#L34-L45",
+          "Runtime behavior"
+        ],
+        [
+          "AngbandOS.Core/Singletons/Animation.cs#L54-L95",
+          "Runtime rendering or export"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20",
+          "Inherited key members"
+        ]
+      ],
+      "members": [
+        {
+          "title": "Character",
+          "line": 10,
+          "signature": "public virtual char Character { get; set; }",
+          "description": "Stored and exported character. The runtime loop draws characters from Sequence rather than this property.",
+          "anchor": "character"
+        },
+        {
+          "title": "Color",
+          "line": 15,
+          "signature": "public virtual ColorEnum Color { get; set; }",
+          "description": "Color used for the first frame, then every other frame.",
+          "anchor": "color"
+        },
+        {
+          "title": "Name",
+          "line": 20,
+          "signature": "public virtual string Name { get; set; }",
+          "description": "Stored animation name; distinct from the inherited configuration key.",
+          "anchor": "name"
+        },
+        {
+          "title": "AlternateColor",
+          "line": 25,
+          "signature": "public virtual ColorEnum AlternateColor { get; set; }",
+          "description": "Color used on alternating frames after the first frame.",
+          "anchor": "alternatecolor"
+        },
+        {
+          "title": "Sequence",
+          "line": 30,
+          "signature": "public virtual string Sequence { get; set; }",
+          "description": "Ordered frame characters. The renderer draws one character per frame at each visible target grid.",
+          "anchor": "sequence"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › AnimationGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Describes the character sequence and two colors for a map animation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class AnimationGameConfiguration : NonCompositeSingletonGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#character\">Character</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#color\">Color</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#name\">Name</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#alternatecolor\">AlternateColor</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#sequence\">Sequence</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"character\"} -->\n<h3 class=\"wp-block-heading\" id=\"character\">Character</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual char Character { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stored and exported character. The runtime loop draws characters from Sequence rather than this property.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs#L10\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"color\"} -->\n<h3 class=\"wp-block-heading\" id=\"color\">Color</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum Color { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Color used for the first frame, then every other frame.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"name\"} -->\n<h3 class=\"wp-block-heading\" id=\"name\">Name</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Name { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Stored animation name; distinct from the inherited configuration key.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs#L20\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"alternatecolor\"} -->\n<h3 class=\"wp-block-heading\" id=\"alternatecolor\">AlternateColor</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual ColorEnum AlternateColor { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Color used on alternating frames after the first frame.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs#L25\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"sequence\"} -->\n<h3 class=\"wp-block-heading\" id=\"sequence\">Sequence</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public virtual string Sequence { get; set; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Ordered frame characters. The renderer draws one character per frame at each visible target grid.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs#L30\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Animate iterates the characters in Sequence as successive frames, beginning with Color and alternating with AlternateColor. The renderer draws only visible grids inside the current panel and restores their normal map appearance afterward. Character is copied and exported but is not the frame character used by this Animate implementation.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>A pack-neutral sequence of \".*+\" draws a dot, a star and a plus in that order. The first and last frames use Color.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs#L5\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/Animation.cs#L15-L23\">Runtime construction and binding</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/Animation.cs#L34-L45\">Runtime behavior</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core/Singletons/Animation.cs#L54-L95\">Runtime rendering or export</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/NonCompositeSingletonGameConfiguration.cs#L4-L20\">Inherited key members</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7a568a4144cacfd25f971033b2abd246a954f2f9\">7a568a4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5435,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    },
+    {
+      "title": "CompositeSingletonGameConfiguration",
+      "slug": "composite-singleton-game-configuration",
+      "source": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+      "source_blob": "f336eea642e5ffec64818e93d68d5a0d57a68a46",
+      "namespace": "AngbandOS.Core.Interface.Configuration",
+      "assembly": "AngbandOS.Core.Interface.Configuration",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+      "at": "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs#L3",
+      "kind": "Abstract class",
+      "decl": "public abstract class CompositeSingletonGameConfiguration : IGetKeyGameConfiguration",
+      "summary": "Base class for configuration records whose key comes from an ordered set of key components.",
+      "remarks": "GetKey uses the string-array overload of GameConfiguration.GetCompositeKey, not the separate equality-tuple overload. An empty array returns an empty key; null or empty individual components become wildcards.",
+      "example": "The components \"alpha\", null, \"beta\" become alpha-~-beta.",
+      "refs": [
+        [
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44",
+          "String-array key composition"
+        ],
+        [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs#L4-L7",
+          "Configuration key interface"
+        ]
+      ],
+      "members": [
+        {
+          "title": "GetKey",
+          "line": 5,
+          "signature": "public string GetKey { get; }",
+          "description": "Builds the key by joining components with hyphens. A missing or empty component becomes ~. A supplied nonempty component containing - or ~ causes Exception.",
+          "exceptions": "Exception when a nonempty component contains a reserved hyphen or tilde.",
+          "anchor": "getkey"
+        },
+        {
+          "title": "CompositeKeys",
+          "line": 6,
+          "signature": "public abstract string?[] CompositeKeys { get; }",
+          "description": "The ordered component array supplied by the derived type. Each element may be null; the array itself is declared non-null.",
+          "anchor": "compositekeys"
+        }
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › CompositeSingletonGameConfiguration\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Base class for configuration records whose key comes from an ordered set of key components.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public abstract class CompositeSingletonGameConfiguration : IGetKeyGameConfiguration</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td><code>Abstract class</code></td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface.Configuration</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.Configuration.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Declared members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#getkey\">GetKey</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#compositekeys\">CompositeKeys</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"getkey\"} -->\n<h3 class=\"wp-block-heading\" id=\"getkey\">GetKey</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public string GetKey { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Builds the key by joining components with hyphens. A missing or empty component becomes ~. A supplied nonempty component containing - or ~ causes Exception.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Exceptions</td><td>Exception when a nonempty component contains a reserved hyphen or tilde.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs#L5\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"compositekeys\"} -->\n<h3 class=\"wp-block-heading\" id=\"compositekeys\">CompositeKeys</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public abstract string?[] CompositeKeys { get; }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>The ordered component array supplied by the derived type. Each element may be null; the array itself is declared non-null.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>GetKey uses the string-array overload of GameConfiguration.GetCompositeKey, not the separate equality-tuple overload. An empty array returns an empty key; null or empty individual components become wildcards.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Example</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The components \"alpha\", null, \"beta\" become alpha-~-beta.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/CompositeSingletonGameConfiguration.cs#L3\">Type declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/GameConfiguration.cs#L24-L44\">String-array key composition</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/Abstracts%20and%20Interfaces/IGetKeyGameConfiguration.cs#L4-L7\">Configuration key interface</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/7a568a4144cacfd25f971033b2abd246a954f2f9/AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/7a568a4144cacfd25f971033b2abd246a954f2f9\">7a568a4</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5437,
+      "template": "article",
+      "qa_proof": {
+        "raw": true,
+        "renderDeclaration": true,
+        "anchors": true,
+        "breadcrumb": true,
+        "pinned_source": true,
+        "draft": true,
+        "template": true,
+        "parent": true
+      }
+    }
+  ]
+}
