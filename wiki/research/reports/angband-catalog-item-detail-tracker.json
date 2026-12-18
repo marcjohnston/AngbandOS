@@ -31484,7 +31484,7 @@
     {
       "class": "Spells",
       "parent_id": 1891,
-      "articles": 51,
+      "articles": 57,
       "records": [
         {
           "identity": "Druid:Creature Dominion:Bear Form",
@@ -32199,24 +32199,109 @@
           "kind": "spell",
           "status": "draft",
           "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Arcane Control:Thrust Away",
+          "item": "Thrust Away (Mage)",
+          "wp_id": 5065,
+          "slug": "mage-arcane-control-thrust-away",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            400,
+            404
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Wizard's Tome of Power:Shock Wave",
+          "item": "Shock Wave (Mage)",
+          "wp_id": 5070,
+          "slug": "mage-wizards-tome-of-power-shock-wave",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            410,
+            416
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Wizard's Tome of Power:Explosion",
+          "item": "Explosion (Mage)",
+          "wp_id": 5068,
+          "slug": "mage-wizards-tome-of-power-explosion",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            418,
+            426
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Wizard's Tome of Power:Banishment",
+          "item": "Banishment (Mage)",
+          "wp_id": 5069,
+          "slug": "mage-wizards-tome-of-power-banishment",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            428,
+            432
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Wizard's Tome of Power:Mass Banishment",
+          "item": "Mass Banishment (Mage)",
+          "wp_id": 5067,
+          "slug": "mage-wizards-tome-of-power-mass-banishment",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            434,
+            438
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Wizard's Tome of Power:Mana Storm",
+          "item": "Mana Storm (Mage)",
+          "wp_id": 5066,
+          "slug": "mage-wizards-tome-of-power-mana-storm",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            440,
+            445
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
         }
       ],
       "batches": [
         "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json",
-        "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
       ],
       "state": "partially-linked-source-verified-drafts",
       "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (112 remaining class-specific records; finish the six remaining Mage drafts, then continue with Priest and Necromancer)",
+    "Spells (106 remaining class-specific records; continue with Priest and Necromancer)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "24 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 591. No production changes.",
+  "verification": "6 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 597. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -32820,9 +32905,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "51 linked native Spell details; remaining class records queued.",
-      "linked_detail_drafts": 51,
-      "remaining_detail_drafts": 112
+      "state": "57 linked native Spell details; remaining class records queued.",
+      "linked_detail_drafts": 57,
+      "remaining_detail_drafts": 106
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -33327,11 +33412,11 @@
   },
   "last_item_detail_batch": {
     "title": "Mage spell details",
-    "linked_drafts": 24,
-    "sidebar_content_hash": "c071dd133426d4e27e651a63e60b4fcab681d17a",
+    "linked_drafts": 6,
+    "sidebar_content_hash": "f0fb8bbc7fb6d329f85f5c096fc60d373b4be6c9",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18",
-    "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
