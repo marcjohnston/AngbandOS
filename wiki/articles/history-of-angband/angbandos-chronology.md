@@ -1,7 +1,7 @@
 ---
 title: "AngbandOS Chronology"
 slug: angbandos-chronology
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 excerpt: "How a Cthangband fork became a browser-playable project with a separate rules engine and configurable game content."
 featured_image: ../../../Images/wiki-angbandos-chronology-featured.png
 featured_alt: "Three archival notebooks stacked in sequence"
@@ -100,6 +100,11 @@ A scaffolding tool reflects over those properties, validates details such as the
 ## December 2026: Rebuilding the Wiki
 
 The first commit for the rebuilt Wiki set out its architecture in December 2026. The rebuild inventoried the old articles, cross-referencing them against the new table of contents, and checking gameplay claims against the relevant game. The editorial split matters: Getting Started draws from vanilla Angband, the Catalog starts from the vanilla baseline for the enhanced default configuration, while the Web and Game Reference sections document AngbandOS. In December, the shared WordPress layout and the illustrated Getting Started and History chapters took shape on QA. The article text and illustration masters are kept on GitHub alongside the research. [28], [29], [30], [83]
+
+## December 2026: Wiki Updates
+
+- [A 3D Illustration Prototype for the Wiki](https://angbandos.skarstech.com/wiki-qa/a-3d-illustration-prototype-for-the-wiki/): A standalone illustration prototype, not installed on the Wiki and not part of the game.
+- [Building the Wiki From Sources](https://angbandos.skarstech.com/wiki-qa/building-the-wiki-from-sources/): How source checks, illustrated chapters, and the development timeline fit together.
 
 ## December 2026: Repository Size and Complexity
 

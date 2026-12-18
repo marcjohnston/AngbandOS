@@ -1,13 +1,20 @@
 ---
 title: "Credits"
 slug: credits
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 excerpt: "The creators, maintainers, and contributors behind Moria, Angband, and AngbandOS."
 featured_image: ../../../Images/wiki-credits-featured.png
 featured_alt: "An open scroll with a quill and inkwell"
 ---
 
 # Credits
+
+## Project, Community, and Wiki Credits
+
+- **Iggy Hunter**: AngbandOS project lead. Refactors the game engine and Web client, guides the Wiki, and reviews its editorial and visual direction. [5], [6]
+- **Dean Anderson**: Creator of Cthangband. His C# rewrite provided the starting code for AngbandOS. [7]
+- **Gwarl**: Launched the experimental angband.live browser server in 2017 and documented its ongoing administration. The site is a separate community project. [12], [13]
+- **Dot (OpenAI)**: Assisted with Wiki research, drafting, illustrations, and page layout. This credit is for Wiki production, not game development.
 
 ## Rogue and the terminal tools behind it
 
@@ -27,7 +34,7 @@ Charles Swiger maintained the game after its public debut, followed by Ben Harri
 
 ## The AngbandOS project
 
-Marc Johnston documents the AngbandOS refactor and its development in the project's repository. AngbandOS grew out of Dean Anderson's Cthangband, which supplied its starting code. The AngbandOS work separated the game core from its interfaces and pursued a configurable system. Those are AngbandOS contributions; the work on the predecessor games remains credited to their own authors and maintainers. [5], [6], [7], [8]
+Iggy Hunter documents the AngbandOS refactor and its development in the project's repository. AngbandOS grew out of Dean Anderson's Cthangband, which supplied its starting code. The AngbandOS work separated the game core from its interfaces and pursued a configurable system. Those are AngbandOS contributions; the work on the predecessor games remains credited to their own authors and maintainers. [5], [6], [7], [8]
 
 Bug reports, testing, documentation, and the people who help other players are part of this history too. For more names and specific contributions, see the original project records below.
 
@@ -46,11 +53,17 @@ Bug reports, testing, documentation, and the people who help other players are p
 5. [AngbandOS project README](https://github.com/marcjohnston/AngbandOS/blob/418db7cf4ced1221c24df4909615aebafd102837/README.md)
 6. [AngbandOS developer's community project update](https://angband.live/forums/forum/angband/development/258099-angbandos)
 7. [Cthangband source repository](https://github.com/Gurbintroll/Cthangband)
-8. [AngbandOS Web replay work, credited to Marc Johnston](https://github.com/marcjohnston/AngbandOS/commit/c8d36183b3c9dad1ee2eab5c109bb6544d95a9a1)
+8. [AngbandOS Web replay work, credited to Iggy Hunter](https://github.com/marcjohnston/AngbandOS/commit/c8d36183b3c9dad1ee2eab5c109bb6544d95a9a1)
 
 9. [Glenn R. Wichman, A Brief History of Rogue](https://www.wichman.org/roguehistory.html)
 10. [Ken Arnold, Screen Updating and Cursor Movement Optimization (4BSD documentation)](https://www.tuhs.org/cgi-bin/utree.pl?file=4BSD/usr/doc/curses/intro.0)
 11. [4.2BSD documentation catalog, A Guide to the Dungeons of Doom](https://www.tuhs.org/cgi-bin/utree.pl?file=4.2BSD/usr/doc/misc/contents.t)
+
+12. [Gwarl’s 2017 angband.live launch announcement](https://angband.live/forums/forum/angband/development/8060-experimental-webserver)
+13. [Gwarl’s angband.live server update](https://angband.live/forums/forum/angband/development/9296-new-angband-live-server)
+
+[12]: https://angband.live/forums/forum/angband/development/8060-experimental-webserver
+[13]: https://angband.live/forums/forum/angband/development/9296-new-angband-live-server
 
 [1]: https://umoria.org/about/
 [2]: https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/version.rst
@@ -64,4 +77,4 @@ Bug reports, testing, documentation, and the people who help other players are p
 [10]: https://www.tuhs.org/cgi-bin/utree.pl?file=4BSD/usr/doc/curses/intro.0
 [11]: https://www.tuhs.org/cgi-bin/utree.pl?file=4.2BSD/usr/doc/misc/contents.t
 
-Last updated: December 16, 2026
+Last updated: December 18, 2026
