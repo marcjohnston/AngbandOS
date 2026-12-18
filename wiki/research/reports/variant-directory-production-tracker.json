@@ -1001,7 +1001,9 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "latest_evidence_gap": "AngbandPlus catalogue supplies no current download; historical RogueBasin entry points to the old Blueyonder variant archive, lists 0.3.2, and does not establish gameplay on its own.",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "D11Angband",
@@ -1732,14 +1734,18 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "latest_evidence_gap": "AngbandPlus catalogue supplies no current download; RogueBasin index lists Angband 2.8.3 and 1.0.3 (1999), but source or author notes still needed.",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "Flavorband",
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "latest_evidence_gap": "AngbandPlus catalogue supplies no current download; RogueBasin index names Flavor Angband r2 as a PernAngband 5.0.1 offshoot; locate old Blueyonder archive or original author material.",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "Frazband",
@@ -2001,7 +2007,9 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "latest_evidence_gap": "Player-submitted Ladder records independently establish playable 1.1.2 by 2006 (IDs 5506 and 6468); exact first release, author and claims from unavailable historical Gerbil BT Internet site not established; newer versions in secondary listing unverified.",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "GilAngband",
@@ -2910,11 +2918,43 @@
       ]
     },
     {
-      "name": "Kokarage",
-      "disposition": "candidate",
-      "wp_id": null,
+      "name": "Kokaband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 3826,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "former_sidebar_label": "Kokarage",
+      "author": "Koka (documented developer and maintainer)",
+      "current_version": "BU4c (latest named upload located; BU4d explicitly not released)",
+      "release_date_precision": "Development notes begin November 9, 2004; upload explicitly documented May 9, 2005; first release date unknown.",
+      "last_maintained_date": "2006-03-31",
+      "last_maintained_precision": "Last recorded substantive changes; April 1 note says BU4d was not released.",
+      "classification": "Japanese Hengband variant",
+      "parent_variant": "Hengband",
+      "description": "A Japanese Hengband variant maintained by Koka, with point-based skills and descriptions that record how some artifacts were created.",
+      "notable_differences": [
+        "Point-based skills - Characters could allocate points at home in skills such as throwing, exploration and unarmed fighting. Some skills were restricted by character race or class, and a no-up-stairs Ironman option allowed allocation away from home.",
+        "Books and the museum - Books could be inspected to read a short extract. Most classes could donate them to the museum for skill points; Berserkers could read them but did not earn points that way.",
+        "Artifact provenance - The author recorded adding generated descriptions for random artifacts, including descriptions that identify the character and item involved when a scroll created one."
+      ],
+      "sources": [
+        {
+          "label": "Koka’s preserved changelog, 2004–2006",
+          "url": "https://kokarage.hatenadiary.org/entry/2021/07/14/233513"
+        },
+        {
+          "label": "Koka’s retrospective identifying Kokaband and Mitsuband",
+          "url": "https://kokarage.hatenadiary.org/archive/2023/12"
+        },
+        {
+          "label": "Hengband 2.2.1 credits Koka and Kokaband",
+          "url": "https://hengband.github.io/history/history2.2.1.html"
+        }
+      ],
+      "current_maintainer": null,
+      "official_website": "https://kokarage.hatenadiary.org/",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3826&preview=true",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "Langband",
@@ -3149,7 +3189,9 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "latest_evidence_gap": "RogueBasin index points to archived nangband.berlios.de project and lists Angband 2.9.3; do not merge with NTAngband or Neoband. Need author or surviving project/alpha source.",
+      "last_checked": "2026-12-18"
     },
     {
       "name": "NarSil",
@@ -5885,7 +5927,7 @@
   "last_qa_verification": {
     "date": "2026-12-18",
     "canonical_children": 130,
-    "linked_profiles": 130,
+    "linked_profiles": 131,
     "latest_batch": "batch_54",
     "verified": "130 linked Wiki QA profiles. Three new raw and rendered drafts, full breadcrumb and exact directory/sidebar links verified. The Weird archive was reconciled to vanilla Angband 2.9.1 by blob comparison. No signed-in browser, archived binary or production testing."
   },
@@ -6702,5 +6744,33 @@
     ],
     "sidebar_content_hash_at_write": "519b4eb2ee27876fc3eac0998c8d1df9fd523015",
     "verification": "130 linked Wiki QA profiles. Three new raw and rendered drafts, full breadcrumb and exact directory/sidebar links verified. The Weird archive was reconciled to vanilla Angband 2.9.1 by blob comparison. No signed-in browser, archived binary or production testing."
+  },
+  "batch_55": {
+    "scope": "Canonical Kokaband profile for historical Kokarage seed; archive leads for five additional identities",
+    "page_ids": [
+      3826
+    ],
+    "sidebar_content_hash_at_write": "63e04a1d07fada8df99978d8f966818929fa366c",
+    "standards": {
+      "github-and-source-control-strategy.md": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "wiki-asset-namespace-standard.md": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
+      "wiki-color-standard.md": "0b7c7eee215ebd1a852ee739036fae8407f16c65",
+      "wiki-design-standard.md": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1",
+      "angband-flavors.md": "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "wiki-angband-flavors.md": "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "wiki-research-standards.md": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+      "wiki-table-of-contents-standard.md": "c2794e95a98e6d5335e7b79a1667f818c1dce5be",
+      "wiki-content-and-publishing-architecture.md": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da",
+      "wiki-article-versioning.md": "796f49f4d4b6588c3cdccac12c743364465161d0",
+      "wiki-wordpress-rendering-standard.md": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+    },
+    "verification": "131 linked Wiki QA profiles. Kokaband draft exact raw, rendered breadcrumb/fields and exact scoped parent/sidebar links verified. No browser, released executable, or production testing.",
+    "unresolved_evidence": {
+      "CyAngband": "AngbandPlus catalogue supplies no current download; historical RogueBasin entry points to the old Blueyonder variant archive, lists 0.3.2, and does not establish gameplay on its own.",
+      "FFVIIband": "AngbandPlus catalogue supplies no current download; RogueBasin index lists Angband 2.8.3 and 1.0.3 (1999), but source or author notes still needed.",
+      "Flavorband": "AngbandPlus catalogue supplies no current download; RogueBasin index names Flavor Angband r2 as a PernAngband 5.0.1 offshoot; locate old Blueyonder archive or original author material.",
+      "Gerband": "Player-submitted Ladder records independently establish playable 1.1.2 by 2006 (IDs 5506 and 6468); exact first release, author and claims from unavailable historical Gerbil BT Internet site not established; newer versions in secondary listing unverified.",
+      "NAngband": "RogueBasin index points to archived nangband.berlios.de project and lists Angband 2.9.3; do not merge with NTAngband or Neoband. Need author or surviving project/alpha source."
+    }
   }
 }
