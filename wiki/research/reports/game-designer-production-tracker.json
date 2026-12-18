@@ -8062,6 +8062,740 @@
       ],
       "configuration_type": "Render Message Scripts",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Outfit Manifests",
+      "wp_id": 3634,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3634&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/outfit-manifests/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/OutfitManifestsMetadata.cs",
+        "AngbandOS.Core/Singletons/OutfitManifest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "OutfitManifestGameConfiguration"
+      ],
+      "configuration_type": "Outfit Manifests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Binding Key",
+      "wp_id": 3638,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3638&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/outfit-manifests-character-class-binding-key/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/OutfitManifestsMetadata.cs",
+        "AngbandOS.Core/Singletons/OutfitManifest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "OutfitManifestGameConfiguration",
+        "OutfitManifestGameConfiguration.CharacterClassBindingKey"
+      ],
+      "configuration_type": "Outfit Manifests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Binding Key",
+      "wp_id": 3642,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3642&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/outfit-manifests-race-binding-key/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/OutfitManifestsMetadata.cs",
+        "AngbandOS.Core/Singletons/OutfitManifest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "OutfitManifestGameConfiguration",
+        "OutfitManifestGameConfiguration.RaceBindingKey"
+      ],
+      "configuration_type": "Outfit Manifests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Realm Binding Key",
+      "wp_id": 3640,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3640&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/outfit-manifests-realm-binding-key/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/OutfitManifestsMetadata.cs",
+        "AngbandOS.Core/Singletons/OutfitManifest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "OutfitManifestGameConfiguration",
+        "OutfitManifestGameConfiguration.RealmBindingKey"
+      ],
+      "configuration_type": "Outfit Manifests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Factory and Enhancements Bindings",
+      "wp_id": 3639,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3639&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/outfit-manifests-item-factory-and-enhancements-bindings/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/OutfitManifestsMetadata.cs",
+        "AngbandOS.Core/Singletons/OutfitManifest.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "OutfitManifestGameConfiguration",
+        "OutfitManifestGameConfiguration.ItemFactoryAndEnhancementsBindings"
+      ],
+      "configuration_type": "Outfit Manifests",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Realm Character Classes",
+      "wp_id": 3633,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3633&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realm-character-classes/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmCharacterClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/RealmCharacterClass.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/StringFunctions/CharacterSubclassNameStringFunction.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmCharacterClassGameConfiguration"
+      ],
+      "configuration_type": "Realm Character Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Binding Key",
+      "wp_id": 3641,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3641&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realm-character-classes-character-class-binding-key/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmCharacterClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/RealmCharacterClass.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/StringFunctions/CharacterSubclassNameStringFunction.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmCharacterClassGameConfiguration",
+        "RealmCharacterClassGameConfiguration.CharacterClassBindingKey"
+      ],
+      "configuration_type": "Realm Character Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Realm Binding Key",
+      "wp_id": 3644,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3644&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realm-character-classes-realm-binding-key/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmCharacterClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/RealmCharacterClass.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/StringFunctions/CharacterSubclassNameStringFunction.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmCharacterClassGameConfiguration",
+        "RealmCharacterClassGameConfiguration.RealmBindingKey"
+      ],
+      "configuration_type": "Realm Character Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character Class Title",
+      "wp_id": 3643,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3643&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realm-character-classes-character-class-title/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmCharacterClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/RealmCharacterClass.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/StringFunctions/CharacterSubclassNameStringFunction.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmCharacterClassGameConfiguration",
+        "RealmCharacterClassGameConfiguration.CharacterClassTitle"
+      ],
+      "configuration_type": "Realm Character Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Deity Binding Key",
+      "wp_id": 3645,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3645&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realm-character-classes-deity-binding-key/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmCharacterClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmCharacterClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/RealmCharacterClass.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/StringFunctions/CharacterSubclassNameStringFunction.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmCharacterClassGameConfiguration",
+        "RealmCharacterClassGameConfiguration.DeityBindingKey"
+      ],
+      "configuration_type": "Realm Character Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Realms",
+      "wp_id": 3636,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3636&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realms/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmsMetadata.cs",
+        "AngbandOS.Core/Singletons/Realm.cs",
+        "AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmGameConfiguration"
+      ],
+      "configuration_type": "Realms",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Spell Book Names",
+      "wp_id": 3646,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3646&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realms-spell-book-names/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmsMetadata.cs",
+        "AngbandOS.Core/Singletons/Realm.cs",
+        "AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmGameConfiguration",
+        "RealmGameConfiguration.SpellBookNames"
+      ],
+      "configuration_type": "Realms",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Info",
+      "wp_id": 3647,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3647&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realms-info/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmsMetadata.cs",
+        "AngbandOS.Core/Singletons/Realm.cs",
+        "AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmGameConfiguration",
+        "RealmGameConfiguration.Info"
+      ],
+      "configuration_type": "Realms",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name",
+      "wp_id": 3650,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3650&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realms-name/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmsMetadata.cs",
+        "AngbandOS.Core/Singletons/Realm.cs",
+        "AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmGameConfiguration",
+        "RealmGameConfiguration.Name"
+      ],
+      "configuration_type": "Realms",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Resistant To Holy And Hell Projectiles",
+      "wp_id": 3651,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3651&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realms-resistant-to-holy-and-hell-projectiles/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmsMetadata.cs",
+        "AngbandOS.Core/Singletons/Realm.cs",
+        "AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmGameConfiguration",
+        "RealmGameConfiguration.ResistantToHolyAndHellProjectiles"
+      ],
+      "configuration_type": "Realms",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Susceptible To Holy And Hell Projectiles",
+      "wp_id": 3652,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3652&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/realms-susceptible-to-holy-and-hell-projectiles/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RealmGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RealmsMetadata.cs",
+        "AngbandOS.Core/Singletons/Realm.cs",
+        "AngbandOS.Core/BirthStages/ConfirmationBirthStage.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HolyFirePlayerEffect.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/HellfirePlayerEffect.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "RealmGameConfiguration",
+        "RealmGameConfiguration.SusceptibleToHolyAndHellProjectiles"
+      ],
+      "configuration_type": "Realms",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Shopkeepers",
+      "wp_id": 3637,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3637&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/shopkeepers/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ShopkeepersMetadata.cs",
+        "AngbandOS.Core/Singletons/Shopkeeper.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ShopkeeperGameConfiguration"
+      ],
+      "configuration_type": "Shopkeepers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Maximum Cost",
+      "wp_id": 3653,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3653&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/shopkeepers-max-cost/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ShopkeepersMetadata.cs",
+        "AngbandOS.Core/Singletons/Shopkeeper.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ShopkeeperGameConfiguration",
+        "ShopkeeperGameConfiguration.MaxCost"
+      ],
+      "configuration_type": "Shopkeepers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Minimum Inflate",
+      "wp_id": 3649,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3649&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/shopkeepers-min-inflate/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ShopkeepersMetadata.cs",
+        "AngbandOS.Core/Singletons/Shopkeeper.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ShopkeeperGameConfiguration",
+        "ShopkeeperGameConfiguration.MinInflate"
+      ],
+      "configuration_type": "Shopkeepers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name",
+      "wp_id": 3648,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3648&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/shopkeepers-name/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ShopkeepersMetadata.cs",
+        "AngbandOS.Core/Singletons/Shopkeeper.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ShopkeeperGameConfiguration",
+        "ShopkeeperGameConfiguration.Name"
+      ],
+      "configuration_type": "Shopkeepers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Name",
+      "wp_id": 3655,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3655&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/shopkeepers-race-name/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ShopkeeperGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ShopkeepersMetadata.cs",
+        "AngbandOS.Core/Singletons/Shopkeeper.cs",
+        "AngbandOS.Core/Models/Store.cs",
+        "AngbandOS.Core/Scripts/SellScript.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ShopkeeperGameConfiguration",
+        "ShopkeeperGameConfiguration.RaceName"
+      ],
+      "configuration_type": "Shopkeepers",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Vaults",
+      "wp_id": 3635,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3635&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/vaults/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+        "AngbandOS.Core/Singletons/Vault.cs",
+        "AngbandOS.Core/RoomLayouts/Type7RoomLayout.cs",
+        "AngbandOS.Core/RoomLayouts/Type8RoomLayout.cs",
+        "AngbandOS.Core/Singletons/RoomLayout.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "VaultGameConfiguration"
+      ],
+      "configuration_type": "Vaults",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3654,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3654&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/vaults-color/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+        "AngbandOS.Core/Singletons/Vault.cs",
+        "AngbandOS.Core/RoomLayouts/Type7RoomLayout.cs",
+        "AngbandOS.Core/RoomLayouts/Type8RoomLayout.cs",
+        "AngbandOS.Core/Singletons/RoomLayout.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "VaultGameConfiguration",
+        "VaultGameConfiguration.Color"
+      ],
+      "configuration_type": "Vaults",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name",
+      "wp_id": 3658,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3658&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/vaults-name/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+        "AngbandOS.Core/Singletons/Vault.cs",
+        "AngbandOS.Core/RoomLayouts/Type7RoomLayout.cs",
+        "AngbandOS.Core/RoomLayouts/Type8RoomLayout.cs",
+        "AngbandOS.Core/Singletons/RoomLayout.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "VaultGameConfiguration",
+        "VaultGameConfiguration.Name"
+      ],
+      "configuration_type": "Vaults",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Category",
+      "wp_id": 3660,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3660&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/vaults-category/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+        "AngbandOS.Core/Singletons/Vault.cs",
+        "AngbandOS.Core/RoomLayouts/Type7RoomLayout.cs",
+        "AngbandOS.Core/RoomLayouts/Type8RoomLayout.cs",
+        "AngbandOS.Core/Singletons/RoomLayout.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "VaultGameConfiguration",
+        "VaultGameConfiguration.Category"
+      ],
+      "configuration_type": "Vaults",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Height",
+      "wp_id": 3659,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3659&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/vaults-height/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+        "AngbandOS.Core/Singletons/Vault.cs",
+        "AngbandOS.Core/RoomLayouts/Type7RoomLayout.cs",
+        "AngbandOS.Core/RoomLayouts/Type8RoomLayout.cs",
+        "AngbandOS.Core/Singletons/RoomLayout.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "VaultGameConfiguration",
+        "VaultGameConfiguration.Height"
+      ],
+      "configuration_type": "Vaults",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Rating",
+      "wp_id": 3656,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3656&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/vaults-rating/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+        "AngbandOS.Core/Singletons/Vault.cs",
+        "AngbandOS.Core/RoomLayouts/Type7RoomLayout.cs",
+        "AngbandOS.Core/RoomLayouts/Type8RoomLayout.cs",
+        "AngbandOS.Core/Singletons/RoomLayout.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "VaultGameConfiguration",
+        "VaultGameConfiguration.Rating"
+      ],
+      "configuration_type": "Vaults",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Text",
+      "wp_id": 3661,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3661&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/vaults-text/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+        "AngbandOS.Core/Singletons/Vault.cs",
+        "AngbandOS.Core/RoomLayouts/Type7RoomLayout.cs",
+        "AngbandOS.Core/RoomLayouts/Type8RoomLayout.cs",
+        "AngbandOS.Core/Singletons/RoomLayout.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "VaultGameConfiguration",
+        "VaultGameConfiguration.Text"
+      ],
+      "configuration_type": "Vaults",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3657,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3657&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/vaults-width/",
+      "SourceCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "VerifiedCommitSha": "3340b27441803e4bc1f1c37d24d8c24161427e66",
+      "GeneratedDate": "2026-12-18T10:47:28.997Z",
+      "VerifiedDate": "2026-12-18T10:47:28.997Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/VaultGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/VaultsMetadata.cs",
+        "AngbandOS.Core/Singletons/Vault.cs",
+        "AngbandOS.Core/RoomLayouts/Type7RoomLayout.cs",
+        "AngbandOS.Core/RoomLayouts/Type8RoomLayout.cs",
+        "AngbandOS.Core/Singletons/RoomLayout.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "VaultGameConfiguration",
+        "VaultGameConfiguration.Width"
+      ],
+      "configuration_type": "Vaults",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -8071,18 +8805,18 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T10:17:58.694Z",
+    "last_checked": "2026-12-18T10:47:28.997Z",
     "latest_batch": {
       "types": [
-        "Martial Arts Attacks",
-        "Race Abilities",
-        "Race Powers",
-        "Racial Power Tests",
-        "Render Message Scripts"
+        "Outfit Manifests",
+        "Realm Character Classes",
+        "Realms",
+        "Shopkeepers",
+        "Vaults"
       ],
-      "article_count": 25,
-      "sidebar_hash": "74d2be4388b2c0c75725e36030ed7091dcffbbf4",
-      "source_commit": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+      "article_count": 29,
+      "sidebar_hash": "85a1fa8acabf799e38e1f70bd582b5d73ddf9263",
+      "source_commit": "3340b27441803e4bc1f1c37d24d8c24161427e66",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -8127,8 +8861,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, scoped index and sidebar verification; no signed-in browser, live engine, native WordPress custom-field or production verification."
     },
-    "type_count": 69,
-    "property_count": 256
+    "type_count": 74,
+    "property_count": 280
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -9195,6 +9929,94 @@
         "Uses Item",
         "Identifies Item"
       ]
+    },
+    "Outfit Manifests": {
+      "overview": 3634,
+      "property_pages": [
+        3638,
+        3642,
+        3640,
+        3639
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Character Class Binding Key",
+        "Race Binding Key",
+        "Realm Binding Key",
+        "Item Factory and Enhancements Bindings"
+      ]
+    },
+    "Realm Character Classes": {
+      "overview": 3633,
+      "property_pages": [
+        3641,
+        3644,
+        3643,
+        3645
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Character Class Binding Key",
+        "Realm Binding Key",
+        "Character Class Title",
+        "Deity Binding Key"
+      ]
+    },
+    "Realms": {
+      "overview": 3636,
+      "property_pages": [
+        3646,
+        3647,
+        3650,
+        3651,
+        3652
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Spell Book Names",
+        "Info",
+        "Name",
+        "Resistant To Holy And Hell Projectiles",
+        "Susceptible To Holy And Hell Projectiles"
+      ]
+    },
+    "Shopkeepers": {
+      "overview": 3637,
+      "property_pages": [
+        3653,
+        3649,
+        3648,
+        3655
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Maximum Cost",
+        "Minimum Inflate",
+        "Name",
+        "Race Name"
+      ]
+    },
+    "Vaults": {
+      "overview": 3635,
+      "property_pages": [
+        3654,
+        3658,
+        3660,
+        3659,
+        3656,
+        3661,
+        3657
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Color",
+        "Name",
+        "Category",
+        "Height",
+        "Rating",
+        "Text",
+        "Width"
+      ]
     }
   },
   "verification_notes": {
@@ -9343,6 +10165,21 @@
     ],
     "Render Message Scripts": [
       "Uses Item and Identifies Item are result flags consumed by specific adapters, not side effects directly performed by the message script."
+    ],
+    "Outfit Manifests": [
+      "All matching rows contribute. Empty Include and Exclude lists behave differently; realm filters test both current realms. WieldOne equips a single copy and the equip branch does not separately carry the remaining stack; slot failure is an error."
+    ],
+    "Realm Character Classes": [
+      "Exact realm/class composite lookup; title null falls back but empty does not. A bound deity is available from a lookup, not a guarantee that every character creation route invokes it."
+    ],
+    "Realms": [
+      "Holy Fire and Hellfire each halve for resistance or double for susceptibility; resistance wins. Conflicting stale 50%-increase comment is not used as authority. Books and spells initialize in supplied order."
+    ],
+    "Shopkeepers": [
+      "Maximum Cost caps payout on player sales; owner pricing input and charisma combine with factory rates. Race is an optional registered Race rather than free-form text."
+    ],
+    "Vaults": [
+      "Verified categories 7 and 8 and their placement tests. Text maps row-major to terrain and separate monster/object placement; Color and Name are retained but unused by those placement paths."
     ]
   },
   "configuration_inventory": {
@@ -9351,7 +10188,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "2687f4f418e7d0985dda1948a08cf7c3d130d0c7",
+    "last_compared_pin": "3340b27441803e4bc1f1c37d24d8c24161427e66",
     "comparison": "GitHub compare from the 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
