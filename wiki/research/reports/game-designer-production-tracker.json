@@ -2303,6 +2303,347 @@
       ],
       "configuration_type": "Item Identifications",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Genders",
+      "wp_id": 3168,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3168&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/genders/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+        "AngbandOS.Core/BirthStages/GenderSelectionBirthStage.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core/Singletons/Gender.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "GenderGameConfiguration",
+        "GenderGameConfiguration.Title",
+        "GenderGameConfiguration.Winner",
+        "GenderGameConfiguration.CanBeRandomlySelected",
+        "GenderGameConfiguration.Pronoun",
+        "GenderGameConfiguration.PossessiveAdjective"
+      ],
+      "configuration_type": "Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Title",
+      "wp_id": 3171,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3171&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/genders-title/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+        "AngbandOS.Core/BirthStages/GenderSelectionBirthStage.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "GenderGameConfiguration.Title"
+      ],
+      "configuration_type": "Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Winner",
+      "wp_id": 3176,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3176&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/genders-winner/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Gender.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "GenderGameConfiguration.Winner"
+      ],
+      "configuration_type": "Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Randomly Selected",
+      "wp_id": 3174,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3174&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/genders-can-be-randomly-selected/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Gender.cs",
+        "AngbandOS.Core/BirthStages/GenderSelectionBirthStage.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "GenderGameConfiguration.CanBeRandomlySelected"
+      ],
+      "configuration_type": "Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Pronoun",
+      "wp_id": 3173,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3173&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/genders-pronoun/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Gender.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "GenderGameConfiguration.Pronoun"
+      ],
+      "configuration_type": "Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Possessive Adjective",
+      "wp_id": 3175,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3175&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/genders-possessive-adjective/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GenderGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Gender.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "GenderGameConfiguration.PossessiveAdjective"
+      ],
+      "configuration_type": "Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Physical Attribute Sets",
+      "wp_id": 3169,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3169&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/physical-attribute-sets/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PhysicalAttributeSetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "PhysicalAttributeSetGameConfiguration",
+        "PhysicalAttributeSetGameConfiguration.BaseHeight",
+        "PhysicalAttributeSetGameConfiguration.HeightRange",
+        "PhysicalAttributeSetGameConfiguration.BaseWeight",
+        "PhysicalAttributeSetGameConfiguration.WeightRange"
+      ],
+      "configuration_type": "Physical Attribute Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Base Height",
+      "wp_id": 3172,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3172&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/physical-attribute-sets-base-height/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PhysicalAttributeSetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "PhysicalAttributeSetGameConfiguration.BaseHeight"
+      ],
+      "configuration_type": "Physical Attribute Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Height Range",
+      "wp_id": 3181,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3181&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/physical-attribute-sets-height-range/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PhysicalAttributeSetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "PhysicalAttributeSetGameConfiguration.HeightRange"
+      ],
+      "configuration_type": "Physical Attribute Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Base Weight",
+      "wp_id": 3177,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3177&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/physical-attribute-sets-base-weight/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/RenderCharacterScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PhysicalAttributeSetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "PhysicalAttributeSetGameConfiguration.BaseWeight"
+      ],
+      "configuration_type": "Physical Attribute Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Weight Range",
+      "wp_id": 3178,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3178&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/physical-attribute-sets-weight-range/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PhysicalAttributeSetGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PhysicalAttributeSetsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "PhysicalAttributeSetGameConfiguration.WeightRange"
+      ],
+      "configuration_type": "Physical Attribute Sets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Genders",
+      "wp_id": 3170,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3170&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-genders/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RaceGender.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceGendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGenderGameConfiguration",
+        "RaceGenderGameConfiguration.RaceBindingKey",
+        "RaceGenderGameConfiguration.GenderBindingKey",
+        "RaceGenderGameConfiguration.PhysicalAttributesWeightedRandomBindings"
+      ],
+      "configuration_type": "Race Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Race Binding Key",
+      "wp_id": 3182,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3182&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-genders-race-binding-key/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RaceGender.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceGendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGenderGameConfiguration.RaceBindingKey"
+      ],
+      "configuration_type": "Race Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Gender Binding Key",
+      "wp_id": 3179,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3179&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-genders-gender-binding-key/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RaceGender.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceGendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGenderGameConfiguration.GenderBindingKey"
+      ],
+      "configuration_type": "Race Genders",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Physical Attributes Weighted Random Bindings",
+      "wp_id": 3180,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3180&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/race-genders-physical-attributes-weighted-random-bindings/",
+      "SourceCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "VerifiedCommitSha": "335e4e2c64827750798cf89023620ed111cbce99",
+      "GeneratedDate": "2026-12-18T02:48:06.521Z",
+      "VerifiedDate": "2026-12-18T02:48:06.521Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RaceGender.cs",
+        "AngbandOS.Core/Singletons/WeightedRandom.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/RaceGendersMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "RaceGenderGameConfiguration.PhysicalAttributesWeightedRandomBindings"
+      ],
+      "configuration_type": "Race Genders",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -2312,34 +2653,36 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T02:18:38.227Z",
+    "last_checked": "2026-12-18T02:48:06.521Z",
     "latest_batch": {
       "types": [
-        "Item Flavors",
-        "Item Identifications"
+        "Genders",
+        "Physical Attribute Sets",
+        "Race Genders"
       ],
-      "article_count": 9,
-      "sidebar_hash": "1daf2ffddd2affcc1fc2e6e00c545c0c66529cf7",
-      "scope": "Exact saved content and WordPress render; source-confirmed contracted behavior only, no live play or browser editor tests.",
-      "notes": [
-        "CanBeAssigned is retained but is not consulted by the inspected new-game assignment loop.",
-        "EffectDescription is a C# string[] but the generated editor metadata identifies it as a string; mismatch disclosed, no editor-behavior claim."
-      ],
+      "article_count": 15,
+      "sidebar_hash": "912526130086d3f02ffa48540a391854e5423c4c",
+      "source_commit": "335e4e2c64827750798cf89023620ed111cbce99",
       "owner_blobs": {
         "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
         "wiki-table-of-contents-standard": "c2794e95a98e6d5335e7b79a1667f818c1dce5be",
         "wiki-content-and-publishing-architecture": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da",
-        "wiki-article-versioning": "35e189bb12f6d12c35725515f014c0b76d621db3",
+        "wiki-article-versioning": "796f49f4d4b6588c3cdccac12c743364465161d0",
         "github-and-source-control-strategy": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
         "wiki-research-standards": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
-        "wiki-wordpress-rendering-standard": "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
-        "wiki-design-standard": "daa71a5a11a789beaa26b6c365f600398fea117c",
-        "wiki-color-standard": "fcd2d607469c2601d85a00478c14f9c22c2cf979",
+        "wiki-wordpress-rendering-standard": "7992ccd34f474aead5d37234a1aaf49fb89b057c",
+        "wiki-design-standard": "b3fa7049703aa393588acd6aae7610b213b1e65f",
+        "wiki-color-standard": "c9bba189eb28f9c7d5608fd24df2bf548d48ac0d",
         "wiki-asset-namespace-standard": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
-      }
+      },
+      "scope": "Exact saved draft content, rendered breadcrumbs, Property / Description, source references, scoped index and sidebar all checked. No signed-in visual or runtime play verification.",
+      "notes": [
+        "The birth menu uses Title and does not filter its choices by Can Be Randomly Selected.",
+        "The Race/Gender pair chooses one weighted physical profile for both measurements. Range settings are standard deviations; below one yields the corresponding base."
+      ]
     },
-    "type_count": 20,
-    "property_count": 73
+    "type_count": 23,
+    "property_count": 85
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -2653,6 +2996,54 @@
         "Attribute Filter Binding Key",
         "Interpolation Expression Attribute Names",
         "Effect Description"
+      ]
+    },
+    "Genders": {
+      "overview": 3168,
+      "property_pages": [
+        3171,
+        3176,
+        3174,
+        3173,
+        3175
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Title",
+        "Winner",
+        "Can Be Randomly Selected",
+        "Pronoun",
+        "Possessive Adjective"
+      ]
+    },
+    "Physical Attribute Sets": {
+      "overview": 3169,
+      "property_pages": [
+        3172,
+        3181,
+        3177,
+        3178
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Base Height",
+        "Height Range",
+        "Base Weight",
+        "Weight Range"
+      ]
+    },
+    "Race Genders": {
+      "overview": 3170,
+      "property_pages": [
+        3182,
+        3179,
+        3180
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Race Binding Key",
+        "Gender Binding Key",
+        "Physical Attributes Weighted Random Bindings"
       ]
     }
   },
