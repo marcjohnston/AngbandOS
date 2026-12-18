@@ -27041,18 +27041,1038 @@
         "25 native rod records; no fixed artifacts use a rod base.",
         "Lightning Bolts is a beam. Fire Bolts and Acid Bolts have the rod’s 10% base beam chance. Detection senses objects rather than identifying them. Speed adds 5 while haste is already active. Word of Recall countdown is distinct from rod recharge."
       ]
+    },
+    {
+      "class": "Staffs",
+      "parent_id": 1863,
+      "articles": 24,
+      "state": "all-native-record-detail-drafts-verified",
+      "native_type": "staff",
+      "remaining": 0,
+      "native_records": [
+        {
+          "name": "Banishment",
+          "line": 4364,
+          "type": "staff"
+        },
+        {
+          "name": "Confuse Monsters",
+          "line": 4200,
+          "type": "staff"
+        },
+        {
+          "name": "Cure Light Wounds",
+          "line": 4308,
+          "type": "staff"
+        },
+        {
+          "name": "Curing",
+          "line": 4291,
+          "type": "staff"
+        },
+        {
+          "name": "Darkness",
+          "line": 4155,
+          "type": "staff"
+        },
+        {
+          "name": "*Destruction*",
+          "line": 4185,
+          "type": "staff"
+        },
+        {
+          "name": "Detect Evil",
+          "line": 4260,
+          "type": "staff"
+        },
+        {
+          "name": "Detect Invisible",
+          "line": 4246,
+          "type": "staff"
+        },
+        {
+          "name": "Dispel Evil",
+          "line": 4350,
+          "type": "staff"
+        },
+        {
+          "name": "Earthquakes",
+          "line": 4172,
+          "type": "staff"
+        },
+        {
+          "name": "Haste Monsters",
+          "line": 4141,
+          "type": "staff"
+        },
+        {
+          "name": "Healing",
+          "line": 4327,
+          "type": "staff"
+        },
+        {
+          "name": "Holiness",
+          "line": 4391,
+          "type": "staff"
+        },
+        {
+          "name": "Light",
+          "line": 4423,
+          "type": "staff"
+        },
+        {
+          "name": "Mapping",
+          "line": 4274,
+          "type": "staff"
+        },
+        {
+          "name": "Power",
+          "line": 4377,
+          "type": "staff"
+        },
+        {
+          "name": "Remove Curse",
+          "line": 4480,
+          "type": "staff"
+        },
+        {
+          "name": "Sleep Monsters",
+          "line": 4228,
+          "type": "staff"
+        },
+        {
+          "name": "Slow Monsters",
+          "line": 4214,
+          "type": "staff"
+        },
+        {
+          "name": "Speed",
+          "line": 4466,
+          "type": "staff"
+        },
+        {
+          "name": "Starlight",
+          "line": 4438,
+          "type": "staff"
+        },
+        {
+          "name": "Summoning",
+          "line": 4127,
+          "type": "staff"
+        },
+        {
+          "name": "Teleportation",
+          "line": 4452,
+          "type": "staff"
+        },
+        {
+          "name": "the Magi",
+          "line": 4494,
+          "type": "staff"
+        }
+      ],
+      "records": [
+        {
+          "item": "Staff of Banishment",
+          "kind": "ordinary",
+          "wp_id": 4810,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/banishment/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4364,
+            4375
+          ],
+          "directives": [
+            "name:Banishment",
+            "type:staff",
+            "graphics:_:d",
+            "level:70",
+            "weight:50",
+            "cost:5000",
+            "alloc:10:70 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:1+d2",
+            "power:20",
+            "effect:BANISH"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4364-L4375",
+            "src/effect-handler-general.c#L2336-L2394",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Confuse Monsters",
+          "kind": "ordinary",
+          "wp_id": 4804,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/confuse-monsters/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4200,
+            4212
+          ],
+          "directives": [
+            "name:Confuse Monsters",
+            "type:staff",
+            "graphics:_:d",
+            "level:10",
+            "weight:50",
+            "cost:800",
+            "alloc:20:10 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:3+d3",
+            "power:10",
+            "effect:PROJECT_LOS_AWARE:MON_CONF",
+            "dice:5+1d5"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4200-L4212",
+            "src/effect-handler-attack.c#L1125-L1157",
+            "src/project-mon.c#L957-L964",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Cure Light Wounds",
+          "kind": "ordinary",
+          "wp_id": 4809,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/cure-light-wounds/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4308,
+            4325
+          ],
+          "directives": [
+            "name:Cure Light Wounds",
+            "type:staff",
+            "graphics:_:d",
+            "level:5",
+            "weight:50",
+            "cost:350",
+            "alloc:30:5 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:6+d5",
+            "power:3",
+            "effect:HEAL_HP",
+            "dice:20",
+            "effect:CURE:BLIND",
+            "effect:TIMED_DEC:CUT",
+            "dice:20",
+            "effect:TIMED_DEC:CONFUSED",
+            "dice:20"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4308-L4325",
+            "src/effect-handler-attack.c#L201-L235",
+            "src/effect-handler-general.c#L548-L570",
+            "src/effect-handler-general.c#L685-L715",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Curing",
+          "kind": "ordinary",
+          "wp_id": 4806,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/curing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4291,
+            4306
+          ],
+          "directives": [
+            "name:Curing",
+            "type:staff",
+            "graphics:_:d",
+            "level:25",
+            "weight:50",
+            "cost:500",
+            "alloc:30:10 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:4+d3",
+            "power:9",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:POISONED",
+            "effect:CURE:STUN",
+            "effect:CURE:CONFUSED"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4291-L4306",
+            "src/effect-handler-general.c#L548-L570",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Darkness",
+          "kind": "ordinary",
+          "wp_id": 4798,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/darkness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4155,
+            4168
+          ],
+          "directives": [
+            "name:Darkness",
+            "type:staff",
+            "graphics:_:d",
+            "level:5",
+            "weight:50",
+            "cost:0",
+            "alloc:10:5 to 40",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:8+d8",
+            "power:0",
+            "effect:DARKEN_AREA",
+            "effect:SPHERE:DARK_WEAK:3",
+            "dice:10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4155-L4168",
+            "src/effect-handler-general.c#L3040-L3100",
+            "src/effect-handler-attack.c#L571-L589",
+            "lib/gamedata/projection.txt#L481-L487",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of *Destruction*",
+          "kind": "ordinary",
+          "wp_id": 4803,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/destruction/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4185,
+            4196
+          ],
+          "directives": [
+            "name:*Destruction*",
+            "type:staff",
+            "graphics:_:d",
+            "level:50",
+            "weight:50",
+            "cost:6000",
+            "alloc:20:50 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:1+d3",
+            "power:12",
+            "effect:DESTRUCTION:LIGHT:15"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4185-L4196",
+            "src/effect-handler-attack.c#L1169-L1284",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Detect Evil",
+          "kind": "ordinary",
+          "wp_id": 4805,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/detect-evil/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4260,
+            4272
+          ],
+          "directives": [
+            "name:Detect Evil",
+            "type:staff",
+            "graphics:_:d",
+            "level:20",
+            "weight:50",
+            "cost:350",
+            "alloc:30:20 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:8+d15",
+            "power:6",
+            "effect:DETECT_EVIL",
+            "effect-yx:22:40"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4260-L4272",
+            "src/effect-handler-general.c#L1911-L1933",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Detect Invisible",
+          "kind": "ordinary",
+          "wp_id": 4808,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/detect-invisible/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4246,
+            4258
+          ],
+          "directives": [
+            "name:Detect Invisible",
+            "type:staff",
+            "graphics:_:d",
+            "level:5",
+            "weight:50",
+            "cost:200",
+            "alloc:30:5 to 100 ",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:8+d15",
+            "power:6",
+            "effect:DETECT_INVISIBLE_MONSTERS",
+            "effect-yx:22:40"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4246-L4258",
+            "src/effect-handler-general.c#L1874-L1892",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Dispel Evil",
+          "kind": "ordinary",
+          "wp_id": 4811,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/dispel-evil/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4350,
+            4362
+          ],
+          "directives": [
+            "name:Dispel Evil",
+            "type:staff",
+            "graphics:_:d",
+            "level:50",
+            "weight:50",
+            "cost:1200",
+            "alloc:50:50 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:4+d3",
+            "power:9",
+            "effect:PROJECT_LOS:DISP_EVIL:0:1",
+            "dice:60"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4350-L4362",
+            "src/effect-handler-attack.c#L1088-L1112",
+            "src/project-mon.c#L855-L861",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Earthquakes",
+          "kind": "ordinary",
+          "wp_id": 4801,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/earthquakes/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4172,
+            4183
+          ],
+          "directives": [
+            "name:Earthquakes",
+            "type:staff",
+            "graphics:_:d",
+            "level:40",
+            "weight:50",
+            "cost:350",
+            "alloc:20:40 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:3+d5",
+            "power:5",
+            "effect:EARTHQUAKE:NONE:10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4172-L4183",
+            "src/effect-handler-attack.c#L1290-L1350",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Haste Monsters",
+          "kind": "ordinary",
+          "wp_id": 4799,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/haste-monsters/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4141,
+            4153
+          ],
+          "directives": [
+            "name:Haste Monsters",
+            "type:staff",
+            "graphics:_:d",
+            "level:10",
+            "weight:50",
+            "cost:0",
+            "alloc:10:10 to 40",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:8+d8",
+            "power:0",
+            "effect:PROJECT_LOS:MON_SPEED",
+            "dice:50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4141-L4153",
+            "src/effect-handler-attack.c#L1088-L1112",
+            "src/project-mon.c#L940-L945",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Healing",
+          "kind": "ordinary",
+          "wp_id": 4807,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/healing/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4327,
+            4345
+          ],
+          "directives": [
+            "name:Healing",
+            "type:staff",
+            "graphics:_:d",
+            "level:70",
+            "weight:50",
+            "cost:5000",
+            "alloc:10:70 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:1+d2",
+            "power:12",
+            "effect:HEAL_HP",
+            "dice:300+m35",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:POISONED",
+            "effect:CURE:STUN",
+            "effect:CURE:AMNESIA",
+            "effect:CURE:CONFUSED"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4327-L4345",
+            "src/effect-handler-attack.c#L201-L235",
+            "src/effect-handler-general.c#L548-L570",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Holiness",
+          "kind": "ordinary",
+          "wp_id": 4814,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/holiness/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4391,
+            4418
+          ],
+          "directives": [
+            "name:Holiness",
+            "type:staff",
+            "graphics:_:d",
+            "level:70",
+            "weight:50",
+            "cost:3500",
+            "alloc:20:70 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:2d2",
+            "power:12",
+            "effect:PROJECT_LOS:DISP_EVIL:0:1",
+            "dice:120",
+            "effect:HEAL_HP",
+            "dice:50",
+            "effect:TIMED_INC:PROTEVIL",
+            "dice:$B+1d25",
+            "expr:B:PLAYER_LEVEL:* 3",
+            "effect:CURE:POISONED",
+            "effect:CURE:TERROR",
+            "effect:CURE:AFRAID",
+            "effect:CURE:STUN",
+            "effect:CURE:CUT",
+            "effect:CURE:SLOW",
+            "effect:CURE:BLIND",
+            "effect:CURE:CONFUSED",
+            "effect:CURE:IMAGE",
+            "effect:CURE:AMNESIA"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4391-L4418",
+            "src/effect-handler-attack.c#L1088-L1112",
+            "src/effect-handler-attack.c#L201-L235",
+            "src/effect-handler-general.c#L575-L645",
+            "src/effect-handler-general.c#L548-L570",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Light",
+          "kind": "ordinary",
+          "wp_id": 4815,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/light/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4423,
+            4436
+          ],
+          "directives": [
+            "name:Light",
+            "type:staff",
+            "graphics:_:d",
+            "level:5",
+            "weight:50",
+            "cost:250",
+            "alloc:30:5 to 80",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:8+d20",
+            "power:4",
+            "effect:LIGHT_AREA",
+            "effect:SPHERE:LIGHT_WEAK:2",
+            "dice:2d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4423-L4436",
+            "src/effect-handler-general.c#L3022-L3037",
+            "src/effect-handler-attack.c#L571-L589",
+            "lib/gamedata/projection.txt#L473-L480",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Mapping",
+          "kind": "ordinary",
+          "wp_id": 4812,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/mapping/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4274,
+            4286
+          ],
+          "directives": [
+            "name:Mapping",
+            "type:staff",
+            "graphics:_:d",
+            "level:20",
+            "weight:50",
+            "cost:600",
+            "alloc:40:10 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:5+d5",
+            "power:10",
+            "effect:MAP_AREA",
+            "effect-yx:22:40"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4274-L4286",
+            "src/effect-handler-general.c#L1200-L1253",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Power",
+          "kind": "ordinary",
+          "wp_id": 4813,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/power/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4377,
+            4389
+          ],
+          "directives": [
+            "name:Power",
+            "type:staff",
+            "graphics:_:d",
+            "level:70",
+            "weight:50",
+            "cost:4000",
+            "alloc:20:70 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:1+d3",
+            "power:11",
+            "effect:PROJECT_LOS:DISP_ALL:0:1",
+            "dice:120"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4377-L4389",
+            "src/effect-handler-attack.c#L1088-L1112",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Remove Curse",
+          "kind": "ordinary",
+          "wp_id": 4818,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/remove-curse/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4480,
+            4492
+          ],
+          "directives": [
+            "name:Remove Curse",
+            "type:staff",
+            "graphics:_:d",
+            "level:40",
+            "weight:50",
+            "cost:1500",
+            "alloc:20:40 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:4+d3",
+            "power:13",
+            "effect:REMOVE_CURSE",
+            "dice:35+d30"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4480-L4492",
+            "src/effect-handler-general.c#L1050-L1084",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Sleep Monsters",
+          "kind": "ordinary",
+          "wp_id": 4800,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/sleep-monsters/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4228,
+            4241
+          ],
+          "directives": [
+            "name:Sleep Monsters",
+            "type:staff",
+            "graphics:_:d",
+            "level:10",
+            "weight:50",
+            "cost:700",
+            "alloc:20:10 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:6+d5",
+            "power:8",
+            "effect:PROJECT_LOS_AWARE:SLEEP_ALL",
+            "dice:$B",
+            "expr:B:PLAYER_LEVEL:* 10 + 500"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4228-L4241",
+            "src/effect-handler-attack.c#L1125-L1157",
+            "src/project-mon.c#L875-L887",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Slow Monsters",
+          "kind": "ordinary",
+          "wp_id": 4802,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/slow-monsters/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4214,
+            4226
+          ],
+          "directives": [
+            "name:Slow Monsters",
+            "type:staff",
+            "graphics:_:d",
+            "level:20",
+            "weight:50",
+            "cost:800",
+            "alloc:20:10 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:4+d4",
+            "power:7",
+            "effect:PROJECT_LOS:MON_SLOW",
+            "dice:10+1d10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4214-L4226",
+            "src/effect-handler-attack.c#L1088-L1112",
+            "src/project-mon.c#L947-L955",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Speed",
+          "kind": "ordinary",
+          "wp_id": 4819,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/speed/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4466,
+            4478
+          ],
+          "directives": [
+            "name:Speed",
+            "type:staff",
+            "graphics:_:d",
+            "level:40",
+            "weight:50",
+            "cost:2000",
+            "alloc:20:40 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:4+d3",
+            "power:10",
+            "effect:TIMED_INC:FAST:0:5",
+            "dice:20+2d10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4466-L4478",
+            "src/effect-handler-general.c#L575-L645",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Starlight",
+          "kind": "ordinary",
+          "wp_id": 4820,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/starlight/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4438,
+            4450
+          ],
+          "directives": [
+            "name:Starlight",
+            "type:staff",
+            "graphics:_:d",
+            "level:20",
+            "weight:50",
+            "cost:800",
+            "alloc:20:20 to 80",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:6+d5",
+            "power:5",
+            "effect:STAR:LIGHT",
+            "dice:6d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4438-L4450",
+            "src/effect-handler-attack.c#L1032-L1054",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Summoning",
+          "kind": "ordinary",
+          "wp_id": 4797,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/summoning/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4127,
+            4139
+          ],
+          "directives": [
+            "name:Summoning",
+            "type:staff",
+            "graphics:_:d",
+            "level:10",
+            "weight:50",
+            "cost:0",
+            "alloc:10:10 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:2d3",
+            "power:0",
+            "effect:SUMMON:ANY",
+            "dice:1d3"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4127-L4139",
+            "src/effect-handler-general.c#L2240-L2318",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of Teleportation",
+          "kind": "ordinary",
+          "wp_id": 4816,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/teleportation/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4452,
+            4464
+          ],
+          "directives": [
+            "name:Teleportation",
+            "type:staff",
+            "graphics:_:d",
+            "level:20",
+            "weight:50",
+            "cost:2000",
+            "alloc:50:20 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:5+d4",
+            "power:6",
+            "effect:TELEPORT",
+            "dice:M60"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4452-L4464",
+            "src/effect-handler-general.c#L2506-L2587",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        },
+        {
+          "item": "Staff of the Magi",
+          "kind": "ordinary",
+          "wp_id": 4817,
+          "status": "draft",
+          "planned_path": "/angband-catalog/staffs/the-magi/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4494,
+            4506
+          ],
+          "directives": [
+            "name:the Magi",
+            "type:staff",
+            "graphics:_:d",
+            "level:70",
+            "weight:50",
+            "cost:4500",
+            "alloc:10:70 to 100",
+            "attack:1d2:0:0",
+            "armor:0:0",
+            "charges:2+1d2",
+            "power:20",
+            "effect:RESTORE_STAT:INT",
+            "effect:RESTORE_MANA"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4494-L4506",
+            "src/effect-handler-general.c#L772-L807",
+            "src/effect-handler-general.c#L1028-L1048",
+            "lib/gamedata/object_base.txt#L132-L135",
+            "lib/gamedata/flavor.txt#L153",
+            "src/cmd-obj.c#L764-L791",
+            "src/obj-make.c#L845-L851"
+          ]
+        }
+      ],
+      "verification_notes": [
+        "24 native Staffs; no fixed artifact uses a staff base. The asterisks in *Destruction* are part of the name, not a rarity marker.",
+        "Staffs spend stored charges rather than recharging by waiting. Access-level, spell-resistance, and observed effect details are stated per native source."
+      ]
     }
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Staffs",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "25 native rod details verified in WordPress QA edit and rendered contexts, with an alphabetical overview roster and a scoped sidebar read back. Cumulative native details: 424; separate approved enhancement tracked independently. No gameplay or production changes.",
+  "verification": "24 native staff details verified in WordPress QA edit and rendered contexts, with an alphabetical overview roster and a scoped sidebar read back. Cumulative native details: 448; separate approved enhancement tracked independently. No gameplay or production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -28160,24 +29180,20 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Rods",
-    "linked_drafts": 25,
-    "sidebar_content_hash": "e71d40fed766237459b1e92f30f96e77b9210518",
+    "title": "Staffs",
+    "linked_drafts": 24,
+    "sidebar_content_hash": "a1861bfa8e80204f5c0270c53234a205516e8b68",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "sources": [
       "lib/gamedata/object.txt",
-      "src/effect-handler-attack.c",
+      "src/effect-handler-general.c",
       "lib/gamedata/object_base.txt",
       "lib/gamedata/flavor.txt",
       "src/cmd-obj.c",
-      "src/obj-util.c",
-      "src/game-world.c",
-      "src/list-effects.h",
-      "src/effect-handler-general.c",
-      "src/project-feat.c",
+      "src/obj-make.c",
+      "src/effect-handler-attack.c",
       "src/project-mon.c",
-      "src/effects.c",
-      "lib/gamedata/constants.txt"
+      "lib/gamedata/projection.txt"
     ],
     "dated": "2026-12-18"
   },
