@@ -31480,16 +31480,406 @@
         "24 native Staffs; no fixed artifact uses a staff base. The asterisks in *Destruction* are part of the name, not a rarity marker.",
         "Staffs spend stored charges rather than recharging by waiting. Access-level, spell-resistance, and observed effect details are stated per native source."
       ]
+    },
+    {
+      "class": "Spells",
+      "parent_id": 1891,
+      "articles": 27,
+      "records": [
+        {
+          "identity": "Druid:Creature Dominion:Bear Form",
+          "item": "Bear Form (Druid)",
+          "wp_id": 5030,
+          "slug": "druid-creature-dominion-bear-form",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            592,
+            595
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Creature Dominion:Become Pukel-man",
+          "item": "Become Pukel-man (Druid)",
+          "wp_id": 5032,
+          "slug": "druid-creature-dominion-become-pukel-man",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            584,
+            586
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Lesser Charms:Confuse Monster",
+          "item": "Confuse Monster (Druid)",
+          "wp_id": 5020,
+          "slug": "druid-lesser-charms-confuse-monster",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            509,
+            513
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Gifts of Nature:Cure Poison",
+          "item": "Cure Poison (Druid)",
+          "wp_id": 5022,
+          "slug": "druid-gifts-of-nature-cure-poison",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            525,
+            527
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Lesser Charms:Detect Life",
+          "item": "Detect Life (Druid)",
+          "wp_id": 5017,
+          "slug": "druid-lesser-charms-detect-life",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            488,
+            491
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Creature Dominion:Eagle's Flight",
+          "item": "Eagle's Flight (Druid)",
+          "wp_id": 5031,
+          "slug": "druid-creature-dominion-eagles-flight",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            588,
+            590
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Gifts of Nature:Earth Rising",
+          "item": "Earth Rising (Druid)",
+          "wp_id": 5023,
+          "slug": "druid-gifts-of-nature-earth-rising",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            559,
+            564
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Lesser Charms:Fox Form",
+          "item": "Fox Form (Druid)",
+          "wp_id": 5015,
+          "slug": "druid-lesser-charms-fox-form",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            493,
+            496
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Nature Craft:Haste Self",
+          "item": "Haste Self (Druid)",
+          "wp_id": 5033,
+          "slug": "druid-nature-craft-haste-self",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            609,
+            613
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Nature Craft:Herbal Curing",
+          "item": "Herbal Curing (Druid)",
+          "wp_id": 5038,
+          "slug": "druid-nature-craft-herbal-curing",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            630,
+            638
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Wild Forces:Ice Storm",
+          "item": "Ice Storm (Druid)",
+          "wp_id": 5040,
+          "slug": "druid-wild-forces-ice-storm",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            664,
+            668
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Gifts of Nature:Lightning Strike",
+          "item": "Lightning Strike (Druid)",
+          "wp_id": 5026,
+          "slug": "druid-gifts-of-nature-lightning-strike",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            548,
+            557
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Creature Dominion:Mass Sleep",
+          "item": "Mass Sleep (Druid)",
+          "wp_id": 5028,
+          "slug": "druid-creature-dominion-mass-sleep",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            577,
+            582
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Wild Forces:Meteor Swarm",
+          "item": "Meteor Swarm (Druid)",
+          "wp_id": 5037,
+          "slug": "druid-wild-forces-meteor-swarm",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            644,
+            655
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Nature Craft:Rapid Regeneration",
+          "item": "Rapid Regeneration (Druid)",
+          "wp_id": 5036,
+          "slug": "druid-nature-craft-rapid-regeneration",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            624,
+            628
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Lesser Charms:Remove Hunger",
+          "item": "Remove Hunger (Druid)",
+          "wp_id": 5016,
+          "slug": "druid-lesser-charms-remove-hunger",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            498,
+            501
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Gifts of Nature:Resist Poison",
+          "item": "Resist Poison (Druid)",
+          "wp_id": 5024,
+          "slug": "druid-gifts-of-nature-resist-poison",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            529,
+            532
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Nature Craft:Revitalize",
+          "item": "Revitalize (Druid)",
+          "wp_id": 5035,
+          "slug": "druid-nature-craft-revitalize",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            615,
+            622
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Wild Forces:Rift",
+          "item": "Rift (Druid)",
+          "wp_id": 5034,
+          "slug": "druid-wild-forces-rift",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            657,
+            662
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Wild Forces:River of Lightning",
+          "item": "River of Lightning (Druid)",
+          "wp_id": 5039,
+          "slug": "druid-wild-forces-river-of-lightning",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            679,
+            683
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Gifts of Nature:Sense Surroundings",
+          "item": "Sense Surroundings (Druid)",
+          "wp_id": 5025,
+          "slug": "druid-gifts-of-nature-sense-surroundings",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            541,
+            546
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Lesser Charms:Slow Monster",
+          "item": "Slow Monster (Druid)",
+          "wp_id": 5018,
+          "slug": "druid-lesser-charms-slow-monster",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            515,
+            519
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Lesser Charms:Stinking Cloud",
+          "item": "Stinking Cloud (Druid)",
+          "wp_id": 5019,
+          "slug": "druid-lesser-charms-stinking-cloud",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            503,
+            507
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Creature Dominion:Trance",
+          "item": "Trance (Druid)",
+          "wp_id": 5027,
+          "slug": "druid-creature-dominion-trance",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            570,
+            575
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Nature Craft:Tremor",
+          "item": "Tremor (Druid)",
+          "wp_id": 5029,
+          "slug": "druid-nature-craft-tremor",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            601,
+            607
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Gifts of Nature:Turn Stone to Mud",
+          "item": "Turn Stone to Mud (Druid)",
+          "wp_id": 5021,
+          "slug": "druid-gifts-of-nature-turn-stone-to-mud",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            534,
+            539
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Druid:Wild Forces:Volcanic Eruption",
+          "item": "Volcanic Eruption (Druid)",
+          "wp_id": 5041,
+          "slug": "druid-wild-forces-volcanic-eruption",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            670,
+            677
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        }
+      ],
+      "batches": [
+        "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+      ],
+      "state": "partially-linked-source-verified-drafts",
+      "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (163 class-specific records)",
+    "Spells (136 remaining class-specific records; continue with Mage, then Priest and Necromancer)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "Polearms: 16 ordinary and 19 fixed native drafts verified in WordPress QA edit and rendered contexts, with source-backed overview and scoped sidebar. Cumulative native details: 540. No production changes.",
+  "verification": "27 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 567. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -32093,7 +32483,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "Overview and roster present; individual detail rollout queued."
+      "state": "27 linked native Spell details; remaining class records queued.",
+      "linked_detail_drafts": 27,
+      "remaining_detail_drafts": 136
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -32597,11 +32989,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Polearms",
-    "linked_drafts": 35,
-    "sidebar_content_hash": "8db579383e315c803ae481efee05ca0e23e9d4ab",
+    "title": "Druid spell details",
+    "linked_drafts": 27,
+    "sidebar_content_hash": "1204fe9add962e473b937543dd76b5c0072b076e",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
-    "dated": "2026-12-18"
+    "dated": "2026-12-18",
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
