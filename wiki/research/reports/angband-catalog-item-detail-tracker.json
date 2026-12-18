@@ -31484,7 +31484,7 @@
     {
       "class": "Spells",
       "parent_id": 1891,
-      "articles": 83,
+      "articles": 111,
       "records": [
         {
           "identity": "Druid:Creature Dominion:Bear Form",
@@ -32647,26 +32647,419 @@
           "kind": "spell",
           "status": "draft",
           "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Novice's Handbook:Call Light",
+          "item": "Call Light (Priest)",
+          "wp_id": 5119,
+          "slug": "priest-novices-handbook-call-light",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            727,
+            734
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Novice's Handbook:Detect Evil",
+          "item": "Detect Evil (Priest)",
+          "wp_id": 5120,
+          "slug": "priest-novices-handbook-detect-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            736,
+            740
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Novice's Handbook:Minor Healing",
+          "item": "Minor Healing (Priest)",
+          "wp_id": 5123,
+          "slug": "priest-novices-handbook-minor-healing",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            742,
+            752
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Novice's Handbook:Bless",
+          "item": "Bless (Priest)",
+          "wp_id": 5122,
+          "slug": "priest-novices-handbook-bless",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            754,
+            760
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Novice's Handbook:Sense Invisible",
+          "item": "Sense Invisible (Priest)",
+          "wp_id": 5125,
+          "slug": "priest-novices-handbook-sense-invisible",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            762,
+            765
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Novice's Handbook:Heroism",
+          "item": "Heroism (Priest)",
+          "wp_id": 5124,
+          "slug": "priest-novices-handbook-heroism",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            767,
+            777
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Cleansing Power:Orb of Draining",
+          "item": "Orb of Draining (Priest)",
+          "wp_id": 5121,
+          "slug": "priest-cleansing-power-orb-of-draining",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            783,
+            790
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Cleansing Power:Spear of Light",
+          "item": "Spear of Light (Priest)",
+          "wp_id": 5127,
+          "slug": "priest-cleansing-power-spear-of-light",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            792,
+            796
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Cleansing Power:Dispel Undead",
+          "item": "Dispel Undead (Priest)",
+          "wp_id": 5126,
+          "slug": "priest-cleansing-power-dispel-undead",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            798,
+            802
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Cleansing Power:Dispel Evil",
+          "item": "Dispel Evil (Priest)",
+          "wp_id": 5128,
+          "slug": "priest-cleansing-power-dispel-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            804,
+            808
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Cleansing Power:Protection from Evil",
+          "item": "Protection from Evil (Priest)",
+          "wp_id": 5133,
+          "slug": "priest-cleansing-power-protection-from-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            810,
+            816
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Cleansing Power:Remove Curse",
+          "item": "Remove Curse (Priest)",
+          "wp_id": 5134,
+          "slug": "priest-cleansing-power-remove-curse",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            818,
+            824
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Healing and Sanctuary:Portal",
+          "item": "Portal (Priest)",
+          "wp_id": 5130,
+          "slug": "priest-healing-and-sanctuary-portal",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            830,
+            834
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Healing and Sanctuary:Remembrance",
+          "item": "Remembrance (Priest)",
+          "wp_id": 5129,
+          "slug": "priest-healing-and-sanctuary-remembrance",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            836,
+            838
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Healing and Sanctuary:Word of Recall",
+          "item": "Word of Recall (Priest)",
+          "wp_id": 5135,
+          "slug": "priest-healing-and-sanctuary-word-of-recall",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            840,
+            848
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Healing and Sanctuary:Healing",
+          "item": "Healing (Priest)",
+          "wp_id": 5136,
+          "slug": "priest-healing-and-sanctuary-healing",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            850,
+            858
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Healing and Sanctuary:Restoration",
+          "item": "Restoration (Priest)",
+          "wp_id": 5138,
+          "slug": "priest-healing-and-sanctuary-restoration",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            860,
+            866
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Healing and Sanctuary:Clairvoyance",
+          "item": "Clairvoyance (Priest)",
+          "wp_id": 5137,
+          "slug": "priest-healing-and-sanctuary-clairvoyance",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            868,
+            871
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Battle Blessings:Enchant Weapon",
+          "item": "Enchant Weapon (Priest)",
+          "wp_id": 5141,
+          "slug": "priest-battle-blessings-enchant-weapon",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            877,
+            880
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Battle Blessings:Enchant Armour",
+          "item": "Enchant Armour (Priest)",
+          "wp_id": 5140,
+          "slug": "priest-battle-blessings-enchant-armour",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            882,
+            885
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Battle Blessings:Smite Evil",
+          "item": "Smite Evil (Priest)",
+          "wp_id": 5139,
+          "slug": "priest-battle-blessings-smite-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            887,
+            890
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Battle Blessings:Glyph of Warding",
+          "item": "Glyph of Warding (Priest)",
+          "wp_id": 5143,
+          "slug": "priest-battle-blessings-glyph-of-warding",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            892,
+            900
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Battle Blessings:Demon Bane",
+          "item": "Demon Bane (Priest)",
+          "wp_id": 5142,
+          "slug": "priest-battle-blessings-demon-bane",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            902,
+            905
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Wrath of the Valar:Banish Evil",
+          "item": "Banish Evil (Priest)",
+          "wp_id": 5145,
+          "slug": "priest-wrath-of-the-valar-banish-evil",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            911,
+            914
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Wrath of the Valar:Word of Destruction",
+          "item": "Word of Destruction (Priest)",
+          "wp_id": 5148,
+          "slug": "priest-wrath-of-the-valar-word-of-destruction",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            916,
+            923
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Wrath of the Valar:Holy Word",
+          "item": "Holy Word (Priest)",
+          "wp_id": 5146,
+          "slug": "priest-wrath-of-the-valar-holy-word",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            925,
+            937
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Wrath of the Valar:Spear of Oromë",
+          "item": "Spear of Oromë (Priest)",
+          "wp_id": 5147,
+          "slug": "priest-wrath-of-the-valar-spear-of-orome",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            939,
+            943
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Priest:Wrath of the Valar:Light of Manwë",
+          "item": "Light of Manwë (Priest)",
+          "wp_id": 5144,
+          "slug": "priest-wrath-of-the-valar-light-of-manwe",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            945,
+            952
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
         }
       ],
       "batches": [
         "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json",
-        "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
       ],
       "state": "partially-linked-source-verified-drafts",
       "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (80 remaining class-specific records; continue with Priest, then Paladin and Rogue)",
+    "Spells (52 remaining class-specific records; continue with Paladin and Rogue)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "26 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 623. No production changes.",
+  "verification": "28 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 651. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -33270,9 +33663,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "83 linked native Spell details; remaining class records queued.",
-      "linked_detail_drafts": 83,
-      "remaining_detail_drafts": 80
+      "state": "111 linked native Spell details; remaining class records queued.",
+      "linked_detail_drafts": 111,
+      "remaining_detail_drafts": 52
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -33776,12 +34169,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Necromancer spell details",
-    "linked_drafts": 26,
-    "sidebar_content_hash": "9b8baf276aae862b30a9ca02a83d28ed384d02b9",
+    "title": "Priest spell details",
+    "linked_drafts": 28,
+    "sidebar_content_hash": "6577991b98ed620123ba43cf1b83b9eeee72ceb1",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18",
-    "source_artifact": "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json"
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
