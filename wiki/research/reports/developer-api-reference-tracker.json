@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T21:09:03.672Z",
+  "verified_at": "2026-12-18T21:42:11.513Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "03b3ede1ed0d857e76c0071dde749d40a6e76d2a",
+    "sidebar_hash": "9f947c01a8a18dbd7b60f5c795f12f7ec99fb839",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "03b3ede1ed0d857e76c0071dde749d40a6e76d2a"
+    "sidebar_content_hash": "9f947c01a8a18dbd7b60f5c795f12f7ec99fb839"
   },
   "legacy_templates": {
     "888": "article",
@@ -1048,6 +1048,110 @@
           "AngbandOS.Core.Expressions/EqualsInfixExpression.cs",
           "AngbandOS.Core.Expressions/ExpressionParser.cs"
         ]
+      },
+      {
+        "title": "IdentifierExpression",
+        "slug": "identifier-expression",
+        "wp_id": 5271,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5271&preview=true",
+        "status": "draft",
+        "members": 6,
+        "source_artifact": "wiki/api-reference/identifier-and-infix-expressions-api.json",
+        "SourceCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "VerifiedCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "source_files": [
+          "AngbandOS.Core.Expressions/IdentifierExpression.cs",
+          "AngbandOS.Core.Expressions/IdentifierFactorParser.cs",
+          "AngbandOS.Core.Expressions/ParenthesisExpression.cs"
+        ]
+      },
+      {
+        "title": "AdditionInfixExpression",
+        "slug": "addition-infix-expression",
+        "wp_id": 5273,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5273&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/identifier-and-infix-expressions-api.json",
+        "SourceCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "VerifiedCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "source_files": [
+          "AngbandOS.Core.Expressions/AdditionInfixExpression.cs",
+          "AngbandOS.Core.Expressions/AdditionInfixOperator.cs"
+        ]
+      },
+      {
+        "title": "SubtractionInfixExpression",
+        "slug": "subtraction-infix-expression",
+        "wp_id": 5272,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5272&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/identifier-and-infix-expressions-api.json",
+        "SourceCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "VerifiedCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "source_files": [
+          "AngbandOS.Core.Expressions/SubtractionInfixExpression.cs",
+          "AngbandOS.Core.Expressions/SubtractionInfixOperator.cs"
+        ]
+      },
+      {
+        "title": "MultiplicationInfixExpression",
+        "slug": "multiplication-infix-expression",
+        "wp_id": 5275,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5275&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/identifier-and-infix-expressions-api.json",
+        "SourceCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "VerifiedCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "source_files": [
+          "AngbandOS.Core.Expressions/MultiplicationInfixExpression.cs",
+          "AngbandOS.Core.Expressions/MultiplicationInfixOperator.cs"
+        ]
+      },
+      {
+        "title": "DivisionInfixExpression",
+        "slug": "division-infix-expression",
+        "wp_id": 5274,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5274&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/identifier-and-infix-expressions-api.json",
+        "SourceCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "VerifiedCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "source_files": [
+          "AngbandOS.Core.Expressions/DivisionInfixExpression.cs",
+          "AngbandOS.Core.Expressions/DivisionInfixOperator.cs",
+          "AngbandOS.Core.Expressions/MinimizeOptions.cs"
+        ]
+      },
+      {
+        "title": "EqualsInfixExpression",
+        "slug": "equals-infix-expression",
+        "wp_id": 5276,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5276&preview=true",
+        "status": "draft",
+        "members": 6,
+        "source_artifact": "wiki/api-reference/identifier-and-infix-expressions-api.json",
+        "SourceCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "VerifiedCommitSha": "1a3a1591869499af33bf566dca864c55b882e5d3",
+        "source_files": [
+          "AngbandOS.Core.Expressions/EqualsInfixExpression.cs",
+          "AngbandOS.Core.Expressions/EqualsInfixOperator.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -1056,12 +1160,11 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "IdentifierExpression",
-      "AdditionInfixExpression",
-      "SubtractionInfixExpression",
-      "MultiplicationInfixExpression",
-      "DivisionInfixExpression",
-      "EqualsInfixExpression"
+      "CartesianProduct",
+      "DeepComparer",
+      "IdentifiedAndUsedResult",
+      "ExpiringDictionary",
+      "StringLibrary"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -1076,16 +1179,17 @@
       "wiki/api-reference/game-configuration-and-support-api.json",
       "wiki/api-reference/viewport-cues-and-converters-api.json",
       "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
-      "wiki/api-reference/identifier-symbol-and-infix-operators-api.json"
+      "wiki/api-reference/identifier-symbol-and-infix-operators-api.json",
+      "wiki/api-reference/identifier-and-infix-expressions-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/identifier-symbol-and-infix-operators-api.json",
-      "verified_at": "2026-12-18T21:09:03.672Z",
-      "new_types": 8,
-      "new_members": 24,
-      "type_count": 54,
-      "member_count": 507,
-      "scope": "Identifier matching, character-set lookup, signed parenthesis behavior, and five concrete infix operator factories in the Expressions project. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
+      "source": "wiki/api-reference/identifier-and-infix-expressions-api.json",
+      "verified_at": "2026-12-18T21:42:11.513Z",
+      "new_types": 6,
+      "new_members": 40,
+      "type_count": 60,
+      "member_count": 547,
+      "scope": "Identifier value and sign dispatch, numeric arithmetic evaluation and minimization, and exactly typed equality. Scope ends with the reusable expression assembly; checked provider forwarding, integer-vs-decimal results, sign and identity shortcuts, decimal flooring precedence, and preserved symbolic nodes. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
