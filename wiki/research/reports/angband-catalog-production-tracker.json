@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "parent_page": 1679,
   "queue_state": "ready-for-editorial-review",
   "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
@@ -292,6 +292,35 @@
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L4974"
         }
       ]
+    },
+    {
+      "title": "Dungeons",
+      "page_id": 4188,
+      "state": "qa-draft-linked",
+      "canonical_slug": "dungeons",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4188&preview=true",
+      "sources": [
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/constants.txt#L89-L107",
+          "label": "World depth and dungeon dimensions"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/dungeon_profile.txt",
+          "label": "Named level-generation profiles"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/quest.txt",
+          "label": "Required encounters"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/docs/guide.rst#L16-L24",
+          "label": "Player guide objectives"
+        }
+      ],
+      "individual_article_rollout": {
+        "linked": 1,
+        "remaining": 0
+      }
     },
     {
       "title": "Flasks and Fuel",
@@ -838,6 +867,56 @@
           "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L665-L824"
         }
       ]
+    },
+    {
+      "title": "Towns",
+      "page_id": 4189,
+      "state": "qa-draft-linked",
+      "canonical_slug": "towns",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4189&preview=true",
+      "sources": [
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/gen-cave.c#L2590-L2695",
+          "label": "Town layout, stairs and resident generation"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/constants.txt#L23-L27",
+          "label": "Day and night resident counts"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/constants.txt#L103-L113",
+          "label": "World grid dimensions"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/dungeon_profile.txt#L68-L74",
+          "label": "Town generation profile"
+        }
+      ],
+      "individual_article_rollout": {
+        "linked": 1,
+        "remaining": 0
+      }
+    },
+    {
+      "title": "Vaults",
+      "page_id": 4191,
+      "state": "qa-draft-linked",
+      "canonical_slug": "vaults",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4191&preview=true",
+      "sources": [
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/vault.txt",
+          "label": "Vault records"
+        },
+        {
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/gen-room.c#L1712-L1730",
+          "label": "Vault placement and rating"
+        }
+      ],
+      "individual_article_rollout": {
+        "linked": 0,
+        "remaining": 96
+      }
     },
     {
       "title": "Wands",

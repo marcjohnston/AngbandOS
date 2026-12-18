@@ -170,33 +170,36 @@ Angband Catalog is the public name for the AngbandOS Default Configuration Catal
 | 11 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
 | 12 | Divine Books | Indexes physical books of the native divine realm, preserving each class assignment. |
 | 13 | Dragon Armor | Indexes native dragon armor and their distinct source-backed entries. |
-| 14 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
-| 15 | Food | Indexes native food kinds and their distinct source-backed entries. |
-| 16 | Gems and Metals | Lists native gems and metals that are collected as money, including gold. |
-| 17 | Gloves | Indexes native gloves and their distinct source-backed entries. |
-| 18 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
-| 19 | Hafted Weapons | Lists native hafted weapon kinds, including whips, flails, maces, and hammers. |
-| 20 | Hard Armor | Indexes native hard armor and their distinct source-backed entries. |
-| 21 | Helms | Indexes native helms and their distinct source-backed entries. |
-| 22 | Light Sources | Lists torches, lanterns, and other light sources. |
-| 23 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
-| 24 | Mushrooms | Indexes native mushroom kinds and their distinct source-backed entries. |
-| 25 | Nature Books | Indexes physical books of the native nature realm, preserving each class assignment. |
-| 26 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
-| 27 | Potions | Lists and describes the potions available in the game. |
-| 28 | Quests | Catalogs configured quests, types, objectives and rewards. |
-| 29 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
-| 30 | Rings | Lists the game's rings and their properties. |
-| 31 | Rods | Lists and describes the rods available in the game. |
-| 32 | Scrolls | Lists and describes the scrolls available in the game. |
-| 33 | Shadow Books | Indexes physical books of the native shadow realm, preserving each class assignment. |
-| 34 | Shields | Indexes native shields and their distinct source-backed entries. |
-| 35 | Soft Armor | Indexes native soft armor and their distinct source-backed entries. |
-| 36 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
-| 37 | Staffs | Lists and describes the staffs available in the game. |
-| 38 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
-| 39 | Swords | Lists native sword kinds, including daggers and other blades. |
-| 40 | Wands | Lists and describes the wands available in the game. |
+| 14 | Dungeons | Indexes the native dungeon and distinguishes level-generation profiles from separate dungeons. |
+| 15 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
+| 16 | Food | Indexes native food kinds and their distinct source-backed entries. |
+| 17 | Gems and Metals | Lists native gems and metals that are collected as money, including gold. |
+| 18 | Gloves | Indexes native gloves and their distinct source-backed entries. |
+| 19 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
+| 20 | Hafted Weapons | Lists native hafted weapon kinds, including whips, flails, maces, and hammers. |
+| 21 | Hard Armor | Indexes native hard armor and their distinct source-backed entries. |
+| 22 | Helms | Indexes native helms and their distinct source-backed entries. |
+| 23 | Light Sources | Lists torches, lanterns, and other light sources. |
+| 24 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
+| 25 | Mushrooms | Indexes native mushroom kinds and their distinct source-backed entries. |
+| 26 | Nature Books | Indexes physical books of the native nature realm, preserving each class assignment. |
+| 27 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
+| 28 | Potions | Lists and describes the potions available in the game. |
+| 29 | Quests | Catalogs configured quests, types, objectives and rewards. |
+| 30 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
+| 31 | Rings | Lists the game's rings and their properties. |
+| 32 | Rods | Lists and describes the rods available in the game. |
+| 33 | Scrolls | Lists and describes the scrolls available in the game. |
+| 34 | Shadow Books | Indexes physical books of the native shadow realm, preserving each class assignment. |
+| 35 | Shields | Indexes native shields and their distinct source-backed entries. |
+| 36 | Soft Armor | Indexes native soft armor and their distinct source-backed entries. |
+| 37 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
+| 38 | Staffs | Lists and describes the staffs available in the game. |
+| 39 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
+| 40 | Swords | Lists native sword kinds, including daggers and other blades. |
+| 41 | Towns | Indexes the single native surface town, distinct from stores and Game Designer town definitions. |
+| 42 | Vaults | Indexes named native lesser, medium, and greater vault layouts; excludes records classified as Interesting room. |
+| 43 | Wands | Lists and describes the wands available in the game. |
 
 ### 7. Game Designer
 

@@ -21242,6 +21242,58 @@
           "structured_rendered_rows": 19
         }
       ]
+    },
+    {
+      "class": "Dungeons",
+      "parent_id": 4188,
+      "articles": 1,
+      "remaining": 0,
+      "state": "all-native-record-detail-drafts-verified",
+      "records": [
+        {
+          "item": "The Dungeon",
+          "kind": "ordinary",
+          "wp_id": 4190,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dungeons/the-dungeon/",
+          "source_anchors": [
+            "lib/gamedata/constants.txt#L89-L107",
+            "lib/gamedata/dungeon_profile.txt",
+            "lib/gamedata/quest.txt",
+            "docs/guide.rst#L16-L24"
+          ]
+        }
+      ]
+    },
+    {
+      "class": "Towns",
+      "parent_id": 4189,
+      "articles": 1,
+      "remaining": 0,
+      "state": "all-native-record-detail-drafts-verified",
+      "records": [
+        {
+          "item": "Town",
+          "kind": "ordinary",
+          "wp_id": 4193,
+          "status": "draft",
+          "planned_path": "/angband-catalog/towns/town/",
+          "source_anchors": [
+            "src/gen-cave.c#L2590-L2695",
+            "lib/gamedata/constants.txt#L23-L27",
+            "lib/gamedata/constants.txt#L103-L113",
+            "lib/gamedata/dungeon_profile.txt#L68-L74"
+          ]
+        }
+      ]
+    },
+    {
+      "class": "Vaults",
+      "parent_id": 4191,
+      "articles": 0,
+      "remaining": 96,
+      "state": "linked-class-index-native-roster-verified-detail-drafts-pending",
+      "records": []
     }
   ],
   "queue_next": [
@@ -21250,7 +21302,8 @@
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
-    "Reconcile fixed artifact item-class filing and other native entries/exclusions"
+    "Reconcile fixed artifact item-class filing and other native entries/exclusions",
+    "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
   "verification": "Twenty physical books across four realms verified in WordPress QA, with each class’s actual spell roster. Exact raw and REST-rendered articles, all four indexes and scoped sidebar verified. No runtime or signed-in visual tests; no production changes.",
   "property_details_rollout": {
@@ -21869,6 +21922,494 @@
         3878,
         3880
       ]
+    },
+    "vaults": {
+      "source": "lib/gamedata/vault.txt",
+      "native_records": 96,
+      "excluded_interesting_rooms": 66,
+      "records": [
+        {
+          "name": "Round",
+          "line": 83,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Octagon1",
+          "line": 104,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Octagon2",
+          "line": 129,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Square1",
+          "line": 150,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Square2",
+          "line": 171,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Planet X",
+          "line": 194,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Turnabout",
+          "line": 216,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Cross",
+          "line": 237,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Central",
+          "line": 260,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Camouflaged",
+          "line": 279,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "X^2",
+          "line": 296,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Rock-Hard",
+          "line": 317,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Miniature Cell",
+          "line": 337,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Interlock",
+          "line": 351,
+          "type": "Lesser vault"
+        },
+        {
+          "name": "Rooms",
+          "line": 373,
+          "type": "Medium vault"
+        },
+        {
+          "name": "DiagonalLeft",
+          "line": 395,
+          "type": "Medium vault"
+        },
+        {
+          "name": "DiagonalRight",
+          "line": 416,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Workaround",
+          "line": 437,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Snake Maze",
+          "line": 464,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Crown",
+          "line": 494,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Funnel",
+          "line": 522,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Pigeonholed",
+          "line": 551,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Skull",
+          "line": 576,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Hallway",
+          "line": 601,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Lair",
+          "line": 620,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Disguised 2x2",
+          "line": 643,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Disguised Checkerboard",
+          "line": 662,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Infinity",
+          "line": 681,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Pac-Man",
+          "line": 698,
+          "type": "Medium vault"
+        },
+        {
+          "name": "Huge",
+          "line": 730,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Large",
+          "line": 754,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Butterfly",
+          "line": 780,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Chambers",
+          "line": 806,
+          "type": "Greater vault"
+        },
+        {
+          "name": "The I in the Storm",
+          "line": 830,
+          "type": "Greater vault"
+        },
+        {
+          "name": "The Bank From Hell",
+          "line": 865,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Roundabouts One",
+          "line": 894,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Roundabout Two",
+          "line": 925,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Huge - Modified",
+          "line": 958,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Mirrored Quartet",
+          "line": 982,
+          "type": "Greater vault"
+        },
+        {
+          "name": "False Wall",
+          "line": 1011,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Divisi",
+          "line": 1035,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Curlicues One",
+          "line": 1075,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Bubbles",
+          "line": 1106,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Symmet",
+          "line": 1140,
+          "type": "Greater vault"
+        },
+        {
+          "name": "V-vault",
+          "line": 1172,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Twisted Cube",
+          "line": 1204,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Jigsaw",
+          "line": 1237,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Hourglass",
+          "line": 1262,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Mazer",
+          "line": 1308,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Orb",
+          "line": 1352,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Interstices",
+          "line": 1388,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Sphere",
+          "line": 1416,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Hellpit",
+          "line": 1450,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Target Practice",
+          "line": 1478,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Castle Death",
+          "line": 1506,
+          "type": "Greater vault"
+        },
+        {
+          "name": "The Reward is Worth It",
+          "line": 1534,
+          "type": "Greater vault"
+        },
+        {
+          "name": "Orc-hold",
+          "line": 2795,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Dragon's Den",
+          "line": 2818,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Castellated",
+          "line": 2839,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Stars",
+          "line": 2860,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Maze",
+          "line": 2883,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Tower",
+          "line": 2903,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Celtic",
+          "line": 2925,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Treasure trove",
+          "line": 2951,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Script 'L'",
+          "line": 2971,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Diamond",
+          "line": 3000,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Baba Yaga's Rookery -ES-",
+          "line": 3022,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Maltese cross",
+          "line": 3046,
+          "type": "Lesser vault (new)"
+        },
+        {
+          "name": "Eagle",
+          "line": 3073,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "...and let slip the dogs of war",
+          "line": 3093,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Graveyard - DRL",
+          "line": 3122,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Human Town - DRL",
+          "line": 3152,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Keep - DRL",
+          "line": 3182,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Greater Forge - DRL",
+          "line": 3212,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Mage's Workshop - DRL",
+          "line": 3242,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Greater Altar - DRL",
+          "line": 3265,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Wild Area - DRL",
+          "line": 3292,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Volcanic Area - DRL",
+          "line": 3313,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Orc Town -ES-",
+          "line": 3336,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Water-Troll Swamp",
+          "line": 3366,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Fire Festival",
+          "line": 3396,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Haunted Bat Cave -ES-",
+          "line": 3427,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "The Hall of Eyes -ES-",
+          "line": 3457,
+          "type": "Medium vault (new)"
+        },
+        {
+          "name": "Mirrored script \"B\"s",
+          "line": 3483,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "Huge castle",
+          "line": 3515,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "Town",
+          "line": 3558,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "Mortuary temple of Set",
+          "line": 3585,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "Chest",
+          "line": 3618,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "The Plains of Air",
+          "line": 3639,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "The Mirrormere",
+          "line": 3690,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "Large Mine - DRL",
+          "line": 3734,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "Dungeon City - DRL",
+          "line": 3786,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "The Cracks of Doom - DRL",
+          "line": 3837,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "Small Labyrinth - DRL",
+          "line": 3877,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "High Temple of the Underworld",
+          "line": 3908,
+          "type": "Greater vault (new)"
+        },
+        {
+          "name": "Golden Flower ",
+          "line": 3960,
+          "type": "Greater vault (new)"
+        }
+      ],
+      "class_index_id": 4191
     }
   },
   "last_item_detail_batch": {
