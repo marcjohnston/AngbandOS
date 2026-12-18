@@ -68,6 +68,14 @@
         "basis": "Distribution containing four separate Tcl/Tk ports, not a fifth game.",
         "source": "https://github.com/NickMcConnell/AngbandPlus/tree/f240e049dcb422aca3ae45dfee3ca81b82705d67"
       }
+    ],
+    "verified_aliases": [
+      {
+        "alias": "NewAngband",
+        "canonical": "Portralis",
+        "basis": "Existing profile #2128 documents Variaz’s NewAngband 1.7.1 archive and later continuation.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/blob/0615997745a1d8a5238622bcab0d1658ec87a0e3/lib/file/NEWS.TXT"
+      }
     ]
   },
   "entries": [
@@ -5171,6 +5179,209 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3409&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "New Artifacts Patch",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3468,
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "author": "Alexander Pirozhkov",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Alexander Pirozhkov",
+      "current_version": "Angband 3.0.3 New Artifacts Patch (preserved beta)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Angband 3.0.3",
+      "archive_commit": "751865e255c40ea6fcdb3ef09d45649cfe9cc5f6",
+      "description": "A playable Angband 3.0.3 patch that lets characters craft artifacts and turn ordinary items into ego items.",
+      "notable_differences": [
+        "Player-made artifacts - New scrolls create ego items, minor artifacts or artifacts. The patch also adds spells and prayers for creating ego items and artifacts.",
+        "Abilities shaped by play - Some crafting outcomes depend on actions the character has taken. The author gives slaying orcs and using fire-ball effects as examples of experience that can unlock related artifact abilities.",
+        "New item information - Full identification reveals artifact power, level and rarity. The patch also allows generated artifacts to have activations."
+      ],
+      "sources": [
+        {
+          "label": "Archived title and attribution",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/751865e255c40ea6fcdb3ef09d45649cfe9cc5f6/LIB/FILE/NEWS.TXT"
+        },
+        {
+          "label": "Author’s feature notes and beta caveats",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/751865e255c40ea6fcdb3ef09d45649cfe9cc5f6/ARTIFACT%20patch%20changes.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3468&preview=true",
+      "last_checked": "2026-12-18",
+      "aliases": [
+        "NewArtAngband"
+      ]
+    },
+    {
+      "name": "STAngband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3469,
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "author": "Simon Curtis",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Simon Curtis",
+      "current_version": "0.8.5 (preserved build)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Zangband (exact base revision unverified)",
+      "archive_commit": "a80eb2457991f97a5341ada21bce6cbf470baedf",
+      "description": "A Zangband fork that reorganizes magic into ten realms and expands the class and race systems.",
+      "notable_differences": [
+        "Ten magic realms - The game splits spellcasting into four arcane realms, four elemental realms and two metamagic realms. A character can use up to two realms, depending on class restrictions.",
+        "Reworked classes and races - Its development log documents changing the Ranger’s realm, adding the Dark Knight and rewriting racial abilities. The spell guide gives individual classes different realm choices.",
+        "Environmental magic - The development log describes high-damage elemental attacks that can change terrain and a spell that creates a crossing."
+      ],
+      "sources": [
+        {
+          "label": "Archived title, author and lineage",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/a80eb2457991f97a5341ada21bce6cbf470baedf/lib/file/news.txt"
+        },
+        {
+          "label": "Magic realm and spellbook rules",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/a80eb2457991f97a5341ada21bce6cbf470baedf/lib/help/magic.txt"
+        },
+        {
+          "label": "Original development log",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/a80eb2457991f97a5341ada21bce6cbf470baedf/Log.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3469&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Team Angband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3471,
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "author": "Karl R. Peters",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Ilya Bely (last documented)",
+      "current_version": "0.6.0 (preserved build)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Angband (the 0.6.0 archive uses Angband 2.9.0)",
+      "archive_commit": "6c1f7763b8252f23020bc390e3a8849d70afc917",
+      "description": "Also called Tangband, a party-control variant that lets one player manage several characters in the same dungeon.",
+      "notable_differences": [
+        "Party dungeon crawl - The documented first playable build put four characters in the same dungeon and let monsters pursue nearby party members instead of treating the party as one character.",
+        "Leader and follow controls - Later revision notes describe commanding party members to follow, stand by while you focus on one character, or assist against a selected target. The source also contains leader and follower handling.",
+        "Plans versus shipped features - The later design notes propose a variable-size party and wider changes to shared experience and teleportation. Those proposals are not promises about the preserved build."
+      ],
+      "sources": [
+        {
+          "label": "Title screen and both developers’ credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6c1f7763b8252f23020bc390e3a8849d70afc917/lib/file/news.txt"
+        },
+        {
+          "label": "Dated revision notes and party commands",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6c1f7763b8252f23020bc390e3a8849d70afc917/tang-old.txt"
+        },
+        {
+          "label": "Leader and follower implementation",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6c1f7763b8252f23020bc390e3a8849d70afc917/src/team.c"
+        },
+        {
+          "label": "Later design notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6c1f7763b8252f23020bc390e3a8849d70afc917/tangband.txt"
+        },
+        {
+          "label": "Base Angband release",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/6c1f7763b8252f23020bc390e3a8849d70afc917/readme.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3471&preview=true",
+      "last_checked": "2026-12-18",
+      "aliases": [
+        "Tangband",
+        "TeamAngband"
+      ],
+      "first_playable_build_date": "1999-10-05"
+    },
+    {
+      "name": "TFork",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3470,
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "author": "Therem Harth",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Therem Harth",
+      "current_version": "0.2 (preserved version)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "ToME 2.3.8-ah development branch",
+      "archive_commit": "339ae6ea4f7933388f5858f25ee9439bac2d284e",
+      "description": "A classic ToME fork that makes permadeath optional and revises dungeon progression and character growth.",
+      "notable_differences": [
+        "Optional permadeath - Version 0.2 leaves the existing save valid after death by default. It still lets players opt into permadeath. This is a save behavior, not automatic resurrection in the same fight.",
+        "Character growth - The notes document random stat gains on level-up, restored tactics, and revised skill scaling. The build removes dungeon monster leveling.",
+        "Reworked systems - The fork revises antimagic and mimicry and disables Runecraft in the preserved version."
+      ],
+      "sources": [
+        {
+          "label": "Fork author and original project credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/339ae6ea4f7933388f5858f25ee9439bac2d284e/credits-tfork.txt"
+        },
+        {
+          "label": "Version 0.2 ancestry and changes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/339ae6ea4f7933388f5858f25ee9439bac2d284e/changes-tfork.txt"
+        },
+        {
+          "label": "Inherited ToME title art",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/339ae6ea4f7933388f5858f25ee9439bac2d284e/lib/file/news.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3470&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "XBand",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3467,
+      "release_date": null,
+      "release_date_precision": "First public release date unverified",
+      "author": "Chris Watkins",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Chris Watkins",
+      "current_version": "0.5.0 (preserved build)",
+      "last_maintained_date": "2004-07-09",
+      "classification": "Historical variant",
+      "parent_variant": "Zangband 2.7.2",
+      "archive_commit": "eb02c059d9a95ee31b8119d3ce3923acf813ffaa",
+      "description": "A Zangband 2.7.2 fork built around monster protagonists, soul-gem jewelry and random artifacts.",
+      "notable_differences": [
+        "Soul-gem crafting - Bind souls from defeated monsters to rings or amulets to make magical jewelry.",
+        "Monster protagonists - The roster includes playable Orcs, Goblins, Trolls and other creatures. The game moves away from the inherited Amber setting.",
+        "Item discovery - Artifacts are procedurally generated instead of chosen from a fixed collection. Characters also get better at recognizing items as they progress, with some classes learning faster."
+      ],
+      "sources": [
+        {
+          "label": "Author, ancestry and feature notes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/eb02c059d9a95ee31b8119d3ce3923acf813ffaa/x_readme.txt"
+        },
+        {
+          "label": "Preserved splash and title",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/eb02c059d9a95ee31b8119d3ce3923acf813ffaa/lib/file/news.txt"
+        },
+        {
+          "label": "Dated maintenance entries",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/eb02c059d9a95ee31b8119d3ce3923acf813ffaa/Changelog.txt"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3467&preview=true",
+      "last_checked": "2026-12-18",
+      "earliest_dated_archived_change": "2003-08-25"
     }
   ],
   "batch_1": {
@@ -5214,10 +5425,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 115,
-    "linked_profiles": 115,
-    "latest_batch": "batch_50",
-    "verified": "115 linked profiles, including three new historical variants. QAngband and Quest Angband explicitly distinguished. New drafts, scoped navigation, and corrected Quest Angband cross-link verified; no archive binary, signed-in browser or production test."
+    "canonical_children": 120,
+    "linked_profiles": 120,
+    "latest_batch": "batch_51",
+    "verified": "120 linked Wiki QA profiles, including five newly documented historical variants. Raw and rendered drafts and exact directory and sidebar links verified; archive binaries, signed-in browser layout and production not tested."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5980,5 +6191,17 @@
     ],
     "sidebar_content_hash_at_write": "e02005d97fc1674549439e8d5c88d66cec76725c",
     "verification": "115 linked profiles, including three new historical variants. QAngband and Quest Angband explicitly distinguished. New drafts, scoped navigation, and corrected Quest Angband cross-link verified; no archive binary, signed-in browser or production test."
+  },
+  "batch_51": {
+    "scope": "New Artifacts Patch, STAngband, Team Angband, TFork, XBand",
+    "page_ids": [
+      3471,
+      3470,
+      3469,
+      3468,
+      3467
+    ],
+    "sidebar_content_hash_at_write": "1b4bd20b9176f11b81a6eea350b5a266036134e1",
+    "verification": "120 linked Wiki QA profiles, including five newly documented historical variants. Raw and rendered drafts and exact directory and sidebar links verified; archive binaries, signed-in browser layout and production not tested."
   }
 }
