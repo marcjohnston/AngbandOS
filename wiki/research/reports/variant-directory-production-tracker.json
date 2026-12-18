@@ -1140,8 +1140,10 @@
       "wp_id": null,
       "release_date": null,
       "research_files": [],
-      "latest_evidence_gap": "R. Dan Henry’s planned project remains distinct from Deskull’s D’angband (separate publicly released Hengband alpha). An announcement or operating source for Dan Henry’s own project was not verified.",
-      "not_alias_of": "D’angband"
+      "latest_evidence_gap": "R. Dan Henry’s own March 2005 post confirms he created a SLOW_LEARN flag but explicitly had not implemented the experience reduction. No released build or operating source was verified. Not Deskull’s D’angband.",
+      "not_alias_of": "D’angband",
+      "last_checked": "2026-12-18",
+      "primary_design_evidence": "https://groups.google.com/g/rec.games.roguelike.angband/c/Szn6NB_h42A"
     },
     {
       "name": "Diabloband",
@@ -6072,6 +6074,59 @@
       "research_files": [],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3930&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Touhou Angband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 4679,
+      "author": null,
+      "current_maintainer": null,
+      "current_version": "0.03 (latest archived build verified)",
+      "release_date": null,
+      "release_date_precision": "0.03 imported to AngbandPlus November 9, 2013; first public release unverified",
+      "last_maintained_date": null,
+      "archive_commit": "ef146357d0e928783a185eb77c4093d1f9934de1",
+      "classification": "Touhou-themed Angband data variant",
+      "parent_variant": "Angband 3.0.9",
+      "description": "An Angband 3.0.9 offshoot that rebuilds the character roster, monsters and treasure around Touhou Project.",
+      "notable_differences": [
+        "Character creation - Ghosts, Dolls, Fairies, Oni and other Touhou-inspired races replace familiar Angband choices. New class names include Swordsman, Magician and Miko; several also change starting equipment or spell tables.",
+        "Town and dungeon encounters - Cirno takes over the record formerly used by Farmer Maggot, with a gaze that reduces intelligence and a food-stealing attack. Rinnosuke and other themed inhabitants also enter the monster roster.",
+        "Equipment and shops - The archive rewrites substantial portions of the object and fixed-artifact tables as well as shopkeeper data. The preserved version changes the game’s content rather than replacing the underlying Angband engine."
+      ],
+      "sources": [
+        {
+          "label": "AngbandPlus preservation page",
+          "url": "https://nickmcconnell.github.io/AngbandPlus/touhouangband.html"
+        },
+        {
+          "label": "0.03 import and direct Angband 3.0.9 parent",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/commit/ef146357d0e928783a185eb77c4093d1f9934de1"
+        },
+        {
+          "label": "Shipped title screen and inherited credits",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ef146357d0e928783a185eb77c4093d1f9934de1/lib/file/news.txt"
+        },
+        {
+          "label": "Race and class data",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ef146357d0e928783a185eb77c4093d1f9934de1/lib/edit/p_race.txt"
+        },
+        {
+          "label": "Class data and spell tables",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ef146357d0e928783a185eb77c4093d1f9934de1/lib/edit/p_class.txt"
+        },
+        {
+          "label": "Monster data",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/ef146357d0e928783a185eb77c4093d1f9934de1/lib/edit/monster.txt"
+        }
+      ],
+      "official_website": null,
+      "preserved_source_url": "https://github.com/NickMcConnell/AngbandPlus/tree/ef146357d0e928783a185eb77c4093d1f9934de1",
+      "research_files": [
+        "wiki/articles/angband-variants-directory/touhou-angband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4679&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -6115,10 +6170,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 135,
-    "linked_profiles": 135,
-    "latest_batch": "batch_58",
-    "verified": "CyAngband draft and scoped directory/sidebar readback verified. Name, version evidence and original debut kept separate."
+    "canonical_children": 136,
+    "linked_profiles": 136,
+    "latest_batch": "batch_59",
+    "verified": "Exact editor content, correct template and final breadcrumb rendered, and exact scoped alphabetical index/sidebar insertion verified."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -7015,5 +7070,14 @@
     "sidebar_content_hash_at_write": "1d6ba82b181ce2df9bb3f348282f72904c1381b5",
     "verification": "CyAngband draft and scoped directory/sidebar readback verified. Name, version evidence and original debut kept separate.",
     "computed_linked_tracker_entries": 134
+  },
+  "batch_59": {
+    "scope": "Touhou Angband 0.03 distinct from Gensouband and TOband; Dangband first-party design evidence remains below release threshold. FFVIIband and Flavorband still have no archive branch or primary release evidence verified in this pass.",
+    "page_ids": [
+      4679
+    ],
+    "sidebar_content_hash_at_write": "8d1c122dd13ca07724ab76e93424617c9e07aad2",
+    "verification": "Exact editor content, correct template and final breadcrumb rendered, and exact scoped alphabetical index/sidebar insertion verified.",
+    "computed_linked_tracker_entries": 135
   }
 }
