@@ -104,6 +104,12 @@
         "canonical": "Kokaband",
         "basis": "Historic roster labels the project with the author’s blog name. Koka identifies the game itself as Kokaband.",
         "source": "https://kokarage.hatenadiary.org/archive/2023/12"
+      },
+      {
+        "alias": "NAngband",
+        "canonical": "Nangband",
+        "basis": "Historical roster capitalization; the recovered BerliOS archive identifies the game as Nangband.",
+        "source": "https://github.com/BackupTheBerlios/nangband/tree/195366f67c44a4daca708439fa856168a029b2f6"
       }
     ]
   },
@@ -1110,7 +1116,9 @@
       "disposition": "candidate",
       "wp_id": null,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "latest_evidence_gap": "R. Dan Henry’s planned project remains distinct from Deskull’s D’angband (separate publicly released Hengband alpha). An announcement or operating source for Dan Henry’s own project was not verified.",
+      "not_alias_of": "D’angband"
     },
     {
       "name": "Diabloband",
@@ -3191,12 +3199,64 @@
       "verified_scope": "Upstream release records and/or preserved original source checked; exact QA draft and both navigation writes verified. No signed-in visual or gameplay test."
     },
     {
-      "name": "NAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "name": "Nangband",
+      "former_sidebar_label": "NAngband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 3929,
+      "author": "Andrew Sidwell and Grahame White; Nangband DevTeam",
+      "current_maintainer": null,
+      "current_version": "0.1.0 CVS (preserved development version)",
       "release_date": null,
+      "release_date_precision": "Historical nightly CVS builds documented in 2002; formal first release unverified. An August date appears in an alpha planning section and is not taken as proof of release.",
+      "last_maintained_date": "2003-01-04",
+      "last_maintained_precision": "Last archival CVS commit",
+      "archive_commit": "195366f67c44a4daca708439fa856168a029b2f6",
+      "classification": "Historical vanilla Angband variant",
+      "parent_variant": "Vanilla Angband CVS; later reset to Angband 3.0.2",
+      "description": "A historical Angband variant that experimented with gear and interface changes before restarting from vanilla Angband 3.0.2.",
+      "notable_differences": [
+        "Belts and light - The early line added a belt equipment slot and experimented with permanent, non-artifact light sources called orbs. Those are early-branch features, not a claim that the restart kept them.",
+        "Shopping without haggling - The restarted line removed haggling and changed the purchase screen to indicate unaffordable items.",
+        "Configurable monster groups - The restarted line allowed monster data to specify group-size bounds."
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/BackupTheBerlios/nangband/blob/195366f67c44a4daca708439fa856168a029b2f6/nangband-dev1/readme.txt#L1-L29",
+          "label": "Original credits and early feature summary"
+        },
+        {
+          "url": "https://github.com/BackupTheBerlios/nangband/blob/195366f67c44a4daca708439fa856168a029b2f6/nangband-dev1/lib/file/news.xml#L11-L23",
+          "label": "Full early development team"
+        },
+        {
+          "url": "https://github.com/BackupTheBerlios/nangband/blob/195366f67c44a4daca708439fa856168a029b2f6/nangband-dev1/changes.txt#L511-L537",
+          "label": "Early object recall, belts and orbs"
+        },
+        {
+          "url": "https://github.com/BackupTheBerlios/nangband/blob/195366f67c44a4daca708439fa856168a029b2f6/website/content/changes#L1-L5",
+          "label": "Development restart and old-module split"
+        },
+        {
+          "url": "https://github.com/BackupTheBerlios/nangband/blob/195366f67c44a4daca708439fa856168a029b2f6/website/content/download#L1-L14",
+          "label": "CVS builds and release distinction"
+        },
+        {
+          "url": "https://github.com/BackupTheBerlios/nangband/blob/195366f67c44a4daca708439fa856168a029b2f6/nangband/changes.txt#L1-L31",
+          "label": "Rebased version, shops and group sizes"
+        },
+        {
+          "url": "https://github.com/BackupTheBerlios/nangband/blob/195366f67c44a4daca708439fa856168a029b2f6/nangband/src/defines.h#L44-L59",
+          "label": "0.1.0 CVS version header"
+        },
+        {
+          "url": "https://github.com/BackupTheBerlios/nangband/commit/195366f67c44a4daca708439fa856168a029b2f6",
+          "label": "Last change in the preserved history"
+        }
+      ],
+      "official_website": null,
+      "preserved_source_url": "https://github.com/BackupTheBerlios/nangband/tree/195366f67c44a4daca708439fa856168a029b2f6",
       "research_files": [],
-      "latest_evidence_gap": "RogueBasin index points to archived nangband.berlios.de project and lists Angband 2.9.3; do not merge with NTAngband or Neoband. Need author or surviving project/alpha source.",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3929&preview=true",
       "last_checked": "2026-12-18"
     },
     {
@@ -5889,6 +5949,71 @@
         }
       ],
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "D’angband",
+      "former_sidebar_label": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3930,
+      "author": "Deskull (Sikabane Works)",
+      "current_maintainer": null,
+      "current_version": "Alpha 0 (last numbered public build verified)",
+      "release_date": "2011-04-11",
+      "release_date_precision": "Dated public alpha in original changelog",
+      "last_maintained_date": "2017-07-02",
+      "last_maintained_precision": "Latest substantive archived development commit, not the 2021 preservation README",
+      "archive_commit": "0adaee1da753497b2512b8f08fd8c3716577fb7c",
+      "classification": "Japanese Hengband variant",
+      "parent_variant": "Hengband",
+      "description": "Deskull’s Japanese Hengband variant expands character creation and presents a world of towns and specialized dungeons.",
+      "notable_differences": [
+        "Character origins - Creation code distinguishes a pure race from a mixed heritage and records the character’s class and personality separately.",
+        "World progression - The guide starts players in a town dungeon, then sends them into a wilderness with several destinations. Dungeon data records separate depth ranges and rules for places such as the starting Yeek cave, Moria and the Anti-magic Cave.",
+        "Distinct setting - The source’s Stigmatic One player entry and the quest data titled Stigmatic Metra tie the alpha to its own setting rather than simply relabeling Hengband."
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/deskull-m/deeangband/blob/0adaee1da753497b2512b8f08fd8c3716577fb7c/source/trunk/lib/file/news_j.txt#L1-L16",
+          "label": "Alpha title screen and credits"
+        },
+        {
+          "url": "https://github.com/deskull-m/deeangband/blob/0adaee1da753497b2512b8f08fd8c3716577fb7c/source/trunk/lib/help/jversion.txt#L1-L8",
+          "label": "Public alpha date"
+        },
+        {
+          "url": "https://github.com/deskull-m/deeangband/blob/0adaee1da753497b2512b8f08fd8c3716577fb7c/source/trunk/src/birth.c#L2634-L2661",
+          "label": "Character origins and creation"
+        },
+        {
+          "url": "https://github.com/deskull-m/deeangband/blob/0adaee1da753497b2512b8f08fd8c3716577fb7c/source/trunk/readme.txt",
+          "label": "Player guide and travel"
+        },
+        {
+          "url": "https://github.com/deskull-m/deeangband/blob/0adaee1da753497b2512b8f08fd8c3716577fb7c/source/trunk/lib/edit/dungeon_info.csv#L2-L18",
+          "label": "Dungeon names and depth ranges"
+        },
+        {
+          "url": "https://github.com/deskull-m/deeangband/blob/0adaee1da753497b2512b8f08fd8c3716577fb7c/source/trunk/lib/edit/species_info.csv#L1-L2",
+          "label": "Stigmatic One player entry"
+        },
+        {
+          "url": "https://github.com/deskull-m/deeangband/blob/0adaee1da753497b2512b8f08fd8c3716577fb7c/source/trunk/lib/edit/q_StigmaticMetra.txt#L1-L20",
+          "label": "Stigmatic Metra quest data"
+        },
+        {
+          "url": "https://github.com/deskull-m/deeangband/blob/0adaee1da753497b2512b8f08fd8c3716577fb7c/README.md",
+          "label": "Author’s preservation note"
+        },
+        {
+          "url": "https://github.com/deskull-m/deeangband/commit/02bd1adf47f2740b7d3ec810be39f1c5d936a485",
+          "label": "Last substantive archived commit reviewed"
+        }
+      ],
+      "official_website": null,
+      "preserved_source_url": "https://github.com/deskull-m/deeangband/tree/0adaee1da753497b2512b8f08fd8c3716577fb7c",
+      "research_files": [],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3930&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -5932,10 +6057,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 131,
-    "linked_profiles": 131,
-    "latest_batch": "batch_55",
-    "verified": "131 linked Wiki QA profiles. Kokaband draft exact raw, rendered breadcrumb/fields and exact scoped parent/sidebar links verified. No browser, released executable, or production testing."
+    "canonical_children": 133,
+    "linked_profiles": 133,
+    "latest_batch": "batch_56",
+    "verified": "133 linked QA profiles. Both new drafts verified exact and REST-rendered; parent and sidebar links verified. No archived binary/browser tests or production changes."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -6778,5 +6903,28 @@
       "Gerband": "Player-submitted Ladder records independently establish playable 1.1.2 by 2006 (IDs 5506 and 6468); exact first release, author and claims from unavailable historical Gerbil BT Internet site not established; newer versions in secondary listing unverified.",
       "NAngband": "RogueBasin index points to archived nangband.berlios.de project and lists Angband 2.9.3; do not merge with NTAngband or Neoband. Need author or surviving project/alpha source."
     }
+  },
+  "batch_56": {
+    "scope": "Nangband BerliOS source recovery and distinct D’angband source/profile; Dangband remains unresolved",
+    "page_ids": [
+      3930,
+      3929
+    ],
+    "sidebar_content_hash_at_write": "3e192fc60ff25a8354ec45d005585af35545ab99",
+    "standards": {
+      "Markdowns/angbandos-master-standards-index.md": "c522d4fc128cb66899096940590eecae63975886",
+      "Markdowns/github-and-source-control-strategy.md": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "Markdowns/wiki-asset-namespace-standard.md": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
+      "Markdowns/wiki-color-standard.md": "0b7c7eee215ebd1a852ee739036fae8407f16c65",
+      "Markdowns/wiki-design-standard.md": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1",
+      "Markdowns/angband-flavors.md": "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "Markdowns/wiki-angband-flavors.md": "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "Markdowns/wiki-research-standards.md": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+      "Markdowns/wiki-table-of-contents-standard.md": "c2794e95a98e6d5335e7b79a1667f818c1dce5be",
+      "Markdowns/wiki-content-and-publishing-architecture.md": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da",
+      "Markdowns/wiki-article-versioning.md": "796f49f4d4b6588c3cdccac12c743364465161d0",
+      "Markdowns/wiki-wordpress-rendering-standard.md": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+    },
+    "verification": "133 linked QA profiles. Both new drafts verified exact and REST-rendered; parent and sidebar links verified. No archived binary/browser tests or production changes."
   }
 }
