@@ -4669,8 +4669,8 @@
     {
       "class": "Polearms",
       "parent_id": 2662,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 35,
+      "state": "all-ordinary-and-fixed-polearm-detail-drafts-verified-and-linked",
       "ordinary_records": [
         {
           "name": "Spear",
@@ -4739,80 +4739,1193 @@
       ],
       "fixed_artifacts": [
         {
-          "name": "'Aiglos'",
-          "source_line": 924
-        },
-        {
-          "name": "of Oromë",
-          "source_line": 944
-        },
-        {
-          "name": "'Nimloth'",
-          "source_line": 963
-        },
-        {
-          "name": "of Melkor",
-          "source_line": 980
-        },
-        {
-          "name": "of Wrath",
-          "source_line": 996
-        },
-        {
-          "name": "of Ulmo",
-          "source_line": 1013
-        },
-        {
-          "name": "'Osondir'",
-          "source_line": 1031
-        },
-        {
-          "name": "'Til-i-arc'",
-          "source_line": 1047
-        },
-        {
-          "name": "of Théoden",
-          "source_line": 1065
-        },
-        {
-          "name": "of Húrin",
-          "source_line": 1081
-        },
-        {
-          "name": "'Barukkheled'",
-          "source_line": 1104
-        },
-        {
-          "name": "of Balli Stonehand",
-          "source_line": 1121
-        },
-        {
-          "name": "'Lotharang'",
+          "title": "Battle Axe 'Lotharang'",
+          "id": 4954,
           "source_line": 1138
         },
         {
-          "name": "'Mundwine'",
-          "source_line": 1154
+          "title": "Battle Axe of Balli Stonehand",
+          "id": 4951,
+          "source_line": 1121
         },
         {
-          "name": "of Durin",
-          "source_line": 1170
+          "title": "Beaked Axe of Húrin",
+          "id": 4950,
+          "source_line": 1081
         },
         {
-          "name": "of Eönwë",
-          "source_line": 1191
+          "title": "Beaked Axe of Théoden",
+          "id": 4945,
+          "source_line": 1065
         },
         {
-          "name": "'Avavir'",
-          "source_line": 1212
+          "title": "Broad Axe 'Barukkheled'",
+          "id": 4949,
+          "source_line": 1104
         },
         {
-          "name": "of Pain",
+          "title": "Glaive of Pain",
+          "id": 4957,
           "source_line": 1230
         },
         {
-          "name": "of the Eorlingas",
+          "title": "Great Axe of Durin",
+          "id": 4953,
+          "source_line": 1170
+        },
+        {
+          "title": "Great Axe of Eönwë",
+          "id": 4955,
+          "source_line": 1191
+        },
+        {
+          "title": "Halberd 'Osondir'",
+          "id": 4946,
+          "source_line": 1031
+        },
+        {
+          "title": "Lance of the Eorlingas",
+          "id": 4958,
           "source_line": 1242
+        },
+        {
+          "title": "Lochaber Axe 'Mundwine'",
+          "id": 4952,
+          "source_line": 1154
+        },
+        {
+          "title": "Pike 'Til-i-arc'",
+          "id": 4948,
+          "source_line": 1047
+        },
+        {
+          "title": "Scythe 'Avavir'",
+          "id": 4956,
+          "source_line": 1212
+        },
+        {
+          "title": "Spear 'Aiglos'",
+          "id": 4939,
+          "source_line": 924
+        },
+        {
+          "title": "Spear 'Nimloth'",
+          "id": 4944,
+          "source_line": 963
+        },
+        {
+          "title": "Spear of Melkor",
+          "id": 4943,
+          "source_line": 980
+        },
+        {
+          "title": "Spear of Oromë",
+          "id": 4934,
+          "source_line": 944
+        },
+        {
+          "title": "Trident of Ulmo",
+          "id": 4947,
+          "source_line": 1013
+        },
+        {
+          "title": "Trident of Wrath",
+          "id": 4942,
+          "source_line": 996
+        }
+      ],
+      "ordinary_count": 16,
+      "expected_fixed_count": 19,
+      "records": [
+        {
+          "identity": "polearm:awl-pike",
+          "item": "Awl-Pike",
+          "wp_id": 4924,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1002,
+            1013
+          ],
+          "directives": [
+            "name:& Awl-Pike~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:10",
+            "weight:160",
+            "cost:340",
+            "alloc:20:10 to 100",
+            "attack:1d8:0:0",
+            "armor:0:0",
+            "desc:A more robust version of the basic polearm, with a double-edged knife",
+            "desc: mounted on a sturdy shaft.  It cannot be thrown effectively, but offers",
+            "desc: some protection to the wielder."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1002-L1013"
+          ]
+        },
+        {
+          "identity": "polearm:battle-axe",
+          "item": "Battle Axe",
+          "wp_id": 4929,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1089,
+            1098
+          ],
+          "directives": [
+            "name:& Battle Axe~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:15",
+            "weight:170",
+            "cost:334",
+            "alloc:20:15 to 100",
+            "attack:2d8:0:0",
+            "armor:0:0",
+            "desc:A double-bladed axe.  Very popular among Dwarves."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1089-L1098"
+          ]
+        },
+        {
+          "identity": "polearm:beaked-axe",
+          "item": "Beaked Axe",
+          "wp_id": 4927,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1067,
+            1076
+          ],
+          "directives": [
+            "name:& Beaked Axe~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:15",
+            "weight:180",
+            "cost:408",
+            "alloc:20:15 to 100",
+            "attack:2d6:0:0",
+            "armor:0:0",
+            "desc:A narrow axe head opposed by a crow's beak for penetrating armour."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1067-L1076"
+          ]
+        },
+        {
+          "identity": "polearm:broad-axe",
+          "item": "Broad Axe",
+          "wp_id": 4930,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1078,
+            1087
+          ],
+          "directives": [
+            "name:& Broad Axe~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:15",
+            "weight:160",
+            "cost:304",
+            "alloc:20:15 to 100",
+            "attack:2d6:0:0",
+            "armor:0:0",
+            "desc:A simple, single-bladed war axe capable of chopping though limbs or armour."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1078-L1087"
+          ]
+        },
+        {
+          "identity": "polearm:glaive",
+          "item": "Glaive",
+          "wp_id": 4937,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1138,
+            1148
+          ],
+          "directives": [
+            "name:& Glaive~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:20",
+            "weight:190",
+            "cost:363",
+            "alloc:20:20 to 100",
+            "attack:2d6:0:0",
+            "armor:0:0",
+            "desc:A reinforced wooden pole eight feet long, topped by a massive knife blade",
+            "desc: that can be used to thrust or chop."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1138-L1148"
+          ]
+        },
+        {
+          "identity": "polearm:great-axe",
+          "item": "Great Axe",
+          "wp_id": 4938,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1111,
+            1121
+          ],
+          "directives": [
+            "name:& Great Axe~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:40",
+            "weight:230",
+            "cost:500",
+            "alloc:20:40 to 100",
+            "attack:4d4:0:0",
+            "armor:0:0",
+            "desc:An enormous two-handed battle axe, carried by Dwarven champions, who",
+            "desc: compete to see who can cleave the most orc heads."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1111-L1121"
+          ]
+        },
+        {
+          "identity": "polearm:halberd",
+          "item": "Halberd",
+          "wp_id": 4928,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1026,
+            1037
+          ],
+          "directives": [
+            "name:& Halberd~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:25",
+            "weight:190",
+            "cost:430",
+            "alloc:20:25 to 100",
+            "attack:3d5:0:0",
+            "armor:0:0",
+            "desc:The most successful of the polearms, the halberd has a long haft mounted",
+            "desc: with a heavy axe blade and opposing spike, and topped by a thrusting",
+            "desc: spine."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1026-L1037"
+          ]
+        },
+        {
+          "identity": "polearm:lance",
+          "item": "Lance",
+          "wp_id": 4935,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1150,
+            1159
+          ],
+          "directives": [
+            "name:& Lance~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:10",
+            "weight:300",
+            "cost:230",
+            "alloc:20:10 to 100",
+            "attack:2d8:0:0",
+            "armor:0:0",
+            "desc:A massive, tapered spear used primarily from horseback."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1150-L1159"
+          ]
+        },
+        {
+          "identity": "polearm:lochaber-axe",
+          "item": "Lochaber Axe",
+          "wp_id": 4933,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1100,
+            1109
+          ],
+          "directives": [
+            "name:& Lochaber Axe~",
+            "type:polearm",
+            "graphics:/:D",
+            "level:45",
+            "weight:250",
+            "cost:750",
+            "alloc:20:45 to 100",
+            "attack:3d8:0:0",
+            "armor:0:0",
+            "desc:A long shaft with a long narrow blade."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1100-L1109"
+          ]
+        },
+        {
+          "identity": "polearm:lucerne-hammer",
+          "item": "Lucerne Hammer",
+          "wp_id": 4941,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1173,
+            1182
+          ],
+          "directives": [
+            "name:& Lucerne Hammer~",
+            "type:polearm",
+            "graphics:/:B",
+            "level:10",
+            "weight:120",
+            "cost:376",
+            "alloc:20:10 to 100",
+            "attack:2d5:0:0",
+            "armor:0:0",
+            "desc:A long pole with a three- or four-pronged head balanced by a long spike."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1173-L1182"
+          ]
+        },
+        {
+          "identity": "polearm:pike",
+          "item": "Pike",
+          "wp_id": 4932,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1039,
+            1049
+          ],
+          "directives": [
+            "name:& Pike~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:15",
+            "weight:160",
+            "cost:358",
+            "alloc:20:15 to 100",
+            "attack:2d5:0:0",
+            "armor:0:0",
+            "desc:A fifteen foot spear, requiring two hands to wield, principally used in",
+            "desc: infantry formations."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1039-L1049"
+          ]
+        },
+        {
+          "identity": "polearm:scythe",
+          "item": "Scythe",
+          "wp_id": 4936,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1126,
+            1136
+          ],
+          "directives": [
+            "name:& Scythe~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:45",
+            "weight:250",
+            "cost:800",
+            "alloc:20:45 to 100",
+            "attack:5d3:0:0",
+            "armor:0:0",
+            "desc:The long crescent blade stands out from the handle of this",
+            "desc: polearm, and it is swung with two hands to harvest grain or blood."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1126-L1136"
+          ]
+        },
+        {
+          "identity": "polearm:scythe-of-slicing",
+          "item": "Scythe of Slicing",
+          "wp_id": 4940,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1161,
+            1171
+          ],
+          "directives": [
+            "name:& Scythe~ of Slicing",
+            "type:polearm",
+            "graphics:/:r",
+            "level:60",
+            "weight:250",
+            "cost:3500",
+            "alloc:10:60 to 100",
+            "attack:8d4:0:0",
+            "armor:0:0",
+            "desc:A reaper's weapon, the long blade almost hums in anticipation of",
+            "desc: the blood it will spill."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1161-L1171"
+          ]
+        },
+        {
+          "identity": "polearm:spear",
+          "item": "Spear",
+          "wp_id": 4925,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            989,
+            1000
+          ],
+          "directives": [
+            "name:& Spear~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:5",
+            "weight:50",
+            "cost:36",
+            "alloc:20:5 to 100",
+            "attack:1d6:0:0",
+            "armor:0:0",
+            "flags:THROWING",
+            "desc:The basic polearm, with a double-edged knife mounted on a light shaft.",
+            "desc:  This weapon can be thrown effectively."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L989-L1000"
+          ]
+        },
+        {
+          "identity": "polearm:throwing-axe",
+          "item": "Throwing Axe",
+          "wp_id": 4931,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1054,
+            1065
+          ],
+          "directives": [
+            "name:& Throwing Axe~",
+            "type:polearm",
+            "graphics:/:s",
+            "level:25",
+            "weight:40",
+            "cost:150",
+            "alloc:10:25 to 100",
+            "attack:2d3:0:0",
+            "armor:0:0",
+            "flags:THROWING",
+            "desc:A short-handled hatchet, balanced for throwing.  A classic skirmisher's",
+            "desc: weapon."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1054-L1065"
+          ]
+        },
+        {
+          "identity": "polearm:trident",
+          "item": "Trident",
+          "wp_id": 4926,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1015,
+            1024
+          ],
+          "directives": [
+            "name:& Trident~",
+            "type:polearm",
+            "graphics:/:y",
+            "level:5",
+            "weight:70",
+            "cost:120",
+            "alloc:20:5 to 100",
+            "attack:1d10:0:0",
+            "armor:0:0",
+            "desc:A three-pronged spear, originally for catching fish."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1015-L1024"
+          ]
+        },
+        {
+          "identity": "polearm:battle-axe-lotharang",
+          "item": "Battle Axe 'Lotharang'",
+          "wp_id": 4954,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1138,
+            1152
+          ],
+          "directives": [
+            "name:'Lotharang'",
+            "base-object:polearm:Battle Axe",
+            "level:30",
+            "weight:170",
+            "cost:21000",
+            "alloc:7:30 to 100",
+            "attack:2d8:14:13",
+            "armor:0:0",
+            "act:CURE_SERIOUS",
+            "time:3+d3",
+            "values:STR[3] | DEX[3] | BLOWS[1] | RES_DISEN[1]",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:A superbly crafted double-bladed axe once borne by Ceruthain, commander",
+            "desc: of the Rangers of Arnor."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1138-L1152",
+            "lib/gamedata/activation.txt#L84-L94"
+          ]
+        },
+        {
+          "identity": "polearm:battle-axe-of-balli-stonehand",
+          "item": "Battle Axe of Balli Stonehand",
+          "wp_id": 4951,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1121,
+            1136
+          ],
+          "directives": [
+            "name:of Balli Stonehand",
+            "base-object:polearm:Battle Axe",
+            "level:30",
+            "weight:170",
+            "cost:90000",
+            "alloc:7:30 to 100",
+            "attack:3d8:8:11",
+            "armor:0:5",
+            "flags:FREE_ACT | PROT_BLIND | FEATHER | SEE_INVIS | REGEN",
+            "values:STR[3] | CON[3] | STEALTH[1] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1]",
+            "values:RES_COLD[1]",
+            "slay:DEMON_3",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:The twin blades of this weapon were forged in Belegost, and powerful",
+            "desc: forces to resist and endure lie ready for its next owner."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1121-L1136"
+          ]
+        },
+        {
+          "identity": "polearm:beaked-axe-of-hurin",
+          "item": "Beaked Axe of Húrin",
+          "wp_id": 4950,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1081,
+            1102
+          ],
+          "directives": [
+            "name:of Húrin",
+            "base-object:polearm:Beaked Axe",
+            "level:20",
+            "weight:180",
+            "cost:90000",
+            "alloc:7:20 to 100",
+            "attack:3d6:12:15",
+            "armor:0:0",
+            "act:BERSERKER",
+            "time:80+d80",
+            "values:STR[2] | CON[2] | LIGHT[1] | RES_ACID[1] | RES_DARK[1] | RES_FIRE[1]",
+            "brand:ACID_3",
+            "slay:DRAGON_3",
+            "slay:TROLL_3",
+            "slay:DEMON_5",
+            "desc:Wielded by Húrin Thalion, last lord of Dor-Lómin at the Battle",
+            "desc: of Tears Unnumbered.  He stood alone, his friends and kinsmen",
+            "desc: dead about him, his axe smoking in the black blood of Gothmog's",
+            "desc: troll-guard.  No less than seventy times, as he slew his foes,",
+            "desc: did he utter his mighty war-cry: \"Aurë entuluva!\" - \"Day shall",
+            "desc: come again!\""
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1081-L1102",
+            "lib/gamedata/activation.txt#L1220-L1227"
+          ]
+        },
+        {
+          "identity": "polearm:beaked-axe-of-theoden",
+          "item": "Beaked Axe of Théoden",
+          "wp_id": 4945,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1065,
+            1079
+          ],
+          "directives": [
+            "name:of Théoden",
+            "base-object:polearm:Beaked Axe",
+            "level:30",
+            "weight:180",
+            "cost:40000",
+            "alloc:7:20 to 100",
+            "attack:2d6:8:10",
+            "armor:0:0",
+            "flags:TELEPATHY | SLOW_DIGEST",
+            "values:WIS[3] | CON[3]",
+            "slay:DRAGON_3",
+            "act:DRAIN_LIFE2",
+            "time:40",
+            "desc:The narrow axe head of this weapon would pierce the armour of a very",
+            "desc: Dragon, and the designs of your enemies stand naked and revealed."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1065-L1079",
+            "lib/gamedata/activation.txt#L1047-L1054"
+          ]
+        },
+        {
+          "identity": "polearm:broad-axe-barukkheled",
+          "item": "Broad Axe 'Barukkheled'",
+          "wp_id": 4949,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1104,
+            1119
+          ],
+          "directives": [
+            "name:'Barukkheled'",
+            "base-object:polearm:Broad Axe",
+            "level:20",
+            "weight:160",
+            "cost:50000",
+            "alloc:12:20 to 75",
+            "attack:2d6:13:19",
+            "armor:0:0",
+            "flags:SEE_INVIS",
+            "values:CON[3]",
+            "slay:EVIL_2",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "slay:ORC_3",
+            "desc:A royal heirloom of the southern coast, strong in combat against the evil",
+            "desc: creatures of earth."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1104-L1119"
+          ]
+        },
+        {
+          "identity": "polearm:glaive-of-pain",
+          "item": "Glaive of Pain",
+          "wp_id": 4957,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1230,
+            1240
+          ],
+          "directives": [
+            "name:of Pain",
+            "base-object:polearm:Glaive",
+            "level:30",
+            "weight:300",
+            "cost:50000",
+            "alloc:4:30 to 127",
+            "attack:6d9:0:30",
+            "armor:0:0",
+            "desc:The massive cleaver that crowns this glaive glows blood-red and black;",
+            "desc: fell spells of annihilation swirl and dance as you swing death's myrmidon",
+            "desc: down."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1230-L1240"
+          ]
+        },
+        {
+          "identity": "polearm:great-axe-of-durin",
+          "item": "Great Axe of Durin",
+          "wp_id": 4953,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1170,
+            1189
+          ],
+          "directives": [
+            "name:of Durin",
+            "base-object:polearm:Great Axe",
+            "level:30",
+            "weight:230",
+            "cost:150000",
+            "alloc:1:40 to 127",
+            "attack:4d4:10:20",
+            "armor:0:15",
+            "flags:FREE_ACT | PROT_FEAR",
+            "values:TUNNEL[5] | STR[3] | CON[3] | STEALTH[-1]",
+            "values:RES_ACID[1] | RES_FIRE[1] | RES_LIGHT[1] | RES_DARK[1] | RES_CHAOS[1]",
+            "brand:ACID_3",
+            "brand:FIRE_3",
+            "slay:DRAGON_5",
+            "slay:DEMON_3",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:The twin massive axe heads of this ancient demon's dread gleam with",
+            "desc: mithril inlay telling sagas of endurance.  The powers of",
+            "desc: Khazad-dûm protect its wielder and slay all evils found underground."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1170-L1189"
+          ]
+        },
+        {
+          "identity": "polearm:great-axe-of-eonwe",
+          "item": "Great Axe of Eönwë",
+          "wp_id": 4955,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1191,
+            1210
+          ],
+          "directives": [
+            "name:of Eönwë",
+            "base-object:polearm:Great Axe",
+            "level:30",
+            "weight:230",
+            "cost:200000",
+            "alloc:1:40 to 127",
+            "attack:5d4:15:18",
+            "armor:0:8",
+            "flags:PROT_FEAR | FREE_ACT | SEE_INVIS | BLESSED",
+            "values:STR[2] | INT[2] | WIS[2] | DEX[2] | CON[2] | RES_COLD[3]",
+            "brand:COLD_3",
+            "slay:EVIL_2",
+            "slay:UNDEAD_3",
+            "slay:DEMON_5",
+            "slay:ORC_3",
+            "act:LOSKILL",
+            "time:1000",
+            "desc:The axe of Eönwë, leader of the Hosts of the West in the War of",
+            "desc: Wrath, strikes with icy wrath at the undead, disperses hosts of",
+            "desc: evil at a word, and grants Maia-like powers of body and mind."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1191-L1210",
+            "lib/gamedata/activation.txt#L729-L735",
+            "src/effect-handler-general.c#L2400-L2445"
+          ]
+        },
+        {
+          "identity": "polearm:halberd-osondir",
+          "item": "Halberd 'Osondir'",
+          "wp_id": 4946,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1031,
+            1045
+          ],
+          "directives": [
+            "name:'Osondir'",
+            "base-object:polearm:Halberd",
+            "level:20",
+            "weight:140",
+            "cost:22000",
+            "alloc:12:25 to 80",
+            "attack:3d7:16:12",
+            "armor:0:0",
+            "flags:BLESSED | FEATHER | SEE_INVIS",
+            "values:STR[3] | WIS[3] | RES_FIRE[1] | RES_SOUND[1]",
+            "brand:FIRE_3",
+            "slay:UNDEAD_3",
+            "slay:GIANT_3",
+            "desc:Lordly and tall did Osondir stand against the wrath of giants, and",
+            "desc: clear-eyed in barrows fell, wielding a halberd glowing ruby red."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1031-L1045"
+          ]
+        },
+        {
+          "identity": "polearm:lance-of-the-eorlingas",
+          "item": "Lance of the Eorlingas",
+          "wp_id": 4958,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1242,
+            1257
+          ],
+          "directives": [
+            "name:of the Eorlingas",
+            "base-object:polearm:Lance",
+            "level:20",
+            "weight:360",
+            "cost:55000",
+            "alloc:4:20 to 100",
+            "attack:2d17:3:21",
+            "armor:0:0",
+            "flags:PROT_FEAR | SEE_INVIS",
+            "values:STR[2] | DEX[2] | SPEED[2]",
+            "slay:EVIL_2",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:\"Forth Eorlingas!\"  To the field of Celebrant, Eorl the Young came beyond",
+            "desc: hope to save beleaguered Gondor, and from his lance fled massive trolls",
+            "desc: and dire wolves."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1242-L1257"
+          ]
+        },
+        {
+          "identity": "polearm:lochaber-axe-mundwine",
+          "item": "Lochaber Axe 'Mundwine'",
+          "wp_id": 4952,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1154,
+            1168
+          ],
+          "directives": [
+            "name:'Mundwine'",
+            "base-object:polearm:Lochaber Axe",
+            "level:30",
+            "weight:240",
+            "cost:30000",
+            "alloc:12:30 to 100",
+            "attack:3d10:12:17",
+            "armor:0:0",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "slay:EVIL_2",
+            "slay:ANIMAL_2",
+            "slay:DEMON_3",
+            "desc:A massive axe with twin razor-sharp heads, so large that it usually",
+            "desc: requires two hands to wield, with spells to ward off the elements",
+            "desc: intricately engraved upon its surface in filleted gold."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1154-L1168"
+          ]
+        },
+        {
+          "identity": "polearm:pike-til-i-arc",
+          "item": "Pike 'Til-i-arc'",
+          "wp_id": 4948,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1047,
+            1063
+          ],
+          "directives": [
+            "name:'Til-i-arc'",
+            "base-object:polearm:Pike",
+            "level:20",
+            "weight:160",
+            "cost:32000",
+            "alloc:7:20 to 80",
+            "attack:1d15:10:12",
+            "armor:0:10",
+            "flags:SUST_INT | SLOW_DIGEST",
+            "values:STR[3] | INT[3] | SPEED[2] | RES_FIRE[1] | RES_COLD[1]",
+            "brand:FIRE_3",
+            "brand:COLD_3",
+            "slay:DEMON_3",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "desc:Within this long two-handed spear dwell the spirits of frost giants and",
+            "desc: fire demons, who war forever, fettered by sorcerous binds."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1047-L1063"
+          ]
+        },
+        {
+          "identity": "polearm:scythe-avavir",
+          "item": "Scythe 'Avavir'",
+          "wp_id": 4956,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1212,
+            1228
+          ],
+          "directives": [
+            "name:'Avavir'",
+            "base-object:polearm:Scythe",
+            "level:20",
+            "weight:180",
+            "cost:18000",
+            "alloc:12:45 to 100",
+            "attack:5d3:18:12",
+            "armor:0:30",
+            "flags:FREE_ACT | SEE_INVIS",
+            "act:RECALL",
+            "time:200",
+            "values:DEX[3] | SPEED[3] | LIGHT[1] | RES_FIRE[1] | RES_COLD[1] | RES_LIGHT[1]",
+            "brand:FIRE_3",
+            "brand:COLD_3",
+            "desc:Holding elemental powers whose struggles turn this weapon red and purest",
+            "desc: white, this shining reaper bears within it a power of going forth and",
+            "desc: returning."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1212-L1228",
+            "lib/gamedata/activation.txt#L673-L679"
+          ]
+        },
+        {
+          "identity": "polearm:spear-aiglos",
+          "item": "Spear 'Aiglos'",
+          "wp_id": 4939,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            924,
+            942
+          ],
+          "directives": [
+            "name:'Aiglos'",
+            "base-object:polearm:Spear",
+            "level:40",
+            "weight:50",
+            "cost:140000",
+            "alloc:2:15 to 100",
+            "attack:3d6:15:25",
+            "armor:0:5",
+            "flags:PROT_FEAR | FREE_ACT | SLOW_DIGEST | BLESSED",
+            "values:DEX[4] | WIS[2] | RES_COLD[1]",
+            "brand:COLD_3",
+            "slay:EVIL_2",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "slay:UNDEAD_5",
+            "act:COLD_BALL100",
+            "time:35",
+            "desc:The mighty spear of Gil-galad, famed as \"Snow-point\" in the songs of Elves.",
+            "desc:  Against it, all the foul corruptions of Sauron dashed in vain."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L924-L942",
+            "lib/gamedata/activation.txt#L971-L977"
+          ]
+        },
+        {
+          "identity": "polearm:spear-nimloth",
+          "item": "Spear 'Nimloth'",
+          "wp_id": 4944,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            963,
+            978
+          ],
+          "directives": [
+            "name:'Nimloth'",
+            "base-object:polearm:Spear",
+            "level:15",
+            "weight:50",
+            "cost:30000",
+            "alloc:8:15 to 65",
+            "attack:1d7:11:13",
+            "armor:0:0",
+            "flags:BLESSED | SEE_INVIS",
+            "values:STEALTH[3] | SPEED[3] | RES_COLD[1]",
+            "brand:COLD_3",
+            "slay:UNDEAD_3",
+            "desc:A thin spike of thrice-forged steel caps a straight silvan shaft cut from",
+            "desc: a legendary tree, and spells to break the wills of the undead and strike",
+            "desc: cold into the breasts of your enemies lay upon this perfectly balanced",
+            "desc: spear."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L963-L978"
+          ]
+        },
+        {
+          "identity": "polearm:spear-of-melkor",
+          "item": "Spear of Melkor",
+          "wp_id": 4943,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            980,
+            994
+          ],
+          "directives": [
+            "name:of Melkor",
+            "base-object:polearm:Spear",
+            "level:65",
+            "weight:200",
+            "cost:100000",
+            "alloc:2:65 to 127",
+            "attack:4d6:-12:20",
+            "armor:0:0 ",
+            "flags:DRAIN_EXP | AGGRAVATE | PROT_BLIND",
+            "values:STEALTH[-4] | WIS[-4] | RES_DARK[1] | RES_LIGHT[1] | RES_NETHER[1]",
+            "brand:POIS_3",
+            "desc:A mighty, heavy black spear, once wielded by the Lord of Darkness",
+            "desc: himself as he came to Valinor in wrath.  Its envenomed bite pierced",
+            "desc: the Two Trees with wounds that would not heal."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L980-L994"
+          ]
+        },
+        {
+          "identity": "polearm:spear-of-orome",
+          "item": "Spear of Oromë",
+          "wp_id": 4934,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            944,
+            961
+          ],
+          "directives": [
+            "name:of Oromë",
+            "base-object:polearm:Spear",
+            "level:5",
+            "weight:50",
+            "cost:60000",
+            "alloc:2:15 to 127",
+            "attack:4d6:15:15",
+            "armor:0:0",
+            "flags:FEATHER | SEE_INVIS | BLESSED | ",
+            "values:INT[4] | SPEED[4] | INFRA[4] | LIGHT[1] | RES_FIRE[1] | RES_LIGHT[1]",
+            "brand:FIRE_3",
+            "slay:GIANT_3",
+            "slay:ANIMAL_2",
+            "act:STONE_TO_MUD",
+            "time:5",
+            "desc:The thrusting spear of wise Oromë the Vala, strong against giants of",
+            "desc: frost, and able to pierce rock or flesh with ease."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L944-L961",
+            "lib/gamedata/activation.txt#L1112-L1118"
+          ]
+        },
+        {
+          "identity": "polearm:trident-of-ulmo",
+          "item": "Trident of Ulmo",
+          "wp_id": 4947,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1013,
+            1029
+          ],
+          "directives": [
+            "name:of Ulmo",
+            "base-object:polearm:Trident",
+            "level:27",
+            "weight:70",
+            "cost:120000",
+            "alloc:1:30 to 127",
+            "attack:4d10:15:19",
+            "armor:0:0",
+            "flags:FREE_ACT | HOLD_LIFE | SEE_INVIS | SLOW_DIGEST | REGEN | BLESSED",
+            "values:DEX[4] | RES_ACID[3] | RES_NETHER[1]",
+            "slay:DRAGON_3",
+            "slay:ANIMAL_2",
+            "act:TELE_OTHER",
+            "time:50",
+            "desc:The awesome weapon of the Vala Ulmo, Lord of Waters.  Mightiest of all the",
+            "desc: powers of good save Manwë himself, Ulmo laughs to scorn the dread powers",
+            "desc: of the undead, and is utterly in command of the Element of water."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1013-L1029",
+            "lib/gamedata/activation.txt#L1120-L1128"
+          ]
+        },
+        {
+          "identity": "polearm:trident-of-wrath",
+          "item": "Trident of Wrath",
+          "wp_id": 4942,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            996,
+            1011
+          ],
+          "directives": [
+            "name:of Wrath",
+            "base-object:polearm:Trident",
+            "level:15",
+            "weight:70",
+            "cost:90000",
+            "alloc:3:15 to 100",
+            "attack:3d10:16:18",
+            "armor:0:0 ",
+            "flags:SEE_INVIS | BLESSED | ",
+            "values:STR[2] | DEX[2] | RES_LIGHT[1] | RES_DARK[1]",
+            "brand:POIS_3",
+            "slay:EVIL_2",
+            "slay:UNDEAD_5",
+            "desc:A massive triple-pronged spear, so great it normally requires two hands",
+            "desc: to wield, evoking the spirit of Osse who with it pierced legions of",
+            "desc: evil and undead."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L996-L1011"
+          ]
         }
       ]
     },
@@ -30370,14 +31483,13 @@
     }
   ],
   "queue_next": [
-    "Polearms",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "Hafted Weapons: 13 ordinary and 14 fixed drafts, verified in WordPress QA edit and rendered contexts with source-backed overview and scoped sidebar. Mighty Hammer backing record was excluded as a separate ordinary entry; Grond is cataloged once. No production changes.",
+  "verification": "Polearms: 16 ordinary and 19 fixed native drafts verified in WordPress QA edit and rendered contexts, with source-backed overview and scoped sidebar. Cumulative native details: 540. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -31485,9 +32597,9 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Hafted Weapons",
-    "linked_drafts": 27,
-    "sidebar_content_hash": "68e95764d94216423a3166eb9876793a850b9182",
+    "title": "Polearms",
+    "linked_drafts": 35,
+    "sidebar_content_hash": "8db579383e315c803ae481efee05ca0e23e9d4ab",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18"
   },
