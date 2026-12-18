@@ -504,5 +504,30 @@
       "Compared five story frames over approved parchment",
       "Verified live QA empty query receives v3 and successful query does not"
     ]
+  },
+  "looping_illustration": {
+    "new_derivative": "Images/Wiki/Illustrations/wiki-v3-search-no-results-crossroads-loop.webp",
+    "archive_commit": "7fdad4302cf1510fa2ccacd624c600ee1422a63a",
+    "wordpress_media_id": 4431,
+    "sha256": "c590d2c05669c3989e7c0ba9b0440140c952bf192189bb5b80f9a4bad95796ab",
+    "frames": 18,
+    "action_ms": 2000,
+    "final_hold_added_ms": 800,
+    "cycle_ms": 2800,
+    "repeat": "infinite",
+    "reduced_motion": "unchanged static PNG",
+    "page_control": "Show still illustration",
+    "placements": [
+      "search no-results only",
+      "Wiki Sidebar Adventure Awaits"
+    ],
+    "relocation": "Previous Adventure Awaits PNG below copy in Leaderboard card",
+    "verified": [
+      "exact byte readback",
+      "home",
+      "no-result search",
+      "positive search",
+      "template and part readback"
+    ]
   }
 }
