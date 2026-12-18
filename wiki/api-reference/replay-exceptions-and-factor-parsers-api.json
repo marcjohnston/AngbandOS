@@ -1,0 +1,812 @@
+{
+  "source_commit": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+  "verified_commit": "f6a94cb0b60771bbfec07d9f95c594ec04a78f2e",
+  "scope": "Replay verification exceptions, display palette and text-justification enums, and four expression factor parsers.",
+  "wordpress_parent": 4613,
+  "verification": "Exact QA edit block markup and rendered declarations/source links; matching hierarchy, template and draft status; index and scoped sidebar verified. No runtime execution.",
+  "types": [
+    {
+      "title": "ReplayVerificationFailureException",
+      "slug": "replay-verification-failure-exception",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "source": "AngbandOS.Interface/Exceptions/ReplayVerificationFailureException.cs",
+      "source_blob": "ce9518e5f2773813cb00ad5177a62863dcdfadcc",
+      "at": "AngbandOS.Interface/Exceptions/ReplayVerificationFailureException.cs#L9",
+      "decl": "public class ReplayVerificationFailureException : Exception",
+      "summary": "Base exception type for replay verification failures.",
+      "remarks": "This class derives from System.Exception and declares no additional fields, methods, or constructors. Catch this type to handle the replay-verification exception family. Use the derived mismatch type when you need the recorded seed and keystroke.",
+      "members": [],
+      "refs": [
+        [
+          "AngbandOS.Core/Game.cs#L1590-L1620",
+          "Engine replay seed verification"
+        ]
+      ],
+      "see": [
+        [
+          4791,
+          "GameReplayStep"
+        ]
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ReplayVerificationFailureException\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Base exception type for replay verification failures.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ReplayVerificationFailureException : Exception</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>No public members are explicitly declared on this type. It inherits from System.Exception.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>This class derives from System.Exception and declares no additional fields, methods, or constructors. Catch this type to handle the replay-verification exception family. Use the derived mismatch type when you need the recorded seed and keystroke.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4791&amp;preview=true\">GameReplayStep</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/ReplayVerificationFailureException.cs#L9\">ReplayVerificationFailureException declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core/Game.cs#L1590-L1620\">Engine replay seed verification</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e\">f6a94cb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5109,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "InvalidStepSeedReplayVerificationFailureException",
+      "slug": "invalid-step-seed-replay-verification-failure-exception",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "source": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs",
+      "source_blob": "102a1c6d9beab1010e6b642a192c5e9ac2b43924",
+      "at": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L9",
+      "decl": "public class InvalidStepSeedReplayVerificationFailureException : ReplayVerificationFailureException",
+      "summary": "Reports that the engine’s current random seed does not match the expected seed for a queued replay step.",
+      "remarks": "The game compares the seed during input delivery and throws on a mismatch. The exception reports the mismatch; it does not reset the random sequence or resume playback. The engine passes the rest of its replay queue after the current step was removed.",
+      "members": [
+        {
+          "title": "ActualStepSeed",
+          "description": "Current random seed supplied by the engine.",
+          "anchor": "actualstepseed",
+          "signature": "public readonly int ActualStepSeed;",
+          "line": 11,
+          "source": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L11"
+        },
+        {
+          "title": "ExpectedStepSeed",
+          "description": "Seed recorded on the replay step.",
+          "anchor": "expectedstepseed",
+          "signature": "public readonly int ExpectedStepSeed;",
+          "line": 12,
+          "source": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L12"
+        },
+        {
+          "title": "Keystroke",
+          "description": "Character stored on the step being verified.",
+          "anchor": "keystroke",
+          "signature": "public readonly char Keystroke;",
+          "line": 13,
+          "source": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L13"
+        },
+        {
+          "title": "ReplayDateTime",
+          "description": "Timestamp recorded on that replay step, not the time the exception was raised.",
+          "anchor": "replaydatetime",
+          "signature": "public readonly DateTimeOffset ReplayDateTime;",
+          "line": 14,
+          "source": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L14"
+        },
+        {
+          "title": "RemainingQueueCount",
+          "description": "Count of steps remaining in the replay queue when the engine creates the exception.",
+          "anchor": "remainingqueuecount",
+          "signature": "public readonly int RemainingQueueCount;",
+          "line": 15,
+          "source": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L15"
+        },
+        {
+          "title": "InvalidStepSeedReplayVerificationFailureException",
+          "description": "Copies all five arguments into the corresponding read-only fields.",
+          "sections": [
+            [
+              "Parameters",
+              "actualStepSeed: current seed. expectedStepSeed: recorded seed. keystroke and replayDateTime: step input and recorded time. remainingQueueCount: later queued steps."
+            ]
+          ],
+          "anchor": "invalidstepseedreplayverificationfailureexception",
+          "signature": "public InvalidStepSeedReplayVerificationFailureException(int actualStepSeed, int expectedStepSeed, char keystroke, DateTimeOffset replayDateTime, int remainingQueueCount)",
+          "line": 17,
+          "source": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L17"
+        },
+        {
+          "title": "Message",
+          "description": "Formats both seed values, the recorded input and time, and the number of remaining steps. It is a diagnostic string, not a structured format.",
+          "anchor": "message",
+          "signature": "public override string Message => $\"Replay verification failure: Current random seed {ActualStepSeed} does not match expected random seed {ExpectedStepSeed} for replay step with keystroke {Keystroke} at {ReplayDateTime} with {RemainingQueueCount} steps remaining in the queue.\";",
+          "line": 26,
+          "source": "AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L26"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Core/Game.cs#L1580-L1620",
+          "Dequeue and seed comparison"
+        ]
+      ],
+      "see": [
+        [
+          4791,
+          "GameReplayStep"
+        ],
+        [
+          4628,
+          "IReplayPersistentStorage"
+        ]
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › InvalidStepSeedReplayVerificationFailureException\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Reports that the engine’s current random seed does not match the expected seed for a queued replay step.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class InvalidStepSeedReplayVerificationFailureException : ReplayVerificationFailureException</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#actualstepseed\">ActualStepSeed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#expectedstepseed\">ExpectedStepSeed</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#keystroke\">Keystroke</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#replaydatetime\">ReplayDateTime</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#remainingqueuecount\">RemainingQueueCount</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#invalidstepseedreplayverificationfailureexception\">InvalidStepSeedReplayVerificationFailureException</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#message\">Message</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"actualstepseed\"} -->\n<h3 class=\"wp-block-heading\" id=\"actualstepseed\">ActualStepSeed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly int ActualStepSeed;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Current random seed supplied by the engine.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L11\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"expectedstepseed\"} -->\n<h3 class=\"wp-block-heading\" id=\"expectedstepseed\">ExpectedStepSeed</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly int ExpectedStepSeed;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Seed recorded on the replay step.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L12\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"keystroke\"} -->\n<h3 class=\"wp-block-heading\" id=\"keystroke\">Keystroke</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly char Keystroke;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Character stored on the step being verified.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L13\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"replaydatetime\"} -->\n<h3 class=\"wp-block-heading\" id=\"replaydatetime\">ReplayDateTime</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly DateTimeOffset ReplayDateTime;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Timestamp recorded on that replay step, not the time the exception was raised.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L14\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"remainingqueuecount\"} -->\n<h3 class=\"wp-block-heading\" id=\"remainingqueuecount\">RemainingQueueCount</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly int RemainingQueueCount;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Count of steps remaining in the replay queue when the engine creates the exception.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L15\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"invalidstepseedreplayverificationfailureexception\"} -->\n<h3 class=\"wp-block-heading\" id=\"invalidstepseedreplayverificationfailureexception\">InvalidStepSeedReplayVerificationFailureException</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public InvalidStepSeedReplayVerificationFailureException(int actualStepSeed, int expectedStepSeed, char keystroke, DateTimeOffset replayDateTime, int remainingQueueCount)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Copies all five arguments into the corresponding read-only fields.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>actualStepSeed: current seed. expectedStepSeed: recorded seed. keystroke and replayDateTime: step input and recorded time. remainingQueueCount: later queued steps.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L17\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"message\"} -->\n<h3 class=\"wp-block-heading\" id=\"message\">Message</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override string Message =&gt; $&quot;Replay verification failure: Current random seed {ActualStepSeed} does not match expected random seed {ExpectedStepSeed} for replay step with keystroke {Keystroke} at {ReplayDateTime} with {RemainingQueueCount} steps remaining in the queue.&quot;;</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Formats both seed values, the recorded input and time, and the number of remaining steps. It is a diagnostic string, not a structured format.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L26\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The game compares the seed during input delivery and throws on a mismatch. The exception reports the mismatch; it does not reset the random sequence or resume playback. The engine passes the rest of its replay queue after the current step was removed.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4791&amp;preview=true\">GameReplayStep</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4628&amp;preview=true\">IReplayPersistentStorage</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Exceptions/InvalidStepSeedReplayVerificationFailureException.cs#L9\">InvalidStepSeedReplayVerificationFailureException declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core/Game.cs#L1580-L1620\">Dequeue and seed comparison</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e\">f6a94cb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5110,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "ColorEnum",
+      "slug": "color-enum",
+      "kind": "Enum",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "source": "AngbandOS.Interface/Enums/ColorEnum.cs",
+      "source_blob": "c45aa99a4fb3f67f961ed191381b448d24f98273",
+      "at": "AngbandOS.Interface/Enums/ColorEnum.cs#L4",
+      "decl": "public enum ColorEnum",
+      "summary": "Identifies one of the 32 named display colors in the framework interface.",
+      "remarks": "The enum declares integer identifiers from 0 through 31. It does not define CSS, RGB values, or the Wiki’s illustration palette. The viewport rendering path interprets the identifiers.",
+      "members": [
+        {
+          "title": "Background",
+          "signature": "Background = 0",
+          "line": 6,
+          "value": 0,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L6",
+          "anchor": "background"
+        },
+        {
+          "title": "Black",
+          "signature": "Black = 1",
+          "line": 7,
+          "value": 1,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L7",
+          "anchor": "black"
+        },
+        {
+          "title": "Grey",
+          "signature": "Grey = 2",
+          "line": 8,
+          "value": 2,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L8",
+          "anchor": "grey"
+        },
+        {
+          "title": "BrightGrey",
+          "signature": "BrightGrey = 3",
+          "line": 9,
+          "value": 3,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L9",
+          "anchor": "brightgrey"
+        },
+        {
+          "title": "Silver",
+          "signature": "Silver = 4",
+          "line": 10,
+          "value": 4,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L10",
+          "anchor": "silver"
+        },
+        {
+          "title": "Beige",
+          "signature": "Beige = 5",
+          "line": 11,
+          "value": 5,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L11",
+          "anchor": "beige"
+        },
+        {
+          "title": "BrightBeige",
+          "signature": "BrightBeige = 6",
+          "line": 12,
+          "value": 6,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L12",
+          "anchor": "brightbeige"
+        },
+        {
+          "title": "White",
+          "signature": "White = 7",
+          "line": 13,
+          "value": 7,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L13",
+          "anchor": "white"
+        },
+        {
+          "title": "BrightWhite",
+          "signature": "BrightWhite = 8",
+          "line": 14,
+          "value": 8,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L14",
+          "anchor": "brightwhite"
+        },
+        {
+          "title": "Red",
+          "signature": "Red = 9",
+          "line": 15,
+          "value": 9,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L15",
+          "anchor": "red"
+        },
+        {
+          "title": "BrightRed",
+          "signature": "BrightRed = 10",
+          "line": 16,
+          "value": 10,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L16",
+          "anchor": "brightred"
+        },
+        {
+          "title": "Copper",
+          "signature": "Copper = 11",
+          "line": 17,
+          "value": 11,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L17",
+          "anchor": "copper"
+        },
+        {
+          "title": "Orange",
+          "signature": "Orange = 12",
+          "line": 18,
+          "value": 12,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L18",
+          "anchor": "orange"
+        },
+        {
+          "title": "BrightOrange",
+          "signature": "BrightOrange = 13",
+          "line": 19,
+          "value": 13,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L19",
+          "anchor": "brightorange"
+        },
+        {
+          "title": "Brown",
+          "signature": "Brown = 14",
+          "line": 20,
+          "value": 14,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L20",
+          "anchor": "brown"
+        },
+        {
+          "title": "BrightBrown",
+          "signature": "BrightBrown = 15",
+          "line": 21,
+          "value": 15,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L21",
+          "anchor": "brightbrown"
+        },
+        {
+          "title": "Gold",
+          "signature": "Gold = 16",
+          "line": 22,
+          "value": 16,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L22",
+          "anchor": "gold"
+        },
+        {
+          "title": "Yellow",
+          "signature": "Yellow = 17",
+          "line": 23,
+          "value": 17,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L23",
+          "anchor": "yellow"
+        },
+        {
+          "title": "BrightYellow",
+          "signature": "BrightYellow = 18",
+          "line": 24,
+          "value": 18,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L24",
+          "anchor": "brightyellow"
+        },
+        {
+          "title": "Chartreuse",
+          "signature": "Chartreuse = 19",
+          "line": 25,
+          "value": 19,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L25",
+          "anchor": "chartreuse"
+        },
+        {
+          "title": "BrightChartreuse",
+          "signature": "BrightChartreuse = 20",
+          "line": 26,
+          "value": 20,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L26",
+          "anchor": "brightchartreuse"
+        },
+        {
+          "title": "Green",
+          "signature": "Green = 21",
+          "line": 27,
+          "value": 21,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L27",
+          "anchor": "green"
+        },
+        {
+          "title": "BrightGreen",
+          "signature": "BrightGreen = 22",
+          "line": 28,
+          "value": 22,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L28",
+          "anchor": "brightgreen"
+        },
+        {
+          "title": "Turquoise",
+          "signature": "Turquoise = 23",
+          "line": 29,
+          "value": 23,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L29",
+          "anchor": "turquoise"
+        },
+        {
+          "title": "BrightTurquoise",
+          "signature": "BrightTurquoise = 24",
+          "line": 30,
+          "value": 24,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L30",
+          "anchor": "brightturquoise"
+        },
+        {
+          "title": "Blue",
+          "signature": "Blue = 25",
+          "line": 31,
+          "value": 25,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L31",
+          "anchor": "blue"
+        },
+        {
+          "title": "BrightBlue",
+          "signature": "BrightBlue = 26",
+          "line": 32,
+          "value": 26,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L32",
+          "anchor": "brightblue"
+        },
+        {
+          "title": "Diamond",
+          "signature": "Diamond = 27",
+          "line": 33,
+          "value": 27,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L33",
+          "anchor": "diamond"
+        },
+        {
+          "title": "Purple",
+          "signature": "Purple = 28",
+          "line": 34,
+          "value": 28,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L34",
+          "anchor": "purple"
+        },
+        {
+          "title": "BrightPurple",
+          "signature": "BrightPurple = 29",
+          "line": 35,
+          "value": 29,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L35",
+          "anchor": "brightpurple"
+        },
+        {
+          "title": "Pink",
+          "signature": "Pink = 30",
+          "line": 36,
+          "value": 30,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L36",
+          "anchor": "pink"
+        },
+        {
+          "title": "BrightPink",
+          "signature": "BrightPink = 31",
+          "line": 37,
+          "value": 31,
+          "source": "AngbandOS.Interface/Enums/ColorEnum.cs#L37",
+          "anchor": "brightpink"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Interface/PrintLine.cs",
+          "Color in the output data contract"
+        ]
+      ],
+      "see": [
+        [
+          4793,
+          "PrintLine"
+        ],
+        [
+          4625,
+          "IViewPort"
+        ]
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ColorEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Identifies one of the 32 named display colors in the framework interface.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum ColorEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Enum</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>C# Member</th><th>Value</th></tr></thead><tbody><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L6\">Background = 0</a></code></td><td>0</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L7\">Black = 1</a></code></td><td>1</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L8\">Grey = 2</a></code></td><td>2</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L9\">BrightGrey = 3</a></code></td><td>3</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L10\">Silver = 4</a></code></td><td>4</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L11\">Beige = 5</a></code></td><td>5</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L12\">BrightBeige = 6</a></code></td><td>6</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L13\">White = 7</a></code></td><td>7</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L14\">BrightWhite = 8</a></code></td><td>8</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L15\">Red = 9</a></code></td><td>9</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L16\">BrightRed = 10</a></code></td><td>10</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L17\">Copper = 11</a></code></td><td>11</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L18\">Orange = 12</a></code></td><td>12</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L19\">BrightOrange = 13</a></code></td><td>13</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L20\">Brown = 14</a></code></td><td>14</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L21\">BrightBrown = 15</a></code></td><td>15</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L22\">Gold = 16</a></code></td><td>16</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L23\">Yellow = 17</a></code></td><td>17</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L24\">BrightYellow = 18</a></code></td><td>18</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L25\">Chartreuse = 19</a></code></td><td>19</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L26\">BrightChartreuse = 20</a></code></td><td>20</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L27\">Green = 21</a></code></td><td>21</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L28\">BrightGreen = 22</a></code></td><td>22</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L29\">Turquoise = 23</a></code></td><td>23</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L30\">BrightTurquoise = 24</a></code></td><td>24</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L31\">Blue = 25</a></code></td><td>25</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L32\">BrightBlue = 26</a></code></td><td>26</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L33\">Diamond = 27</a></code></td><td>27</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L34\">Purple = 28</a></code></td><td>28</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L35\">BrightPurple = 29</a></code></td><td>29</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L36\">Pink = 30</a></code></td><td>30</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L37\">BrightPink = 31</a></code></td><td>31</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The enum declares integer identifiers from 0 through 31. It does not define CSS, RGB values, or the Wiki’s illustration palette. The viewport rendering path interprets the identifiers.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4793&amp;preview=true\">PrintLine</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4625&amp;preview=true\">IViewPort</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/ColorEnum.cs#L4\">ColorEnum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/PrintLine.cs\">Color in the output data contract</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e\">f6a94cb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5112,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "JustificationsEnum",
+      "slug": "justifications-enum",
+      "kind": "Enum",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+      "source": "AngbandOS.Interface/Enums/JustificationsEnum.cs",
+      "source_blob": "7f4e7ad0cf430b5075f2e3c6ce147896d5b78bf7",
+      "at": "AngbandOS.Interface/Enums/JustificationsEnum.cs#L9",
+      "decl": "public enum JustificationsEnum",
+      "summary": "Names left, center and right alignment options.",
+      "remarks": "These values specify alignment intent, not a font, column width, or browser layout. Values are implicit in source declaration order.",
+      "members": [
+        {
+          "title": "LeftJustification",
+          "signature": "LeftJustification",
+          "line": 11,
+          "value": 0,
+          "source": "AngbandOS.Interface/Enums/JustificationsEnum.cs#L11",
+          "description": "Align left.",
+          "anchor": "leftjustification"
+        },
+        {
+          "title": "CenterJustification",
+          "signature": "CenterJustification",
+          "line": 12,
+          "value": 1,
+          "source": "AngbandOS.Interface/Enums/JustificationsEnum.cs#L12",
+          "description": "Center within the available area.",
+          "anchor": "centerjustification"
+        },
+        {
+          "title": "RightJustification",
+          "signature": "RightJustification",
+          "line": 13,
+          "value": 2,
+          "source": "AngbandOS.Interface/Enums/JustificationsEnum.cs#L13",
+          "description": "Align right.",
+          "anchor": "rightjustification"
+        }
+      ],
+      "refs": [],
+      "see": [
+        [
+          4793,
+          "PrintLine"
+        ]
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › JustificationsEnum\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Names left, center and right alignment options.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public enum JustificationsEnum</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Enum</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Interface</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Interface.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>C# Member</th><th>Value</th><th>Meaning</th></tr></thead><tbody><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/JustificationsEnum.cs#L11\">LeftJustification</a></code></td><td>0</td><td>Align left.</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/JustificationsEnum.cs#L12\">CenterJustification</a></code></td><td>1</td><td>Center within the available area.</td></tr><tr><td><code><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/JustificationsEnum.cs#L13\">RightJustification</a></code></td><td>2</td><td>Align right.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>These values specify alignment intent, not a font, column width, or browser layout. Values are implicit in source declaration order.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4793&amp;preview=true\">PrintLine</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/Enums/JustificationsEnum.cs#L9\">JustificationsEnum declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Interface/AngbandOS.Core.Interface.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e\">f6a94cb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5111,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "IntegerFactorParser",
+      "slug": "integer-factor-parser",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/IntegerFactorParser.cs",
+      "source_blob": "3f8f09b68406aa4b30c34f633a8d3af53ca2c16d",
+      "at": "AngbandOS.Core.Expressions/IntegerFactorParser.cs#L3",
+      "decl": "public class IntegerFactorParser : FactorParser",
+      "summary": "Recognizes an optional sign and decimal digits and returns an IntegerExpression for a valid Int32.",
+      "remarks": "The parser calls factor parsers in configured order and uses the first non-null result. The game grammar places the decimal parser before the integer parser. The entry must start within the supplied string. This factor only consumes the prefix it recognizes; whole-expression validation belongs to ExpressionParser.",
+      "members": [
+        {
+          "title": "InitialDigits",
+          "description": "Allows plus, minus, or an ASCII digit initially.",
+          "anchor": "initialdigits",
+          "signature": "public readonly SymbolSet InitialDigits = new SymbolSet(\"+-0123456789\");",
+          "line": 5,
+          "source": "AngbandOS.Core.Expressions/IntegerFactorParser.cs#L5"
+        },
+        {
+          "title": "SubsequentDigits",
+          "description": "Allows ASCII digits after the initial character.",
+          "anchor": "subsequentdigits",
+          "signature": "public readonly SymbolSet SubsequentDigits = new SymbolSet(\"0123456789\");",
+          "line": 6,
+          "source": "AngbandOS.Core.Expressions/IntegerFactorParser.cs#L6"
+        },
+        {
+          "title": "IntegerFactorParser",
+          "description": "Creates an integer factor parser with its declared symbol sets.",
+          "anchor": "integerfactorparser",
+          "signature": "public IntegerFactorParser() { }",
+          "line": 7,
+          "source": "AngbandOS.Core.Expressions/IntegerFactorParser.cs#L7"
+        },
+        {
+          "title": "TryParse",
+          "description": "Scans digits and calls Int32.TryParse on that portion. A lone sign or an out-of-range integer returns null rather than consuming the text.",
+          "sections": [
+            [
+              "Parameters",
+              "parser: the expression parser supplying context. text: source text. characterIndex: zero-based position, passed by reference."
+            ],
+            [
+              "Returns",
+              "An IntegerExpression and an advanced index on success; otherwise null with the original index."
+            ]
+          ],
+          "anchor": "tryparse",
+          "signature": "public override Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex)",
+          "line": 8,
+          "source": "AngbandOS.Core.Expressions/IntegerFactorParser.cs#L8"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L79-L95",
+          "Factor parser order"
+        ],
+        [
+          "AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs#L17-L25",
+          "Position in the game grammar"
+        ]
+      ],
+      "see": [
+        [
+          4865,
+          "FactorParser"
+        ],
+        [
+          4918,
+          "IntegerExpression"
+        ]
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › IntegerFactorParser\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Recognizes an optional sign and decimal digits and returns an IntegerExpression for a valid Int32.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class IntegerFactorParser : FactorParser</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#initialdigits\">InitialDigits</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#subsequentdigits\">SubsequentDigits</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#integerfactorparser\">IntegerFactorParser</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#tryparse\">TryParse</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"initialdigits\"} -->\n<h3 class=\"wp-block-heading\" id=\"initialdigits\">InitialDigits</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly SymbolSet InitialDigits = new SymbolSet(&quot;+-0123456789&quot;);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows plus, minus, or an ASCII digit initially.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/IntegerFactorParser.cs#L5\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"subsequentdigits\"} -->\n<h3 class=\"wp-block-heading\" id=\"subsequentdigits\">SubsequentDigits</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly SymbolSet SubsequentDigits = new SymbolSet(&quot;0123456789&quot;);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Allows ASCII digits after the initial character.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/IntegerFactorParser.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"integerfactorparser\"} -->\n<h3 class=\"wp-block-heading\" id=\"integerfactorparser\">IntegerFactorParser</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public IntegerFactorParser() { }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Creates an integer factor parser with its declared symbol sets.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/IntegerFactorParser.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"tryparse\"} -->\n<h3 class=\"wp-block-heading\" id=\"tryparse\">TryParse</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Scans digits and calls Int32.TryParse on that portion. A lone sign or an out-of-range integer returns null rather than consuming the text.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>parser: the expression parser supplying context. text: source text. characterIndex: zero-based position, passed by reference.</td></tr><tr><td>Returns</td><td>An IntegerExpression and an advanced index on success; otherwise null with the original index.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/IntegerFactorParser.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The parser calls factor parsers in configured order and uses the first non-null result. The game grammar places the decimal parser before the integer parser. The entry must start within the supplied string. This factor only consumes the prefix it recognizes; whole-expression validation belongs to ExpressionParser.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4865&amp;preview=true\">FactorParser</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4918&amp;preview=true\">IntegerExpression</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/IntegerFactorParser.cs#L3\">IntegerFactorParser declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/ExpressionParser.cs#L79-L95\">Factor parser order</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs#L17-L25\">Position in the game grammar</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e\">f6a94cb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5116,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "DecimalFactorParser",
+      "slug": "decimal-factor-parser",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/DecimalFactorParser.cs",
+      "source_blob": "86234afa84d3841d36b2e68a97e9dbe5f7b9d6ca",
+      "at": "AngbandOS.Core.Expressions/DecimalFactorParser.cs#L3",
+      "decl": "public class DecimalFactorParser : FactorParser",
+      "summary": "Recognizes a signed or unsigned numeric factor containing a period and returns a DecimalExpression backed by Double.",
+      "remarks": "The parser calls factor parsers in configured order and uses the first non-null result. The game grammar places the decimal parser before the integer parser. The scanner looks for ASCII digits and a literal period, not an exponent. It invokes Double.TryParse without an explicit culture, so do not assume culture-independent behavior. A valid caller index must initially identify a character.",
+      "members": [
+        {
+          "title": "SignsDigits",
+          "description": "Optional leading plus or minus.",
+          "anchor": "signsdigits",
+          "signature": "public readonly SymbolSet SignsDigits = new SymbolSet(\"+-\");",
+          "line": 5,
+          "source": "AngbandOS.Core.Expressions/DecimalFactorParser.cs#L5"
+        },
+        {
+          "title": "NumericDigits",
+          "description": "ASCII digits accepted on each side of the period.",
+          "anchor": "numericdigits",
+          "signature": "public readonly SymbolSet NumericDigits = new SymbolSet(\"0123456789\");",
+          "line": 6,
+          "source": "AngbandOS.Core.Expressions/DecimalFactorParser.cs#L6"
+        },
+        {
+          "title": "DecimalDigits",
+          "description": "Literal period recognized by the scanner.",
+          "anchor": "decimaldigits",
+          "signature": "public readonly SymbolSet DecimalDigits = new SymbolSet(\".\");",
+          "line": 7,
+          "source": "AngbandOS.Core.Expressions/DecimalFactorParser.cs#L7"
+        },
+        {
+          "title": "DecimalFactorParser",
+          "description": "Creates the parser with the declared symbol sets.",
+          "anchor": "decimalfactorparser",
+          "signature": "public DecimalFactorParser() { }",
+          "line": 8,
+          "source": "AngbandOS.Core.Expressions/DecimalFactorParser.cs#L8"
+        },
+        {
+          "title": "TryParse",
+          "description": "Scans optional sign and digits on either side of a required period, then passes the scanned portion to Double.TryParse.",
+          "sections": [
+            [
+              "Parameters",
+              "parser: the expression parser supplying context. text: source text. characterIndex: zero-based position, passed by reference."
+            ],
+            [
+              "Returns",
+              "A DecimalExpression and an advanced index on success. Returns null without consuming text if there is no period."
+            ],
+            [
+              "Exceptions",
+              "Throws System.Exception when a period is present but the scanned substring cannot be parsed as Double."
+            ]
+          ],
+          "anchor": "tryparse",
+          "signature": "public override Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex)",
+          "line": 9,
+          "source": "AngbandOS.Core.Expressions/DecimalFactorParser.cs#L9"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L79-L95",
+          "Factor parser order"
+        ],
+        [
+          "AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs#L17-L25",
+          "Position in the game grammar"
+        ]
+      ],
+      "see": [
+        [
+          4865,
+          "FactorParser"
+        ],
+        [
+          4921,
+          "DecimalExpression"
+        ]
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › DecimalFactorParser\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Recognizes a signed or unsigned numeric factor containing a period and returns a DecimalExpression backed by Double.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class DecimalFactorParser : FactorParser</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#signsdigits\">SignsDigits</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#numericdigits\">NumericDigits</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#decimaldigits\">DecimalDigits</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#decimalfactorparser\">DecimalFactorParser</a></li><!-- /wp:list-item --><!-- wp:list-item --><li><a href=\"#tryparse\">TryParse</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"signsdigits\"} -->\n<h3 class=\"wp-block-heading\" id=\"signsdigits\">SignsDigits</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly SymbolSet SignsDigits = new SymbolSet(&quot;+-&quot;);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Optional leading plus or minus.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/DecimalFactorParser.cs#L5\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"numericdigits\"} -->\n<h3 class=\"wp-block-heading\" id=\"numericdigits\">NumericDigits</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly SymbolSet NumericDigits = new SymbolSet(&quot;0123456789&quot;);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>ASCII digits accepted on each side of the period.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/DecimalFactorParser.cs#L6\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"decimaldigits\"} -->\n<h3 class=\"wp-block-heading\" id=\"decimaldigits\">DecimalDigits</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public readonly SymbolSet DecimalDigits = new SymbolSet(&quot;.&quot;);</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Literal period recognized by the scanner.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/DecimalFactorParser.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"decimalfactorparser\"} -->\n<h3 class=\"wp-block-heading\" id=\"decimalfactorparser\">DecimalFactorParser</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public DecimalFactorParser() { }</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Creates the parser with the declared symbol sets.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/DecimalFactorParser.cs#L8\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"tryparse\"} -->\n<h3 class=\"wp-block-heading\" id=\"tryparse\">TryParse</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Scans optional sign and digits on either side of a required period, then passes the scanned portion to Double.TryParse.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>parser: the expression parser supplying context. text: source text. characterIndex: zero-based position, passed by reference.</td></tr><tr><td>Returns</td><td>A DecimalExpression and an advanced index on success. Returns null without consuming text if there is no period.</td></tr><tr><td>Exceptions</td><td>Throws System.Exception when a period is present but the scanned substring cannot be parsed as Double.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/DecimalFactorParser.cs#L9\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The parser calls factor parsers in configured order and uses the first non-null result. The game grammar places the decimal parser before the integer parser. The scanner looks for ASCII digits and a literal period, not an exponent. It invokes Double.TryParse without an explicit culture, so do not assume culture-independent behavior. A valid caller index must initially identify a character.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4865&amp;preview=true\">FactorParser</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4921&amp;preview=true\">DecimalExpression</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/DecimalFactorParser.cs#L3\">DecimalFactorParser declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/ExpressionParser.cs#L79-L95\">Factor parser order</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core/Expressions/GameExpressionParseLanguage.cs#L17-L25\">Position in the game grammar</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e\">f6a94cb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5113,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "BooleanFactorParser",
+      "slug": "boolean-factor-parser",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/BooleanFactorParser.cs",
+      "source_blob": "74e87fddff25ccf61f054e76641ba58621111567",
+      "at": "AngbandOS.Core.Expressions/BooleanFactorParser.cs#L3",
+      "decl": "public class BooleanFactorParser : FactorParser",
+      "summary": "Recognizes the words true and false at the current position and produces a BooleanExpression.",
+      "remarks": "The factor lowercases the text and checks a four- or five-character prefix. It does not check for a word boundary. Whole-expression parsing still checks for trailing text, so recognizing the prefix is not proof that a longer identifier is a valid Boolean expression.",
+      "members": [
+        {
+          "title": "TryParse",
+          "description": "Compares the prefix at characterIndex with true and false after lowercasing.",
+          "sections": [
+            [
+              "Parameters",
+              "parser: the expression parser supplying context. text: source text. characterIndex: zero-based position, passed by reference."
+            ],
+            [
+              "Returns",
+              "A BooleanExpression and an index advanced by four or five characters. A nonmatch returns null without changing the index."
+            ]
+          ],
+          "anchor": "tryparse",
+          "signature": "public override Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex)",
+          "line": 5,
+          "source": "AngbandOS.Core.Expressions/BooleanFactorParser.cs#L5"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L56-L66",
+          "Whole-input validation"
+        ]
+      ],
+      "see": [
+        [
+          4865,
+          "FactorParser"
+        ],
+        [
+          4916,
+          "BooleanExpression"
+        ]
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › BooleanFactorParser\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Recognizes the words true and false at the current position and produces a BooleanExpression.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class BooleanFactorParser : FactorParser</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#tryparse\">TryParse</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"tryparse\"} -->\n<h3 class=\"wp-block-heading\" id=\"tryparse\">TryParse</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Compares the prefix at characterIndex with true and false after lowercasing.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>parser: the expression parser supplying context. text: source text. characterIndex: zero-based position, passed by reference.</td></tr><tr><td>Returns</td><td>A BooleanExpression and an index advanced by four or five characters. A nonmatch returns null without changing the index.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/BooleanFactorParser.cs#L5\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>The factor lowercases the text and checks a four- or five-character prefix. It does not check for a word boundary. Whole-expression parsing still checks for trailing text, so recognizing the prefix is not proof that a longer identifier is a valid Boolean expression.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4865&amp;preview=true\">FactorParser</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4916&amp;preview=true\">BooleanExpression</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/BooleanFactorParser.cs#L3\">BooleanFactorParser declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/ExpressionParser.cs#L56-L66\">Whole-input validation</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e\">f6a94cb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5114,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    },
+    {
+      "title": "ParenthesisFactorParser",
+      "slug": "parenthesis-factor-parser",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Expressions",
+      "assembly": "AngbandOS.Core.Expressions",
+      "target": "net6.0",
+      "project": "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+      "source": "AngbandOS.Core.Expressions/ParenthesisFactorParser.cs",
+      "source_blob": "c1d1450317631b1932a18ae3bf036ca32cf83702",
+      "at": "AngbandOS.Core.Expressions/ParenthesisFactorParser.cs#L4",
+      "decl": "public class ParenthesisFactorParser : FactorParser",
+      "summary": "Parses a parenthesized expression, optionally prefixed by one adjacent plus or minus sign.",
+      "remarks": "It delegates the inner expression back to ExpressionParser. The grouping factor records the optional sign; it does not compute the expression during parsing. The implementation directly indexes the text, so callers invoking this factor on its own should provide a valid in-range position and enough input after a leading sign.",
+      "members": [
+        {
+          "title": "TryParse",
+          "description": "Recognizes an opening parenthesis, parses the nested expression, and then expects a closing parenthesis at the returned position.",
+          "sections": [
+            [
+              "Parameters",
+              "parser: the expression parser supplying context. text: source text. characterIndex: zero-based position, passed by reference."
+            ],
+            [
+              "Returns",
+              "A ParenthesisExpression and the index after its closing parenthesis. No opening parenthesis returns null without changing the caller’s index."
+            ],
+            [
+              "Exceptions",
+              "Throws System.Exception if the returned character is not a closing parenthesis. Truncated input may instead fail in the inner parser or out-of-range character access."
+            ]
+          ],
+          "anchor": "tryparse",
+          "signature": "public override Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex)",
+          "line": 7,
+          "source": "AngbandOS.Core.Expressions/ParenthesisFactorParser.cs#L7"
+        }
+      ],
+      "refs": [
+        [
+          "AngbandOS.Core.Expressions/ExpressionParser.cs#L69-L77",
+          "Nested parsing overload"
+        ]
+      ],
+      "see": [
+        [
+          4631,
+          "ExpressionParser"
+        ],
+        [
+          4865,
+          "FactorParser"
+        ]
+      ],
+      "content": "<!-- wp:block {\"ref\":2172,\"content\":{\"Breadcrumb Trail\":{\"content\":\"\\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=1676\\u0026amp;preview=true\\u0022\\u003eAngbandOS Developer\\u003c/a\\u003e › \\u003ca href=\\u0022https://angbandos.skarstech.com/wiki-qa/?page_id=4613\\u0026amp;preview=true\\u0022\\u003eFramework API Reference\\u003c/a\\u003e › ParenthesisFactorParser\"}}} /-->\n\n<!-- wp:paragraph -->\n<p>Parses a parenthesized expression, optionally prefixed by one adjacent plus or minus sign.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Definition</h2>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public class ParenthesisFactorParser : FactorParser</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Kind</td><td>Class</td></tr><tr><td>Namespace</td><td><code>AngbandOS.Core.Expressions</code></td></tr><tr><td>Assembly</td><td><code>AngbandOS.Core.Expressions.dll</code></td></tr><tr><td>Target framework</td><td><code>net6.0</code></td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Members</h2>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item --><li><a href=\"#tryparse\">TryParse</a></li><!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3,\"anchor\":\"tryparse\"} -->\n<h3 class=\"wp-block-heading\" id=\"tryparse\">TryParse</h3>\n<!-- /wp:heading -->\n\n<!-- wp:code -->\n<pre class=\"wp-block-code\"><code>public override Expression? TryParse(ExpressionParser parser, string text, ref int characterIndex)</code></pre>\n<!-- /wp:code -->\n\n<!-- wp:paragraph -->\n<p>Recognizes an opening parenthesis, parses the nested expression, and then expects a closing parenthesis at the returned position.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:table -->\n<figure class=\"wp-block-table\"><table><thead><tr><th>Property</th><th>Description</th></tr></thead><tbody><tr><td>Parameters</td><td>parser: the expression parser supplying context. text: source text. characterIndex: zero-based position, passed by reference.</td></tr><tr><td>Returns</td><td>A ParenthesisExpression and the index after its closing parenthesis. No opening parenthesis returns null without changing the caller’s index.</td></tr><tr><td>Exceptions</td><td>Throws System.Exception if the returned character is not a closing parenthesis. Truncated input may instead fail in the inner parser or out-of-range character access.</td></tr></tbody></table></figure>\n<!-- /wp:table -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/ParenthesisFactorParser.cs#L7\">Member declaration</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Remarks</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>It delegates the inner expression back to ExpressionParser. The grouping factor records the optional sign; it does not compute the expression during parsing. The implementation directly indexes the text, so callers invoking this factor on its own should provide a valid in-range position and enough input after a leading sign.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">See Also</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4631&amp;preview=true\">ExpressionParser</a> · <a href=\"https://angbandos.skarstech.com/wiki-qa/?page_id=4865&amp;preview=true\">FactorParser</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Sources</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/ParenthesisFactorParser.cs#L4\">ParenthesisFactorParser declaration</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/ExpressionParser.cs#L69-L77\">Nested parsing overload</a> · <a href=\"https://github.com/marcjohnston/AngbandOS/blob/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e/AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj\">Project target</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Source checked at <a href=\"https://github.com/marcjohnston/AngbandOS/commit/f6a94cb0b60771bbfec07d9f95c594ec04a78f2e\">f6a94cb</a>. C# visibility is not a guarantee of a supported SDK.</p>\n<!-- /wp:paragraph -->",
+      "id": 5115,
+      "template": "article",
+      "qa_proof": {
+        "exact": true,
+        "unresolved": [],
+        "rendered": true
+      }
+    }
+  ]
+}
