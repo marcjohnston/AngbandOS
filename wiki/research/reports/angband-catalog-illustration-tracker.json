@@ -135,8 +135,122 @@
         "method": "built-in image generation; exact-palette PNG export",
         "prompt": "Original square editorial vignette for Angband Catalog wiki, designed for a 220 px featured image with approximately 9% clear margins on all sides. The supplied lantern study is strictly a linework reference, never a subject or shape reference. Historical Leonardo da Vinci pencil study. Hard pencil contours, dark closely spaced extremely short hand-drawn hatching and crosshatching without any smudges or blended shading, no glossy effects, no faint construction marks or strokes outside the silhouettes. Render subject in warm sepia only, along palette #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D. Natural material texture solely from linework. No frame, text, labels, horizon, drop shadows, baked paper, or matte. Exterior and silhouette gaps genuinely alpha transparent. Full native PNG. A calm elder in a simple robe shown in close portrait, one hand held to the chin and the other on the curved top of a wooden walking staff, eyes fixed thoughtfully on a distant point. No books or accessories."
       }
+    },
+    {
+      "title": "Ammunition",
+      "page_id": 1783,
+      "media_id": 4334,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-ammunition.png",
+      "master_commit": "12f8c4144e11a098af0d05210b6d7d0319905331",
+      "master_sha256": "e08ea389a662e3fec927626dc035c20ca4443ba800ce9efdd7566449960778bc",
+      "master_blob": "3606756461b8d425aa83fd8e31a874f193d85845",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique landscape-free illustration for the Angband fantasy game Wiki, at 220 px featured size. The given lantern is STYLE ONLY, not subject. Renaissance object study, dark disciplined short sepia hatching, crisp outline, no smudging, no glossy style, no stray marks, no paper, no floor plane, no vignette shading, no letters, no frame, no labels, no exploded view, no dimensions. Use only warm parchment sepia palette family and true alpha exterior and in open gaps. Leave generous margins all around. Full native PNG. A quiet inventory vignette: a worn open pouch beside a handful of rounded sling shot and two short, old fantasy shafts lying alongside it. This is a small archaeological still life, not a diagram or usable guide."
+      }
+    },
+    {
+      "title": "Arrow",
+      "page_id": 2651,
+      "media_id": 4331,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-arrow.png",
+      "master_commit": "12f8c4144e11a098af0d05210b6d7d0319905331",
+      "master_sha256": "2f98c73db1d9be29ea845cff1156d0c237814f9d9cd1eb3bc9e3ee8c20269d40",
+      "master_blob": "0f72ded26d0c7c8ebc0de362bb22fd3f1404c7c3",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique landscape-free illustration for the Angband fantasy game Wiki, at 220 px featured size. The given lantern is STYLE ONLY, not subject. Renaissance object study, dark disciplined short sepia hatching, crisp outline, no smudging, no glossy style, no stray marks, no paper, no floor plane, no vignette shading, no letters, no frame, no labels, no exploded view, no dimensions. Use only warm parchment sepia palette family and true alpha exterior and in open gaps. Leave generous margins all around. Full native PNG. One plain fictional dungeon arrow, diagonally from lower left to upper right, its feathered end visible against open transparent space, and a short old cloth tie loosely around the middle. Antique illustrative silhouette only."
+      }
+    },
+    {
+      "title": "Bolt",
+      "page_id": 2655,
+      "media_id": 4332,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-bolt.png",
+      "master_commit": "12f8c4144e11a098af0d05210b6d7d0319905331",
+      "master_sha256": "6b422c2ebef05a82c02950aace61475b53bee0f7213cab4b01e42baaabfa6cf2",
+      "master_blob": "a484678dc8db2a75de0b74fcd003579a67d34cf0",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique landscape-free illustration for the Angband fantasy game Wiki, at 220 px featured size. The given lantern is STYLE ONLY, not subject. Renaissance object study, dark disciplined short sepia hatching, crisp outline, no smudging, no glossy style, no stray marks, no paper, no floor plane, no vignette shading, no letters, no frame, no labels, no exploded view, no dimensions. Use only warm parchment sepia palette family and true alpha exterior and in open gaps. Leave generous margins all around. Full native PNG. Two short fantasy crossbow bolts resting in a shallow slip of worn cloth, seen from slightly above, with a stubby, weighty silhouette. No bow or mechanism, not a component drawing."
+      }
+    },
+    {
+      "title": "Iron Shot",
+      "page_id": 2650,
+      "media_id": 4329,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-iron-shot.png",
+      "master_commit": "12f8c4144e11a098af0d05210b6d7d0319905331",
+      "master_sha256": "de91c14c0d4f6ad175c3e58de22061957e15729db2aeb3c55144cc19c1850856",
+      "master_blob": "04726b0faac0b7ae915b3c9e9a042437d4fb17ed",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique landscape-free illustration for the Angband fantasy game Wiki, at 220 px featured size. The given lantern is STYLE ONLY, not subject. Renaissance object study, dark disciplined short sepia hatching, crisp outline, no smudging, no glossy style, no stray marks, no paper, no floor plane, no vignette shading, no letters, no frame, no labels, no exploded view, no dimensions. Use only warm parchment sepia palette family and true alpha exterior and in open gaps. Leave generous margins all around. Full native PNG. A modest pile of five coarse, dark irregular iron spheres in the shallow mouth of a simple small drawstring pouch; compact rounded silhouette, three-quarter view. The surfaces show age and worn dark hatching, not a modern manufactured product."
+      }
+    },
+    {
+      "title": "Mithril Arrow",
+      "page_id": 2652,
+      "media_id": 4333,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-mithril-arrow.png",
+      "master_commit": "12f8c4144e11a098af0d05210b6d7d0319905331",
+      "master_sha256": "4b22e48f0738396fc896c5de0e18790125780bce16f5653b055741a07a6a4cc5",
+      "master_blob": "2b0e2df542b29293b5d13bfe1a1ccf4bb2f3ced4",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique landscape-free illustration for the Angband fantasy game Wiki, at 220 px featured size. The given lantern is STYLE ONLY, not subject. Renaissance object study, dark disciplined short sepia hatching, crisp outline, no smudging, no glossy style, no stray marks, no paper, no floor plane, no vignette shading, no letters, no frame, no labels, no exploded view, no dimensions. Use only warm parchment sepia palette family and true alpha exterior and in open gaps. Leave generous margins all around. Full native PNG. One fanciful elven arrow from an imaginary dungeon, resting on a small folded cloth, curved ornamental fletching and finely chased decorative details, quiet manuscript-study treatment with pale sepia highlights rather than silver color."
+      }
+    },
+    {
+      "title": "Mithril Bolt",
+      "page_id": 2656,
+      "media_id": 4330,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-mithril-bolt.png",
+      "master_commit": "12f8c4144e11a098af0d05210b6d7d0319905331",
+      "master_sha256": "c74149cd7cbdc5714d1e103d7f63aa556281db9b0bedccbb3507700c2015b39a",
+      "master_blob": "3d942e0c43cc21ba24892752311a1e6eeb1f8148",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at intended display size over real Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Unique landscape-free illustration for the Angband fantasy game Wiki, at 220 px featured size. The given lantern is STYLE ONLY, not subject. Renaissance object study, dark disciplined short sepia hatching, crisp outline, no smudging, no glossy style, no stray marks, no paper, no floor plane, no vignette shading, no letters, no frame, no labels, no exploded view, no dimensions. Use only warm parchment sepia palette family and true alpha exterior and in open gaps. Leave generous margins all around. Full native PNG. One stylized short mithril bolt from an imaginary dungeon, resting across a compact ancient leather slip with an embossed clasp, steep diagonal composition. Show only shape and ornate literary character, no instruction or functional detail."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Ammunition #1783"
+  "next_in_order": "Mithril Shot #2649, then Rounded Pebble, Seeker Arrow, and Seeker Bolt"
 }
