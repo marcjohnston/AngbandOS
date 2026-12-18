@@ -18,19 +18,27 @@ featured_alt: "An open scroll with a quill and inkwell"
 
 ## Design Inspirations
 
-### Neko the Cat
-
-Neko the Cat was an animated desktop pet that ran over windows and chased the mouse pointer. It inspired the idea of a wizard that inhabits and reacts to the actual AngbandOS Wiki page. The wizard is an original design; it does not reuse Neko’s sprites. The historical Windows 3.x version shown below predates the later Windows 95 port. The Windows port’s license credits Masayuki Koba for the X Window source and David Harvey for the Windows port.
-
-- [Historical screenshot of Neko running on Windows 3.x](https://github.com/eliot-akira/neko/blob/main/1992-neko-for-windows-3/neko-for-windows-3.jpg)
-- [Neko historical archive](https://github.com/eliot-akira/neko#screenshots)
-- [Windows port license and attribution](https://github.com/leiqunni/Neko98/blob/master/license.txt)
-
 ## Rogue and the terminal tools behind it
 
 Michael Toy and Glenn Wichman created the original Rogue at UC Santa Cruz. Toy wrote most of the early code, while both contributed to the design and Wichman supplied the name. Ken Arnold joined development at UC Berkeley. Jon Lane later worked with Toy to bring Rogue to the IBM PC. [9], [11]
 
 The tools deserve separate credit. Ken Arnold wrote Berkeley’s `curses` screen library. In his original documentation, Arnold credits Bill Joy for the terminal descriptions and cursor-motion routines that the library built on. [10]
+
+Iggy Hunter first played Rogue on a school mainframe while attending Kensington High School in Buffalo, New York, from 1984 to 1988. He credits his computer science teachers, Dave Stark and Ronald Astridge, for that early influence.
+
+A February 1982 community newsletter called Kensington’s offering a four-year Computer Science magnet program and described its emphasis on math, programming languages, and hands-on computer operations. [February 1982 newsletter and lab photograph](https://nyheritage.contentdm.oclc.org/digital/api/collection/p16694coll110/id/9360/download#page=1). A [University at Buffalo article](https://www.buffalo.edu/ubreporter/archive/vol28/vol28n24/partner1.html) documents Astridge’s later work as a computer instructor at City Honors.
+
+## Neko the Cat
+
+Neko the Cat was an animated desktop pet that ran over windows and chased the mouse pointer. It inspired the idea of a wizard that inhabits and reacts to the actual AngbandOS Wiki page. The wizard is an original design; it does not reuse Neko’s sprites. The historical Windows 3.x version shown below predates the later Windows 95 port. The Windows port’s license credits Masayuki Koba for the X Window source and David Harvey for the Windows port.
+
+![A small animated Neko cat and its About dialog on a Windows 3.x desktop.](https://angbandos.skarstech.com/wiki-qa/wp-content/uploads/2026/12/wiki-neko-for-windows-3-historical-screenshot-redacted.png)
+
+Neko for Windows 3.x, the edition by Dara T. Khani shown in the archive. Historic contact details obscured. [Source: Neko historical archive](https://github.com/eliot-akira/neko/blob/main/1992-neko-for-windows-3/neko-for-windows-3.jpg). The original third-party screenshot is not stored in the repository.
+
+- [Historical screenshot of Neko running on Windows 3.x](https://github.com/eliot-akira/neko/blob/main/1992-neko-for-windows-3/neko-for-windows-3.jpg)
+- [Neko historical archive](https://github.com/eliot-akira/neko#screenshots)
+- [Windows port license and attribution](https://github.com/leiqunni/Neko98/blob/master/license.txt)
 
 ## The games that came before Angband
 
