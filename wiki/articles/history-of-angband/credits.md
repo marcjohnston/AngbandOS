@@ -16,6 +16,16 @@ featured_alt: "An open scroll with a quill and inkwell"
 - **Gwarl**: Launched the experimental angband.live browser server in 2017 and documented its ongoing administration. The site is a separate community project. [12], [13]
 - **Dot (OpenAI)**: Assisted with Wiki research, drafting, illustrations, and page layout. This credit is for Wiki production, not game development.
 
+## Design Inspirations
+
+### Neko the Cat
+
+Neko the Cat was an animated desktop pet that ran over windows and chased the mouse pointer. It inspired the idea of a wizard that inhabits and reacts to the actual AngbandOS Wiki page. The wizard is an original design; it does not reuse Neko’s sprites. The historical Windows 3.x version shown below predates the later Windows 95 port. The Windows port’s license credits Masayuki Koba for the X Window source and David Harvey for the Windows port.
+
+- [Historical screenshot of Neko running on Windows 3.x](https://github.com/eliot-akira/neko/blob/main/1992-neko-for-windows-3/neko-for-windows-3.jpg)
+- [Neko historical archive](https://github.com/eliot-akira/neko#screenshots)
+- [Windows port license and attribution](https://github.com/leiqunni/Neko98/blob/master/license.txt)
+
 ## Rogue and the terminal tools behind it
 
 Michael Toy and Glenn Wichman created the original Rogue at UC Santa Cruz. Toy wrote most of the early code, while both contributed to the design and Wichman supplied the name. Ken Arnold joined development at UC Berkeley. Jon Lane later worked with Toy to bring Rogue to the IBM PC. [9], [11]
