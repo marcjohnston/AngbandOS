@@ -7833,8 +7833,8 @@
     {
       "class": "Cloaks",
       "parent_id": 2676,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 4,
+      "state": "all-four-ordinary-cloaks-linked; seven-fixed-artifacts-queued",
       "native_type": "cloak",
       "ordinary_records": [
         {
@@ -7909,6 +7909,161 @@
           "start": 1900,
           "kind": "cloak",
           "base": "Ethereal Cloak"
+        }
+      ],
+      "source_file": "lib/gamedata/object.txt",
+      "records": [
+        {
+          "item": "Cloak",
+          "wp_id": 3164,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/cloak/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1780,
+            1789
+          ],
+          "directives": [
+            "name:& Cloak~",
+            "type:cloak",
+            "graphics:(:g",
+            "level:1",
+            "weight:10",
+            "cost:3",
+            "alloc:20:1 to 100",
+            "attack:0d0:0:0",
+            "armor:1:0",
+            "desc:A traveller's sturdy outer garment."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1780-L1789",
+            "lib/gamedata/object_base.txt#L98-L101",
+            "src/z-color.c#L66-L120",
+            "lib/gamedata/store.txt#L20-L49",
+            "lib/gamedata/ego_item.txt#L953-L988"
+          ],
+          "eligible_ego_templates": [
+            "of Protection",
+            "of Stealth",
+            "of Aman",
+            "of the Magi"
+          ]
+        },
+        {
+          "item": "Fur Cloak",
+          "wp_id": 3165,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/fur-cloak/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1791,
+            1800
+          ],
+          "directives": [
+            "name:& Fur Cloak~",
+            "type:cloak",
+            "graphics:(:o",
+            "level:1",
+            "weight:25",
+            "cost:600",
+            "alloc:20:20 to 100",
+            "attack:0d0:0:0",
+            "armor:3:0",
+            "desc:A heavy cloak made from fur and lined with leather; a luxury."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1791-L1800",
+            "lib/gamedata/object_base.txt#L98-L101",
+            "src/z-color.c#L66-L120",
+            "lib/gamedata/store.txt#L20-L49",
+            "lib/gamedata/ego_item.txt#L953-L988"
+          ],
+          "eligible_ego_templates": [
+            "of Protection",
+            "of Stealth",
+            "of Aman",
+            "of the Magi"
+          ]
+        },
+        {
+          "item": "Elven Cloak",
+          "wp_id": 3162,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/elven-cloak/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1802,
+            1813
+          ],
+          "directives": [
+            "name:& Elven Cloak~",
+            "type:cloak",
+            "graphics:(:D",
+            "level:60",
+            "weight:5",
+            "cost:2000",
+            "alloc:8:40 to 100",
+            "attack:0d0:0:0",
+            "armor:6:0",
+            "values:STEALTH[1] | SPEED[1]",
+            "desc:A mantle made of curious silken material by the Galadrim that wondrously",
+            "desc: takes on the hues and shapes of its surroundings."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1802-L1813",
+            "lib/gamedata/object_base.txt#L98-L101",
+            "src/z-color.c#L66-L120",
+            "lib/gamedata/store.txt#L20-L49",
+            "lib/gamedata/ego_item.txt#L953-L988"
+          ],
+          "eligible_ego_templates": [
+            "of Protection",
+            "of Stealth",
+            "of Aman",
+            "of the Magi"
+          ]
+        },
+        {
+          "item": "Ethereal Cloak",
+          "wp_id": 3163,
+          "kind": "ordinary",
+          "status": "draft",
+          "planned_path": "/angband-catalog/cloaks/ethereal-cloak/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1815,
+            1826
+          ],
+          "directives": [
+            "name:& Ethereal Cloak~",
+            "type:cloak",
+            "graphics:(:W",
+            "level:50",
+            "weight:0",
+            "cost:4500",
+            "alloc:10:70 to 100",
+            "attack:0d0:0:0",
+            "armor:0:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD ",
+            "desc:This unearthly, completely transparent body mantle folds and drapes in",
+            "desc: iridescent patterns around you.  It weighs absolutely nothing."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1815-L1826",
+            "lib/gamedata/object_base.txt#L98-L101",
+            "src/z-color.c#L66-L120",
+            "lib/gamedata/store.txt#L20-L49",
+            "lib/gamedata/ego_item.txt#L953-L988"
+          ],
+          "eligible_ego_templates": [
+            "of Protection",
+            "of Stealth",
+            "of Aman",
+            "of the Magi"
+          ]
         }
       ]
     },
@@ -8822,7 +8977,7 @@
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Gloves, Helms, Shields, Cloaks, Soft Armor, Hard Armor, and Dragon Armor",
+    "Gloves, Helms, Shields, Fixed-artifact Cloaks (7), Soft Armor, Hard Armor, and Dragon Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Food and Mushrooms",
@@ -8832,7 +8987,7 @@
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "Boots: 12 canonical QA drafts checked against raw and rendered tables, class index and scoped sidebar. The obsolete Catalog-wide Fixed Artifacts index is unlisted; all 32 individual green markers and the approved sage hover remain. No production promotion or signed-in browser visual test.",
+  "verification": "All four ordinary cloak kinds verified as structured QA drafts, correctly titled and linked from the class and sidebar. Known properties, armor bonus, object-only durability and eligible templates remain distinct; general Ego Items links lead to Game Reference. Seven fixed cloak records are still queued. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -9209,6 +9364,18 @@
           3060
         ],
         "individual_detail_total": 145
+      },
+      {
+        "date": "2026-12-17",
+        "category": "Cloaks (ordinary)",
+        "added": 4,
+        "ids": [
+          3164,
+          3165,
+          3162,
+          3163
+        ],
+        "individual_detail_total": 149
       }
     ],
     "historical_snapshot": true
@@ -9239,23 +9406,15 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-17",
-    "group": "Boots",
-    "count": 145,
+    "group": "Cloaks (ordinary base kinds)",
+    "count": 149,
     "qa_ids": [
-      3052,
-      3054,
-      3055,
-      3053,
-      3056,
-      3057,
-      3059,
-      3058,
-      3063,
-      3062,
-      3061,
-      3060
+      3164,
+      3165,
+      3162,
+      3163
     ],
-    "sidebar_content_hash": "8de4619a86a7cf650320ce5fb44100562dd69a9e"
+    "sidebar_content_hash": "5829b7556ed62af9148eeebe36e4c6f141621fbf"
   },
   "qa_editorial_corrections": [
     {
