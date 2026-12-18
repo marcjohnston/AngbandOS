@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Game Designer build-out: verified configuration type overviews and exposed property references on Wiki QA; official production promotion is separate.",
   "status": "in progress",
-  "development_target": "f013f1bcd98c8b6bc3b117b627e00606a58086b8",
+  "development_target": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
   "production_target": null,
   "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
   "navigation": {
@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "49144fe79b3323a41aea0b3fd218d25aae0ed1b5"
+    "qa_sidebar_content_hash": "6ad16f52d54b6d1f5a277b14dc09f5f1b9e2915f"
   },
   "entries": [
     {
@@ -1044,6 +1044,187 @@
       "VerifiedDate": "2026-12-17T23:45:17Z",
       "WordPressTemplate": "article",
       "configuration_type": "Spells"
+    },
+    {
+      "title": "Character Class Spells",
+      "wp_id": 2932,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2932&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-spells/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CharacterClassSpell.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/SingletonRepository.cs"
+      ],
+      "SourceSymbols": [
+        "GameConfiguration.ClassSpells",
+        "CharacterClassSpellGameConfiguration.CompositeKeys",
+        "CompositeSingletonGameConfiguration.GetKey",
+        "GameConfiguration.GetCompositeKey",
+        "SingletonRepository.LoadFromConfiguration",
+        "CharacterClassSpell.GetCompositeKey",
+        "Spell.Initialize",
+        "Spell.FailureChance",
+        "Game.SpellOkay",
+        "CharacterClass.CastSpell"
+      ],
+      "SourceCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "VerifiedCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "GeneratedDate": "2026-12-18T00:16:55.479Z",
+      "VerifiedDate": "2026-12-18T00:16:55.479Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Character Class Spells"
+    },
+    {
+      "title": "Spell Name",
+      "wp_id": 2934,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2934&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-spells-spell-name/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CharacterClassSpell.cs",
+        "AngbandOS.Core/Singletons/Spell.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassSpellGameConfiguration.SpellName",
+        "CharacterClassSpell.SpellName",
+        "CharacterClassSpell.GetCompositeKey",
+        "Spell.Initialize"
+      ],
+      "SourceCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "VerifiedCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "GeneratedDate": "2026-12-18T00:16:55.479Z",
+      "VerifiedDate": "2026-12-18T00:16:55.479Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Character Class Spells"
+    },
+    {
+      "title": "Character Class Name",
+      "wp_id": 2936,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2936&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-spells-character-class-name/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CharacterClassSpell.cs",
+        "AngbandOS.Core/Singletons/Spell.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassSpellGameConfiguration.CharacterClassName",
+        "CharacterClassSpell.CharacterClassName",
+        "CharacterClassSpell.GetCompositeKey",
+        "Spell.Initialize"
+      ],
+      "SourceCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "VerifiedCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "GeneratedDate": "2026-12-18T00:16:55.479Z",
+      "VerifiedDate": "2026-12-18T00:16:55.479Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Character Class Spells"
+    },
+    {
+      "title": "Level",
+      "wp_id": 2938,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2938&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-spells-level/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassSpellGameConfiguration.Level",
+        "CharacterClassSpell.Level",
+        "Game.SpellOkay",
+        "Spell.Title"
+      ],
+      "SourceCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "VerifiedCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "GeneratedDate": "2026-12-18T00:16:55.479Z",
+      "VerifiedDate": "2026-12-18T00:16:55.479Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Character Class Spells"
+    },
+    {
+      "title": "Mana Cost",
+      "wp_id": 2935,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2935&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-spells-mana-cost/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/Singletons/Spell.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassSpellGameConfiguration.ManaCost",
+        "CharacterClassSpell.ManaCost",
+        "CharacterClass.CastSpell"
+      ],
+      "SourceCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "VerifiedCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "GeneratedDate": "2026-12-18T00:16:55.479Z",
+      "VerifiedDate": "2026-12-18T00:16:55.479Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Character Class Spells"
+    },
+    {
+      "title": "Base Failure",
+      "wp_id": 2937,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2937&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-spells-base-failure/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Spell.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassSpellGameConfiguration.BaseFailure",
+        "CharacterClassSpell.BaseFailure",
+        "Spell.FailureChance"
+      ],
+      "SourceCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "VerifiedCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "GeneratedDate": "2026-12-18T00:16:55.479Z",
+      "VerifiedDate": "2026-12-18T00:16:55.479Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Character Class Spells"
+    },
+    {
+      "title": "First Cast Experience",
+      "wp_id": 2933,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2933&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/character-class-spells-first-cast-experience/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/Singletons/CharacterClassSpell.cs"
+      ],
+      "SourceSymbols": [
+        "CharacterClassSpellGameConfiguration.FirstCastExperience",
+        "CharacterClassSpell.FirstCastExperience",
+        "CharacterClass.CastSpell"
+      ],
+      "SourceCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "VerifiedCommitSha": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+      "GeneratedDate": "2026-12-18T00:16:55.479Z",
+      "VerifiedDate": "2026-12-18T00:16:55.479Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Character Class Spells"
     }
   ],
   "verification": {
@@ -1189,6 +1370,26 @@
         2886
       ],
       "status": "verified in QA by exact WordPress readback; property drafts pending review"
+    },
+    "Character Class Spells": {
+      "overview": 2932,
+      "property_pages": [
+        2934,
+        2936,
+        2938,
+        2935,
+        2937,
+        2933
+      ],
+      "status": "verified in Wiki QA: overview and six property drafts, exact navigation and rendered blocks",
+      "editor_order": [
+        "Spell Name",
+        "Character Class Name",
+        "Level",
+        "Mana Cost",
+        "Base Failure",
+        "First Cast Experience"
+      ]
     }
   },
   "verification_notes": {
@@ -1216,6 +1417,12 @@
       "Two editor-exposed properties verified; cost, eligibility, book membership and effects belong to separate configuration.",
       "Preserved former QA roster exactly as internal research evidence before replacing it with pack-neutral framework documentation. Reader-facing pages use only source-pinned framework links and an invented example.",
       "Source and WordPress exact readback only; no browser, live gameplay, native WordPress custom fields, or production verification."
+    ],
+    "Character Class Spells": [
+      "All six annotated properties in source order. CompositeKeys and GetKey are inherited/key infrastructure and are intentionally documented rather than separate editable fields.",
+      "Source-supported potential binding defect: the configuration composite getter sends [SpellName, CharacterClassName], while Spell.Initialize requests [character class key, spell key]. GetCompositeKey preserves ordering and missing entries throw. Limitation documented on overview; no deployment or runtime reproduction was attempted.",
+      "First Cast Experience is multiplied by Level on first resolved standard attempt, also on an ordinary failed cast. Mentalism and alternate casting paths are not claimed.",
+      "QA overview, six property drafts, available-article index, and scope-limited sidebar read back. No native metadata registration, production or signed-in visual/play testing."
     ]
   },
   "configuration_inventory": {
