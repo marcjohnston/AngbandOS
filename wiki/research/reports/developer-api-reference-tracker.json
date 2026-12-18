@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T22:38:32.295Z",
+  "verified_at": "2026-12-18T23:10:30.089Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "d71be2640fd232e0651b07186d07d54c0ed7a318",
+    "sidebar_hash": "24f430bcf1f7bbe1e1a7d636ca6e8bb2fa692aa1",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "d71be2640fd232e0651b07186d07d54c0ed7a318"
+    "sidebar_content_hash": "24f430bcf1f7bbe1e1a7d636ca6e8bb2fa692aa1"
   },
   "legacy_templates": {
     "888": "article",
@@ -1412,6 +1412,114 @@
         "source_files": [
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs"
         ]
+      },
+      {
+        "title": "GameMessageWidgetGameConfiguration",
+        "slug": "game-message-widget-game-configuration",
+        "wp_id": 5432,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5432&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/specialized-widget-activation-animation-api.json",
+        "SourceCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "VerifiedCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/GameMessageWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "MapWidgetGameConfiguration",
+        "slug": "map-widget-game-configuration",
+        "wp_id": 5433,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5433&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/specialized-widget-activation-animation-api.json",
+        "SourceCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "VerifiedCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/MapWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/MapWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ConditionalWidgetGameConfiguration",
+        "slug": "conditional-widget-game-configuration",
+        "wp_id": 5434,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5434&preview=true",
+        "status": "draft",
+        "members": 9,
+        "source_artifact": "wiki/api-reference/specialized-widget-activation-animation-api.json",
+        "SourceCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "VerifiedCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "ActivationGameConfiguration",
+        "slug": "activation-game-configuration",
+        "wp_id": 5436,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5436&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/specialized-widget-activation-animation-api.json",
+        "SourceCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "VerifiedCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/ActivationGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Activation.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "AnimationGameConfiguration",
+        "slug": "animation-game-configuration",
+        "wp_id": 5435,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5435&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/specialized-widget-activation-animation-api.json",
+        "SourceCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "VerifiedCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/AnimationGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Animation.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "CompositeSingletonGameConfiguration",
+        "slug": "composite-singleton-game-configuration",
+        "wp_id": 5437,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5437&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/specialized-widget-activation-animation-api.json",
+        "SourceCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "VerifiedCommitSha": "7a568a4144cacfd25f971033b2abd246a954f2f9",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -1420,12 +1528,14 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "GameMessageWidgetGameConfiguration",
-      "MapWidgetGameConfiguration",
-      "ConditionalWidgetGameConfiguration",
-      "CompositeSingletonGameConfiguration",
-      "ActivationGameConfiguration",
-      "AnimationGameConfiguration"
+      "RaceGameConfiguration",
+      "RaceAbilityGameConfiguration",
+      "RaceGenderGameConfiguration",
+      "RacePowerGameConfiguration",
+      "RacialPowerTestGameConfiguration",
+      "CharacterClassAbilityGameConfiguration",
+      "CharacterClassSpellGameConfiguration",
+      "OutfitManifestGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -1443,16 +1553,17 @@
       "wiki/api-reference/identifier-symbol-and-infix-operators-api.json",
       "wiki/api-reference/identifier-and-infix-expressions-api.json",
       "wiki/api-reference/core-utility-and-result-types-api.json",
-      "wiki/api-reference/widget-configuration-api.json"
+      "wiki/api-reference/widget-configuration-api.json",
+      "wiki/api-reference/specialized-widget-activation-animation-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/widget-configuration-api.json",
-      "verified_at": "2026-12-18T22:38:32.295Z",
-      "new_types": 9,
-      "new_members": 56,
-      "type_count": 75,
-      "member_count": 639,
-      "scope": "Seven text and range widget configuration classes plus the non-composite configuration key base class and interface. Runtime bindings, date/time formats, threshold validation, and fallbacks checked against Core. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
+      "source": "wiki/api-reference/specialized-widget-activation-animation-api.json",
+      "verified_at": "2026-12-18T23:10:30.089Z",
+      "new_types": 6,
+      "new_members": 29,
+      "type_count": 81,
+      "member_count": 668,
+      "scope": "Six public configuration types for game messages, maps, conditional widget dispatch, activation, animation, and composite keys. Runtime consumers and ignored fields source-checked. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
