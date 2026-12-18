@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Game Designer build-out: verified configuration type overviews and exposed property references on Wiki QA; official production promotion is separate.",
   "status": "in progress",
-  "development_target": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+  "development_target": "dec04a4f738a52b8a7fb43885b813ce068091c03",
   "production_target": null,
   "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
   "navigation": {
@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "3f8f868306e8ca78b45a6c1786ffac43e7a0cf27"
+    "qa_sidebar_content_hash": "5662c72882219e472fa5010dcce993302bcf0793"
   },
   "entries": [
     {
@@ -1439,6 +1439,232 @@
       "VerifiedDate": "2026-12-18T00:47:28.592Z",
       "WordPressTemplate": "article",
       "configuration_type": "Dungeon Guardians"
+    },
+    {
+      "title": "Damage Learned Knowledge",
+      "wp_id": 3004,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3004&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/damage-learned-knowledge/",
+      "SourceCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "VerifiedCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "GeneratedDate": "2026-12-18T01:15:46.871Z",
+      "VerifiedDate": "2026-12-18T01:15:46.871Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DamageLearnedKnowledge.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/LearnedKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "DamageLearnedKnowledgeGameConfiguration.DamageExpressionText",
+        "DamageLearnedKnowledge.Bind",
+        "DamageLearnedKnowledge.LearnedDetails",
+        "Talent.Bind",
+        "Talent.LearnedDetails",
+        "Game.ParseNumericExpression",
+        "LearnedKnowledge.MinimizeOptions"
+      ],
+      "configuration_type": "Damage Learned Knowledge",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Damage Expression Text",
+      "wp_id": 3008,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3008&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/damage-learned-knowledge-damage-expression-text/",
+      "SourceCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "VerifiedCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "GeneratedDate": "2026-12-18T01:15:46.871Z",
+      "VerifiedDate": "2026-12-18T01:15:46.871Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DamageLearnedKnowledgeGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DamageLearnedKnowledge.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/LearnedKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "DamageLearnedKnowledgeGameConfiguration.DamageExpressionText",
+        "DamageLearnedKnowledge.Bind",
+        "DamageLearnedKnowledge.LearnedDetails",
+        "Talent.Bind",
+        "Talent.LearnedDetails",
+        "Game.ParseNumericExpression",
+        "LearnedKnowledge.MinimizeOptions"
+      ],
+      "configuration_type": "Damage Learned Knowledge",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Duration Learned Knowledge",
+      "wp_id": 3005,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3005&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/duration-learned-knowledge/",
+      "SourceCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "VerifiedCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "GeneratedDate": "2026-12-18T01:15:46.871Z",
+      "VerifiedDate": "2026-12-18T01:15:46.871Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DurationLearnedKnowledge.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/LearnedKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "DurationLearnedKnowledgeGameConfiguration.DurationExpressionText",
+        "DurationLearnedKnowledge.Bind",
+        "DurationLearnedKnowledge.LearnedDetails",
+        "Talent.Bind",
+        "Talent.LearnedDetails",
+        "Game.ParseNumericExpression",
+        "LearnedKnowledge.MinimizeOptions"
+      ],
+      "configuration_type": "Duration Learned Knowledge",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Duration Expression Text",
+      "wp_id": 3007,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3007&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/duration-learned-knowledge-duration-expression-text/",
+      "SourceCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "VerifiedCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "GeneratedDate": "2026-12-18T01:15:46.871Z",
+      "VerifiedDate": "2026-12-18T01:15:46.871Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DurationLearnedKnowledgeGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DurationLearnedKnowledge.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/LearnedKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "DurationLearnedKnowledgeGameConfiguration.DurationExpressionText",
+        "DurationLearnedKnowledge.Bind",
+        "DurationLearnedKnowledge.LearnedDetails",
+        "Talent.Bind",
+        "Talent.LearnedDetails",
+        "Game.ParseNumericExpression",
+        "LearnedKnowledge.MinimizeOptions"
+      ],
+      "configuration_type": "Duration Learned Knowledge",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Range Learned Knowledge",
+      "wp_id": 3006,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3006&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/range-learned-knowledge/",
+      "SourceCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "VerifiedCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "GeneratedDate": "2026-12-18T01:15:46.871Z",
+      "VerifiedDate": "2026-12-18T01:15:46.871Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RangeLearnedKnowledge.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/LearnedKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "RangeLearnedKnowledgeGameConfiguration.RangeExpressionText",
+        "RangeLearnedKnowledge.Bind",
+        "RangeLearnedKnowledge.LearnedDetails",
+        "Talent.Bind",
+        "Talent.LearnedDetails",
+        "Game.ParseNumericExpression",
+        "LearnedKnowledge.MinimizeOptions"
+      ],
+      "configuration_type": "Range Learned Knowledge",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Range Expression Text",
+      "wp_id": 3009,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3009&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/range-learned-knowledge-range-expression-text/",
+      "SourceCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "VerifiedCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "GeneratedDate": "2026-12-18T01:15:46.871Z",
+      "VerifiedDate": "2026-12-18T01:15:46.871Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/RangeLearnedKnowledgeGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/RangeLearnedKnowledge.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/LearnedKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "RangeLearnedKnowledgeGameConfiguration.RangeExpressionText",
+        "RangeLearnedKnowledge.Bind",
+        "RangeLearnedKnowledge.LearnedDetails",
+        "Talent.Bind",
+        "Talent.LearnedDetails",
+        "Game.ParseNumericExpression",
+        "LearnedKnowledge.MinimizeOptions"
+      ],
+      "configuration_type": "Range Learned Knowledge",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Experience Learned Knowledge",
+      "wp_id": 3003,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3003&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/experience-learned-knowledge/",
+      "SourceCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "VerifiedCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "GeneratedDate": "2026-12-18T01:15:46.871Z",
+      "VerifiedDate": "2026-12-18T01:15:46.871Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ExperienceLearnedKnowledgesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ExperienceLearnedKnowledgeGameConfiguration.ExperienceLearnedKnowledgeBindingTuples",
+        "ExperienceLearnedKnowledge.Bind",
+        "ExperienceLearnedKnowledge.LearnedDetails",
+        "Talent.Bind",
+        "Talent.LearnedDetails"
+      ],
+      "configuration_type": "Experience Learned Knowledge",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Experience Learned Knowledge Binding Tuples",
+      "wp_id": 3010,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3010&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/experience-learned-knowledge-experience-learned-knowledge-binding-tuples/",
+      "SourceCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "VerifiedCommitSha": "dec04a4f738a52b8a7fb43885b813ce068091c03",
+      "GeneratedDate": "2026-12-18T01:15:46.871Z",
+      "VerifiedDate": "2026-12-18T01:15:46.871Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ExperienceLearnedKnowledgeGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ExperienceLearnedKnowledge.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ExperienceLearnedKnowledgesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ExperienceLearnedKnowledgeGameConfiguration.ExperienceLearnedKnowledgeBindingTuples",
+        "ExperienceLearnedKnowledge.Bind",
+        "ExperienceLearnedKnowledge.LearnedDetails",
+        "Talent.Bind",
+        "Talent.LearnedDetails"
+      ],
+      "configuration_type": "Experience Learned Knowledge",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -1638,6 +1864,46 @@
         "Monster Race Name",
         "Level Found"
       ]
+    },
+    "Damage Learned Knowledge": {
+      "overview": 3004,
+      "property_pages": [
+        3008
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Damage Expression Text"
+      ]
+    },
+    "Duration Learned Knowledge": {
+      "overview": 3005,
+      "property_pages": [
+        3007
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Duration Expression Text"
+      ]
+    },
+    "Range Learned Knowledge": {
+      "overview": 3006,
+      "property_pages": [
+        3009
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Range Expression Text"
+      ]
+    },
+    "Experience Learned Knowledge": {
+      "overview": 3003,
+      "property_pages": [
+        3010
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Experience Learned Knowledge Binding Tuples"
+      ]
     }
   },
   "verification_notes": {
@@ -1686,6 +1952,22 @@
       "Source confirms required monster lookup and fixed one-kill quest initialization when a dungeon references a guardian. Initialization marks the race guardian-only.",
       "Level Found is a fixed quest depth within that dungeon, not character level. A town depth of zero is excluded by the quest check. No live test.",
       "QA rendered REST checks and exact editable raw content readback passed. No signed-in browser/gameplay, production, or native WordPress metadata verification."
+    ],
+    "Damage Learned Knowledge": [
+      "One editable expression property. Binds through numeric parser; displayed separately from effect behavior. Talent list is a confirmed consumer.",
+      "WordPress raw and rendered drafts verified. No browser, deployed, gameplay, or native WP metadata registration verification."
+    ],
+    "Duration Learned Knowledge": [
+      "One editable expression property. Binds through numeric parser; displayed separately from effect behavior. Talent list is a confirmed consumer.",
+      "WordPress raw and rendered drafts verified. No browser, deployed, gameplay, or native WP metadata registration verification."
+    ],
+    "Range Learned Knowledge": [
+      "One editable expression property. Binds through numeric parser; displayed separately from effect behavior. Talent list is a confirmed consumer.",
+      "WordPress raw and rendered drafts verified. No browser, deployed, gameplay, or native WP metadata registration verification."
+    ],
+    "Experience Learned Knowledge": [
+      "One editable property containing two annotated tuple items; both are documented in the same property article, not counted as separate C# properties.",
+      "Source confirms row order, inclusive threshold, and nullable fallback; game does not sort or insert a fallback. Documented confirmed Talent consumer and no deployed verification."
     ]
   },
   "configuration_inventory": {
