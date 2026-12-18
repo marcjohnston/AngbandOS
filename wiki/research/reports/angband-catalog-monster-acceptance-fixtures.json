@@ -1,0 +1,1723 @@
+{
+  "schema": 1,
+  "native_source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
+  "source_files": {
+    "monsters": "lib/gamedata/monster.txt",
+    "bases": "lib/gamedata/monster_base.txt",
+    "inventory": "wiki/research/reports/angband-catalog-monsters-record-inventory.json"
+  },
+  "coverage": {
+    "named_source_blocks": 624,
+    "included_monsters": 623,
+    "excluded": [
+      "<player>"
+    ],
+    "unique_inventory_slugs": 623,
+    "unresolved_bases": 0,
+    "directive_occurrences": 13703,
+    "directive_counts": {
+      "name": 623,
+      "base": 623,
+      "color": 623,
+      "speed": 623,
+      "hit-points": 617,
+      "hearing": 623,
+      "armor-class": 623,
+      "sleepiness": 623,
+      "depth": 623,
+      "rarity": 623,
+      "experience": 619,
+      "blow": 1701,
+      "flags": 1710,
+      "friends": 384,
+      "desc": 1116,
+      "smell": 168,
+      "light": 107,
+      "drop-base": 75,
+      "plural": 96,
+      "spell-freq": 307,
+      "spells": 809,
+      "innate-freq": 201,
+      "friends-base": 49,
+      "drop": 2,
+      "message-invis": 46,
+      "mimic": 29,
+      "flags-off": 9,
+      "spell-power": 12,
+      "message-vis": 3,
+      "glyph": 4,
+      "shape": 23,
+      "color-cycle": 9
+    }
+  },
+  "runtime_anchors": [
+    "src/mon-init.c#L1128-L1156",
+    "src/mon-init.c#L1309-L1354",
+    "src/mon-make.c#L100-L116",
+    "src/mon-util.c#L1666-L1680"
+  ],
+  "directions": [
+    "Current release: vanilla Angband 4.2.6 only. Draft-only pilot on WordPress Wiki QA under Monsters page 1890; no production and no current historical pack citations.",
+    "Join each record to the existing inventory by exact authoring name and start line. Preserve missing versus present, ordered repeated directives, and exact stable draft IDs. The player picture is the one excluded named block.",
+    "Apply base-derived glyph and flags in parser order: add inherited flags, override glyph if authored, apply additions and removals in source order. Distinguish authored/inherited/derived in structured player-facing rows.",
+    "Use readable evidence-backed descriptions for flags/spells and exact native source anchors. For a display message, keep visible/unseen contexts distinct; do not print raw placeholders as player text. Numeric representations of chance or power must follow the pinned consumer and not guess.",
+    "Before scaling, use a single QA writer for the small pilot: red mold, potion mimic, Wolf-Sauron, cutpurse, crow of Durthang, great crystal drake (plus Sauron if needed for a linked form example). Verify saved raw and rendered Gutenberg tables, canonical preview links, breadcrumbs, all repeated rows, omitted HP handling, and update only the Monsters navigation using fresh CAS.",
+    "Inventory and source conformance were checked. No native gameplay or signed-in browser test, article creation, or 623-page claim derives from this fixture file."
+  ],
+  "records": {
+    "red mold": {
+      "source_start": 4848,
+      "source_end": 4865,
+      "base_record_start": 297,
+      "base_glyph": "m",
+      "expected": {
+        "glyph": "m",
+        "glyph_source": "base",
+        "added_flags": [
+          "IM_FIRE"
+        ],
+        "removed_flags": [
+          "HURT_FIRE"
+        ],
+        "expected": "Show inherited mold glyph m and fire immunity. Never show fire vulnerability."
+      },
+      "ordered_source_directives": [
+        [
+          4848,
+          "name",
+          "red mold"
+        ],
+        [
+          4849,
+          "base",
+          "mold"
+        ],
+        [
+          4850,
+          "color",
+          "r"
+        ],
+        [
+          4851,
+          "speed",
+          "110"
+        ],
+        [
+          4852,
+          "hit-points",
+          "77"
+        ],
+        [
+          4853,
+          "light",
+          "2"
+        ],
+        [
+          4854,
+          "hearing",
+          "2"
+        ],
+        [
+          4855,
+          "armor-class",
+          "19"
+        ],
+        [
+          4856,
+          "sleepiness",
+          "70"
+        ],
+        [
+          4857,
+          "depth",
+          "19"
+        ],
+        [
+          4858,
+          "rarity",
+          "1"
+        ],
+        [
+          4859,
+          "experience",
+          "64"
+        ],
+        [
+          4860,
+          "blow",
+          "SPORE:FIRE:4d4"
+        ],
+        [
+          4861,
+          "flags",
+          "EMPTY_MIND | STUPID"
+        ],
+        [
+          4862,
+          "flags",
+          "IM_FIRE"
+        ],
+        [
+          4863,
+          "flags-off",
+          "HURT_FIRE"
+        ],
+        [
+          4864,
+          "desc",
+          "It is a strange red growth on the dungeon floor; it seems to burn with"
+        ],
+        [
+          4865,
+          "desc",
+          " flame."
+        ]
+      ]
+    },
+    "potion mimic": {
+      "source_start": 4683,
+      "source_end": 4709,
+      "base_record_start": 277,
+      "base_glyph": "?",
+      "expected": {
+        "glyph": "!",
+        "glyph_source": "record",
+        "mimic_names": [
+          "Healing",
+          "*Healing*",
+          "Life",
+          "Experience",
+          "Augmentation",
+          "Speed"
+        ],
+        "expected": "Show its override rather than the mimic base glyph, and retain all six separate potion disguises. Keep identically authored repeated blows separate."
+      },
+      "ordered_source_directives": [
+        [
+          4683,
+          "name",
+          "potion mimic"
+        ],
+        [
+          4684,
+          "base",
+          "mimic"
+        ],
+        [
+          4685,
+          "glyph",
+          "!"
+        ],
+        [
+          4686,
+          "color",
+          "w"
+        ],
+        [
+          4687,
+          "speed",
+          "110"
+        ],
+        [
+          4688,
+          "hit-points",
+          "55"
+        ],
+        [
+          4689,
+          "hearing",
+          "25"
+        ],
+        [
+          4690,
+          "armor-class",
+          "36"
+        ],
+        [
+          4691,
+          "sleepiness",
+          "0"
+        ],
+        [
+          4692,
+          "depth",
+          "18"
+        ],
+        [
+          4693,
+          "rarity",
+          "3"
+        ],
+        [
+          4694,
+          "experience",
+          "60"
+        ],
+        [
+          4695,
+          "blow",
+          "HIT:POISON:3d4"
+        ],
+        [
+          4696,
+          "blow",
+          "HIT:HURT:2d3"
+        ],
+        [
+          4697,
+          "blow",
+          "HIT:HURT:2d3"
+        ],
+        [
+          4698,
+          "flags",
+          "HURT_COLD"
+        ],
+        [
+          4699,
+          "spell-freq",
+          "6"
+        ],
+        [
+          4700,
+          "spells",
+          "BO_COLD"
+        ],
+        [
+          4701,
+          "spells",
+          "BLIND | WOUND | CONF | SCARE"
+        ],
+        [
+          4702,
+          "desc",
+          "A strange creature that disguises itself as a discarded potion bottle to"
+        ],
+        [
+          4703,
+          "desc",
+          " lure unsuspecting adventurers within reach of its venomous claws."
+        ],
+        [
+          4704,
+          "mimic",
+          "potion:Healing"
+        ],
+        [
+          4705,
+          "mimic",
+          "potion:*Healing*"
+        ],
+        [
+          4706,
+          "mimic",
+          "potion:Life"
+        ],
+        [
+          4707,
+          "mimic",
+          "potion:Experience"
+        ],
+        [
+          4708,
+          "mimic",
+          "potion:Augmentation"
+        ],
+        [
+          4709,
+          "mimic",
+          "potion:Speed"
+        ]
+      ]
+    },
+    "cutpurse": {
+      "source_start": 867,
+      "source_end": 888,
+      "base_record_start": 338,
+      "base_glyph": "p",
+      "expected": {
+        "drop": {
+          "type": "scroll",
+          "name": "Phase Door",
+          "percent": 35,
+          "min": 1,
+          "max": 3
+        },
+        "expected": "Named drop is distinct from generic flags; do not collapse three repeated friends-base rows."
+      },
+      "ordered_source_directives": [
+        [
+          867,
+          "name",
+          "cutpurse"
+        ],
+        [
+          868,
+          "base",
+          "person"
+        ],
+        [
+          869,
+          "color",
+          "b"
+        ],
+        [
+          870,
+          "speed",
+          "110"
+        ],
+        [
+          871,
+          "hit-points",
+          "20"
+        ],
+        [
+          872,
+          "hearing",
+          "20"
+        ],
+        [
+          873,
+          "armor-class",
+          "18"
+        ],
+        [
+          874,
+          "sleepiness",
+          "10"
+        ],
+        [
+          875,
+          "depth",
+          "2"
+        ],
+        [
+          876,
+          "rarity",
+          "1"
+        ],
+        [
+          877,
+          "experience",
+          "6"
+        ],
+        [
+          878,
+          "blow",
+          "HIT:HURT:1d6"
+        ],
+        [
+          879,
+          "blow",
+          "TOUCH:EAT_GOLD"
+        ],
+        [
+          880,
+          "flags",
+          "MALE | EVIL"
+        ],
+        [
+          881,
+          "flags",
+          "DROP_40"
+        ],
+        [
+          882,
+          "flags",
+          "OPEN_DOOR | TAKE_ITEM"
+        ],
+        [
+          883,
+          "drop",
+          "scroll:Phase Door:35:1:3"
+        ],
+        [
+          884,
+          "friends-base",
+          "20:1d3:person"
+        ],
+        [
+          885,
+          "friends-base",
+          "40:1d3:person"
+        ],
+        [
+          886,
+          "friends-base",
+          "80:1d3:person"
+        ],
+        [
+          887,
+          "friends",
+          "50:1d2:Same"
+        ],
+        [
+          888,
+          "desc",
+          "A rather shifty individual."
+        ]
+      ]
+    },
+    "crow of Durthang": {
+      "source_start": 2088,
+      "source_end": 2108,
+      "base_record_start": 72,
+      "base_glyph": "B",
+      "expected": {
+        "message_visible_spell": "WOUND",
+        "message_not_visible_spell": "WOUND",
+        "expected": "Visible message substitutes the monster name. Retain a separate unseen message and all two attacks."
+      },
+      "ordered_source_directives": [
+        [
+          2088,
+          "name",
+          "crow of Durthang"
+        ],
+        [
+          2089,
+          "plural",
+          "crows of Durthang"
+        ],
+        [
+          2090,
+          "base",
+          "bird"
+        ],
+        [
+          2091,
+          "color",
+          "D"
+        ],
+        [
+          2092,
+          "speed",
+          "120"
+        ],
+        [
+          2093,
+          "hit-points",
+          "12"
+        ],
+        [
+          2094,
+          "hearing",
+          "40"
+        ],
+        [
+          2095,
+          "armor-class",
+          "14"
+        ],
+        [
+          2096,
+          "sleepiness",
+          "0"
+        ],
+        [
+          2097,
+          "depth",
+          "7"
+        ],
+        [
+          2098,
+          "rarity",
+          "3"
+        ],
+        [
+          2099,
+          "experience",
+          "10"
+        ],
+        [
+          2100,
+          "blow",
+          "BITE:HURT:1d3"
+        ],
+        [
+          2101,
+          "blow",
+          "BITE:HURT:1d2"
+        ],
+        [
+          2102,
+          "spell-freq",
+          "9"
+        ],
+        [
+          2103,
+          "spell-power",
+          "4"
+        ],
+        [
+          2104,
+          "spells",
+          "WOUND"
+        ],
+        [
+          2105,
+          "message-vis",
+          "WOUND:{name} caws three times."
+        ],
+        [
+          2106,
+          "message-invis",
+          "WOUND:Something caws three times."
+        ],
+        [
+          2107,
+          "desc",
+          "A crook-beaked bird with bedraggled black feathers.  It mocks you, and you"
+        ],
+        [
+          2108,
+          "desc",
+          " realise that its scorn can kill."
+        ]
+      ]
+    },
+    "great crystal drake": {
+      "source_start": 11068,
+      "source_end": 11094,
+      "base_record_start": 32,
+      "base_glyph": "D",
+      "expected": {
+        "color_cycle_group": "fancy",
+        "color_cycle_name": "crystal",
+        "expected": "Retain base color and named cycle. Do not infer actual cycle colors without joining the native cycle definition."
+      },
+      "ordered_source_directives": [
+        [
+          11068,
+          "name",
+          "great crystal drake"
+        ],
+        [
+          11069,
+          "base",
+          "ancient dragon"
+        ],
+        [
+          11070,
+          "color",
+          "u"
+        ],
+        [
+          11071,
+          "speed",
+          "120"
+        ],
+        [
+          11072,
+          "hit-points",
+          "1950"
+        ],
+        [
+          11073,
+          "light",
+          "1"
+        ],
+        [
+          11074,
+          "hearing",
+          "25"
+        ],
+        [
+          11075,
+          "armor-class",
+          "120"
+        ],
+        [
+          11076,
+          "sleepiness",
+          "80"
+        ],
+        [
+          11077,
+          "depth",
+          "50"
+        ],
+        [
+          11078,
+          "rarity",
+          "2"
+        ],
+        [
+          11079,
+          "experience",
+          "11000"
+        ],
+        [
+          11080,
+          "blow",
+          "CLAW:HURT:6d10"
+        ],
+        [
+          11081,
+          "blow",
+          "CLAW:HURT:6d10"
+        ],
+        [
+          11082,
+          "blow",
+          "BITE:HURT:7d10"
+        ],
+        [
+          11083,
+          "flags",
+          "ATTR_FLICKER"
+        ],
+        [
+          11084,
+          "flags",
+          "ONLY_ITEM"
+        ],
+        [
+          11085,
+          "flags",
+          "BASH_DOOR"
+        ],
+        [
+          11086,
+          "flags",
+          "IM_COLD"
+        ],
+        [
+          11087,
+          "innate-freq",
+          "12"
+        ],
+        [
+          11088,
+          "spell-freq",
+          "6"
+        ],
+        [
+          11089,
+          "spells",
+          "CONF | SCARE | SLOW"
+        ],
+        [
+          11090,
+          "spells",
+          "BR_SHAR"
+        ],
+        [
+          11091,
+          "color-cycle",
+          "fancy:crystal"
+        ],
+        [
+          11092,
+          "desc",
+          "A huge crystalline dragon.  Its claws could cut you to shreds and its teeth"
+        ],
+        [
+          11093,
+          "desc",
+          " are razor sharp.  Strange colours ripple through it as it moves in the"
+        ],
+        [
+          11094,
+          "desc",
+          " light."
+        ]
+      ]
+    },
+    "Sauron, the Sorcerer": {
+      "source_start": 14640,
+      "source_end": 14676,
+      "base_record_start": 45,
+      "base_glyph": "A",
+      "expected": {
+        "hit_points": 8000,
+        "shapes": [
+          "Wolf-Sauron",
+          "Serpent-Sauron",
+          "Vampire-Sauron"
+        ],
+        "expected": "Keep all authored forms in order, and do not copy the parent’s standalone HP onto any form page."
+      },
+      "ordered_source_directives": [
+        [
+          14640,
+          "name",
+          "Sauron, the Sorcerer"
+        ],
+        [
+          14641,
+          "base",
+          "ainu"
+        ],
+        [
+          14642,
+          "color",
+          "p"
+        ],
+        [
+          14643,
+          "speed",
+          "130"
+        ],
+        [
+          14644,
+          "hit-points",
+          "8000"
+        ],
+        [
+          14645,
+          "hearing",
+          "100"
+        ],
+        [
+          14646,
+          "armor-class",
+          "192"
+        ],
+        [
+          14647,
+          "sleepiness",
+          "0"
+        ],
+        [
+          14648,
+          "depth",
+          "99"
+        ],
+        [
+          14649,
+          "rarity",
+          "1"
+        ],
+        [
+          14650,
+          "experience",
+          "50000"
+        ],
+        [
+          14651,
+          "blow",
+          "HIT:DISENCHANT:10d12"
+        ],
+        [
+          14652,
+          "blow",
+          "HIT:DISENCHANT:10d12"
+        ],
+        [
+          14653,
+          "blow",
+          "HIT:DRAIN_CHARGES:8d12"
+        ],
+        [
+          14654,
+          "blow",
+          "HIT:DRAIN_CHARGES:8d12"
+        ],
+        [
+          14655,
+          "flags",
+          "UNIQUE | QUESTOR | MALE | NAME_COMMA | EVIL | REGENERATE"
+        ],
+        [
+          14656,
+          "flags",
+          "DROP_4 | DROP_GOOD | DROP_GREAT"
+        ],
+        [
+          14657,
+          "flags",
+          "MOVE_BODY"
+        ],
+        [
+          14658,
+          "flags",
+          "IM_ELEC | NO_FEAR"
+        ],
+        [
+          14659,
+          "flags",
+          "FORCE_DEPTH"
+        ],
+        [
+          14660,
+          "spell-freq",
+          "2"
+        ],
+        [
+          14661,
+          "spell-power",
+          "130"
+        ],
+        [
+          14662,
+          "spells",
+          "BRAIN_SMASH | WOUND | TELE_LEVEL | TPORT"
+        ],
+        [
+          14663,
+          "spells",
+          "BA_DARK | BA_FIRE | BA_NETH"
+        ],
+        [
+          14664,
+          "spells",
+          "BO_ICE | BO_MANA | BO_PLAS"
+        ],
+        [
+          14665,
+          "spells",
+          "SHAPECHANGE"
+        ],
+        [
+          14666,
+          "spells",
+          "S_HI_DEMON | S_HI_DRAGON | S_HI_UNDEAD | S_UNIQUE | S_WRAITH"
+        ],
+        [
+          14667,
+          "friends",
+          "100:1d1:Khamûl, the Black Easterling:servant"
+        ],
+        [
+          14668,
+          "friends",
+          "100:1d1:The Witch-King of Angmar:servant"
+        ],
+        [
+          14669,
+          "shape",
+          "Wolf-Sauron"
+        ],
+        [
+          14670,
+          "shape",
+          "Serpent-Sauron"
+        ],
+        [
+          14671,
+          "shape",
+          "Vampire-Sauron"
+        ],
+        [
+          14672,
+          "desc",
+          "Greatest and most terrible of the servants of Morgoth, creator of the One"
+        ],
+        [
+          14673,
+          "desc",
+          " Ring.  A sorcerer of dreadful powers, master of shadows and of phantoms,"
+        ],
+        [
+          14674,
+          "desc",
+          " foul in wisdom, cruel in strength, misshaping what he rules, lord of"
+        ],
+        [
+          14675,
+          "desc",
+          " werewolves; his dominion is torment.  He has many servants, and rarely"
+        ],
+        [
+          14676,
+          "desc",
+          " fights without them."
+        ]
+      ]
+    },
+    "Beorn, the Mountain Bear": {
+      "source_start": 6842,
+      "source_end": 6861,
+      "base_record_start": 345,
+      "base_glyph": "q",
+      "expected": {
+        "hit_points": null,
+        "rarity": 0,
+        "expected": "Show no standalone hit-points value; do not render 0 HP or omit the entity. Excluded from ordinary random allocation, not necessarily from all encounters."
+      },
+      "ordered_source_directives": [
+        [
+          6842,
+          "name",
+          "Beorn, the Mountain Bear"
+        ],
+        [
+          6843,
+          "base",
+          "quadruped"
+        ],
+        [
+          6844,
+          "color",
+          "p"
+        ],
+        [
+          6845,
+          "speed",
+          "120"
+        ],
+        [
+          6846,
+          "hearing",
+          "25"
+        ],
+        [
+          6847,
+          "smell",
+          "20"
+        ],
+        [
+          6848,
+          "armor-class",
+          "72"
+        ],
+        [
+          6849,
+          "sleepiness",
+          "25"
+        ],
+        [
+          6850,
+          "depth",
+          "28"
+        ],
+        [
+          6851,
+          "rarity",
+          "0"
+        ],
+        [
+          6852,
+          "experience",
+          "1000"
+        ],
+        [
+          6853,
+          "blow",
+          "CLAW:HURT:2d10"
+        ],
+        [
+          6854,
+          "blow",
+          "CLAW:HURT:2d10"
+        ],
+        [
+          6855,
+          "blow",
+          "BITE:HURT:4d8"
+        ],
+        [
+          6856,
+          "blow",
+          "CRUSH:HURT:3d6"
+        ],
+        [
+          6857,
+          "flags",
+          "UNIQUE | MALE | NAME_COMMA | ANIMAL | SMART | SPIRIT"
+        ],
+        [
+          6858,
+          "flags",
+          "MOVE_BODY"
+        ],
+        [
+          6859,
+          "desc",
+          "Beorn in his form as a great black bear of the mountains, grown to"
+        ],
+        [
+          6860,
+          "desc",
+          " giant-size in wrath.  The roar of his voice is like drums, and no weapon"
+        ],
+        [
+          6861,
+          "desc",
+          " seems to bite upon him."
+        ]
+      ]
+    },
+    "great earth elemental": {
+      "source_start": 12146,
+      "source_end": 12166,
+      "base_record_start": 135,
+      "base_glyph": "E",
+      "expected": {
+        "hit_points": null,
+        "rarity": 0,
+        "expected": "Show no standalone hit-points value; do not render 0 HP or omit the entity. Excluded from ordinary random allocation, not necessarily from all encounters."
+      },
+      "ordered_source_directives": [
+        [
+          12146,
+          "name",
+          "great earth elemental"
+        ],
+        [
+          12147,
+          "base",
+          "elemental"
+        ],
+        [
+          12148,
+          "color",
+          "u"
+        ],
+        [
+          12149,
+          "speed",
+          "120"
+        ],
+        [
+          12150,
+          "hearing",
+          "10"
+        ],
+        [
+          12151,
+          "armor-class",
+          "145"
+        ],
+        [
+          12152,
+          "sleepiness",
+          "50"
+        ],
+        [
+          12153,
+          "depth",
+          "60"
+        ],
+        [
+          12154,
+          "rarity",
+          "0"
+        ],
+        [
+          12155,
+          "blow",
+          "HIT:HURT:6d6"
+        ],
+        [
+          12156,
+          "blow",
+          "HIT:HURT:6d6"
+        ],
+        [
+          12157,
+          "blow",
+          "HIT:HURT:6d6"
+        ],
+        [
+          12158,
+          "blow",
+          "HIT:SHATTER:10d10"
+        ],
+        [
+          12159,
+          "flags",
+          "COLD_BLOOD | POWERFUL"
+        ],
+        [
+          12160,
+          "flags",
+          "PASS_WALL | KILL_BODY | KILL_ITEM"
+        ],
+        [
+          12161,
+          "flags",
+          "HURT_ROCK | IM_ELEC"
+        ],
+        [
+          12162,
+          "innate-freq",
+          "6"
+        ],
+        [
+          12163,
+          "spell-freq",
+          "6"
+        ],
+        [
+          12164,
+          "spells",
+          "BOULDER | BR_SHAR | BA_SHAR"
+        ],
+        [
+          12165,
+          "desc",
+          "Appearing as a giant of stone, this mighty elemental seems to draw its"
+        ],
+        [
+          12166,
+          "desc",
+          " power from the very fabric of the dungeon."
+        ]
+      ]
+    },
+    "great water elemental": {
+      "source_start": 12495,
+      "source_end": 12517,
+      "base_record_start": 135,
+      "base_glyph": "E",
+      "expected": {
+        "hit_points": null,
+        "rarity": 0,
+        "expected": "Show no standalone hit-points value; do not render 0 HP or omit the entity. Excluded from ordinary random allocation, not necessarily from all encounters."
+      },
+      "ordered_source_directives": [
+        [
+          12495,
+          "name",
+          "great water elemental"
+        ],
+        [
+          12496,
+          "base",
+          "elemental"
+        ],
+        [
+          12497,
+          "color",
+          "b"
+        ],
+        [
+          12498,
+          "speed",
+          "120"
+        ],
+        [
+          12499,
+          "hearing",
+          "12"
+        ],
+        [
+          12500,
+          "armor-class",
+          "120"
+        ],
+        [
+          12501,
+          "sleepiness",
+          "30"
+        ],
+        [
+          12502,
+          "depth",
+          "65"
+        ],
+        [
+          12503,
+          "rarity",
+          "0"
+        ],
+        [
+          12504,
+          "experience",
+          "4250"
+        ],
+        [
+          12505,
+          "blow",
+          "ENGULF:TERRIFY:6d5"
+        ],
+        [
+          12506,
+          "blow",
+          "ENGULF:PARALYZE:6d5"
+        ],
+        [
+          12507,
+          "blow",
+          "ENGULF:ACID:6d10"
+        ],
+        [
+          12508,
+          "blow",
+          "ENGULF:ACID:6d10"
+        ],
+        [
+          12509,
+          "flags",
+          "COLD_BLOOD | POWERFUL"
+        ],
+        [
+          12510,
+          "flags",
+          "BASH_DOOR | KILL_BODY | KILL_ITEM"
+        ],
+        [
+          12511,
+          "flags",
+          "IM_ACID | IM_WATER | IM_COLD"
+        ],
+        [
+          12512,
+          "innate-freq",
+          "5"
+        ],
+        [
+          12513,
+          "spell-freq",
+          "5"
+        ],
+        [
+          12514,
+          "spells",
+          "BA_WATE | BO_WATE"
+        ],
+        [
+          12515,
+          "spells",
+          "BR_COLD"
+        ],
+        [
+          12516,
+          "desc",
+          "A mighty column of water, terrible as a mounting wave that strides to the"
+        ],
+        [
+          12517,
+          "desc",
+          " land."
+        ]
+      ]
+    },
+    "Wolf-Sauron": {
+      "source_start": 14678,
+      "source_end": 14703,
+      "base_record_start": 80,
+      "base_glyph": "C",
+      "expected": {
+        "hit_points": null,
+        "rarity": 0,
+        "expected": "Show no standalone hit-points value; do not render 0 HP or omit the entity. Excluded from ordinary random allocation, not necessarily from all encounters."
+      },
+      "ordered_source_directives": [
+        [
+          14678,
+          "name",
+          "Wolf-Sauron"
+        ],
+        [
+          14679,
+          "base",
+          "canine"
+        ],
+        [
+          14680,
+          "color",
+          "p"
+        ],
+        [
+          14681,
+          "speed",
+          "140"
+        ],
+        [
+          14682,
+          "hearing",
+          "100"
+        ],
+        [
+          14683,
+          "armor-class",
+          "164"
+        ],
+        [
+          14684,
+          "sleepiness",
+          "0"
+        ],
+        [
+          14685,
+          "depth",
+          "99"
+        ],
+        [
+          14686,
+          "rarity",
+          "0"
+        ],
+        [
+          14687,
+          "blow",
+          "BITE:POISON:8d10"
+        ],
+        [
+          14688,
+          "blow",
+          "BITE:POISON:8d10"
+        ],
+        [
+          14689,
+          "blow",
+          "CLAW:CONFUSE:6d8"
+        ],
+        [
+          14690,
+          "blow",
+          "CLAW:PARALYZE:6d8"
+        ],
+        [
+          14691,
+          "flags",
+          "UNIQUE | MALE | EVIL | REGENERATE"
+        ],
+        [
+          14692,
+          "flags",
+          "FORCE_SLEEP | FORCE_DEPTH"
+        ],
+        [
+          14693,
+          "flags",
+          "SMART | OPEN_DOOR | BASH_DOOR | MOVE_BODY"
+        ],
+        [
+          14694,
+          "flags",
+          "IM_POIS | IM_ELEC | IM_FIRE | IM_COLD | IM_NETHER"
+        ],
+        [
+          14695,
+          "flags",
+          "NO_CONF | NO_SLEEP | NO_FEAR"
+        ],
+        [
+          14696,
+          "innate-freq",
+          "3"
+        ],
+        [
+          14697,
+          "spell-freq",
+          "3"
+        ],
+        [
+          14698,
+          "spell-power",
+          "105"
+        ],
+        [
+          14699,
+          "spells",
+          "BLINK | TPORT | TELE_LEVEL | TELE_SELF_TO"
+        ],
+        [
+          14700,
+          "spells",
+          "BLIND | CONF | SCARE | WOUND"
+        ],
+        [
+          14701,
+          "spells",
+          "BR_FIRE | BR_NETH | BA_DARK"
+        ],
+        [
+          14702,
+          "spells",
+          "S_HOUND | S_DRAGON | S_HI_DEMON | S_HI_UNDEAD"
+        ],
+        [
+          14703,
+          "desc",
+          "Sauron's form as the mightiest wolf to walk the world."
+        ]
+      ]
+    },
+    "Serpent-Sauron": {
+      "source_start": 14705,
+      "source_end": 14732,
+      "base_record_start": 387,
+      "base_glyph": "J",
+      "expected": {
+        "hit_points": null,
+        "rarity": 0,
+        "expected": "Show no standalone hit-points value; do not render 0 HP or omit the entity. Excluded from ordinary random allocation, not necessarily from all encounters."
+      },
+      "ordered_source_directives": [
+        [
+          14705,
+          "name",
+          "Serpent-Sauron"
+        ],
+        [
+          14706,
+          "base",
+          "snake"
+        ],
+        [
+          14707,
+          "color",
+          "p"
+        ],
+        [
+          14708,
+          "speed",
+          "130"
+        ],
+        [
+          14709,
+          "hearing",
+          "100"
+        ],
+        [
+          14710,
+          "armor-class",
+          "164"
+        ],
+        [
+          14711,
+          "sleepiness",
+          "0"
+        ],
+        [
+          14712,
+          "depth",
+          "99"
+        ],
+        [
+          14713,
+          "rarity",
+          "0"
+        ],
+        [
+          14714,
+          "blow",
+          "BITE:POISON:7d12"
+        ],
+        [
+          14715,
+          "blow",
+          "BITE:POISON:7d12"
+        ],
+        [
+          14716,
+          "blow",
+          "CRUSH:HURT:8d12"
+        ],
+        [
+          14717,
+          "blow",
+          "SPIT:ACID:4d12"
+        ],
+        [
+          14718,
+          "flags",
+          "UNIQUE | MALE | EVIL"
+        ],
+        [
+          14719,
+          "flags",
+          "FORCE_SLEEP | FORCE_DEPTH"
+        ],
+        [
+          14720,
+          "flags",
+          "SMART | OPEN_DOOR | MOVE_BODY | REGENERATE"
+        ],
+        [
+          14721,
+          "flags",
+          "IM_POIS | IM_ACID | IM_ELEC | IM_COLD"
+        ],
+        [
+          14722,
+          "flags",
+          "NO_CONF | NO_SLEEP | NO_FEAR"
+        ],
+        [
+          14723,
+          "innate-freq",
+          "4"
+        ],
+        [
+          14724,
+          "spell-freq",
+          "4"
+        ],
+        [
+          14725,
+          "spell-power",
+          "108"
+        ],
+        [
+          14726,
+          "spells",
+          "BLINK | TPORT | TELE_LEVEL | TELE_SELF_TO"
+        ],
+        [
+          14727,
+          "spells",
+          "BLIND | CONF | SCARE | WOUND"
+        ],
+        [
+          14728,
+          "spells",
+          "BRAIN_SMASH | FORGET"
+        ],
+        [
+          14729,
+          "spells",
+          "BR_POIS | BR_CHAO | BR_ACID"
+        ],
+        [
+          14730,
+          "spells",
+          "S_DRAGON | S_HI_DEMON | S_HI_UNDEAD"
+        ],
+        [
+          14731,
+          "desc",
+          "Sauron's form as a serpent: poisonous, biting, spitting, and threatening"
+        ],
+        [
+          14732,
+          "desc",
+          " to crush you in its mighty coils."
+        ]
+      ]
+    },
+    "Vampire-Sauron": {
+      "source_start": 14734,
+      "source_end": 14758,
+      "base_record_start": 430,
+      "base_glyph": "V",
+      "expected": {
+        "hit_points": null,
+        "rarity": 0,
+        "expected": "Show no standalone hit-points value; do not render 0 HP or omit the entity. Excluded from ordinary random allocation, not necessarily from all encounters."
+      },
+      "ordered_source_directives": [
+        [
+          14734,
+          "name",
+          "Vampire-Sauron"
+        ],
+        [
+          14735,
+          "base",
+          "vampire"
+        ],
+        [
+          14736,
+          "color",
+          "p"
+        ],
+        [
+          14737,
+          "speed",
+          "130"
+        ],
+        [
+          14738,
+          "hearing",
+          "100"
+        ],
+        [
+          14739,
+          "armor-class",
+          "164"
+        ],
+        [
+          14740,
+          "sleepiness",
+          "0"
+        ],
+        [
+          14741,
+          "depth",
+          "99"
+        ],
+        [
+          14742,
+          "rarity",
+          "0"
+        ],
+        [
+          14743,
+          "blow",
+          "BITE:EXP_80:6d12"
+        ],
+        [
+          14744,
+          "blow",
+          "CLAW:TERRIFY:8d12"
+        ],
+        [
+          14745,
+          "blow",
+          "HIT:DRAIN_CHARGES:8d12"
+        ],
+        [
+          14746,
+          "blow",
+          "HIT:DRAIN_CHARGES:8d12"
+        ],
+        [
+          14747,
+          "flags",
+          "UNIQUE | MALE"
+        ],
+        [
+          14748,
+          "flags",
+          "FORCE_DEPTH"
+        ],
+        [
+          14749,
+          "flags",
+          "MOVE_BODY | IM_ELEC"
+        ],
+        [
+          14750,
+          "flags",
+          "NO_FEAR"
+        ],
+        [
+          14751,
+          "spell-freq",
+          "2"
+        ],
+        [
+          14752,
+          "spell-power",
+          "130"
+        ],
+        [
+          14753,
+          "spells",
+          "BLINK | TPORT | TELE_LEVEL | BLIND | CONF"
+        ],
+        [
+          14754,
+          "spells",
+          "BRAIN_SMASH | FORGET"
+        ],
+        [
+          14755,
+          "spells",
+          "BO_ICE | BO_PLAS | BE_NETH"
+        ],
+        [
+          14756,
+          "spells",
+          "BA_NETH | STORM | BA_DARK | BA_POIS | BA_ACID"
+        ],
+        [
+          14757,
+          "spells",
+          "S_DRAGON | S_HI_DEMON | S_HI_UNDEAD"
+        ],
+        [
+          14758,
+          "desc",
+          "Sauron's form as a vampire, great as a dark cloud across the moon."
+        ]
+      ]
+    }
+  }
+}
