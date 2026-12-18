@@ -315,4 +315,9 @@ The five configuration families containing `WeightedRandom` use the approved art
 
 ### 8. AngbandOS Developer
 
-Documents AngbandOS source code, architecture, implementation decisions, development environment, build and contribution workflows, and technical details. This area includes manually authored Markdown articles and GhostDoc-generated API documentation.
+Documents AngbandOS source code, architecture, implementation decisions, development environment, build and contribution workflows, and technical details. After the section’s Table of Contents link, organize the remaining entries in this order:
+
+1. **Developer Guides** — maintained editorial articles, including source-checked adaptations of the repository’s design decks. Preserve historical intent, correct outdated details against versioned code, and keep sensitive setup examples out of reader-facing content.
+2. **Framework API Reference** — source-versioned .NET type and member reference in an MSDN-style layout. Keep classes and interfaces as stable entries; list their properties, methods and overloads on the corresponding type pages. Do not interpret C# public visibility as a compatibility guarantee.
+
+Use the shared Titled Article template and Wiki breadcrumb in both groups. Preserve existing published article permalinks and keep new articles as QA drafts until reviewed.

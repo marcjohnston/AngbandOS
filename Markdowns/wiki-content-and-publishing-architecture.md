@@ -134,9 +134,11 @@ Expected subject areas include:
 - Architecture and major design concepts.
 - Source-code organization and important subsystems.
 - Development workflow, conventions, and standards.
-- API reference and GhostDoc-derived documentation.
+- C# framework API reference, based on versioned source and optionally supplemented by generated metadata.
 - Developer design notes.
 - Technical explanations, implementation guidance, and cross-references.
+
+The Developer Table of Contents has two ordered groups: **Developer Guides** first, **Framework API Reference** second. Guides are maintained editorial articles, with archived design intent distinguished from verified current behavior. The API Reference is a source-versioned .NET type and member catalog with signatures, namespaces, assemblies, parameters, return values, applicable exceptions, and verification links. The toolchain for extracting signatures may be changed without replacing WordPress as the reader-facing publication. Verify behavior against implementations when XML comments disagree.
 
 #### Developer design notes
 

@@ -1,0 +1,26 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "../..",
+          "files": [
+            "AngbandOS.Core/AngbandOS.Core.csproj",
+            "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+            "AngbandOS.Core.Expressions/AngbandOS.Core.Expressions.csproj",
+            "AngbandOS.Core.Interface.Configuration/AngbandOS.Core.Interface.Configuration.csproj",
+            "AngbandOS.Core.Interface.Configuration.Annotations/AngbandOS.Core.Interface.Configuration.Annotations.csproj",
+            "AngbandOS.Core.Interface.Metadata/AngbandOS.Core.Interface.Metadata.csproj"
+          ]
+        }
+      ],
+      "dest": "api",
+      "outputFormat": "mref",
+      "filter": "api-filter.yml",
+      "memberLayout": "samePage",
+      "namespaceLayout": "nested",
+      "includePrivateMembers": false,
+      "includeExplicitInterfaceImplementations": false
+    }
+  ]
+}

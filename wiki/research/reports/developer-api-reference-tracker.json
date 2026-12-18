@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
+  "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+  "verified_at": "2026-12-18T17:18:34.863Z",
+  "navigation": {
+    "parent": 1676,
+    "api": 4613,
+    "sidebar_hash": "dd52085bddcfaafc9a22807b970c697a902dd5ea",
+    "sections": [
+      "Developer Guides",
+      "Framework API Reference"
+    ]
+  },
+  "legacy_templates": {
+    "888": "article",
+    "929": "article",
+    "931": "article"
+  },
+  "guides": [
+    {
+      "title": "Architecture and Runtime Bindings",
+      "slug": "architecture-and-runtime-bindings",
+      "wp_id": 4617,
+      "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4617&preview=true",
+      "status": "draft",
+      "source_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "verified_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "source_files": [
+        "Documents/AngbandOS Project Structure.pptx",
+        "Documents/Object Property Design and Binding.pptx",
+        "Documents/Singletons Design.pptx",
+        "AngbandOS.Core/GameServer.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Web/Program.cs",
+        "AngbandOS.Web/Controllers/GamesController.cs",
+        "AngbandOS.Web/ClientApp/src/app/watch/watch.component.ts",
+        "AngbandOS.Core/Models/Item.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/FixedArtifact.cs"
+      ],
+      "source_article": "wiki/articles/angbandos-developer/architecture-and-runtime-bindings.md"
+    },
+    {
+      "title": "Game Configuration and the Designer",
+      "slug": "game-configuration-and-designer",
+      "wp_id": 4619,
+      "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4619&preview=true",
+      "status": "draft",
+      "source_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "verified_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "source_files": [
+        "Documents/Game Designer.pptx",
+        "Documents/Scaffolding.pptx",
+        "Documents/Inventory Container Terminology.pptx",
+        "Documents/Values, Functions and Change Tracking.pptx",
+        "Documents/Object Property Design and Binding.pptx",
+        "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationPropertyAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs",
+        "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs",
+        "AngbandOS.Web/ClientApp/src/app/game-designer/game-designer.component.ts",
+        "AngbandOS.Core/Singletons/InventoryContainer.cs",
+        "AngbandOS.Core/Singletons/EquipmentInventoryContainer.cs",
+        "AngbandOS.Core/Singletons/PackInventoryContainer.cs",
+        "AngbandOS.Core/IntFields/IIntValue.cs",
+        "AngbandOS.Core/BoolFields/IBoolValue.cs",
+        "AngbandOS.Core/DateTimeFields/IDateAndTimeValue.cs",
+        "AngbandOS.Core/ChangeTrackers/TrackedMonsterChangeTracker.cs"
+      ],
+      "source_article": "wiki/articles/angbandos-developer/game-configuration-and-designer.md"
+    },
+    {
+      "title": "Game State, Save, Restore, and Replay",
+      "slug": "game-state-save-restore-and-replay",
+      "wp_id": 4618,
+      "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4618&preview=true",
+      "status": "draft",
+      "source_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "verified_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "source_files": [
+        "Documents/Serialization and Deserialization with the Game State Bag.pptx",
+        "Documents/Object Property Design and Binding.pptx",
+        "AngbandOS.Core/GameStateBag/SaveGameState.cs",
+        "AngbandOS.Core/GameStateBag/RestoreGameState.cs",
+        "AngbandOS.Core/GameStateBag/DictionaryGameStateBag.cs",
+        "AngbandOS.Core/GameStateBag/ReferenceGameStateBag.cs",
+        "AngbandOS.Core/GameStateBag/DerivedObjectGameStateBag.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Web/Hubs/GameHostHub/ReplayGameRunContext.cs",
+        "wiki/research/reports/implementation-verification-39.md"
+      ],
+      "source_article": "wiki/articles/angbandos-developer/game-state-save-restore-and-replay.md"
+    },
+    {
+      "title": "Persistence and Local Setup",
+      "slug": "persistence-and-local-setup",
+      "wp_id": 4621,
+      "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4621&preview=true",
+      "status": "draft",
+      "source_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "verified_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "source_files": [
+        "Documents/Generate SQL Database.pptx",
+        "Documents/Persistence Provider Setup.pptx",
+        "Documents/Object Property Design and Binding.pptx",
+        "AngbandOS.PersistentStorage.Sql.Schema/AngbandOS.PersistentStorage.Sql.Schema.sqlproj",
+        "AngbandOS.Web/Program.cs",
+        "AngbandOS.Web/AngbandOS.Web.csproj",
+        "AngbandOS.Web/ClientApp/README.md",
+        "AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs",
+        "AngbandOS.PersistentStorage.MySql/MySqlWebPersistentStorage.cs",
+        "AngbandOS.PersistentStorage.FileSystem/FileSystemGameConfigurationPersistentStorage.cs"
+      ],
+      "source_article": "wiki/articles/angbandos-developer/persistence-and-local-setup.md"
+    },
+    {
+      "title": "Web Client Regression Checklist",
+      "slug": "web-client-regression-checklist",
+      "wp_id": 4620,
+      "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4620&preview=true",
+      "status": "draft",
+      "source_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "verified_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+      "source_files": [
+        "Documents/Web Front-End Test Cases.pptx",
+        "Documents/Object Property Design and Binding.pptx",
+        "AngbandOS.Web/ClientApp/src/app/home/home.component.html",
+        "AngbandOS.Web/ClientApp/src/app/watch/watch.component.ts",
+        "AngbandOS.Web/Hubs/SpectatorHub/SpectatorHub.cs",
+        "AngbandOS.Web/Hubs/GameHostHub/PlayNewGameRunContext.cs",
+        "AngbandOS.Web/Hubs/GameHostHub/PlayExistingGameRunContext.cs",
+        "AngbandOS.Web/Hubs/GameHostHub/ReplayGameRunContext.cs",
+        "AngbandOS.SqlPersistentStorage/SqlWebPersistentStorage.cs"
+      ],
+      "source_article": "wiki/articles/angbandos-developer/web-client-regression-checklist.md"
+    }
+  ],
+  "coverage": {
+    "decks": 11,
+    "slides": 113,
+    "embedded_images": 8,
+    "nonempty_note_bodies": 0,
+    "ledger": "wiki/articles/angbandos-developer/powerpoint-source-coverage.md"
+  },
+  "api": {
+    "source": "wiki/api-reference/starter-api.json",
+    "types": [
+      {
+        "title": "GameServer",
+        "slug": "game-server",
+        "wp_id": 4623,
+        "namespace": "AngbandOS.Core",
+        "assembly": "AngbandOS.Core",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4623&preview=true",
+        "status": "draft",
+        "members": 12,
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+      },
+      {
+        "title": "IViewPort",
+        "slug": "i-view-port",
+        "wp_id": 4625,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4625&preview=true",
+        "status": "draft",
+        "members": 14,
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+      },
+      {
+        "title": "IConsoleAndViewPort",
+        "slug": "i-console-and-view-port",
+        "wp_id": 4624,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4624&preview=true",
+        "status": "draft",
+        "members": 2,
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+      },
+      {
+        "title": "IReplayPersistentStorage",
+        "slug": "i-replay-persistent-storage",
+        "wp_id": 4628,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4628&preview=true",
+        "status": "draft",
+        "members": 1,
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+      },
+      {
+        "title": "ExpressionParser",
+        "slug": "expression-parser",
+        "wp_id": 4631,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4631&preview=true",
+        "status": "draft",
+        "members": 5,
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+      },
+      {
+        "title": "ConfigurationPropertyAttribute",
+        "slug": "configuration-property-attribute",
+        "wp_id": 4632,
+        "namespace": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "assembly": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4632&preview=true",
+        "status": "draft",
+        "members": 6,
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+      }
+    ],
+    "staged_inventory": {
+      "types": 162,
+      "accessible_member_declarations": 1427,
+      "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
+    },
+    "next": [
+      "GameResults",
+      "GameReplayDetails",
+      "GameReplayStep",
+      "PrintLine",
+      "IGameMessage",
+      "PageOfGameMessages",
+      "ParseLanguage",
+      "GameConfiguration",
+      "PropertyMetadata"
+    ],
+    "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
+    "tooling_sources": [
+      "https://dotnet.github.io/docfx/reference/docfx-json-reference.html",
+      "https://dotnet.github.io/docfx/docs/dotnet-api-docs.html"
+    ]
+  },
+  "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
+}

@@ -1,0 +1,541 @@
+[
+  {
+    "title": "GameServer",
+    "slug": "game-server",
+    "namespace": "AngbandOS.Core",
+    "assembly": "AngbandOS.Core",
+    "summary": "The engine host for setting up and running one game session. Initialize the session by creating a game, loading saved state, or loading a replay; then call PlayGame.",
+    "source": [
+      [
+        "AngbandOS.Core/GameServer.cs",
+        16,
+        "Type declaration"
+      ],
+      [
+        "AngbandOS.Core/GameServer.cs",
+        169,
+        "Session initialization, shutdown, and execution"
+      ]
+    ],
+    "members": [
+      {
+        "name": "GenerateNewGame",
+        "signature": "public int GenerateNewGame(GameConfiguration gameConfiguration)",
+        "description": "Creates a new game. It does not start the input loop.",
+        "parameters": {
+          "gameConfiguration": "Configuration used to initialize the new run."
+        },
+        "returns": "The main-sequence starting seed.",
+        "exceptions": [
+          "Exception when a game is already loaded."
+        ],
+        "line": 182
+      },
+      {
+        "name": "LoadExistingGame",
+        "signature": "public void LoadExistingGame(GameConfiguration gameConfiguration, byte[] serializedSaveGameData)",
+        "description": "Deserializes saved state, checks its expected object-bag format, and sets up the run.",
+        "parameters": {
+          "gameConfiguration": "Configuration matching the saved run.",
+          "serializedSaveGameData": "Serialized state to restore."
+        },
+        "returns": null,
+        "exceptions": [
+          "Exception if a game is already loaded or the serialized state bag format is not accepted."
+        ],
+        "line": 199
+      },
+      {
+        "name": "LoadGameReplay",
+        "signature": "public void LoadGameReplay(GameConfiguration gameConfiguration, GameReplayDetails gameReplayDetails, bool closeAfterReplay)",
+        "description": "Initializes a session from recorded replay data.",
+        "parameters": {
+          "gameConfiguration": "Configuration for this run.",
+          "gameReplayDetails": "Replay data to initialize the session.",
+          "closeAfterReplay": "Requests closing after the replay rather than continuing the live session."
+        },
+        "returns": null,
+        "exceptions": [
+          "Exception if a game is already loaded."
+        ],
+        "line": 220
+      },
+      {
+        "name": "PlayGame",
+        "signature": "public GameResults PlayGame(IConsoleAndViewPort console, IReplayPersistentStorage? replayPersistentStorage)",
+        "description": "Runs an initialized session, serializes the resulting state, and produces a result.",
+        "parameters": {
+          "console": "Host implementation for input and presentation.",
+          "replayPersistentStorage": "Optional destination for replay steps."
+        },
+        "returns": "The character's dead/alive state, name, level, gold and serialized game data.",
+        "exceptions": [
+          "Exception if there is no initialized game.",
+          "ArgumentNullException if console is null."
+        ],
+        "line": 237
+      },
+      {
+        "name": "RefreshViewPort",
+        "signature": "public void RefreshViewPort(IViewPort viewPort)",
+        "description": "Refreshes a spectator viewport if a game is loaded.",
+        "parameters": {
+          "viewPort": "Spectator display to refresh."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 127
+      },
+      {
+        "name": "InitiateShutDown",
+        "signature": "public void InitiateShutDown()",
+        "description": "Requests shutdown of an already loaded game; this call does not serialize a save itself.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 169
+      },
+      {
+        "name": "GetPageOfGameMessages",
+        "signature": "public PageOfGameMessages? GetPageOfGameMessages(int? firstIndex = null, int lastIndex = 0, int? maximumMessagesToRetrieve = null)",
+        "description": "Delegates a paged message request to the game. Use an initialized session.",
+        "parameters": {
+          "firstIndex": "Optional newest index from which to start.",
+          "lastIndex": "Lower bound index.",
+          "maximumMessagesToRetrieve": "Optional cap for the number of messages."
+        },
+        "returns": "A page of retained messages, or null when no applicable page is returned.",
+        "exceptions": [],
+        "line": 161
+      },
+      {
+        "name": "Level",
+        "signature": "public int? Level { get; }",
+        "description": "Live character level when available.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 40
+      },
+      {
+        "name": "Gold",
+        "signature": "public int? Gold { get; }",
+        "description": "Live character gold when available.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 59
+      },
+      {
+        "name": "CharacterName",
+        "signature": "public string? CharacterName { get; }",
+        "description": "The current character name when available.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 78
+      },
+      {
+        "name": "ElapsedGameTime",
+        "signature": "public TimeSpan? ElapsedGameTime { get; }",
+        "description": "Elapsed gameplay time when available.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 96
+      },
+      {
+        "name": "LastInputReceived",
+        "signature": "public DateTime? LastInputReceived { get; }",
+        "description": "Timestamp of the last player input when available.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 111
+      }
+    ],
+    "targetFramework": "net6.0",
+    "sourceRevision": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+  },
+  {
+    "title": "IViewPort",
+    "slug": "i-view-port",
+    "namespace": "AngbandOS.Core.Interface",
+    "assembly": "AngbandOS.Core.Interface",
+    "summary": "The presentation contract for viewing a game. Coordinates are zero-based; the presentation surface receives rendering, media, and lifecycle callbacks.",
+    "source": [
+      [
+        "AngbandOS.Interface/IViewPort.cs",
+        6,
+        "Type declaration and presentation callbacks"
+      ]
+    ],
+    "members": [
+      {
+        "name": "Height",
+        "signature": "int Height { get; }",
+        "description": "Returns the viewport height in rows.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 11
+      },
+      {
+        "name": "Width",
+        "signature": "int Width { get; }",
+        "description": "Returns the viewport width in columns.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 16
+      },
+      {
+        "name": "Clear",
+        "signature": "void Clear()",
+        "description": "Clears the entire display.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 21
+      },
+      {
+        "name": "BatchPrint",
+        "signature": "void BatchPrint(PrintLine[] printLines)",
+        "description": "Displays a batch of render instructions.",
+        "parameters": {
+          "printLines": "Lines to render."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 27
+      },
+      {
+        "name": "SetBackground",
+        "signature": "void SetBackground(BackgroundImageEnum image)",
+        "description": "Changes the requested background.",
+        "parameters": {
+          "image": "Background identifier."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 33
+      },
+      {
+        "name": "PlaySound",
+        "signature": "void PlaySound(SoundEffectEnum sound)",
+        "description": "Handles a sound-effect request.",
+        "parameters": {
+          "sound": "Sound-effect identifier."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 39
+      },
+      {
+        "name": "PlayMusic",
+        "signature": "void PlayMusic(MusicTrackEnum music)",
+        "description": "Handles a music request.",
+        "parameters": {
+          "music": "Music-track identifier."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 45
+      },
+      {
+        "name": "MessagesUpdated",
+        "signature": "void MessagesUpdated()",
+        "description": "Notifies the viewport that messages changed.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 50
+      },
+      {
+        "name": "PlayerDied",
+        "signature": "void PlayerDied(string name, string diedFrom, int level)",
+        "description": "Notifies the viewport that the player character died.",
+        "parameters": {
+          "name": "Character name.",
+          "diedFrom": "Recorded cause of death.",
+          "level": "Character level."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 58
+      },
+      {
+        "name": "GameStarted",
+        "signature": "void GameStarted()",
+        "description": "Notifies the viewport that play started.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 63
+      },
+      {
+        "name": "GameStopped",
+        "signature": "void GameStopped()",
+        "description": "Notifies the viewport that play stopped.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 68
+      },
+      {
+        "name": "GameExceptionThrown",
+        "signature": "void GameExceptionThrown(string message)",
+        "description": "Reports an engine exception message to the viewport.",
+        "parameters": {
+          "message": "Message to report."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 74
+      },
+      {
+        "name": "TurnCompleted",
+        "signature": "void TurnCompleted()",
+        "description": "Notifies the viewport of a completed turn.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 79
+      },
+      {
+        "name": "InputReceived",
+        "signature": "void InputReceived()",
+        "description": "Notifies the viewport of received input.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 84
+      }
+    ],
+    "targetFramework": "net6.0",
+    "sourceRevision": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+  },
+  {
+    "title": "IConsoleAndViewPort",
+    "slug": "i-console-and-view-port",
+    "namespace": "AngbandOS.Core.Interface",
+    "assembly": "AngbandOS.Core.Interface",
+    "summary": "Extends IViewPort for an interactive client. It can retrieve player input and accept messages from the previous command.",
+    "source": [
+      [
+        "AngbandOS.Interface/IConsoleAndViewPort.cs",
+        6,
+        "Derived interface and input/message callbacks"
+      ]
+    ],
+    "members": [
+      {
+        "name": "GetKey",
+        "signature": "char? GetKey()",
+        "description": "Retrieves a player keypress.",
+        "parameters": {},
+        "returns": "The nullable character supplied by the host.",
+        "exceptions": [],
+        "line": 12
+      },
+      {
+        "name": "MessagesReceived",
+        "signature": "void MessagesReceived(IGameMessage[] gameMessages)",
+        "description": "Delivers the messages from the previous command.",
+        "parameters": {
+          "gameMessages": "Messages emitted for that command."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 19
+      }
+    ],
+    "targetFramework": "net6.0",
+    "sourceRevision": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+  },
+  {
+    "title": "IReplayPersistentStorage",
+    "slug": "i-replay-persistent-storage",
+    "namespace": "AngbandOS.Core.Interface",
+    "assembly": "AngbandOS.Core.Interface",
+    "summary": "Storage callback for recording individual replay steps. A replay-step record is not a serialized game save.",
+    "source": [
+      [
+        "AngbandOS.Interface/IReplayPersistentStorage.cs",
+        3,
+        "Replay step storage contract"
+      ]
+    ],
+    "members": [
+      {
+        "name": "WriteStep",
+        "signature": "void WriteStep(DateTime dateTime, char keystroke, int seed)",
+        "description": "Records one replay step.",
+        "parameters": {
+          "dateTime": "Time recorded for the step.",
+          "keystroke": "Recorded player input character.",
+          "seed": "Random-sequence seed carried by the step."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 10
+      }
+    ],
+    "targetFramework": "net6.0",
+    "sourceRevision": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+  },
+  {
+    "title": "ExpressionParser",
+    "slug": "expression-parser",
+    "namespace": "AngbandOS.Core.Expressions",
+    "assembly": "AngbandOS.Core.Expressions",
+    "summary": "Parses expressions according to a supplied ParseLanguage. Use the single-argument overload for a complete expression and the index overload for parsing nested text.",
+    "source": [
+      [
+        "AngbandOS.Core.Expressions/ExpressionParser.cs",
+        3,
+        "Type and constructor"
+      ],
+      [
+        "AngbandOS.Core.Expressions/ExpressionParser.cs",
+        50,
+        "Complete and nested parsing overloads"
+      ]
+    ],
+    "members": [
+      {
+        "name": "ExpressionParser",
+        "signature": "public ExpressionParser(ParseLanguage parseLanguage)",
+        "description": "Initializes the parser and its operator lookup for the supplied language.",
+        "parameters": {
+          "parseLanguage": "Language definition supplying factors and operators."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 16
+      },
+      {
+        "name": "ParseLanguage",
+        "signature": "public readonly ParseLanguage ParseLanguage",
+        "description": "The language used by this parser.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 5
+      },
+      {
+        "name": "ParseExpression",
+        "signature": "public Expression ParseExpression(string text)",
+        "description": "Parses a complete expression and accepts trailing whitespace, but not unparsed trailing content.",
+        "parameters": {
+          "text": "Expression text to parse."
+        },
+        "returns": "Parsed expression.",
+        "exceptions": [
+          "Exception if unparsed non-whitespace text remains."
+        ],
+        "line": 56
+      },
+      {
+        "name": "ParseExpression",
+        "signature": "public Expression ParseExpression(string text, ref int characterIndex)",
+        "description": "Parses a nested expression starting at the supplied index and advances the index in place.",
+        "parameters": {
+          "text": "Text containing the expression.",
+          "characterIndex": "Starting position, updated by the parser."
+        },
+        "returns": "Parsed expression.",
+        "exceptions": [],
+        "line": 74
+      },
+      {
+        "name": "IgnoreWhitespace",
+        "signature": "public void IgnoreWhitespace(string text, ref int characterIndex)",
+        "description": "Advances the index over whitespace.",
+        "parameters": {
+          "text": "Input text.",
+          "characterIndex": "Position to advance."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 129
+      }
+    ],
+    "targetFramework": "net6.0",
+    "sourceRevision": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+  },
+  {
+    "title": "ConfigurationPropertyAttribute",
+    "slug": "configuration-property-attribute",
+    "namespace": "AngbandOS.Core.Interface.Configuration.Annotations",
+    "assembly": "AngbandOS.Core.Interface.Configuration.Annotations",
+    "summary": "Describes a configuration property for tooling. Annotations preserve the complete declared C# type and can provide a title, description, nullable label, and optional default values.",
+    "source": [
+      [
+        "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationPropertyAttribute.cs",
+        7,
+        "Attribute usage, type metadata, and display options"
+      ]
+    ],
+    "members": [
+      {
+        "name": "ConfigurationPropertyAttribute",
+        "signature": "public ConfigurationPropertyAttribute(string dataType)",
+        "description": "Creates metadata for the declared property type.",
+        "parameters": {
+          "dataType": "Complete C# type spelling, including nullable annotations, arrays, and tuple definitions where applicable."
+        },
+        "returns": null,
+        "exceptions": [],
+        "line": 9
+      },
+      {
+        "name": "DataType",
+        "signature": "public string DataType { get; }",
+        "description": "The C# type spelling provided to the constructor.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 24
+      },
+      {
+        "name": "Title",
+        "signature": "public string? Title { get; set; }",
+        "description": "Optional editor title.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 29
+      },
+      {
+        "name": "Description",
+        "signature": "public string? Description { get; set; }",
+        "description": "Optional explanation of the property for the editor.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 34
+      },
+      {
+        "name": "LabelIfNullable",
+        "signature": "public string? LabelIfNullable { get; set; }",
+        "description": "Optional UI label for a nullable property.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 40
+      },
+      {
+        "name": "DefaultValue",
+        "signature": "public string?[]? DefaultValue { get; set; }",
+        "description": "Optional collection of default values represented as strings. A missing array means no declared default.",
+        "parameters": {},
+        "returns": null,
+        "exceptions": [],
+        "line": 57
+      }
+    ],
+    "targetFramework": "net6.0",
+    "sourceRevision": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+  }
+]
