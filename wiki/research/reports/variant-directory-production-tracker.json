@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18T03:35:00Z",
   "parent_page": 1677,
   "queue_state": "in-progress",
   "sidebar_seed_count": 115,
@@ -775,10 +775,43 @@
     },
     {
       "name": "Cryptband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3229,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": "Roger Norris (RogerN)",
+      "current_maintainer": null,
+      "description": "A historical Angband variant that makes finding the way back to town part of dungeon exploration.",
+      "current_version": "1.5 (archived)",
+      "release_date_precision": null,
+      "earliest_public_evidence": "1.1 documented April 22, 2010; first public release unverified",
+      "earliest_archive_evidence": null,
+      "parent_variant": null,
+      "classification": "Historical Angband derivative",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3229&preview=true",
+      "notable_differences": [
+        "Return portals - In a December 2010 discussion, RogerN described having to search the dungeon level for a portal back to town when supplies were running low. The return trip becomes a decision about how long to keep exploring, rather than just what to buy when you get back."
+      ],
+      "sources": [
+        {
+          "label": "RogerN on how Cryptband handles town returns (post 50)",
+          "url": "https://angband.live/forums/forum/angband/vanilla/3541-making-the-game-harder-take-two/page4"
+        },
+        {
+          "label": "Contemporary record of version 1.1",
+          "url": "https://roguebasin.com/index.php/Old_news/2010"
+        },
+        {
+          "label": "ArchiveRL inventory for version 1.5",
+          "url": "https://arkhammanor.com/rpgbase/RLdb.html"
+        },
+        {
+          "label": "Roguelike Database author attribution",
+          "url": "https://forums.roguetemple.com/irldb/index.php?i=47e013c"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Author account describes a town-return mechanic. ArchiveRL inventory lists 1.5. Exact first release, base version, current maintainer and last maintenance remain unverified. No run tested."
     },
     {
       "name": "CthAngband",
@@ -2438,10 +2471,40 @@
     },
     {
       "name": "Jackband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3230,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "author": null,
+      "current_maintainer": null,
+      "description": "An archived Angband derivative whose class data includes an Adventurer and a compact selection of other classes.",
+      "current_version": "Archival snapshot; no separate release number verified",
+      "release_date_precision": null,
+      "earliest_public_evidence": null,
+      "earliest_archive_evidence": "AngbandPlus commit dated 2013-10-29; not an original release date",
+      "parent_variant": "Angband 3.1-series code; inherited build string 3.1.2, exact fork point not established",
+      "classification": "Historical Angband derivative",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3230&preview=true",
+      "notable_differences": [
+        "Class roster - The preserved class data defines Adventurer, Warrior, Mage and Priest.",
+        "Adventurer equipment - The Adventurer starts with a whip, a sling and pebbles, a robe, potions of Heroism, a scroll of Word of Recall, and two beginner spellbooks. The starting books alone do not establish which spells the class can cast."
+      ],
+      "sources": [
+        {
+          "label": "Archived Jackband source snapshot",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/commit/db3fb165c7aaa5a768b1a05ef57bb1ab14bf0e90"
+        },
+        {
+          "label": "Inherited build identification",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/db3fb165c7aaa5a768b1a05ef57bb1ab14bf0e90/src/defines.h#L34-L41"
+        },
+        {
+          "label": "Class roster and starting equipment",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/db3fb165c7aaa5a768b1a05ef57bb1ab14bf0e90/lib/edit/p_class.txt#L59-L218"
+        }
+      ],
+      "last_checked": "2026-12-17",
+      "verified_scope": "Preserved source verifies class definitions and loadout. Archive commit date identifies archive snapshot, not public release or maintenance; original author unverified. Spellbook ownership is not a casting claim. No run tested."
     },
     {
       "name": "JLE Angband",
@@ -4816,7 +4879,9 @@
   "last_qa_verification": {
     "date": "2026-12-17",
     "canonical_children": 102,
-    "verified": "102 Wiki QA children. Eband and The Iron Hells drafts, rendered fields and breadcrumb, scoped sidebar and directory index checked. No production changes."
+    "verified": "102 Wiki QA children. Eband and The Iron Hells drafts, rendered fields and breadcrumb, scoped sidebar and directory index checked. No production changes.",
+    "linked_profiles": 104,
+    "latest_batch": "batch_46"
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5474,5 +5539,20 @@
     ],
     "sidebar_content_hash_at_write": "9c7ed3d92d89895df53e527ded6f1af8458b89a8",
     "verification": "102 Wiki QA children. Eband and The Iron Hells drafts, rendered fields and breadcrumb, scoped sidebar and directory index checked. No production changes."
+  },
+  "batch_46": {
+    "scope": "Cryptband and Jackband",
+    "page_ids": [
+      3229,
+      3230
+    ],
+    "sidebar_content_hash_at_write": "da1e50faa2630949ded46bfa2d058a6ca5b4625a",
+    "verification": "104 Wiki QA variant children. New drafts, rendered fields and breadcrumb, scoped sidebar and directory index read back. No promotion.",
+    "active_dev_base": "7b18af5941b8e2a02225f5edf881a6938f719608",
+    "standards_blobs": {
+      "wiki-angband-flavors": "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "wiki-article-versioning": "796f49f4d4b6588c3cdccac12c743364465161d0",
+      "wiki-wordpress-rendering-standard": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+    }
   }
 }
