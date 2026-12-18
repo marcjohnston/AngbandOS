@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T22:12:57.569Z",
+  "verified_at": "2026-12-18T22:38:32.295Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "50d53871cf0731b80ea9e79822e5170682c4fab7",
+    "sidebar_hash": "d71be2640fd232e0651b07186d07d54c0ed7a318",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "50d53871cf0731b80ea9e79822e5170682c4fab7"
+    "sidebar_content_hash": "d71be2640fd232e0651b07186d07d54c0ed7a318"
   },
   "legacy_templates": {
     "888": "article",
@@ -1252,6 +1252,166 @@
         "source_files": [
           "AngbandOS.Core.StringLibrary/StringLibrary.cs"
         ]
+      },
+      {
+        "title": "NonCompositeSingletonGameConfiguration",
+        "slug": "non-composite-singleton-game-configuration",
+        "wp_id": 5328,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5328&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "DateWidgetGameConfiguration",
+        "slug": "date-widget-game-configuration",
+        "wp_id": 5329,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5329&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/DateWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/DateWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "TimeWidgetGameConfiguration",
+        "slug": "time-widget-game-configuration",
+        "wp_id": 5330,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5330&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/TimeWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/TimeWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "IntWidgetGameConfiguration",
+        "slug": "int-widget-game-configuration",
+        "wp_id": 5331,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5331&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/IntWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/IntWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "LabelWidgetGameConfiguration",
+        "slug": "label-widget-game-configuration",
+        "wp_id": 5332,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5332&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/LabelWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/LabelWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "StringWidgetGameConfiguration",
+        "slug": "string-widget-game-configuration",
+        "wp_id": 5333,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5333&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/StringWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/StringWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "RangedWidgetGameConfiguration",
+        "slug": "ranged-widget-game-configuration",
+        "wp_id": 5334,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5334&preview=true",
+        "status": "draft",
+        "members": 9,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RangedWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/RangedWidget.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "MaxRangedWidgetGameConfiguration",
+        "slug": "max-ranged-widget-game-configuration",
+        "wp_id": 5336,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5336&preview=true",
+        "status": "draft",
+        "members": 9,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/MaxRangedWidgetGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/MaxRangedWidget.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "IGetKeyGameConfiguration",
+        "slug": "iget-key-game-configuration",
+        "wp_id": 5335,
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5335&preview=true",
+        "status": "draft",
+        "members": 1,
+        "source_artifact": "wiki/api-reference/widget-configuration-api.json",
+        "SourceCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "VerifiedCommitSha": "de6eba49fe7ad8cf1ddb97b285f3f4587447d99b",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -1260,14 +1420,12 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "NonCompositeSingletonGameConfiguration",
-      "DateWidgetGameConfiguration",
-      "TimeWidgetGameConfiguration",
-      "IntWidgetGameConfiguration",
-      "LabelWidgetGameConfiguration",
-      "StringWidgetGameConfiguration",
-      "RangedWidgetGameConfiguration",
-      "MaxRangedWidgetGameConfiguration"
+      "GameMessageWidgetGameConfiguration",
+      "MapWidgetGameConfiguration",
+      "ConditionalWidgetGameConfiguration",
+      "CompositeSingletonGameConfiguration",
+      "ActivationGameConfiguration",
+      "AnimationGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -1284,16 +1442,17 @@
       "wiki/api-reference/replay-exceptions-and-factor-parsers-api.json",
       "wiki/api-reference/identifier-symbol-and-infix-operators-api.json",
       "wiki/api-reference/identifier-and-infix-expressions-api.json",
-      "wiki/api-reference/core-utility-and-result-types-api.json"
+      "wiki/api-reference/core-utility-and-result-types-api.json",
+      "wiki/api-reference/widget-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/core-utility-and-result-types-api.json",
-      "verified_at": "2026-12-18T22:12:57.569Z",
-      "new_types": 6,
-      "new_members": 36,
-      "type_count": 66,
-      "member_count": 583,
-      "scope": "Six accessible, pack-neutral utility and result types: tuple products, use/identification results, expiring keys, and string formatting. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
+      "source": "wiki/api-reference/widget-configuration-api.json",
+      "verified_at": "2026-12-18T22:38:32.295Z",
+      "new_types": 9,
+      "new_members": 56,
+      "type_count": 75,
+      "member_count": 639,
+      "scope": "Seven text and range widget configuration classes plus the non-composite configuration key base class and interface. Runtime bindings, date/time formats, threshold validation, and fallbacks checked against Core. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
