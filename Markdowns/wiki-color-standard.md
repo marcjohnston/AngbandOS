@@ -1,6 +1,6 @@
 # AngbandOS Wiki — Master Color Standard
 
-**Version:** 2.6
+**Version:** 2.7
 **Status:** Authoritative color standard
 **Scope:** WordPress Wiki only. The separate Game Site remains strictly grayscale.
 
@@ -25,13 +25,21 @@ The following ten exact RGB colors are approved for general Wiki use. The origin
 
 **Fixed-artifact hover sage:** `#B5BEAB` (181, 190, 171). Approved December 17, 2026 for the fixed-artifact link’s hover background only. Retain the link’s ordinary dark text; do not invert it. Neither green is a general Wiki accent, an illustration color, a trading-card color, or a Game Site color.
 
+## Named-color exception for Catalog item illustrations
+
+An item illustration may use exactly one exception word from the item's displayed name when that word expressly identifies its color. A hyphenated term counts as one word. The limit is one name word, not one hue: **Blue** permits pale blue highlights on Blue Dragon Scale Mail; **Multi-hued** permits several light hues on Multi-hued Dragon Scale Mail. A color merely inferred from lore, appearance, or effects does not qualify.
+
+Apply the allowed hue or hues as **light tints on selected highlights only**, comparable in restraint to the fixed-artifact hover tint. Do not recolor the entire item, add a tint to the background, or replace the original graphite outlines, hatching, or shadows. Keep neutrals on untinted details. For dragon scale mail, preserve the sepia neckline, waist and hem trim, arm openings, and stitching; the pale tint belongs on selected scale highlights. Preserve the master alpha. This does not expand the general Wiki palette or change the fixed-artifact TOC greens, screenshots, trading cards, or the Game Site.
+
+Use a discrete set of light tint swatches and record the one exception word and exact RGB values with the specific approved asset. In validation, allow the extra swatches only on the intended highlight regions of that asset. The base whitelist still applies elsewhere; opacity and parchment-compositing checks still apply.
+
 ## Mandatory restrictions and validation
 
-- Use only the approved discrete colors for new artwork and Wiki CSS; the fixed-artifact marker and link hover share the single scoped exception above. No gradients, continuous tonal ranges or new intermediate source RGB shades. Preserve the documented existing TOC CSS values in the [WordPress Rendering Standard](wiki-wordpress-rendering-standard.md); these are implementation exceptions, not artwork swatches.
+- Use only the approved discrete colors for new artwork and Wiki CSS; apply only the scoped exceptions described above. The named-color exception is for item illustrations, not Wiki CSS. No gradients, continuous tonal ranges or new intermediate source RGB shades. Preserve the documented existing TOC CSS values in the [WordPress Rendering Standard](wiki-wordpress-rendering-standard.md); these are implementation exceptions, not artwork swatches.
 - Create shading through pencil strokes, hatching and crosshatching. Button hover uses the medium graphite swatch, not arbitrary percentage darkening.
 - All alpha values from 0 to 255 are valid. Prefer partial transparency for new and legacy artwork where it preserves smooth edges, fine strokes or ornaments. Outside the intended artwork, where the surface should show through, the background must be fully transparent. Binary alpha remains acceptable where appropriate; do not force it onto approved artwork. Validate underlying RGB for every nonzero-alpha source pixel; alpha-zero RGB and colors produced by display compositing are exempt.
 - For surgical preservation and source formats, follow the [asset standard](wiki-asset-namespace-standard.md). Report existing unapproved source colors; do not silently recolor or degrade approved legacy artwork.
-- Validate every nontransparent master pixel against the whitelist and check alpha. Record exceptions and do not claim compliance where validation fails. Audit publishing derivatives for visual fidelity, dimensions and transparency.
+- Validate every nontransparent master pixel against the applicable whitelist and check alpha. Record scoped exceptions and do not claim compliance where validation fails. Audit publishing derivatives for visual fidelity, dimensions and transparency.
 - The original Wiki mock is a layout reference, not a color authority.
 - Changes to this palette require explicit approval and a version update.
 
