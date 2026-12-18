@@ -2,11 +2,11 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T17:18:34.863Z",
+  "verified_at": "2026-12-18T18:13:30.328Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "dd52085bddcfaafc9a22807b970c697a902dd5ea",
+    "sidebar_hash": "6387ed5c86cb10bef22e9e6e703e19060f916694",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
@@ -217,6 +217,110 @@
         "members": 6,
         "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
         "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844"
+      },
+      {
+        "title": "GameResults",
+        "slug": "game-results",
+        "wp_id": 4789,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4789&preview=true",
+        "status": "draft",
+        "members": 6,
+        "source_artifact": "wiki/api-reference/host-contracts-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Interface/GameResults.cs",
+          "AngbandOS.Core/GameServer.cs"
+        ]
+      },
+      {
+        "title": "GameReplayDetails",
+        "slug": "game-replay-details",
+        "wp_id": 4790,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4790&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/host-contracts-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Interface/GameReplayDetails.cs",
+          "AngbandOS.Core/Game.cs",
+          "AngbandOS.Core/GameServer.cs"
+        ]
+      },
+      {
+        "title": "GameReplayStep",
+        "slug": "game-replay-step",
+        "wp_id": 4791,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4791&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/host-contracts-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Interface/GameReplayStep.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
+      },
+      {
+        "title": "PrintLine",
+        "slug": "print-line",
+        "wp_id": 4793,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4793&preview=true",
+        "status": "draft",
+        "members": 6,
+        "source_artifact": "wiki/api-reference/host-contracts-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Interface/PrintLine.cs",
+          "AngbandOS.Interface/IViewPort.cs"
+        ]
+      },
+      {
+        "title": "IGameMessage",
+        "slug": "i-game-message",
+        "wp_id": 4794,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4794&preview=true",
+        "status": "draft",
+        "members": 2,
+        "source_artifact": "wiki/api-reference/host-contracts-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Interface/IGameMessage.cs",
+          "AngbandOS.Core/Models/GameMessage.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
+      },
+      {
+        "title": "PageOfGameMessages",
+        "slug": "page-of-game-messages",
+        "wp_id": 4792,
+        "namespace": "AngbandOS.Core.Interface",
+        "assembly": "AngbandOS.Core.Interface",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4792&preview=true",
+        "status": "draft",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/host-contracts-api.json",
+        "SourceCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "VerifiedCommitSha": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+        "source_files": [
+          "AngbandOS.Interface/PageOfGameMessages.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -225,12 +329,6 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "GameResults",
-      "GameReplayDetails",
-      "GameReplayStep",
-      "PrintLine",
-      "IGameMessage",
-      "PageOfGameMessages",
       "ParseLanguage",
       "GameConfiguration",
       "PropertyMetadata"
@@ -239,7 +337,20 @@
     "tooling_sources": [
       "https://dotnet.github.io/docfx/reference/docfx-json-reference.html",
       "https://dotnet.github.io/docfx/docs/dotnet-api-docs.html"
-    ]
+    ],
+    "batch_sources": [
+      "wiki/api-reference/starter-api.json",
+      "wiki/api-reference/host-contracts-api.json"
+    ],
+    "latest_batch": {
+      "source": "wiki/api-reference/host-contracts-api.json",
+      "verified_at": "2026-12-18T18:13:30.328Z",
+      "new_types": 6,
+      "new_members": 25,
+      "type_count": 12,
+      "member_count": 65,
+      "scope": "Explicit host-boundary declarations. Verified named signatures, editable content, rendered member anchors, breadcrumbs, API index and scoped sidebar; no build, runtime or production verification."
+    }
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
 }

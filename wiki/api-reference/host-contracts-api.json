@@ -1,0 +1,519 @@
+{
+  "schema": 1,
+  "title": "Run Results, Replay, and Host Output",
+  "source_commit": "c6924e3a2821fca2b2cac20170fc05bda714a844",
+  "source_project": "AngbandOS.Interface/AngbandOS.Core.Interface.csproj",
+  "target": "net6.0",
+  "verified_at": "2026-12-18T18:13:30.328Z",
+  "scope": "Explicit member declarations only. Game run results, replay inputs, and render/message DTOs. Source-only behavioral notes; no compatibility guarantee.",
+  "types": [
+    {
+      "title": "GameResults",
+      "slug": "game-results",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "source": "AngbandOS.Interface/GameResults.cs",
+      "lines": [
+        3,
+        20
+      ],
+      "members": [
+        {
+          "title": "GameResults",
+          "signature": "public GameResults(bool isDead, string characterName, int level, int gold, byte[] serializedGameData)",
+          "line": "12-L19",
+          "description": "Initializes the five properties from the supplied values. The constructor stores the byte array reference without copying or validating its contents.",
+          "params": [
+            [
+              "isDead",
+              "bool",
+              "Whether the returned character is dead."
+            ],
+            [
+              "characterName",
+              "string",
+              "Character's name."
+            ],
+            [
+              "level",
+              "int",
+              "Character's experience level."
+            ],
+            [
+              "gold",
+              "int",
+              "Character's current gold balance."
+            ],
+            [
+              "serializedGameData",
+              "byte[]",
+              "Serialized game state bytes."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Interface/GameResults.cs#L12-L19"
+        },
+        {
+          "title": "IsDead",
+          "signature": "public bool IsDead { get; }",
+          "line": "5",
+          "description": "Whether the character was dead when the engine returned.",
+          "anchor": "isdead",
+          "source": "AngbandOS.Interface/GameResults.cs#L5"
+        },
+        {
+          "title": "CharacterName",
+          "signature": "public string CharacterName { get; }",
+          "line": "6",
+          "description": "The character name from the run, not an account name.",
+          "anchor": "charactername",
+          "source": "AngbandOS.Interface/GameResults.cs#L6"
+        },
+        {
+          "title": "Level",
+          "signature": "public int Level { get; }",
+          "line": "7",
+          "description": "The character's experience level, not dungeon depth.",
+          "anchor": "level",
+          "source": "AngbandOS.Interface/GameResults.cs#L7"
+        },
+        {
+          "title": "Gold",
+          "signature": "public int Gold { get; }",
+          "line": "8",
+          "description": "The character's gold balance at the end of this play session.",
+          "anchor": "gold",
+          "source": "AngbandOS.Interface/GameResults.cs#L8"
+        },
+        {
+          "title": "SerializedGameData",
+          "signature": "public byte[] SerializedGameData { get; }",
+          "line": "10",
+          "description": "Serialized state produced by SaveGame. The getter cannot replace the array, but callers can mutate its elements.",
+          "anchor": "serializedgamedata",
+          "source": "AngbandOS.Interface/GameResults.cs#L10"
+        }
+      ],
+      "summary": "Result returned when GameServer.PlayGame exits normally: the character summary and a serialized snapshot.",
+      "note": "PlayGame saves after the play loop returns, regardless of the IsDead flag. These bytes are a state snapshot, not a recording of the keystrokes.",
+      "related": [
+        [
+          "GameServer.PlayGame",
+          4623
+        ]
+      ],
+      "sourceReferences": [
+        [
+          "PlayGame result construction",
+          "AngbandOS.Core/GameServer.cs#L237-L254"
+        ]
+      ],
+      "id": 4789,
+      "uid": "AngbandOS.Core.Interface.GameResults",
+      "source_blob": "bc17360a1b2c9a31620c1fcd613f38b8de988b75"
+    },
+    {
+      "title": "GameReplayDetails",
+      "slug": "game-replay-details",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "source": "AngbandOS.Interface/GameReplayDetails.cs",
+      "lines": [
+        3,
+        13
+      ],
+      "members": [
+        {
+          "title": "GameReplayDetails",
+          "signature": "public GameReplayDetails(int seed, GameReplayStep[] gameReplaySteps)",
+          "line": "8-L12",
+          "description": "Stores both arguments as supplied. It does not clone, sort, or validate the step array.",
+          "params": [
+            [
+              "seed",
+              "int",
+              "Initial seed for the main game sequence."
+            ],
+            [
+              "gameReplaySteps",
+              "GameReplayStep[]",
+              "Steps in playback order."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Interface/GameReplayDetails.cs#L8-L12"
+        },
+        {
+          "title": "Seed",
+          "signature": "public int Seed { get; }",
+          "line": "5",
+          "description": "The run-start seed used to initialize the engine's main random sequence. It is distinct from the checkpoint seed on each step.",
+          "anchor": "seed",
+          "source": "AngbandOS.Interface/GameReplayDetails.cs#L5"
+        },
+        {
+          "title": "GameReplaySteps",
+          "signature": "public GameReplayStep[] GameReplaySteps { get; }",
+          "line": "6",
+          "description": "The array of recorded steps. The engine enqueues the steps in array order; the property is get-only, not an immutable collection.",
+          "anchor": "gamereplaysteps",
+          "source": "AngbandOS.Interface/GameReplayDetails.cs#L6"
+        }
+      ],
+      "summary": "Input used to start a replay: the run's initial main-sequence seed and the ordered replay steps.",
+      "note": "GameServer.LoadGameReplay accepts a separate GameConfiguration. The details object does not contain a saved game, a configuration, or a flag that determines what the host does after playback.",
+      "related": [
+        [
+          "GameServer.LoadGameReplay",
+          4623
+        ],
+        [
+          "IReplayPersistentStorage",
+          4628
+        ]
+      ],
+      "sourceReferences": [
+        [
+          "Replay initialization and queue order",
+          "AngbandOS.Core/Game.cs#L427-L437"
+        ],
+        [
+          "GameServer replay entry point",
+          "AngbandOS.Core/GameServer.cs#L220-L227"
+        ]
+      ],
+      "id": 4790,
+      "uid": "AngbandOS.Core.Interface.GameReplayDetails",
+      "source_blob": "8888ca35c4581f90fbee0bc90aee7bcf08b155dc"
+    },
+    {
+      "title": "GameReplayStep",
+      "slug": "game-replay-step",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "source": "AngbandOS.Interface/GameReplayStep.cs",
+      "lines": [
+        3,
+        15
+      ],
+      "members": [
+        {
+          "title": "GameReplayStep",
+          "signature": "public GameReplayStep(DateTime dateTime, char keystroke, int seed)",
+          "line": "9-L14",
+          "description": "Stores the timestamp, input character, and seed unchanged. It does not convert DateTime.Kind or validate the character.",
+          "params": [
+            [
+              "dateTime",
+              "DateTime",
+              "Recorded time."
+            ],
+            [
+              "keystroke",
+              "char",
+              "One input character."
+            ],
+            [
+              "seed",
+              "int",
+              "Expected seed for the main random sequence at this step."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Interface/GameReplayStep.cs#L9-L14"
+        },
+        {
+          "title": "DateTime",
+          "signature": "public DateTime DateTime { get; }",
+          "line": "5",
+          "description": "Recorded time used by the engine when calculating playback waits.",
+          "anchor": "datetime",
+          "source": "AngbandOS.Interface/GameReplayStep.cs#L5"
+        },
+        {
+          "title": "Keystroke",
+          "signature": "public char Keystroke { get; }",
+          "line": "6",
+          "description": "Input character delivered during playback.",
+          "anchor": "keystroke",
+          "source": "AngbandOS.Interface/GameReplayStep.cs#L6"
+        },
+        {
+          "title": "Seed",
+          "signature": "public int Seed { get; }",
+          "line": "7",
+          "description": "Expected main-sequence seed checked during playback, not a request to reseed the engine.",
+          "anchor": "seed",
+          "source": "AngbandOS.Interface/GameReplayStep.cs#L7"
+        }
+      ],
+      "summary": "One recorded keystroke with its time and main random-sequence seed checkpoint.",
+      "note": "The constructor does not throw on a replay mismatch. The engine checks the stored seed during playback and throws InvalidStepSeedReplayVerificationFailureException if it does not match. Field-size comments do not define a binary storage format.",
+      "related": [
+        [
+          "IReplayPersistentStorage",
+          4628
+        ],
+        [
+          "Game State, Save, Restore, and Replay",
+          4618
+        ]
+      ],
+      "sourceReferences": [
+        [
+          "Playback timing and seed check",
+          "AngbandOS.Core/Game.cs#L1580-L1627"
+        ]
+      ],
+      "id": 4791,
+      "uid": "AngbandOS.Core.Interface.GameReplayStep",
+      "source_blob": "eedc52c69bc616c26fb37d83a2d5e8c7f0aee84f"
+    },
+    {
+      "title": "PrintLine",
+      "slug": "print-line",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "source": "AngbandOS.Interface/PrintLine.cs",
+      "lines": [
+        6,
+        41
+      ],
+      "members": [
+        {
+          "title": "PrintLine",
+          "signature": "public PrintLine(int row, int col, string text, ColorEnum foreColor, ColorEnum backColor)",
+          "line": "33-L40",
+          "description": "Sets the five mutable properties. This type does not draw anything or check viewport bounds.",
+          "params": [
+            [
+              "row",
+              "int",
+              "Zero-based destination row."
+            ],
+            [
+              "col",
+              "int",
+              "Zero-based starting column."
+            ],
+            [
+              "text",
+              "string",
+              "Text segment to draw."
+            ],
+            [
+              "foreColor",
+              "ColorEnum",
+              "Foreground color."
+            ],
+            [
+              "backColor",
+              "ColorEnum",
+              "Background color."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Interface/PrintLine.cs#L33-L40"
+        },
+        {
+          "title": "row",
+          "signature": "public int row { get; set; }",
+          "line": "11",
+          "description": "Zero-based row where the text starts.",
+          "anchor": "row",
+          "source": "AngbandOS.Interface/PrintLine.cs#L11"
+        },
+        {
+          "title": "col",
+          "signature": "public int col { get; set; }",
+          "line": "16",
+          "description": "Zero-based starting column.",
+          "anchor": "col",
+          "source": "AngbandOS.Interface/PrintLine.cs#L16"
+        },
+        {
+          "title": "text",
+          "signature": "public string text { get; set; }",
+          "line": "21",
+          "description": "Text a viewport is asked to draw.",
+          "anchor": "text",
+          "source": "AngbandOS.Interface/PrintLine.cs#L21"
+        },
+        {
+          "title": "foreColor",
+          "signature": "public ColorEnum foreColor { get; set; }",
+          "line": "26",
+          "description": "Foreground color.",
+          "anchor": "forecolor",
+          "source": "AngbandOS.Interface/PrintLine.cs#L26"
+        },
+        {
+          "title": "backColor",
+          "signature": "public ColorEnum backColor { get; set; }",
+          "line": "31",
+          "description": "Background color.",
+          "anchor": "backcolor",
+          "source": "AngbandOS.Interface/PrintLine.cs#L31"
+        }
+      ],
+      "summary": "One positioned, colored text segment passed to a view port for rendering.",
+      "note": "The lower-case property names are part of the C# declaration. IViewPort.BatchPrint accepts an array of segments; the view port is responsible for rendering.",
+      "related": [
+        [
+          "IViewPort",
+          4625
+        ]
+      ],
+      "sourceReferences": [
+        [
+          "Viewport BatchPrint contract",
+          "AngbandOS.Interface/IViewPort.cs#L23-L27"
+        ]
+      ],
+      "id": 4793,
+      "uid": "AngbandOS.Core.Interface.PrintLine",
+      "source_blob": "a272201f4384c4a220687d0719931353e6b81048"
+    },
+    {
+      "title": "IGameMessage",
+      "slug": "i-game-message",
+      "kind": "Interface",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "source": "AngbandOS.Interface/IGameMessage.cs",
+      "lines": [
+        3,
+        7
+      ],
+      "members": [
+        {
+          "title": "Text",
+          "signature": "string Text { get; }",
+          "line": "5",
+          "description": "The message text.",
+          "anchor": "text",
+          "source": "AngbandOS.Interface/IGameMessage.cs#L5"
+        },
+        {
+          "title": "Count",
+          "signature": "int Count { get; }",
+          "line": "6",
+          "description": "The number of occurrences represented by this entry. The engine implementation starts at one and increments for consecutive identical nonempty text.",
+          "anchor": "count",
+          "source": "AngbandOS.Interface/IGameMessage.cs#L6"
+        }
+      ],
+      "summary": "Read-only client-facing view of a game message and its repetition count.",
+      "note": "The interface exposes no setters. This does not guarantee an immutable implementation: the engine updates its internal count when it collapses repeats. Do not interpret Count as the total number of matching messages anywhere in the history.",
+      "related": [
+        [
+          "GameServer.GetPageOfGameMessages",
+          4623
+        ]
+      ],
+      "sourceReferences": [
+        [
+          "Count initialization",
+          "AngbandOS.Core/Models/GameMessage.cs#L9-L17"
+        ],
+        [
+          "Consecutive-repeat handling",
+          "AngbandOS.Core/Game.cs#L2581-L2596"
+        ]
+      ],
+      "id": 4794,
+      "uid": "AngbandOS.Core.Interface.IGameMessage",
+      "source_blob": "9b0412ed96397e3c0638b2c69c4560ffee31ac2d"
+    },
+    {
+      "title": "PageOfGameMessages",
+      "slug": "page-of-game-messages",
+      "kind": "Class",
+      "namespace": "AngbandOS.Core.Interface",
+      "assembly": "AngbandOS.Core.Interface",
+      "target": "net6.0",
+      "source": "AngbandOS.Interface/PageOfGameMessages.cs",
+      "lines": [
+        3,
+        14
+      ],
+      "members": [
+        {
+          "title": "PageOfGameMessages",
+          "signature": "public PageOfGameMessages(IGameMessage[] messages, int firstMessageIndex, int lastMessageIndex)",
+          "line": "8-L13",
+          "description": "Stores the array and index values as supplied. The constructor does not clone the array or normalize index order.",
+          "params": [
+            [
+              "messages",
+              "IGameMessage[]",
+              "Entries to expose."
+            ],
+            [
+              "firstMessageIndex",
+              "int",
+              "Value stored in FirstIndex."
+            ],
+            [
+              "lastMessageIndex",
+              "int",
+              "Value stored in LastIndex."
+            ]
+          ],
+          "anchor": "constructor",
+          "source": "AngbandOS.Interface/PageOfGameMessages.cs#L8-L13"
+        },
+        {
+          "title": "GameMessages",
+          "signature": "public IGameMessage[] GameMessages { get; }",
+          "line": "5",
+          "description": "Entries in the returned slice. The current engine copies the selected range into a new array in increasing log-index order.",
+          "anchor": "gamemessages",
+          "source": "AngbandOS.Interface/PageOfGameMessages.cs#L5"
+        },
+        {
+          "title": "FirstIndex",
+          "signature": "public int FirstIndex { get; }",
+          "line": "6",
+          "description": "Despite its name, the higher inclusive index in an engine-produced page.",
+          "anchor": "firstindex",
+          "source": "AngbandOS.Interface/PageOfGameMessages.cs#L6"
+        },
+        {
+          "title": "LastIndex",
+          "signature": "public int LastIndex { get; }",
+          "line": "7",
+          "description": "The lower inclusive index in an engine-produced page, and the index of the first array entry.",
+          "anchor": "lastindex",
+          "source": "AngbandOS.Interface/PageOfGameMessages.cs#L7"
+        }
+      ],
+      "summary": "A message-log slice and its two inclusive indexes, as returned by the current engine.",
+      "note": "The endpoint names describe the engine's request direction, not array iteration order. For example, if LastIndex is 3 and FirstIndex is 5, the three engine-produced entries correspond to indexes 3, 4, then 5. This object does not compute the inclusive range itself.",
+      "related": [
+        [
+          "GameServer.GetPageOfGameMessages",
+          4623
+        ]
+      ],
+      "sourceReferences": [
+        [
+          "Engine paging and inclusive range",
+          "AngbandOS.Core/Game.cs#L2502-L2562"
+        ]
+      ],
+      "id": 4792,
+      "uid": "AngbandOS.Core.Interface.PageOfGameMessages",
+      "source_blob": "e4526304180505119cc1542482203e7e35818700"
+    }
+  ]
+}
