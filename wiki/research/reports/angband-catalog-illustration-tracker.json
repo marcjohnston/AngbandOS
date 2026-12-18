@@ -1199,23 +1199,133 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Produce a new original fantasy prop illustration for Angband Catalog article Sling. An old simple leather sling with a little central stitched leather pouch and two cords gently coiled into a single compact overall silhouette. Just the intact sling lying diagonally, no stone, no hand, no use or construction diagram. This is a decorative item inventory portrait, not a technical illustration: no sectional views, functional details, labels or disassembly. The supplied lantern is ONLY a reference for crisp Renaissance hand-drawn pencil line quality, never include a lantern. Da Vinci-influenced hard pencil, short controlled lines and rich tight crosshatching, warm sepia-only, clean structural contours, no charcoal haze or stains. Transparent PNG with all background and openings fully transparent, centered complete silhouette with padding, no baked paper, text, frame, drop shadow, person, debris, sparkle or stray strokes. Readable at 220px wide."
       }
+    },
+    {
+      "title": "Long Bow ‘Belthronding’",
+      "page_id": 2737,
+      "media_id": 5154,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-long-bow-belthronding.png",
+      "master_commit": "88d2cdf0611ac9c519a1fafad5b85116953810e2",
+      "master_sha256": "5083959beb32751d851937d165b8accd2ec4036d06a90add745c77771b8ea70c",
+      "master_blob": "11e1596004f4f069cea4b53c665d33419e4cce00",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create ONE transparent-background catalog illustration, an original Renaissance-style pencil study of the single fantasy item Long Bow ‘Belthronding’: Graceful slender carved wooden heirloom bow, gently curved elegant upper limb, understated leaf engravings near the central grip, finely detailed dark graphite shading. Pose as a museum specimen with generous margins. Non-technical fantasy game inventory artwork, no diagrams, assembly, dimensions, environment, lettering, frame, swatches or human figures. Use the attached antique lantern solely as a graphite/charcoal mark-making and subtle sepia contrast reference, not content. Clear and simple subject isolated on transparent alpha, crisp silhouette throughout with no stray marks, realistic wood grain suggested with short, hard pencil strokes and concentrated dark crosshatch, no smearing and no drop shadow. No hint of color outside the warm-neutral monochromatic nine approved sepias. Center it diagonally in a square with substantial clear margins all around and fully visible tips. True transparent background and negative space."
+      }
+    },
+    {
+      "title": "Long Bow of Bard",
+      "page_id": 2738,
+      "media_id": 5155,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-long-bow-of-bard.png",
+      "master_commit": "88d2cdf0611ac9c519a1fafad5b85116953810e2",
+      "master_sha256": "ee8d0bd061d669520714e29f7c7d02f07583f24177f496efc3a5537dc2a00d16",
+      "master_blob": "d3ef66844220246520a5f27a5dadc6585b81f847",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create ONE transparent-background catalog illustration, an original Renaissance-style pencil study of the single fantasy item Long Bow of Bard: Understated heirloom of a lake-town archer: tall deeply curved wooden bow, slightly asymmetric organic silhouette, dark smooth grip with modest tied leather binding, tiny carved angular accents close to the ends. No arrows. Non-technical fantasy game inventory artwork, no diagrams, assembly, dimensions, environment, lettering, frame, swatches or human figures. Use the attached antique lantern solely as a graphite/charcoal mark-making and subtle sepia contrast reference, not content. Clear and simple subject isolated on transparent alpha, crisp silhouette throughout with no stray marks, realistic wood grain suggested with short, hard pencil strokes and concentrated dark crosshatch, no smearing and no drop shadow. No hint of color outside the warm-neutral monochromatic nine approved sepias. Center it diagonally in a square with substantial clear margins all around and fully visible tips. True transparent background and negative space."
+      }
+    },
+    {
+      "title": "Short Bow of Amras",
+      "page_id": 2736,
+      "media_id": 5153,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-short-bow-of-amras.png",
+      "master_commit": "88d2cdf0611ac9c519a1fafad5b85116953810e2",
+      "master_sha256": "1f22bc0f67586a3fdeec249eee8a344a1f560dcc4828a68bead0fc96e9a60f99",
+      "master_blob": "68d7ebf5a0bdc2469518f2ea4c9e3c5b1620aabe",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create ONE transparent-background catalog illustration, an original Renaissance-style pencil study of the single fantasy item Short Bow of Amras: Compact and elegant fantasy short bow with soft recurving tips, gentle climbing vine motifs and a pale short cloth-wrapped central grip, delicate crisp matte texture. No arrows. Non-technical fantasy game inventory artwork, no diagrams, assembly, dimensions, environment, lettering, frame, swatches or human figures. Use the attached antique lantern solely as a graphite/charcoal mark-making and subtle sepia contrast reference, not content. Clear and simple subject isolated on transparent alpha, crisp silhouette throughout with no stray marks, realistic wood grain suggested with short, hard pencil strokes and concentrated dark crosshatch, no smearing and no drop shadow. No hint of color outside the warm-neutral monochromatic nine approved sepias. Center it diagonally in a square with substantial clear margins all around and fully visible tips. True transparent background and negative space."
+      }
+    },
+    {
+      "title": "Character Classes",
+      "page_id": 1774,
+      "media_id": 5158,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-character-classes.png",
+      "master_commit": "88d2cdf0611ac9c519a1fafad5b85116953810e2",
+      "master_sha256": "02ee1db7c42c4d67e67b619bd300e900da957da9db7a859a1a99feeae1884a53",
+      "master_blob": "304d53225bf1103d6fca4e1232c5070ad3c172a7",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "One isolated fantasy encyclopedia spot illustration for Character Classes. A simple closed, unlettered antique leather adventurers’ training codex, with three low relief motifs on the cover: a feather quill, a shield, and a small star. The book is the single focal object, with small corner embossing only. Three-quarter view. Original Renaissance-style sepia pencil-and-charcoal line art. Match the attached lantern as a mark-making reference only, not subject: short hard-pencil strokes, strong but restrained crosshatch, clean and precise silhouette, subtle grain, no soft smudge, no stray marks or cast shadow. Center with generous margins and all edges fully visible. Only restrained warm neutral graphite sepia palette, with no hues, no text, no frame, no parchment, no floor. True alpha outside silhouette and through open spaces."
+      }
+    },
+    {
+      "title": "Chests",
+      "page_id": 1788,
+      "media_id": 5156,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-chests.png",
+      "master_commit": "88d2cdf0611ac9c519a1fafad5b85116953810e2",
+      "master_sha256": "90d83eb3124ac3c43ba7c307d28be806fe27c98bf0461c2eed003fea766e6d06",
+      "master_blob": "cccc91cb272beafd93dcc66fe5f17c1abd98684c",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "One isolated fantasy encyclopedia spot illustration for Chests. Two old dungeon treasure chests grouped as one balanced focal cluster, a low latched wooden travel chest at left partially behind a compact small riveted closed metal coffer at right, distinct material textures. No treasure outside, no glow and no surface below. Original Renaissance-style sepia pencil-and-charcoal line art. Match the attached lantern as a mark-making reference only, not subject: short hard-pencil strokes, strong but restrained crosshatch, clean and precise silhouette, subtle grain, no soft smudge, no stray marks or cast shadow. Center with generous margins and all edges fully visible. Only restrained warm neutral graphite sepia palette, with no hues, no text, no frame, no parchment, no floor. True alpha outside silhouette and through open spaces."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Continue remaining distinct Bows and Launchers titles in TOC order, beginning with the four fixed bows; the two ordinary crossbow illustrations were not generated and are on hold for an approved alternative.",
+  "next_in_order": "Continue Chests detail pages in TOC order. Five launcher articles are on hold for an approved existing or alternative illustration.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
       "page_ids": [
         2734,
-        2733
+        2733,
+        2740,
+        2739
       ],
       "titles": [
         "Heavy Crossbow",
-        "Light Crossbow"
+        "Light Crossbow",
+        "Heavy Crossbow of Umbar",
+        "Light Crossbow ‘Cubragol’"
       ],
-      "state": "built-in renderer declined output; no masters or featured media assigned; do not retry via alternative generation tool",
+      "state": "Built-in renderer declined both ordinary crossbows; the two related fixed crossbows were not attempted. No masters or featured media assigned.",
       "next": "Continue independent illustrations; accept an approved existing source or an explicitly agreed non-depiction treatment if appropriate."
+    },
+    "short_bow_amrod": {
+      "last_checked": "2026-12-18",
+      "page_ids": [
+        2735
+      ],
+      "titles": [
+        "Short Bow of Amrod"
+      ],
+      "state": "Built-in image generation declined this illustration. No master or featured media assigned.",
+      "next": "Do not retry via alternative generation tool. Continue independent pages."
     }
   }
 }
