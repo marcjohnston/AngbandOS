@@ -10410,8 +10410,8 @@
     {
       "class": "Hard Armor",
       "parent_id": 2677,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 19,
+      "state": "all-native-ordinary-and-fixed-detail-drafts-verified",
       "native_type": "hard armor",
       "ordinary_records": [
         {
@@ -10542,6 +10542,737 @@
           "start": 1791,
           "kind": "hard armour",
           "base": "Adamantite Plate Mail"
+        }
+      ],
+      "remaining": 0,
+      "records": [
+        {
+          "item": "Metal Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3670,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/metal-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1631,
+            1641
+          ],
+          "directives": [
+            "name:Metal Scale Mail~",
+            "type:hard armor",
+            "graphics:[:s",
+            "level:25",
+            "weight:250",
+            "cost:550",
+            "alloc:20:25 to 100",
+            "attack:1d4:-2:0",
+            "armor:38:0",
+            "desc:A heavy shirt of overlapping steel scales backed by leather, with",
+            "desc: matching skirt and sleeves."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1631-L1641",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Chain Mail",
+          "kind": "ordinary",
+          "wp_id": 3669,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/chain-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1643,
+            1653
+          ],
+          "directives": [
+            "name:Chain Mail~",
+            "type:hard armor",
+            "graphics:[:s",
+            "level:25",
+            "weight:220",
+            "cost:750",
+            "alloc:20:20 to 100",
+            "attack:1d4:-2:0",
+            "armor:32:0",
+            "desc:A hauberk, leggings, and sleeves of interlocking steel rings, well padded",
+            "desc: with leather."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1643-L1653",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Augmented Chain Mail",
+          "kind": "ordinary",
+          "wp_id": 3671,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/augmented-chain-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1655,
+            1666
+          ],
+          "directives": [
+            "name:Augmented Chain Mail~",
+            "type:hard armor",
+            "graphics:[:s",
+            "level:30",
+            "weight:270",
+            "cost:900",
+            "alloc:20:35 to 100",
+            "attack:1d4:-2:0",
+            "armor:42:0",
+            "desc:A hauberk, leggings, and sleeves of interlocking steel rings,",
+            "desc: strategically reinforced at vital locations with a second layer",
+            "desc: of chain, all over a layer of heavy padding."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1655-L1666",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Bar Chain Mail",
+          "kind": "ordinary",
+          "wp_id": 3673,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/bar-chain-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1668,
+            1679
+          ],
+          "directives": [
+            "name:Bar Chain Mail~",
+            "type:hard armor",
+            "graphics:[:s",
+            "level:35",
+            "weight:280",
+            "cost:950",
+            "alloc:20:40 to 100",
+            "attack:1d4:-2:0",
+            "armor:45:0",
+            "desc:A hauberk, leggings, and sleeves of interlocking steel rings,",
+            "desc: reinforced around the shoulders with segmented plates of steel,",
+            "desc: all over a layer of heavy padding."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1668-L1679",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Metal Brigandine Armour",
+          "kind": "ordinary",
+          "wp_id": 3672,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/metal-brigandine-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1681,
+            1692
+          ],
+          "directives": [
+            "name:Metal Brigandine Armour~",
+            "type:hard armor",
+            "graphics:[:s",
+            "level:35",
+            "weight:290",
+            "cost:1100",
+            "alloc:20:45 to 100",
+            "attack:1d4:-3:0",
+            "armor:48:0",
+            "desc:A stiff suit of armour composed of small metal plates sewn to an",
+            "desc: inner layer of heavy canvas, and covered with a second layer of",
+            "desc: cloth."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1681-L1692",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Partial Plate Armour",
+          "kind": "ordinary",
+          "wp_id": 3675,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/partial-plate-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1694,
+            1703
+          ],
+          "directives": [
+            "name:Partial Plate Armour~",
+            "type:hard armor",
+            "graphics:[:W",
+            "level:45",
+            "weight:260",
+            "cost:1200",
+            "alloc:20:30 to 100",
+            "attack:1d6:-3:0",
+            "armor:40:0",
+            "desc:A steel corselet and vambraces over a skirt and leggings of chain."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1694-L1703",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Metal Lamellar Armour",
+          "kind": "ordinary",
+          "wp_id": 3674,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/metal-lamellar-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1705,
+            1715
+          ],
+          "directives": [
+            "name:Metal Lamellar Armour~",
+            "type:hard armor",
+            "graphics:[:W",
+            "level:45",
+            "weight:340",
+            "cost:1250",
+            "alloc:20:50 to 100",
+            "attack:1d6:-3:0",
+            "armor:58:0",
+            "desc:This unusual armour is a surprisingly light suit of laced and",
+            "desc: overlapping metal plates."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1705-L1715",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Full Plate Armour",
+          "kind": "ordinary",
+          "wp_id": 3676,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/full-plate-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1717,
+            1727
+          ],
+          "directives": [
+            "name:Full Plate Armour~",
+            "type:hard armor",
+            "graphics:[:W",
+            "level:45",
+            "weight:360",
+            "cost:1350",
+            "alloc:15:55 to 100",
+            "attack:2d4:-3:0",
+            "armor:62:0",
+            "desc:A full suit of carefully fitted plates, with hinged joints backed",
+            "desc: by chain, and light padding underneath."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1717-L1727",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Ribbed Plate Armour",
+          "kind": "ordinary",
+          "wp_id": 3682,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/ribbed-plate-armour/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1729,
+            1739
+          ],
+          "directives": [
+            "name:Ribbed Plate Armour~",
+            "type:hard armor",
+            "graphics:[:W",
+            "level:50",
+            "weight:380",
+            "cost:1500",
+            "alloc:15:60 to 100",
+            "attack:2d4:-3:0",
+            "armor:66:0",
+            "desc:A full suit of finely fitted metal armour consisting of steel plates",
+            "desc: with reinforced ridging."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1729-L1739",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Mithril Chain Mail",
+          "kind": "ordinary",
+          "wp_id": 3681,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/mithril-chain-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1741,
+            1751
+          ],
+          "directives": [
+            "name:Mithril Chain Mail~",
+            "type:hard armor",
+            "graphics:[:B",
+            "level:55",
+            "weight:150",
+            "cost:7000",
+            "alloc:10:55 to 100",
+            "attack:1d4:-1:0",
+            "armor:28:0",
+            "flags:IGNORE_ACID",
+            "desc:This wondrous suit of fine-linked chain shimmers as though of pure silver."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1741-L1751",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Mithril Plate Mail",
+          "kind": "ordinary",
+          "wp_id": 3677,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/mithril-plate-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1753,
+            1764
+          ],
+          "directives": [
+            "name:Mithril Plate Mail~",
+            "type:hard armor",
+            "graphics:[:B",
+            "level:60",
+            "weight:300",
+            "cost:15000",
+            "alloc:10:65 to 100",
+            "attack:2d4:-3:0",
+            "armor:60:0",
+            "flags:IGNORE_ACID",
+            "desc:A shimmering suit of true-silver, forged long ago by dwarven smiths of",
+            "desc: legend.  It gleams with purest white as you gaze upon it."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1753-L1764",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Adamantite Plate Mail",
+          "kind": "ordinary",
+          "wp_id": 3679,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/adamantite-plate-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1766,
+            1776
+          ],
+          "directives": [
+            "name:Adamantite Plate Mail~",
+            "type:hard armor",
+            "graphics:[:G",
+            "level:75",
+            "weight:420",
+            "cost:20000",
+            "alloc:10:75 to 100",
+            "attack:2d4:-4:0",
+            "armor:80:0",
+            "flags:IGNORE_ACID",
+            "desc:An exquisite suit of nearly impenetrable adamantite."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1766-L1776",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "src/obj-make.c#L842-L892"
+          ]
+        },
+        {
+          "item": "Chain Mail of Arvedui",
+          "kind": "fixed-artifact",
+          "wp_id": 3680,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/arvedui/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1697,
+            1709
+          ],
+          "directives": [
+            "name:of Arvedui",
+            "base-object:hard armour:Chain Mail",
+            "level:20",
+            "weight:220",
+            "cost:32000",
+            "alloc:30:20 to 75",
+            "attack:1d4:-2:0",
+            "armor:40:15",
+            "values:STR[2] | RES_SHARD[1] | RES_NEXUS[1]",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "desc:A hauberk, leggings, and sleeves of interlocking steel rings, well padded",
+            "desc: with leather.  You feel as strong and tall as Arvedui, last king of",
+            "desc: Arnor, as you put it on."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1697-L1709",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "lib/gamedata/object.txt#L1643-L1653",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Chain Mail"
+        },
+        {
+          "item": "Augmented Chain Mail of Caspanion",
+          "kind": "fixed-artifact",
+          "wp_id": 3678,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/caspanion/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1711,
+            1726
+          ],
+          "directives": [
+            "name:of Caspanion",
+            "base-object:hard armour:Augmented Chain Mail",
+            "level:25",
+            "weight:270",
+            "cost:40000",
+            "alloc:11:35 to 100",
+            "attack:1d4:-2:0",
+            "armor:45:20",
+            "flags:PROT_CONF",
+            "values:INT[2] | WIS[2] | CON[3] | RES_ACID[1] | RES_POIS[1]",
+            "act:DESTROY_DOORS",
+            "time:10",
+            "desc:A hauberk, leggings, and sleeves of interlocking steel rings,",
+            "desc: strategically reinforced at vital locations with a second layer of chain.",
+            "desc:  Magics to enhance body and mind lie within, and no door can bar the",
+            "desc: wearer's path."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1711-L1726",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "lib/gamedata/object.txt#L1655-L1666",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/activation.txt#L606-L612",
+            "src/cmd-obj.c#L493-L541",
+            "src/effect-handler-attack.c#L411-L440",
+            "src/project-feat.c#L188-L209"
+          ],
+          "base_kind": "Augmented Chain Mail",
+          "activation_directives": [
+            "name:DESTROY_DOORS",
+            "aim:0",
+            "level:5",
+            "power:6",
+            "msg:Your {kind} glow{s} bright red...",
+            "effect:TOUCH:KILL_DOOR",
+            "desc:destroys all doors surrounding you"
+          ]
+        },
+        {
+          "item": "Metal Brigandine Armour of the Rohirrim",
+          "kind": "fixed-artifact",
+          "wp_id": 3684,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/rohirrim/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1728,
+            1741
+          ],
+          "directives": [
+            "name:of the Rohirrim",
+            "base-object:hard armour:Metal Brigandine Armour",
+            "level:30",
+            "weight:200",
+            "cost:30000",
+            "alloc:30:45 to 100",
+            "attack:1d4:0:0",
+            "armor:50:15",
+            "flags:PROT_FEAR | PROT_CONF",
+            "values:STR[2] | DEX[2]",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_SOUND[1]",
+            "desc:Small steel plates cover an inner layer of sturdy canvas, and both metal",
+            "desc: and cloth bear scenes of hunting and war.  As you don the armour of Eorl",
+            "desc: the Young, matchless in combat, you feel his spirit surround you."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1728-L1741",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "lib/gamedata/object.txt#L1681-L1692",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Metal Brigandine Armour"
+        },
+        {
+          "item": "Full Plate Armour of Isildur",
+          "kind": "fixed-artifact",
+          "wp_id": 3683,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/isildur/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1743,
+            1755
+          ],
+          "directives": [
+            "name:of Isildur",
+            "base-object:hard armour:Full Plate Armour",
+            "level:30",
+            "weight:300",
+            "cost:50000",
+            "alloc:30:55 to 127",
+            "attack:2d4:0:0",
+            "armor:75:25",
+            "flags:PROT_CONF",
+            "values:CON[1] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "values:RES_SOUND[1] | RES_NEXUS[1]",
+            "desc:A gleaming steel suit covering the wearer from neck to foot, with runes of",
+            "desc: warding and stability deeply engraved into its surface."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1743-L1755",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "lib/gamedata/object.txt#L1717-L1727",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt"
+          ],
+          "base_kind": "Full Plate Armour"
+        },
+        {
+          "item": "Mithril Chain Mail ‘Belegennon’",
+          "kind": "fixed-artifact",
+          "wp_id": 3686,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/belegennon/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1757,
+            1773
+          ],
+          "directives": [
+            "name:'Belegennon'",
+            "base-object:hard armour:Mithril Chain Mail",
+            "level:20",
+            "weight:150",
+            "cost:105000",
+            "alloc:30:55 to 127",
+            "attack:1d4:-1:0",
+            "armor:35:20",
+            "values:DAM_RED[5]",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_POIS[1]",
+            "act:TELE_PHASE",
+            "time:2",
+            "desc:This wondrous shirt of fine-linked chain shimmers before your eyes like",
+            "desc: light upon a rippling sea, the gems on it glittering like stars, the",
+            "desc: sound of the rings when shaken like the tinkle of rain in a pool.",
+            "desc:  It stands untouched amidst the fury of the elements, and blows seem",
+            "desc: strangely less powerful."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1757-L1773",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "lib/gamedata/object.txt#L1741-L1751",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "src/player-calcs.c#L1970-L1975",
+            "src/player-util.c#L165-L178",
+            "lib/gamedata/activation.txt#L555-L562",
+            "src/cmd-obj.c#L493-L541",
+            "src/effect-handler-general.c#L2506-L2635"
+          ],
+          "base_kind": "Mithril Chain Mail",
+          "activation_directives": [
+            "name:TELE_PHASE",
+            "aim:0",
+            "level:8",
+            "power:5",
+            "msg:{name} twists space around you...",
+            "effect:TELEPORT",
+            "dice:10",
+            "desc:teleports you randomly up to 10 squares away"
+          ]
+        },
+        {
+          "item": "Mithril Plate Mail of Celeborn",
+          "kind": "fixed-artifact",
+          "wp_id": 3687,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/celeborn/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1775,
+            1789
+          ],
+          "directives": [
+            "name:of Celeborn",
+            "base-object:hard armour:Mithril Plate Mail",
+            "level:40",
+            "weight:250",
+            "cost:150000",
+            "alloc:30:65 to 127",
+            "attack:2d4:-3:0",
+            "armor:65:25",
+            "values:STR[3] | RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1]",
+            "values:RES_DARK[1] | RES_DISEN[1]",
+            "act:BANISHMENT",
+            "time:500",
+            "desc:A shimmering suit of true-silver, forged long ago by dwarven smiths of",
+            "desc: legend.  It gleams with purest white as you gaze upon it, and mighty are",
+            "desc: its powers to protect and banish."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1775-L1789",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "lib/gamedata/object.txt#L1753-L1764",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/activation.txt#L623-L629",
+            "src/cmd-obj.c#L493-L541",
+            "src/effect-handler-general.c#L2336-L2390"
+          ],
+          "base_kind": "Mithril Plate Mail",
+          "activation_directives": [
+            "name:BANISHMENT",
+            "aim:0",
+            "level:50",
+            "power:20",
+            "msg:Your {kind} glow{s} deep blue...",
+            "effect:BANISH",
+            "desc:removes all non-unique monsters represented by a chosen symbol from the level, dealing you damage in the process"
+          ]
+        },
+        {
+          "item": "Adamantite Plate Mail ‘Soulkeeper’",
+          "kind": "fixed-artifact",
+          "wp_id": 3685,
+          "status": "draft",
+          "planned_path": "/angband-catalog/hard-armor/soulkeeper/",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1791,
+            1806
+          ],
+          "directives": [
+            "name:'Soulkeeper'",
+            "base-object:hard armour:Adamantite Plate Mail",
+            "level:75",
+            "weight:420",
+            "cost:300000",
+            "alloc:11:75 to 127",
+            "attack:2d4:-4:0",
+            "armor:90:20",
+            "flags:HOLD_LIFE | SUST_CON | PROT_FEAR",
+            "values:CON[2] | RES_ACID[1] | RES_COLD[1] | RES_DARK[1] | RES_NETHER[1]",
+            "values:RES_NEXUS[1] | RES_CHAOS[1]",
+            "act:HEAL2",
+            "time:444",
+            "desc:A suit of imperishable adamant with unconquerable strength to endure evil",
+            "desc: and disruptive magics.  It protects the life force of its wearer as",
+            "desc: nothing else can."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1791-L1806",
+            "lib/gamedata/object_base.txt#L108-L111",
+            "src/z-color.c#L66-L116",
+            "src/player-calcs.c#L1995-L2007",
+            "lib/gamedata/object.txt#L1766-L1776",
+            "src/obj-init.c#L2688-L2704",
+            "src/obj-make.c#L520-L565",
+            "src/obj-make.c#L668-L712",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/activation.txt#L181-L189",
+            "src/cmd-obj.c#L493-L541",
+            "src/effect-handler-attack.c#L201-L235",
+            "src/effect-handler-general.c#L548-L555"
+          ],
+          "base_kind": "Adamantite Plate Mail",
+          "activation_directives": [
+            "name:HEAL2",
+            "aim:0",
+            "level:80",
+            "power:16",
+            "msg:{name} glows a bright white...",
+            "effect:HEAL_HP",
+            "dice:1000",
+            "effect:CURE:CUT",
+            "desc:heals 1000 hit points"
+          ]
         }
       ]
     },
@@ -12164,7 +12895,6 @@
   ],
   "queue_next": [
     "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
-    "Hard Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
     "Food and Mushrooms",
@@ -12174,7 +12904,7 @@
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "All 6 ordinary shield kinds and 7 fixed-artifact shields have structured and linked drafts. Verified full breadcrumbs, record sources, class landing and exact green-marked sidebar. No signed-in visual, game runtime, or production test.",
+  "verification": "All 12 ordinary Hard Armor kinds and 7 fixed artifacts have verified structured QA drafts with source anchors, linked class tables, full breadcrumbs and seven green-marked sidebar links. No signed-in visual, game runtime, or production test.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -12656,6 +13386,33 @@
           3591
         ],
         "individual_detail_total": 217
+      },
+      {
+        "date": "2026-12-18",
+        "category": "Hard Armor",
+        "added": 19,
+        "ids": [
+          3670,
+          3669,
+          3671,
+          3673,
+          3672,
+          3675,
+          3674,
+          3676,
+          3682,
+          3681,
+          3677,
+          3679,
+          3680,
+          3678,
+          3684,
+          3683,
+          3686,
+          3687,
+          3685
+        ],
+        "individual_detail_total": 236
       }
     ],
     "historical_snapshot": true
@@ -12686,24 +13443,30 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-18",
-    "group": "Shields (ordinary and fixed artifacts)",
-    "count": 217,
+    "group": "Hard Armor (ordinary and fixed artifacts)",
+    "count": 236,
     "qa_ids": [
-      3581,
-      3580,
-      3584,
-      3586,
-      3583,
-      3585,
-      3582,
-      3587,
-      3588,
-      3592,
-      3589,
-      3590,
-      3591
+      3670,
+      3669,
+      3671,
+      3673,
+      3672,
+      3675,
+      3674,
+      3676,
+      3682,
+      3681,
+      3677,
+      3679,
+      3680,
+      3678,
+      3684,
+      3683,
+      3686,
+      3687,
+      3685
     ],
-    "sidebar_content_hash": "914e927f5ffcfdae4d2214d1840108f2d1099d74",
+    "sidebar_content_hash": "28ef6f8ac3f314b5a660a9aabc459d321c50c35a",
     "standards": [
       {
         "path": "Markdowns/angbandos-master-standards-index.md",
@@ -12747,9 +13510,9 @@
       }
     ],
     "notes": [
-      "Native shield bashes use the object dice, not the listed shield enchantments directly.",
-      "Eärendil’s authored alternate activation message is preserved but not displayed because the normal activation message guard requires a shared default message.",
-      "Gil-galad uses an eight-direction beam with a single rolled base damage; recharge and artifact rarity recorded separately."
+      "Phase Door is nominally 10 squares; the destination algorithm can differ from the stated target.",
+      "Banishment exempts uniques and uses the original symbol of shapeshifters. Aggregated per-monster strain is subject to damage reduction.",
+      "Belegennon’s damage reduction is flat, not percent. All seven artifact pages distinguish equipment durability from wearer resistance."
     ]
   },
   "qa_editorial_corrections": [
@@ -12970,8 +13733,15 @@
       3592,
       3589,
       3590,
-      3591
+      3591,
+      3680,
+      3678,
+      3684,
+      3683,
+      3686,
+      3687,
+      3685
     ],
-    "status": "Helms and Shields correct on creation; Gloves and Dragon Armor verified corrections. Audit remaining existing classes for omissions or conflicts."
+    "status": "Helms, Shields and Hard Armor verified on creation; Gloves and Dragon Armor verified corrections. Audit remaining existing classes for omissions or conflicts."
   }
 }
