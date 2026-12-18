@@ -31484,7 +31484,7 @@
     {
       "class": "Spells",
       "parent_id": 1891,
-      "articles": 111,
+      "articles": 121,
       "records": [
         {
           "identity": "Druid:Creature Dominion:Bear Form",
@@ -33039,6 +33039,146 @@
           "kind": "spell",
           "status": "draft",
           "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:First Spells:Detect Monsters",
+          "item": "Detect Monsters (Rogue)",
+          "wp_id": 5163,
+          "slug": "rogue-first-spells-detect-monsters",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1413,
+            1417
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:First Spells:Phase Door",
+          "item": "Phase Door (Rogue)",
+          "wp_id": 5166,
+          "slug": "rogue-first-spells-phase-door",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1419,
+            1422
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:First Spells:Object Detection",
+          "item": "Object Detection (Rogue)",
+          "wp_id": 5167,
+          "slug": "rogue-first-spells-object-detection",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1424,
+            1431
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:First Spells:Detect Stairs",
+          "item": "Detect Stairs (Rogue)",
+          "wp_id": 5164,
+          "slug": "rogue-first-spells-detect-stairs",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1433,
+            1436
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:First Spells:Recharging",
+          "item": "Recharging (Rogue)",
+          "wp_id": 5165,
+          "slug": "rogue-first-spells-recharging",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1438,
+            1445
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:First Spells:Reveal Monsters",
+          "item": "Reveal Monsters (Rogue)",
+          "wp_id": 5168,
+          "slug": "rogue-first-spells-reveal-monsters",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1447,
+            1452
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:Arcane Control:Teleport Self",
+          "item": "Teleport Self (Rogue)",
+          "wp_id": 5171,
+          "slug": "rogue-arcane-control-teleport-self",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1456,
+            1460
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:Arcane Control:Hit and Run",
+          "item": "Hit and Run (Rogue)",
+          "wp_id": 5172,
+          "slug": "rogue-arcane-control-hit-and-run",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1462,
+            1465
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:Arcane Control:Teleport Other",
+          "item": "Teleport Other (Rogue)",
+          "wp_id": 5170,
+          "slug": "rogue-arcane-control-teleport-other",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1467,
+            1472
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
+        },
+        {
+          "identity": "Rogue:Arcane Control:Teleport Level",
+          "item": "Teleport Level (Rogue)",
+          "wp_id": 5169,
+          "slug": "rogue-arcane-control-teleport-level",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1474,
+            1477
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
         }
       ],
       "batches": [
@@ -33046,20 +33186,21 @@
         "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-mage-final-slice-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json",
-        "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
       ],
       "state": "partially-linked-source-verified-drafts",
       "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (52 remaining class-specific records; continue with Paladin and Rogue)",
+    "Spells (42 remaining class-specific records; continue with Paladin, Ranger and Blackguard)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "28 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 651. No production changes.",
+  "verification": "10 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 661. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -33663,9 +33804,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "111 linked native Spell details; remaining class records queued.",
-      "linked_detail_drafts": 111,
-      "remaining_detail_drafts": 52
+      "state": "121 linked native Spell details; remaining class records queued.",
+      "linked_detail_drafts": 121,
+      "remaining_detail_drafts": 42
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -34169,12 +34310,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Priest spell details",
-    "linked_drafts": 28,
-    "sidebar_content_hash": "6577991b98ed620123ba43cf1b83b9eeee72ceb1",
+    "title": "Rogue spell details",
+    "linked_drafts": 10,
+    "sidebar_content_hash": "eb762e96ef0478c77349ffb073e0abc12fe8e9c4",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18",
-    "source_artifact": "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json"
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
