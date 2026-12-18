@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Game Designer build-out: verified configuration type overviews and exposed property references on Wiki QA; official production promotion is separate.",
   "status": "in progress",
-  "development_target": "c784a937082e00b30ecffc15c129a8e701c1c6d8",
+  "development_target": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
   "production_target": null,
   "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
   "navigation": {
@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "6ad16f52d54b6d1f5a277b14dc09f5f1b9e2915f"
+    "qa_sidebar_content_hash": "3f8f868306e8ca78b45a6c1786ffac43e7a0cf27"
   },
   "entries": [
     {
@@ -1225,6 +1225,220 @@
       "VerifiedDate": "2026-12-18T00:16:55.479Z",
       "WordPressTemplate": "article",
       "configuration_type": "Character Class Spells"
+    },
+    {
+      "title": "Chest Trap Combinations",
+      "wp_id": 2958,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2958&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/chest-trap-combinations/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ChestTrapCombinationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ChestTrapCombination.cs",
+        "AngbandOS.Core/Scripts/ChestEnchantmentScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/SingletonRepository.cs"
+      ],
+      "SourceSymbols": [
+        "ChestTrapCombinationGameConfiguration",
+        "ChestTrapCombination.Bind",
+        "ChestEnchantmentScript.ExecuteEnchantmentScript",
+        "Game.ActivateChestTrap",
+        "SingletonRepository.Get"
+      ],
+      "SourceCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "VerifiedCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "GeneratedDate": "2026-12-18T00:47:28.592Z",
+      "VerifiedDate": "2026-12-18T00:47:28.592Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Chest Trap Combinations"
+    },
+    {
+      "title": "Chest Trap Binding Keys",
+      "wp_id": 2959,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2959&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/chest-trap-combinations-chest-trap-binding-keys/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ChestTrapCombinationGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ChestTrapCombination.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs"
+      ],
+      "SourceSymbols": [
+        "ChestTrapCombinationGameConfiguration.ChestTrapBindingKeys",
+        "ChestTrapCombination.ChestTrapBindingKeys",
+        "ChestTrapCombination.Bind",
+        "ChestEnchantmentScript.ExecuteEnchantmentScript",
+        "Game.ActivateChestTrap",
+        "SingletonRepository.Get"
+      ],
+      "SourceCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "VerifiedCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "GeneratedDate": "2026-12-18T00:47:28.592Z",
+      "VerifiedDate": "2026-12-18T00:47:28.592Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Chest Trap Combinations"
+    },
+    {
+      "title": "Chest Traps",
+      "wp_id": 2957,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2957&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/chest-traps/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ChestTrapGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ChestTrap.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Scripts/GameCommandScripts/OpenScript.cs"
+      ],
+      "SourceSymbols": [
+        "ChestTrapGameConfiguration",
+        "ChestTrap.Bind",
+        "Game.ActivateChestTrap",
+        "Game.DisarmChest",
+        "ItemFactory.GetItemDescription"
+      ],
+      "SourceCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "VerifiedCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "GeneratedDate": "2026-12-18T00:47:28.592Z",
+      "VerifiedDate": "2026-12-18T00:47:28.592Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Chest Traps"
+    },
+    {
+      "title": "Activation Grid Tile Script Binding Key",
+      "wp_id": 2962,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2962&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/chest-traps-activation-grid-tile-script-binding-key/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ChestTrapGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ChestTrap.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/GameCommandScripts/OpenScript.cs"
+      ],
+      "SourceSymbols": [
+        "ChestTrapGameConfiguration.ActivationGridTileScriptBindingKey",
+        "ChestTrap.ActivationGridTileScriptBindingKey",
+        "ChestTrap.Bind",
+        "Game.ActivateChestTrap",
+        "Game.DisarmChest",
+        "ItemFactory.GetItemDescription"
+      ],
+      "SourceCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "VerifiedCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "GeneratedDate": "2026-12-18T00:47:28.592Z",
+      "VerifiedDate": "2026-12-18T00:47:28.592Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Chest Traps"
+    },
+    {
+      "title": "Description",
+      "wp_id": 2963,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2963&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/chest-traps-description/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ChestTrapGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ChestTrap.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs"
+      ],
+      "SourceSymbols": [
+        "ChestTrapGameConfiguration.Description",
+        "ChestTrap.Description",
+        "ChestTrap.Bind",
+        "Game.ActivateChestTrap",
+        "Game.DisarmChest",
+        "ItemFactory.GetItemDescription"
+      ],
+      "SourceCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "VerifiedCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "GeneratedDate": "2026-12-18T00:47:28.592Z",
+      "VerifiedDate": "2026-12-18T00:47:28.592Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Chest Traps"
+    },
+    {
+      "title": "Dungeon Guardians",
+      "wp_id": 2956,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2956&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeon-guardians/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DungeonGuardian.cs",
+        "AngbandOS.Core/Singletons/Dungeon.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGuardianGameConfiguration",
+        "DungeonGuardian.Bind",
+        "Dungeon.Bind",
+        "Game.InitializeQuests",
+        "Game.IsQuest"
+      ],
+      "SourceCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "VerifiedCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "GeneratedDate": "2026-12-18T00:47:28.592Z",
+      "VerifiedDate": "2026-12-18T00:47:28.592Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeon Guardians"
+    },
+    {
+      "title": "Monster Race Name",
+      "wp_id": 2961,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2961&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeon-guardians-monster-race-name/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DungeonGuardian.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGuardianGameConfiguration.MonsterRaceName",
+        "DungeonGuardian.MonsterRaceName",
+        "DungeonGuardian.Bind",
+        "Dungeon.Bind",
+        "Game.InitializeQuests",
+        "Game.IsQuest"
+      ],
+      "SourceCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "VerifiedCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "GeneratedDate": "2026-12-18T00:47:28.592Z",
+      "VerifiedDate": "2026-12-18T00:47:28.592Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeon Guardians"
+    },
+    {
+      "title": "Level Found",
+      "wp_id": 2960,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2960&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/dungeon-guardians-level-found/",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/DungeonGuardianGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/DungeonGuardian.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "DungeonGuardianGameConfiguration.LevelFound",
+        "DungeonGuardian.LevelFound",
+        "DungeonGuardian.Bind",
+        "Dungeon.Bind",
+        "Game.InitializeQuests",
+        "Game.IsQuest"
+      ],
+      "SourceCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "VerifiedCommitSha": "34f06fc519578b31fa3170ef436e3f0a5d26d90e",
+      "GeneratedDate": "2026-12-18T00:47:28.592Z",
+      "VerifiedDate": "2026-12-18T00:47:28.592Z",
+      "WordPressTemplate": "article",
+      "configuration_type": "Dungeon Guardians"
     }
   ],
   "verification": {
@@ -1390,6 +1604,40 @@
         "Base Failure",
         "First Cast Experience"
       ]
+    },
+    "Chest Trap Combinations": {
+      "overview": 2958,
+      "property_pages": [
+        2959
+      ],
+      "status": "QA draft overview and all editable properties verified; index and scoped sidebar exact",
+      "editor_order": [
+        "Chest Trap Binding Keys"
+      ]
+    },
+    "Chest Traps": {
+      "overview": 2957,
+      "property_pages": [
+        2962,
+        2963
+      ],
+      "status": "QA draft overview and all editable properties verified; index and scoped sidebar exact",
+      "editor_order": [
+        "Activation Grid Tile Script Binding Key",
+        "Description"
+      ]
+    },
+    "Dungeon Guardians": {
+      "overview": 2956,
+      "property_pages": [
+        2961,
+        2960
+      ],
+      "status": "QA draft overview and all editable properties verified; index and scoped sidebar exact",
+      "editor_order": [
+        "Monster Race Name",
+        "Level Found"
+      ]
     }
   },
   "verification_notes": {
@@ -1423,6 +1671,21 @@
       "Source-supported potential binding defect: the configuration composite getter sends [SpellName, CharacterClassName], while Spell.Initialize requests [character class key, spell key]. GetCompositeKey preserves ordering and missing entries throw. Limitation documented on overview; no deployment or runtime reproduction was attempted.",
       "First Cast Experience is multiplied by Level on first resolved standard attempt, also on an ordinary failed cast. Mentalism and alternate casting paths are not claimed.",
       "QA overview, six property drafts, available-article index, and scope-limited sidebar read back. No native metadata registration, production or signed-in visual/play testing."
+    ],
+    "Chest Trap Combinations": [
+      "The ordered reference list supports an empty array (no effects), not a null value. Empty lists can still be locked; the known-chest label distinguishes null versus empty.",
+      "ChestEnchantmentScript selects by repository index. The page intentionally does not expose or infer a probability property from the existing index selection code.",
+      "QA rendered REST checks and exact editable raw content readback passed. No signed-in browser/gameplay, production, or native WordPress metadata verification."
+    ],
+    "Chest Traps": [
+      "Activation calls the bound script using the player’s current map coordinates, not the coordinates passed into ActivateChestTrap. Successful opening and a severe disarm failure call the activation path.",
+      "Description is used on the known single-trap chest label; multiple traps get a shared marker.",
+      "QA rendered REST checks and exact editable raw content readback passed. No signed-in browser/gameplay, production, or native WordPress metadata verification."
+    ],
+    "Dungeon Guardians": [
+      "Source confirms required monster lookup and fixed one-kill quest initialization when a dungeon references a guardian. Initialization marks the race guardian-only.",
+      "Level Found is a fixed quest depth within that dungeon, not character level. A town depth of zero is excluded by the quest check. No live test.",
+      "QA rendered REST checks and exact editable raw content readback passed. No signed-in browser/gameplay, production, or native WordPress metadata verification."
     ]
   },
   "configuration_inventory": {
