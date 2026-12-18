@@ -1408,10 +1408,86 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "One single catalog illustration of a Small Wooden Chest, subject only: A small rustic wooden coffer with a simple flat overhanging lid, corners shown in hand-cut dovetail joinery, carved side handle notch and small aged brass-toned (rendered neutral graphite sepia) clasp, mostly wood with lightly worn edges. Compact proportions, viewed from slightly above and right. Original antique bestiary catalog prop in Leonardo da Vinci-inspired hard sepia pencil and charcoal, using attached lantern ONLY for tonal range and fine mark-making. Tight short crisp pencil hatch and crossed strokes, clean predictable outline, no smudges, no pencil marks outside contour, avoid photographic smoothness. One closed chest, no merchandise, writing, labels, framing, floor, backdrop, or cast shadow. Maintain a clean readable silhouette at 210px, four fully visible sides of the canvas with ample open margin around the one focal object, and true alpha around every edge, no baked parchment or matte. All visible tones warm-neutral sepia graphite, no accent hue."
       }
+    },
+    {
+      "title": "Cloaks",
+      "page_id": 2676,
+      "media_id": 5282,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-cloaks.png",
+      "master_commit": "7409a542fa7f1af1e9427939c0a4438c179a4171",
+      "master_sha256": "26d07bad59499ab5270d4752b4be7445a881c72ba7a3d59d027aaf3b09b5c475",
+      "master_blob": "38fec0cffa65858f09cc807cfa554350b5fcb062",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate a NEW standalone decorative antique fantasy codex specimen on transparent background. The attached lantern is ONLY a line quality and tonal style reference; do not depict a lantern. A small cluster of three DISTINCT medieval cloaks folded and draped on a compact wooden peg rail (plain cloth, fine woven fabric, and thick fur collar). No additional objects. Make the silhouette compact and individually legible. Leonardo da Vinci–inspired hard sepia pencil and charcoal with tight short crisp hatching and crossed strokes; clean sharply defined outer edges, crisp cloth details. Use contrast from short strokes rather than smudges, digital fills, airbrush or shine. No construction marks outside subject, no lettering, labels, figure, border, floor or backdrop, no cast shadow. Warm neutral sepia only. Ample space on all 4 sides, contoured silhouette reads at 210 px, transparent exterior and no matte. Portrait or square composition, high-resolution original raster."
+      }
+    },
+    {
+      "title": "Cloak",
+      "page_id": 3164,
+      "media_id": 5279,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cloak.png",
+      "master_commit": "7409a542fa7f1af1e9427939c0a4438c179a4171",
+      "master_sha256": "a12e459f35008a0f233f65cc3e7964f5d932f107b48ef226a6bf85c2e345460b",
+      "master_blob": "9a2646be00306165f1ee0a929860f1aadb4b27d2",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate a NEW standalone decorative antique fantasy codex specimen on transparent background. The attached lantern is ONLY a line quality and tonal style reference; do not depict a lantern. One ordinary sturdy traveler’s cloak, in coarse undyed weave, shoulders held by a small circular pin, with broad simple pleats and a plain slightly uneven hem. Show it in three-quarter front view as a hollow drape without a person or mannequin. Leonardo da Vinci–inspired hard sepia pencil and charcoal with tight short crisp hatching and crossed strokes; clean sharply defined outer edges, crisp cloth details. Use contrast from short strokes rather than smudges, digital fills, airbrush or shine. No construction marks outside subject, no lettering, labels, figure, border, floor or backdrop, no cast shadow. Warm neutral sepia only. Ample space on all 4 sides, contoured silhouette reads at 210 px, transparent exterior and no matte. Portrait or square composition, high-resolution original raster."
+      }
+    },
+    {
+      "title": "Ethereal Cloak",
+      "page_id": 3163,
+      "media_id": 5280,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ethereal-cloak.png",
+      "master_commit": "7409a542fa7f1af1e9427939c0a4438c179a4171",
+      "master_sha256": "73d156d3516df4a6177e39ef3e8ad8218d5fd9ab2b2a77004c5c900528b27e58",
+      "master_blob": "ca9051ad748a6b3b8120dc3fa54da333d7068aca",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate a NEW standalone decorative antique fantasy codex specimen on transparent background. The attached lantern is ONLY a line quality and tonal style reference; do not depict a lantern. One weightless spectral mantle suggested by delicate interlacing pencil contours and nested gauzy folds, slightly curled in midair, an airy clearly readable silhouette; real alpha visible in the open collar and between the open folds, not a white garment or color effect. Leonardo da Vinci–inspired hard sepia pencil and charcoal with tight short crisp hatching and crossed strokes; clean sharply defined outer edges, crisp cloth details. Use contrast from short strokes rather than smudges, digital fills, airbrush or shine. No construction marks outside subject, no lettering, labels, figure, border, floor or backdrop, no cast shadow. Warm neutral sepia only. Ample space on all 4 sides, contoured silhouette reads at 210 px, transparent exterior and no matte. Portrait or square composition, high-resolution original raster."
+      }
+    },
+    {
+      "title": "Fur Cloak",
+      "page_id": 3165,
+      "media_id": 5284,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-fur-cloak.png",
+      "master_commit": "7409a542fa7f1af1e9427939c0a4438c179a4171",
+      "master_sha256": "80536911e27fe047e6acb21731c879a05b39647bc7de29b1fe09d9730f4103ff",
+      "master_blob": "09d15293d8dc5dcbe30c71205beef7fed860738a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate a NEW standalone decorative antique fantasy codex specimen on transparent background. The attached lantern is ONLY a line quality and tonal style reference; do not depict a lantern. One heavy medieval fur cloak with a thick dense shaggy collar, clearly turned-back edge showing leather lining, sturdy cords and a broad heavy taper down to its fur hem. Three-quarter view. No visible person or animal head. Leonardo da Vinci–inspired hard sepia pencil and charcoal with tight short crisp hatching and crossed strokes; clean sharply defined outer edges, crisp cloth details. Use contrast from short strokes rather than smudges, digital fills, airbrush or shine. No construction marks outside subject, no lettering, labels, figure, border, floor or backdrop, no cast shadow. Warm neutral sepia only. Ample space on all 4 sides, contoured silhouette reads at 210 px, transparent exterior and no matte. Portrait or square composition, high-resolution original raster."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Start Cloaks in the live TOC after confirming all six Chests details have featured images; previously recorded launcher holds remain unchanged.",
+  "next_in_order": "Continue Cloaks with Elven Cloak and Cloak ‘Colannon’ (first renders had nonzero exterior alpha); remaining fixed artifacts in current TOC order. Previously recorded launcher holds are unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
