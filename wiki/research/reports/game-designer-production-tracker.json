@@ -10067,6 +10067,973 @@
       ],
       "configuration_type": "Towns",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Classes",
+      "wp_id": 3785,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3785&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-classes/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemClass.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemClassGameConfiguration"
+      ],
+      "configuration_type": "Item Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name",
+      "wp_id": 3788,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3788&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-classes-name/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemClass.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemClassGameConfiguration",
+        "ItemClassGameConfiguration.Name"
+      ],
+      "configuration_type": "Item Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Allow Stomp",
+      "wp_id": 3787,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3787&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-classes-allow-stomp/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemClass.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemClassGameConfiguration",
+        "ItemClassGameConfiguration.AllowStomp"
+      ],
+      "configuration_type": "Item Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Number of Flavors to Generate",
+      "wp_id": 3789,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3789&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-classes-number-of-flavors-to-generate/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemClass.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemClassGameConfiguration",
+        "ItemClassGameConfiguration.NumberOfFlavorsToGenerate"
+      ],
+      "configuration_type": "Item Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Flavor Binding Keys",
+      "wp_id": 3794,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3794&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-classes-item-flavor-binding-keys/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemClassGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemClassesMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemClass.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Scripts/UniversalScripts/JournalScript.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemClassGameConfiguration",
+        "ItemClassGameConfiguration.ItemFlavorBindingKeys"
+      ],
+      "configuration_type": "Item Classes",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Enhancements",
+      "wp_id": 3786,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3786&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summation Attribute and Expression Bindings",
+      "wp_id": 3791,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3791&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements-summation-attribute-and-expression-bindings/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration",
+        "ItemEnhancementGameConfiguration.SummationAttributeAndExpressionBindings"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bitwise-Or Attribute and Expression Bindings",
+      "wp_id": 3793,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3793&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements-bitwise-or-attribute-and-expression-bindings/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration",
+        "ItemEnhancementGameConfiguration.BitwiseOrAttributeAndExpressionBindings"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Scripts Attribute and Script Bindings",
+      "wp_id": 3792,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3792&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements-scripts-attribute-and-script-bindings/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration",
+        "ItemEnhancementGameConfiguration.ScriptsAttributeAndScriptBindings"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Applicable Item Factory Binding Keys",
+      "wp_id": 3790,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3790&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements-applicable-item-factory-binding-keys/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration",
+        "ItemEnhancementGameConfiguration.ApplicableItemFactoryBindingKeys"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Additional Item Enhancement Weighted Random Binding Key",
+      "wp_id": 3801,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3801&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements-additional-item-enhancement-weighted-random-binding-key/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration",
+        "ItemEnhancementGameConfiguration.AdditionalItemEnhancementWeightedRandomBindingKey"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Friendly Name",
+      "wp_id": 3796,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3796&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements-friendly-name/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration",
+        "ItemEnhancementGameConfiguration.FriendlyName"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Activation Name",
+      "wp_id": 3795,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3795&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements-activation-enum-value/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration",
+        "ItemEnhancementGameConfiguration.ActivationEnumValue"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Artifact Bias Weighted Random Binding Key",
+      "wp_id": 3799,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3799&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-enhancements-artifact-bias-weighted-random-binding-key/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemEnhancementGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemEnhancementsMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemEnhancement.cs",
+        "AngbandOS.Core/Singletons/ItemFactory.cs",
+        "AngbandOS.Core/Attributes/FriendlyNameAttribute.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemEnhancementGameConfiguration",
+        "ItemEnhancementGameConfiguration.ArtifactBiasWeightedRandomBindingKey"
+      ],
+      "configuration_type": "Item Enhancements",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Filters",
+      "wp_id": 3784,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3784&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Attribute Filter Binding Key",
+      "wp_id": 3798,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3798&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-attribute-filter-binding-key/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.AttributeFilterBindingKey"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Any Matching Item Class Names",
+      "wp_id": 3800,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3800&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-any-matching-item-class-names/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.AnyMatchingItemClassNames"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "All Non-Matching Item Class Names",
+      "wp_id": 3802,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3802&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-all-non-matching-item-class-names/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.AllNonMatchingItemClassNames"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Any Matching Item Factory Names",
+      "wp_id": 3797,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3797&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-any-matching-item-factory-names/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.AnyMatchingItemFactoryNames"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "All Non-Matching Item Factory Names",
+      "wp_id": 3804,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3804&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-all-non-matching-item-factory-names/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.AllNonMatchingItemFactoryNames"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Activated",
+      "wp_id": 3803,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3803&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-be-activated/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeActivatedBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanBeActivated"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Aimed",
+      "wp_id": 3807,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3807&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-be-aimed/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeAimedBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanBeAimed"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Fired",
+      "wp_id": 3809,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3809&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-be-fired/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeFiredBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanBeFired"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Quaffed",
+      "wp_id": 3810,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3810&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-be-quaffed/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeQuaffedBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanBeQuaffed"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Read",
+      "wp_id": 3805,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3805&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-be-read/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeReadBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanBeRead"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Recharged",
+      "wp_id": 3806,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3806&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-be-recharged/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeReadBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanBeRecharged"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Used",
+      "wp_id": 3808,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3808&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-be-used/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeUsedBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanBeUsed"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Zapped",
+      "wp_id": 3811,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3811&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-be-zapped/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanBeZappedBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanBeZapped"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Project Arrows",
+      "wp_id": 3813,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3813&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-can-project-arrows/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/CanProjectArrowsBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.CanProjectArrows"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Known",
+      "wp_id": 3812,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3812&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-is-known/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/IsKnownBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.IsKnown"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Of Value",
+      "wp_id": 3818,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3818&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-is-of-value/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/IsOfValueBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.IsOfValue"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Too Heavy To Wield",
+      "wp_id": 3816,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3816&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-is-too-heavy-to-wield/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/IsTooHeavyToWieldBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.IsTooHeavyToWield"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Usable Spell Book",
+      "wp_id": 3814,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3814&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-is-usable-spell-book/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/IsUsableSpellBookBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.IsUsableSpellBook"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Artifact Bias Can Slay",
+      "wp_id": 3815,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3815&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-artifact-bias-can-slay/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/ArtifactBiasCanSlayBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.ArtifactBiasCanSlay"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Artifact Bias",
+      "wp_id": 3817,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3817&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-artifact-bias/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/ArtifactBiasBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.ArtifactBias"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Cursed",
+      "wp_id": 3820,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3820&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-is-cursed/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/IsCursedBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.IsCursed"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Heavy Curse",
+      "wp_id": 3819,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3819&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/item-filters-heavy-curse/",
+      "SourceCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "VerifiedCommitSha": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "GeneratedDate": "2026-12-18T12:18:00.430Z",
+      "VerifiedDate": "2026-12-18T12:18:00.430Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ItemFilterGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ItemFiltersMetadata.cs",
+        "AngbandOS.Core/Singletons/ItemFilter.cs",
+        "AngbandOS.Core/ItemMatches/ContainsItemMatch.cs",
+        "AngbandOS.Core/ItemMatches/BooleanItemMatch.cs",
+        "AngbandOS.Core/Singletons/StoreFactory.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/GetItemProperties/HeavyCurseBooleanGetItemProperty.cs"
+      ],
+      "SourceSymbols": [
+        "ItemFilterGameConfiguration",
+        "ItemFilterGameConfiguration.HeavyCurse"
+      ],
+      "configuration_type": "Item Filters",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -10076,16 +11043,16 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T11:46:40.097Z",
+    "last_checked": "2026-12-18T12:18:00.430Z",
     "latest_batch": {
       "types": [
-        "Gods",
-        "Patrons",
-        "Towns"
+        "Item Classes",
+        "Item Enhancements",
+        "Item Filters"
       ],
-      "article_count": 18,
-      "sidebar_hash": "4fa3b8475adb95c49b9e6f8d15869c3e727d7cc4",
-      "source_commit": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+      "article_count": 37,
+      "sidebar_hash": "6327e28656ecd45ec9e45e0023186b8e1ed5b3ee",
+      "source_commit": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -10130,8 +11097,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, scoped index and sidebar verification; no signed-in browser, live engine, native WordPress custom-field or production verification."
     },
-    "type_count": 80,
-    "property_count": 324
+    "type_count": 83,
+    "property_count": 358
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -11422,6 +12389,98 @@
         "Dungeon",
         "Unused Store Lots Are Graveyards"
       ]
+    },
+    "Item Classes": {
+      "overview": 3785,
+      "property_pages": [
+        3788,
+        3787,
+        3789,
+        3794
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Name",
+        "Allow Stomp",
+        "Number of Flavors to Generate",
+        "Item Flavor Binding Keys"
+      ]
+    },
+    "Item Enhancements": {
+      "overview": 3786,
+      "property_pages": [
+        3791,
+        3793,
+        3792,
+        3790,
+        3801,
+        3796,
+        3795,
+        3799
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Summation Attribute and Expression Bindings",
+        "Bitwise-Or Attribute and Expression Bindings",
+        "Scripts Attribute and Script Bindings",
+        "Applicable Item Factory Binding Keys",
+        "Additional Item Enhancement Weighted Random Binding Key",
+        "Friendly Name",
+        "Activation Name",
+        "Artifact Bias Weighted Random Binding Key"
+      ]
+    },
+    "Item Filters": {
+      "overview": 3784,
+      "property_pages": [
+        3798,
+        3800,
+        3802,
+        3797,
+        3804,
+        3803,
+        3807,
+        3809,
+        3810,
+        3805,
+        3806,
+        3808,
+        3811,
+        3813,
+        3812,
+        3818,
+        3816,
+        3814,
+        3815,
+        3817,
+        3820,
+        3819
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Attribute Filter Binding Key",
+        "Any Matching Item Class Names",
+        "All Non-Matching Item Class Names",
+        "Any Matching Item Factory Names",
+        "All Non-Matching Item Factory Names",
+        "Can Be Activated",
+        "Can Be Aimed",
+        "Can Be Fired",
+        "Can Be Quaffed",
+        "Can Be Read",
+        "Can Be Recharged",
+        "Can Be Used",
+        "Can Be Zapped",
+        "Can Project Arrows",
+        "Is Known",
+        "Is Of Value",
+        "Is Too Heavy To Wield",
+        "Is Usable Spell Book",
+        "Artifact Bias Can Slay",
+        "Artifact Bias",
+        "Is Cursed",
+        "Heavy Curse"
+      ]
     }
   },
   "verification_notes": {
@@ -11603,6 +12662,15 @@
     ],
     "Towns": [
       "Can Be Escorted Here and Unused Store Lots Are Graveyards are exposed, but neither configured value is copied by the runtime constructor. Explicit Startup Town Name bypasses the random pool. House Price is an input to the purchase service, not a new building."
+    ],
+    "Item Classes": [
+      "Class names are displayed and pluralized in the Worthless Items menu. Allow Stomp gates that menu, not forced destruction. Null flavor pool disables flavored handling; an empty list does not. The allocator consumes entries from the random working pool."
+    ],
+    "Item Enhancements": [
+      "Typed binding paths and duplicate numeric/boolean keys documented. Additional weighted enhancement is bound but no draw was verified in GenerateAttributeSet. Factory allowlist verified only in the fallback slaying path. Display Bitwise-Or uses Marc’s approved hyphenation; source identifier unchanged."
+    ],
+    "Item Filters": [
+      "All enabled tests are ANDed, nullable toggles invert when false, list inclusion/exclusion empty behavior verified. The bound CanBeRecharged field actually uses CanBeReadBooleanGetItemProperty. No gameplay repro attempted."
     ]
   },
   "configuration_inventory": {
@@ -11611,7 +12679,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "2b96d6def65d04fe45df897c9560c3d4297401cb",
+    "last_compared_pin": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
     "comparison": "GitHub compare from the 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
