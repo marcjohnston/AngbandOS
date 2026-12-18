@@ -4878,8 +4878,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 102,
-    "verified": "102 Wiki QA children. Eband and The Iron Hells drafts, rendered fields and breadcrumb, scoped sidebar and directory index checked. No production changes.",
+    "canonical_children": 104,
+    "verified": "104 Wiki QA variant children. New drafts, rendered fields and breadcrumb, scoped sidebar and directory index read back. No promotion.",
     "linked_profiles": 104,
     "latest_batch": "batch_46"
   },
