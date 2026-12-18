@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "afc7f827f7f30e23cdd343edd40a65f366cb80ba"
+    "qa_sidebar_content_hash": "ddfd1909aa4d1905b92f7aa098cf1deb44083796"
   },
   "entries": [
     {
@@ -13214,6 +13214,1189 @@
       ],
       "configuration_type": "Cause Wounds Monster Spells",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summon Monster Spells",
+      "wp_id": 3933,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3933&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Knowledge Action",
+      "wp_id": 3934,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3934&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-knowledge-action/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.KnowledgeAction"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Innate",
+      "wp_id": 3938,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3938&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-is-innate/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.IsInnate"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Intelligent",
+      "wp_id": 3936,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3936&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-is-intelligent/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.IsIntelligent"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Acid",
+      "wp_id": 3935,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3935&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-acid/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesAcid"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Lightning",
+      "wp_id": 3937,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3937&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-lightning/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesLightning"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Fire",
+      "wp_id": 3939,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3939&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-fire/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesFire"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Cold",
+      "wp_id": 3941,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3941&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-cold/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesCold"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Poison",
+      "wp_id": 3940,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3940&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-poison/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesPoison"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Radiation",
+      "wp_id": 3943,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3943&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-radiation/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesRadiation"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Nether",
+      "wp_id": 3945,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3945&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-nether/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesNether"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Light",
+      "wp_id": 3944,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3944&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-light/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesLight"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Darkness",
+      "wp_id": 3942,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3942&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-darkness/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesDarkness"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Fear",
+      "wp_id": 3947,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3947&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-fear/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesFear"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Confusion",
+      "wp_id": 3948,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3948&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-confusion/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesConfusion"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Breathe",
+      "wp_id": 3946,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3946&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-breathe/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesBreathe"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Chaos",
+      "wp_id": 3950,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3950&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-chaos/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesChaos"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Disenchantment",
+      "wp_id": 3951,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3951&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-disenchantment/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesDisenchantment"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Blindness",
+      "wp_id": 3949,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3949&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-blindness/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesBlindness"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Nexus",
+      "wp_id": 3952,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3952&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-nexus/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesNexus"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Sound",
+      "wp_id": 3954,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3954&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-sound/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesSound"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Shards",
+      "wp_id": 3957,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3957&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-uses-shards/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.UsesShards"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Reflected",
+      "wp_id": 3955,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3955&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-can-be-reflected/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.CanBeReflected"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Restricts Free Action",
+      "wp_id": 3956,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3956&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-restricts-free-action/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.RestrictsFreeAction"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Drains Mana",
+      "wp_id": 3953,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3953&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-drains-mana/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.DrainsMana"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summons Help",
+      "wp_id": 3959,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3959&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-summons-help/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.SummonsHelp"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Provides Escape",
+      "wp_id": 3958,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3958&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-provides-escape/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.ProvidesEscape"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Heals",
+      "wp_id": 3960,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3960&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-heals/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.Heals"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Attack",
+      "wp_id": 3963,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3963&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-is-attack/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.IsAttack"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Tactical",
+      "wp_id": 3962,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3962&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-is-tactical/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.IsTactical"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Hastens",
+      "wp_id": 3961,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3961&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-hastens/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.Hastens"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Annoys",
+      "wp_id": 3966,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3966&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-annoys/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.Annoys"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Blind Message",
+      "wp_id": 3965,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3965&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-vs-player-blind-message/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.VsPlayerBlindMessage"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Action Message",
+      "wp_id": 3964,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3964&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-vs-player-action-message/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.VsPlayerActionMessage"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Action Message On Invisible Monster",
+      "wp_id": 3968,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3968&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-vs-player-action-message-on-invisible-monster/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.VsPlayerActionMessageOnInvisibleMonster"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Monster Unseen Message",
+      "wp_id": 3969,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3969&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-vs-monster-unseen-message/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.VsMonsterUnseenMessage"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Monster Seen Message",
+      "wp_id": 3967,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3967&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-vs-monster-seen-message/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.VsMonsterSeenMessage"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Smart Learn Spell Resistant Detection Keys",
+      "wp_id": 3970,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3970&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-smart-learn-spell-resistant-detection-keys/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.SmartLearnSpellResistantDetectionKeys"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Wakes Sleeping Monsters",
+      "wp_id": 3972,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3972&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-wakes-sleeping-monsters/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.WakesSleepingMonsters"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Maximum Summon Count Expression Text",
+      "wp_id": 3971,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3971&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-maximum-summon-count-expression-text/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.MaximumSummonCountExpressionText"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Monster Selector Binding Key",
+      "wp_id": 3973,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3973&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-monster-selector-binding-key/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.MonsterSelectorBindingKey"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Friendly Monster Selector Binding Key",
+      "wp_id": 3975,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3975&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-friendly-monster-selector-binding-key/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.FriendlyMonsterSelectorBindingKey"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summon Level",
+      "wp_id": 3974,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3974&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-summon-level/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.SummonLevel"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Blind Non-Zero Summoned Message",
+      "wp_id": 3976,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3976&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/summon-monster-spells-blind-non-zero-summoned-message/",
+      "SourceCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "VerifiedCommitSha": "252e26d2af361e00d20a2c92bff64eef8de17d98",
+      "GeneratedDate": "2026-12-18T13:47:19.021Z",
+      "VerifiedDate": "2026-12-18T13:47:19.021Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/SummonMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/SummonMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/SummonMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "SummonMonsterSpellGameConfiguration",
+        "SummonMonsterSpellGameConfiguration.BlindNonZeroSummonedMessage"
+      ],
+      "configuration_type": "Summon Monster Spells",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -13223,14 +14406,14 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T13:18:27.274Z",
+    "last_checked": "2026-12-18T13:47:19.021Z",
     "latest_batch": {
       "types": [
-        "Cause Wounds Monster Spells"
+        "Summon Monster Spells"
       ],
-      "article_count": 43,
-      "sidebar_hash": "afc7f827f7f30e23cdd343edd40a65f366cb80ba",
-      "source_commit": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "article_count": 44,
+      "sidebar_hash": "ddfd1909aa4d1905b92f7aa098cf1deb44083796",
+      "source_commit": "252e26d2af361e00d20a2c92bff64eef8de17d98",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -13275,8 +14458,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, parent and sidebar verification. No signed-in browser, live engine test, WordPress custom field write or production verification."
     },
-    "type_count": 85,
-    "property_count": 440
+    "type_count": 86,
+    "property_count": 483
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -14850,6 +16033,106 @@
         "Heavy curse is a second roll and requires a rare item or artifact after slot and blessing checks.",
         "Shared selection and lore flags do not convert wound damage or perform the named behavior. The known shared UsesNether mismatch is documented."
       ]
+    },
+    "Summon Monster Spells": {
+      "overview": 3933,
+      "property_pages": [
+        3934,
+        3938,
+        3936,
+        3935,
+        3937,
+        3939,
+        3941,
+        3940,
+        3943,
+        3945,
+        3944,
+        3942,
+        3947,
+        3948,
+        3946,
+        3950,
+        3951,
+        3949,
+        3952,
+        3954,
+        3957,
+        3955,
+        3956,
+        3953,
+        3959,
+        3958,
+        3960,
+        3963,
+        3962,
+        3961,
+        3966,
+        3965,
+        3964,
+        3968,
+        3969,
+        3967,
+        3970,
+        3972,
+        3971,
+        3973,
+        3975,
+        3974,
+        3976
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Knowledge Action",
+        "Is Innate",
+        "Is Intelligent",
+        "Uses Acid",
+        "Uses Lightning",
+        "Uses Fire",
+        "Uses Cold",
+        "Uses Poison",
+        "Uses Radiation",
+        "Uses Nether",
+        "Uses Light",
+        "Uses Darkness",
+        "Uses Fear",
+        "Uses Confusion",
+        "Uses Breathe",
+        "Uses Chaos",
+        "Uses Disenchantment",
+        "Uses Blindness",
+        "Uses Nexus",
+        "Uses Sound",
+        "Uses Shards",
+        "Can Be Reflected",
+        "Restricts Free Action",
+        "Drains Mana",
+        "Summons Help",
+        "Provides Escape",
+        "Heals",
+        "Is Attack",
+        "Is Tactical",
+        "Hastens",
+        "Annoys",
+        "Versus Player Blind Message",
+        "Versus Player Action Message",
+        "Versus Player Action Message On Invisible Monster",
+        "Versus Monster Unseen Message",
+        "Versus Monster Seen Message",
+        "Smart Learn Spell Resistant Detection Keys",
+        "Wakes Sleeping Monsters",
+        "Maximum Summon Count Expression Text",
+        "Monster Selector Binding Key",
+        "Friendly Monster Selector Binding Key",
+        "Summon Level",
+        "Blind Non-Zero Summoned Message"
+      ],
+      "source_notes": [
+        "Player-target attempt count is expression-driven; monster-target casting uses eight attempts.",
+        "Pet casters place around their monster target, using the pet override or general selector fallback. Non-pet casters in the monster-target route place around the player.",
+        "The configured blind-success text is only used against monsters. The player-target success route uses a fixed message.",
+        "Placement can fail or create a group per successful attempt; the configured level is an allocation input, not an exact summoned race level."
+      ]
     }
   },
   "verification_notes": {
@@ -15048,7 +16331,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "b819b517756a16d1b4e5689c02118d95643248b0",
+    "last_compared_pin": "252e26d2af361e00d20a2c92bff64eef8de17d98",
     "comparison": "Compared from the 93-concrete-type inventory to the verified source pin; no changes in configuration schema."
   }
 }
