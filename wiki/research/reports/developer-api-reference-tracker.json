@@ -2,7 +2,7 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T18:41:28.109Z",
+  "verified_at": "2026-12-18T19:09:40.798Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
@@ -10,7 +10,8 @@
     "sections": [
       "Developer Guides",
       "Framework API Reference"
-    ]
+    ],
+    "sidebar_content_hash": "4994e62d520636cc86e84e6e7b9572d3d4f0b0d2"
   },
   "legacy_templates": {
     "888": "article",
@@ -446,6 +447,121 @@
           "AngbandOS.Core.Interface.Metadata/EnumOptionMetadata.cs",
           "AngbandOS.Web/Controllers/GamesController.cs"
         ]
+      },
+      {
+        "title": "Expression",
+        "slug": "expression",
+        "wp_id": 4917,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4917&preview=true",
+        "status": "draft",
+        "members": 6,
+        "source_artifact": "wiki/api-reference/expression-nodes-and-annotations-api.json",
+        "SourceCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "VerifiedCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "source_files": [
+          "AngbandOS.Core.Expressions/Expression.cs",
+          "AngbandOS.Core.Expressions/ExpressionTypeConverter.cs"
+        ]
+      },
+      {
+        "title": "InfixExpression",
+        "slug": "infix-expression",
+        "wp_id": 4915,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4915&preview=true",
+        "status": "draft",
+        "members": 3,
+        "source_artifact": "wiki/api-reference/expression-nodes-and-annotations-api.json",
+        "SourceCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "VerifiedCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "source_files": [
+          "AngbandOS.Core.Expressions/InfixExpression.cs"
+        ]
+      },
+      {
+        "title": "IntegerExpression",
+        "slug": "integer-expression",
+        "wp_id": 4918,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4918&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/expression-nodes-and-annotations-api.json",
+        "SourceCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "VerifiedCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "source_files": [
+          "AngbandOS.Core.Expressions/IntegerExpression.cs"
+        ]
+      },
+      {
+        "title": "BooleanExpression",
+        "slug": "boolean-expression",
+        "wp_id": 4916,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4916&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/expression-nodes-and-annotations-api.json",
+        "SourceCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "VerifiedCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "source_files": [
+          "AngbandOS.Core.Expressions/BooleanExpression.cs"
+        ]
+      },
+      {
+        "title": "DecimalExpression",
+        "slug": "decimal-expression",
+        "wp_id": 4921,
+        "namespace": "AngbandOS.Core.Expressions",
+        "assembly": "AngbandOS.Core.Expressions",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4921&preview=true",
+        "status": "draft",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/expression-nodes-and-annotations-api.json",
+        "SourceCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "VerifiedCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "source_files": [
+          "AngbandOS.Core.Expressions/DecimalExpression.cs"
+        ]
+      },
+      {
+        "title": "ConfigurationCollectionAttribute",
+        "slug": "configuration-collection-attribute",
+        "wp_id": 4920,
+        "namespace": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "assembly": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4920&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/expression-nodes-and-annotations-api.json",
+        "SourceCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "VerifiedCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationCollectionAttribute.cs",
+          "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs"
+        ]
+      },
+      {
+        "title": "ConfigurationTupleItemAttribute",
+        "slug": "configuration-tuple-item-attribute",
+        "wp_id": 4919,
+        "namespace": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "assembly": "AngbandOS.Core.Interface.Configuration.Annotations",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=4919&preview=true",
+        "status": "draft",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/expression-nodes-and-annotations-api.json",
+        "SourceCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "VerifiedCommitSha": "d77156e18607ebb10b971335458721fda48179eb",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration.Annotations/ConfigurationTupleItemAttribute.cs",
+          "AngbandOS.Core.Interface.Metadata.Scaffolding/Program.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -455,13 +571,10 @@
     },
     "next": [
       "GameConfiguration",
-      "Expression",
-      "InfixExpression",
-      "IntegerExpression",
-      "BooleanExpression",
-      "DecimalExpression",
-      "ConfigurationCollectionAttribute",
-      "ConfigurationTupleItemAttribute"
+      "ExpressionTypeConverter",
+      "MinimizeOptions",
+      "ConfigurationForeignKeyAttribute",
+      "ConfigurationCategoryAttribute"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -471,16 +584,25 @@
     "batch_sources": [
       "wiki/api-reference/starter-api.json",
       "wiki/api-reference/host-contracts-api.json",
-      "wiki/api-reference/grammar-and-metadata-api.json"
+      "wiki/api-reference/grammar-and-metadata-api.json",
+      "wiki/api-reference/expression-nodes-and-annotations-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/grammar-and-metadata-api.json",
-      "verified_at": "2026-12-18T18:41:28.109Z",
+      "source": "wiki/api-reference/expression-nodes-and-annotations-api.json",
+      "verified_at": "2026-12-18T19:09:40.798Z",
       "new_types": 7,
-      "new_members": 28,
-      "type_count": 19,
-      "member_count": 93,
-      "scope": "Verified exact declarations and implementation notes, native QA drafts, rendered anchors, index and sidebar. No gameplay or production verification. GameConfiguration remains next and is not counted here."
+      "new_members": 38,
+      "type_count": 26,
+      "member_count": 131,
+      "scope": "Expression nodes and configuration annotations verified on QA and linked. GameConfiguration source inventory staged separately, not counted or linked until its reference is verified."
+    },
+    "staged_game_configuration": {
+      "artifact": "wiki/api-reference/game-configuration-inventory.json",
+      "properties": 120,
+      "methods_and_constructors": 4,
+      "collection_annotations": 91,
+      "state": "source inventory verified, no WordPress draft counted",
+      "source_pin": "d77156e18607ebb10b971335458721fda48179eb"
     }
   },
   "verification": "Exact QA edit and rendered readback, status preserved, parent indexes and scoped sidebar verified. Guides source-checked, not gameplay tested."
