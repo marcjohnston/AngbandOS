@@ -6127,6 +6127,110 @@
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4679&preview=true",
       "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Tactical Angband",
+      "disposition": "qa-draft-linked",
+      "wp_id": 4974,
+      "author": "Tom Morton",
+      "current_maintainer": "Tom Morton",
+      "current_version": "0.8.1 stable; 0.9beta2 prerelease",
+      "release_date": "2022-11-25",
+      "release_date_precision": "First verified downloadable prerelease. Forum announcement November 26, 2022.",
+      "last_maintained_date": "2026-01-22",
+      "classification": "Direct Angband fork; gameplay redesign",
+      "parent_variant": "Angband; initial Tactical tag on the 4.2.4 line, merged 4.2.6 in latest beta",
+      "official_website": "https://github.com/tomm/tactical-angband",
+      "source_commit": "06a3ea6aad49f4101f9dc219dbfba0529504b176",
+      "description": "A direct Angband fork with a shorter dungeon, fewer emergency escapes, and more weight on each melee strike.",
+      "notable_differences": [
+        "A shorter dungeon - There are 50 floors instead of 100, but depth advances by two at a time so native monster and item depth bands still matter. Maps are smaller, and both the player and monsters see up to ten squares.",
+        "One attack, more weight behind it - Melee uses Might to scale a single strike instead of repeating several blows per turn. Most long-range teleport options are gone; tools that move or swap creatures and spells that lock doors give players more limited escapes.",
+        "Less punishing monster magic - The variant lowers most breath and spell damage and makes summoning less potent. Sauron and Morgoth are exceptions to the general monster spell damage reduction."
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/tomm/tactical-angband/releases/tag/0.3-4.2.4",
+          "label": "First public build, 0.3-4.2.4"
+        },
+        {
+          "url": "https://angband.live/forums/forum/angband/variants/10543-announce-new-variant-tactical-angband",
+          "label": "Tom Morton’s forum announcement"
+        },
+        {
+          "url": "https://github.com/tomm/tactical-angband/blob/06a3ea6aad49f4101f9dc219dbfba0529504b176/README.md",
+          "label": "Developer’s gameplay notes"
+        },
+        {
+          "url": "https://github.com/tomm/tactical-angband/releases/tag/0.8.1",
+          "label": "Stable 0.8.1 and its distribution files"
+        },
+        {
+          "url": "https://github.com/tomm/tactical-angband/releases/tag/0.9beta2",
+          "label": "0.9beta2 prerelease"
+        },
+        {
+          "url": "https://github.com/tomm/tactical-angband/commit/06a3ea6aad49f4101f9dc219dbfba0529504b176",
+          "label": "Commit merging vanilla Angband 4.2.6"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/tactical-angband.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4974&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Z-Angband (Blubaron)",
+      "disposition": "qa-draft-linked",
+      "wp_id": 4975,
+      "author": "Blubaron",
+      "current_maintainer": null,
+      "current_version": "No separate release number verified; source snapshot 4eadb93",
+      "release_date": null,
+      "release_date_precision": "GitHub repository created July 2011; no independent first game release verified",
+      "last_maintained_date": "2016-01-02",
+      "classification": "Historical source fork of Z+Angband and basis for ZMAngband",
+      "parent_variant": "Z+Angband",
+      "official_website": "https://github.com/blubaron/z-angband",
+      "source_commit": "4eadb931bed1ae751b14619d82be1436e5b5b391",
+      "description": "Blubaron’s source fork of Z+Angband, with town-generation changes, mouse-aware menus, and an in-game score preview. It later became the basis for ZMAngband.",
+      "notable_differences": [
+        "Different towns - Wilderness generation sets aside specific buildings for the capital and tracks others that should appear elsewhere in the wilderness.",
+        "Menu and tile changes - The fork adds mouse input to parts of the options interface and adjusts the combined tileset’s assignments.",
+        "A score preview during play - A Show Scores command opens the projected score for a living character."
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/blubaron/z-angband",
+          "label": "Blubaron’s source repository"
+        },
+        {
+          "url": "https://github.com/blubaron/z-angband/tree/4eadb931bed1ae751b14619d82be1436e5b5b391",
+          "label": "Latest verified source snapshot"
+        },
+        {
+          "url": "https://github.com/blubaron/z-angband/commit/90f2356b2decdfe7ca3532e7e14ca1e71b338047",
+          "label": "Capital and wilderness generation changes"
+        },
+        {
+          "url": "https://github.com/blubaron/z-angband/commit/0a896a74ee3c57a5ad09293456f39a30f3ea017e",
+          "label": "Mouse controls for display options"
+        },
+        {
+          "url": "https://github.com/blubaron/z-angband/commit/f2039cf483a07d41ad8d448a11c85c72c57444a5",
+          "label": "Show Scores command while playing"
+        },
+        {
+          "url": "https://angband.live/forums/forum/angband/variants/257796-presenting-zmangband-machete-edition",
+          "label": "Jose Machete’s account of the lineage"
+        }
+      ],
+      "research_files": [
+        "wiki/articles/angband-variants-directory/z-angband-blubaron.md"
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4975&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -6168,13 +6272,7 @@
     "breadcrumb_final": "Current variant article title",
     "release_dates_do_not_determine_display_order": true
   },
-  "last_qa_verification": {
-    "date": "2026-12-18",
-    "canonical_children": 136,
-    "linked_profiles": 136,
-    "latest_batch": "batch_59",
-    "verified": "Exact editor content, correct template and final breadcrumb rendered, and exact scoped alphabetical index/sidebar insertion verified."
-  },
+  "last_qa_verification": "138 linked profiles including AngbandOS, with both new drafts and scoped navigation verified.",
   "batch_4": {
     "scope": "OAngband, UnAngband",
     "page_ids": [
@@ -7079,5 +7177,25 @@
     "sidebar_content_hash_at_write": "8d1c122dd13ca07724ab76e93424617c9e07aad2",
     "verification": "Exact editor content, correct template and final breadcrumb rendered, and exact scoped alphabetical index/sidebar insertion verified.",
     "computed_linked_tracker_entries": 135
+  },
+  "batch_60": {
+    "scope": "Tactical Angband and Blubaron’s Z-Angband, distinct from ZMAngband",
+    "page_ids": [
+      4974,
+      4975
+    ],
+    "sidebar_content_hash_at_write": "0faab1b6c4cd675800dba4b70573eb512fd71efc",
+    "verification": "138 linked QA profiles. Verified exact editable drafts, rendered reusable fields and complete breadcrumbs, and scoped alphabetical article/sidebar insertion. No gameplay or production changes.",
+    "unresolved_evidence": {
+      "CoffeeBand": "Wobbly posted source in April 2019 and reported compiling it. The branch is no longer available at that URL, and a distinct packaged release is still unverified.",
+      "Dangband": "The author's design thread does not establish a released build; distinct from Deskull's D’angband.",
+      "FFVIIband": "Name appears in AngbandPlus without a surviving linked build; renewed searches did not substantiate the distribution.",
+      "Flavorband": "Name appears in AngbandPlus without a surviving linked build; renewed searches did not substantiate the distribution."
+    },
+    "next_lead": {
+      "name": "Zangband browser port by memmaker",
+      "source": "https://ruzzoli.de/roguelikes/zangband/help.html",
+      "basis": "First-party help credits independently changed auto-exploration and command/item menus; verify repository pin/deployment, whether current Zangband profile already covers it and appropriate treatment of port vs variant."
+    }
   }
 }
