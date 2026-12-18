@@ -2921,6 +2921,24 @@
         "gr/item-rarity"
       ]
     },
-    "archive_path": "wiki/research/reports/game-reference-item-chapter-consolidation-2026-12-17.json"
+    "archive_path": "wiki/research/reports/game-reference-item-chapter-consolidation-2026-12-17.json",
+    "catalog_cross_reference": {
+      "date": "2026-12-17",
+      "approved_message": "Sentinel_9a5abed4a7408191b952b6621adba3aa",
+      "page_id": 2429,
+      "catalog_index": 1679,
+      "example_page": 2121,
+      "retired_catalog_index": 1888,
+      "note": "Mechanics remain source-pinned AngbandOS; the native example is separately labeled. Removed obsolete index links without changing the chapter’s mechanics or source metadata."
+    },
+    "ego_catalog_migration": {
+      "date": "2026-12-17",
+      "approved_message": "Sentinel_0e489086022c819185966df70fe1b2dc",
+      "page_id": 2431,
+      "retired_catalog_index": 1889,
+      "appendix": "Vanilla Angband 4.2.6 comparison (107 records retained and labeled separately)",
+      "framework_mechanics_source_unchanged": true,
+      "native_reference": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
+    }
   }
 }

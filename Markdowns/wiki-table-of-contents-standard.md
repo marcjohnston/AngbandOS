@@ -146,6 +146,10 @@ The player-facing reference for reusable game systems and mechanics. It explains
 
 A Catalog overview is an index of identifiable, source-backed entries, not a general mechanics chapter. Give each real native entry its own canonical detail article. Spells and Monsters are catalogable entries even though they are not inventory objects: use one page per native monster and per class-specific spell record, including variant spell costs and effects rather than merging by display name. Show related cross-index links without creating duplicate articles. If a proposed overview has no identifiable native entries, treat it as a Game Reference candidate or an explicit scope note; do not invent a roster. **Abilities** indexes the five native stats. Keep the structure flat: section → class → entry. Do not add generic Items or Weapons parents. Swords, Polearms and Hafted Weapons sit alongside Digging Tools and Bows and Launchers. Use native base types, including axes under Polearms. Armor is split into nine native types, and books are split by the four native realms without generic Armor or Books parents. The four untyped display/implementation records are not collectible Catalog entries; explain the player-visible markers in Reading the Angband Screen. Game Reference remains scoped to AngbandOS implementation, so do not move vanilla data into it as if it described AngbandOS.
 
+Fixed artifacts have one canonical detail article under their actual item class, identified by the approved green marker and matching hover tint. Do not add a separate Fixed Artifacts Catalog index. The Fixed Artifacts chapter in Game Reference owns general AngbandOS mechanics; Catalog detail pages keep the individual source-backed native records.
+
+Ego enhancements are not an item class and do not get separate Catalog articles. Explain them in the Ego Items Game Reference chapter. An actual Catalog item may list applicable enhancements as properties and link to the chapter.
+
 Angband Catalog is the public name for the AngbandOS Default Configuration Catalog, the enhanced-vanilla default. Native Angband 4.2.6 is the current baseline and must be completed using native sources. Verify and label default-specific differences using a versioned source from the designated default configuration; do not assume the current Cthangband pack is that default. Other GamePacks, variant-exclusive entities and generic engine support are outside scope. Do not add variant designations, badges, or a Verified Appearances field. An engine mechanic such as Gods does not imply a populated default roster. The table below lists baseline categories. Review calculations one at a time with the mechanic or entity they describe; do not assume a common formulas destination.
 
 | # | Article | Summary |
@@ -163,35 +167,33 @@ Angband Catalog is the public name for the AngbandOS Default Configuration Catal
 | 11 | Digging Tools | Lists picks, shovels, and other tools used for digging. |
 | 12 | Divine Books | Indexes physical books of the native divine realm, preserving each class assignment. |
 | 13 | Dragon Armor | Indexes native dragon armor and their distinct source-backed entries. |
-| 14 | Ego Items | Indexes native ego-item definitions and their eligible base kinds and effects. |
-| 15 | Fixed Artifacts | Lists the game's fixed artifacts, including their properties and lore. |
-| 16 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
-| 17 | Food | Indexes native food kinds and their distinct source-backed entries. |
-| 18 | Gloves | Indexes native gloves and their distinct source-backed entries. |
-| 19 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
-| 20 | Gold and Treasure | Describes gold, gems, and other treasure objects. |
-| 21 | Hafted Weapons | Lists native hafted weapon kinds, including whips, flails, maces, and hammers. |
-| 22 | Hard Armor | Indexes native hard armor and their distinct source-backed entries. |
-| 23 | Helms | Indexes native helms and their distinct source-backed entries. |
-| 24 | Light Sources | Lists torches, lanterns, and other light sources. |
-| 25 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
-| 26 | Mushrooms | Indexes native mushroom kinds and their distinct source-backed entries. |
-| 27 | Nature Books | Indexes physical books of the native nature realm, preserving each class assignment. |
-| 28 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
-| 29 | Potions | Lists and describes the potions available in the game. |
-| 30 | Quests | Catalogs configured quests, types, objectives and rewards. |
-| 31 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
-| 32 | Rings | Lists the game's rings and their properties. |
-| 33 | Rods | Lists and describes the rods available in the game. |
-| 34 | Scrolls | Lists and describes the scrolls available in the game. |
-| 35 | Shadow Books | Indexes physical books of the native shadow realm, preserving each class assignment. |
-| 36 | Shields | Indexes native shields and their distinct source-backed entries. |
-| 37 | Soft Armor | Indexes native soft armor and their distinct source-backed entries. |
-| 38 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
-| 39 | Staffs | Lists and describes the staffs available in the game. |
-| 40 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
-| 41 | Swords | Lists native sword kinds, including daggers and other blades. |
-| 42 | Wands | Lists and describes the wands available in the game. |
+| 14 | Flasks and Fuel | Lists flasks of oil and other fuel items. |
+| 15 | Food | Indexes native food kinds and their distinct source-backed entries. |
+| 16 | Gems and Metals | Lists native gems and metals that are collected as money, including gold. |
+| 17 | Gloves | Indexes native gloves and their distinct source-backed entries. |
+| 18 | Gods | Approved destination; editorial disposition pending. Native evidence supports lore references, not a player-selectable deity roster. |
+| 19 | Hafted Weapons | Lists native hafted weapon kinds, including whips, flails, maces, and hammers. |
+| 20 | Hard Armor | Indexes native hard armor and their distinct source-backed entries. |
+| 21 | Helms | Indexes native helms and their distinct source-backed entries. |
+| 22 | Light Sources | Lists torches, lanterns, and other light sources. |
+| 23 | Monsters | Indexes individual native monsters and their lore, characteristics, and distinctive abilities. |
+| 24 | Mushrooms | Indexes native mushroom kinds and their distinct source-backed entries. |
+| 25 | Nature Books | Indexes physical books of the native nature realm, preserving each class assignment. |
+| 26 | Polearms | Lists native polearm kinds, including axes, spears, and scythes. |
+| 27 | Potions | Lists and describes the potions available in the game. |
+| 28 | Quests | Catalogs configured quests, types, objectives and rewards. |
+| 29 | Races | Lists native Angband races and describes their defining characteristics and game-specific traits. |
+| 30 | Rings | Lists the game's rings and their properties. |
+| 31 | Rods | Lists and describes the rods available in the game. |
+| 32 | Scrolls | Lists and describes the scrolls available in the game. |
+| 33 | Shadow Books | Indexes physical books of the native shadow realm, preserving each class assignment. |
+| 34 | Shields | Indexes native shields and their distinct source-backed entries. |
+| 35 | Soft Armor | Indexes native soft armor and their distinct source-backed entries. |
+| 36 | Spells | Lists individual vanilla Angband spells and describes their effects and game-specific properties. |
+| 37 | Staffs | Lists and describes the staffs available in the game. |
+| 38 | Stores | Catalogs configured store types and applicable pricing and inventory rules. |
+| 39 | Swords | Lists native sword kinds, including daggers and other blades. |
+| 40 | Wands | Lists and describes the wands available in the game. |
 
 ### 7. Game Designer
 

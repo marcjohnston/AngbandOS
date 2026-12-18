@@ -294,69 +294,6 @@
       ]
     },
     {
-      "title": "Ego Items",
-      "existing_sidebar_link": null,
-      "ledger_id": "cat/rare-enhancements",
-      "page_id": 1889,
-      "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1889&preview=true",
-      "sources": [
-        {
-          "label": "Native template records",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
-        },
-        {
-          "label": "Native compatibility and named base kinds",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c#L2291-L2348"
-        },
-        {
-          "label": "Native depth and weighting",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L340-L387"
-        },
-        {
-          "label": "Complete per-entry verification and native effect records",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-catalog-scope-and-ego-verification.json"
-        }
-      ],
-      "verified_table_entries": 107
-    },
-    {
-      "title": "Fixed Artifacts",
-      "existing_sidebar_link": null,
-      "ledger_id": "cat/fixed-artifacts",
-      "page_id": 1888,
-      "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1888&preview=true",
-      "sources": [
-        {
-          "label": "Native artifact definitions",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
-        },
-        {
-          "label": "Native allocation and special artifact logic",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L573-L684"
-        },
-        {
-          "label": "Chosen drops",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L794-L823"
-        },
-        {
-          "label": "Complete per-entry verification and native effect records",
-          "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-fixed-artifacts-verification.json"
-        }
-      ],
-      "verified_table_entries": 138,
-      "cross_linked_light_source_artifacts": {
-        "state": "qa-links-verified",
-        "count": 3,
-        "ids": [
-          2829,
-          2830,
-          2831
-        ]
-      }
-    },
-    {
       "title": "Flasks and Fuel",
       "existing_sidebar_link": null,
       "ledger_id": "cat/flasks-and-fuel",
@@ -409,6 +346,30 @@
       ]
     },
     {
+      "title": "Gems and Metals",
+      "existing_sidebar_link": null,
+      "ledger_id": "cat/gold-and-treasure",
+      "page_id": 1803,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1803&preview=true",
+      "sources": [
+        {
+          "label": "Native money kinds",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L5229-L5272"
+        },
+        {
+          "label": "Money variety and generation",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L1264-L1325"
+        },
+        {
+          "label": "Adding money to the purse",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-pickup.c#L45-L118"
+        }
+      ],
+      "previous_title": "Gold and Treasure",
+      "planned_path": "/angband-catalog/gems-and-metals/"
+    },
+    {
       "page_id": 2675,
       "title": "Gloves",
       "state": "qa-draft-linked",
@@ -450,28 +411,6 @@
         }
       ],
       "review": "Editorial review: vanilla has no playable god roster. Keep this factual scope until Marc settles the final treatment."
-    },
-    {
-      "title": "Gold and Treasure",
-      "existing_sidebar_link": null,
-      "ledger_id": "cat/gold-and-treasure",
-      "page_id": 1803,
-      "state": "qa-draft-linked",
-      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1803&preview=true",
-      "sources": [
-        {
-          "label": "Native money kinds",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/object.txt#L5229-L5272"
-        },
-        {
-          "label": "Money variety and generation",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L1264-L1325"
-        },
-        {
-          "label": "Adding money to the purse",
-          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/cmd-pickup.c#L45-L118"
-        }
-      ]
     },
     {
       "page_id": 2665,
@@ -1041,6 +980,85 @@
       "page_id": 1878,
       "title": "Miscellaneous Objects",
       "reason": "Four internal noncollectible records; reader-visible symbols moved to Reading the Angband Screen (#1593)."
+    },
+    {
+      "page_id": 1888,
+      "title": "Fixed Artifacts",
+      "state": "draft-retained-unlisted",
+      "approved_message": "Sentinel_9a5abed4a7408191b952b6621adba3aa",
+      "mechanics_page": 2429,
+      "reason": "Keep canonical individual artifacts in their item classes; no standalone Catalog index.",
+      "archived_record": {
+        "title": "Fixed Artifacts",
+        "existing_sidebar_link": null,
+        "ledger_id": "cat/fixed-artifacts",
+        "page_id": 1888,
+        "state": "qa-draft-linked",
+        "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1888&preview=true",
+        "sources": [
+          {
+            "label": "Native artifact definitions",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/artifact.txt"
+          },
+          {
+            "label": "Native allocation and special artifact logic",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L573-L684"
+          },
+          {
+            "label": "Chosen drops",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/mon-make.c#L794-L823"
+          },
+          {
+            "label": "Complete per-entry verification and native effect records",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-fixed-artifacts-verification.json"
+          }
+        ],
+        "verified_table_entries": 138,
+        "cross_linked_light_source_artifacts": {
+          "state": "qa-links-verified",
+          "count": 3,
+          "ids": [
+            2829,
+            2830,
+            2831
+          ]
+        }
+      }
+    },
+    {
+      "page_id": 1889,
+      "title": "Ego Items",
+      "state": "draft-retained-unlisted",
+      "approved_message": "Sentinel_0e489086022c819185966df70fe1b2dc",
+      "replacement_page": 2431,
+      "reason": "Enhancement templates are Game Reference material; retain item-level compatibility only.",
+      "archived_record": {
+        "title": "Ego Items",
+        "existing_sidebar_link": null,
+        "ledger_id": "cat/rare-enhancements",
+        "page_id": 1889,
+        "state": "qa-draft-linked",
+        "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=1889&preview=true",
+        "sources": [
+          {
+            "label": "Native template records",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
+          },
+          {
+            "label": "Native compatibility and named base kinds",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-init.c#L2291-L2348"
+          },
+          {
+            "label": "Native depth and weighting",
+            "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/obj-make.c#L340-L387"
+          },
+          {
+            "label": "Complete per-entry verification and native effect records",
+            "url": "https://github.com/marcjohnston/AngbandOS/blob/2648ea7511b066893ed4ff0a238f29bb95b701e2/wiki/research/reports/native-catalog-scope-and-ego-verification.json"
+          }
+        ],
+        "verified_table_entries": 107
+      }
     }
   ]
 }
