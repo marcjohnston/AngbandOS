@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "14df9af0545761b704c5cf6b3474d780f8fb1508"
+    "qa_sidebar_content_hash": "5d80497605f2e1d250033bc8f9425ba36f2b0365"
   },
   "entries": [
     {
@@ -5386,6 +5386,293 @@
       ],
       "configuration_type": "Ranged Weapon Bonuses",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ability Score Scripts",
+      "wp_id": 3417,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3417&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ability-score-scripts/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/AbilityScoreScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "AbilityScoreScriptGameConfiguration"
+      ],
+      "configuration_type": "Ability Score Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Learned Details",
+      "wp_id": 3419,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3419&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ability-score-scripts-learned-details/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/AbilityScoreScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "AbilityScoreScriptGameConfiguration.LearnedDetails"
+      ],
+      "configuration_type": "Ability Score Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Item",
+      "wp_id": 3420,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3420&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ability-score-scripts-uses-item/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/AbilityScoreScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "AbilityScoreScriptGameConfiguration.UsesItem"
+      ],
+      "configuration_type": "Ability Score Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Ability",
+      "wp_id": 3418,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3418&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ability-score-scripts-ability-enum-value/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/AbilityScoreScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "AbilityScoreScriptGameConfiguration.AbilityEnumValue"
+      ],
+      "configuration_type": "Ability Score Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "True To Increase False To Decrease",
+      "wp_id": 3423,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3423&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/ability-score-scripts-true-to-increase-false-to-decrease/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/AbilityScoreScriptGameConfiguration.cs",
+        "AngbandOS.Core/Scripts/EatOrQuaffUniversalScripts/AbilityScoreScript.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core/Singletons/EatOrQuaffUniversalScript.cs",
+        "AngbandOS.Interface/Enums/AbilitiesEnum.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/AbilityScoreScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "AbilityScoreScriptGameConfiguration.TrueToIncreaseFalseToDecrease"
+      ],
+      "configuration_type": "Ability Score Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Game Message Widgets",
+      "wp_id": 3416,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3416&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-message-widgets/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameMessageWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameMessageWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameMessageWidgetGameConfiguration"
+      ],
+      "configuration_type": "Game Message Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3422,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3422&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-message-widgets-color/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameMessageWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameMessageWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameMessageWidgetGameConfiguration.Color"
+      ],
+      "configuration_type": "Game Message Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3426,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3426&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-message-widgets-x/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameMessageWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameMessageWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameMessageWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Game Message Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3424,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3424&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-message-widgets-y/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameMessageWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameMessageWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameMessageWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Game Message Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3425,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3425&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-message-widgets-width/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameMessageWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameMessageWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameMessageWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Game Message Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "More Prompt",
+      "wp_id": 3421,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3421&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/game-message-widgets-more-prompt/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/GameMessageWidgetGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/GameMessageWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/GameMessageWidgetsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "GameMessageWidgetGameConfiguration.MorePrompt"
+      ],
+      "configuration_type": "Game Message Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Scripts Attributes",
+      "wp_id": 3415,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3415&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/scripts-attributes/",
+      "SourceCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "VerifiedCommitSha": "2759bc1b257db4291287b643a5abc916cb03aeb3",
+      "GeneratedDate": "2026-12-18T07:47:47.663Z",
+      "VerifiedDate": "2026-12-18T07:47:47.663Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptsAttributeGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptsAttributesMetadata.cs",
+        "AngbandOS.Core/Attributes/ScriptsAttribute.cs",
+        "AngbandOS.Core/AttributeValues/EffectiveAttributeValues/ScriptsListEffectiveAttributeValue.cs",
+        "AngbandOS.Core/AttributeValues/ListEffectiveAttributeValue.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptsAttributeGameConfiguration"
+      ],
+      "configuration_type": "Scripts Attributes",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -5395,17 +5682,16 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T07:16:07.963Z",
+    "last_checked": "2026-12-18T07:47:47.663Z",
     "latest_batch": {
       "types": [
-        "Bitwise-Or Attributes",
-        "Color Enum Attributes",
-        "Summation Attributes",
-        "Ranged Weapon Bonuses"
+        "Ability Score Scripts",
+        "Game Message Widgets",
+        "Scripts Attributes"
       ],
-      "article_count": 8,
-      "sidebar_hash": "14df9af0545761b704c5cf6b3474d780f8fb1508",
-      "source_commit": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+      "article_count": 12,
+      "sidebar_hash": "5d80497605f2e1d250033bc8f9425ba36f2b0365",
+      "source_commit": "2759bc1b257db4291287b643a5abc916cb03aeb3",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -5436,10 +5722,10 @@
           "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
         }
       ],
-      "scope": "QA draft parent/template/slug and exact raw/rendered readback; exact scope-limited navigation. Three type overviews have no annotated editor fields, with Summation's code-only property documented separately in its overview. No live engine, signed-in browser layout, or WordPress custom metadata verification."
+      "scope": "QA draft routes derived from C# identifiers, WordPress templates, raw/rendered content, breadcrumbs and scoped navigation verified. Source discrepancies documented: Ability binds the configured stat but changes Intelligence; message color is stored but not used by the renderer. No live engine, signed-in browser or WordPress custom metadata verification."
     },
-    "type_count": 45,
-    "property_count": 171
+    "type_count": 48,
+    "property_count": 180
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -6147,6 +6433,47 @@
         "Experience Level",
         "Bonus Missile Attacks Per Round"
       ]
+    },
+    "Ability Score Scripts": {
+      "overview": 3417,
+      "property_pages": [
+        3419,
+        3420,
+        3418,
+        3423
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Learned Details",
+        "Uses Item",
+        "Ability",
+        "True To Increase False To Decrease"
+      ]
+    },
+    "Game Message Widgets": {
+      "overview": 3416,
+      "property_pages": [
+        3422,
+        3426,
+        3424,
+        3425,
+        3421
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Color",
+        "X",
+        "Y",
+        "Width",
+        "More Prompt"
+      ]
+    },
+    "Scripts Attributes": {
+      "overview": 3415,
+      "property_pages": [],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [],
+      "no_editor_properties": "There are no separately annotated editor properties. The inherited Key identifies the list and falls back to the configuration class name when omitted in code-backed configuration."
     }
   },
   "verification_notes": {
@@ -6276,7 +6603,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "6822cca5a2f1b5a8f3ef9a55879fd653de0dffe8",
+    "last_compared_pin": "2759bc1b257db4291287b643a5abc916cb03aeb3",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
