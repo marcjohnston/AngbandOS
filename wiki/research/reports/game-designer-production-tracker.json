@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "c481dd801866cb965d5706a95a599caf0b0dd2bb"
+    "qa_sidebar_content_hash": "b5d7419cf2ff34a04a4def604a83ac89b0fba13c"
   },
   "entries": [
     {
@@ -11034,6 +11034,1070 @@
       ],
       "configuration_type": "Item Filters",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Script Monster Spells",
+      "wp_id": 3829,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3829&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Knowledge Action",
+      "wp_id": 3830,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3830&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-knowledge-action/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.KnowledgeAction"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Innate",
+      "wp_id": 3831,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3831&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-is-innate/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.IsInnate"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Intelligent",
+      "wp_id": 3834,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3834&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-is-intelligent/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.IsIntelligent"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Acid",
+      "wp_id": 3832,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3832&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-acid/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesAcid"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Lightning",
+      "wp_id": 3833,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3833&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-lightning/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesLightning"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Fire",
+      "wp_id": 3835,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3835&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-fire/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesFire"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Cold",
+      "wp_id": 3838,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3838&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-cold/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesCold"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Poison",
+      "wp_id": 3836,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3836&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-poison/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesPoison"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Radiation",
+      "wp_id": 3837,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3837&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-radiation/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesRadiation"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Nether",
+      "wp_id": 3841,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3841&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-nether/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesNether"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Light",
+      "wp_id": 3840,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3840&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-light/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesLight"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Darkness",
+      "wp_id": 3839,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3839&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-darkness/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesDarkness"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Fear",
+      "wp_id": 3842,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3842&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-fear/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesFear"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Confusion",
+      "wp_id": 3847,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3847&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-confusion/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesConfusion"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Breathe",
+      "wp_id": 3844,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3844&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-breathe/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesBreathe"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Chaos",
+      "wp_id": 3843,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3843&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-chaos/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesChaos"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Disenchantment",
+      "wp_id": 3846,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3846&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-disenchantment/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesDisenchantment"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Blindness",
+      "wp_id": 3845,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3845&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-blindness/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesBlindness"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Nexus",
+      "wp_id": 3848,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3848&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-nexus/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesNexus"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Sound",
+      "wp_id": 3850,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3850&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-sound/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesSound"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Shards",
+      "wp_id": 3851,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3851&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-uses-shards/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.UsesShards"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Reflected",
+      "wp_id": 3853,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3853&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-can-be-reflected/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.CanBeReflected"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Restricts Free Action",
+      "wp_id": 3852,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3852&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-restricts-free-action/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.RestrictsFreeAction"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Drains Mana",
+      "wp_id": 3849,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3849&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-drains-mana/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.DrainsMana"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summons Help",
+      "wp_id": 3855,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3855&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-summons-help/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.SummonsHelp"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Provides Escape",
+      "wp_id": 3856,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3856&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-provides-escape/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.ProvidesEscape"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Heals",
+      "wp_id": 3854,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3854&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-heals/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.Heals"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Attack",
+      "wp_id": 3858,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3858&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-is-attack/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.IsAttack"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Tactical",
+      "wp_id": 3859,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3859&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-is-tactical/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.IsTactical"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Hastens",
+      "wp_id": 3857,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3857&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-hastens/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.Hastens"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Annoys",
+      "wp_id": 3860,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3860&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-annoys/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.Annoys"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Blind Message",
+      "wp_id": 3864,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3864&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-vs-player-blind-message/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.VsPlayerBlindMessage"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Action Message",
+      "wp_id": 3861,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3861&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-vs-player-action-message/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.VsPlayerActionMessage"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Player Action Message On Invisible Monster",
+      "wp_id": 3862,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3862&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-vs-player-action-message-on-invisible-monster/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.VsPlayerActionMessageOnInvisibleMonster"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Monster Unseen Message",
+      "wp_id": 3863,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3863&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-vs-monster-unseen-message/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.VsMonsterUnseenMessage"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Versus Monster Seen Message",
+      "wp_id": 3865,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3865&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-vs-monster-seen-message/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.VsMonsterSeenMessage"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Smart Learn Spell Resistant Detection Keys",
+      "wp_id": 3869,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3869&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-smart-learn-spell-resistant-detection-keys/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.SmartLearnSpellResistantDetectionKeys"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Wakes Sleeping Monsters",
+      "wp_id": 3866,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3866&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-wakes-sleeping-monsters/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.WakesSleepingMonsters"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Execute On Player Script Binding Key",
+      "wp_id": 3867,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3867&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-execute-on-player-script-binding-key/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.ExecuteOnPlayerScriptBindingKey"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Execute On Monster Script Binding Key",
+      "wp_id": 3868,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3868&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/script-monster-spells-execute-on-monster-script-binding-key/",
+      "SourceCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "VerifiedCommitSha": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "GeneratedDate": "2026-12-18T12:48:21.927Z",
+      "VerifiedDate": "2026-12-18T12:48:21.927Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ScriptMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ScriptMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ScriptMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ScriptMonsterSpellGameConfiguration",
+        "ScriptMonsterSpellGameConfiguration.ExecuteOnMonsterScriptBindingKey"
+      ],
+      "configuration_type": "Script Monster Spells",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -11043,20 +12107,38 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T12:18:00.430Z",
+    "last_checked": "2026-12-18T12:48:21.927Z",
     "latest_batch": {
       "types": [
-        "Item Classes",
-        "Item Enhancements",
-        "Item Filters"
+        "Script Monster Spells"
       ],
-      "article_count": 37,
-      "sidebar_hash": "6327e28656ecd45ec9e45e0023186b8e1ed5b3ee",
-      "source_commit": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
+      "article_count": 41,
+      "sidebar_hash": "b5d7419cf2ff34a04a4def604a83ac89b0fba13c",
+      "source_commit": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
           "blob": "c522d4fc128cb66899096940590eecae63975886"
+        },
+        {
+          "path": "Markdowns/github-and-source-control-strategy.md",
+          "blob": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+        },
+        {
+          "path": "Markdowns/wiki-asset-namespace-standard.md",
+          "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+        },
+        {
+          "path": "Markdowns/wiki-color-standard.md",
+          "blob": "0b7c7eee215ebd1a852ee739036fae8407f16c65"
+        },
+        {
+          "path": "Markdowns/wiki-design-standard.md",
+          "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
+        },
+        {
+          "path": "Markdowns/wiki-research-standards.md",
+          "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
         },
         {
           "path": "Markdowns/wiki-table-of-contents-standard.md",
@@ -11071,34 +12153,14 @@
           "blob": "796f49f4d4b6588c3cdccac12c743364465161d0"
         },
         {
-          "path": "Markdowns/github-and-source-control-strategy.md",
-          "blob": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
-        },
-        {
-          "path": "Markdowns/wiki-research-standards.md",
-          "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
-        },
-        {
           "path": "Markdowns/wiki-wordpress-rendering-standard.md",
           "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
-        },
-        {
-          "path": "Markdowns/wiki-design-standard.md",
-          "blob": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1"
-        },
-        {
-          "path": "Markdowns/wiki-color-standard.md",
-          "blob": "0b7c7eee215ebd1a852ee739036fae8407f16c65"
-        },
-        {
-          "path": "Markdowns/wiki-asset-namespace-standard.md",
-          "blob": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
         }
       ],
-      "scope": "Exact raw and REST-rendered QA readback, scoped index and sidebar verification; no signed-in browser, live engine, native WordPress custom-field or production verification."
+      "scope": "Exact raw and REST-rendered QA readback, parent and sidebar verification. No signed-in browser, live engine test, WordPress custom field write or production verification."
     },
-    "type_count": 83,
-    "property_count": 358
+    "type_count": 84,
+    "property_count": 398
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -12481,6 +13543,100 @@
         "Is Cursed",
         "Heavy Curse"
       ]
+    },
+    "Script Monster Spells": {
+      "overview": 3829,
+      "property_pages": [
+        3830,
+        3831,
+        3834,
+        3832,
+        3833,
+        3835,
+        3838,
+        3836,
+        3837,
+        3841,
+        3840,
+        3839,
+        3842,
+        3847,
+        3844,
+        3843,
+        3846,
+        3845,
+        3848,
+        3850,
+        3851,
+        3853,
+        3852,
+        3849,
+        3855,
+        3856,
+        3854,
+        3858,
+        3859,
+        3857,
+        3860,
+        3864,
+        3861,
+        3862,
+        3863,
+        3865,
+        3869,
+        3866,
+        3867,
+        3868
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Knowledge Action",
+        "Is Innate",
+        "Is Intelligent",
+        "Uses Acid",
+        "Uses Lightning",
+        "Uses Fire",
+        "Uses Cold",
+        "Uses Poison",
+        "Uses Radiation",
+        "Uses Nether",
+        "Uses Light",
+        "Uses Darkness",
+        "Uses Fear",
+        "Uses Confusion",
+        "Uses Breathe",
+        "Uses Chaos",
+        "Uses Disenchantment",
+        "Uses Blindness",
+        "Uses Nexus",
+        "Uses Sound",
+        "Uses Shards",
+        "Can Be Reflected",
+        "Restricts Free Action",
+        "Drains Mana",
+        "Summons Help",
+        "Provides Escape",
+        "Heals",
+        "Is Attack",
+        "Is Tactical",
+        "Hastens",
+        "Annoys",
+        "Versus Player Blind Message",
+        "Versus Player Action Message",
+        "Versus Player Action Message On Invisible Monster",
+        "Versus Monster Unseen Message",
+        "Versus Monster Seen Message",
+        "Smart Learn Spell Resistant Detection Keys",
+        "Wakes Sleeping Monsters",
+        "Execute On Player Script Binding Key",
+        "Execute On Monster Script Binding Key"
+      ],
+      "source_notes": [
+        "Nether-resistance filtering checks UsesPoison, not UsesNether.",
+        "Knowledge lore renders only the exact recognized groups.",
+        "Monster-target casting builds a filtered shortlist but draws its final choice from the race’s spell list.",
+        "Player and monster scripts have different binding contracts; null skips only that route."
+      ]
     }
   },
   "verification_notes": {
@@ -12679,7 +13835,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "500b7718c1ac88a3427fd5b6445adaaa0a210bfb",
-    "comparison": "GitHub compare from the 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
+    "last_compared_pin": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+    "comparison": "Compared from the 93-concrete-type inventory to the verified source pin; no changes in configuration schema."
   }
 }
