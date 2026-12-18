@@ -40,5 +40,6 @@ The 404 wizard prototype is a small experiment in making a character inhabit a p
 
 ## QA illustration
 
-- Featured illustration: [`wiki-v2-the-vision-for-the-wiki.png`](../../../Images/Wiki/Illustrations/wiki-v2-the-vision-for-the-wiki.png), transparent 1536 × 1024 PNG. The crooked street and card-catalog shop are an original still illustration; the castle view borrows from the approved Wiki masthead landscape.
-- Master commit: `9568fb8ce7c49ca5f6897554117fef259a9b1a7e`. WordPress QA article `4566`; featured media `4606`. Verified decoded pixels and article assignment.
+- Current featured image: [`wiki-v3-the-vision-for-the-wiki-grand-street.png`](../../../Images/Wiki/Illustrations/wiki-v3-the-vision-for-the-wiki-grand-street.png), transparent 2021 × 778 PNG, archived at `373c845e2b59951715379ff37bcf3f27b7238049`. The preview gives the panorama the full article-frame width on this page only. Wiki QA article `4566`; featured media `4655`.
+- The original [`wiki-v2-the-vision-for-the-wiki.png`](../../../Images/Wiki/Illustrations/wiki-v2-the-vision-for-the-wiki.png) is unchanged and appears as a captioned concept image in the [3-D prototype news article](https://angbandos.skarstech.com/wiki-qa/a-3d-illustration-prototype-for-the-wiki/).
+- Both assets are original concept illustrations. Neither is a screenshot of the proposed 3-D site or the separate prototype.
