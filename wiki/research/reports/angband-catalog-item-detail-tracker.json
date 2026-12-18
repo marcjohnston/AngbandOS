@@ -3684,8 +3684,8 @@
     {
       "class": "Hafted Weapons",
       "parent_id": 2665,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 27,
+      "state": "all-ordinary-and-fixed-hafted-detail-drafts-verified-and-linked",
       "ordinary_records": [
         {
           "name": "Whip",
@@ -3742,63 +3742,929 @@
       ],
       "fixed_artifacts": [
         {
-          "name": "of Gothmog",
-          "source_line": 701
-        },
-        {
-          "name": "of Fundin Bluecloak",
+          "title": "Ball-and-Chain of Fundin Bluecloak",
+          "id": 4887,
           "source_line": 723
         },
         {
-          "name": "'Bloodspike'",
-          "source_line": 740
-        },
-        {
-          "name": "'Firestar'",
-          "source_line": 757
-        },
-        {
-          "name": "'Totila'",
+          "title": "Flail 'Totila'",
+          "id": 4888,
           "source_line": 772
         },
         {
-          "name": "'Thunderfist'",
-          "source_line": 789
-        },
-        {
-          "name": "'Taratol'",
-          "source_line": 808
-        },
-        {
-          "name": "'Nar-i-vagil'",
-          "source_line": 825
-        },
-        {
-          "name": "'Eriril'",
-          "source_line": 839
-        },
-        {
-          "name": "of Olórin",
-          "source_line": 855
-        },
-        {
-          "name": "of Aulë",
+          "title": "Great Hammer of Aulë",
+          "id": 4895,
           "source_line": 877
         },
         {
-          "name": "'Deathwreaker'",
-          "source_line": 898
-        },
-        {
-          "name": "'Turmil'",
+          "title": "Lead-Filled Mace 'Turmil'",
+          "id": 4898,
           "source_line": 1259
         },
         {
-          "name": "'Grond'",
+          "title": "Mace 'Taratol'",
+          "id": 4892,
+          "source_line": 808
+        },
+        {
+          "title": "Mace of Disruption 'Deathwreaker'",
+          "id": 4899,
+          "source_line": 898
+        },
+        {
+          "title": "Mighty Hammer 'Grond'",
+          "id": 4896,
           "source_line": 2406
+        },
+        {
+          "title": "Morning Star 'Bloodspike'",
+          "id": 4889,
+          "source_line": 740
+        },
+        {
+          "title": "Morning Star 'Firestar'",
+          "id": 4890,
+          "source_line": 757
+        },
+        {
+          "title": "Quarterstaff 'Eriril'",
+          "id": 4893,
+          "source_line": 839
+        },
+        {
+          "title": "Quarterstaff 'Nar-i-vagil'",
+          "id": 4894,
+          "source_line": 825
+        },
+        {
+          "title": "Quarterstaff of Olórin",
+          "id": 4897,
+          "source_line": 855
+        },
+        {
+          "title": "Two-Handed Great Flail 'Thunderfist'",
+          "id": 4891,
+          "source_line": 789
+        },
+        {
+          "title": "Whip of Gothmog",
+          "id": 4883,
+          "source_line": 701
         }
       ],
-      "notes": "Mighty Hammer: internal base for Grond; source object.txt line 5279, not an ordinary drop."
+      "notes": "Mighty Hammer: internal base for Grond; source object.txt line 5279, not an ordinary drop.",
+      "ordinary_count": 13,
+      "expected_fixed_count": 14,
+      "records": [
+        {
+          "identity": "hafted:ball-and-chain",
+          "item": "Ball-and-Chain",
+          "wp_id": 4873,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            842,
+            851
+          ],
+          "directives": [
+            "name:& Ball-and-Chain~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:20",
+            "weight:150",
+            "cost:200",
+            "alloc:20:20 to 100",
+            "attack:2d4:0:0",
+            "armor:0:0",
+            "desc:A weighty iron ball, suspended by a chain from a sturdy oaken handle."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L842-L851"
+          ]
+        },
+        {
+          "identity": "hafted:flail",
+          "item": "Flail",
+          "wp_id": 4877,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            865,
+            875
+          ],
+          "directives": [
+            "name:& Flail~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:10",
+            "weight:150",
+            "cost:353",
+            "alloc:20:10 to 100",
+            "attack:2d6:0:0",
+            "armor:0:0",
+            "desc:Two heavy bars of wood connected by a short link of chain, capable of",
+            "desc: delivering crushing blows."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L865-L875"
+          ]
+        },
+        {
+          "identity": "hafted:great-hammer",
+          "item": "Great Hammer",
+          "wp_id": 4885,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            961,
+            970
+          ],
+          "directives": [
+            "name:& Great Hammer~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:5",
+            "weight:180",
+            "cost:500",
+            "alloc:20:20 to 100",
+            "attack:8d1:0:0",
+            "armor:0:0",
+            "desc:A mighty hammer with a massive head designed to crush and stun."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L961-L970"
+          ]
+        },
+        {
+          "identity": "hafted:lead-filled-mace",
+          "item": "Lead-Filled Mace",
+          "wp_id": 4881,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            903,
+            913
+          ],
+          "directives": [
+            "name:& Lead-Filled Mace~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:15",
+            "weight:180",
+            "cost:502",
+            "alloc:20:15 to 100",
+            "attack:4d3:0:0",
+            "armor:0:0",
+            "desc:A heavy war club topped with a mass of lead-filled steel, capable of",
+            "desc: landing crushing blows."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L903-L913"
+          ]
+        },
+        {
+          "identity": "hafted:mace",
+          "item": "Mace",
+          "wp_id": 4875,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            892,
+            901
+          ],
+          "directives": [
+            "name:& Mace~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:5",
+            "weight:120",
+            "cost:130",
+            "alloc:20:5 to 100",
+            "attack:2d4:0:0",
+            "armor:0:0",
+            "desc:A war club with an iron head, usually flanged or spiked."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L892-L901"
+          ]
+        },
+        {
+          "identity": "hafted:mace-of-disruption",
+          "item": "Mace of Disruption",
+          "wp_id": 4886,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            972,
+            983
+          ],
+          "directives": [
+            "name:& Mace~ of Disruption",
+            "type:hafted",
+            "graphics:\\:v",
+            "level:80",
+            "weight:400",
+            "cost:4300",
+            "alloc:10:80 to 100",
+            "attack:5d8:0:0",
+            "armor:0:0",
+            "slay:UNDEAD_3",
+            "desc:A giant's weapon, enchanted with shattering power that breaks bones,",
+            "desc: bodies, and spirit."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L972-L983"
+          ]
+        },
+        {
+          "identity": "hafted:maul",
+          "item": "Maul",
+          "wp_id": 4884,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            950,
+            959
+          ],
+          "directives": [
+            "name:& Maul~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:5",
+            "weight:200",
+            "cost:130",
+            "alloc:20:5 to 100",
+            "attack:4d4:0:0",
+            "armor:0:0",
+            "desc:A long-handled hammer with a heavy head."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L950-L959"
+          ]
+        },
+        {
+          "identity": "hafted:morning-star",
+          "item": "Morning Star",
+          "wp_id": 4880,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            853,
+            863
+          ],
+          "directives": [
+            "name:& Morning Star~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:10",
+            "weight:150",
+            "cost:396",
+            "alloc:20:10 to 100",
+            "attack:2d6:0:0",
+            "armor:0:0",
+            "desc:A sturdy wooden pole connected by a chain to a ball of steel, which often",
+            "desc: has projecting spikes."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L853-L863"
+          ]
+        },
+        {
+          "identity": "hafted:quarterstaff",
+          "item": "Quarterstaff",
+          "wp_id": 4879,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            915,
+            925
+          ],
+          "directives": [
+            "name:& Quarterstaff~",
+            "type:hafted",
+            "graphics:\\:U",
+            "level:10",
+            "weight:150",
+            "cost:200",
+            "alloc:20:10 to 100",
+            "attack:1d9:0:0",
+            "armor:0:0",
+            "desc:Six feet of oak which can be wielded in both hands to give a drubbing or",
+            "desc: block one."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L915-L925"
+          ]
+        },
+        {
+          "identity": "hafted:throwing-hammer",
+          "item": "Throwing Hammer",
+          "wp_id": 4878,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            927,
+            937
+          ],
+          "directives": [
+            "name:& Throwing Hammer~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:40",
+            "weight:55",
+            "cost:250",
+            "alloc:10:40 to 100",
+            "attack:2d4:0:0",
+            "armor:0:0",
+            "flags:THROWING",
+            "desc:A short-handled iron hammer that can strike hard when thrown."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L927-L937"
+          ]
+        },
+        {
+          "identity": "hafted:two-handed-great-flail",
+          "item": "Two-Handed Great Flail",
+          "wp_id": 4876,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            877,
+            887
+          ],
+          "directives": [
+            "name:& Two-Handed Great Flail~",
+            "type:hafted",
+            "graphics:\\:y",
+            "level:45",
+            "weight:280",
+            "cost:590",
+            "alloc:20:45 to 100",
+            "attack:3d6:0:0",
+            "armor:0:0",
+            "desc:Two great bars of wood connected by a massive chain, needing two hands",
+            "desc: to properly wield."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L877-L887"
+          ]
+        },
+        {
+          "identity": "hafted:war-hammer",
+          "item": "War Hammer",
+          "wp_id": 4882,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            939,
+            948
+          ],
+          "directives": [
+            "name:& War Hammer~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:5",
+            "weight:120",
+            "cost:225",
+            "alloc:20:5 to 100",
+            "attack:3d3:0:0",
+            "armor:0:0",
+            "desc:A mallet with a tapered head and a long handle."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L939-L948"
+          ]
+        },
+        {
+          "identity": "hafted:whip",
+          "item": "Whip",
+          "wp_id": 4874,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            830,
+            840
+          ],
+          "directives": [
+            "name:& Whip~",
+            "type:hafted",
+            "graphics:\\:D",
+            "level:3",
+            "weight:30",
+            "cost:30",
+            "alloc:20:3 to 100",
+            "attack:1d3:0:0",
+            "armor:0:0",
+            "desc:A heavy whip, this thick coil is thrown from the shoulder and can",
+            "desc: knock down a large man."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L830-L840"
+          ]
+        },
+        {
+          "identity": "hafted:ball-and-chain-of-fundin-bluecloak",
+          "item": "Ball-and-Chain of Fundin Bluecloak",
+          "wp_id": 4887,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            723,
+            738
+          ],
+          "directives": [
+            "name:of Fundin Bluecloak",
+            "base-object:hafted:Ball-and-Chain",
+            "level:65",
+            "weight:130",
+            "cost:60000",
+            "alloc:2:65 to 127",
+            "attack:4d4:13:17",
+            "armor:0:10",
+            "flags:HOLD_LIFE",
+            "values:STR[4] | WIS[4] | LIGHT[1] | RES_FIRE[1] | RES_ELEC[1] | RES_NETHER[1]",
+            "slay:EVIL_2",
+            "slay:UNDEAD_3",
+            "act:DISPEL_EVIL",
+            "time:100+d100",
+            "desc:The weapon of a mighty dwarven priest, whose shade is rumoured to",
+            "desc: haunt the halls of Angband still."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L723-L738",
+            "lib/gamedata/activation.txt#L790-L798"
+          ]
+        },
+        {
+          "identity": "hafted:flail-totila",
+          "item": "Flail 'Totila'",
+          "wp_id": 4888,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            772,
+            787
+          ],
+          "directives": [
+            "name:'Totila'",
+            "base-object:hafted:Flail",
+            "level:20",
+            "weight:150",
+            "cost:55000",
+            "alloc:12:20 to 65",
+            "attack:3d6:16:12",
+            "armor:0:0",
+            "flags:PROT_CONF",
+            "act:CONFUSE2",
+            "time:15",
+            "values:STEALTH[2] | SPEED[2] | RES_FIRE[1]",
+            "brand:FIRE_3",
+            "slay:EVIL_2",
+            "desc:A flail whose head befuddles those who stare as you whirl it round and",
+            "desc: becomes a fiery comet as you bring it down."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L772-L787",
+            "lib/gamedata/activation.txt#L1130-L1137"
+          ]
+        },
+        {
+          "identity": "hafted:great-hammer-of-aule",
+          "item": "Great Hammer of Aulë",
+          "wp_id": 4895,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            877,
+            896
+          ],
+          "directives": [
+            "name:of Aulë",
+            "base-object:hafted:Great Hammer",
+            "level:40",
+            "weight:120",
+            "cost:250000",
+            "alloc:1:40 to 127",
+            "attack:18d1:19:21",
+            "armor:0:5",
+            "flags:PROT_FEAR | FREE_ACT | SEE_INVIS",
+            "values:TUNNEL[8] | WIS[4]",
+            "values:RES_ACID[1] | RES_ELEC[1] | RES_FIRE[1] | RES_COLD[1] | RES_NEXUS[1]",
+            "brand:ACID_3",
+            "slay:DRAGON_5",
+            "slay:EVIL_2",
+            "slay:UNDEAD_3",
+            "slay:DEMON_3",
+            "desc:The wondrous hammer of Aulë, creator of the wise Dwarven lords of old.",
+            "desc:  It bears demolishing magics that no serpent or demon can withstand, and",
+            "desc: invokes the strength of mountains to ward off the tumult of the elements."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L877-L896"
+          ]
+        },
+        {
+          "identity": "hafted:lead-filled-mace-turmil",
+          "item": "Lead-Filled Mace 'Turmil'",
+          "wp_id": 4898,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            1259,
+            1275
+          ],
+          "directives": [
+            "name:'Turmil'",
+            "base-object:hafted:Lead-Filled Mace",
+            "level:20",
+            "weight:120",
+            "cost:30000",
+            "alloc:7:20 to 100",
+            "attack:4d4:10:11",
+            "armor:0:8",
+            "flags:BLESSED | REGEN",
+            "act:DRAIN_LIFE1",
+            "time:40",
+            "values:WIS[4] | INFRA[4] | LIGHT[1] | RES_COLD[3] | RES_LIGHT[1]",
+            "brand:COLD_3",
+            "slay:ORC_3",
+            "desc:Once wielded by the High Priest of Meneltarma, this great mace gleams",
+            "desc: coldly as though moonlit, and can strike equally mighty spiritual and",
+            "desc: physical blows."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L1259-L1275",
+            "lib/gamedata/activation.txt#L1038-L1045"
+          ]
+        },
+        {
+          "identity": "hafted:mace-taratol",
+          "item": "Mace 'Taratol'",
+          "wp_id": 4892,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            808,
+            823
+          ],
+          "directives": [
+            "name:'Taratol'",
+            "base-object:hafted:Mace",
+            "level:35",
+            "weight:200",
+            "cost:50000",
+            "alloc:7:20 to 100",
+            "attack:3d6:12:12",
+            "armor:0:0",
+            "values:RES_ELEC[3]",
+            "brand:ELEC_3",
+            "slay:DRAGON_5",
+            "act:HASTE1",
+            "time:100+d100",
+            "desc:A great ridged mace that surrounds you with a nimbus of living lightning.",
+            "desc:  You remain utterly untouched, even as fat sparks crackle around your",
+            "desc: fingers and eyebrows."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L808-L823",
+            "lib/gamedata/activation.txt#L771-L778"
+          ]
+        },
+        {
+          "identity": "hafted:mace-of-disruption-deathwreaker",
+          "item": "Mace of Disruption 'Deathwreaker'",
+          "wp_id": 4899,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            898,
+            919
+          ],
+          "directives": [
+            "name:'Deathwreaker'",
+            "base-object:hafted:Mace of Disruption",
+            "level:80",
+            "weight:400",
+            "cost:400000",
+            "alloc:3:80 to 127",
+            "attack:7d8:18:18",
+            "armor:0:0",
+            "flags:AGGRAVATE",
+            "values:STR[6] | TUNNEL[4]",
+            "values:RES_FIRE[3] | RES_DARK[1] | RES_CHAOS[1] | RES_DISEN[1]",
+            "brand:FIRE_3",
+            "slay:DRAGON_3",
+            "slay:ANIMAL_2",
+            "slay:EVIL_2",
+            "slay:UNDEAD_5",
+            "desc:A weapon so massive it seems beyond the strength of mortals, yet you feel",
+            "desc: the might of giants within you as you heft it.  As you grip the handle",
+            "desc: of ebony and steel, coronas of fire blaze, and mighty spells to preserve",
+            "desc: magic surge around you.  You wield the Fear of Dragons and the Despair",
+            "desc: of the Undead!"
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L898-L919"
+          ]
+        },
+        {
+          "identity": "hafted:mighty-hammer-grond",
+          "item": "Mighty Hammer 'Grond'",
+          "wp_id": 4896,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2406,
+            2423
+          ],
+          "directives": [
+            "name:'Grond'",
+            "base-object:hafted:Mighty Hammer",
+            "level:100",
+            "weight:1000",
+            "cost:500000",
+            "alloc:0:100 to 100",
+            "attack:9d9:5:25",
+            "armor:0:10",
+            "flags:IMPACT | SEE_INVIS | TELEPATHY | AGGRAVATE",
+            "slay:DRAGON_5",
+            "slay:ANIMAL_2",
+            "slay:EVIL_2",
+            "slay:UNDEAD_5",
+            "slay:DEMON_5",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:The mighty Hammer of the Underworld, blackened by doomspells of shattering.",
+            "desc:  Its wielder holds the lives of all Morgoth's servants in his hand."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2406-L2423",
+            "lib/gamedata/object.txt#L5279",
+            "src/mon-make.c#L794-L816"
+          ]
+        },
+        {
+          "identity": "hafted:morning-star-bloodspike",
+          "item": "Morning Star 'Bloodspike'",
+          "wp_id": 4889,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            740,
+            755
+          ],
+          "directives": [
+            "name:'Bloodspike'",
+            "base-object:hafted:Morning Star",
+            "level:20",
+            "weight:150",
+            "cost:30000",
+            "alloc:3:20 to 75",
+            "attack:2d6:8:22",
+            "armor:0:0",
+            "flags:SEE_INVIS",
+            "values:STR[4] | RES_NEXUS[1]",
+            "brand:POIS_3",
+            "slay:ANIMAL_2",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:You feel strong and firm of foot as you whip its spiked orb around and",
+            "desc: bathe it in the blood of your foes."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L740-L755"
+          ]
+        },
+        {
+          "identity": "hafted:morning-star-firestar",
+          "item": "Morning Star 'Firestar'",
+          "wp_id": 4890,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            757,
+            770
+          ],
+          "directives": [
+            "name:'Firestar'",
+            "base-object:hafted:Morning Star",
+            "level:25",
+            "weight:150",
+            "cost:35000",
+            "alloc:7:20 to 100",
+            "attack:2d6:15:17",
+            "armor:0:2",
+            "values:RES_FIRE[3]",
+            "brand:FIRE_3",
+            "act:FIRE_BALL72",
+            "time:20",
+            "desc:A famed battle-lord of old with a head as ruddy as embers that can yet rise",
+            "desc: up in wrath."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L757-L770",
+            "lib/gamedata/activation.txt#L910-L916"
+          ]
+        },
+        {
+          "identity": "hafted:quarterstaff-eriril",
+          "item": "Quarterstaff 'Eriril'",
+          "wp_id": 4893,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            839,
+            853
+          ],
+          "directives": [
+            "name:'Eriril'",
+            "base-object:hafted:Quarterstaff",
+            "level:15",
+            "weight:150",
+            "cost:20000",
+            "alloc:5:20 to 100",
+            "attack:1d9:13:15",
+            "armor:0:0",
+            "flags:SEE_INVIS",
+            "values:INT[4] | WIS[4] | LIGHT[1] | RES_LIGHT[1]",
+            "slay:EVIL_2",
+            "act:DETECT_OBJECTS",
+            "time:50+d50",
+            "desc:The radiant golden staff of an Istar of legend, this wizard's companion",
+            "desc: grants keen sight and clear knowledge of many hidden things."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L839-L853",
+            "lib/gamedata/activation.txt#L483-L489"
+          ]
+        },
+        {
+          "identity": "hafted:quarterstaff-nar-i-vagil",
+          "item": "Quarterstaff 'Nar-i-vagil'",
+          "wp_id": 4894,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            825,
+            837
+          ],
+          "directives": [
+            "name:'Nar-i-vagil'",
+            "base-object:hafted:Quarterstaff",
+            "level:20",
+            "weight:150",
+            "cost:70000",
+            "alloc:5:20 to 80",
+            "attack:1d9:10:20",
+            "armor:0:0",
+            "values:INT[4] | RES_FIRE[1] | RES_POIS[1]",
+            "brand:FIRE_3",
+            "slay:ANIMAL_2",
+            "desc:Named for a fiery star and set with priceless gems bearing mystic",
+            "desc: auras of protection and thought."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L825-L837"
+          ]
+        },
+        {
+          "identity": "hafted:quarterstaff-of-olorin",
+          "item": "Quarterstaff of Olórin",
+          "wp_id": 4897,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            855,
+            875
+          ],
+          "directives": [
+            "name:of Olórin",
+            "base-object:hafted:Quarterstaff",
+            "level:20",
+            "weight:150",
+            "cost:130000",
+            "alloc:1:30 to 100",
+            "attack:2d9:10:13",
+            "armor:0:0",
+            "flags:HOLD_LIFE | SEE_INVIS",
+            "values:INT[4] | WIS[4] | RES_FIRE[1] | RES_NETHER[1]",
+            "brand:FIRE_3",
+            "slay:DEMON_5",
+            "slay:EVIL_2",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "act:PROBING",
+            "time:20",
+            "desc:A staff tall and sturdy, borne of old by Gandalf.  Rough-hewn runes that",
+            "desc: invoke the element of Earth stand bold upon its gnarled surface, and no",
+            "desc: creature who lives in the shadow of mountains can withstand the blows it",
+            "desc: deals."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L855-L875",
+            "lib/gamedata/activation.txt#L754-L760"
+          ]
+        },
+        {
+          "identity": "hafted:two-handed-great-flail-thunderfist",
+          "item": "Two-Handed Great Flail 'Thunderfist'",
+          "wp_id": 4891,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            789,
+            806
+          ],
+          "directives": [
+            "name:'Thunderfist'",
+            "base-object:hafted:Two-Handed Great Flail",
+            "level:45",
+            "weight:300",
+            "cost:160000",
+            "alloc:3:45 to 127",
+            "attack:3d9:5:18",
+            "armor:0:0",
+            "flags:PROT_FEAR | ",
+            "values:STR[4] | CON[3] | RES_ELEC[1] | RES_FIRE[1] | RES_DARK[1]",
+            "brand:ELEC_3",
+            "brand:FIRE_3",
+            "slay:ANIMAL_2",
+            "slay:TROLL_3",
+            "slay:ORC_3",
+            "desc:The long-lost weapon of Kzurin, Dwarven champion of ancient Belegost",
+            "desc: Runes of strength adorn its handle, and flames and sparks roar and",
+            "desc: crackle around its massive head."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L789-L806"
+          ]
+        },
+        {
+          "identity": "hafted:whip-of-gothmog",
+          "item": "Whip of Gothmog",
+          "wp_id": 4883,
+          "kind": "fixed-artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            701,
+            721
+          ],
+          "directives": [
+            "name:of Gothmog",
+            "base-object:hafted:Whip",
+            "level:60",
+            "weight:90",
+            "cost:25000",
+            "alloc:4:60 to 127",
+            "attack:6d3:13:15",
+            "armor:0:0",
+            "flags:AGGRAVATE",
+            "act:FIRE_BALL",
+            "time:15",
+            "values:STR[3] | INT[-3] | DEX[-3] | WIS[-3] | LIGHT[1]",
+            "values:RES_FIRE[3] | RES_ELEC[1] | RES_DARK[1]",
+            "brand:FIRE_3",
+            "slay:ANIMAL_2",
+            "slay:DRAGON_5",
+            "slay:TROLL_3",
+            "slay:GIANT_3",
+            "desc:A great crackling Balrog's whip of flame, this weapon could bring",
+            "desc: even Ungoliant to heel."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L701-L721",
+            "lib/gamedata/activation.txt#L918-L924"
+          ]
+        }
+      ]
     },
     {
       "class": "Polearms",
@@ -29504,14 +30370,14 @@
     }
   ],
   "queue_next": [
-    "Hafted Weapons and Polearms",
+    "Polearms",
     "Spells (163 class-specific records)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "Thirty fixed Swords drafts verified in WordPress QA edit and rendered contexts, with a source-backed overview and scoped sidebar. Cumulative native details: 478; separate approved enhancement tracked independently. No gameplay or production changes.",
+  "verification": "Hafted Weapons: 13 ordinary and 14 fixed drafts, verified in WordPress QA edit and rendered contexts with source-backed overview and scoped sidebar. Mighty Hammer backing record was excluded as a separate ordinary entry; Grond is cataloged once. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -30619,9 +31485,9 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Fixed Swords",
-    "linked_drafts": 30,
-    "sidebar_content_hash": "0cd6d4cf1c47d2d9dff5e56d9f904b0af36bdbd4",
+    "title": "Hafted Weapons",
+    "linked_drafts": 27,
+    "sidebar_content_hash": "68e95764d94216423a3166eb9876793a850b9182",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18"
   },
