@@ -101,7 +101,7 @@ These requirements supersede earlier conflicting interaction or frame styling gu
 
 ## Shared article metadata
 
-- Use the shared **Wiki Article Metadata** template part for the divider and metadata row: Views at the left and Last updated at the right. **Welcome to AngbandOS** uses the same row on the Wiki homepage. Retain the existing non-home utility page exclusions. Use the editorial content date, not the date of a layout-only edit.
+- Use the shared **Wiki Article Metadata** template part for the divider and metadata row: Views at the left and Last updated at the right. **Welcome to AngbandOS** uses the same row on the Wiki homepage. Retain the existing non-home utility page exclusions. Use the recorded editorial content date, not the date of a layout-only edit. If no editorial date is recorded, follow the [display-only current date and time fallback](wiki-article-versioning.md#date-based-metadata-all-other-wiki-sections). Preserve existing dates, source badges, and the counter.
 
 ## Catalog Detail tables
 

@@ -39,4 +39,6 @@ Implementation and migration are separate from approval of this standard. Do not
 
 ## Date-based metadata: all other Wiki sections
 
-Store the last substantive article update as a date independently of the original publication date. Show that date per article. A verification-only pass does not change the update date. Use an explicit unknown value when necessary; do not invent one or apply commit badges to these sections.
+Store the last substantive article update as a date independently of the original publication date. Show that date per article. A verification-only pass does not change the update date. Leave missing editorial dates unset; do not invent a stored date or apply commit badges to these sections.
+
+When the shared article footer would otherwise say “Last updated: Not recorded,” display the current date and time at page load in the reader’s browser time zone. This presentation-only fallback does not set or change article metadata, a recorded update date, a source commit, or a verification checkpoint.
