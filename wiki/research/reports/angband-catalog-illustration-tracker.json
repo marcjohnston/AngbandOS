@@ -876,8 +876,122 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "New independent original illustration of Wizard's Tome of Power for AngbandOS Wiki. A single substantial tall antique closed grimoire with thick folio edges, four deeply ribbed bands on spine, one inset engraved whirl of tight nested arcs in a central oval medallion symbolizing Mana Storm, two elegant side clasps. Deep contrast in the rubbed leather, truly substantial and imposing. No magical effects outside the book. The attached approved lantern is used STRICTLY for the crisp hard pencil line quality and Renaissance da Vinci notebook shading, not for composition or subject; do not draw a lantern. In matched dark warm sepia and palest warm parchment highlights, tightly controlled very short hard pencil crosshatching, no broad charcoal smudge, crisp anchored light and dark contours and clean readable silhouette as a 220px article figure. No saturated color or cold gray. One self contained isolated drawing, full subject and generous clear square padding, true transparent PNG around silhouette. No paper, off-white matte, outer frame, lettering, generated title, props under it, drop shadow, dust, floating sparkles, or stray strokes outside the silhouette. Inside page diagrams no legible lettering. Warm subdued graphite and material, not glossy, not painterly."
       }
+    },
+    {
+      "title": "Boots",
+      "page_id": 2671,
+      "media_id": 4962,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-boots.png",
+      "master_commit": "9d8d565b36ef03f8db8acace031ea72878571b32",
+      "master_sha256": "39972389dbd7413c869ecfb915eff090920ef2a7520ef1307fce39d20630607b",
+      "master_blob": "fcc044e9ecdc21757fe8a19133824f843c6e31ec",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create a new original Angband Catalog featured illustration of Boots. Represent the entire category by an upright tall well-worn medieval leather travel boot, separate low open leather sandal lying in front, nicely grouped as a cohesive object study, crossed diagonal compositions and no duplicate pairs. The supplied lantern is ONLY a short, crisp, hard-pencil and tight crosshatching style reference; do not include a lantern. Renaissance Leonardo da Vinci notebook object study in warm sepia, strong fine structural contours, nuanced light on the material, no wet ink or smudges, tight contrast, readable at 220px. Center isolated full objects in compact composition with safe margins, true transparent background and holes. No ground, props, feet, decoration outside silhouettes, texture background, lettering, frame, shadow, particles, or unanchored marks. Fully sepia, no color accent. Do not draw anything outside the footwear."
+      }
+    },
+    {
+      "title": "Pair of Ethereal Slippers",
+      "page_id": 3057,
+      "media_id": 4968,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-pair-of-ethereal-slippers.png",
+      "master_commit": "9d8d565b36ef03f8db8acace031ea72878571b32",
+      "master_sha256": "c0b8c4687b823ce8524ee816956b62569802f5fe6d321441d2f7496540d9dc92",
+      "master_blob": "e6c182874822e24738d96da54dc73da4dfe10d94",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create a new original Angband Catalog featured illustration of Pair of Ethereal Slippers. Two delicate low Elvish walking slippers in reality-inspired stitched fabric with slender leaf-point toes, subtle embroidered leaf lines, tiny softly turned-edge heels, fine folded cloth texture. Slight asymmetric three-quarter top view, one pointed forward and one turned diagonally. Airy but whole objects; no glow, levitation, smoke or trails. The supplied lantern is ONLY a short, crisp, hard-pencil and tight crosshatching style reference; do not include a lantern. Renaissance Leonardo da Vinci notebook object study in warm sepia, strong fine structural contours, nuanced light on the material, no wet ink or smudges, tight contrast, readable at 220px. Center isolated full objects in compact composition with safe margins, true transparent background and holes. No ground, props, feet, decoration outside silhouettes, texture background, lettering, frame, shadow, particles, or unanchored marks. Fully sepia, no color accent. Do not draw anything outside the footwear."
+      }
+    },
+    {
+      "title": "Pair of Iron Shod Boots",
+      "page_id": 3055,
+      "media_id": 4964,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-pair-of-iron-shod-boots.png",
+      "master_commit": "9d8d565b36ef03f8db8acace031ea72878571b32",
+      "master_sha256": "bc4fe3ef0beac9f2472037a6619dd608d210c2b9b1ce57bd1060d2fc22a44061",
+      "master_blob": "8c404d8196c3af62aa5286e75206bebeee716151",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create a new original Angband Catalog featured illustration of Pair of Iron Shod Boots. Pair of well-worn dark leather mid-calf boots reinforced with riveted rough solid iron toe plates and heel wraps, straightforward real historic construction, rounded toe not pointed, broad thick low soles. One boot diagonal side profile, one partially behind it. The supplied lantern is ONLY a short, crisp, hard-pencil and tight crosshatching style reference; do not include a lantern. Renaissance Leonardo da Vinci notebook object study in warm sepia, strong fine structural contours, nuanced light on the material, no wet ink or smudges, tight contrast, readable at 220px. Center isolated full objects in compact composition with safe margins, true transparent background and holes. No ground, props, feet, decoration outside silhouettes, texture background, lettering, frame, shadow, particles, or unanchored marks. Fully sepia, no color accent. Do not draw anything outside the footwear."
+      }
+    },
+    {
+      "title": "Pair of Leather Boots",
+      "page_id": 3054,
+      "media_id": 4963,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-pair-of-leather-boots.png",
+      "master_commit": "9d8d565b36ef03f8db8acace031ea72878571b32",
+      "master_sha256": "1fa43b10b281f087401ad1b7cf50f8cf49c820c09a6bb67bc895644ab3dfeea1",
+      "master_blob": "85af6ebe68b1ed7e8eff6d6e1856a2699c1cbcf6",
+      "width": 1278,
+      "height": 1231,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create a new original Angband Catalog featured illustration of Pair of Leather Boots. Pair of flexible calf-high plain leather boots, paired in front three-quarter view with clearly visible laces running cleanly up the leg, folded cuff, rounded soft toes, subtle creases and small stacked heel. Supple leather with no metallic plates and no buckles. The supplied lantern is ONLY a short, crisp, hard-pencil and tight crosshatching style reference; do not include a lantern. Renaissance Leonardo da Vinci notebook object study in warm sepia, strong fine structural contours, nuanced light on the material, no wet ink or smudges, tight contrast, readable at 220px. Center isolated full objects in compact composition with safe margins, true transparent background and holes. No ground, props, feet, decoration outside silhouettes, texture background, lettering, frame, shadow, particles, or unanchored marks. Fully sepia, no color accent. Do not draw anything outside the footwear."
+      }
+    },
+    {
+      "title": "Pair of Leather Sandals",
+      "page_id": 3052,
+      "media_id": 4969,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-pair-of-leather-sandals.png",
+      "master_commit": "9d8d565b36ef03f8db8acace031ea72878571b32",
+      "master_sha256": "7bd5be759ee8d35272ba30f8577b2491b276ac90ed02c55b07ae899130cc3edb",
+      "master_blob": "c933c43b2771007283a98a0ef1a1dd44bf6b7264",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create a new original Angband Catalog featured illustration of Pair of Leather Sandals. A genuine open pair of sturdy medieval walking sandals laid side by side at gentle diagonals, seen from slightly above. Flat sturdy dark leather soles, bare heel and exposed toes in genuine transparent openings, soft thin calfskin ties cross the foot and loop around the ankle. Footwear only, no feet, no boots or shoe uppers. The supplied lantern is ONLY a short, crisp, hard-pencil and tight crosshatching style reference; do not include a lantern. Renaissance Leonardo da Vinci notebook object study in warm sepia, strong fine structural contours, nuanced light on the material, no wet ink or smudges, tight contrast, readable at 220px. Center isolated full objects in compact composition with safe margins, true transparent background and holes. No ground, props, feet, decoration outside silhouettes, texture background, lettering, frame, shadow, particles, or unanchored marks. Fully sepia, no color accent. Do not draw anything outside the footwear."
+      }
+    },
+    {
+      "title": "Pair of Mithril Shod Boots",
+      "page_id": 3056,
+      "media_id": 4966,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-pair-of-mithril-shod-boots.png",
+      "master_commit": "9d8d565b36ef03f8db8acace031ea72878571b32",
+      "master_sha256": "0396a3618970766a6997a86096ddfb527ad9f35362bbafeb022f0c658281ab8c",
+      "master_blob": "c2616676ad4c3641cca4ad45ad5bab724b093f0f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Create a new original Angband Catalog featured illustration of Pair of Mithril Shod Boots. Pair of stout dwarven-made walking boots designed for long marches. Pale, closely fitted forged mithril reinforcement at toe and heel, contrasting dark braided leather upper, marks from former use, compact broad shape and deep broad soles, expertly finished seams. One boot standing and the other rotated for a three-quarter side view. All highlights strictly neutral sepia without silver-blue tint. The supplied lantern is ONLY a short, crisp, hard-pencil and tight crosshatching style reference; do not include a lantern. Renaissance Leonardo da Vinci notebook object study in warm sepia, strong fine structural contours, nuanced light on the material, no wet ink or smudges, tight contrast, readable at 220px. Center isolated full objects in compact composition with safe margins, true transparent background and holes. No ground, props, feet, decoration outside silhouettes, texture background, lettering, frame, shadow, particles, or unanchored marks. Fully sepia, no color accent. Do not draw anything outside the footwear."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Boots category and its first entries, in Catalog TOC order."
+  "next_in_order": "Pair of Steel Shod Boots, then the six fixed artifacts under Boots."
 }
