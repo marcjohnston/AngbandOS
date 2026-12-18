@@ -2018,12 +2018,47 @@
     },
     {
       "name": "Gerband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 4073,
       "release_date": null,
       "research_files": [],
-      "latest_evidence_gap": "Player-submitted Ladder records independently establish playable 1.1.2 by 2006 (IDs 5506 and 6468); exact first release, author and claims from unavailable historical Gerbil BT Internet site not established; newer versions in secondary listing unverified.",
-      "last_checked": "2026-12-18"
+      "latest_evidence_gap": "Original distribution site and exact base revision not recovered. The secondary 2.6.1/1.5 listing is not corroborated by a primary artifact. Verified 1.1.2 and Enhanced 2.1.2 in player dumps; author confirms identity and differentiated gameplay.",
+      "last_checked": "2026-12-18",
+      "slug": "gerband",
+      "author": "The Cosmic Gerbil",
+      "parent_variant": "Classic ToME family; exact starting version unverified",
+      "description": "A historical ToME-family variant with its own races, classes, items, and wilderness dungeons.",
+      "current_version": "Gerband Enhanced 2.1.2 (verified in a surviving character sheet)",
+      "last_maintained_date": null,
+      "release_date_precision": "In public discussion by March 5, 2006; first release date unverified.",
+      "last_activity": "Developer discussion and confirmed play in 2006.",
+      "sources": [
+        {
+          "label": "The Cosmic Gerbil’s contemporary Gerband discussion",
+          "url": "https://forums.te4.org/viewtopic.php?t=7204"
+        },
+        {
+          "label": "Gerband 1.1.2 character sheet",
+          "url": "https://angband.live/ladder-show.php?id=5506"
+        },
+        {
+          "label": "Gerband Enhanced 2.1.2 character sheet and play discussion",
+          "url": "https://angband.live/ladder-show.php?id=5842"
+        },
+        {
+          "label": "June 2006 Gerband 1.1.2 Ladder entry",
+          "url": "https://angband.live/ladder-browse.php?e=+&o=110"
+        }
+      ],
+      "notable_differences": [
+        "Playable character choices - Reports preserve a Grue Wizard in Gerband 1.1.2 and a Foxan Hologram Ninja in Gerband Enhanced 2.1.2. These are examples from separate builds, not a full roster.",
+        "A wilderness with side dungeons - The developer described the Caves of Ceitar as a depth-11-to-30 branch reached overland, with the journey itself posing a risk. A surviving run recorded reaching its lowest floor and also exploring the Swamp.",
+        "A familiar endgame amid new content - Despite altered characters, items and adventure locations, an Enhanced record still identifies defeating Morgoth as its victory."
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4073&preview=true",
+      "current_maintainer": null,
+      "official_website": null,
+      "classification": "Historical ToME-family variant"
     },
     {
       "name": "GilAngband",
@@ -6057,10 +6092,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 133,
-    "linked_profiles": 133,
-    "latest_batch": "batch_56",
-    "verified": "133 linked QA profiles. Both new drafts verified exact and REST-rendered; parent and sidebar links verified. No archived binary/browser tests or production changes."
+    "canonical_children": 134,
+    "linked_profiles": 134,
+    "latest_batch": "batch_57",
+    "verified": "134 linked QA profiles. Verified Gerband draft raw and rendered, plus scoped exact directory and sidebar readback. No archived binary or production testing."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -6926,5 +6961,27 @@
       "Markdowns/wiki-wordpress-rendering-standard.md": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
     },
     "verification": "133 linked QA profiles. Both new drafts verified exact and REST-rendered; parent and sidebar links verified. No archived binary/browser tests or production changes."
+  },
+  "batch_57": {
+    "scope": "Gerband; first-party developer discussion connected to two played builds",
+    "page_ids": [
+      4073
+    ],
+    "sidebar_content_hash_at_write": "9c468bdaf4954408416905c54a3652c1addfd9db",
+    "standards": {
+      "Markdowns/angbandos-master-standards-index.md": "c522d4fc128cb66899096940590eecae63975886",
+      "Markdowns/github-and-source-control-strategy.md": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "Markdowns/wiki-asset-namespace-standard.md": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059",
+      "Markdowns/wiki-color-standard.md": "0b7c7eee215ebd1a852ee739036fae8407f16c65",
+      "Markdowns/wiki-design-standard.md": "9b6b1ca6c5f3b49e4589527feaff96fcf63170b1",
+      "Markdowns/angband-flavors.md": "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "Markdowns/wiki-angband-flavors.md": "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "Markdowns/wiki-research-standards.md": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+      "Markdowns/wiki-table-of-contents-standard.md": "9a2480d666c45a6ce61aec1ed97c8689cc331b9c",
+      "Markdowns/wiki-content-and-publishing-architecture.md": "494b0ca384d7544416d7ff86e7b2c6813c036c2e",
+      "Markdowns/wiki-article-versioning.md": "796f49f4d4b6588c3cdccac12c743364465161d0",
+      "Markdowns/wiki-wordpress-rendering-standard.md": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+    },
+    "verification": "134 linked QA profiles. Verified Gerband draft raw and rendered, plus scoped exact directory and sidebar readback. No archived binary or production testing."
   }
 }
