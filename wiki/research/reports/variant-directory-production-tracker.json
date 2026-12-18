@@ -49,7 +49,7 @@
     "open_identity_checks": [
       "PernAngband and classic ToME are successor names for the same project unless evidence warrants distinct version treatment.",
       "Tales of Maj’Eyal is a later rewrite; record its project relationship rather than treating it as a direct fork.",
-      "Do not automatically collapse Neoband and Neo Angband, QAngband and QuAngband, or similar strings.",
+      "Neoband and Neo Angband require separate evidence. QuAngband is Quest Angband, not John Spetz’s QAngband; distinct sources and linked profiles verified.",
       "Resolve patch archives, alternate names, modes, baseline and out-of-scope ancestors before creating duplicate or unsupported articles.",
       "Gensouband is the renamed Touhou Hengband; translated repo is not a separate game.",
       "The static genealogy image is separate and must not be modified."
@@ -62,6 +62,11 @@
       {
         "name": "Frog-knows",
         "basis": "vanilla release milestone, not a separate variant"
+      },
+      {
+        "name": "OmnibandTk",
+        "basis": "Distribution containing four separate Tcl/Tk ports, not a fifth game.",
+        "source": "https://github.com/NickMcConnell/AngbandPlus/tree/f240e049dcb422aca3ae45dfee3ca81b82705d67"
       }
     ]
   },
@@ -3834,8 +3839,8 @@
     },
     {
       "name": "QAngband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 3410,
       "release_date": null,
       "research_files": [],
       "identity_research": {
@@ -3845,7 +3850,37 @@
           "https://github.com/NickMcConnell/AngbandPlus/blob/QAngband/README",
           "https://github.com/NickMcConnell/AngbandPlus/blob/QuAngband/LIB/FILE/NEWS.TXT"
         ]
-      }
+      },
+      "release_date_precision": "First public release unverified",
+      "author": "John “Johann” Spetz",
+      "current_maintainer": null,
+      "last_documented_maintainer": "John “Johann” Spetz",
+      "current_version": "1.4.2 (latest version in the preserved change notes)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "PC Angband 1.4",
+      "archive_commit": "873300947305062d19cbc8de6db87b2ca467c289",
+      "description": "A DOS variant of PC Angband with a dedicated ammunition quiver and new uses for Charisma.",
+      "notable_differences": [
+        "Ammunition quiver - Wield ammunition into its own slot and fire it with a dedicated command. Removing the launcher lets eligible ammunition be thrown from that slot instead.",
+        "Charisma and magic - The variant gives Charisma a role beyond trading: Charisma and character level can extend some temporary magical effects. Speed and invulnerability receive smaller bonuses than effects such as temporary resistance.",
+        "Save compatibility - The author documented moving saves between the two DOS builds, with caveats: ammunition returns to the pack, and the new wall-building rod and invulnerability potion do not carry over as usable items."
+      ],
+      "sources": [
+        {
+          "label": "Author, source base and save compatibility",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/873300947305062d19cbc8de6db87b2ca467c289/OTHER/README.1ST"
+        },
+        {
+          "label": "Version notes, quiver and Charisma rules",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/873300947305062d19cbc8de6db87b2ca467c289/OTHER/NEW2QANG.DOC"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3410&preview=true",
+      "last_checked": "2026-12-18",
+      "aliases": [
+        "Quiver Angband"
+      ]
     },
     {
       "name": "Quest Angband",
@@ -3865,7 +3900,7 @@
       "last_maintained_date": null,
       "classification": "Historical variant",
       "parent_variant": "Angband 2.8.2",
-      "earliest_public_evidence": "The archived Quest Angband splash credits Heino Vander Sanden, and the random quest source carries his name. The contemporary FAQ calls the project Quangband and lists 2.8.2b; the preserved splash says 2.8.2 without the suffix. Neither identifies a verified first download date. A separately indexed QAngband archive contains a DOS build README signed by Charles Teague, so the similar label alone does not justify merging them.",
+      "earliest_public_evidence": "The archived Quest Angband splash credits Heino Vander Sanden, and the random quest source carries his name. The contemporary FAQ calls the project Quangband and lists 2.8.2b; the preserved splash says 2.8.2 without the suffix. Neither identifies a verified first download date. Spetz’s archived documentation independently identifies QAngband as Quiver Angband on PC Angband 1.4, not this project.",
       "repository_url": null,
       "website_url": null,
       "description": "A historical Angband branch that adds randomly assigned monster hunts at particular dungeon depths.",
@@ -3885,10 +3920,14 @@
         {
           "label": "Contemporary FAQ entry for Quangband",
           "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        },
+        {
+          "label": "Quiver Angband author notes (distinguishes the two projects)",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/873300947305062d19cbc8de6db87b2ca467c289/OTHER/NEW2QANG.DOC"
         }
       ],
       "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2098&preview=true",
-      "last_checked": "2026-12-17",
+      "last_checked": "2026-12-18",
       "verified_scope": "Primary source or release evidence and exact QA drafts and links verified; no signed-in visual or gameplay test."
     },
     {
@@ -5064,6 +5103,74 @@
         "archive": "https://nickmcconnell.github.io/AngbandPlus/omnibandtk.html"
       },
       "scope_note": "Distinct versioned GUI port. OmnibandTk 1.5 is the bundle preserving these four ports, not a fifth game. Archive commit date does not establish original release or maintenance."
+    },
+    {
+      "name": "SillyBand",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3411,
+      "release_date": null,
+      "release_date_precision": "First public release unverified",
+      "author": "Ryan Bastic",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Ryan Bastic",
+      "current_version": "0.1.0 (preserved version)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Angband 2.8.3",
+      "archive_commit": "85d2ba12eebd8a8b254c87f519dd9f4f60629dcb",
+      "description": "A small Angband 2.8.3 fork that moved some equipment and stat gains earlier and added new item and monster ideas.",
+      "notable_differences": [
+        "Earlier equipment and growth - The changelog moves poison-resistance and speed rings to shallower levels, lowers their base prices, and staggers where different stat-gain potions begin to appear.",
+        "Reworked items - Amulets of Brilliance affect both Intelligence and Wisdom. The new clay oil lamp is an inexpensive alternative to brass with less fuel capacity.",
+        "More than a rename - The fork includes new items and monsters alongside changes to class starting gear and stronger wands."
+      ],
+      "sources": [
+        {
+          "label": "Preserved title screen and author credit",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/85d2ba12eebd8a8b254c87f519dd9f4f60629dcb/lib/file/news.txt"
+        },
+        {
+          "label": "Changes from vanilla Angband 2.8.3",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/85d2ba12eebd8a8b254c87f519dd9f4f60629dcb/changes.txt"
+        },
+        {
+          "label": "Amulet of Brilliance in the shipped data",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/85d2ba12eebd8a8b254c87f519dd9f4f60629dcb/lib/edit/k_info.txt#L1210-L1216"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3411&preview=true",
+      "last_checked": "2026-12-18"
+    },
+    {
+      "name": "Yin-YAngband",
+      "research_files": [],
+      "disposition": "qa-draft-linked",
+      "wp_id": 3409,
+      "release_date": null,
+      "release_date_precision": "First public release unverified",
+      "author": "Dag Arneson",
+      "current_maintainer": null,
+      "last_documented_maintainer": "Dag Arneson",
+      "current_version": "1.0 (preserved version)",
+      "last_maintained_date": null,
+      "classification": "Historical variant",
+      "parent_variant": "Angband 2.8.3",
+      "archive_commit": "7676e63de71f8fc2f2522a276fce0cbda010baea",
+      "description": "A fork of Angband 2.8.3 that adds a randomized Mutant race, portable mana storage and more unusual rooms.",
+      "notable_differences": [
+        "Mutant characters - The new race rolls its stat modifiers and skills and can receive random resistances, sustains or other traits.",
+        "Mana batteries - Characters can store and retrieve mana using portable batteries. The shared magical-item commands can also be used with rods, wands and staves.",
+        "Dungeon generation - The author added circular rooms and made unusual rooms, pits and vaults more common. The README also credits Keldon Jones for the monster AI added to the fork."
+      ],
+      "sources": [
+        {
+          "label": "Author, version, and shipped gameplay changes",
+          "url": "https://github.com/NickMcConnell/AngbandPlus/blob/7676e63de71f8fc2f2522a276fce0cbda010baea/README"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3409&preview=true",
+      "last_checked": "2026-12-18"
     }
   ],
   "batch_1": {
@@ -5107,10 +5214,10 @@
   },
   "last_qa_verification": {
     "date": "2026-12-18",
-    "canonical_children": 112,
-    "linked_profiles": 112,
-    "latest_batch": "batch_49",
-    "verified": "112 linked Wiki QA profiles. Four Tim Baker Tcl/Tk ports verified as separate builds under one preservation bundle; four drafts verified in edit and view context, exact scoped sidebar and directory read back. Archived binaries and signed-in layout not tested."
+    "canonical_children": 115,
+    "linked_profiles": 115,
+    "latest_batch": "batch_50",
+    "verified": "115 linked profiles, including three new historical variants. QAngband and Quest Angband explicitly distinguished. New drafts, scoped navigation, and corrected Quest Angband cross-link verified; no archive binary, signed-in browser or production test."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5860,5 +5967,18 @@
     "sidebar_content_hash_at_write": "2d0441f9e3a9cacb559efc266b9fd3c0508baca2",
     "verification": "112 linked Wiki QA profiles. Four Tim Baker Tcl/Tk ports verified as separate builds under one preservation bundle; four drafts verified in edit and view context, exact scoped sidebar and directory read back. Archived binaries and signed-in layout not tested.",
     "source_archive_commit": "f240e049dcb422aca3ae45dfee3ca81b82705d67"
+  },
+  "batch_50": {
+    "scope": "QAngband, SillyBand, Yin-YAngband; Quest Angband cross-reference",
+    "page_ids": [
+      3411,
+      3410,
+      3409
+    ],
+    "updated_existing_page_ids": [
+      2098
+    ],
+    "sidebar_content_hash_at_write": "e02005d97fc1674549439e8d5c88d66cec76725c",
+    "verification": "115 linked profiles, including three new historical variants. QAngband and Quest Angband explicitly distinguished. New drafts, scoped navigation, and corrected Quest Angband cross-link verified; no archive binary, signed-in browser or production test."
   }
 }
