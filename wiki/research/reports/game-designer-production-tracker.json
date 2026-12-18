@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "f34895a4117a845faeee012da3c596379463a3b2"
+    "qa_sidebar_content_hash": "71ea3b05e77c77a3920bef6b307ecb13f076d26d"
   },
   "entries": [
     {
@@ -5040,6 +5040,150 @@
       ],
       "configuration_type": "Conditionals",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Conditional Scripts",
+      "wp_id": 3378,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3378&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-scripts/",
+      "SourceCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "VerifiedCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "GeneratedDate": "2026-12-18T06:47:52.581Z",
+      "VerifiedDate": "2026-12-18T06:47:52.581Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ConditionalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalScriptGameConfiguration",
+        "ConditionalScript.ExecuteScript"
+      ],
+      "configuration_type": "Conditional Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Conditional Key",
+      "wp_id": 3380,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3380&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-scripts-conditional-key/",
+      "SourceCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "VerifiedCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "GeneratedDate": "2026-12-18T06:47:52.581Z",
+      "VerifiedDate": "2026-12-18T06:47:52.581Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ConditionalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalScriptGameConfiguration.ConditionalKey"
+      ],
+      "configuration_type": "Conditional Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "True Script Binding Keys",
+      "wp_id": 3379,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3379&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-scripts-true-script-binding-keys/",
+      "SourceCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "VerifiedCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "GeneratedDate": "2026-12-18T06:47:52.581Z",
+      "VerifiedDate": "2026-12-18T06:47:52.581Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ConditionalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalScriptGameConfiguration.TrueScriptBindingKeys"
+      ],
+      "configuration_type": "Conditional Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "False Script Binding Keys",
+      "wp_id": 3382,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3382&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-scripts-false-script-binding-keys/",
+      "SourceCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "VerifiedCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "GeneratedDate": "2026-12-18T06:47:52.581Z",
+      "VerifiedDate": "2026-12-18T06:47:52.581Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalScriptGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ConditionalScript.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core/SingletonRepository.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalScriptsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalScriptGameConfiguration.FalseScriptBindingKeys"
+      ],
+      "configuration_type": "Conditional Scripts",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Plurals",
+      "wp_id": 3377,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3377&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/plurals/",
+      "SourceCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "VerifiedCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "GeneratedDate": "2026-12-18T06:47:52.581Z",
+      "VerifiedDate": "2026-12-18T06:47:52.581Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PluralGameConfiguration.cs",
+        "AngbandOS.Core/Plural.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PluralsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "PluralGameConfiguration",
+        "Game.Pluralize"
+      ],
+      "configuration_type": "Plurals",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Plural Form",
+      "wp_id": 3381,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3381&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/plurals-plural-form/",
+      "SourceCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "VerifiedCommitSha": "da9aadf7c73f067f10342ad174dcf4d25d899490",
+      "GeneratedDate": "2026-12-18T06:47:52.581Z",
+      "VerifiedDate": "2026-12-18T06:47:52.581Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/PluralGameConfiguration.cs",
+        "AngbandOS.Core/Plural.cs",
+        "AngbandOS.Core/Game.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/PluralsMetadata.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "PluralGameConfiguration.PluralForm"
+      ],
+      "configuration_type": "Plurals",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -5049,15 +5193,15 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T06:17:29.415Z",
+    "last_checked": "2026-12-18T06:47:52.581Z",
     "latest_batch": {
       "types": [
-        "Conditional Widgets",
-        "Conditionals"
+        "Conditional Scripts",
+        "Plurals"
       ],
-      "article_count": 12,
-      "sidebar_hash": "53b32479ba019ba4fabaa0c79142e94d0a64a860",
-      "source_commit": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "article_count": 6,
+      "sidebar_hash": "71ea3b05e77c77a3920bef6b307ecb13f076d26d",
+      "source_commit": "da9aadf7c73f067f10342ad174dcf4d25d899490",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -5084,10 +5228,10 @@
           "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
         }
       ],
-      "scope": "Exact QA draft and sidebar/index readback, including rendered breadcrumbs and property tables. Live engine, signed-in browser layout, deployed behavior and native WordPress metadata not tested."
+      "scope": "QA draft parent/template/slug and raw/rendered readback, exact scope-limited navigation. No live engine, signed-in browser layout, or WordPress custom metadata verification."
     },
-    "type_count": 39,
-    "property_count": 163
+    "type_count": 41,
+    "property_count": 167
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -5734,6 +5878,30 @@
       "editor_order": [
         "Enabled Names"
       ]
+    },
+    "Conditional Scripts": {
+      "overview": 3378,
+      "property_pages": [
+        3380,
+        3379,
+        3382
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Conditional Key",
+        "True Script Binding Keys",
+        "False Script Binding Keys"
+      ]
+    },
+    "Plurals": {
+      "overview": 3377,
+      "property_pages": [
+        3381
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Plural Form"
+      ]
     }
   },
   "verification_notes": {
@@ -5863,7 +6031,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "f27c51af9fa73b71c9e511e256db228d87467699",
+    "last_compared_pin": "da9aadf7c73f067f10342ad174dcf4d25d899490",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
