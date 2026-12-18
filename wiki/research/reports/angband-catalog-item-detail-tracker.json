@@ -10866,6 +10866,203 @@
             "src/player-calcs.c#L686-L726"
           ]
         }
+      ],
+      "angbandos_additions": [
+        {
+          "item": "Charisma",
+          "kind": "AngbandOS addition requested by owner",
+          "wp_id": 4061,
+          "status": "draft",
+          "planned_path": "/angband-catalog/abilities/charisma/",
+          "abbreviation": "CHA",
+          "is_native_angband_4_2_6": false,
+          "source_commit": "5492361c122c83088b45f0bc7673e8cc60bedfbc",
+          "source_anchors": [
+            {
+              "label": "Charisma, player display, and casting refresh",
+              "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Abilities/CharismaAbility.cs#L9-L33"
+            },
+            {
+              "label": "Charisma price adjustment table",
+              "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Abilities/Ability.cs#L89-L100"
+            },
+            {
+              "label": "Lookup by score tier",
+              "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Abilities/Ability.cs#L296-L305"
+            },
+            {
+              "label": "Charisma bonuses and effective score tiers",
+              "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Game.cs#L3478-L3514"
+            },
+            {
+              "label": "Shop price calculation",
+              "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Models/Store.cs#L538-L605"
+            },
+            {
+              "label": "Draining and restoring abilities",
+              "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Game.cs#L13123-L13176"
+            },
+            {
+              "label": "Charisma restoration",
+              "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Scripts/RestoreCharismaScript.cs#L17-L23"
+            }
+          ],
+          "pricing_tiers": [
+            [
+              "3",
+              "130%"
+            ],
+            [
+              "4",
+              "125%"
+            ],
+            [
+              "5",
+              "122%"
+            ],
+            [
+              "6",
+              "120%"
+            ],
+            [
+              "7",
+              "118%"
+            ],
+            [
+              "8",
+              "116%"
+            ],
+            [
+              "9",
+              "114%"
+            ],
+            [
+              "10",
+              "112%"
+            ],
+            [
+              "11",
+              "110%"
+            ],
+            [
+              "12",
+              "108%"
+            ],
+            [
+              "13",
+              "106%"
+            ],
+            [
+              "14",
+              "104%"
+            ],
+            [
+              "15",
+              "103%"
+            ],
+            [
+              "16",
+              "102%"
+            ],
+            [
+              "17",
+              "101%"
+            ],
+            [
+              "18/00–18/09",
+              "100%"
+            ],
+            [
+              "18/10–18/19",
+              "99%"
+            ],
+            [
+              "18/20–18/29",
+              "98%"
+            ],
+            [
+              "18/30–18/39",
+              "97%"
+            ],
+            [
+              "18/40–18/49",
+              "96%"
+            ],
+            [
+              "18/50–18/59",
+              "95%"
+            ],
+            [
+              "18/60–18/69",
+              "94%"
+            ],
+            [
+              "18/70–18/79",
+              "93%"
+            ],
+            [
+              "18/80–18/89",
+              "92%"
+            ],
+            [
+              "18/90–18/99",
+              "91%"
+            ],
+            [
+              "18/100–18/109",
+              "90%"
+            ],
+            [
+              "18/110–18/119",
+              "89%"
+            ],
+            [
+              "18/120–18/129",
+              "88%"
+            ],
+            [
+              "18/130–18/139",
+              "87%"
+            ],
+            [
+              "18/140–18/149",
+              "86%"
+            ],
+            [
+              "18/150–18/159",
+              "85%"
+            ],
+            [
+              "18/160–18/169",
+              "84%"
+            ],
+            [
+              "18/170–18/179",
+              "83%"
+            ],
+            [
+              "18/180–18/189",
+              "82%"
+            ],
+            [
+              "18/190–18/199",
+              "81%"
+            ],
+            [
+              "18/200–18/209",
+              "80%"
+            ],
+            [
+              "18/210–18/219",
+              "79%"
+            ],
+            [
+              "18/220+",
+              "78%"
+            ]
+          ],
+          "scope_note": "Current AngbandOS mechanic, not evidence of a deployed/default pack roster."
+        }
       ]
     },
     {

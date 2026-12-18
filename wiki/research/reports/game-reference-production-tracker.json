@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "parent_page": 1678,
   "queue_state": "qa-drafts-ready-for-editorial-review",
   "ledger_path": "wiki/research/reports/implementation-verification-ledger.json",
@@ -949,6 +949,52 @@
       "generated_date": "2026-12-17",
       "verified_date": "2026-12-17",
       "verification_scope": "Pinned AngbandOS dev source and current GamePack. Exact QA body and navigation readback. No live gameplay, signed-in browser rendering, or production deployment tested."
+    },
+    {
+      "title": "Haggling",
+      "ledger_id": "gr/haggling",
+      "page_id": 4062,
+      "state": "qa-draft-linked",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=4062&preview=true",
+      "sources": [
+        {
+          "label": "Buying and the fixed-price path",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L76-L106"
+        },
+        {
+          "label": "The purchase offer and accept prompt",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Scripts/PurchaseStoreItemScript.cs#L196-L211"
+        },
+        {
+          "label": "The sale offer and shopkeeper purse cap",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Scripts/SellScript.cs#L176-L198"
+        },
+        {
+          "label": "Displayed prices and the F marker",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Models/Store.cs#L167-L183"
+        },
+        {
+          "label": "Price adjustments",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Models/Store.cs#L538-L605"
+        },
+        {
+          "label": "Price refresh after Charisma changes",
+          "url": "https://github.com/marcjohnston/AngbandOS/blob/5492361c122c83088b45f0bc7673e8cc60bedfbc/AngbandOS.Core/Models/Store.cs#L627-L685"
+        },
+        {
+          "label": "Vanilla 4.2.6 buy and sell path",
+          "url": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/src/store.c#L1688-L1706"
+        },
+        {
+          "label": "Umoria counteroffers",
+          "url": "https://github.com/dungeons-of-moria/umoria/blob/3bf8abc4f76812810e59d738492c7b61fb8f1bb6/src/store.cpp#L398-L516"
+        }
+      ],
+      "source_commit_sha": "5492361c122c83088b45f0bc7673e8cc60bedfbc",
+      "verified_commit_sha": "5492361c122c83088b45f0bc7673e8cc60bedfbc",
+      "generated_date": "2026-12-18",
+      "verified_date": "2026-12-18",
+      "verification_scope": "Pinned source and QA draft, REST rendering, ordered index and sidebar readback. No browser gameplay or production deployment."
     },
     {
       "title": "Help",
@@ -2737,11 +2783,11 @@
     ]
   },
   "qa_reconciliation": {
-    "approved_titles": 69,
-    "linked_child_drafts": 69,
+    "approved_titles": 71,
+    "linked_child_drafts": 71,
     "qa_index_page_id": 1678,
-    "verified_date": "2026-12-17",
-    "source_revision_final_batch": "34e53cd9a49df95d83f5bbea8c257e24814895ed",
+    "verified_date": "2026-12-18",
+    "source_revision_final_batch": "5492361c122c83088b45f0bc7673e8cc60bedfbc",
     "status": "ready-for-editorial-review",
     "browser_rendering": "not-tested",
     "production": "unchanged",
@@ -2940,5 +2986,18 @@
       "framework_mechanics_source_unchanged": true,
       "native_reference": "https://github.com/angband/angband/blob/f3082213b73f3e463e3d0d60bff4b00462beae6e/lib/gamedata/ego_item.txt"
     }
+  },
+  "haggling_addition": {
+    "approved_message": "Sentinel_639fe81152c88191a5ff6d87793a6f16",
+    "scope_correction": "Sentinel_fa325f27e4d08191a91f779e900ad6c4",
+    "qa_id": 4062,
+    "previous_linked_children_including_sums_of_products": 70,
+    "verified_linked_children": 71,
+    "related_ids": [
+      2032,
+      2035,
+      4061
+    ],
+    "sidebar_hash": "86366d01ad5139fb4c3af5313c52e9589b074ec5"
   }
 }

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "scope": "Wiki QA Angband Catalog missing featured images in visible TOC order. Existing approved art is preserved.",
+  "entries": [
+    {
+      "title": "Abilities",
+      "page_id": 1801,
+      "media_id": 4064,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-abilities.png",
+      "master_commit": "9e3636583afdb994e9d3ef5c1f1a4e61e9e21115",
+      "master_sha256": "57a5cf09ce0bb434ef9967668c69af57b932467cb5d7dc5f91b8a238f48890d8",
+      "master_blob": "eb0da48a3a81255d02c23607da98d345f557c3df",
+      "width": 1254,
+      "height": 1254,
+      "alpha": "Generated alpha preserved, verified",
+      "palette": "All pixels map to the nine approved sepia tones. No named-color exception.",
+      "wp_validation": "Source image resized by neither side; downloaded WordPress PNG re-encoded but RGB and alpha verified pixel-identical; featured media read back in edit and view.",
+      "proof": "Visual inspection at intended scale on the actual Wiki parchment reference.",
+      "generation": {
+        "method": "built-in image generation; exact-palette PNG export",
+        "prompt": "Use case: historical editorial illustration for the Angband Catalog wiki, Abilities overview. Input reference is STYLE ONLY for hard short strokes / dark tight shading and crisp outline; do not render a lantern. Create an original square, transparent PNG of a single coherent medieval fantasy character-study vignette: a seasoned adventurer in plain leather and a short hood pushed back, shown chest-up in three-quarter profile, studying an open plain field journal held naturally in two hands. Steady outward posture and weathered thoughtful face; this is a study of the character rather than an inventory item or an isolated book. No readable lettering, decorative frame, emblems, scenery, additional objects, paper, drop shadow or opaque background. Entire silhouette including book and bust ends in clean natural contours, completely within frame, about 9% transparent clear margins, balanced for an article-right featured image around 220 px. Leonardo da Vinci hard graphite pencil and deep sepia charcoal, disciplined extremely short parallel hatch marks and small crosshatched patches, darkest contrast on cheek shadow, collar and book spine, not a single diffuse smudge, gradients, scattered flecks, stray lines or loose sketch construction marks outside the object. Restrict inks and fills to sepia only #FDF3E8 #F6EBE0 #F2E7DC #E9DED3 #D2C7BC #A2978C #797065 #595045 #40372D; no black or colored tint. Keep transparency truly alpha throughout exterior and natural gaps between fingers/book, no paste-up background. Sharp readable recognizable silhouette, high fidelity at full size. Full native square resolution."
+      },
+      "next_in_order": "Strength #3876"
+    }
+  ],
+  "updated": "2026-12-18"
+}
