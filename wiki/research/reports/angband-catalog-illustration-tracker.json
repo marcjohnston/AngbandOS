@@ -1693,10 +1693,105 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "Generate one original standalone antique fantasy codex illustration on the built-in transparent mode, featuring exactly the specified subject. The attached lantern is ONLY a tonal and fine pencil line-quality reference, not subject matter; ignore any stray marks in the reference. One low broad spiked iron crown or rough forged band from a medieval fantasy codex, decidedly industrial matte texture, asymmetrically hammered large studs, pointed cast prongs, thin iron rim with visible open interior. Stark and not precious. One ornamental crown, not a weapon. Hard graphite and sepia charcoal in a Leonardo da Vinci study manner, sharply defined contour, tightly spaced short hatch marks, dark contrast, materially convincing linework with no diffuse smudging, photographic gloss, or thick digital fills. No text, border, surface, floor, cast shadow, background texture, speckle, stray points or margin noise. Completely transparent blank canvas in a wide border, particularly all four corners; the object should occupy the central 72–80% and read clearly at 210 px. Keep exterior alpha completely zero. All tones stay warm-neutral sepia; no unrelated hues. High-resolution original raster, square or portrait."
       }
+    },
+    {
+      "title": "Jewel Encrusted Crown",
+      "page_id": 2949,
+      "media_id": 5446,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-jewel-encrusted-crown.png",
+      "master_commit": "3cafa965bfa89c5de8c8d061d83ed850f822fd78",
+      "master_sha256": "b60a09279e3250d5143eb0db7695f9a86471749bf134ff4f44b38ecda82c2fd2",
+      "master_blob": "1c91c08469a6a6e0dda7dd9a72b3d84dc02d5911",
+      "width": 1448,
+      "height": 1086,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone fantasy catalog specimen on truly transparent background, one centered item only. The attached lantern is ONLY a pencil stroke and tonal reference, not a composition, and disregard any stray particles on the reference. A royal Jewel Encrusted Crown: a heavy broad medieval circlet of pale engraved metal with chunky faceted cabochons and a repeating pattern of jewel settings in two staggered rows. Uncluttered rounded top silhouette, full open center, three-quarter view from just above. All gems distinguished by pencil value, never by color. Draw in antique Leonardo da Vinci–inspired warm-neutral sepia hard pencil and charcoal linework: sharp short hatch strokes, overlapping crosshatching, clean outer contour and negative spaces, strong small-size silhouette, no black digital fill, no diffuse smudges, no photographs or gloss. No lettering, scene, floor, cast shadows, mat, baked parchment, speckle, halo or backdrop. Blank margin at least 12% on every edge, and all four corners and interior open spaces fully transparent (true zero alpha). Sparse interior tonal variety only within the object. Native resolution transparent PNG."
+      }
+    },
+    {
+      "title": "Golden Crown of Gondor",
+      "page_id": 2945,
+      "media_id": 5443,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-golden-crown-of-gondor.png",
+      "master_commit": "3cafa965bfa89c5de8c8d061d83ed850f822fd78",
+      "master_sha256": "995a94a7d55c0ed684dd9c766574a0d6b45cfd88de43e0bc54946c42a0067671",
+      "master_blob": "b46767a9f8b736eadf822e60bfdad1dea16eb0bc",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone fantasy catalog specimen on truly transparent background, one centered item only. The attached lantern is ONLY a pencil stroke and tonal reference, not a composition, and disregard any stray particles on the reference. The Golden Crown of Gondor, a fine Elendil-inspired open winged fantasy circlet: a pair of feathered wings rise symmetrically from outer temple edges and curve back toward the open circlet. Finely beaded pale metal band, subtle small central bright jewel, three-quarter frontal view. Original invented design, not from a film costume. Subtle gleam from charcoal and pale sepia only. Draw in antique Leonardo da Vinci–inspired warm-neutral sepia hard pencil and charcoal linework: sharp short hatch strokes, overlapping crosshatching, clean outer contour and negative spaces, strong small-size silhouette, no black digital fill, no diffuse smudges, no photographs or gloss. No lettering, scene, floor, cast shadows, mat, baked parchment, speckle, halo or backdrop. Blank margin at least 12% on every edge, and all four corners and interior open spaces fully transparent (true zero alpha). Sparse interior tonal variety only within the object. Native resolution transparent PNG."
+      }
+    },
+    {
+      "title": "Iron Crown of Berúthiel",
+      "page_id": 2944,
+      "media_id": 5440,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-iron-crown-of-beruthiel.png",
+      "master_commit": "3cafa965bfa89c5de8c8d061d83ed850f822fd78",
+      "master_sha256": "107e29af545a4b600f5a31299cb151185e81085b375ab620624c0b40b777e769",
+      "master_blob": "8338798623bbf4e519295c04a2980da1d2002d63",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone fantasy catalog specimen on truly transparent background, one centered item only. The attached lantern is ONLY a pencil stroke and tonal reference, not a composition, and disregard any stray particles on the reference. The Iron Crown of Berúthiel, a dark thin sorceress-queen steel circlet, cold restrained leaflike swept silhouette, asymmetric narrow sweeping band, tiny obsidian-like graphite recess at center, geometric incisions and sharply pointed low central finial. Open top and pale graphite edges to separate dark metal, no spells, cats, or figure. Draw in antique Leonardo da Vinci–inspired warm-neutral sepia hard pencil and charcoal linework: sharp short hatch strokes, overlapping crosshatching, clean outer contour and negative spaces, strong small-size silhouette, no black digital fill, no diffuse smudges, no photographs or gloss. No lettering, scene, floor, cast shadows, mat, baked parchment, speckle, halo or backdrop. Blank margin at least 12% on every edge, and all four corners and interior open spaces fully transparent (true zero alpha). Sparse interior tonal variety only within the object. Native resolution transparent PNG."
+      }
+    },
+    {
+      "title": "Jewel Encrusted Crown of Númenor",
+      "page_id": 2950,
+      "media_id": 5445,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-jewel-encrusted-crown-of-numenor.png",
+      "master_commit": "3cafa965bfa89c5de8c8d061d83ed850f822fd78",
+      "master_sha256": "6a34cfdc365fcba35c7fdf7ac8d38b81468047b50951db0d5a6c02701f1005bf",
+      "master_blob": "fc0569cd3cd7fc8f2d5dc54ec20266a6f9061ad7",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone fantasy catalog specimen on truly transparent background, one centered item only. The attached lantern is ONLY a pencil stroke and tonal reference, not a composition, and disregard any stray particles on the reference. The Jewel Encrusted Crown of Númenor: a low broad seafaring-king crown of layered pale precious metal. Deeply incised stylized sea-wave patterns, substantial facets mounted in a small number of large vertical bezel settings, folded outer leaves along the top edge, open central space. Three-quarter view showing front and right. Distinct from a tall coronation tiara, all tones strictly sepia. Draw in antique Leonardo da Vinci–inspired warm-neutral sepia hard pencil and charcoal linework: sharp short hatch strokes, overlapping crosshatching, clean outer contour and negative spaces, strong small-size silhouette, no black digital fill, no diffuse smudges, no photographs or gloss. No lettering, scene, floor, cast shadows, mat, baked parchment, speckle, halo or backdrop. Blank margin at least 12% on every edge, and all four corners and interior open spaces fully transparent (true zero alpha). Sparse interior tonal variety only within the object. Native resolution transparent PNG."
+      }
+    },
+    {
+      "title": "Massive Iron Crown of Morgoth",
+      "page_id": 2943,
+      "media_id": 5441,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-massive-iron-crown-of-morgoth.png",
+      "master_commit": "3cafa965bfa89c5de8c8d061d83ed850f822fd78",
+      "master_sha256": "bcbaf460f6f810f570885d12d5d38fc05a157ac463c5cfaae4a3e95e61d8542e",
+      "master_blob": "a84a9b44e432a14439d30baf280f0980d0f4204d",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "New original standalone fantasy catalog specimen on truly transparent background, one centered item only. The attached lantern is ONLY a pencil stroke and tonal reference, not a composition, and disregard any stray particles on the reference. The Massive Iron Crown of Morgoth: monumental heavy forged charcoal iron open band with squared shoulders and immense plain thickness, broad and dark rather than decorative, no extra objects. Precisely TWO bright faceted pale gems present as the two remaining jewels, with a third vacant attachment socket distinctly empty. Restrained severe square contours, no face, costume, helmet, spikes or weapon. Fantasy artifact study. Draw in antique Leonardo da Vinci–inspired warm-neutral sepia hard pencil and charcoal linework: sharp short hatch strokes, overlapping crosshatching, clean outer contour and negative spaces, strong small-size silhouette, no black digital fill, no diffuse smudges, no photographs or gloss. No lettering, scene, floor, cast shadows, mat, baked parchment, speckle, halo or backdrop. Blank margin at least 12% on every edge, and all four corners and interior open spaces fully transparent (true zero alpha). Sparse interior tonal variety only within the object. Native resolution transparent PNG."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Cloaks complete. Continue Crowns at Jewel Encrusted Crown, then four fixed crowns in current TOC order. Launcher holds unchanged.",
+  "next_in_order": "Crowns complete. Start Digging Tools in the live TOC, testing only non-weapon mining equipment illustrations; previously recorded launcher holds unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
