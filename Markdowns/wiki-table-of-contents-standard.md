@@ -33,6 +33,8 @@ A unified historical section covering the origins and evolution of Angband and t
 - **The Angband Community** — community history, collaboration and preservation, plus links to currently active forums, discussion groups and other community resources. Verify links periodically and distinguish inactive historical communities from active ones.
 - **Credits** — standalone article acknowledging creators, maintainers and contributors to Angband, AngbandOS and their predecessor projects, with verified attribution.
 
+- **The Vision for the Wiki** — proposed sister site with an interactive 3-D wizarding street, small shops, and the same Wiki articles.
+
 Use dated milestones and primary-source references in historical coverage. Cross-reference variant articles rather than duplicating them.
 
 ### 3. Angband Variant Directory
