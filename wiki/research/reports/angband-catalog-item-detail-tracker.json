@@ -31484,7 +31484,7 @@
     {
       "class": "Spells",
       "parent_id": 1891,
-      "articles": 27,
+      "articles": 51,
       "records": [
         {
           "identity": "Druid:Creature Dominion:Bear Form",
@@ -31863,23 +31863,360 @@
           "kind": "spell",
           "status": "draft",
           "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:First Spells:Magic Missile",
+          "item": "Magic Missile (Mage)",
+          "wp_id": 4999,
+          "slug": "mage-first-spells-magic-missile",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            211,
+            219
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:First Spells:Light Room",
+          "item": "Light Room (Mage)",
+          "wp_id": 5000,
+          "slug": "mage-first-spells-light-room",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            221,
+            227
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:First Spells:Find Traps, Doors & Stairs",
+          "item": "Find Traps, Doors & Stairs (Mage)",
+          "wp_id": 5001,
+          "slug": "mage-first-spells-find-traps-doors-stairs",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            229,
+            236
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:First Spells:Phase Door",
+          "item": "Phase Door (Mage)",
+          "wp_id": 5002,
+          "slug": "mage-first-spells-phase-door",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            238,
+            241
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:First Spells:Electric Arc",
+          "item": "Electric Arc (Mage)",
+          "wp_id": 5005,
+          "slug": "mage-first-spells-electric-arc",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            243,
+            249
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:First Spells:Detect Monsters",
+          "item": "Detect Monsters (Mage)",
+          "wp_id": 5003,
+          "slug": "mage-first-spells-detect-monsters",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            251,
+            255
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:First Spells:Fire Ball",
+          "item": "Fire Ball (Mage)",
+          "wp_id": 5006,
+          "slug": "mage-first-spells-fire-ball",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            257,
+            261
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Attacks and Knowledge:Recharging",
+          "item": "Recharging (Mage)",
+          "wp_id": 5004,
+          "slug": "mage-attacks-and-knowledge-recharging",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            267,
+            274
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Attacks and Knowledge:Identify Rune",
+          "item": "Identify Rune (Mage)",
+          "wp_id": 5008,
+          "slug": "mage-attacks-and-knowledge-identify-rune",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            276,
+            278
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Attacks and Knowledge:Treasure Detection",
+          "item": "Treasure Detection (Mage)",
+          "wp_id": 5007,
+          "slug": "mage-attacks-and-knowledge-treasure-detection",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            280,
+            287
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Attacks and Knowledge:Frost Bolt",
+          "item": "Frost Bolt (Mage)",
+          "wp_id": 5010,
+          "slug": "mage-attacks-and-knowledge-frost-bolt",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            289,
+            296
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Attacks and Knowledge:Reveal Monsters",
+          "item": "Reveal Monsters (Mage)",
+          "wp_id": 5011,
+          "slug": "mage-attacks-and-knowledge-reveal-monsters",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            298,
+            303
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Attacks and Knowledge:Acid Spray",
+          "item": "Acid Spray (Mage)",
+          "wp_id": 5009,
+          "slug": "mage-attacks-and-knowledge-acid-spray",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            305,
+            309
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Magical Defences:Disable Traps, Destroy Doors",
+          "item": "Disable Traps, Destroy Doors (Mage)",
+          "wp_id": 5013,
+          "slug": "mage-magical-defences-disable-traps-destroy-doors",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            315,
+            318
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Magical Defences:Teleport Self",
+          "item": "Teleport Self (Mage)",
+          "wp_id": 5012,
+          "slug": "mage-magical-defences-teleport-self",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            320,
+            324
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Magical Defences:Teleport Other",
+          "item": "Teleport Other (Mage)",
+          "wp_id": 5014,
+          "slug": "mage-magical-defences-teleport-other",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            326,
+            331
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Magical Defences:Resistance",
+          "item": "Resistance (Mage)",
+          "wp_id": 5047,
+          "slug": "mage-magical-defences-resistance",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            333,
+            341
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Magical Defences:Tap Magical Energy",
+          "item": "Tap Magical Energy (Mage)",
+          "wp_id": 5046,
+          "slug": "mage-magical-defences-tap-magical-energy",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            343,
+            345
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Magical Defences:Mana Channel",
+          "item": "Mana Channel (Mage)",
+          "wp_id": 5048,
+          "slug": "mage-magical-defences-mana-channel",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            347,
+            350
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Arcane Control:Door Creation",
+          "item": "Door Creation (Mage)",
+          "wp_id": 5052,
+          "slug": "mage-arcane-control-door-creation",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            356,
+            359
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Arcane Control:Mana Bolt",
+          "item": "Mana Bolt (Mage)",
+          "wp_id": 5051,
+          "slug": "mage-arcane-control-mana-bolt",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            361,
+            369
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Arcane Control:Teleport Level",
+          "item": "Teleport Level (Mage)",
+          "wp_id": 5050,
+          "slug": "mage-arcane-control-teleport-level",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            371,
+            374
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Arcane Control:Detection",
+          "item": "Detection (Mage)",
+          "wp_id": 5053,
+          "slug": "mage-arcane-control-detection",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            376,
+            394
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
+        },
+        {
+          "identity": "Mage:Arcane Control:Dimension Door",
+          "item": "Dimension Door (Mage)",
+          "wp_id": 5049,
+          "slug": "mage-arcane-control-dimension-door",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            396,
+            398
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
         }
       ],
       "batches": [
-        "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
       ],
       "state": "partially-linked-source-verified-drafts",
       "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (136 remaining class-specific records; continue with Mage, then Priest and Necromancer)",
+    "Spells (112 remaining class-specific records; finish the six remaining Mage drafts, then continue with Priest and Necromancer)",
     "Monsters: continue from the verified six-article pilot using wiki/research/reports/angband-catalog-monster-acceptance-fixtures.json, then reconcile 623 records (player picture excluded)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "27 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 567. No production changes.",
+  "verification": "24 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 591. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -32483,9 +32820,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "27 linked native Spell details; remaining class records queued.",
-      "linked_detail_drafts": 27,
-      "remaining_detail_drafts": 136
+      "state": "51 linked native Spell details; remaining class records queued.",
+      "linked_detail_drafts": 51,
+      "remaining_detail_drafts": 112
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -32989,12 +33326,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Druid spell details",
-    "linked_drafts": 27,
-    "sidebar_content_hash": "1204fe9add962e473b937543dd76b5c0072b076e",
+    "title": "Mage spell details",
+    "linked_drafts": 24,
+    "sidebar_content_hash": "c071dd133426d4e27e651a63e60b4fcab681d17a",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18",
-    "source_artifact": "wiki/research/reports/angband-catalog-spells-druid-2026-12-18.json"
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-mage-first-slice-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
