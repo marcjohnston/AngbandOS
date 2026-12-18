@@ -20,7 +20,7 @@
       "Alternate Color",
       "Sequence"
     ],
-    "qa_sidebar_content_hash": "b5d7419cf2ff34a04a4def604a83ac89b0fba13c"
+    "qa_sidebar_content_hash": "afc7f827f7f30e23cdd343edd40a65f366cb80ba"
   },
   "entries": [
     {
@@ -12098,6 +12098,1122 @@
       ],
       "configuration_type": "Script Monster Spells",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Cause Wounds Monster Spells",
+      "wp_id": 3883,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3883&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Knowledge Action",
+      "wp_id": 3884,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3884&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-knowledge-action/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/MonsterKnowledge.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.KnowledgeAction"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Innate",
+      "wp_id": 3885,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3885&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-is-innate/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.IsInnate"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Intelligent",
+      "wp_id": 3886,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3886&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-is-intelligent/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.IsIntelligent"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Acid",
+      "wp_id": 3889,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3889&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-acid/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesAcid"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Lightning",
+      "wp_id": 3888,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3888&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-lightning/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesLightning"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Fire",
+      "wp_id": 3887,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3887&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-fire/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesFire"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Cold",
+      "wp_id": 3895,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3895&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-cold/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesCold"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Poison",
+      "wp_id": 3892,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3892&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-poison/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesPoison"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Radiation",
+      "wp_id": 3890,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3890&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-radiation/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesRadiation"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Nether",
+      "wp_id": 3894,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3894&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-nether/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesNether"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Light",
+      "wp_id": 3893,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3893&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-light/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesLight"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Darkness",
+      "wp_id": 3891,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3891&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-darkness/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesDarkness"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Fear",
+      "wp_id": 3897,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3897&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-fear/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesFear"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Confusion",
+      "wp_id": 3901,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3901&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-confusion/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesConfusion"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Breathe",
+      "wp_id": 3898,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3898&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-breathe/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesBreathe"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Chaos",
+      "wp_id": 3899,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3899&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-chaos/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesChaos"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Disenchantment",
+      "wp_id": 3900,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3900&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-disenchantment/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesDisenchantment"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Blindness",
+      "wp_id": 3896,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3896&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-blindness/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesBlindness"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Nexus",
+      "wp_id": 3902,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3902&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-nexus/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesNexus"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Sound",
+      "wp_id": 3903,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3903&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-sound/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesSound"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Uses Shards",
+      "wp_id": 3907,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3907&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-uses-shards/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.UsesShards"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Can Be Reflected",
+      "wp_id": 3906,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3906&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-can-be-reflected/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.CanBeReflected"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Restricts Free Action",
+      "wp_id": 3904,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3904&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-restricts-free-action/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.RestrictsFreeAction"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Drains Mana",
+      "wp_id": 3905,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3905&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-drains-mana/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.DrainsMana"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Summons Help",
+      "wp_id": 3908,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3908&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-summons-help/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.SummonsHelp"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Provides Escape",
+      "wp_id": 3909,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3909&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-provides-escape/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.ProvidesEscape"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Heals",
+      "wp_id": 3911,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3911&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-heals/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.Heals"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Attack",
+      "wp_id": 3910,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3910&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-is-attack/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.IsAttack"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Is Tactical",
+      "wp_id": 3912,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3912&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-is-tactical/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.IsTactical"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Hastens",
+      "wp_id": 3913,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3913&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-hastens/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.Hastens"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Annoys",
+      "wp_id": 3914,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3914&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-annoys/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.Annoys"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Vs Player Blind Message",
+      "wp_id": 3916,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3916&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-vs-player-blind-message/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.VsPlayerBlindMessage"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Vs Player Action Message",
+      "wp_id": 3915,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3915&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-vs-player-action-message/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.VsPlayerActionMessage"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Vs Player Action Message On Invisible Monster",
+      "wp_id": 3917,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3917&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-vs-player-action-message-on-invisible-monster/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.VsPlayerActionMessageOnInvisibleMonster"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Vs Monster Unseen Message",
+      "wp_id": 3918,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3918&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-vs-monster-unseen-message/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.VsMonsterUnseenMessage"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Vs Monster Seen Message",
+      "wp_id": 3919,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3919&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-vs-monster-seen-message/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.VsMonsterSeenMessage"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Smart Learn Spell Resistant Detection Keys",
+      "wp_id": 3920,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3920&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-smart-learn-spell-resistant-detection-keys/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.SmartLearnSpellResistantDetectionKeys"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Wakes Sleeping Monsters",
+      "wp_id": 3921,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3921&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-wakes-sleeping-monsters/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Models/Monster.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.WakesSleepingMonsters"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Damage Roll Expression",
+      "wp_id": 3923,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3923&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-damage-roll-expression/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.DamageRollExpression"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Curse Equipment Chance",
+      "wp_id": 3925,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3925&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-curse-equipment-chance/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.CurseEquipmentChance"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Heavy Curse Equipment Chance",
+      "wp_id": 3924,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3924&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-heavy-curse-equipment-chance/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs",
+        "AngbandOS.Core/Game.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.HeavyCurseEquipmentChance"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Timed Bleeding Expression Text",
+      "wp_id": 3922,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3922&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/cause-wounds-monster-spells-timed-bleeding-expression-text/",
+      "SourceCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "VerifiedCommitSha": "b819b517756a16d1b4e5689c02118d95643248b0",
+      "GeneratedDate": "2026-12-18T13:18:27.274Z",
+      "VerifiedDate": "2026-12-18T13:18:27.274Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/CauseWoundsMonsterSpellGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CauseWoundsMonsterSpell.cs",
+        "AngbandOS.Core/Singletons/MonsterSpell.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/CauseWoundsMonsterSpellsMetadata.cs",
+        "AngbandOS.Core/Singletons/MonsterRace.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "CauseWoundsMonsterSpellGameConfiguration",
+        "CauseWoundsMonsterSpellGameConfiguration.TimedBleedingExpressionText"
+      ],
+      "configuration_type": "Cause Wounds Monster Spells",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -12107,14 +13223,14 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T12:48:21.927Z",
+    "last_checked": "2026-12-18T13:18:27.274Z",
     "latest_batch": {
       "types": [
-        "Script Monster Spells"
+        "Cause Wounds Monster Spells"
       ],
-      "article_count": 41,
-      "sidebar_hash": "b5d7419cf2ff34a04a4def604a83ac89b0fba13c",
-      "source_commit": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+      "article_count": 43,
+      "sidebar_hash": "afc7f827f7f30e23cdd343edd40a65f366cb80ba",
+      "source_commit": "b819b517756a16d1b4e5689c02118d95643248b0",
       "standards": [
         {
           "path": "Markdowns/angbandos-master-standards-index.md",
@@ -12159,8 +13275,8 @@
       ],
       "scope": "Exact raw and REST-rendered QA readback, parent and sidebar verification. No signed-in browser, live engine test, WordPress custom field write or production verification."
     },
-    "type_count": 84,
-    "property_count": 398
+    "type_count": 85,
+    "property_count": 440
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -13637,6 +14753,103 @@
         "Monster-target casting builds a filtered shortlist but draws its final choice from the race’s spell list.",
         "Player and monster scripts have different binding contracts; null skips only that route."
       ]
+    },
+    "Cause Wounds Monster Spells": {
+      "overview": 3883,
+      "property_pages": [
+        3884,
+        3885,
+        3886,
+        3889,
+        3888,
+        3887,
+        3895,
+        3892,
+        3890,
+        3894,
+        3893,
+        3891,
+        3897,
+        3901,
+        3898,
+        3899,
+        3900,
+        3896,
+        3902,
+        3903,
+        3907,
+        3906,
+        3904,
+        3905,
+        3908,
+        3909,
+        3911,
+        3910,
+        3912,
+        3913,
+        3914,
+        3916,
+        3915,
+        3917,
+        3918,
+        3919,
+        3920,
+        3921,
+        3923,
+        3925,
+        3924,
+        3922
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Knowledge Action",
+        "Is Innate",
+        "Is Intelligent",
+        "Uses Acid",
+        "Uses Lightning",
+        "Uses Fire",
+        "Uses Cold",
+        "Uses Poison",
+        "Uses Radiation",
+        "Uses Nether",
+        "Uses Light",
+        "Uses Darkness",
+        "Uses Fear",
+        "Uses Confusion",
+        "Uses Breathe",
+        "Uses Chaos",
+        "Uses Disenchantment",
+        "Uses Blindness",
+        "Uses Nexus",
+        "Uses Sound",
+        "Uses Shards",
+        "Can Be Reflected",
+        "Restricts Free Action",
+        "Drains Mana",
+        "Summons Help",
+        "Provides Escape",
+        "Heals",
+        "Is Attack",
+        "Is Tactical",
+        "Hastens",
+        "Annoys",
+        "Vs Player Blind Message",
+        "Vs Player Action Message",
+        "Vs Player Action Message On Invisible Monster",
+        "Vs Monster Unseen Message",
+        "Vs Monster Seen Message",
+        "Smart Learn Spell Resistant Detection Keys",
+        "Wakes Sleeping Monsters",
+        "Damage Roll Expression",
+        "Curse Equipment Chance",
+        "Heavy Curse Equipment Chance",
+        "Timed Bleeding Expression Text"
+      ],
+      "source_notes": [
+        "The player saving throw gates curse, damage and bleeding. Monster targets use a level comparison and only the configured damage.",
+        "Heavy curse is a second roll and requires a rare item or artifact after slot and blessing checks.",
+        "Shared selection and lore flags do not convert wound damage or perform the named behavior. The known shared UsesNether mismatch is documented."
+      ]
     }
   },
   "verification_notes": {
@@ -13835,7 +15048,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "4d00a56776f31df786cb5aa8f9d538b318e65a3c",
+    "last_compared_pin": "b819b517756a16d1b4e5689c02118d95643248b0",
     "comparison": "Compared from the 93-concrete-type inventory to the verified source pin; no changes in configuration schema."
   }
 }
