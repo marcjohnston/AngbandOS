@@ -1579,10 +1579,124 @@
         "method": "Built-in image generation; exact-palette PNG export",
         "prompt": "New original standalone inventory specimen for an antique fantasy Wiki codex, NOT a photo. The attached lantern is a reference for sharp pencil textures only; ignore the subject and any stray marks visible in that attached image. Cloak of Thorongil, one sturdy roving captain’s ankle-length wrapped cape of practical wool, rough shoulder capelet, very distinct simple star-shaped clasp (small), wind-tossed folded back shoulder and visible patchwork hem repairs. No person. Draw in Leonardo da Vinci–inspired warm-neutral sepia hard pencil, strong dark crisp short hatch marks, clear clean outlined edges, restrained crosshatching, no digital gloss or charcoal smudge. Sepia monochrome only: lore colors do not qualify for a named item tint. No backdrop, no baked paper, no writing or labels, no scene, floor or cast shadow. Keep the complete silhouette in the central 78% of the canvas with ample exterior margin. The entire blank margin and all four corners must be completely transparent (true zero alpha) with no dust, halo, speckles, residual shader noise, or stray strokes. Preserve intentional translucent cloth only within its shape where applicable. Item centered, clearly legible at 210px. Full-resolution portrait/square PNG."
       }
+    },
+    {
+      "title": "Cloak ‘Colannon’",
+      "page_id": 3192,
+      "media_id": 5386,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-cloak-colannon.png",
+      "master_commit": "093f9d6d24981c5b6b983ef87bee95b2e55685cf",
+      "master_sha256": "cbf3b9659f40a86d9a2fcc7efc4d6931b7f69a06832986da1a079ba4c8bec950",
+      "master_blob": "d192c0c3e88ebb66b056c64191cfb57daab8ae69",
+      "width": 1199,
+      "height": 1312,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate one original standalone antique fantasy codex illustration on the built-in transparent mode, featuring exactly the specified subject. The attached lantern is ONLY a tonal and fine pencil line-quality reference, not subject matter; ignore any stray marks in the reference. Colannon, a single antique fantasy messenger's light silk cape without a wearer. High collar and small faceted clasp, loosely crossed slim top, asymmetrically flowing mid-length panels, poised like catching wind. Bright long silk gleams in sepia pencil, not blue and no fantasy glow. Hard graphite and sepia charcoal in a Leonardo da Vinci study manner, sharply defined contour, tightly spaced short hatch marks, dark contrast, materially convincing linework with no diffuse smudging, photographic gloss, or thick digital fills. No text, border, surface, floor, cast shadow, background texture, speckle, stray points or margin noise. Completely transparent blank canvas in a wide border, particularly all four corners; the object should occupy the central 72–80% and read clearly at 210 px. Keep exterior alpha completely zero. All tones stay warm-neutral sepia; no unrelated hues. High-resolution original raster, square or portrait."
+      }
+    },
+    {
+      "title": "Elven Cloak of Lúthien",
+      "page_id": 3193,
+      "media_id": 5393,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-elven-cloak-of-luthien.png",
+      "master_commit": "093f9d6d24981c5b6b983ef87bee95b2e55685cf",
+      "master_sha256": "62240a294d780df85110655711d09f34590bf9bbcf96b21da08a9564e02e77cd",
+      "master_blob": "8ec728151d3457b76cb8277e247586281f93a3b4",
+      "width": 1145,
+      "height": 1374,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate one original standalone antique fantasy codex illustration on the built-in transparent mode, featuring exactly the specified subject. The attached lantern is ONLY a tonal and fine pencil line-quality reference, not subject matter; ignore any stray marks in the reference. Lúthien's single elven cloak floating as a draped garment without a wearer or head shape, deep charcoal fabric and a sparse scattering of tiny diamond-shaped beads IN the cloth, swept long midnight drapery, fine deep folds on its short shoulder wings. Deeply hatched, not black fill. No stars or sparks outside contour. Hard graphite and sepia charcoal in a Leonardo da Vinci study manner, sharply defined contour, tightly spaced short hatch marks, dark contrast, materially convincing linework with no diffuse smudging, photographic gloss, or thick digital fills. No text, border, surface, floor, cast shadow, background texture, speckle, stray points or margin noise. Completely transparent blank canvas in a wide border, particularly all four corners; the object should occupy the central 72–80% and read clearly at 210 px. Keep exterior alpha completely zero. All tones stay warm-neutral sepia; no unrelated hues. High-resolution original raster, square or portrait."
+      }
+    },
+    {
+      "title": "Ethereal Cloak of Tuor",
+      "page_id": 3194,
+      "media_id": 5391,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-ethereal-cloak-of-tuor.png",
+      "master_commit": "093f9d6d24981c5b6b983ef87bee95b2e55685cf",
+      "master_sha256": "68a375118971ffaeb89430689c9b18ad40129767a5b0669eda7f08ee9e6b1332",
+      "master_blob": "6691cdff1c29753a9caa0aadae5316a3cf6e4bce",
+      "width": 1122,
+      "height": 1402,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate one original standalone antique fantasy codex illustration on the built-in transparent mode, featuring exactly the specified subject. The attached lantern is ONLY a tonal and fine pencil line-quality reference, not subject matter; ignore any stray marks in the reference. Tuor's weightless elven mantle: in front a gently twisted open neck with a small shell-shaped clasp, the shape spreads into a long soft marine-current spiral of transparent silk folds, hanging without a wearer. Distinct fine layered translucent fabric, not glowing and no waves or liquid, no inky forms exterior. Hard graphite and sepia charcoal in a Leonardo da Vinci study manner, sharply defined contour, tightly spaced short hatch marks, dark contrast, materially convincing linework with no diffuse smudging, photographic gloss, or thick digital fills. No text, border, surface, floor, cast shadow, background texture, speckle, stray points or margin noise. Completely transparent blank canvas in a wide border, particularly all four corners; the object should occupy the central 72–80% and read clearly at 210 px. Keep exterior alpha completely zero. All tones stay warm-neutral sepia; no unrelated hues. High-resolution original raster, square or portrait."
+      }
+    },
+    {
+      "title": "Crowns",
+      "page_id": 2673,
+      "media_id": 5387,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-catalog-crowns.png",
+      "master_commit": "093f9d6d24981c5b6b983ef87bee95b2e55685cf",
+      "master_sha256": "2c7763daed407e731c4229aa96acf14b00a622415eadf254dfd2a5351401ce8b",
+      "master_blob": "4a67cc9b7bd1272d2ecf8329e65034429ad8f3fe",
+      "width": 1230,
+      "height": 1278,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate one original standalone antique fantasy codex illustration on the built-in transparent mode, featuring exactly the specified subject. The attached lantern is ONLY a tonal and fine pencil line-quality reference, not subject matter; ignore any stray marks in the reference. A little three-object coronet study in a cohesive compact vignette: three distinct overlapping metal circlets in shallow three-quarter view, one narrow engraved circlet, one rugged iron band, one jeweled coronet. Titles absent. Keep the holes in crowns genuinely transparent and clearly separated. The cluster is not on a platform. Hard graphite and sepia charcoal in a Leonardo da Vinci study manner, sharply defined contour, tightly spaced short hatch marks, dark contrast, materially convincing linework with no diffuse smudging, photographic gloss, or thick digital fills. No text, border, surface, floor, cast shadow, background texture, speckle, stray points or margin noise. Completely transparent blank canvas in a wide border, particularly all four corners; the object should occupy the central 72–80% and read clearly at 210 px. Keep exterior alpha completely zero. All tones stay warm-neutral sepia; no unrelated hues. High-resolution original raster, square or portrait."
+      }
+    },
+    {
+      "title": "Golden Crown",
+      "page_id": 2947,
+      "media_id": 5385,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-golden-crown.png",
+      "master_commit": "093f9d6d24981c5b6b983ef87bee95b2e55685cf",
+      "master_sha256": "0667d74c7dcf93b3fe50bcbcdc3937f24ef03bfdd1d59ba17ffd840be72777c5",
+      "master_blob": "d1540d9011aca1c1c71664fc8d42c0ebbe8b0bd9",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate one original standalone antique fantasy codex illustration on the built-in transparent mode, featuring exactly the specified subject. The attached lantern is ONLY a tonal and fine pencil line-quality reference, not subject matter; ignore any stray marks in the reference. One noble slender antique golden circlet with delicate upright spines as depicted in a monochrome old codex, a thin and elegant polished precious-metal band, pointed ornaments linked by simple beaded engraving. Large opening reads clearly. Render the suggestions of gold with the warmest pale sepia pencil values, not saturated color, no glowing or mirror shine. Hard graphite and sepia charcoal in a Leonardo da Vinci study manner, sharply defined contour, tightly spaced short hatch marks, dark contrast, materially convincing linework with no diffuse smudging, photographic gloss, or thick digital fills. No text, border, surface, floor, cast shadow, background texture, speckle, stray points or margin noise. Completely transparent blank canvas in a wide border, particularly all four corners; the object should occupy the central 72–80% and read clearly at 210 px. Keep exterior alpha completely zero. All tones stay warm-neutral sepia; no unrelated hues. High-resolution original raster, square or portrait."
+      }
+    },
+    {
+      "title": "Iron Crown",
+      "page_id": 2942,
+      "media_id": 5389,
+      "asset": "Images/Wiki/Illustrations/wiki-v2-iron-crown.png",
+      "master_commit": "093f9d6d24981c5b6b983ef87bee95b2e55685cf",
+      "master_sha256": "a2e2c5798878ef14092c5dae2d3bf94261e5d41bba81b126b48d55ee7e3daef4",
+      "master_blob": "a920c2f54ce5a5d6127c3eed405723d777c9927f",
+      "width": 1536,
+      "height": 1024,
+      "alpha": "Exact generated alpha preserved in palette export",
+      "palette": "Nine approved sepia colors; no named-color exception.",
+      "wp_validation": "WordPress full-size decoded pixel comparison exact, featured media ID verified in edit and view.",
+      "proof": "Original art inspected at large and intended display sizes over Wiki parchment.",
+      "generation": {
+        "method": "Built-in image generation; exact-palette PNG export",
+        "prompt": "Generate one original standalone antique fantasy codex illustration on the built-in transparent mode, featuring exactly the specified subject. The attached lantern is ONLY a tonal and fine pencil line-quality reference, not subject matter; ignore any stray marks in the reference. One low broad spiked iron crown or rough forged band from a medieval fantasy codex, decidedly industrial matte texture, asymmetrically hammered large studs, pointed cast prongs, thin iron rim with visible open interior. Stark and not precious. One ornamental crown, not a weapon. Hard graphite and sepia charcoal in a Leonardo da Vinci study manner, sharply defined contour, tightly spaced short hatch marks, dark contrast, materially convincing linework with no diffuse smudging, photographic gloss, or thick digital fills. No text, border, surface, floor, cast shadow, background texture, speckle, stray points or margin noise. Completely transparent blank canvas in a wide border, particularly all four corners; the object should occupy the central 72–80% and read clearly at 210 px. Keep exterior alpha completely zero. All tones stay warm-neutral sepia; no unrelated hues. High-resolution original raster, square or portrait."
+      }
     }
   ],
   "updated": "2026-12-18",
-  "next_in_order": "Complete Cloaks: Colannon still needs a fully transparent exterior; Elven Cloak of Lúthien and Ethereal Cloak of Tuor are next, then Crowns in live TOC order. Launcher holds unchanged.",
+  "next_in_order": "Cloaks complete. Continue Crowns at Jewel Encrusted Crown, then four fixed crowns in current TOC order. Launcher holds unchanged.",
   "holds": {
     "bows_and_launchers_crossbows": {
       "last_checked": "2026-12-18",
