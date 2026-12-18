@@ -1665,6 +1665,439 @@
       ],
       "configuration_type": "Experience Learned Knowledge",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Talents",
+      "wp_id": 3029,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3029&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/talents/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TalentsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TalentGameConfiguration",
+        "TalentGameConfiguration.Name",
+        "TalentGameConfiguration.Level",
+        "TalentGameConfiguration.ManaCost",
+        "TalentGameConfiguration.BaseFailure",
+        "TalentGameConfiguration.UseScriptBindingKey",
+        "TalentGameConfiguration.LearnedKnowledgeBindingKey"
+      ],
+      "configuration_type": "Talents",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Name",
+      "wp_id": 3034,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3034&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/talents-name/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TalentsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TalentGameConfiguration.Name",
+        "Talent",
+        "CharacterClass"
+      ],
+      "configuration_type": "Talents",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Level",
+      "wp_id": 3033,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3033&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/talents-level/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TalentsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TalentGameConfiguration.Level",
+        "CharacterClass",
+        "Talent"
+      ],
+      "configuration_type": "Talents",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Mana Cost",
+      "wp_id": 3032,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3032&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/talents-mana-cost/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TalentsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TalentGameConfiguration.ManaCost",
+        "CharacterClass",
+        "Talent"
+      ],
+      "configuration_type": "Talents",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Base Failure",
+      "wp_id": 3035,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3035&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/talents-base-failure/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TalentsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TalentGameConfiguration.BaseFailure",
+        "Talent",
+        "CharacterClass"
+      ],
+      "configuration_type": "Talents",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Use Script Binding Key",
+      "wp_id": 3036,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3036&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/talents-use-script-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core/Singletons/CharacterClass.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TalentsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TalentGameConfiguration.UseScriptBindingKey",
+        "Talent",
+        "CharacterClass"
+      ],
+      "configuration_type": "Talents",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Learned Knowledge Binding Key",
+      "wp_id": 3041,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3041&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/talents-learned-knowledge-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/TalentGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Talent.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/TalentsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "TalentGameConfiguration.LearnedKnowledgeBindingKey",
+        "Talent"
+      ],
+      "configuration_type": "Talents",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Projectile Graphics",
+      "wp_id": 3031,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3031&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-graphics/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGraphicGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileGraphic.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileGraphicsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGraphicGameConfiguration",
+        "ProjectileGraphicGameConfiguration.Character",
+        "ProjectileGraphicGameConfiguration.Color"
+      ],
+      "configuration_type": "Projectile Graphics",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Character",
+      "wp_id": 3040,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3040&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-graphics-character/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGraphicGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/ProjectileGraphic.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileGraphicsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGraphicGameConfiguration.Character",
+        "ProjectileGraphic",
+        "Projectile"
+      ],
+      "configuration_type": "Projectile Graphics",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3039,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3039&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectile-graphics-color/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGraphicGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectileGraphicsMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGraphicGameConfiguration.Color",
+        "Projectile"
+      ],
+      "configuration_type": "Projectile Graphics",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Projectiles",
+      "wp_id": 3030,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3030&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectiles/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/GridTileScripts/UnnoticedGridTileScript.cs",
+        "AngbandOS.Core/ItemEffects/UnnoticedItemEffect.cs",
+        "AngbandOS.Core/Singletons/ItemEffect.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/NoticedPlayerEffect.cs",
+        "AngbandOS.Core/MonsterEffects/UnnoticedMonsterEffect.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGameConfiguration",
+        "ProjectileGameConfiguration.FloorEffectBindingKey",
+        "ProjectileGameConfiguration.ItemEffectBindingKey",
+        "ProjectileGameConfiguration.PlayerEffectBindingKey",
+        "ProjectileGameConfiguration.MonsterEffectBindingKey",
+        "ProjectileGameConfiguration.BoltProjectileGraphicBindingKey",
+        "ProjectileGameConfiguration.EffectAnimationBindingKey",
+        "ProjectileGameConfiguration.ImpactProjectileGraphicBindingKey"
+      ],
+      "configuration_type": "Projectiles",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Floor Effect Binding Key",
+      "wp_id": 3038,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3038&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectiles-floor-effect-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/GridTileScripts/UnnoticedGridTileScript.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGameConfiguration.FloorEffectBindingKey",
+        "Projectile"
+      ],
+      "configuration_type": "Projectiles",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Item Effect Binding Key",
+      "wp_id": 3037,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3037&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectiles-item-effect-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/ItemEffects/UnnoticedItemEffect.cs",
+        "AngbandOS.Core/Singletons/ItemEffect.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGameConfiguration.ItemEffectBindingKey",
+        "Projectile",
+        "ItemEffect"
+      ],
+      "configuration_type": "Projectiles",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Player Effect Binding Key",
+      "wp_id": 3044,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3044&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectiles-player-effect-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/Scripts/PlayerEffectScripts/NoticedPlayerEffect.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGameConfiguration.PlayerEffectBindingKey",
+        "Projectile"
+      ],
+      "configuration_type": "Projectiles",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Monster Effect Binding Key",
+      "wp_id": 3043,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3043&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectiles-monster-effect-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core/MonsterEffects/UnnoticedMonsterEffect.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGameConfiguration.MonsterEffectBindingKey",
+        "Projectile"
+      ],
+      "configuration_type": "Projectiles",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Bolt Projectile Graphic Binding Key",
+      "wp_id": 3042,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3042&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectiles-bolt-projectile-graphic-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGameConfiguration.BoltProjectileGraphicBindingKey",
+        "Projectile"
+      ],
+      "configuration_type": "Projectiles",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Effect Animation Binding Key",
+      "wp_id": 3045,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3045&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectiles-effect-animation-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGameConfiguration.EffectAnimationBindingKey",
+        "Projectile"
+      ],
+      "configuration_type": "Projectiles",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Impact Projectile Graphic Binding Key",
+      "wp_id": 3046,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3046&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/projectiles-impact-projectile-graphic-binding-key/",
+      "SourceCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "VerifiedCommitSha": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+      "GeneratedDate": "2026-12-18T01:48:52.096Z",
+      "VerifiedDate": "2026-12-18T01:48:52.096Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ProjectileGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Projectile.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ProjectilesMetadata.cs"
+      ],
+      "SourceSymbols": [
+        "ProjectileGameConfiguration.ImpactProjectileGraphicBindingKey",
+        "Projectile"
+      ],
+      "configuration_type": "Projectiles",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -1673,7 +2106,33 @@
       "live gameplay",
       "deployed production version",
       "native WordPress custom fields"
-    ]
+    ],
+    "last_checked": "2026-12-18T01:48:52.096Z",
+    "latest_batch": {
+      "types": [
+        "Talents",
+        "Projectile Graphics",
+        "Projectiles"
+      ],
+      "article_count": 18,
+      "sidebar_hash": "4cf605e72d2bf42e2d23e76a363f7d9e86c8dc6e",
+      "scope": "exact saved drafts, rendered breadcrumbs and structured tables; QA index and scoped navigation verified; not gameplay or signed-in visual testing",
+      "reader_facing_pack_rule": "Visible content and source hrefs use framework code; illustrative examples are invented and pack-neutral.",
+      "owner_blobs": {
+        "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+        "wiki-table-of-contents-standard": "b523ec87430c400ea99acf6942be0ec387b4f1dd",
+        "wiki-content-and-publishing-architecture": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+        "wiki-article-versioning": "35e189bb12f6d12c35725515f014c0b76d621db3",
+        "github-and-source-control-strategy": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+        "wiki-research-standards": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+        "wiki-wordpress-rendering-standard": "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+        "wiki-design-standard": "daa71a5a11a789beaa26b6c365f600398fea117c",
+        "wiki-color-standard": "fcd2d607469c2601d85a00478c14f9c22c2cf979",
+        "wiki-asset-namespace-standard": "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+      }
+    },
+    "type_count": 18,
+    "property_count": 66
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -1904,6 +2363,60 @@
       "editor_order": [
         "Experience Learned Knowledge Binding Tuples"
       ]
+    },
+    "Talents": {
+      "overview": 3029,
+      "property_pages": [
+        3034,
+        3033,
+        3032,
+        3035,
+        3036,
+        3041
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Name",
+        "Level",
+        "Mana Cost",
+        "Base Failure",
+        "Use Script Binding Key",
+        "Learned Knowledge Binding Key"
+      ]
+    },
+    "Projectile Graphics": {
+      "overview": 3031,
+      "property_pages": [
+        3040,
+        3039
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Character",
+        "Color"
+      ]
+    },
+    "Projectiles": {
+      "overview": 3030,
+      "property_pages": [
+        3038,
+        3037,
+        3044,
+        3043,
+        3042,
+        3045,
+        3046
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Floor Effect Binding Key",
+        "Item Effect Binding Key",
+        "Player Effect Binding Key",
+        "Monster Effect Binding Key",
+        "Bolt Projectile Graphic Binding Key",
+        "Effect Animation Binding Key",
+        "Impact Projectile Graphic Binding Key"
+      ]
     }
   },
   "verification_notes": {
@@ -1975,6 +2488,8 @@
     "approved_inventory_count": 93,
     "public_concrete_types": 93,
     "missing": [],
-    "extra": []
+    "extra": [],
+    "last_compared_pin": "bb0f6337363119adbd0df1e6602d4780b32b4613",
+    "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
