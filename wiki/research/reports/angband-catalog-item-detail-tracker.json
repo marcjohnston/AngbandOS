@@ -3940,8 +3940,8 @@
     {
       "class": "Swords",
       "parent_id": 2663,
-      "articles": 0,
-      "state": "verified-overview-linked-detail-processing-queued",
+      "articles": 14,
+      "state": "all-ordinary-swords-verified-and-linked-fixed-artifacts-pending",
       "ordinary_records": [
         {
           "name": "Dagger",
@@ -4120,6 +4120,2483 @@
         {
           "name": "'Doomcaller'",
           "source_line": 677
+        }
+      ],
+      "ordinary_count": 14,
+      "expected_fixed_count": 30,
+      "records": [
+        {
+          "identity": "sword:dagger",
+          "item": "Dagger",
+          "wp_id": 2969,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            665,
+            675
+          ],
+          "directives": [
+            "name:& Dagger~",
+            "type:sword",
+            "graphics:|:W",
+            "level:0",
+            "weight:12",
+            "cost:30",
+            "alloc:20:0 to 100",
+            "attack:1d4:0:0",
+            "armor:0:0",
+            "flags:THROWING",
+            "desc:A short two-edged blade perfect for thrusting or throwing."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L665-L675",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L100",
+            "lib/gamedata/ego_item.txt#L158-L484",
+            "lib/gamedata/object_property.txt"
+          ],
+          "weaponsmith_stock_source_line": 100,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/dagger/"
+        },
+        {
+          "identity": "sword:main-gauche",
+          "item": "Main Gauche",
+          "wp_id": 2970,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            677,
+            686
+          ],
+          "directives": [
+            "name:& Main~ Gauche~",
+            "type:sword",
+            "graphics:|:W",
+            "level:3",
+            "weight:30",
+            "cost:45",
+            "alloc:20:3 to 100",
+            "attack:1d5:0:0",
+            "armor:0:0",
+            "desc:A short thrusting blade with a large guard, primarily used in duels."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L677-L686",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L101",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 101,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/main-gauche/"
+        },
+        {
+          "identity": "sword:rapier",
+          "item": "Rapier",
+          "wp_id": 2974,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            688,
+            697
+          ],
+          "directives": [
+            "name:& Rapier~",
+            "type:sword",
+            "graphics:|:W",
+            "level:5",
+            "weight:40",
+            "cost:70",
+            "alloc:20:5 to 100",
+            "attack:1d6:0:0",
+            "armor:0:0",
+            "desc:A long, thin thrusting blade, mainly used in duels."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L688-L697",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L102",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 102,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/rapier/"
+        },
+        {
+          "identity": "sword:short-sword",
+          "item": "Short Sword",
+          "wp_id": 2973,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            699,
+            708
+          ],
+          "directives": [
+            "name:& Short Sword~",
+            "type:sword",
+            "graphics:|:W",
+            "level:5",
+            "weight:80",
+            "cost:90",
+            "alloc:20:5 to 100",
+            "attack:1d7:0:0",
+            "armor:0:0",
+            "desc:A short thrusting sword."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L699-L708",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L103",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 103,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/short-sword/"
+        },
+        {
+          "identity": "sword:cutlass",
+          "item": "Cutlass",
+          "wp_id": 2971,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            710,
+            720
+          ],
+          "directives": [
+            "name:& Cutlass~",
+            "type:sword",
+            "graphics:|:W",
+            "level:5",
+            "weight:110",
+            "cost:120",
+            "alloc:20:5 to 100",
+            "attack:1d8:0:0",
+            "armor:0:0",
+            "desc:A thicker and slightly longer dagger, the cutlass is a slashing sword.  It",
+            "desc: possesses a slight curve and only one side is sharp."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L710-L720",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L104",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 104,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/cutlass/"
+        },
+        {
+          "identity": "sword:tulwar",
+          "item": "Tulwar",
+          "wp_id": 2975,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            722,
+            731
+          ],
+          "directives": [
+            "name:& Tulwar~",
+            "type:sword",
+            "graphics:|:W",
+            "level:5",
+            "weight:100",
+            "cost:170",
+            "alloc:20:5 to 100",
+            "attack:2d4:0:0",
+            "armor:0:0",
+            "desc:A wider-bladed cousin of the shamshir, with less of a curve."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L722-L731",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L105",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 105,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/tulwar/"
+        },
+        {
+          "identity": "sword:scimitar",
+          "item": "Scimitar",
+          "wp_id": 2972,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            733,
+            742
+          ],
+          "directives": [
+            "name:& Scimitar~",
+            "type:sword",
+            "graphics:|:W",
+            "level:10",
+            "weight:150",
+            "cost:300",
+            "alloc:20:10 to 100",
+            "attack:4d2:0:0",
+            "armor:0:0",
+            "desc:A long sabre with an extreme curve to the blade."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L733-L742",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L108",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 108,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/scimitar/"
+        },
+        {
+          "identity": "sword:long-sword",
+          "item": "Long Sword",
+          "wp_id": 2977,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            744,
+            754
+          ],
+          "directives": [
+            "name:& Long Sword~",
+            "type:sword",
+            "graphics:|:W",
+            "level:10",
+            "weight:130",
+            "cost:300",
+            "alloc:20:10 to 100",
+            "attack:2d5:0:0",
+            "armor:0:0",
+            "desc:A long, straight, two-edged blade, with two hand guards projecting out",
+            "desc: from the hilt to form a perfect cross."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L744-L754",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L107",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 107,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/long-sword/"
+        },
+        {
+          "identity": "sword:broad-sword",
+          "item": "Broad Sword",
+          "wp_id": 2976,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            756,
+            765
+          ],
+          "directives": [
+            "name:& Broad Sword~",
+            "type:sword",
+            "graphics:|:W",
+            "level:10",
+            "weight:150",
+            "cost:300",
+            "alloc:20:10 to 100",
+            "attack:2d5:0:0",
+            "armor:0:0",
+            "desc:A heavy, single-edged sword with a strong grip."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L756-L765",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L106",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 106,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/broad-sword/"
+        },
+        {
+          "identity": "sword:bastard-sword",
+          "item": "Bastard Sword",
+          "wp_id": 2982,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            767,
+            777
+          ],
+          "directives": [
+            "name:& Bastard Sword~",
+            "type:sword",
+            "graphics:|:W",
+            "level:15",
+            "weight:140",
+            "cost:400",
+            "alloc:20:15 to 100",
+            "attack:3d4:0:0",
+            "armor:0:0",
+            "desc:Also known as the hand-and-a-half blade.  A larger-than-normal straight-",
+            "desc:sided sword with two cutting edges."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L767-L777",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L110",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 110,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/bastard-sword/"
+        },
+        {
+          "identity": "sword:katana",
+          "item": "Katana",
+          "wp_id": 2978,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            779,
+            789
+          ],
+          "directives": [
+            "name:& Katana~",
+            "type:sword",
+            "graphics:|:W",
+            "level:20",
+            "weight:120",
+            "cost:600",
+            "alloc:20:20 to 100",
+            "attack:3d5:0:0",
+            "armor:0:0",
+            "desc:A slightly curved long-handled slashing sword with a single-edged",
+            "desc: blade and a chisel tip."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L779-L789",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L109",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": 109,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/katana/"
+        },
+        {
+          "identity": "sword:zweihander",
+          "item": "Zweihander",
+          "wp_id": 2979,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            791,
+            800
+          ],
+          "directives": [
+            "name:& Zweihander~",
+            "type:sword",
+            "graphics:|:W",
+            "level:30",
+            "weight:200",
+            "cost:700",
+            "alloc:20:30 to 100",
+            "attack:3d6:0:0",
+            "armor:0:0",
+            "desc:A sword designed for two hands."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L791-L800",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L89-L124",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": null,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/zweihander/"
+        },
+        {
+          "identity": "sword:executioners-sword",
+          "item": "Executioner's Sword",
+          "wp_id": 2981,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            802,
+            811
+          ],
+          "directives": [
+            "name:& Executioner's Sword~",
+            "type:sword",
+            "graphics:|:r",
+            "level:40",
+            "weight:260",
+            "cost:850",
+            "alloc:20:40 to 100",
+            "attack:4d5:0:0",
+            "armor:0:0",
+            "desc:A giant, curved blade designed to cleave the head cleanly from the body."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L802-L811",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L89-L124",
+            "lib/gamedata/ego_item.txt#L158-L484"
+          ],
+          "weaponsmith_stock_source_line": null,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/executioners-sword/"
+        },
+        {
+          "identity": "sword:blade-of-chaos",
+          "item": "Blade of Chaos",
+          "wp_id": 2980,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            813,
+            824
+          ],
+          "directives": [
+            "name:& Blade~ of Chaos",
+            "type:sword",
+            "graphics:|:v",
+            "level:70",
+            "weight:180",
+            "cost:4000",
+            "alloc:10:70 to 100",
+            "attack:6d5:0:0",
+            "armor:0:0",
+            "values:RES_CHAOS[1]",
+            "desc:This inconstant weapon revels in disorder, hacking and slashing your foes",
+            "desc: with bloodthirsty glee."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L813-L824",
+            "lib/gamedata/object_base.txt#L67-L71",
+            "src/z-color.c#L81-L122",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/store.txt#L89-L124",
+            "lib/gamedata/ego_item.txt#L158-L484",
+            "src/list-elements.h"
+          ],
+          "weaponsmith_stock_source_line": null,
+          "eligible_ego_records": [
+            [
+              "(Holy Avenger)",
+              158,
+              162
+            ],
+            [
+              "(Defender)",
+              172,
+              176
+            ],
+            [
+              "(Blessed)",
+              184,
+              187
+            ],
+            [
+              "of Gondolin",
+              194,
+              198
+            ],
+            [
+              "of Westernesse",
+              210,
+              214
+            ],
+            [
+              "of Extra Attacks",
+              224,
+              227
+            ],
+            [
+              "of Acid",
+              251,
+              254
+            ],
+            [
+              "of Lightning",
+              261,
+              264
+            ],
+            [
+              "of Flame",
+              271,
+              274
+            ],
+            [
+              "of Frost",
+              281,
+              284
+            ],
+            [
+              "of Venom",
+              291,
+              294
+            ],
+            [
+              "of Slay Animal",
+              301,
+              304
+            ],
+            [
+              "of Slay Evil",
+              309,
+              312
+            ],
+            [
+              "of Slay Undead",
+              317,
+              320
+            ],
+            [
+              "of Slay Demon",
+              335,
+              338
+            ],
+            [
+              "of Slay Orc",
+              343,
+              346
+            ],
+            [
+              "of Slay Troll",
+              351,
+              354
+            ],
+            [
+              "of Slay Giant",
+              359,
+              362
+            ],
+            [
+              "of Slay Dragon",
+              367,
+              370
+            ],
+            [
+              "of *Slay Animal*",
+              377,
+              380
+            ],
+            [
+              "of *Slay Evil*",
+              388,
+              391
+            ],
+            [
+              "of *Slay Undead*",
+              399,
+              402
+            ],
+            [
+              "of *Slay Demon*",
+              420,
+              423
+            ],
+            [
+              "of *Slay Orc*",
+              431,
+              434
+            ],
+            [
+              "of *Slay Troll*",
+              442,
+              445
+            ],
+            [
+              "of *Slay Giant*",
+              453,
+              456
+            ],
+            [
+              "of *Slay Dragon*",
+              464,
+              467
+            ],
+            [
+              "of Morgul",
+              477,
+              480
+            ]
+          ],
+          "planned_path": "/angband-catalog/swords/blade-of-chaos/"
         }
       ]
     },
@@ -5752,7 +8229,7 @@
     }
   ],
   "queue_next": [
-    "Swords, Hafted Weapons, and Polearms",
+    "Fixed-artifact Swords (30), Hafted Weapons, and Polearms",
     "Boots, Gloves, Helms, Shields, Cloaks, Soft Armor, Hard Armor, and Dragon Armor",
     "Potions, Scrolls, Wands, Staffs, and Rods",
     "Arcane Books, Divine Books, Nature Books, and Shadow Books",
@@ -5763,7 +8240,7 @@
     "Character Classes, Races, Stores, Quests, and Ego Items",
     "Reconcile fixed artifact cross-index and other native entries/exclusions"
   ],
-  "verification": "Crowns: all seven QA drafts passed rendered WordPress REST checks for approved Catalog Detail template, complete Breadcrumb Trail, Property / Details tables, and pack-neutral content. Class index, shared sidebar and Fixed Artifacts cross-index read back. No browser visual or production verification.",
+  "verification": "Ordinary Swords: all 14 native kinds verified in rendered QA REST views, draft state, Catalog Detail, nested breadcrumb and Property / Details. Exact category index and preserved scoped sidebar readback after a separate Variant Directory edit. Fixed sword artifacts remain queued; no false completion or production promotion.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -6084,6 +8561,28 @@
           2943
         ],
         "individual_detail_total": 113
+      },
+      {
+        "date": "2026-12-17",
+        "category": "Swords (ordinary base kinds)",
+        "added": 14,
+        "ids": [
+          2969,
+          2970,
+          2974,
+          2973,
+          2971,
+          2975,
+          2972,
+          2977,
+          2976,
+          2982,
+          2978,
+          2979,
+          2981,
+          2980
+        ],
+        "individual_detail_total": 127
       }
     ]
   },
@@ -6113,18 +8612,25 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-17",
-    "group": "Crowns",
+    "group": "Swords (ordinary base kinds)",
     "qa_ids": [
-      2942,
-      2947,
-      2949,
-      2944,
-      2945,
-      2950,
-      2943
+      2969,
+      2970,
+      2974,
+      2973,
+      2971,
+      2975,
+      2972,
+      2977,
+      2976,
+      2982,
+      2978,
+      2979,
+      2981,
+      2980
     ],
-    "count": 113,
-    "sidebar_content_hash": "10b3b06125bbecfe2bb1cbde83d4e08842636d6f",
+    "count": 127,
+    "sidebar_content_hash": "fcc8624d2cca53000842ab861764fd2ac9043214",
     "owner_blobs": {
       "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
       "wiki-content-and-publishing-architecture": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
