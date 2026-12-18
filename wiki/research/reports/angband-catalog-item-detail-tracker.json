@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T05:07:29.463Z",
+  "updated": "2026-12-18T06:05:46.722Z",
   "scope": "Vanilla Angband Catalog item details; one canonical QA draft per item kind or fixed artifact, with exact pinned source and complete applicable structured detail.",
   "source": "angband/angband@f3082213b73f3e463e3d0d60bff4b00462beae6e",
   "activity_id": "a522ffbbe138405822a71435672ccf4f2f5728d4ccc21b7c674bbfe01415e87c~TaskTopic_7f971098f8d481a3ab5f448b90736122",
@@ -8889,7 +8889,7 @@
     {
       "class": "Dragon Armor",
       "parent_id": 2679,
-      "articles": 2,
+      "articles": 7,
       "state": "partial-qa-drafts-and-links-verified",
       "native_type": "dragon armor",
       "ordinary_records": [
@@ -9001,6 +9001,60 @@
       ],
       "records": [
         {
+          "item": "Black Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3351,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/black-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            4974,
+            4989
+          ],
+          "directives": [
+            "name:Black Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:s",
+            "level:27",
+            "weight:120",
+            "cost:40000",
+            "alloc:8:35 to 100",
+            "attack:2d4:-2:0",
+            "armor:16:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_ACID[1]",
+            "power:11",
+            "effect:BREATH:ACID:0:20",
+            "dice:120",
+            "time:50",
+            "desc:A suit of utterly black scales, against which no metal or wood can rest."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L4974-L4989",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "element": "Acid",
+            "damage_at_source": 120,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 11
+          }
+        },
+        {
           "item": "Blue Dragon Scale Mail",
           "kind": "ordinary",
           "wp_id": 3304,
@@ -9044,7 +9098,175 @@
             "Stealth",
             "Dwarven",
             "Speed"
-          ]
+          ],
+          "featured_media": 3308,
+          "illustration_master": "Images/Wiki/Illustrations/wiki-v2-blue-dragon-scale-mail.png",
+          "illustration_dev_commit": "82b261fbca04339f3c51d4bc003309c303f62c33"
+        },
+        {
+          "item": "White Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3349,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/white-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5009,
+            5025
+          ],
+          "directives": [
+            "name:White Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:w",
+            "level:25",
+            "weight:110",
+            "cost:40000",
+            "alloc:8:30 to 100",
+            "attack:2d4:-2:0",
+            "armor:14:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_COLD[1]",
+            "power:10",
+            "effect:BREATH:COLD:0:20",
+            "dice:100",
+            "time:50",
+            "desc:A suit of scales, coldly gleaming in frosty white.  A shiver runs down",
+            "desc: through your spine even as you look at it."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5009-L5025",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "element": "Cold",
+            "damage_at_source": 100,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 10
+          }
+        },
+        {
+          "item": "Red Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3348,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/red-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5027,
+            5043
+          ],
+          "directives": [
+            "name:Red Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:r",
+            "level:32",
+            "weight:160",
+            "cost:40000",
+            "alloc:8:40 to 100",
+            "attack:2d4:-2:0",
+            "armor:24:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_FIRE[1]",
+            "power:20",
+            "effect:BREATH:FIRE:0:20",
+            "dice:200",
+            "time:50",
+            "desc:A suit of scales, with all the reds of every fire ever lit.  The scar",
+            "desc: tissue from an old burn aches as you put this armour on."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5027-L5043",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "element": "Fire",
+            "damage_at_source": 200,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 20
+          }
+        },
+        {
+          "item": "Green Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3350,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/green-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5045,
+            5061
+          ],
+          "directives": [
+            "name:Green Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:g",
+            "level:30",
+            "weight:140",
+            "cost:60000",
+            "alloc:8:60 to 100",
+            "attack:2d4:-2:0",
+            "armor:20:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_POIS[1]",
+            "power:19",
+            "effect:BREATH:POIS:0:20",
+            "dice:150",
+            "time:50",
+            "desc:A suit of scales, glistening in sickly green, out from which falls the",
+            "desc: skeleton of a rat who touched it and died in agony."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5045-L5061",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "element": "Poison",
+            "damage_at_source": 150,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 19
+          }
         },
         {
           "item": "Multi-Hued Dragon Scale Mail",
@@ -9101,10 +9323,71 @@
             "Stealth",
             "Dwarven",
             "Speed"
-          ]
+          ],
+          "featured_media": 3309,
+          "illustration_master": "Images/Wiki/Illustrations/wiki-v2-multi-hued-dragon-scale-mail.png",
+          "illustration_dev_commit": "82b261fbca04339f3c51d4bc003309c303f62c33"
+        },
+        {
+          "item": "Gold Dragon Scale Mail",
+          "kind": "ordinary",
+          "wp_id": 3352,
+          "status": "draft",
+          "planned_path": "/angband-catalog/dragon-armor/gold-dragon-scale-mail/",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            5135,
+            5152
+          ],
+          "directives": [
+            "name:Gold Dragon Scale Mail~",
+            "type:dragon armor",
+            "graphics:[:y",
+            "level:30",
+            "weight:180",
+            "cost:40000",
+            "alloc:8:70 to 100",
+            "attack:2d4:-2:0",
+            "armor:28:10",
+            "flags:IGNORE_ACID | IGNORE_ELEC | IGNORE_FIRE | IGNORE_COLD",
+            "values:RES_SOUND[1]",
+            "power:19",
+            "effect:BREATH:SOUND:0:20",
+            "dice:150",
+            "time:50",
+            "desc:A suit of scales in mirror-like gold.  You hear nothing unusual as you",
+            "desc: wear this armour, yet your ears ache as though in the midst of a",
+            "desc: cacophony."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L5135-L5152",
+            "lib/gamedata/object_base.txt#L113-L116",
+            "src/z-color.c#L66-L125",
+            "src/effect-handler-attack.c#L675-L700",
+            "src/list-effects.h#L87",
+            "src/cmd-obj.c#L415-L545",
+            "lib/gamedata/ego_item.txt#L1108-L1168"
+          ],
+          "eligible_ego_records": [
+            "Craftsmanship",
+            "Stealth",
+            "Resistance",
+            "Elvenkind",
+            "Dwarven",
+            "Speed"
+          ],
+          "activation": {
+            "element": "Sound",
+            "damage_at_source": 150,
+            "aimed": true,
+            "arc_degrees": 20,
+            "range": "default projection range",
+            "recharge_ticks": 50,
+            "effect_power": 19
+          }
         }
       ],
-      "remaining": "10 ordinary kinds and 3 fixed artifacts. Illustration proofs are separate and not installed."
+      "remaining": "5 ordinary kinds and 3 fixed artifacts. The approved Blue and Multi-Hued illustrations are already installed in QA; the five new articles have no commissioned artwork."
     },
     {
       "class": "Arcane Books",
@@ -9709,7 +9992,7 @@
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions"
   ],
-  "verification": "Dragon Armor pilot: exact QA drafts, rendered property tables and breadcrumbs, scoped class index and sidebar verified. No illustrations promoted or installed; remaining Dragon Armor records still queued.",
+  "verification": "Five additional Dragon Armor drafts verified against native records. Rendered Property / Details, breadcrumbs, and class-only sidebar read back. No browser layout test or publication.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -10143,13 +10426,46 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-18",
-    "group": "Dragon Armor pilot: Blue and Multi-Hued Dragon Scale Mail",
-    "count": 166,
+    "group": "Dragon Armor: Black, White, Red, Green and Gold base kinds",
+    "count": 171,
     "qa_ids": [
-      3304,
-      3305
+      3351,
+      3349,
+      3348,
+      3350,
+      3352
     ],
-    "sidebar_content_hash": "84ce39bf977d49d9d00b05b2fe2accffd13f1820"
+    "sidebar_content_hash": "b798ee08bc1df4c9d80dd9cccab2661e6a0814e1",
+    "standards": [
+      {
+        "path": "Markdowns/angbandos-master-standards-index.md",
+        "blob": "c522d4fc128cb66899096940590eecae63975886"
+      },
+      {
+        "path": "Markdowns/github-and-source-control-strategy.md",
+        "blob": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+      },
+      {
+        "path": "Markdowns/wiki-research-standards.md",
+        "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
+      },
+      {
+        "path": "Markdowns/wiki-table-of-contents-standard.md",
+        "blob": "c2794e95a98e6d5335e7b79a1667f818c1dce5be"
+      },
+      {
+        "path": "Markdowns/wiki-content-and-publishing-architecture.md",
+        "blob": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da"
+      },
+      {
+        "path": "Markdowns/wiki-article-versioning.md",
+        "blob": "796f49f4d4b6588c3cdccac12c743364465161d0"
+      },
+      {
+        "path": "Markdowns/wiki-wordpress-rendering-standard.md",
+        "blob": "7992ccd34f474aead5d37234a1aaf49fb89b057c"
+      }
+    ]
   },
   "qa_editorial_corrections": [
     {
