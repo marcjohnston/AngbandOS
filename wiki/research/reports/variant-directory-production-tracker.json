@@ -1823,18 +1823,52 @@
     },
     {
       "name": "GSN2band",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2983,
       "release_date": null,
       "research_files": [],
       "identity_research": {
-        "status": "evidence-hold",
-        "finding": "December 2000 FAQ separately documents Naskrent’s GSN2band 1.0 based on Angband 2.9.1; this is not his Zangband-derived GSNband 2.11. Amiga archive index lists a port; original source and exact earliest release not yet verified.",
+        "status": "corroborated-qa-draft",
+        "finding": "Separate 1.0 identity from Naskrent's Zangband-derived GSNband, supported by contemporary FAQ and independently corroborated by identifiable December 2000 Amiga distribution; gameplay attributed to the FAQ, not a source-code test.",
         "sources": [
           "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0",
-          "https://www.ftp.uni-erlangen.de/aminet/game/role/"
+          "https://ftp.fau.de/aminet/game/role/",
+          "https://www.amiga-news.de/de/news/archiv/200012/?frm_pageType=days&frm_perPage=31&frm_rubric%5B%5D=UpdateHardSoft"
         ]
-      }
+      },
+      "display_name": "GSN2band",
+      "release_date_precision": "Exact first public release unknown",
+      "author": "Gwidon S. Naskrent",
+      "current_maintainer": null,
+      "current_version": "1.0 (documented in December 2000)",
+      "last_maintained_date": null,
+      "classification": "Historical variant; current maintenance unverified",
+      "parent_variant": "Native Angband 2.9.1",
+      "earliest_public_evidence": "1.0 documented in the December 2000 FAQ and the contemporary Amiga archive. Exact debut unknown.",
+      "repository_url": null,
+      "website_url": null,
+      "description": "A vanilla-based variant by Gwidon S. Naskrent, distinct from his Zangband-derived GSNband.",
+      "notable_differences": [
+        "Invisibility and monster vulnerabilities - The contemporary FAQ lists invisibility and gives monsters additional weaknesses. The surviving description does not specify the complete rules governing either.",
+        "Two-handed weapons and revised critical hits - The same FAQ identifies two-handed weapons and changes to critical hits as part of the variant's combat changes."
+      ],
+      "sources": [
+        {
+          "label": "Contemporary December 2000 Angband Variant FAQ and contributor credits",
+          "url": "https://groups.google.com/g/rec.games.roguelike.angband/c/OD0b2Z0QYc0"
+        },
+        {
+          "label": "Aminet mirror with separate GSN2band Amiga distribution",
+          "url": "https://ftp.fau.de/aminet/game/role/"
+        },
+        {
+          "label": "Contemporary Amiga upload record identifying GSN2band 1.0",
+          "url": "https://www.amiga-news.de/de/news/archiv/200012/?frm_pageType=days&frm_perPage=31&frm_rubric%5B%5D=UpdateHardSoft"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2983&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Contemporary contributor-credited gameplay account and December 2000 Amiga distribution independently reconciled. Source and exact release still unknown. QA connector checks only."
     },
     {
       "name": "GSNband",
@@ -2206,10 +2240,60 @@
     },
     {
       "name": "Jackalband",
-      "disposition": "candidate",
-      "wp_id": null,
+      "disposition": "qa-draft-linked",
+      "wp_id": 2984,
       "release_date": null,
-      "research_files": []
+      "research_files": [],
+      "display_name": "Jackalband",
+      "release_date_precision": "Exact first public release unknown",
+      "author": "Michael Courtney",
+      "current_maintainer": null,
+      "current_version": "0.1.1 (documented in source)",
+      "last_maintained_date": null,
+      "classification": "Historical variant; current maintenance unverified",
+      "parent_variant": "Vanilla Angband 4.2.0",
+      "earliest_public_evidence": "Maintainer repository records 2020-02-27 project activity; README labels 0.1.0 and 0.1.1, exact first public release unknown.",
+      "repository_url": "https://github.com/MichaelCourtney/Jackalband",
+      "website_url": null,
+      "description": "Michael Courtney's Angband 4.2.0 fork rebalances melee attacks and weapon weights, and revises some race and class bonuses.",
+      "notable_differences": [
+        "Reworked melee blows - Version 0.1.0 changes how the game determines how many attacks a character makes with a weapon.",
+        "Rebalanced weapon weights - The object data changes weights across several melee weapon families, including swords, hafted weapons, and polearms.",
+        "Revised race and class bonuses - Version 0.1.1 revises some race and class bonuses; the source data includes changes to Hobbit and Dwarf skills and Warrior abilities."
+      ],
+      "sources": [
+        {
+          "label": "Michael Courtney's original changelog and baseline",
+          "url": "https://github.com/MichaelCourtney/Jackalband/blob/Jackalband-master/README.md"
+        },
+        {
+          "label": "February 2020 Jackalband commit history",
+          "url": "https://github.com/MichaelCourtney/Jackalband/commit/eb8722f9de3949ecddd4364bf858139b7546e46b"
+        },
+        {
+          "label": "Melee attack calculations",
+          "url": "https://github.com/MichaelCourtney/Jackalband/blob/Jackalband-master/src/player-calcs.c"
+        },
+        {
+          "label": "Variant weapon definitions",
+          "url": "https://github.com/MichaelCourtney/Jackalband/blob/Jackalband-master/lib/gamedata/object.txt"
+        },
+        {
+          "label": "Variant race and class definitions",
+          "url": "https://github.com/MichaelCourtney/Jackalband/blob/Jackalband-master/lib/gamedata/p_race.txt"
+        },
+        {
+          "label": "Variant class definitions",
+          "url": "https://github.com/MichaelCourtney/Jackalband/blob/Jackalband-master/lib/gamedata/class.txt"
+        },
+        {
+          "label": "Upstream Angband 4.2.0 tagged source",
+          "url": "https://github.com/angband/angband/tree/4.2.0"
+        }
+      ],
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=2984&preview=true",
+      "last_checked": "2026-12-17",
+      "verified_scope": "Creator's repository/changelog and differences against upstream 4.2.0 checked. Exact QA drafts, directory, and sidebar confirmed; no signed-in browser or gameplay test."
     },
     {
       "name": "Jackband",
@@ -4547,8 +4631,8 @@
   },
   "last_qa_verification": {
     "date": "2026-12-17",
-    "canonical_children": 95,
-    "verified": "95 distinct QA variant children in tracker, directory and scoped sidebar. Other sections, genealogy, production untouched."
+    "canonical_children": 97,
+    "verified": "97 distinct QA variants reconcile across the tracker, directory and scoped sidebar. Other sidebar sections, genealogy and production untouched."
   },
   "batch_4": {
     "scope": "OAngband, UnAngband",
@@ -5133,6 +5217,33 @@
     "notes": [
       "FAngband is David G. Kahane’s early PC derivative, not First Age Angband; sources disagree on precise parent revision, and 1.00 is documented rather than asserted latest-ever.",
       "Minimal is Antoine’s NPPAngband derivative; 1.0.0 play and archived rosters verified without inferring debut or an exact deepest level from mismatched sources."
+    ]
+  },
+  "batch_42": {
+    "scope": "GSN2band and Jackalband",
+    "page_ids": [
+      2983,
+      2984
+    ],
+    "sidebar_content_hash_at_write": "fcc8624d2cca53000842ab861764fd2ac9043214",
+    "verification": "Exact archived and rendered QA checks; linked tracker, index and scoped sidebar match 97 distinct live canonical children. No signed-in visual or gameplay testing.",
+    "owner_blobs": [
+      "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "beabf32f76c58ed31a1e8147b86c307cb44e8ed2",
+      "2168bced24fc0a626a5d43dbd1cb62e65833231f",
+      "f290b57226d1fca1c1a58917883c7595d6d2a0a4",
+      "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+      "b523ec87430c400ea99acf6942be0ec387b4f1dd",
+      "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+      "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+      "daa71a5a11a789beaa26b6c365f600398fea117c",
+      "fcd2d607469c2601d85a00478c14f9c22c2cf979",
+      "1493049ea3e292dbbbb79f7c8b852b9f6a39e059"
+    ],
+    "notes": [
+      "GSN2band 1.0 separate from GSNband 2.x, corroborated by the Amiga distribution archive; exact debut and source unverified.",
+      "Jackalband 0.1.1 is a documented source version; February 2020 Git history does not establish first public artifact release."
     ]
   }
 }
