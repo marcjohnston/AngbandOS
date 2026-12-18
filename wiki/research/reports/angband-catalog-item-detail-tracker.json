@@ -2384,6 +2384,1291 @@
       ]
     },
     {
+      "class": "Rings",
+      "parent_id": 1875,
+      "articles": 36,
+      "state": "qa-drafts-and-links-verified",
+      "ordinary_count": 30,
+      "fixed_artifact_count": 6,
+      "excluded": "Six automatically generated artifact-only base kinds remain represented by their six artifacts; unidentified flavors are not equipment identities. Inactive commented directives do not render as effects.",
+      "records": [
+        {
+          "identity": "ring:ring-of-strength",
+          "item": "Ring of Strength",
+          "wp_id": 2895,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1985,
+            1993
+          ],
+          "directives": [
+            "name:Strength",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:500",
+            "alloc:50:30 to 100",
+            "flags:SUST_STR | ",
+            "values:STR[1+M5]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1985-L1993",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-strength/"
+        },
+        {
+          "identity": "ring:ring-of-intelligence",
+          "item": "Ring of Intelligence",
+          "wp_id": 2894,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            1995,
+            2003
+          ],
+          "directives": [
+            "name:Intelligence",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:500",
+            "alloc:50:30 to 100",
+            "flags:SUST_INT | ",
+            "values:INT[1+M5]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L1995-L2003",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-intelligence/"
+        },
+        {
+          "identity": "ring:ring-of-dexterity",
+          "item": "Ring of Dexterity",
+          "wp_id": 2896,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2005,
+            2013
+          ],
+          "directives": [
+            "name:Dexterity",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:500",
+            "alloc:50:30 to 100",
+            "flags:SUST_DEX | ",
+            "values:DEX[1+M5]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2005-L2013",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-dexterity/"
+        },
+        {
+          "identity": "ring:ring-of-constitution",
+          "item": "Ring of Constitution",
+          "wp_id": 2897,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2015,
+            2023
+          ],
+          "directives": [
+            "name:Constitution",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:500",
+            "alloc:50:30 to 100",
+            "flags:SUST_CON | ",
+            "values:CON[1+M5]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2015-L2023",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-constitution/"
+        },
+        {
+          "identity": "ring:ring-of-speed",
+          "item": "Ring of Speed",
+          "wp_id": 2898,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2025,
+            2033
+          ],
+          "directives": [
+            "name:Speed",
+            "type:ring",
+            "graphics:=:d",
+            "level:75",
+            "weight:2",
+            "cost:100000",
+            "alloc:40:75 to 100",
+            "flags:GOOD",
+            "values:SPEED[4+M6]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2025-L2033",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513",
+            "src/obj-make.c#L983-L993"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-speed/"
+        },
+        {
+          "identity": "ring:ring-of-searching",
+          "item": "Ring of Searching",
+          "wp_id": 2893,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2035,
+            2042
+          ],
+          "directives": [
+            "name:Searching",
+            "type:ring",
+            "graphics:=:d",
+            "level:5",
+            "weight:2",
+            "cost:250",
+            "alloc:20:5 to 90",
+            "values:SEARCH[d4M2]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2035-L2042",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-searching/"
+        },
+        {
+          "identity": "ring:ring-of-bodykeeping",
+          "item": "Ring of Bodykeeping",
+          "wp_id": 2900,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2046,
+            2053
+          ],
+          "directives": [
+            "name:Bodykeeping",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:750",
+            "alloc:20:30 to 100",
+            "flags:SUST_STR | SUST_DEX | SUST_CON | EASY_KNOW"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2046-L2053",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-bodykeeping/"
+        },
+        {
+          "identity": "ring:ring-of-soulkeeping",
+          "item": "Ring of Soulkeeping",
+          "wp_id": 2904,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2055,
+            2062
+          ],
+          "directives": [
+            "name:Soulkeeping",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:600",
+            "alloc:20:30 to 100",
+            "flags:SUST_STR | SUST_INT | SUST_WIS | EASY_KNOW"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2055-L2062",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-soulkeeping/"
+        },
+        {
+          "identity": "ring:ring-of-resist-poison",
+          "item": "Ring of Resist Poison",
+          "wp_id": 2901,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2067,
+            2075
+          ],
+          "directives": [
+            "name:Resist Poison",
+            "type:ring",
+            "graphics:=:d",
+            "level:40",
+            "weight:2",
+            "cost:16000",
+            "alloc:50:40 to 100",
+            "flags:EASY_KNOW",
+            "values:RES_POIS[1]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2067-L2075",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-resist-poison/"
+        },
+        {
+          "identity": "ring:ring-of-resist-fire-and-cold",
+          "item": "Ring of Resist Fire and Cold",
+          "wp_id": 2902,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2077,
+            2085
+          ],
+          "directives": [
+            "name:Resist Fire and Cold",
+            "type:ring",
+            "graphics:=:d",
+            "level:10",
+            "weight:2",
+            "cost:250",
+            "alloc:50:10 to 50",
+            "flags:IGNORE_COLD | IGNORE_FIRE | EASY_KNOW",
+            "values:RES_FIRE[1] | RES_COLD[1]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2077-L2085",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-resist-fire-and-cold/"
+        },
+        {
+          "identity": "ring:ring-of-light",
+          "item": "Ring of Light",
+          "wp_id": 2903,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2089,
+            2096
+          ],
+          "directives": [
+            "name:Light",
+            "type:ring",
+            "graphics:=:d",
+            "level:0",
+            "weight:2",
+            "cost:400",
+            "alloc:20:25 to 100",
+            "values:SEARCH[1+M5] | LIGHT[1] | RES_LIGHT[1]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2089-L2096",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-light/"
+        },
+        {
+          "identity": "ring:ring-of-flames",
+          "item": "Ring of Flames",
+          "wp_id": 2899,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2098,
+            2114
+          ],
+          "directives": [
+            "name:Flames",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:500",
+            "alloc:20:20 to 100",
+            "attack:0d0:0:0",
+            "armor:0:5+d5M10",
+            "flags:IGNORE_FIRE",
+            "values:RES_FIRE[1]",
+            "power:11",
+            "effect:BALL:FIRE:2",
+            "dice:80",
+            "effect:TIMED_INC:OPP_FIRE",
+            "dice:20+1d20",
+            "time:50+d50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2098-L2114",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513",
+            "src/cmd-obj.c#L425-L511",
+            "src/effect-handler-attack.c#L594-L655"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-flames/"
+        },
+        {
+          "identity": "ring:ring-of-acid",
+          "item": "Ring of Acid",
+          "wp_id": 2910,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2116,
+            2132
+          ],
+          "directives": [
+            "name:Acid",
+            "type:ring",
+            "graphics:=:d",
+            "level:25",
+            "weight:2",
+            "cost:500",
+            "alloc:20:20 to 100",
+            "attack:0d0:0:0",
+            "armor:0:5+d5M10",
+            "flags:IGNORE_ACID",
+            "values:RES_ACID[1]",
+            "power:11",
+            "effect:BALL:ACID:2",
+            "dice:70",
+            "effect:TIMED_INC:OPP_ACID",
+            "dice:20+1d20",
+            "time:50+d50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2116-L2132",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513",
+            "src/cmd-obj.c#L425-L511",
+            "src/effect-handler-attack.c#L594-L655"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-acid/"
+        },
+        {
+          "identity": "ring:ring-of-ice",
+          "item": "Ring of Ice",
+          "wp_id": 2905,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2134,
+            2150
+          ],
+          "directives": [
+            "name:Ice",
+            "type:ring",
+            "graphics:=:d",
+            "level:28",
+            "weight:2",
+            "cost:500",
+            "alloc:20:20 to 100",
+            "attack:0d0:0:0",
+            "armor:0:5+d5M10",
+            "flags:IGNORE_COLD",
+            "values:RES_COLD[1]",
+            "power:11",
+            "effect:BALL:COLD:2",
+            "dice:75",
+            "effect:TIMED_INC:OPP_COLD",
+            "dice:20+1d20",
+            "time:50+d50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2134-L2150",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513",
+            "src/cmd-obj.c#L425-L511",
+            "src/effect-handler-attack.c#L594-L655"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-ice/"
+        },
+        {
+          "identity": "ring:ring-of-lightning",
+          "item": "Ring of Lightning",
+          "wp_id": 2907,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2152,
+            2168
+          ],
+          "directives": [
+            "name:Lightning",
+            "type:ring",
+            "graphics:=:d",
+            "level:32",
+            "weight:2",
+            "cost:500",
+            "alloc:20:20 to 100",
+            "attack:0d0:0:0",
+            "armor:0:5+d5M10",
+            "flags:IGNORE_ELEC",
+            "values:RES_ELEC[1]",
+            "power:11",
+            "effect:BALL:ELEC:2",
+            "dice:85",
+            "effect:TIMED_INC:OPP_ELEC",
+            "dice:20+1d20",
+            "time:50+d50"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2152-L2168",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513",
+            "src/cmd-obj.c#L425-L511",
+            "src/effect-handler-attack.c#L594-L655"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-lightning/"
+        },
+        {
+          "identity": "ring:ring-of-damage",
+          "item": "Ring of Damage",
+          "wp_id": 2908,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2172,
+            2181
+          ],
+          "directives": [
+            "name:Damage",
+            "type:ring",
+            "graphics:=:d",
+            "level:20",
+            "weight:2",
+            "cost:500",
+            "alloc:30:20 to 100",
+            "attack:0d0:0:5+d3M7",
+            "armor:0:0",
+            "desc:It boosts your to-dam value."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2172-L2181",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-damage/"
+        },
+        {
+          "identity": "ring:ring-of-accuracy",
+          "item": "Ring of Accuracy",
+          "wp_id": 2909,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2183,
+            2192
+          ],
+          "directives": [
+            "name:Accuracy",
+            "type:ring",
+            "graphics:=:d",
+            "level:20",
+            "weight:2",
+            "cost:500",
+            "alloc:30:20 to 100",
+            "attack:0d0:10+d6M7:0",
+            "armor:0:0",
+            "desc:It boosts your to-hit value."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2183-L2192",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-accuracy/"
+        },
+        {
+          "identity": "ring:ring-of-slaying",
+          "item": "Ring of Slaying",
+          "wp_id": 2906,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2194,
+            2203
+          ],
+          "directives": [
+            "name:Slaying",
+            "type:ring",
+            "graphics:=:d",
+            "level:40",
+            "weight:2",
+            "cost:1000",
+            "alloc:20:40 to 100",
+            "attack:0d0:d10M10:d5M5",
+            "armor:0:0",
+            "desc:It boosts your to-hit and to-dam values."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2194-L2203",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-slaying/"
+        },
+        {
+          "identity": "ring:ring-of-protection",
+          "item": "Ring of Protection",
+          "wp_id": 2911,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2205,
+            2214
+          ],
+          "directives": [
+            "name:Protection",
+            "type:ring",
+            "graphics:=:d",
+            "level:10",
+            "weight:2",
+            "cost:500",
+            "alloc:50:10 to 40",
+            "attack:0d0:0:0",
+            "armor:0:5+d5M10",
+            "desc:It increases your armor class."
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2205-L2214",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/z-rand.c#L455-L513"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-protection/"
+        },
+        {
+          "identity": "ring:ring-of-teleportation",
+          "item": "Ring of Teleportation",
+          "wp_id": 2914,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2219,
+            2228
+          ],
+          "directives": [
+            "name:Teleportation",
+            "type:ring",
+            "graphics:=:d",
+            "level:5",
+            "weight:2",
+            "cost:1000",
+            "alloc:20:10 to 50",
+            "flags:EASY_KNOW",
+            "curse:teleportation:100",
+            "values:SPEED[2]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2219-L2228",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "lib/gamedata/curse.txt#L104-L115"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-teleportation/"
+        },
+        {
+          "identity": "ring:ring-of-reckless-attacks",
+          "item": "Ring of Reckless Attacks",
+          "wp_id": 2912,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2230,
+            2238
+          ],
+          "directives": [
+            "name:Reckless Attacks",
+            "type:ring",
+            "graphics:=:d",
+            "level:0",
+            "weight:2",
+            "cost:200",
+            "alloc:30:10 to 50",
+            "attack:0d0:2+d3:2+d3",
+            "armor:0:-8+4d3"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2230-L2238",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-reckless-attacks/"
+        },
+        {
+          "identity": "ring:ring-of-open-wounds",
+          "item": "Ring of Open Wounds",
+          "wp_id": 2913,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2240,
+            2254
+          ],
+          "directives": [
+            "name:Open Wounds",
+            "type:ring",
+            "graphics:=:d",
+            "level:5",
+            "weight:2",
+            "cost:700",
+            "alloc:20:10 to 50",
+            "flags:IMPAIR_HP | EASY_KNOW",
+            "power:25",
+            "effect:HEAL_HP",
+            "dice:40",
+            "effect:CURE:BLIND",
+            "effect:CURE:CUT",
+            "effect:CURE:CONFUSED",
+            "time:10+5d8"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2240-L2254",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/cmd-obj.c#L425-L511",
+            "src/effect-handler-attack.c#L201-L232"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-open-wounds/"
+        },
+        {
+          "identity": "ring:ring-of-escaping",
+          "item": "Ring of Escaping",
+          "wp_id": 2915,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2256,
+            2264
+          ],
+          "directives": [
+            "name:Escaping",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:4000",
+            "alloc:50:15 to 80",
+            "flags:AFRAID | EASY_KNOW",
+            "values:SPEED[2]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2256-L2264",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-escaping/"
+        },
+        {
+          "identity": "ring:ring-of-the-mouse",
+          "item": "Ring of the Mouse",
+          "wp_id": 2916,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2266,
+            2275
+          ],
+          "directives": [
+            "name:the Mouse",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:100",
+            "alloc:50:10 to 50",
+            "attack:0d0:0:-3d5",
+            "armor:0:0",
+            "values:DEX[d4] | STEALTH[d4]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2266-L2275",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-the-mouse/"
+        },
+        {
+          "identity": "ring:ring-of-the-dog",
+          "item": "Ring of the Dog",
+          "wp_id": 2917,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2277,
+            2285
+          ],
+          "directives": [
+            "name:the Dog",
+            "type:ring",
+            "graphics:=:d",
+            "level:0",
+            "weight:2",
+            "cost:100",
+            "alloc:50:10 to 50",
+            "flags:PROT_FEAR | EASY_KNOW",
+            "values:STEALTH[-2]"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2277-L2285",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-the-dog/"
+        },
+        {
+          "identity": "ring:ring-of-slow-digestion",
+          "item": "Ring of Slow Digestion",
+          "wp_id": 2919,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2289,
+            2296
+          ],
+          "directives": [
+            "name:Slow Digestion",
+            "type:ring",
+            "graphics:=:d",
+            "level:5",
+            "weight:2",
+            "cost:250",
+            "alloc:30:10 to 50",
+            "flags:SLOW_DIGEST | EASY_KNOW"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2289-L2296",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-slow-digestion/"
+        },
+        {
+          "identity": "ring:ring-of-feather-falling",
+          "item": "Ring of Feather Falling",
+          "wp_id": 2922,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2298,
+            2305
+          ],
+          "directives": [
+            "name:Feather Falling",
+            "type:ring",
+            "graphics:=:d",
+            "level:5",
+            "weight:2",
+            "cost:200",
+            "alloc:20:10 to 50",
+            "flags:FEATHER | EASY_KNOW"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2298-L2305",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-feather-falling/"
+        },
+        {
+          "identity": "ring:ring-of-free-action",
+          "item": "Ring of Free Action",
+          "wp_id": 2921,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2307,
+            2314
+          ],
+          "directives": [
+            "name:Free Action",
+            "type:ring",
+            "graphics:=:d",
+            "level:20",
+            "weight:2",
+            "cost:1500",
+            "alloc:50:20 to 100",
+            "flags:FREE_ACT | EASY_KNOW"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2307-L2314",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-free-action/"
+        },
+        {
+          "identity": "ring:ring-of-see-invisible",
+          "item": "Ring of See Invisible",
+          "wp_id": 2920,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2316,
+            2323
+          ],
+          "directives": [
+            "name:See Invisible",
+            "type:ring",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:340",
+            "alloc:50:30 to 100",
+            "flags:SEE_INVIS | EASY_KNOW"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2316-L2323",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-see-invisible/"
+        },
+        {
+          "identity": "ring:ring-of-digging",
+          "item": "Ring of Digging",
+          "wp_id": 2918,
+          "kind": "ordinary",
+          "status": "draft",
+          "source_file": "lib/gamedata/object.txt",
+          "source_lines": [
+            2325,
+            2336
+          ],
+          "directives": [
+            "name:Digging",
+            "type:ring",
+            "graphics:=:d",
+            "level:0",
+            "weight:2",
+            "cost:800",
+            "alloc:20:10 to 50",
+            "values:TUNNEL[2+d3]",
+            "power:6",
+            "effect:LINE:KILL_WALL",
+            "dice:20+1d30",
+            "time:15+2d10"
+          ],
+          "source_anchors": [
+            "lib/gamedata/object.txt#L2325-L2336",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "lib/gamedata/object_base.txt#L127-L130",
+            "lib/gamedata/flavor.txt#L15",
+            "src/obj-make.c#L91-L113",
+            "src/cmd-obj.c#L425-L511",
+            "src/effect-handler-attack.c#L173-L180"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-digging/"
+        },
+        {
+          "identity": "ring:ring-of-barahir",
+          "item": "Ring of Barahir",
+          "wp_id": 2923,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2154,
+            2164
+          ],
+          "directives": [
+            "name:of Barahir",
+            "base-object:ring:Ring",
+            "graphics:=:d",
+            "level:50",
+            "weight:2",
+            "cost:65000",
+            "alloc:4:50 to 100",
+            "values:STR[1] | INT[1] | WIS[1] | DEX[1] | CON[1] | STEALTH[1]",
+            "values:RES_POIS[1] | RES_DARK[1]",
+            "desc:Twinned serpents with eyes of emerald meet beneath a crown of flowers to",
+            "desc: form this ring, an ancient treasure of Isildur's house."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2154-L2164",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L591-L638",
+            "src/obj-init.c#L2687-L2749"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-barahir/"
+        },
+        {
+          "identity": "ring:band-of-tulkas",
+          "item": "Band of Tulkas",
+          "wp_id": 2927,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2166,
+            2177
+          ],
+          "directives": [
+            "name:of Tulkas",
+            "base-object:ring:Band",
+            "graphics:=:d",
+            "level:60",
+            "weight:2",
+            "cost:150000",
+            "alloc:2:70 to 127",
+            "flags:PROT_FEAR | ",
+            "values:STR[4] | DEX[4] | CON[4]",
+            "act:HASTE2",
+            "time:150+d150",
+            "desc:The treasure of Tulkas, most fleet and wrathful of the Valar."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2166-L2177",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L591-L638",
+            "src/obj-init.c#L2687-L2749",
+            "src/cmd-obj.c#L425-L511",
+            "lib/gamedata/activation.txt#L780-L787"
+          ],
+          "planned_path": "/angband-catalog/rings/band-of-tulkas/"
+        },
+        {
+          "identity": "ring:ring-of-fire-narya",
+          "item": "Ring of Fire ‘Narya’",
+          "wp_id": 2925,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2179,
+            2196
+          ],
+          "directives": [
+            "name:'Narya'",
+            "base-object:ring:Ring of Fire",
+            "graphics:=:d",
+            "level:30",
+            "weight:2",
+            "cost:100000",
+            "alloc:2:70 to 127",
+            "attack:0d0:2:2",
+            "armor:0:0",
+            "flags:FREE_ACT | SEE_INVIS | SLOW_DIGEST | REGEN | TELEPATHY",
+            "flags:SUST_STR | SUST_CON | PROT_FEAR",
+            "act:PROTEVIL",
+            "time:200+4d50",
+            "msg:{name} glows deep red...",
+            "values:STR[1] | INT[1] | WIS[1] | DEX[1] | CON[1] | SPEED[5] | RES_FIRE[3]",
+            "desc:The Ring of Fire, made of gold and set with a ruby that glows like flame.",
+            "desc:  Narya is one of the three Rings of Power created by Celebrimbor and",
+            "desc: hidden by the Elves from Sauron."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2179-L2196",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L591-L638",
+            "src/obj-init.c#L2687-L2749",
+            "src/cmd-obj.c#L425-L511",
+            "lib/gamedata/activation.txt#L631-L639"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-fire-narya/"
+        },
+        {
+          "identity": "ring:ring-of-adamant-nenya",
+          "item": "Ring of Adamant ‘Nenya’",
+          "wp_id": 2928,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2198,
+            2217
+          ],
+          "directives": [
+            "name:'Nenya'",
+            "base-object:ring:Ring of Adamant",
+            "graphics:=:d",
+            "level:40",
+            "weight:2",
+            "cost:200000",
+            "alloc:2:80 to 127",
+            "attack:0d0:3:3",
+            "armor:0:0",
+            "flags:HOLD_LIFE | FREE_ACT | SEE_INVIS | ",
+            "flags:FEATHER | REGEN",
+            "flags:SUST_INT | SUST_WIS | SUST_CON",
+            "flags:PROT_BLIND | TELEPATHY | ",
+            "act:RESTORE_LIFE",
+            "time:200+2d50",
+            "msg:{name} glows bright white...",
+            "values:STR[2] | INT[2] | WIS[2] | DEX[2] | CON[2] | SPEED[5] | RES_COLD[3]",
+            "desc:The Ring of Adamant, made of mithril with a pure white stone as",
+            "desc: centerpiece.  Nenya is one of the three Rings of Power created by",
+            "desc: Celebrimbor and hidden by the Elves from Sauron."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2198-L2217",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L591-L638",
+            "src/obj-init.c#L2687-L2749",
+            "src/cmd-obj.c#L425-L511",
+            "lib/gamedata/activation.txt#L863-L869"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-adamant-nenya/"
+        },
+        {
+          "identity": "ring:ring-of-firmament-vilya",
+          "item": "Ring of Firmament ‘Vilya’",
+          "wp_id": 2924,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2219,
+            2239
+          ],
+          "directives": [
+            "name:'Vilya'",
+            "base-object:ring:Ring of Firmament",
+            "graphics:=:d",
+            "level:80",
+            "weight:2",
+            "cost:300000",
+            "alloc:1:90 to 127",
+            "attack:0d0:5:5",
+            "armor:0:0",
+            "flags:HOLD_LIFE | FREE_ACT | SEE_INVIS",
+            "flags:FEATHER | SLOW_DIGEST | REGEN | TELEPATHY",
+            "flags:SUST_DEX | SUST_INT | SUST_CON",
+            "act:HEAL2",
+            "time:200+2d50",
+            "msg:{name} glows deep blue...",
+            "values:STR[3] | INT[3] | WIS[3] | DEX[3] | CON[3] | SPEED[5]",
+            "values:RES_ELEC[3] | RES_POIS[1] | RES_DARK[1]",
+            "desc:The Ring of Sapphire, made of gold with a brilliant blue gem that shines",
+            "desc: like stars.  It glitters untouchable despite all that Morgoth ever",
+            "desc: wrought.  Vilya is one of the three Rings of Power created by Celebrimbor",
+            "desc: and hidden by the Elves from Sauron."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2219-L2239",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L591-L638",
+            "src/obj-init.c#L2687-L2749",
+            "src/cmd-obj.c#L425-L511",
+            "lib/gamedata/activation.txt#L181-L189"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-firmament-vilya/"
+        },
+        {
+          "identity": "ring:ring-of-power-the-one-ring",
+          "item": "Ring of Power ‘The One Ring’",
+          "wp_id": 2926,
+          "kind": "fixed artifact",
+          "status": "draft",
+          "source_file": "lib/gamedata/artifact.txt",
+          "source_lines": [
+            2241,
+            2262
+          ],
+          "directives": [
+            "name:'The One Ring'",
+            "base-object:ring:Ring of Power",
+            "graphics:=:y",
+            "level:75",
+            "weight:2",
+            "cost:5000000",
+            "alloc:1:100 to 127",
+            "attack:0d0:15:15",
+            "armor:0:0",
+            "flags:AGGRAVATE | DRAIN_EXP | SEE_INVIS | REGEN | TELEPATHY | STICKY",
+            "flags:SUST_STR | SUST_DEX | SUST_CON | SUST_INT | SUST_WIS",
+            "values:STR[5] | INT[5] | WIS[5] | DEX[5] | CON[5] | SPEED[5]",
+            "values:RES_FIRE[3] | RES_COLD[3] | RES_ELEC[3] | RES_ACID[3] | RES_DARK[1]",
+            "values:RES_DISEN[1] | RES_POIS[1] | RES_NETHER[1]",
+            "act:BIZARRE",
+            "time:200+9d50",
+            "desc:\"One Ring to rule them all, One Ring to find them, One Ring to bring",
+            "desc: them all and in the darkness bind them.\"  Made of massive gold, and",
+            "desc: inscribed with hidden runes in the foul speech of Mordor, Isildur's Bane",
+            "desc: possesses powers so great that it inevitably twists and masters any mortal",
+            "desc: being who wears it."
+          ],
+          "source_anchors": [
+            "lib/gamedata/artifact.txt#L2241-L2262",
+            "src/z-color.c#L65-L103",
+            "lib/gamedata/object_property.txt",
+            "src/obj-make.c#L591-L638",
+            "src/obj-init.c#L2687-L2749",
+            "src/cmd-obj.c#L425-L511",
+            "lib/gamedata/activation.txt#L1088-L1094",
+            "src/effect-handler-general.c#L3512-L3589"
+          ],
+          "planned_path": "/angband-catalog/rings/ring-of-power-the-one-ring/"
+        }
+      ]
+    },
+    {
       "class": "Hafted Weapons",
       "parent_id": 2665,
       "articles": 0,
@@ -4189,26 +5474,18 @@
     }
   ],
   "queue_next": [
-    "Rings",
-    "Weapons",
-    "Armor",
-    "Potions",
-    "Scrolls",
-    "Wands",
-    "Staffs",
-    "Rods",
-    "Books",
-    "Food",
-    "Mushrooms",
-    "Miscellaneous Objects",
-    "Fixed Artifacts cross-index",
-    "Items index",
-    "Spells: 163 class-specific records",
-    "Monsters: 623 native monster records",
-    "Character Classes, Races, Stores, Quests, and Rare Enhancements: named record pages",
-    "Reconcile remaining native entries and exclusions; leave Ability Scores classification pending"
+    "Swords, Hafted Weapons, and Polearms",
+    "Boots, Gloves, Helms, Crowns, Shields, Cloaks, Soft Armor, Hard Armor, and Dragon Armor",
+    "Potions, Scrolls, Wands, Staffs, and Rods",
+    "Arcane Books, Divine Books, Nature Books, and Shadow Books",
+    "Food and Mushrooms",
+    "Abilities (five native stats)",
+    "Spells (163 class-specific records)",
+    "Monsters (623 live native records; player sentinel excluded)",
+    "Character Classes, Races, Stores, Quests, and Ego Items",
+    "Reconcile fixed artifact cross-index and other native entries/exclusions"
   ],
-  "verification": "Light Sources: all five individual draft pages read back through rendered QA REST views with Catalog Detail template, breadcrumbs and Property / Details. Class index, shared sidebar, and Fixed Artifacts cross-index verified. No production changes.",
+  "verification": "Rings: all 36 QA draft pages read back through rendered WordPress REST view; Catalog Detail template, Ring breadcrumbs and Property / Details verified. Both QA draft indexes and exact sidebar section CAS read back; no visual browser claim or production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -4470,7 +5747,8 @@
           2831
         ],
         "individual_detail_total": 70
-      }
+      },
+      "Rings: 30 ordinary kinds and six artifacts now have individual structured QA drafts."
     ]
   },
   "queued_catalog_entries": {
@@ -4499,24 +5777,55 @@
   },
   "last_item_detail_batch": {
     "date": "2026-12-17",
-    "group": "Light Sources",
+    "group": "Rings",
     "qa_ids": [
-      2827,
-      2828,
-      2829,
-      2830,
-      2831
+      2895,
+      2894,
+      2896,
+      2897,
+      2898,
+      2893,
+      2900,
+      2904,
+      2901,
+      2902,
+      2903,
+      2899,
+      2910,
+      2905,
+      2907,
+      2908,
+      2909,
+      2906,
+      2911,
+      2914,
+      2912,
+      2913,
+      2915,
+      2916,
+      2917,
+      2919,
+      2922,
+      2921,
+      2920,
+      2918,
+      2923,
+      2927,
+      2925,
+      2928,
+      2924,
+      2926
     ],
-    "count": 70,
-    "sidebar_content_hash": "5378accccb5285e873e0e78359d608c2aada2389",
+    "count": 106,
+    "sidebar_content_hash": "3ea09ea00bdfef8ab14ea8378af71669829705b8",
     "owner_blobs": {
-      "master": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
-      "publishing": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
-      "toc": "b523ec87430c400ea99acf6942be0ec387b4f1dd",
-      "versioning": "35e189bb12f6d12c35725515f014c0b76d621db3",
-      "research": "2316baa42669519c6c1ee40e45c6bdcdedd34cff",
-      "rendering": "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
-      "git": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+      "angbandos-master-standards-index": "eb6cb3d1ab3149ac6ce65901eafa1d6d6783026e",
+      "wiki-content-and-publishing-architecture": "cc73786d4bada2cf330e5ec9caeaef9a779051d3",
+      "wiki-table-of-contents-standard": "b523ec87430c400ea99acf6942be0ec387b4f1dd",
+      "wiki-article-versioning": "35e189bb12f6d12c35725515f014c0b76d621db3",
+      "wiki-research-standards": "4c9ca42655236cb3525710d704057f7bd3f2c2ca",
+      "wiki-wordpress-rendering-standard": "c0dd0fe505e139a8b61f529cc09c8924848d17c7",
+      "github-and-source-control-strategy": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
     }
   },
   "qa_editorial_corrections": [
