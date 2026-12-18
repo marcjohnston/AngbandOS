@@ -31727,7 +31727,7 @@
     {
       "class": "Spells",
       "parent_id": 1891,
-      "articles": 137,
+      "articles": 148,
       "records": [
         {
           "identity": "Druid:Creature Dominion:Bear Form",
@@ -33646,6 +33646,160 @@
           "kind": "spell",
           "status": "draft",
           "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Lesser Charms:Remove Hunger",
+          "item": "Remove Hunger (Ranger)",
+          "wp_id": 5221,
+          "slug": "ranger-lesser-charms-remove-hunger",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1520,
+            1523
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Lesser Charms:Detect Life",
+          "item": "Detect Life (Ranger)",
+          "wp_id": 5222,
+          "slug": "ranger-lesser-charms-detect-life",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1525,
+            1528
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Lesser Charms:Herbal Curing",
+          "item": "Herbal Curing (Ranger)",
+          "wp_id": 5223,
+          "slug": "ranger-lesser-charms-herbal-curing",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1530,
+            1535
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Lesser Charms:Resist Poison",
+          "item": "Resist Poison (Ranger)",
+          "wp_id": 5224,
+          "slug": "ranger-lesser-charms-resist-poison",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1537,
+            1540
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Lesser Charms:Turn Stone to Mud",
+          "item": "Turn Stone to Mud (Ranger)",
+          "wp_id": 5225,
+          "slug": "ranger-lesser-charms-turn-stone-to-mud",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1542,
+            1547
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Lesser Charms:Sense Surroundings",
+          "item": "Sense Surroundings (Ranger)",
+          "wp_id": 5228,
+          "slug": "ranger-lesser-charms-sense-surroundings",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1549,
+            1554
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Nature Craft:Cover Tracks",
+          "item": "Cover Tracks (Ranger)",
+          "wp_id": 5227,
+          "slug": "ranger-nature-craft-cover-tracks",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1559,
+            1564
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Nature Craft:Create Arrows",
+          "item": "Create Arrows (Ranger)",
+          "wp_id": 5226,
+          "slug": "ranger-nature-craft-create-arrows",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1566,
+            1569
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Nature Craft:Haste Self",
+          "item": "Haste Self (Ranger)",
+          "wp_id": 5231,
+          "slug": "ranger-nature-craft-haste-self",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1571,
+            1575
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Nature Craft:Decoy",
+          "item": "Decoy (Ranger)",
+          "wp_id": 5230,
+          "slug": "ranger-nature-craft-decoy",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1577,
+            1579
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
+        },
+        {
+          "identity": "Ranger:Nature Craft:Brand Ammunition",
+          "item": "Brand Ammunition (Ranger)",
+          "wp_id": 5229,
+          "slug": "ranger-nature-craft-brand-ammunition",
+          "source_file": "lib/gamedata/class.txt",
+          "source_lines": [
+            1581,
+            1587
+          ],
+          "kind": "spell",
+          "status": "draft",
+          "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
         }
       ],
       "batches": [
@@ -33655,20 +33809,21 @@
         "wiki/research/reports/angband-catalog-spells-necromancer-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-priest-2026-12-18.json",
         "wiki/research/reports/angband-catalog-spells-rogue-2026-12-18.json",
-        "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+        "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json",
+        "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
       ],
       "state": "partially-linked-source-verified-drafts",
       "native_total": 163
     }
   ],
   "queue_next": [
-    "Spells (26 remaining class-specific records; finish the remaining verified class slices)",
+    "Spells (15 remaining class-specific records; finish the remaining verified class slices)",
     "Monsters (601 remaining native records; start ordinary dungeon races at depth 1)",
     "Character Classes, Races, Stores, and Quests",
     "Reconcile fixed artifact item-class filing and other native entries/exclusions",
     "Vaults: 96 unique native vault layouts from vault.txt, excluding 66 Interesting room records; one canonical detail article per name, no fixed artifacts."
   ],
-  "verification": "16 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 693. No production changes.",
+  "verification": "11 native class-specific spells linked in Wiki QA, verified in edit and rendered contexts. The complete native roster remains 163 records; class assignments do not merge names. Cumulative native details: 704. No production changes.",
   "property_details_rollout": {
     "dated": "2026-12-17",
     "scope": "Current Catalog index, 30 existing category articles and 40 existing canonical item detail articles. Category facts use Property / Details; navigation and multi-record comparison rosters were preserved. QA only.",
@@ -34274,9 +34429,9 @@
       "native_record_count": 163,
       "book_assignments": 30,
       "identity": "native character class, assigned book and listed spell record",
-      "state": "137 linked native Spell details; remaining class records queued.",
-      "linked_detail_drafts": 137,
-      "remaining_detail_drafts": 26
+      "state": "148 linked native Spell details; remaining class records queued.",
+      "linked_detail_drafts": 148,
+      "remaining_detail_drafts": 15
     },
     "ability_scores": {
       "parent_id": 1801,
@@ -34780,12 +34935,12 @@
     }
   },
   "last_item_detail_batch": {
-    "title": "Paladin spell details",
-    "linked_drafts": 16,
-    "sidebar_content_hash": "f96e6dafdabc4ff865363ff12bb5293ec913845a",
+    "title": "Ranger spell details",
+    "linked_drafts": 11,
+    "sidebar_content_hash": "8e753d11f03a40b8eff27e47a46b9d09c847f8c8",
     "source_pin": "f3082213b73f3e463e3d0d60bff4b00462beae6e",
     "dated": "2026-12-18",
-    "source_artifact": "wiki/research/reports/angband-catalog-spells-paladin-2026-12-18.json"
+    "source_artifact": "wiki/research/reports/angband-catalog-spells-ranger-2026-12-18.json"
   },
   "qa_editorial_corrections": [
     {
