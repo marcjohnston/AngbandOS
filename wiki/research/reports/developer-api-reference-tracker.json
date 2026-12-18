@@ -2,16 +2,16 @@
   "schema": 1,
   "scope": "Wiki QA only; WordPress canonical reader view; source organization and staged API records on dev.",
   "source_pin": "c6924e3a2821fca2b2cac20170fc05bda714a844",
-  "verified_at": "2026-12-18T23:10:30.089Z",
+  "verified_at": "2026-12-18T23:44:09.028Z",
   "navigation": {
     "parent": 1676,
     "api": 4613,
-    "sidebar_hash": "24f430bcf1f7bbe1e1a7d636ca6e8bb2fa692aa1",
+    "sidebar_hash": "c3f62c9b3a0569e1f5faa9cec4cab9155f28bb4a",
     "sections": [
       "Developer Guides",
       "Framework API Reference"
     ],
-    "sidebar_content_hash": "24f430bcf1f7bbe1e1a7d636ca6e8bb2fa692aa1"
+    "sidebar_content_hash": "c3f62c9b3a0569e1f5faa9cec4cab9155f28bb4a"
   },
   "legacy_templates": {
     "888": "article",
@@ -1520,6 +1520,154 @@
           "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
           "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/IGetKeyGameConfiguration.cs"
         ]
+      },
+      {
+        "title": "RaceGameConfiguration",
+        "slug": "race-game-configuration",
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "wp_id": 5455,
+        "status": "draft",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5455&preview=true",
+        "members": 29,
+        "source_artifact": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+        "SourceCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "VerifiedCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RaceGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/Race.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "RaceAbilityGameConfiguration",
+        "slug": "race-ability-game-configuration",
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "wp_id": 5457,
+        "status": "draft",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5457&preview=true",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+        "SourceCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "VerifiedCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RaceAbilityGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "RaceGenderGameConfiguration",
+        "slug": "race-gender-game-configuration",
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "wp_id": 5458,
+        "status": "draft",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5458&preview=true",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+        "SourceCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "VerifiedCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RaceGenderGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/RaceGender.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "RacePowerGameConfiguration",
+        "slug": "race-power-game-configuration",
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "wp_id": 5456,
+        "status": "draft",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5456&preview=true",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+        "SourceCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "VerifiedCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RacePowerGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/RacePower.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "RacialPowerTestGameConfiguration",
+        "slug": "racial-power-test-game-configuration",
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "wp_id": 5460,
+        "status": "draft",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5460&preview=true",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+        "SourceCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "VerifiedCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/RacialPowerTestGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/RacialPowerTest.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "CharacterClassAbilityGameConfiguration",
+        "slug": "character-class-ability-game-configuration",
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "wp_id": 5461,
+        "status": "draft",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5461&preview=true",
+        "members": 4,
+        "source_artifact": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+        "SourceCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "VerifiedCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/CharacterClassAbilityGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "CharacterClassSpellGameConfiguration",
+        "slug": "character-class-spell-game-configuration",
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "wp_id": 5462,
+        "status": "draft",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5462&preview=true",
+        "members": 7,
+        "source_artifact": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+        "SourceCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "VerifiedCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/CharacterClassSpellGameConfiguration.cs",
+          "AngbandOS.Core/Singletons/CharacterClassSpell.cs",
+          "AngbandOS.Core/Singletons/Spell.cs",
+          "AngbandOS.Core/Singletons/CharacterClass.cs",
+          "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/CompositeSingletonGameConfiguration.cs"
+        ]
+      },
+      {
+        "title": "OutfitManifestGameConfiguration",
+        "slug": "outfit-manifest-game-configuration",
+        "namespace": "AngbandOS.Core.Interface.Configuration",
+        "assembly": "AngbandOS.Core.Interface.Configuration",
+        "wp_id": 5459,
+        "status": "draft",
+        "preview": "https://angbandos.skarstech.com/wiki-qa/?page_id=5459&preview=true",
+        "members": 5,
+        "source_artifact": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+        "SourceCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "VerifiedCommitSha": "ffc31e65d3cad3a38fc3f607a15ff40b24cd8def",
+        "source_files": [
+          "AngbandOS.Core.Interface.Configuration/OutfitManifestGameConfiguration.cs",
+          "AngbandOS.Core.Interface.Configuration/GameConfiguration.cs",
+          "AngbandOS.Core/Singletons/OutfitManifest.cs",
+          "AngbandOS.Core/Game.cs"
+        ]
       }
     ],
     "staged_inventory": {
@@ -1528,14 +1676,13 @@
       "method": "Roslyn syntactic scan; excludes implicit/inherited members; review candidate boundaries before publishing."
     },
     "next": [
-      "RaceGameConfiguration",
-      "RaceAbilityGameConfiguration",
-      "RaceGenderGameConfiguration",
-      "RacePowerGameConfiguration",
-      "RacialPowerTestGameConfiguration",
-      "CharacterClassAbilityGameConfiguration",
-      "CharacterClassSpellGameConfiguration",
-      "OutfitManifestGameConfiguration"
+      "GenderGameConfiguration",
+      "PhysicalAttributeSetGameConfiguration",
+      "SpellGameConfiguration",
+      "RealmGameConfiguration",
+      "RealmCharacterClassGameConfiguration",
+      "InnateTotalsGameConfiguration",
+      "SustenanceScriptGameConfiguration"
     ],
     "runtime_limit": "DocFX metadata not executed; installed .NET 6 does not meet the pinned DocFX 2.82.0 .NET 10 tool requirement.",
     "tooling_sources": [
@@ -1554,16 +1701,17 @@
       "wiki/api-reference/identifier-and-infix-expressions-api.json",
       "wiki/api-reference/core-utility-and-result-types-api.json",
       "wiki/api-reference/widget-configuration-api.json",
-      "wiki/api-reference/specialized-widget-activation-animation-api.json"
+      "wiki/api-reference/specialized-widget-activation-animation-api.json",
+      "wiki/api-reference/race-class-and-outfit-configuration-api.json"
     ],
     "latest_batch": {
-      "source": "wiki/api-reference/specialized-widget-activation-animation-api.json",
-      "verified_at": "2026-12-18T23:10:30.089Z",
-      "new_types": 6,
-      "new_members": 29,
-      "type_count": 81,
-      "member_count": 668,
-      "scope": "Six public configuration types for game messages, maps, conditional widget dispatch, activation, animation, and composite keys. Runtime consumers and ignored fields source-checked. Exact drafts, rendered links, type index and sidebar verified. No gameplay testing."
+      "source": "wiki/api-reference/race-class-and-outfit-configuration-api.json",
+      "verified_at": "2026-12-18T23:44:09.028Z",
+      "new_types": 8,
+      "new_members": 61,
+      "type_count": 89,
+      "member_count": 729,
+      "scope": "Eight accessible race, class, power, spell-association and starting-outfit configuration types, with pinned runtime bindings, ordered keys and initialization semantics. Source and QA rendered checks only; no gameplay testing."
     },
     "staged_game_configuration": {
       "artifact": "wiki/api-reference/game-configuration-inventory.json",
