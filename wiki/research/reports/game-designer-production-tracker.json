@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Game Designer build-out: verified configuration type overviews and exposed property references on Wiki QA; official production promotion is separate.",
   "status": "in progress",
-  "development_target": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+  "development_target": "f27c51af9fa73b71c9e511e256db228d87467699",
   "production_target": null,
   "wordpress_note": "Both commit links are visible in WordPress for each article. Source and verification fields, timestamps and tracked dependencies are canonical in this JSON registry. The connected WordPress API does not expose these custom field names for writes, so native WordPress custom field registration and synchronization are still pending.",
   "navigation": {
@@ -4746,6 +4746,300 @@
       ],
       "configuration_type": "Timer Scripts",
       "WordPressTemplate": "article"
+    },
+    {
+      "title": "Conditional Widgets",
+      "wp_id": 3356,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3356&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration",
+        "ConditionalWidget.Update"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Conditional Key",
+      "wp_id": 3364,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3364&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-conditional-key/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.ConditionalKey"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "True Widget Names",
+      "wp_id": 3360,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3360&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-true-widget-names/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.TrueWidgetNames"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "False Widget Names",
+      "wp_id": 3358,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3358&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-false-widget-names/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.FalseWidgetNames"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Color",
+      "wp_id": 3362,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3362&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-color/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.Color"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "X",
+      "wp_id": 3366,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3366&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-x/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.X"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Y",
+      "wp_id": 3361,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3361&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-y/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.Y"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Width",
+      "wp_id": 3357,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3357&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-width/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.Width"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Justification",
+      "wp_id": 3363,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3363&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-justification-enum-value/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.JustificationEnumValue"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Change Tracker Names",
+      "wp_id": 3365,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3365&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditional-widgets-change-tracker-names/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalWidgetGameConfiguration.cs",
+        "AngbandOS.Core.Interface.Metadata/Scaffolded/ConditionalWidgetsMetadata.cs",
+        "AngbandOS.Core/Singletons/ConditionalWidget.cs",
+        "AngbandOS.Core/Singletons/Widget.cs",
+        "AngbandOS.Core/Singletons/View.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalWidgetGameConfiguration.ChangeTrackerNames"
+      ],
+      "configuration_type": "Conditional Widgets",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Conditionals",
+      "wp_id": 3355,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3355&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditionals/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalGameConfiguration",
+        "Conditional.GetBoolValue"
+      ],
+      "configuration_type": "Conditionals",
+      "WordPressTemplate": "article"
+    },
+    {
+      "title": "Enabled Names",
+      "wp_id": 3359,
+      "WordPressStatus": "draft",
+      "preview_url": "https://angbandos.skarstech.com/wiki-qa/?page_id=3359&preview=true",
+      "canonical_qa_url": "https://angbandos.skarstech.com/wiki-qa/game-designer/conditionals-enabled-names/",
+      "SourceCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "VerifiedCommitSha": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "GeneratedDate": "2026-12-18T06:17:29.415Z",
+      "VerifiedDate": "2026-12-18T06:17:29.415Z",
+      "SourceFiles": [
+        "AngbandOS.Core.Interface.Configuration/ConditionalGameConfiguration.cs",
+        "AngbandOS.Core/Singletons/Conditional.cs",
+        "AngbandOS.Core.Interface.Configuration/Abstracts and Interfaces/NonCompositeSingletonGameConfiguration.cs"
+      ],
+      "SourceSymbols": [
+        "ConditionalGameConfiguration.EnabledNames"
+      ],
+      "configuration_type": "Conditionals",
+      "WordPressTemplate": "article"
     }
   ],
   "verification": {
@@ -4755,18 +5049,45 @@
       "deployed production version",
       "native WordPress custom fields"
     ],
-    "last_checked": "2026-12-18T05:47:32.673Z",
+    "last_checked": "2026-12-18T06:17:29.415Z",
     "latest_batch": {
       "types": [
-        "Timer Scripts"
+        "Conditional Widgets",
+        "Conditionals"
       ],
-      "article_count": 8,
-      "sidebar_hash": "325ebc291464985b66fe09c9a32a8ff95d3efa74",
-      "source_commit": "fe1fcce922860ff9572496fa60dfc2b06dece810",
-      "scope": "Drafts, rendered breadcrumbs and tables, published QA index, and isolated sidebar write verified. Runtime and deployment not tested."
+      "article_count": 12,
+      "sidebar_hash": "53b32479ba019ba4fabaa0c79142e94d0a64a860",
+      "source_commit": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "standards": [
+        {
+          "path": "Markdowns/angbandos-master-standards-index.md",
+          "blob": "c522d4fc128cb66899096940590eecae63975886"
+        },
+        {
+          "path": "Markdowns/wiki-table-of-contents-standard.md",
+          "blob": "c2794e95a98e6d5335e7b79a1667f818c1dce5be"
+        },
+        {
+          "path": "Markdowns/wiki-content-and-publishing-architecture.md",
+          "blob": "b64ac5cead4df66b633aa636bf4c8e3bb4ed41da"
+        },
+        {
+          "path": "Markdowns/wiki-article-versioning.md",
+          "blob": "796f49f4d4b6588c3cdccac12c743364465161d0"
+        },
+        {
+          "path": "Markdowns/github-and-source-control-strategy.md",
+          "blob": "beabf32f76c58ed31a1e8147b86c307cb44e8ed2"
+        },
+        {
+          "path": "Markdowns/wiki-research-standards.md",
+          "blob": "4c9ca42655236cb3525710d704057f7bd3f2c2ca"
+        }
+      ],
+      "scope": "Exact QA draft and sidebar/index readback, including rendered breadcrumbs and property tables. Live engine, signed-in browser layout, deployed behavior and native WordPress metadata not tested."
     },
-    "type_count": 37,
-    "property_count": 153
+    "type_count": 39,
+    "property_count": 163
   },
   "qa_permalink_migration": {
     "date": "2026-12-17",
@@ -5377,6 +5698,42 @@
         "Pre-Message",
         "Enabled Boolean Positive Function Binding Key"
       ]
+    },
+    "Conditional Widgets": {
+      "overview": 3356,
+      "property_pages": [
+        3364,
+        3360,
+        3358,
+        3362,
+        3366,
+        3361,
+        3357,
+        3363,
+        3365
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Conditional Key",
+        "True Widget Names",
+        "False Widget Names",
+        "Color",
+        "X",
+        "Y",
+        "Width",
+        "Justification",
+        "Change Tracker Names"
+      ]
+    },
+    "Conditionals": {
+      "overview": 3355,
+      "property_pages": [
+        3359
+      ],
+      "status": "Verified QA drafts, navigation and rendered blocks",
+      "editor_order": [
+        "Enabled Names"
+      ]
     }
   },
   "verification_notes": {
@@ -5493,6 +5850,11 @@
       "type": "Timer Scripts",
       "source_commit": "fe1fcce922860ff9572496fa60dfc2b06dece810",
       "scope": "Used is persisted/exported but not read by TimerScript execution and does not override UsesItem in adapters. Quiet applies raw timer values without normal clamp/notice; PreMessage is printed before the optional Conditional check. No claim about effect on other item-use callers beyond documented adapters."
+    },
+    "conditional_widgets_and_conditionals": {
+      "type": "Conditional Widgets and Conditionals",
+      "source_commit": "f27c51af9fa73b71c9e511e256db228d87467699",
+      "scope": "The dispatcher invalidates and updates selected children; it does not paint or use/export Color, X, Y, Width, or Justification. Change tracker keys bind but override bypasses base validation. Conditional uses OR of AND-groups despite stale comments. Tuple component labels documented inside Enabled Names, not counted as separate configuration properties."
     }
   },
   "configuration_inventory": {
@@ -5501,7 +5863,7 @@
     "public_concrete_types": 93,
     "missing": [],
     "extra": [],
-    "last_compared_pin": "fe1fcce922860ff9572496fa60dfc2b06dece810",
+    "last_compared_pin": "f27c51af9fa73b71c9e511e256db228d87467699",
     "comparison": "GitHub compare from pinned 93-concrete-type inventory found no changes under AngbandOS.Core.Interface.Configuration."
   }
 }
